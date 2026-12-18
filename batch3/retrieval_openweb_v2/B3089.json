@@ -1,0 +1,51 @@
+{
+ "id": "B3089",
+ "query": "两个 MCP 配合即可同时补齐跨会话记忆与深度架构推演，一次打通。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:29:17+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "记忆 MCP 模式：Mem0 与 Cognee - Harness Engineering — From OpenCode to AI Coding",
+   "url": "https://tonydeng.github.io/harness-engineering-from-oc-to-ai-coding/06-advanced/memory-mcp-pattern.html",
+   "snippet": "# [记忆 MCP 模式：Mem0 与 Cognee](#记忆-mcp-模式mem0-与-cognee)"
+  },
+  {
+   "title": "一起AI | 【DeepSeek Harness 实战 · 6】给 dsh 接 MCP：三步接上外部工具，附跨会话记忆实测",
+   "url": "https://17aitech.com/post/346-dsh-mcp-connect",
+   "snippet": "## 实测：给 Agent 一个跨会话的记忆图谱"
+  },
+  {
+   "title": "让 Agent拥有「跨终端长期记忆」——基于 Amazon Bedrock AgentCore Memory 的实践 | 亚马逊AWS官方博客",
+   "url": "https://aws.amazon.com/cn/blogs/china/agent-based-on-amazon-bedrock-agentcore-memory-practice",
+   "snippet": "### 1\\.2 不替代，而是多加一层"
+  },
+  {
+   "title": "04 — MCP 持久记忆与跨会话上下文 | AI Agent 教程",
+   "url": "https://ac.llmrank.top/tutorials/agency-agents/ai/04-mcp-memory-integration",
+   "snippet": "## 项目实践"
+  },
+  {
+   "title": "trae-agent-enhancements/docs/06-memory_zh.md at main · MorningStar0709/trae-agent-enhancements · GitHub",
+   "url": "https://github.com/MorningStar0709/trae-agent-enhancements/blob/main/docs/06-memory_zh.md",
+   "snippet": "# 记忆系统 — 双轨持久化记忆"
+  },
+  {
+   "title": "GitHub - JrmHsr/mcp-persistent-context: A lightweight memory layer for custom MCP servers : 4 tools, ~600 schema tokens, key-value dedup, multi-tenant, cross-MCP context sharing · GitHub",
+   "url": "https://github.com/JrmHsr/mcp-persistent-context",
+   "snippet": "## README.md"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://tonydeng.github.io/harness-engineering-from-oc-to-ai-coding/06-advanced/memory-mcp-pattern.html",
+   "status": 200,
+   "text": "记忆 MCP 模式：Mem0 与 Cognee - Harness Engineering — From OpenCode to AI Coding Keyboard shortcuts Press ← or → to navigate between chapters Press S or / to search in the book Press ? to show this help Press Esc to hide this help Auto Light Rust Coal Navy Ayu Harness Engineering — From OpenCode to AI Coding 记忆 MCP 模式：Mem0 与 Cognee Agent（智能体） 没有持久化记忆时，每个新会话都从零开始。本篇章聚焦 Mem0 + Cognee 双 MCP（模型上下文协议） 方案，用三层记忆架构 + 异步抽取管线，把“会话事实“和“代码结构“分别交给两个原生 MCP 服务器管理。这是 记忆系统设计 的子篇章——母篇章讲插件选型与通用 MCP 服务器，本篇章讲 MCP 服务器组合模式的生产级落地。 无持久化记忆的三个痛点 OpenCode + oh-my-openagent 生态在跨会话记忆上存在三组核心痛点： 痛点一：重复加载项目结构。 一个 70K Token 的项目上下文，若不做记忆抽取，每次新会话都要重新加载目录树、依赖关系、调用链。智能体花 3-5 分钟全量重读，成本叠加严重。 痛点二：重复提问需求。 上一次会话刚澄清过的用户偏好、架构决策、技术选型理由，下一个会话全部丢失。用户被迫反复回答同一组问题，协作体验断裂。 痛点三：协作记忆断层。 Sisyphus 委派给 Oracle 的探索过程、Metis 澄清过的需求细节，汇总后即丢弃。下一个智能体无法继承前一个智能体的探索轨迹，导致重复探索同一份代码。 生产实践中观察到：被动上下文（AGENTS.md 等启动时加载的文件）几乎总被智能体使用，但主动工具（MCP 记忆检索）的调用率明显偏低——智能体不会主动调用记忆工具，除非规则强制路由。这一观察与业界“被动注入优于主动调用“的共识一致，直接决定了本方案的设计取向： 记忆加载必须被动触发，记忆路由必须写入 AGENTS.md 钉死 。 三层记忆架构 借鉴人类认知科学，把智能体记忆划分为三层，每层用不同的存储引擎和读写策略： 层级 含义 存储引擎 写入时机 读取策略 Episodic（情景） 会话事件 + 时间索引 Mem0（向量 + fact） 会话结束异步抽取 多因子加权检索 Semantic（语义） 实体关系 + 知识图谱 Cognee（ECL 图 + 向量） 代码变更触发批处理 图遍历 + 向量召回 Procedural（程序） 验证成功的工作流步骤 JSON 文档 仅验证成功时写入 启动加载 importance≥7 Episodic 记“发生了什么“，Semantic 记“代码长什么样“，Procedural 记“怎么做才对“。三层互补——Episodic 提供时间线索，Semantic 提供结构线索，Procedural 提供可复用的工作模板。 六大记忆系统横评 选型前先看清主流方案的全貌。下表是六款记忆系统的横向对比，数据来自元宝记忆横评： 系统 许可证 架构 LongMemEval 适用层 Mem0 Apache-2.0 向量 + fact 扁平 94.8%（官方） Episodic Cognee Apache-2.0 ECL 图 + 向量，codebase-aware — Semantic Zep/Graphiti Apache-2.0 双时间轴图谱，需 Neo4j 63.8%（第三方评测） Semantic Letta/MemGPT Apache-2.0 模仿操作系统内存管理，自带分层记忆 — 方向不符（运行时） Mneme 核心闭源 14 种认知类型 — 全层（闭源风险） 腾讯 TencentDB-Agent-Memory MIT L0-L3 四层语义金字塔 + Mermaid 符号画布，本地 SQLite 零依赖 — 全层（白盒可追溯） 数据来源：Mem0 与 Zep 的 LongMemEval 数据来自元宝记忆横评及各项目官方博客（截至 2026-07），第三方独立复测结果有限，读者选型时应以自测为准。 关键决策 ：Mem0 管会话事实，Cognee 管 codebase 结构。两者均为 Apache-2.0 且原生 MCP，组合后覆盖 Episodic + Semantic 两层。Letta 方向反了——它是运行时自管记忆而非外挂存储；Mneme 核心闭源且社区活跃度极低，不推荐生产；腾讯 TencentDB-Agent-Memory 走另一条路——L0-L3 四层语义金字塔 + Mermaid 符号画布，白盒可追溯但需独立部署（详见下节）。 腾讯 TencentDB-Agent-Memory 的分层符号方案 六大系统横评中，腾讯 TencentDB-Agent-Memory 是唯一走“分层符号 + 白盒可追溯“路线的方案，与本篇章的 Mem0 + Cognee 组合形成鲜明对比。 L0-L3 四层语义金字塔 层级 名称 内容形态 职责 L0 Conversation 完整对话记录、工具调用日志 最底层事实依据，全量保留 L1 Atom 从对话中抽取的原子事实，每条带来源链接 结构化事实，可独立检索 L2 Scenario 同类原子事实归纳出的场景模式 沉淀任务级经验 L3 Persona 跨场景沉淀的核心洞察、稳定结论 Agent 启动时直接调用的高密度知识 底层（L0/L1）存数据库，高层（L2/L3）存 Markdown 文件——底层重检索效率，高层重人类可读。每条信息都保留向下追溯的链接，保证“看到结论可以下钻到原始记录“。 Mermaid 符号画布：短期记忆压缩 腾讯方案最独特的设计是 Mermaid 无限画布——把几十万 Token 的工具调用日志卸载到外部文件系统，上下文只保留轻量级 Mermaid 任务地图（几百 Token），Agent 可通过 node_id 随时下钻恢复原文。 flowchart LR Log[\"繁杂过程日志<br/>(几十万 Token)\"] -->|\"1. 卸载完整原文\"| FS[(\"外部文件系统<br/>refs/xxx.md\")] Log -->|\"2. 提取关系\"| MMD[\"Mermaid 符号图谱<br/>(带 node_id)\"] MMD -->|\"3. 轻量注入\"| Agent((\"Agent 上下文<br/>几百 Token\")) Agent -. \"4. 按 node_id 下钻\" .-> FS 实验显示 Flowchart 比 StateDiagram 效果好约 15%——Flowchart 更适合 Agent 自由探索式执行，StateDiagram 更适合严格生命周期的对象。 与 Mem0 + Cognee 的关键差异 维度 Mem0 + Cognee（本方案） 腾讯 TencentDB"
+  },
+  {
+   "url": "https://17aitech.com/post/346-dsh-mcp-connect",
+   "status": 200,
+   "text": "一起AI | 【DeepSeek Harness 实战 · 6】给 dsh 接 MCP：三步接上外部工具，附跨会话记忆实测 17 一起AI 17aitech.com 首页 电报流 文章 项目 专题 目录 MCP 是什么：三十秒版 三步接入：装、配、重启 实测：给 Agent 一个跨会话的记忆图谱 三条扩展通道：插件、技能、MCP 怎么选 常见问题 小结 系列导航 【DeepSeek Harness 实战 · 6】给 dsh 接 MCP：三步接上外部工具，附跨会话记忆实测 2026-12-10 博客文章 # DeepSeek # DeepSeek Harness # dsh # MCP # AI编程 阅读 16 AI 辅助 文章目录 · 7 节 MCP 是什么：三十秒版 三步接入：装、配、重启 实测：给 Agent 一个跨会话的记忆图谱 三条扩展通道：插件、技能、MCP 怎么选 常见问题 小结 系列导航 本文为 AI 辅助创作,经人工审核修订 dsh 自带二十多个工具：能搜索、能写文件、能跑命令。但查高德地图、操作 GitHub、连公司内部系统——一个都做不到。 这些能力有一个统一入口： MCP （Model Context Protocol，模型上下文协议）。它由 Anthropic 在 2024 年底提出，现在是事实上的 Agent 工具标准——几千个现成服务器，从地图、数据库到办公套件；配一次，dsh 的 Agent 就能直接用。本篇三步接上一个，再实测它带来的新能力。 MCP 是什么：三十秒版 一句话： MCP 是插座 。 传统软件的接口是给程序员设计的——路径、参数、返回值，大模型看不懂。MCP 把这些能力封装成「模型能理解的工具描述」，用统一协议交付：任何 Agent（dsh、Claude Code、Codex……）遇到任何 MCP 服务器，说同一种语言。 对 dsh 用户来说这意味着： 别人写好的几千个 MCP 服务器，都是你的工具库 。协议细节不用深究（想深入的话，站内有现成的学习路径：《MCP 简述》→《MCP-server 实践》→《用 AgentSDK 调用 MCP-server》，见文末链接）。 三步接入：装、配、重启 dsh 通过内置的 dsh-mcp-client 连接 MCP 服务器。以官方参考记忆服务器为例（选它做演示因为 零成本、不需要任何 key ；换成别的服务器流程完全一样）： 图：三步接入——工具以 mcp__服务器__工具 命名自动出现；底部是 dsh 三条扩展通道的分工。 第一步，装服务器 （它是独立程序，dsh 只负责连）： npm install -g @modelcontextprotocol/server-memory@2026.7.4 # 安装的是官方参考实现：本地知识图谱，无需额外模型服务 第二步，写一段配置 ——在 ~/.dsh/profiles/web/cordis.patch.yml 末尾追加： - insert: - id: mcp-memory name: '@deepseek-ai/dsh-mcp-client' config: serverName: memory transport: stdio # 本地程序用 stdio；远端服务用 streamable-http + url command: mcp-server-memory 踩坑提醒（实测）：新增行必须包在 insert: 列表里。写成裸的 - id: mcp-memory ，dsh 会把它当成「按 id 覆盖既有行」而报 entry not found 。 要 key 的服务器（比如 GitHub），在 config.env 里加环境变量，不要把密钥写进 YAML。 第三步，重启 dsh web 。开个新会话问一句「你的工具清单里有哪些 mcp__ 开头的工具」——9 个 mcp__memory__* 工具已经就位：create_entities（建实体）、create_relations（建关系）、search_nodes（检索）……命名规则是 mcp__服务器名__工具名 ，名字永远稳定，会话历史和权限规则在重启后依然有效。 实测：给 Agent 一个跨会话的记忆图谱 工具接上了，能干什么？记忆服务器给 Agent 提供了 结构化长期记忆 ：实体、关系、观察值存在本地一个文件里，跨会话可检索。 先看 dsh 的原生底子。不接任何 MCP，让会话 A 记一件事： 图：会话 A——「记住：我的验证饮品是正山小种 2026」。 新开会话 B 去问，它居然答得出来——dsh 原生会把这类事实写进工作区的 AGENTS.md 记事本： 图：会话 B 能召回，来源注明「会话备忘（AGENTS.md）」——是一段纯文本。 原生记事可用，但天花板明显： 一段散字，没有结构 。人多、事多、关系多之后就是一锅粥，更没有「按实体和关系检索」。接了 MCP 的记忆图谱是另一回事。 会话 A：存入组织架构 （图谱版）： 图：「张三是火星项目的项目经理，李四负责测试，王五负责文档」——轨迹里能看到 mcp__memory__create_entities / create_relations 被调用，4 秒完成。 会话 B（新开的）：跨会话检索 ： 图：新会话问「谁负责测试？项目经理是谁？」——调用 mcp__memory__search_nodes，回答直接给出关系：「李四 —负责测试→ 火星项目」「张三 —担任项目经理→ 火星项目」。 注意这个回答的质量：不是翻一段文本凑答案，而是 从图谱里按关系精确取数 ——实体、关系、来源清清楚楚。信息量再大十倍，检索依然是这一句话的事。 三条扩展通道：插件、技能、MCP 怎么选 到这里，dsh 的三条扩展通道齐了，分工不重叠： 通道 装的是什么 什么时候用 本系列 自家插件 dsh 生态的扩展件（宠物、思考档位、上下文洞察） 要 dsh 世界内的现成能力 第 2、3 篇 技能 SKILL.md 指令文件 把固定 流程 教给 Agent 第 7 篇 MCP 行业标准服务器 要 外部世界 的能力（地图、GitHub、数据库、记忆） 本篇 一句话记： 插件装能力、技能教流程、MCP 通外部 。 常见问题 stdio 和 streamable-http 选哪个？ 服务器是本机程序用 stdio（dsh 帮你拉起进程）；是远端服务用 streamable-http（给 url）。看你要接的服务器文档怎么说。 要 API key 的服务器怎么接？ 配置里加 env: 段传环境变量。dsh 启动 stdio 服务器前会清掉环境里的凭据变量，密钥只走 env 配置项。 服务器挂了会怎样？ dsh 自动重连（间隔翻倍，最多十次）；重连期间该服务器的工具调用会失败，其他功能不受影响。 和自家插件什么区别？ 插件是 dsh 生态内部的事；MCP 是跨 Agent 的行业标准——同一个服务器，Claude Code、Codex 也能用。 原生 AGENTS.md 和 MCP 记忆怎么选？ 简单几条事实，原生记事够用；要结构化、可检索、量大的人事关系/项目知识，上图"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "G038",
+ "query": "INTACT-JEPA 最低规划延迟 3.9ms。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D013",
+   "url": "https://github.com/RoboParty/INTACT-JEPA",
+   "score": 30.056,
+   "excerpt": "GitHub - Roboparty/INTACT-JEPA: INTACT: Isomorphic Intent-to-Action Learning for Search-Free World Models. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support "
+  },
+  {
+   "doc_id": "D012",
+   "url": "http://zju3dv.github.io/INTACT-JEPA",
+   "score": 27.942,
+   "excerpt": "INTACT | Intent-to-Action Learning Skip to content INTACT Idea Method Geometry Results Evidence Community GitHub ↗ World models · latent intent · direct control Isomorphic Intent-to-Action Learning for Search-Free World Models World models already learn what actions do. INTACT teaches the same representation which action realizes a requested latent change. Junhan Sun 1,4 , Hao Zhao 2,4,† , Guofeng Zhang 1,3,† 1 State Key Laboratory of CAD&CG, Zhejiang University 2 AIR, Tsinghua University 3 InSpatio 4 RoboParty Lab Paper ↗ Code ↗ Reproducibility Watch the project film ↓ ▶ INTACT in one loop. Synchronized failures and recoveries lead into the intent-to-action interface, E1–E5 correspondence, controlled shared-encoder results, and the paper's headline operating point. Demo identities and quantitative frames come from audited artifacts. 2K 4K Interactive evidence Unified-task JEPA representation geometry, from initialization to outcome. Follow the same fixed observations from PushT, Cube, Reacher, and TwoRoom through 7,075 measured training states. Compare complete collapse, partial collapse, and a well-formed outcome in independently fitted 2D and 3D t-SNE. Effective rank – Mean cosine – Measured frame – 2D 3D 2D + 3D 2D t-SNE 3D t-SNE Preparing measured checkpoints… Training state E 0.00 step 0 ▶ E0 E1 E2 E3 E4 E5 ↺ Well-formed geometry Loading trajectory metadata. Complete E0–E"
+  },
+  {
+   "doc_id": "D036",
+   "url": "https://github.com/gyf2026/zhao-yang-mao",
+   "score": 5.368,
+   "excerpt": " window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} gyf2026 zhao-yang-mao Repository navigation Code Issues Pull requests Actions Projects Security and quality Insights More items zhao-yang-mao Public Notifications You must be signed in to change notification settings Fork 2 ( 2 ) Star 58 ( 58 ) You must be signed in to star a repository About 找羊毛 · 通用 Agent 技能（WorkBuddy / Claude Code / 任意支持 skills 的客户端）：帮你把想要的东西买到最佳优惠，全网比价、核对历史低价、算清券后到手价，顺带捞银行立减金、话费红包、免费试用、AI 免费额度。全程只读不下单，同款只推一次。 Topics agent-skill claude-skill deal-hunter deals python scraping smzdm workbuddy-skill Resources Readme MIT license Activity Stars 58 stars Watchers 0 watching Forks 2 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 33 Commits 33 Commits Folders and files Name Name Last commit message Last commit date assets assets references references scripts scripts .gitignore .gitignore LICENSE LICENSE README.md README.md SKILL.md SKILL.md View all files Repository files navigation README MIT license More items 找羊毛 让你想买的东西，拿到此刻最好的价。 通用 Agent 技能 · WorkBuddy / Claude Code / 任意客户端 · 全程只读 · 同款只推一次 它是干什么的 一句话： 你想买什么，它就去把这东西当下的最佳优惠找出来；你想白拿什么，它就去把能领的都翻一遍。 注意「最佳优惠」这四个字。 这件事的核心不是抓错价 ——错价一年遇不上几回，遇上还常被砍单。真正天天有用的是：同一款东西，今天是不是比上个月便宜、是不是全网最低、券叠完还能不能再低一点。 正常商品 + 真优惠，才是绝大多数好价的样子"
+  }
+ ]
+}

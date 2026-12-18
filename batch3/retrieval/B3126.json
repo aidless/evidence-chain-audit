@@ -1,0 +1,25 @@
+{
+ "id": "B3126",
+ "query": "清华大学研究员 Kaiyi Zhang（张凯毅，博士后）用 OpenAI 的 GPT-6.3 Astra（经 Codex）完成了这项工作。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D045",
+   "url": "https://stockanalysis.com/news/openai-model-theoretical-attack-bitcoin-cryptography/",
+   "score": 123.686,
+   "excerpt": "Heatmap Market Newsletter Stock Analysis Pro Tools Collapse Sign Up Log In Help Company News GPT-6.3 Astra helps Chinese researcher devise theoretical attack on cryptography behind bitcoin Editor: Kris Gunnars · Dec 16, 2026 2:04 PM ET Share Tsinghua University's main building in Beijing in June 2018. Photo by mpalis / depositphotos.com A researcher at China's Tsinghua University says he used the newest model from OpenAI to find a new theoretical attack on the cryptography that protects bitcoin and much of the internet. The method is too slow to threaten systems in use today. Kaiyi Zhang, a postdoctoral researcher, estimates that breaking a standard 256-bit key would take about 2¹⁵¹ steps. The best existing method needs about 2¹²⁸, or roughly 8 million times fewer. Zhang's paper, dated December 16, targets elliptic curve cryptography. Its security rests on a math problem that is meant to be too hard to solve: working out a private key from the public key that goes with it. Powerful quantum computers could one day solve that problem quickly. Zhang's method would run on ordinary computers, but it would beat the best existing method only on keys longer than 256 bits. The work has not been independently reviewed. Zhang set the goal, and OpenAI's Codex contributed much of the algorithm, the proofs and the writing. The paper's page says, \"As of this version, no part has been both che"
+  },
+  {
+   "doc_id": "D046",
+   "url": "https://scottaaronson.blog/?p=10496",
+   "score": 79.411,
+   "excerpt": "fix K-12 education! --> « Statement from Cryptographers Kaiyi Zhang’s (and GPT’s) advance on elliptic curve discrete log [ Announcement before the main post: Are you, like many who have emailed me, terrified by all these bombshells, and motivated by them to get involved in AI safety research? If so, you might want to attend a Berkeley Simons Laufer Winter School on Mechanistic Interpretation in Neural Nets , February 16-19. Or you might want to read How Scientists Can Work on AI Safety . Thanks to my friend Mike Winer for the heads-ups.] Hopefully this time no one will scream at me for “irresponsible rumor-mongering.” While I’d already heard the news from colleagues yesterday afternoon, I waited until today, when it was already on Hacker News and other public forums, to blog about it, and I won’t say anything here that you couldn’t find elsewhere (although, given the implications, the news still seems to have gotten astonishingly little attention). Kaiyi Zhang , a postdoc in theoretical computer science at Tsinghua University, used the new GPT 6.3 Astra to look for better classical algorithms for calculating discrete logarithms, including over elliptic curve groups such as the ones used by Bitcoin. At some point, OpenAI banned his account, in line with the apparent new policy of blocking the use of frontier AIs for cryptanalytic research. But it didn’t do so before Kaiyi/GPT ap"
+  },
+  {
+   "doc_id": "D012",
+   "url": "https://www.tripo3d.ai/blog/gpt-6-3-astra-3d-models",
+   "score": 74.324,
+   "excerpt": " tools on six single-view references. Tripo generated each mesh directly. GPT-6.3 Astra, Claude Fable 5.2, and Gemini 4 Neon each wrote Blender scripts. Tripo captured fabric folds and layered hair. Astra reproduced straps and horn ridges, though faces looked more angular. Claude modeled the scooter’s rear shocks in detail, while Gemini simplified features like the courier’s cape. We used video for both pose and motion. For the 360° turntable, Astra modeled a motorcycle rider from the opening pose of a reference clip. For the riding loop, Astra in Codex requested three textured meshes through Tripo Studio MCP. Tripo generated the meshes, and Astra wrote Blender scripts to rig and animate the rider. Starting with those meshes let us focus on matching the timing of the reference video. 3D vibe coding lets creators describe what they want in plain language and have an AI agent build a model with Python in Blender or generate a mesh in Tripo Studio via Tripo Studio MCP . How well can GPT-6.3 Astra match a shape from a single image or recreate the timing of a movement from video? We tested it on six reference images, then asked it to animate a rider in Blender. What Is GPT-6.3 Astra? GPT-6.3 Astra is OpenAI’s flagship multimodal model, released on December 11, 2026 as the successor to GPT-6.2 Astra for heavy engineering, visual design, and agentic workflows. It is OpenAI’s first fro"
+  }
+ ]
+}

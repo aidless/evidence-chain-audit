@@ -1,0 +1,51 @@
+{
+ "id": "B3086",
+ "query": "Antigravity 本身不跨会话记忆，要靠规则/skill/MCP 等方式补足。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:28:05+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Extending Antigravity | Google Antigravity Docs",
+   "url": "http://antigravity.google/docs/learn/extending-antigravity",
+   "snippet": "Cards Table"
+  },
+  {
+   "title": "Plugins & Skills - Google Antigravity Documentation",
+   "url": "https://antigravity.google/docs/cli-plugins",
+   "snippet": "## What a plugin bundles"
+  },
+  {
+   "title": "How to give Google Antigravity long-term memory — Cobrain",
+   "url": "https://cobrain.space/blog/antigravity-long-term-memory",
+   "snippet": "[Create your brain, free Go to your brain](https://cobrain.space/login)"
+  },
+  {
+   "title": "Customization discovery | Google Antigravity Docs",
+   "url": "https://antigravity.google/docs/customization-discovery/",
+   "snippet": "# Customization discovery"
+  },
+  {
+   "title": "Customization discovery | Google Antigravity Docs",
+   "url": "https://antigravity.google/docs/customization-discovery/?tab=cli",
+   "snippet": "## When changes take effect"
+  },
+  {
+   "title": "Feature overview | Google Antigravity Docs",
+   "url": "https://antigravity.google/docs/features?pubdate=20260604",
+   "snippet": "### Skills, rules, and MCP servers"
+  }
+ ],
+ "pages": [
+  {
+   "url": "http://antigravity.google/docs/learn/extending-antigravity",
+   "status": 200,
+   "text": "all) --> Extending Antigravity | Google Antigravity Docs Skip to content Google Antigravity Docs Search docs... ⌘K ? ESC Cancel All App × CLI × Commands × IDEs × Learn × SDK × Blog × Releases × Explore Antigravity Getting started Install and launch your first agent → Remote Agents Try it Run cloud agent tasks from web, App, or CLI → Remote Control Drive desktop and CLI sessions from any browser → Plans and pricing Tiers, AI credit pools, and rate limits → Try searching Slash commands Choose a model Model quotas (/usage) Swarm (/swarm) MCP setup Agent skills ↑ ↓ Navigate Home End First / last ↵ Open ⌘ ↵ New tab esc Close Open web app Download Select theme Dark Light Auto EN English (United States) Bahasa Indonesia (Indonesia) Deutsch (Deutschland) English (Canada) English (United Kingdom) Español (España) Español (México) Français (France) Italiano (Italia) Polski (Polska) Português (Brasil) हिन्दी (भारत) ไทย (ประเทศไทย) 日本語 (日本) 简体中文 (中国) 繁體中文 (台灣) 한국어 (대한민국) Get started Features Commands Learn SDK Business Changelog Blog ↗ New Gemini 4 Neon and Orchestrator now in Google Antigravity Read post Overview Start here Quickstart Authenticate Choose a model Build with Google Command cheat sheet IDE extensions Overview Visual Studio Code Visual Studio Eclipse JetBrains IDEs Android Studio Zed Xcode Agent Client Protocol (ACP) Antigravity CLI Settings and tips Troubleshooting CLI features Migrate to Antigravity Claude Code Codex Cursor Gemini CLI Firebase Studio Workflows to skills Plans and billing Plans CLI AI credits Resources FAQ App troubleshooting Overview Work with agents Projects Fork conversations Mentions and quoting Voice mode Search and command palette Side panel and Overview panel Jupyter notebooks Browser Browser use Allowlist and denylist IDE browser overview Browser recordings Chrome profile Work remotely Remote Control Connect over SSH Remote Agents Extend Custom subagents Customization discovery Lifecycle hooks Marketplace MCP MCP Apps Plugins Rules Sidecars Skills Build plugins Security and settings Permissions Terminal sandbox Workspace trust Settings Overview Agent settings Artifact review Review agent work Review changes Artifacts Overview Implementation plan Walkthrough Visual screenshots CLI and editors Antigravity CLI Best practices Prompting and interaction Managing conversations Execution modes Reviewing artifacts Headless mode ACP server (agy acp) Status line customization Terminal title customization Vim editor mode IDE extensions Agent side panel Agent overview Review changes in the editor Antigravity IDE Tab completion Task groups IDE workflows Overview CLI reference Featured Planning /plan Design interview /grill-me Goals /goal Deep reasoning /boost Swarms /swarm Agent teams /teamwork Dynamic workflows /run-workflow App and CLI /agy-customizations /antigravity-guide /boost /browser /btw /compact /goal /grill-me /learn /plan /run-workflow /schedule /swarm /teamwork App only /automation /generative_ui /mcp-app-development CL"
+  },
+  {
+   "url": "https://antigravity.google/docs/cli-plugins",
+   "status": 200,
+   "text": "all) --> Plugins | Google Antigravity Docs Skip to content Google Antigravity Docs Search docs... ⌘K ? ESC Cancel All App × CLI × Commands × IDEs × Learn × SDK × Blog × Releases × Explore Antigravity Getting started Install and launch your first agent → Remote Agents Try it Run cloud agent tasks from web, App, or CLI → Remote Control Drive desktop and CLI sessions from any browser → Plans and pricing Tiers, AI credit pools, and rate limits → Try searching Slash commands Choose a model Model quotas (/usage) Swarm (/swarm) MCP setup Agent skills ↑ ↓ Navigate Home End First / last ↵ Open ⌘ ↵ New tab esc Close Open web app Download Select theme Dark Light Auto EN English (United States) Bahasa Indonesia (Indonesia) Deutsch (Deutschland) English (Canada) English (United Kingdom) Español (España) Español (México) Français (France) Italiano (Italia) Polski (Polska) Português (Brasil) हिन्दी (भारत) ไทย (ประเทศไทย) 日本語 (日本) 简体中文 (中国) 繁體中文 (台灣) 한국어 (대한민국) Get started Features Commands Learn SDK Business Changelog Blog ↗ New Gemini 4 Neon and Orchestrator now in Google Antigravity Read post Overview Start here Quickstart Authenticate Choose a model Build with Google Command cheat sheet IDE extensions Overview Visual Studio Code Visual Studio Eclipse JetBrains IDEs Android Studio Zed Xcode Agent Client Protocol (ACP) Antigravity CLI Settings and tips Troubleshooting CLI features Migrate to Antigravity Claude Code Codex Cursor Gemini CLI Firebase Studio Workflows to skills Plans and billing Plans CLI AI credits Resources FAQ App troubleshooting Overview Work with agents Projects Fork conversations Mentions and quoting Voice mode Search and command palette Side panel and Overview panel Jupyter notebooks Browser Browser use Allowlist and denylist IDE browser overview Browser recordings Chrome profile Work remotely Remote Control Connect over SSH Remote Agents Extend Custom subagents Customization discovery Lifecycle hooks Marketplace MCP MCP Apps Plugins Rules Sidecars Skills Build plugins Security and settings Permissions Terminal sandbox Workspace trust Settings Overview Agent settings Artifact review Review agent work Review changes Artifacts Overview Implementation plan Walkthrough Visual screenshots CLI and editors Antigravity CLI Best practices Prompting and interaction Managing conversations Execution modes Reviewing artifacts Headless mode ACP server (agy acp) Status line customization Terminal title customization Vim editor mode IDE extensions Agent side panel Agent overview Review changes in the editor Antigravity IDE Tab completion Task groups IDE workflows Overview CLI reference Featured Planning /plan Design interview /grill-me Goals /goal Deep reasoning /boost Swarms /swarm Agent teams /teamwork Dynamic workflows /run-workflow App and CLI /agy-customizations /antigravity-guide /boost /browser /btw /compact /goal /grill-me /learn /plan /run-workflow /schedule /swarm /teamwork App only /automation /generative_ui /mcp-app-development CLI only /agents"
+  }
+ ]
+}

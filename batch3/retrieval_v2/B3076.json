@@ -1,0 +1,25 @@
+{
+ "id": "B3076",
+ "query": "盘后还能自动扒出连板梯队、概念轮动、炸板翘板。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D031",
+   "url": "https://github.com/hzy1522/tickflow-stock-panel",
+   "score": 27.18,
+   "excerpt": "依赖 AI 的 GET /api/market-recap/market-data 数据版复盘。 9. 港美股选股 选股页支持切换市场。关键设计是 策略兼容性门控 ：依赖 signal_limit_up / signal_broken_limit_up 等涨停类信号的策略在港美股下被自动过滤并给出明确提示，避免产生无意义的空结果。成交额、换手率、板块等字段在数据缺失时自动跳过过滤而非误杀全部标的。 10. 港美股策略回测 回测页新增市场选择器，并按市场应用正确的交易成本： 市场 印花税 A 股 卖出单边 0.05% 港股 双边各 0.1% （新增 stamp_tax_double_sided 配置项支持买入腿计税） 美股 无 数据面板按市场路由到独立 enriched 目录，矩阵磁盘缓存按市场隔离（ .backtest_matrix_cache_{market} ）；港美股无涨跌停列，涨跌停买卖拦截自动不生效。 11. 个股关键价位支持港美股 /api/stock-analysis/levels 与个股分析按 symbol 后缀自动解析市场并读取对应日 K 目录。 🔧 向后兼容性设计（点击展开） 多市场改造的前提是 不破坏任何现有 A 股行为 ： 所有后端接口的 market 参数默认 \"cn\" ，A 股请求路径与返回格式完全不变 A 股存储目录名保持不变（ kline_daily / kline_daily_enriched ），旧数据零迁移 缓存全部按市场隔离：总览缓存 key、市场环境缓存 key、回测 PanelCache key、矩阵磁盘缓存目录，避免跨市场串数据 新增 DuckDB 视图为增量注册，不影响既有视图 指标流水线在港美股下补 0 保持存储列契约，下游读取逻辑无需分支 ⚠️ 已知限制与市场差异 诚实说明港美股相比 A 股的能力缺口，避免误用： 限制 原因 港美股 无成交额数据 （恒为 0） 数据源 SDK 不提供，相关过滤器自动跳过 港美股 无概念 / 行业轮动分析 同花顺概念与行业分类为 A 股专属数据源，概念/行业分析页在港美股下显示不支持提示并提供一键切回 A 股 港美股 无分时数据 免费行情源不提供， /minute 端点恒返回空 美股指数历史可能仅有快照 免费源无历史时以实时快照兜底，接口会标记 snapshot: true 依赖涨停/连板的内置策略在港美股不可用 两地市场无涨跌停机制，已做策略门控 港美股无独立除权因子表 改用数据源前复权，复权精度依赖上游 待改进（欢迎 PR） ： 选股页与策略回测页的市场选择现已 跟随侧边栏全局切换器 （2026-08 修复，含后端 run_all 尊重 market 、策略结果缓存按市场隔离） GET /api/market-recap/market-data 已接入复盘页：港美股 AI 复盘失败时可一键改用「数据版复盘」（纯模板、不依赖 AI 接口） 重复实现已收敛（2026-08）： GET /api/screener/strength 删除 —— 其语义（新高/动量/放量）与 /limit-ladder?market=hk|us 同源，后者已接入连板梯队页，保留两份实现只会让口径漂移 api.ts 中 regimeMarket() 与概念/行业页的内联\"市场不支持\"提示已清"
+  },
+  {
+   "doc_id": "D032",
+   "url": "https://github.com/shy3130/tick-stock-panel",
+   "score": 11.041,
+   "excerpt": "整套工作台，行情、策略和配置存放在本地。 界面预览 首页 策略 回测 概念分析 首页截图使用演示行情。 浏览全部界面 核心功能 自由扩展 日 K、分钟 K、实时行情和除权因子可分别选择数据源。扩展表支持定时拉取、历史回补和 API 写入，字段可供信号、因子及回测使用。在「设置 → 导入与备份」安装数据源和页面插件，导入策略、信号、因子与图表指标。扩展页面可以和内置页面一起分组、排序。 数据源配置 · 扩展与导入 二次开发 用 Page Pack SDK 开发自有页面，复用工作台的行情接口和公共个股详情，打包上传后刷新即可使用。源码扩展可注册路由和导航，在个股详情、自选页等已开放的插槽添加组件。后端支持注册独立接口、启动钩子和通知格式化器，也可以编写自定义仓位策略。 页面 SDK · 二次开发指南 脚本和外部 AI 可通过 Open API 或 MCP 按权限读取行情、查询策略和提交回测。 AI 接入指南 自研 Tivelo 引擎 Tivelo Data 负责采集、校验和发布数据版本，可把日 K 与复权因子固定为快照，供策略复跑和归档研究使用。 数据引擎 Tivelo Backtest 为工作台的日线、分钟策略和组合回测提供撮合与记账，按 A 股 T+1、涨跌停和交易费用等约束模拟成交。 回测引擎 两个引擎都提供 Python 库和命令行入口。工作台普通回测支持前复权和后复权，启用并授权 Tivelo Pro 后，A 股日线策略和支持历史回放的分钟策略还可直接选择动态复权。 快照回测 · 动态复权 策略研究与盘中使用 功能 支持的操作 看板与个股分析 从榜单、连板梯队和板块成分打开个股，查看市场情绪与板块主线，配置日 K、分时指标和信息条。 市场阶段与主线 · 图表指标 因子与策略 自定义因子并做检验、组合和挖掘，用自定义信号与策略筛选股票池。 因子与策略挖掘 · 策略指南 回测验证 调整撮合费用、滑点和风控，进行参数筛选和滚动样本外验证，复核净值、成交和回测证据。 报告与证据 监控与模拟盘 设置价格、信号和策略告警，把策略绑定到模拟账户，跟踪订单、持仓和成交。 监控规则 · 模拟执行 工作台 AI 助手 在面板内查询本地行情、起草策略和运行回测。 助手与开放接口 快速开始 Docker 可直接运行工作台。首次启动前，在当前目录的 .env 中设置自己的 AUTH_PASSWORD （至少 6 位）。行情、策略和用户配置保存在 data/ 。 docker run -d --name tsp -p 127.0.0.1:3018:3018 --env-file .env \\ -e DATA_DIR=/app/data -v \" ${PWD} /data:/app/data \" \\ ghcr.io/shy3130/tick-stock-panel:latest 打开 localhost:3018 。 启动方式 操作 桌面版 从 Releases 下载对应平台的安装包 Docker Compose 在 .env 中预置 AUTH_PASSWORD ，执行 docker compose up --build ，按部署指南配置数据挂载 源码运行 安装 Node.js 20+、uv 和 pnpm，运行 ./dev.sh 或 .\\dev.ps1 。启动器自动选用标准"
+  },
+  {
+   "doc_id": "D033",
+   "url": "https://www.bilibili.com/video/BV1itWu6EEy9/",
+   "score": 8.3,
+   "excerpt": "pSeek 马丁没有早晨zZ 发消息 AI Coding 提效玩家｜React / Next.js 工程师，Agent 自动化工作流。 关注 589 AI Coding 视频精选 （83/234） 10.8万播放 简介 订阅合集 19 分钟看完 10 个 GitHub 仓库｜Claude 接 Adobe 设计套件 20:07 用 Opus 5.5 做 Claude Motion 高级动效秘籍 12:24 又五个 Claude Code Mods，九分钟拉开差距 08:54 Opus 5.5 + Higgsfield 做出离谱动态图形（Claude Motion） 12:08 Claude Code 用 JS 做动态图形 10:29 Claude 刚发布 Motion（11 分钟超过 95% 的人） 11:18 Claude Code 让普通 Claude 显得很笨 27:35 AI 视频剪辑，我总算跑通了｜Claude Code 六个岗位全自动 09:44 Claude 用户必装的 8 款工具 14:39 Claude Code 的云端多 agent 编排 18:50 Claude Code 3.0 疯狂更新｜一次开十个会话 07:13 Matt Pocock：AI 时代最值钱的技能 44:51 别再手写 skill，让 Claude 自己反推 09:16 3 个 Claude Opus 5.5 skill 自动剪完整条片 10:05 Claude 彻底变了：15 个新变化 19:15 AI 原生 SDLC：一个人跑完 17:05 Claude Code 账单为什么这么高｜如何省额度 14:33 Claude Duet 来了？7 分钟讲清它和 Grok Bot、Muse 差在哪 07:39 别再手搓 Power BI 看板，一张截图 Claude 直接复刻 16:58 Claude Duet 比 Grok Bot 强吗？产品人一次讲清 17:25 ChatGPT vs Claude：Motion Graphics 动态图形实测 05:02 爆火的 Opus 5.5 动效视频，靠的不是一句话提示词 08:01 27 次实测 Claude：Graphify 真能省 token 吗? 08:42 Claude 看板直连 Power BI 语义模型 18:39 Claude Code 别想太小：Anthropic 工程负责人的 4 维野心框架 23:05 Claude Code / Codex 额度烧太快？先查 prompt cache 07:25 别开多个 Agent：一套 Skills 让一个 Claude 干完 07:28 Claude Mods 玩上瘾了，12 个 mod 自己装 14:32 Claude Motion 还是 Claude Code？动效三轮实测讲清 10:32 Claude Code 桌面端怎么用：Projects 侧聊分屏一次讲清 13:35 Claude 也能做片了：Video 2.0 免费 Skill 13 分钟上手 13:01 怎么用 Claude Code 做任意 Mac 原生 App 08:12 Claude Code 教程：普通人也能自己做 App 15:37 Claude Skills 教程：把 Subagent 收"
+  }
+ ]
+}

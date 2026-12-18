@@ -1,0 +1,51 @@
+{
+ "id": "A25",
+ "query": "VL-JEPA 预测答案的 embedding，再单独解码成文本。",
+ "engine": "exa",
+ "retrieved_at": "2026-12-17T14:15:47+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "VL-JEPA: JOINT EMBEDDING PREDICTIVE ARCHITECTURE FOR VISION-LANGUAGE",
+   "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/9144aded4e536bc5fb7bfc660a2d7a3d-Paper-Conference.pdf",
+   "snippet": "Published as a conference paper at ICLR 2026 ## ABSTRACT We introduce VL-JEPA, a vision-language model built on a Joint Embedding Pre-"
+  },
+  {
+   "title": "VL-JEPA: predicting meaning, not tokens — llmdeepdive",
+   "url": "https://llmdeepdive.com/lessons/10-video-and-world-models/10.4-vl-jepa-predicting-meaning/",
+   "snippet": "- Y-decoder — turns a predicted embedding back into text. It takes no part in the main training and runs at inference (when the finished model answers real requests) only when a person needs words. The paper proposes smoothing that stream and ---"
+  },
+  {
+   "title": "VL-JEPA | PyTorch World",
+   "url": "https://latent-horizon.github.io/pytorch-world/models/jepa/vljepa",
+   "snippet": "VL-JEPA predicts the embedding of a target text from visual tokens and an optional text query, so it never generates tokens during training. - A frozen X-encoder turns images or videos into visual tokens. - The predictor attends bidirectionally over the projected visual tokens followed by the query "
+  },
+  {
+   "title": "VL-JEPA: Predicting Answer Embeddings Before Decoding Words - Alessio Borgi’s Website",
+   "url": "https://alessioborgi.github.io/blog/jepa/vl-jepa/",
+   "snippet": "For a video stream, nearby ... VL-JEPA uses that stability to support selective text decoding; its reported efficiency result concerns fewer decoding operations under the paper’s evaluation protocol. It should not be read as a universal end-to-end speedup. ---"
+  },
+  {
+   "title": "VL-JEPA: Embedding Prediction, Objectives and Decoding | rewirebio.io",
+   "url": "https://rewirebio.io/blog/vl-jepa-why-predicting-embeddings-beats-generating-tokens/",
+   "snippet": "InfoNCE can itself be expressed using normalized scores over batch examples. Thus “JEPA removes softmax” is not an adequate explanation. The important change is from predicting vocabulary items at successive answer positions to supervising a complete answer representation. Query tokenization remains"
+  },
+  {
+   "title": "VL-JEPA：用于视觉-语言的联合嵌入预测架构 | alphaXiv",
+   "url": "https://www.alphaxiv.org/zh/abs/2512.10942",
+   "snippet": "## 先预测含义，再解码 传统的生成式视觉语言模型（VLM）学习逐词预测答案的词元序列。VL-JEPA 则经过训练，用于预测答案的嵌入，即表示目标文本含义的连续向量。 该模型由四个部分组成："
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/9144aded4e536bc5fb7bfc660a2d7a3d-Paper-Conference.pdf",
+   "status": 0,
+   "text": ""
+  },
+  {
+   "url": "https://llmdeepdive.com/lessons/10-video-and-world-models/10.4-vl-jepa-predicting-meaning/",
+   "status": 200,
+   "text": "The paper names the parts after JEPA’s own vocabulary, and builds each one from an existing model. X-encoder — maps the visual input to embeddings. A frozen V-JEPA 2 ViT-L (a large Vision Transformer) of 304 million parameters, with frames at 256×256. Predictor — reads the visual embeddings together with the text query and predicts the answer’s embedding. It is initialised from (started with the already-trained weights of) the last 8 transformer layers of Llama-3.2-1B, giving 490 million trainable parameters. Its causal mask (the rule that stops a token from reading later tokens, lesson 4.4 ) is disabled , so vision and query tokens attend to each other in both directions. Its outputs are average-pooled, averaged across positions into one vector. Y-encoder — embeds the real answer text as the prediction target. It is initialised from EmbeddingGemma-300M and trained with a learning-rate multiplier of 0.05, so its learning rate (the size of each weight update) is one-twentieth of the base rate. Y-decoder — turns a predicted embedding back into text. It takes no part in the main training and runs at inference (when the finished model answers real requests) only when a person needs words. The whole system has 1.6 billion parameters. The change from a classical model fits in one line. A token-generative model minimises a distance in data space, VL-JEPA in embedding space: L VLM = D ( Y ^ , Y ) L VL-JEPA = D ( S ^ Y , S Y ) On the left, D compares the predicted answer tokens Y ^ with the real ones Y . On the right, it compares the predicted embedding S ^ Y with the Y-encoder’s embedding S Y </s [truncated to 20000 characters]"
+  }
+ ]
+}

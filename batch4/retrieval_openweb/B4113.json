@@ -1,0 +1,51 @@
+{
+ "id": "B4113",
+ "query": "270 K 指的是超导转变起始温度，而不是零电阻温度。",
+ "engine": "exa",
+ "retrieved_at": "2026-12-18T09:43:59+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Evidence for superconductivity onset at about 270 K in pressurized ternary La–Sc–H | Nature",
+   "url": "https://www.nature.com/articles/s41586-026-11437-z",
+   "snippet": "- Article - Published: 16 December 2026 # Evidence for superconductivity onset at about 270 K in pressurized ternary La–Sc–H"
+  },
+  {
+   "title": "Evidence for superconductivity above 270 K in pressurized ternary La–Sc–H | Nature",
+   "url": "https://www.nature.com/articles/s41586-026-11438-y",
+   "snippet": "- Article - Published: 16 December 2026 # Evidence for superconductivity above 270 K in pressurized ternary La–Sc–H"
+  },
+  {
+   "title": "吉林大学刘广韬教授团队在高温超导研究领域取得重大突破 制备理论预言的三元氢基超导体LaSc2H24，刷新超导温度纪录-吉林大学研究生招生信息网",
+   "url": "https://yzb.jlu.edu.cn/info/1007/3831.htm",
+   "snippet": "【供稿：物理学院】近日，刘广韬教授等在高压氢基超导研究领域取得重大突破，在高压条件下成功制备具有六方结构的三元富氢化合物LaSc<sub>2</sub>H<sub>24</sub>，并观测到270 K以上的超导转变，打破了此前由LaH<sub>10</sub>保持的250K超导温度纪录。相关研究成果以“Evidence for superconductivity above 270 K in pressurized ternary La–Sc–H”为题，发表在 Nature。该成果是高温超导体研究领域的重要 ---"
+  },
+  {
+   "title": "高温超导材料的制备与特性表征",
+   "url": "https://physics.bnu.edu.cn/docs/2024-10/unpub_dddb8e04ea1e44acaf32634232cb7875.pdf",
+   "snippet": "1．超导现象、临界参数及实用超导体  1）零电阻现象  1911 年，卡麦林⋅昂纳斯用液氦冷却水银 "
+  },
+  {
+   "title": "高临界温度超导体临界温度的电阻测量法",
+   "url": "http://zhangchuheng123.github.io/assets/files/2016-10-16-physics-experiment-report-13.pdf",
+   "snippet": "## 高临界温度超导体临界温度的电阻测量法 实验报告 张楚珩（121120173） 2015年4月24日"
+  },
+  {
+   "title": "高压三元La–Sc-H中接近270 K超导起始温度的器件级验证与第二类超导输运特征 - 生物通",
+   "url": "https://m.ebiotrade.com/Newsf/2026-12/20261217053542341.htm",
+   "snippet": "时间：2026年12月17日 来源：Nature 近期研究报道了在200 GPa以上压力的三元镧–钪（La–Sc）氢化物中存在接近室温的超导电性；然而，另一项研究未能复现所报道的高超导转变温度（T<sub>c</sub>）态。这一差异凸显了在超过200 GPa的极端压力下进行样品合成与电输运测量时所面临的巨大技术挑战下，高压氢化物超导研究实验可重复性的重要意义。研究人员开发了一种基于聚焦离子束（focused-ion-beam）技术的原位制备与转移工艺，用以制备微结构化LaSc2前驱体，并在240–260 GPa压力下合成La–Sc氢化物。电输运测量揭示了超导行为，其起始转变温度T<sub>c"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.nature.com/articles/s41586-026-11437-z",
+   "status": 200,
+   "text": "Evidence for superconductivity onset at about 270 K in pressurized ternary La–Sc–H | Nature Skip to main content Thank you for visiting nature.com. You are using a browser version with limited support for CSS. To obtain the best experience, we recommend you use a more up to date browser (or turn off compatibility mode in Internet Explorer). In the meantime, to ensure continued support, we are displaying the site without styles and JavaScript. Advertisement View all journals Saved research Search Account Log in Content Explore content About the journal Publish with us Subscribe Sign up for alerts RSS feed nature articles article Article Published: 16 December 2026 Evidence for superconductivity onset at about 270 K in pressurized ternary La–Sc–H Xinyue Wu 1 na1 , Su Chen 1 na1 , Jianning Guo 1 na1 , Yulong Wang 1 , Yuzhi Chen 1 , Mingyu Zhang 1 , Xiaoli Huang ORCID: orcid.org/0000-0001-9628-5618 1 & … Tian Cui ORCID: orcid.org/0000-0002-9664-848X 1 , 2 Show authors Nature ( 2026 ) Cite this article Save article View saved research 186 Altmetric Metrics details Abstract Room-temperature superconductivity is a long-standing goal in condensed matter physics. The discovery of a superconducting transition temperature ( T c ) surpassing 200 K at high pressure in \\(Im\\bar{3}m{\\text{-H}}_{3}{\\rm{S}}\\) (ref. 1 ) and \\(Fm\\bar{3}m{\\text{-LaH}}_{10}\\) (ref. 2 ) marked a major breakthrough in conventional superconductivity, yet achieving T c s that approach room temperature remains a challenge. Here we report evidence of near-room-temperature superconductivity in an La–Sc–H system with T c onset above 270 K (the maximum T c zero ≈ 236 K) in the pressure range of 187–272 GPa, breaking the previous record held by \\(Fm\\bar{3}m{\\text{-LaH}}_{10}\\) (ref. 2 ). The superconducting state is confirmed by three key observations: first, the detection of zero electrical resistance across different experimental runs; second, the suppression of the onset T c under an external magnetic field; and third, a pronounced isotope effect, evidenced by a marked shift to lower transition temperature on replacing hydrogen with deuterium. The present X-ray diffraction combined with theoretical calculations indicates that the synthesized superconducting phase adopts the same \\(Fm\\bar{3}m\\) symmetry as its binary counterpart with unresolved stoichiometry. Our work opens a new avenue for substantially enhancing the superconducting transition temperatures of hydrides. This is a preview of subscription content, access via your institution Access options Access through your institution Access Nature and 54 other Nature Portfolio journals Get Nature+, our best-value online-access subscription 32.70 € / 30 days cancel any time Learn more Subscription info for Chinese customers We have a dedicated website for our Chinese customers. Please go to naturechina.com to subscribe to this journal. Go to naturechina.com Buy this article Purchase on SpringerLink Instant access to the full article PDF. 39"
+  },
+  {
+   "url": "https://www.nature.com/articles/s41586-026-11438-y",
+   "status": 200,
+   "text": "Evidence for superconductivity above 270 K in pressurized ternary La–Sc–H | Nature Skip to main content Thank you for visiting nature.com. You are using a browser version with limited support for CSS. To obtain the best experience, we recommend you use a more up to date browser (or turn off compatibility mode in Internet Explorer). In the meantime, to ensure continued support, we are displaying the site without styles and JavaScript. Advertisement View all journals Saved research Search Account Log in Content Explore content About the journal Publish with us Subscribe Sign up for alerts RSS feed nature articles article Article Published: 16 December 2026 Evidence for superconductivity above 270 K in pressurized ternary La–Sc–H Yinggang Song 1 na1 , Chuanheng Ma 1 na1 , Hongbo Wang 2 na1 , Mi Zhou 1 , Yongshuang Yang 1 , Yanpeng Qi ORCID: orcid.org/0000-0003-2722-1375 3 , Weizheng Cao 3 , Shourui Li 4 , Hanyu Liu ORCID: orcid.org/0000-0003-2394-5421 1 , 2 , 5 , Guangtao Liu ORCID: orcid.org/0000-0003-2332-115X 1 , 2 & … Yanming Ma ORCID: orcid.org/0000-0003-3711-0011 1 , 2 , 6 , 7 Show authors Nature ( 2026 ) Cite this article Save article View saved research 123 Altmetric Metrics details Abstract Room-temperature superconductivity at ambient pressure has been a long-sought goal for superconductivity applications. Recent research on hydrogen-based superconductors (for example, CaH 6 , LaH 10 ) under high-pressure conditions has raised the superconducting critical temperature ( T c ) to about 250 K. Here we report the synthesis of a high-temperature superconductor by compressing a mixture of La–Sc alloy and ammonia borane above two megabars using a laser-heated diamond anvil cell. Superconductivity with onset T c values exceeding 270 K at pressures of 195–268 gigapascals (GPa) is indicated by zero electrical resistance and the suppression of T c under applied magnetic fields, with maximum zero-resistance critical temperatures of 262 K on cooling and 287 K on warming. Synchrotron X-ray diffraction data show that this superconductor crystallizes in a hexagonal structure with a stoichiometry of LaSc 2 H 24 , in agreement with our previous prediction 1 . Reproducible measurements on 14 independent samples provide evidence for record-high superconductivity, representing an advance in superconductivity research. This experimental discovery highlights the potential of phonon-mediated pairing in high- T c superconductors and provides insights relevant to the search for room-temperature superconductors among light-element compounds at lower, ideally ambient, pressures. This is a preview of subscription content, access via your institution Access options Access through your institution Access Nature and 54 other Nature Portfolio journals Get Nature+, our best-value online-access subscription 32.70 € / 30 days cancel any time Learn more Subscription info for Chinese customers We have a dedicated website for our Chinese customers. Please go to naturechina.com "
+  }
+ ]
+}

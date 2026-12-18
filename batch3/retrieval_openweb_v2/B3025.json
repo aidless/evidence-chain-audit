@@ -1,0 +1,51 @@
+{
+ "id": "B3025",
+ "query": "GPT-6.3 Astra 能直接做 3D（生成 3D 模型/动画）。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:20:49+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GPT-6.3 Astra Demonstrates 3D Modeling and Engineering Workflows | TokenPost",
+   "url": "https://www.tokenpost.com/news/technology/75133",
+   "snippet": "# GPT-6.3 Astra Demonstrates 3D Modeling and Engineering Workflows"
+  },
+  {
+   "title": "How to Make 3D Models with GPT-6.3 Astra in Blender",
+   "url": "https://www.tripo3d.ai/blog/gpt-6-3-astra-3d-models",
+   "snippet": "> * **We used video for both pose and motion.** For the 360° turntable, Astra modeled a motorcycle rider from the opening pose of a reference clip. For the riding loop, Astra in Codex requested three textured meshes through Tripo Studio MCP. Tripo generated the meshes, and Astra wrote Blender script"
+  },
+  {
+   "title": "深度实测 GPT-6.3 Astra：前端审美和 3D 大进步，但缺点也很明显 | 潦草学者",
+   "url": "https://www.liaocaoxuezhe.com/article/gpt-6-3-astra-hands-on/",
+   "snippet": "**不过，这一次，**"
+  },
+  {
+   "title": "(實測) GPT-Astra 6.3 的 3D 建模與渲染能力這次真的強！快速還省 Token | 動區動趨-最具影響力的區塊鏈新聞媒體",
+   "url": "https://www.blocktempo.com/gpt-6-3-astra-3d-demos-threejs-blender-speed-token",
+   "snippet": "# (實測) GPT-Astra 6.3 的 3D 建模與渲染能力這次真的強！快速還省 Token"
+  },
+  {
+   "title": "如何使用 GPT-6.3 Astra 和 Tripo 制作 3D 模型",
+   "url": "https://www.tripo3d.ai/zh/blog/gpt-6-3-astra-3d-models",
+   "snippet": "|**能力** |**GPT-6.3 Astra 能处理的任务** |**需要借助其他工具的部分** |"
+  },
+  {
+   "title": "GPT-6.3 Astra Released: Pricing, Access and 3D Features",
+   "url": "https://www.meshy.ai/blog/gpt-6-3-astra-release",
+   "snippet": "In the API, GPT-6.3 Astra takes text, images and audio as input, can analyze video through a video understanding tool, and returns text. GPT-6.3 Astra does not generate 3D [meshes](https://meshy.ai/3d-glossary/mesh) ; its 3D features are about reading 3D models and writing graphics code."
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.tokenpost.com/news/technology/75133",
+   "status": 200,
+   "text": "GPT-6.3 Astra Demonstrates 3D Modeling and Engineering Workflows | TokenPost Advertisement Thursday, December 17, 2026 Sections Sign in News Markets Feed Data Research Home Technology 2 min read Add as a preferred source on Google GPT-6.3 Astra Demonstrates 3D Modeling and Engineering Workflows OpenAI’s model produced a 3D Tyrannosaurus rex in Blender in 10 minutes, 13 seconds, and has been used in demonstrations involving games, robotics and hardware design. By Simon Yoon Published Dec 14, 2026, 11:46 PM EST Save Share Tyrannosaurus model beside a robotic arm in a bright studio / TokenPost.ai OpenAI’s GPT-6.3 Astra is being demonstrated in 3D modeling, browser-game development, engineering design and robotics simulation, broadening the model’s use beyond text and code. In a developer test using the same prompt and the xhigh setting, Astra generated a detailed 3D Tyrannosaurus rex in Blender in 10 minutes, 13 seconds, at a cost of $1.75. Claude Fable 5.2 took about 1 hour, 45 minutes and cost $19.70 for the same task. Astra created the asset by writing Python scripts and calling tools in Blender. The resulting files can be edited and exported in glTF or GLB formats for use with platforms such as Three.js and Unreal. Other demonstrations involved more than a single 3D object. A developer used an initial prompt and a follow-up prompt to direct Astra to create 35 3D models in Blender and assemble them into a browser-based, Grand Theft Auto-style game running on Three.js. Another test generated a 3D version of Manhattan in about six minutes. A separate demonstration used a reference image to create and animate a robotic arm. The task took about 25 minutes, 10 seconds, and the result showed improvements over GPT-6.2 Astra in transparent-surface refraction, internal wiring and lighting details. OpenAI says Astra can convert 3D models into standard 2D engineering drawings, design complex circuit-board layouts, handle dense assemblies and run simulations to refine designs. OpenAI’s internal teams have also used the model to develop hardware prototypes involving enclosures, circuit boards and firmware. OpenAI launched GPT-6.3 Astra on Dec. 11 with expanded coding, professional-work and visual-design capabilities. Its API pricing is $8 per million input tokens, 40 cents per million cached input tokens and $40 per million output tokens. OpenAI also tripled included quotas for ChatGPT Plus, Pro and Business users and increased API speed by 25%. OpenAI’s nine-benchmark comparison showed Astra’s cost per task below Claude Fable 5.2 in each test. Astra scored 67.3% on Terminal-Bench 4.1, a benchmark for agentic coding, at an average cost of $4.40 per task. The model’s robotics-related development follows OpenAI’s decision in November 2026 to disband its independent robotics team and move researchers and hardware engineers into core research and applications organizations under structures associated with Mark Chen and Greg Brockman. In simulation tests without s"
+  },
+  {
+   "url": "https://www.tripo3d.ai/blog/gpt-6-3-astra-3d-models",
+   "status": 200,
+   "text": "How to Make 3D Models with GPT-6.3 Astra in Blender Research Products Features Solution Pricing Creator Hub Resources Shop Try Tripo Studio Try Tripo Studio Blog Guides How to Make 3D Models with GPT-6.3 Astra How to Make 3D Models with GPT-6.3 Astra T Tripo Team Updated on December 17, 2026 14 min read Contents Contents What Is GPT-6.3 Astra? Can GPT-6.3 Astra Make 3D Models? 3D Geometry Comparison: Tripo vs. GPT-6.3 Astra & Top LLMs 1. Camping backpack 2. Realistic character 3. Stylized courier 4. Anime character 5. Delivery scooter 6. Saddled bighorn ram Key takeaways from the six comparisons Walkthrough: Rigging and Animating a 3D Rider with GPT-6.3 Astra and Tripo Step 1. Prepare and fit the three Tripo meshes Step 2. Rig the character and test the joints Step 3. Make the eyes and mouth work in motion Step 4. Animate the throttle, launch, and sudden stop Step 5. Render the loop and check the export Conclusion Frequently Asked Questions Can GPT-6.3 Astra make 3D models from a single image? How did GPT-6.3 Astra help build and animate the rider in Blender? Do I need Blender to use GPT-6.3 Astra with Tripo? Can GPT-6.3 Astra generate STL files for 3D printing? What 3D file formats can GPT-6.3 Astra and Tripo output? How does Persistent Mode help with 3D modeling? Where can I access GPT-6.3 Astra, and what does it cost? How do GPT-6.3 Astra and Tripo work together for 3D modeling? “ TL;DR GPT-6.3 Astra can model in 3D by writing Python for Blender. You can also generate a mesh from an image in Tripo Studio or have Astra request one through Tripo Studio MCP . We tested four tools on six single-view references. Tripo generated each mesh directly. GPT-6.3 Astra, Claude Fable 5.2, and Gemini 4 Neon each wrote Blender scripts. Tripo captured fabric folds and layered hair. Astra reproduced straps and horn ridges, though faces looked more angular. Claude modeled the scooter’s rear shocks in detail, while Gemini simplified features like the courier’s cape. We used video for both pose and motion. For the 360° turntable, Astra modeled a motorcycle rider from the opening pose of a reference clip. For the riding loop, Astra in Codex requested three textured meshes through Tripo Studio MCP. Tripo generated the meshes, and Astra wrote Blender scripts to rig and animate the rider. Starting with those meshes let us focus on matching the timing of the reference video. 3D vibe coding lets creators describe what they want in plain language and have an AI agent build a model with Python in Blender or generate a mesh in Tripo Studio via Tripo Studio MCP . How well can GPT-6.3 Astra match a shape from a single image or recreate the timing of a movement from video? We tested it on six reference images, then asked it to animate a rider in Blender. What Is GPT-6.3 Astra? GPT-6.3 Astra is OpenAI’s flagship multimodal model, released on December 11, 2026 as the successor to GPT-6.2 Astra for heavy engineering, visual design, and agentic workflows. It is OpenAI’s first fro"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "E13",
+ "query": "Poki 诱导流量收入 50/50 且要求网页独占；CrazyGames 先 Basic Launch（7–21 天不分钱）再 Full Launch；itch.io 默认开发者拿 90%。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D051",
+   "url": "https://docs.crazygames.com/",
+   "score": 168.468,
+   "excerpt": "your game on our platform with a limited audience for a temporary period of 7 to 21 days. Requires Basic Implementation; no CrazyGames-specific integration and only Basic QA review. Monetization (video ads, banners, in-game purchases) is disabled. Proceed to Full Launch if metrics are good. Your game is selected for global release. Requires Full Implementation of CrazyGames requirements, including a Full QA review. Monetization is enabled and you start receiving revenue share. During integration, the Basic version remains available to its initial limited audience. Check our requirements section for detailed requirements for each phase. Our QA tool will guide you through the submission and review process step by step. Progression to the Full Launch stage is based on four key engagement metrics - average playtime, retention, conversion to gameplay and click-through rate (CTR) . CTR is measured for games that start or restart Basic Launch on or after 23 November 2026. These metrics will be benchmarked against other games on the platform. During the Basic Launch stage, you'll have the opportunity to monitor performance and gather user feedback . The Basic Launch period ends once your game has been live for at least 7 days and has reached at least 500 plays . Both thresholds must be met, so a game that reaches 500 plays sooner still runs for the full 7 days. If your game hasn't reac"
+  },
+  {
+   "doc_id": "D050",
+   "url": "https://developers.poki.com/guide/working-with-poki",
+   "score": 74.659,
+   "excerpt": "with publishing on Poki. What you get Our tools and policies — from QA and marketing support to automated playtesting and fair revenue shares — are built to help you grow. 🧪 Real player data, fast. Playtests and player fit tests let you see how real players interact with your game in just a few hours, giving you crucial insights to test, pivot, and adapt faster than ever. 🔧 Free tools built for web games. Poki provides a variety of game dev tools that can help you optimize and improve your game. These free tools include the Poki Inspector for reviewing your game against Poki's requirements and guidelines, the Poki Networking Library (Netlib) to power online multiplayer games, and the Arbitrary User Data Store (AUDS) for easier backend data storage. ✨ Careful curation. Every game on Poki is hand-picked. We keep daily releases limited, so each game gets a real shot at being seen. 📈 Marketing & user acquisition. We take on marketing, QA, and other traditional publisher roles to help your game succeed. 💰 Fair revenue. If a user comes to your game directly, through bookmarks, search, social media or through your own community, you get 100% of the revenue for that user. If a user comes to your game through Poki.com, or through a marketing effort from Poki, then Poki splits the revenue 50/50 with you, covering the cost of the marketing and user-acquisition effort that brought that pla"
+  },
+  {
+   "doc_id": "D027",
+   "url": "https://www.apideck.com/blog/computer-use-agent-vs-api",
+   "score": 57.111,
+   "excerpt": "s QuickBooks this fast makes integration work unnecessary. For one person's one-off task in an app with no API, it sometimes does. For a feature that runs for hundreds of customers and posts to their books, it does not, and most of the reasons are in the launch materials and in the developer docs of the companies that sell computer use. The speed numbers measure different things The headline of OpenAI's post says Skydive is \"over 10x faster than ChatGPT's existing computer use capabilities.\" Under it sit two tests. One measured how quickly the model can see new information and click on it, and found Skydive 17 times faster on the Default tier and 26 times faster on the Fastest tier, which only Pro 500 subscribers get. The baseline is the same model, GPT-6.1 Terra, running in the old screenshot loop. The test closer to real work timed whole tasks: an OSWorld 2.1 task took about 2 minutes instead of 11, a little over five times faster. On accuracy, OpenAI says only that it \"was similar to that of the same model\" in the old feature. It publishes no success rate, and all three speed numbers come from OpenAI's own tests. The benchmark itself shows how much is left to solve. OSWorld 2.0 , of which 2.1 is a bug-fix release, has 108 long workflows that annotators estimate take a person a median of about 1.6 hours each. Kaggle's OSWorld 2.1 leaderboard showed the best model fully comple"
+  }
+ ]
+}

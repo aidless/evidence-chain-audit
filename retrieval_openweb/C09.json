@@ -1,0 +1,51 @@
+{
+ "id": "C09",
+ "query": "OpenAI 的「动态怪机编程」让 AI 边攻击边看对方的内存状态，看到什么样就现场改招。",
+ "engine": "exa",
+ "retrieved_at": "2026-12-17T14:15:59+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Dynamic Weird Machine Programming | OpenAI",
+   "url": "https://openai.com/index/dynamic-weird-machine-programming/",
+   "snippet": "OpenAI December 15, 2026 # Dynamic Weird Machine Programming"
+  },
+  {
+   "title": "OpenAI demonstrates AI technique that adapts exploits during execution | CSO Online",
+   "url": "https://www.csoonline.com/article/4261919/openai-demonstrates-ai-technique-that-adapts-exploits-during-execution.html",
+   "snippet": "## Model changes its approach using live feedback The approach builds on weird machine research, which holds that a vulnerable program contains computational structures that allow an attacker to affect its internal state. The unintended operations thus permitted, such as reading memory, writing memo"
+  },
+  {
+   "title": "OpenAI floats a technique that makes exploits become more effective as they run",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880",
+   "snippet": "Access to memory allowed the exploit to identify its own objects in the server's heap and to collect information from the active binary. But OpenAI added GPT-6 Cyber to the exploitation loop, enabling it to read memory leaking via the vulnerability, ---"
+  },
+  {
+   "title": "OpenAI 讓 GPT-6 Cyber 邊打邊改攻擊程式，「很難利用」這個理由以後不太好用了｜見微知數",
+   "url": "https://www.wilsonhuang.xyz/blog/dynamic-weird-machine-programming-openai",
+   "snippet": "OpenAI 後續寫的攻擊程式卡在一個很典型的地方。這個 HTTP/2 漏洞給了攻擊者一個「即時記憶體讀取器」，可以在伺服器的 heap 裡找到自己塞進去的物件，也能從執行中的程式拿到需要的資訊。問題是，攻擊程式在準備修改的物件裡看到一個預期外的位元組，判斷繼續下去會讓 worker 崩潰，就自己停了。 他們 第一，整個實驗是 OpenAI 自己做、自己寫、自己發的，環境是一台測試機，也有一位資深研究員在旁邊引導。「每一輪都成功」是在他們設定的條件下，外部要重現多少，現在沒辦法知道。"
+  },
+  {
+   "title": "OpenAI「动态怪异机器编程」：GPT-6 Cyber 边打边改利用链，NGINX HTTP/2 漏洞在高负载下每次都拿到代码执行，写死脚本每次都停 = Antheia = 以夢為馬，不負韶華",
+   "url": "https://antheia.win/posts/openai-dynamic-weird-machine-nginx-gpt6-cyber/",
+   "snippet": "> 总结说明：本文是对 OpenAI 官方 2026 年 12 月 15 日研究文《Dynamic Weird Machine Programming》的中文总结，不是原文转载。原文链接： https://openai.com/index/dynamic-weird-machine-programming/ >  > 说明：X 原文未能读取（X 自 2026 年 11 月 7 日起被封锁）；本文基于上述原文全文。文中试验的运行次数 OpenAI 未公布。"
+  },
+  {
+   "title": "AI 边跑边写漏洞利用，攻击范式变了 | 前途科技",
+   "url": "https://accesspath.com/insight/ai-mxpbs7tgdwmo",
+   "snippet": "在重负载的 Rocky Linux 测试服务器上，硬编码利用在每次观察中都失败；而使用 GPT‑6 ... 远程攻击者通常只能从服务暴露的信息推断操作系统和 NGINX 版本，即便都已知，堆状态仍取决于实时流量和网络条件。借助漏洞提供的实时内存读取原语和本地 NGINX 源码，模型找到了另一个可用对象，对照运行中的进程校验假设，并指挥引擎在飞行中完成利用。测试还扩展了公开报告：该漏洞在有、无 AVX‑512 支持的机器上都能造成信息泄露和远程代码执行，模型可在运行时判定 AVX‑512 支持情况。"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://openai.com/index/dynamic-weird-machine-programming/",
+   "status": 200,
+   "text": "验证成功。正在等待 openai.com 响应"
+  },
+  {
+   "url": "https://www.csoonline.com/article/4261919/openai-demonstrates-ai-technique-that-adapts-exploits-during-execution.html",
+   "status": 200,
+   "text": "OpenAI demonstrates AI technique that adapts exploits during execution | CSO Online <path d=\"M15.6681 15.8041C15.4699 15.6059 15. [truncated to 8000 characters]"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": "B4120",
+ "query": "Gemini Titanium 可以查找软件漏洞、测试其是否可被利用，并编写修复补丁。",
+ "engine": "exa",
+ "retrieved_at": "2026-12-18T09:44:33+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Introducing Gemini Titanium for frontier cyber defense",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "snippet": "# Advancing frontier cyber defense with Gemini Titanium Dec 16, 2026 Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense."
+  },
+  {
+   "title": "Google unveils Gemini Titanium cybersecurity AI model",
+   "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
+   "snippet": "- Google's new Gemini Titanium model is built to find software vulnerabilities, test whether they can be exploited and write patches to fix them. Titanium is designed to find software vulnerabilities, test whether they can be exploited and write patches to fix them. Google DeepMind executives told C"
+  },
+  {
+   "title": "CodeMender 概览  |  Gemini Enterprise Agent Platform  |  Google Cloud Documentation",
+   "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/agents/codemender?hl=zh-cn",
+   "snippet": "预览  此产品或功能受服务专用条款中“通用服务条款”部分所载“非正式版产品条款”及生成式 AI 预览版产品附加条款的约束。正式发布前产品和功能“按原样”提供，可能只能获得有限的支持。如需了解详情，请参阅发布阶段说明。   非正式版产品处于内部测试和审核的不同阶段。因此，客户应密切监督 CodeMender 的使用，并且在无法纠正严重错误的情况下，不应使用 CodeMender。此产品仅供客户进行有限的测试和评估，不得用于商业或生产目的。 "
+  },
+  {
+   "title": "什么是 Gemini Titanium？Google 的网络安全模型详解",
+   "url": "https://www.eigent.ai/zh-CN/blog/what-is-gemini-titanium",
+   "snippet": "Google ## Gemini Titanium 能做什么？ Google 围绕七项基础网络防御能力对 Titanium 进行了训练："
+  },
+  {
+   "title": "Google launches Gemini Titanium, putting enterprise patching under more pressure | CSO Online",
+   "url": "https://www.csoonline.com/article/4262532/google-launches-gemini-titanium-putting-enterprise-patching-under-more-pressure.html",
+   "snippet": "## The new AI model can generate patches as well as uncover zero days, but slow testing cycles and third-party vendor Google on Wednesday launched Gemini Titanium, a frontier AI model for cybersecurity that the company said helped researchers uncover more than 100 zero-day vulnerabilities within 48 "
+  },
+  {
+   "title": "Google发布网络安全专用模型Gemini Titanium：48小时内发现逾百个零日漏洞（外部测试）",
+   "url": "https://www.digitaltoday.co.kr/cn/view/140376/google-unveils-gemini-titanium-security-focused-ai-finds-100-vulnerabilities-in-48-hours",
+   "snippet": "Google发布网络安全专用AI模型“Gemini Google于当地时间16日介绍，Gemini Titanium经过网络安全专项训练，可用于发现软件漏洞、验证漏洞是否具备真实可利用性，并生成修复补丁。同时，该模型还支持恶意代码逆向工程、渗透测试、企业安全运营以及面向AI系统的红队测试。 Google Chrome安全团队还借助漏洞发现与修复自动化工具CodeMender，在Chromium代码库中对其进行了测试。"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "status": 200,
+   "text": "Introducing Gemini Titanium for frontier cyber defense Skip to main content Advancing frontier cyber defense with Gemini Titanium Innovation & AI Products & platforms Company news Feed Newsletter Back Innovation & AI See all in Innovation & AI Models & Research Google DeepMind Google Research Google Labs Gemini models Quantum computing See all Products Developer tools Gemini app Gemini Notebook See all Infrastructure & cloud Global network Google Cloud See all Technology Safety & Security Health See all Learn more: Google DeepMind blog Google Research blog Google Developers blog Google Cloud blog Back Products & platforms See all in Products & platforms Products Search Maps Chrome Google Photos Google Workspace Learning & Education Shopping See all Platforms Android Google Play Wear OS See all Devices Pixel Google Nest Fitbit Chromebook Googlebook See all Learn more: Google Ads & Commerce blog Waze blog YouTube blog Back Company news See all in Company news Outreach & initiatives Creating opportunity Safety & security Google.org Public policy Sustainability Health See all Leadership Sundar Pichai, CEO More authors See all Inside Google Around the globe Life at Google See all Learn more: Google Security blog Innovation & AI Innovation & AI See all in Innovation & AI Models & Research Google DeepMind Google Research Google Labs Gemini models Quantum computing See all Products Developer tools Gemini app Gemini Notebook See all Infrastructure & cloud Global network Google Cloud See all Technology Safety & Security Health See all Learn more: Google DeepMind blog Google Research blog Google Developers blog Google Cloud blog Products & platforms Products & platforms See all in Products & platforms Products Search Maps Chrome Google Photos Google Workspace Learning & Education Shopping See all Platforms Android Google Play Wear OS See all Devices Pixel Google Nest Fitbit Chromebook Googlebook See all Learn more: Google Ads & Commerce blog Waze blog YouTube blog Company news Company news See all in Company news Outreach & initiatives Creating opportunity Safety & security Google.org Public policy Sustainability Health See all Leadership Sundar Pichai, CEO More authors See all Inside Google Around the globe Life at Google See all Learn more: Google Security blog Feed Advancing frontier cyber defense with Gemini Titanium Share x.com Facebook LinkedIn Mail Copy link [] Preferences Global (English) Africa (English) Australia (English) Brasil (Português) Canada (English) Canada (Français) Česko (Čeština) Deutschland (Deutsch) España (Español) France (Français) Greece (Ελληνικά) India (English) Indonesia (Bahasa Indonesia) Ireland (English) Italia (Italiano) 日本 (日本語) 대한민국 (한국어) Latinoamérica (Español) Malaysia (English) الشرق الأوسط وشمال أفريقيا (اللغة العربية) MENA (English) Nederlands (Nederland) New Zealand (English) Polska (Polski) Portugal (Português) România (Română) Sverige (Svenska) ประเทศไทย (ไทย) Türkiye (Türkçe) 台灣 (中文) Dark mode Links Images RSS fe"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
+   "status": 200,
+   "text": "Google unveils Gemini Titanium cybersecurity AI model Skip Navigation Markets Pre-Markets U.S. Markets Europe Markets China Markets Asia Markets World Markets Currencies Prediction Markets Cryptocurrency Futures & Commodities Bonds Funds & ETFs Business Economy Finance Health & Science Media Real Estate Energy Climate Transportation Investigations Industrials Retail Wealth Sports Life Small Business Investing Personal Finance Fintech Financial Advisors Options Action ETF Street Buffett Archive Earnings Trader Talk Tech Cybersecurity AI Enterprise Internet Media Mobile Social Media CNBC Disruptor 50 Tech Guide Politics & Policy White House Policy Defense Congress Expanding Opportunity Europe Politics China Politics Asia Politics World Politics Video Latest Video Full Episodes Livestream Top Video Live Audio Europe TV Asia TV CNBC Podcasts CEO Interviews Digital Originals Watchlist Investing Club Trust Portfolio Analysis Trade Alerts Meeting Videos Homestretch Jim's Columns Education Subscribe PRO Pro News Josh Brown Mike Santoli Calls of the Day My Portfolio Livestream Full Episodes Stock Screener Market Forecast Options Investing Chart Investing Subscribe Livestream Menu Make It select USA INTL Livestream Search quotes, news & videos Livestream Watchlist SIGN IN Create free account Markets Business Investing Tech Politics & Policy Video Watchlist Investing Club PRO Livestream Menu Tech Google launches its most powerful cyber AI model as rival labs weigh hacking risks Published Wed, Dec 16 2026 11:00 AM EST Updated Wed, Dec 16 2026 11:39 AM EST MacKenzie Sigalos @KENZIESIGALOS WATCH LIVE Key Points Google's new Gemini Titanium model is built to find software vulnerabilities, test whether they can be exploited and write patches to fix them. Wiz, Google's largest-ever acquisition, used Titanium to find flaws in 10 hours that Google's general purpose model missed after more than 400 hours of scanning. The release comes as AI labs wrestle with how widely to distribute models that could help hackers as well as defenders. In this article GOOGL Follow your favorite stocks CREATE FREE ACCOUNT watch now VIDEO 4:24 04:24 Google debuts Gemini Titanium model for cybersecurity Squawk on the Street Alphabet on Wednesday launched Gemini Titanium, its most advanced artificial intelligence model for cybersecurity , and it's using Wiz — the security company it bought for $32 billion — to help get the technology to customers. Titanium is designed to find software vulnerabilities, test whether they can be exploited and write patches to fix them. Google DeepMind executives told CNBC the model won't be generally available. Instead, direct access will be limited to a small group of partners through Fairwind Beacon, a new tier of Google's cyber defense program with stricter vetting requirements and additional security controls. Wider enterprise access will come through products built on the model, including Wiz's Red Agent, an AI testing tool now in private preview. Goog"
+  }
+ ]
+}

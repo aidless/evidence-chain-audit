@@ -1,0 +1,51 @@
+{
+ "id": "B4096",
+ "query": "Claude 团队的 Agent 记忆已从一份 CLAUDE.md 演进为 Agent 自己读写的 memory/ 目录，白天写入、夜间由 dreaming 核对整理。",
+ "engine": "exa",
+ "retrieved_at": "2026-12-18T09:41:03+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Hux (@huxlab): \"Anthropic 的工程师说：我们内部已经不怎么写 prompt 了，写的是循环。",
+   "url": "https://nitter.gq/huxlab/status/2114710407822942529",
+   "snippet": "@huxlab Oct 26 真正拉开代际差距的，不是谁的 Prompt 写得好，而是Agent系统架构彻底换了： 1. 记忆从一份 CLAUDE.md，进化成 Agent 自己读写的 memory/ 目录 2. 记忆待在对话里会烂掉：注意力被劈开，规律被埋住，旧笔记还在自信地用错 3. 白天各 Agent 把进展写进团队记忆 4. 夜里再跑一轮 dreaming：核对、整理、补全。第二天开工的那个，自动比昨天聪明一点 数据结果也很直观：一次通过的错误少了 97%，验收快了 30%。人回去看产品 ---"
+  },
+  {
+   "title": "Anthropic 官方演示：构建会自我改进的 Agent（视频导读） | 青岩码农兜底日记",
+   "url": "https://blog.deepai.wiki/posts/anthropic-build-a-self-improving-agent/",
+   "snippet": "### 03:19 一年演进史：CLAUDE.md → memory tools → skills → 文件系统 Anthropic 的口号是「做简单且有效的事」。起点是 CLAUDE.md：一份注入 session 开头的 Markdown，人能读、agent 能写，出奇有效，但文件变长后会撑爆 context。第二步是 memory tools，让 Agent 在 session 内（in-band）自主决定何时读、写、更新记忆。第三步是 skills 的 progressive disclosure：Agent 先只看 front matter，需要时才加载正文——Lamis 的类比是房"
+  },
+  {
+   "title": "梦境 - Claude Platform Docs",
+   "url": "https://platform.claude.com/docs/zh-CN/managed-agents/dreams",
+   "snippet": "梦境处于研究预览阶段 想要对梦境过程进行更多控制？Claude Cookbook 中的使用动态工作流进行梦境示例展示了如何使用您选择的提示和模型构建自己的梦境。由您决定它何时运行、读取哪些会话记录，以及如何处理这些记录。 智能体在工作时会写入其记忆存储，但这些写入是局部且增量的：经过多次会话后，记忆存储会积累重复、矛盾和过时的条目。"
+  },
+  {
+   "title": "Anthropic 公开了给 Claude 设计记忆的思路：记忆分四层，边干边记，晚上通过「做梦」复盘整理 · XiaoHu.AI",
+   "url": "https://xiaohu.ai/article/components-of-agent-memory/",
+   "snippet": "## 做梦能改错：月见山那道单向悬崖 这一节：做梦改笔记工作记录 → 记忆笔记：拿原始记录核对笔记 Claude 写记忆，靠的是会话当下的判断。所以一条笔记可能一开始就是错的，也可能随着环境变化慢慢过时，而后面的会话照样会读它、信它。做梦给了 Claude 一个办法：拿笔记去和原始工作记录对一遍。"
+  },
+  {
+   "title": "技术报告 | The Components of Agent Memory | Equinox",
+   "url": "https://equinox.wiki/post/paper-reading/agent-memory/retrieve/the-components-of-agent-memory/",
+   "snippet": "###  1.5 Dreaming 能够纠正 Memory 中的错误  既然 Claude 是根据会话内部即时判断的显著性来写入 memory 的，那么一条从一开始就存在误判、或者随着外部环境变化而过时的错误笔记，在未来的会话中就可能被后续的 Claude 盲目读取并深信不疑。 Dreaming（休眠期计算）为 Claude 提供了一种反向校对机制：将生成的笔记与最初的原始会话轨迹（transcripts）进行交叉核对。在 Claude 基于 Managed Agents 挂载 memory"
+  },
+  {
+   "title": "articles/10-memory-system.md",
+   "url": "https://github.com/ximing/claude-code-source/blob/main/articles/10-memory-system.md",
+   "snippet": "Claude Code 的记忆不是向量数据库，不是 KV 存储，而是一套以 Markdown 文件为核心、由多个后台子代理分工维护的体系。源码里至少有五条相互独立的记忆链路：memdir 文件记忆（长期）、findRelevantMemories 查询时召回、extractMemories 每轮自动提取（EXTRACT_MEMORIES）、autoDream 后台整理、SessionMemory 会话内笔记，以及 teamMemorySync 团队共享（TEAMMEM）。它们共享同一个文件目录约定，但触发时机、权限约束、提示词各不相同。 ## memdir：文件即记忆 记忆的物理位置由 `ge"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://nitter.gq/huxlab/status/2114710407822942529",
+   "status": 200,
+   "text": "Hux (@huxlab): \"Anthropic 的工程师说：我们内部已经不怎么写 prompt 了，写的是循环。 她在台上花了半小时，展示了 Claude 团队如何创建能够自我提示的循环。 如果这堂课卖 700 刀，今年 Agent 课的榜单大概就是它。但它是免费的。 真正拉开代际差距的，不是谁的 Prompt 写得好，而是Agent系统架构彻底换了： 1. 记忆从一份 CLAUDE.md，进化成 Agent 自己读写的 memory/ 目录 2. 记忆待在对话里会烂掉：注意力被劈开，规律被埋住，旧笔记还在自信地用错 3. 白天各 Agent 把进展写进团队记忆 4. 夜里再跑一轮 dreaming：核对、整理、补全。第二天开工的那个，自动比昨天聪明一点 数据结果也很直观：一次通过的错误少了 97%，验收快了 30%。人回去看产品，不再一直盯着提示词。 提示词是一次性的，而循环能够持续执行。 差的不是你会不会问。 是你的 Agent 睡一觉之后，还记不记得昨天学到的东西。\" | teapawt teapawt $ Hux @huxlab Oct 26 Anthropic 的工程师说：我们内部已经不怎么写 prompt 了，写的是循环。 她在台上花了半小时，展示了 Claude 团队如何创建能够自我提示的循环。 如果这堂课卖 700 刀，今年 Agent 课的榜单大概就是它。但它是免费的。 真正拉开代际差距的，不是谁的 Prompt 写得好，而是Agent系统架构彻底换了： 1. 记忆从一份 CLAUDE.md，进化成 Agent 自己读写的 memory/ 目录 2. 记忆待在对话里会烂掉：注意力被劈开，规律被埋住，旧笔记还在自信地用错 3. 白天各 Agent 把进展写进团队记忆 4. 夜里再跑一轮 dreaming：核对、整理、补全。第二天开工的那个，自动比昨天聪明一点 数据结果也很直观：一次通过的错误少了 97%，验收快了 30%。人回去看产品，不再一直盯着提示词。 提示词是一次性的，而循环能够持续执行。 差的不是你会不会问。 是你的 Agent 睡一觉之后，还记不记得昨天学到的东西。 Translate post Oct 26, 2026 · 1:27 PM UTC 81 201 13 1,637 2,378 280,314 Relevant Recent Likes Back to the original post: Hux Anthropic 的工程师说：我们内部已经不怎么写 prompt 了，写的是循环。 她在台上花了半小时，展示了 Claude 团队如何创建能够自我提示的循环。 如果这堂课卖 700 刀，今年 Agent 课的榜单大概就是它。但它是免费的。 真正拉开代际差距的，不是谁的 Prompt 写得好，而是Agent系统架构彻底换了： 1. 记忆从一份 CLAUDE.md，进化成 Agent 自己读写的 memory/ 目录 2. 记忆待在对话里会烂掉：注意力被劈开，规律被埋住，旧笔记还在自信地用错 3. 白天各 Agent 把进展写进团队记忆 4. 夜里再跑一轮 dreaming：核对、整理、补全。第二天开工的那个，自动比昨天聪明一点 数据结果也很直观：一次通过的错误少了 97%，验收快了 30%。人回去看产品，不再一直盯着提示词。 提示词是一次性的，而循环能够持续执行。 差的不是你会不会问。 是你的 Agent 睡一觉之后，还记不记得昨天学到的东西。 AI.阿烈叔 @zxlie_fehelper Oct 27 写循环这个说法很准。我现在也不怎么抠单条 prompt 了，改成把规矩沉淀成 skill：任务怎么拆、做到哪步算完、卡住了先停下来问。单条 prompt 再好也只管一次，循环加验收才管得住几小时的长任务。prompt 是话术，循环才是工作流。 Translate post 2 19 7 5,525 Hux @huxlab Oct 27 可以的，看得出来你用的很熟了。 Translate post 4,050 Taïga🐍 @freedoomluck Oct 27 вот тут то и нужны навыки каастомизации пайплайнов и верификации ответов. как бы вот и новая профессия Translate post 4 6 1 2,629 Hux @huxlab Oct 27 Это не новая профессия, а продвинутые навыки в области искусственного интеллекта. Translate post 1 1 2,098 Taïga🐍 @freedoomluck Oct 27 за это платят деньги, значит профессия ) Translate post 1 106 加密波导 | 路卡利欧 @0xCryptoLucario Oct 27 半小时讲透自我提示循环，prompt是话术，循环才是睡醒还记得昨天的打工人 Translate post 1 3 2,304 Hux @huxlab Oct 27 学会循环工程，真的挺重要的。 Translate post 1,982 Boris @Boris01315514 Oct 27 你这文案机油味有点冲啊 Translate post 1 2 695 Hux @huxlab Oct 27 还好吧。 Translate post 621 Z.He @daveylan2 Oct 27 prompt 只是燃料，循环才是引擎。把记忆从对话里搬出来独立存储，才是解决上下文腐烂的关键，这比多写几个技巧管用多了。 Translate post 1 2 2 1,699 Hux @huxlab Oct 27 你理解到了精髓 1,488 Kipher | AI Builder @LandTheIdeas Oct 27 “不写 prompt，写循环”这句话很值得拆开：prompt 是单次指令，循环是带反馈的系统，中间差了一个评估和一个止损。没有这两样，循环只会把错误越滚越大。你在自己的 Agent 里，循环的评估标准一般是谁来定，是模型自己，还是外部的测试和人工检查？ Translate post 2 2 337 Hux @huxlab Oct 27 把那个循环退出条件边界写清楚 Translate post 281 馒头不是程序员 @Mantou_Studio_ Oct 27 台上花半小时讲自我提示的循环，这个细节很说明问题，单条prompt写得再好也只是一次性答案，能自己检查、自己再提示的循环，才是把能力稳住的关键。 Translate post 1 2 894 Hux @huxlab Oct 27 是的，不停的单条prompt对话效率很低的。 Translate post 779 DeplunAI @DeplunAI Oct 28 memory 从一份 CLAUDE.md 变成 agent 自己读写的目录，本质是把上下文管理从人工维护变成系统职责。夜"
+  },
+  {
+   "url": "https://blog.deepai.wiki/posts/anthropic-build-a-self-improving-agent/",
+   "status": 200,
+   "text": "Anthropic 官方演示：构建会自我改进的 Agent（视频导读） | 青岩码农兜底日记 Skip to content 青岩码农兜底日记 li>a]:block [&>li>a]:px-4 [&>li>a]:py-3 [&>li>a]:text-center [&>li>a]:font-medium [&>li>a]:hover:text-accent sm:[&>li>a]:px-2 sm:[&>li>a]:py-1 hidden sm:mt-0 sm:flex sm:w-auto sm:gap-x-5 sm:gap-y-0\"> 文章 日报 标签 关于 归档 Search svg]:stroke-accent\" title=\"Toggles light & dark\" aria-label=\"auto\" aria-live=\"polite\"> Go back 目录 观看视频 导读要点 01:59 为什么 context engineering 值得投入 03:19 一年演进史：CLAUDE.md → memory tools → skills → 文件系统 08:22 扩到 production 时的坑与四条设计原则 14:43 in-band memory 的天花板 17:32 dreaming：out-of-band 的二阶学习进程 21:01 production 设计：orchestrator + sub-agents 26:36 Q&A 三问 适合谁看 相关阅读 Anthropic 官方演示：构建会自我改进的 Agent（视频导读） 20 Jul, 2026 | 这是 Anthropic Applied AI 团队工程师 Lamis 在 AI DevCon 上的演讲，主题是如何用 context engineering 让 Agent 具备「自我改进」能力。核心思想：模型智能本身不会复利增长，但记忆与上下文的持续积累会——Agent 记下自己犯过的错，下次就做得更好，这就是 continual learning 的雏形。演讲沿一条清晰的演进路线展开：从 CLAUDE.md 文件、memory tools、skills 的 progressive disclosure，走到把 memory system 建模成文件系统的当前最佳实践；再讲透 production 化必须补上的 versioning、concurrency、permissioning 等工程护栏；最后压轴介绍名为 dreaming 的 out-of-band 学习范式——用独立的批处理进程复盘 Agent transcripts、修订记忆库。视频为中英双语字幕版，约 31 分钟，信息密度很高，值得完整看一遍。 观看视频 时长约 31 分钟，中英双语字幕，建议配合下方时间戳跳看。 导读要点 01:59 为什么 context engineering 值得投入 模型一直在变强，但很多 context 与模型智能是「正交」的：最新模型开箱也不知道你的代码库、组织习惯和用户偏好。context engineering 的价值在于它会随时间放大智能——即使模型本身也在进步，这项投入依然复利。 03:19 一年演进史：CLAUDE.md → memory tools → skills → 文件系统 Anthropic 的口号是「做简单且有效的事」。起点是 CLAUDE.md：一份注入 session 开头的 Markdown，人能读、agent 能写，出奇有效，但文件变长后会撑爆 context。第二步是 memory tools，让 Agent 在 session 内（in-band）自主决定何时读、写、更新记忆。第三步是 skills 的 progressive disclosure：Agent 先只看 front matter，需要时才加载正文——Lamis 的类比是房间里的书架，有人说法语时才取下法语词典。最终收敛到当前 best practice：把 memory system 建模成文件系统，让 Agent 用 Bash 和 grep 这类它本就擅长的工具去检索，而不是硬造读写记忆的专用工具。 08:22 扩到 production 时的坑与四条设计原则 多 Agent 并发写同一个记忆文件、错误知识扩散到全组织、记忆过时、甚至被 prompt injection 写入坏内容——这些都是 production 里反复出现的问题。对应四条原则： versioning （可回滚，追踪更新源自哪个 session、谁写的）； concurrency （写前取 hash、提交前再取一次，不一致则重拉重写，乐观锁思路）； permissioning （组织级知识对 Agent 只读，自己的 scratchpad 可写，中间分层）； portability （精心策展的记忆应通过干净 API 跨产品面复用）。 14:43 in-band memory 的天花板 Agent 在 session 内自己写记忆有两个结构性局限：一是注意力分流——该把多少 capacity 花在「帮助未来的自己」而不是当前任务上，是个难解的优化问题；二是可见性局限——每个 session 都是新 context window，Agent 看不到跨 session 的重复错误，也看不到 fleet 里其他 Agent 的失败。 17:32 dreaming：out-of-band 的二阶学习进程 dreaming 是叠加在 memory 之上的批处理异步进程：取既有 memory store 加一批时段内的 transcripts，交给一个专职 Agent 审阅，识别反复失败的模式，输出对 memory store 的修订。Lamis 用学校作类比：校长统览所有学生的作业，发现整个地理班都答错同一道题，说明课程里整块缺失；数学考试全班输出弧度而非角度，对应 transcripts 里反复失败的 tool call 配置问题。审阅时不只看对话，还要认真检查 tool call 与元数据。 21:01 production 设计：orchestrator + sub-agents 实现上由 orchestrator 派出一队 sub-agents 分析所有 transcripts，再汇总判断哪些模式足够普遍、值得更新记忆。输出不只是修改建议，还附上观察到该模式的 transcript 示例和普遍性统计，由人决定接受或拒绝。memory（in-band，见效快但有资源竞争）与 dreaming（out-of-band，视野广、专用算力）双进程并行；额外的 token 开销会被 Agent 更高的 one-shot 成功率赚回来。 26:36 Q&A 三问 企业级 memory store 推荐用 Anthropic 的 Memory and Dreaming API（经 Claude Managed Agents）；dreaming 的权限问题可通过只挂载与 memory store 相同权限集的 transcripts 来镜像既有 permissi"
+  }
+ ]
+}

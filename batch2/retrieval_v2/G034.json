@@ -1,0 +1,25 @@
+{
+ "id": "G034",
+ "query": "它可以让 AI Agent「根据 DOI」……（推文正文在列表第一项处截断）。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D010",
+   "url": "https://github.com/findscripter/everything-skills/blob/main/01-documents/citation-management/SKILL.md",
+   "score": 30.256,
+   "excerpt": "up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} findscripter everything-skills Repository navigation Code Issues Pull requests Actions Projects Security and quality Insights More items Files Expand file tree main Breadcrumbs everything-skills / 01-documents / citation-management / SKILL.md Copy path Blame More file actions Blame More file actions Latest commit History History History 108 lines (84 loc) · 7.9 KB main Breadcrumbs everything-skills / 01-documents / citation-management / SKILL.md Copy path Top File metadata and controls Preview Code Blame 108 lines (84 loc) · 7.9 KB Raw Copy raw file Download raw file Outline Edit and raw actions name citation-management title 研究写作引文系统化管理 description 当撰写论文/学位论文需要系统管理参考文献时使用；做学术检索、元数据提取、引文校验并产出规范 BibTeX 与校验报告；不适用于正文叙事写作或非学术文档排版。触发词：BibTeX、DOI、引文管理、参考文献、PubMed domain 文书/writing triggers BibTeX DOI 引文管理 参考文献 文献检索 PubMed Google Scholar arXiv PMID 引文校验 去重 元数据提取 bibliography tags 文书 misc 学术写作 引文管理 bibtex 文献检索 元数据 校验 level 进阶 status stable agents claude-code codex cursor gemini-cli tools browser Zotero curl LaTeX requires related scientific-database-lookup academic-paper-writer scientific-manuscript-writing fact-"
+  },
+  {
+   "doc_id": "D011",
+   "url": "https://codexskills.dev/skills/research/citation-management",
+   "score": 23.771,
+   "excerpt": "BibTeX and Zotero Citation Skill for Codex: Clean References Skip to content 🎄 Christmas Sale Save 59% on All-Access $9.99 Shop sale → codexskills .dev Skills Collections Guides Stacks Pro About Install a skill Search skills ⌘K Install a skill Home Skills Research Citation Management Citation Management skill for Codex One clean .bib, zero broken citations. Codex pulls reference metadata from the DOI registry or Crossref instead of typing it from memory, merges duplicate and preprint entries under stable keys, and wires citations correctly for biblatex, natbib, Pandoc citeproc, Quarto or Typst. A bundled stdlib linter cross-checks the .bib against your manuscript for missing keys, duplicates and malformed DOIs. Research $citation-management 157 lines 3 files ~1,750 tokens MIT Updated Oct 28, 2026 Install One line Interactive This repo Zip Windows $ curl -fsSL codexskills.dev/install.sh \\ | sh -s -- citation-management Installs to ~/.agents/skills/citation-management/ for every project on this machine. $ curl -fsSL codexskills.dev/cli.mjs -o codex-skills.mjs node codex-skills.mjs install citation-management The CLI also searches, updates and removes skills. Run it with no arguments to pick from a list. Needs Node 20.12+. $ curl -fsSL codexskills.dev/install.sh \\ | sh -s -- --project citation-management Installs to .agents/skills/citation-management/ in the current repository. Co"
+  },
+  {
+   "doc_id": "D023",
+   "url": "http://export.arxiv.org/api/query?search_query=all:%22The+End+of+Harness+Engineering%22&max_results=10",
+   "score": 21.879,
+   "excerpt": "imensions (grounding, explainability, consistency, process integrity, cognitive load, constraint adherence). A blind ten-rater hybrid evaluation, supplemented by a 2 x 2 model-harness ablation, finds that ASuS, despite using a much smaller base model, outscores ASA on every dimension. Across ten raters the pooled mean for ASuS is 4.08 versus 1.23 for ASA, and 8 of 10 raters reject the null at alpha = 0.05 on a paired Wilcoxon test; full numbers are in Sections 6.4 and 6.7. The ablation confirms that the structural contributions of the harness are largely model-invariant. We extract seven recurring harness-engineering patterns and argue that where reliability, traceability, and institutional consistency matter more than open-ended fluency, harness engineering challenges the prevailing 'bigger model is better' intuition.</summary>\n    <category term=\"cs.CL\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <category term=\"cs.AI\" scheme=\"http://arxiv.org/schemas/atom\"/>\n    <published>2026-07-16T08:14:27Z</published>\n    <arxiv:comment>16 pages, 4 tables, 1 figure. Code and data available at https://github.com/AkashRajSingh/Harnessing-LLMs-for-Reliable-Academic-Supervision</arxiv:comment>\n    <arxiv:primary_category term=\"cs.CL\"/>\n    <author>\n      <name>Akash Raj</name>\n    </author>\n    <arxiv:doi>10.5281/zenodo.21380237</arxiv:doi>\n    <link rel=\"related\" href=\"https://doi.org/10.5"
+  }
+ ]
+}

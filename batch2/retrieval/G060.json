@@ -1,0 +1,25 @@
+{
+ "id": "G060",
+ "query": "Meta FAIR 最近发了一篇论文《Universal Scaling Law》。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D020",
+   "url": "https://arxiv.org/html/2611.35517",
+   "score": 122.077,
+   "excerpt": " 2.3 Closed-form structure of universal trajectory 3 Universal scaling of loss trajectory 3.1 Scaling law at every intermediate point 3.2 Joint estimation of scaling coefficients 4 Enhanced recipe for universal scaling 4.1 TPP notions 4.2 Optimizers and hyperparameters 4.3 Model architectures 5 Generalized universal scaling 5.1 Universal scaling of evaluation metrics 5.2 Universal scaling of parameter norms 6 Universal scaling in native multi-modal training Models. Training. Optimization. 7 Meta-learning on open scaling ladders 7.1 Universal scaling towards trillion-parameter models 7.2 Universal scaling across thousands of trajectories 8 Conclusion References A Recipe of universal scaling A.1 Columns of B Theoretical analysis B.1 Proof of B.2 Robbins-Monro conditions B.3 Closed-form structure of Φ \\Phi C Coefficient optimization C.1 Offsets C.2 Power-law coefficients D Experiments Model. Data and Optimization. E Generalized universal scaling E.1 Evaluation metrics E.2 Parameter norms F Multi-modal training F.1 Models F.2 Optimization F.3 Tokenization F.4 Metrics G Meta-learning License: arXiv.org perpetual non-exclusive license arXiv:2611.35517v1 [cs.LG] 26 Nov 2026 Universal scaling law Zhiqi Bu, Junlin Han, Zeyuan Allen-Zhu, Ashok Cutkosky, Aaron Defazio, Mike Lewis, Lin Xiao Affiliation: FAIR, Meta Superintelligence Labs Abstract Scaling laws are the bedrock for foundation "
+  },
+  {
+   "doc_id": "D021",
+   "url": "https://www.alphaxiv.org/zh/abs/2611.35517",
+   "score": 57.855,
+   "excerpt": "通用缩放定律 | alphaXiv 博客 意见反馈 摘要 论文 提交于 2026年11月26日 zh 通用缩放定律 计算与语言第11名 · 十一月 Meta Superintelligence Labs ZB Zhiqi Bu Junlin Han Zeyuan Allen-Zhu AC Ashok Cutkosky Aaron Defazio Mike Lewis Lin Xiao 摘要 缩放定律是基础模型训练的基石，但标准缩放定律在很大程度上仅限于评估终止检查点处的交叉熵损失，因而对一般可观测量的连续动态缺乏探索。在这项工作中，我们为大型语言模型（LLM）和多模态语言模型（MMLM）建立了通用缩放定律，能够准确刻画损失、评估指标和参数范数在任意时刻、任意规模下的变化轨迹。为建立这一统一框架，我们整合了三个关键支柱：传统的终点缩放定律、凸优化理论，以及改进的坍缩变换。我们在多种模型架构、优化器、训练超参数、计算量区间和模态上系统验证了这一框架，并提供了一套有理论依据的通用缩放方法。 查看论文 109 保存 codahale/usl4j 引用 AI 概述 复制 编辑 假设你即将启动一次规模庞大的训练，并想在训练结束很久之前就知道验证损失会如何变化。传统缩放定律无法告诉你：它只能预测终止检查点处的损失。 [p 1 ] 论文的做法是将预测拆成两部分。单独已知的终点定律提供损失的绝对尺度，而从较小规模训练中学到的归一化轨迹则给出训练过程中损失相对于终点的变化方式。 [p 1 ] 最引人注目的演示是对 MAI-Base-2（一个拥有 2.8 万亿参数的模型）进行回溯预测：利用一系列规模递增的较小训练，以及目标模型最初的三个检查点，最终加权验证损失与预测值的误差仅为 0.3%。 [p 10 ] 这项工作分析的是已发布的检查点，并非声称作者训练了 MAI-Base-2 或缩短了它的训练时间。 MAI-Base-2（L102，总参数量为 2.8T）的预测。左：虚线为预测值，与观测到的加权验证损失随计算量的变化对比。中：L18–L42 阶梯式训练运行的归一化损失与归一化步数，以及用于拟合的三个 L102 检查点（叉号）和留出的 L102 检查点（圆点）。右：终点定律由 Microsoft AI 提供，并非由作者拟合。 从终点到轨迹 核心方法是缩放坍缩：将训练进度和损失归一化后，不同模型规模和训练预算下的损失曲线会彼此对齐。坍缩现象本身并非本文首创。Shikai Qiu 等人（ Scaling Collapse Reveals Universal Dynamics in Compute-Optimally Trained Neural Networks ）在计算量最优训练的模型中展示了这一现象，主要是在规模较小的实验中；Shane Bergsma 等人（ Scaling with Collapse ）则将其拓展到实际的 LLM 系列，这些系列采用固定的每参数词元数（TPP），并将该方法用于提前停止和诊断。本文的新增之处在于将相对轨迹与绝对终点定律结合起来，使二者互为补充：在归一化进度的每一个固定位置，都适用相同的计算量指数，因此可以预测任意时刻、任意规模下的损失。 [p 5 ] 为使曲线更紧密地对齐，作者通过最小化归一化曲线之间的差异，拟合训练进度偏移量和损失偏移量。"
+  },
+  {
+   "doc_id": "D005",
+   "url": "https://huggingface.co/blog/tokenizers-v1",
+   "score": 20.968,
+   "excerpt": "tokenizers v1: encode, decode and scaling, measured Hugging Face Search models, datasets, users... Ctrl K Models Datasets Spaces Buckets Docs Enterprise Pricing More Website Tasks HuggingChat Container Repos Kernels Collections Organizations Community Blog Posts Daily Papers Hardware Learn Discord Forum GitHub Solutions Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> tokenizers v1: encode, decode and scaling, measured Published September 21, 2026 Update on GitHub Upvote 101 +95 Arthur Zucker ArthurZ Follow Simon Brandeis sbrandeis Follow Luc Georges mcpotato Follow Lysandre lysandre Follow :last-child]:mb-0\"> Results What V1 Is The Split: Bitstreams Instead Of A Regex The Word Cache The Merge Loop Method What This Adds Up To Getting It Progress Towards V1 Release Candidate: Implemented 1.0.0 After 1.0.0 The tokenizer has not historically been the bottleneck within ML workflows. Compute-wise, tokenization is light compared to the heavy modeling happening in the rest of the pipeline. Yet, in some cases, it has rapidly become key to accelerating (or slowing down) your machine learning work. As models become faster and workloads scale, that balance begins to shift. Training on massive datasets, serving many concurrent requests, or repeatedly processing long inputs can put enoug"
+  }
+ ]
+}

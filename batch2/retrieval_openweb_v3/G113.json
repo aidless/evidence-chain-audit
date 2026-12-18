@@ -1,0 +1,51 @@
+{
+ "id": "G113",
+ "query": "公众可以像斯坦福学生一样免费获得这门课的完整体验（录像、练习、助教支持与学分）。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T21:11:56+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Stanford Engineering Everywhere | Home",
+   "url": "https://see.stanford.edu/",
+   "snippet": "# Welcome to Stanford Engineering Everywhere"
+  },
+  {
+   "title": "About Code in Place - Stanford University",
+   "url": "https://codeinplace.stanford.edu/?trk=public_profile_certification-title",
+   "snippet": "Free introductory computer science courses from Stanford University with thousands of teachers"
+  },
+  {
+   "title": "Classes for General Public | Education & STEM Outreach",
+   "url": "https://eso.stanford.edu/curriculum-activities/classes-general-public",
+   "snippet": "### [How to Learn Math](https://lagunita.stanford.edu/courses/Education/EDUC115-S/Spring2014/about)"
+  },
+  {
+   "title": "Learn AI at Stanford: Zero Coding, Free Videos and Homework | OakEdu SG",
+   "url": "https://oakedu.sg/en/articles/stanford-thinking-with-ai-course",
+   "snippet": "By [Jerry Z](https://oakedu.sg/en/about) Published December 15, 2026 10 min read"
+  },
+  {
+   "title": "斯坦福 CS336 公开课自学指南",
+   "url": "https://enterscholar.com/t/%E6%96%AF%E5%9D%A6%E7%A6%8F-cs336-%E5%85%AC%E5%BC%80%E8%AF%BE%E8%87%AA%E5%AD%A6%E6%8C%87%E5%8D%97/415799",
+   "snippet": "# 斯坦福 CS336 公开课自学指南"
+  },
+  {
+   "title": "Stanford Free AI Courses: What's Free and Who It Suits",
+   "url": "https://aiguideson.com/blog/stanford-free-ai-courses-which-suit-beginners",
+   "snippet": "# Stanford's free AI courses: what is actually free, and which ones suit a beginner"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://see.stanford.edu/",
+   "status": 200,
+   "text": "Stanford Engineering Everywhere | Home Stanford University stanford engineering S tanford E ngineering E verywhere S EE Menu Home Courses Using SEE Survey Contact Us Welcome to Stanford Engineering Everywhere Stanford Engineering Everywhere (SEE) expands the Stanford experience to students and educators online and at no charge. A computer and an Internet connection are all you need. The SEE course portfolio includes one of Stanford's most popular sequences: the three-course Introduction to Computer Science, taken by the majority of Stanford’s undergraduates, as well as more advanced courses in artificial intelligence and electrical engineering. View complete lecture videos via streaming or downloaded media—anytime, anywhere—on your PC, Mac or mobile device. Access full course materials including syllabi, handouts, homework, and exams. Stanford encourages fellow educators to use Stanford Engineering course materials in their own classrooms. A Creative Commons license allows for free and open use, reuse, adaptation and redistribution of Stanford Engineering Everywhere material. Support for Stanford Engineering Everywhere provided by Sequoia Capital and Stanford Engineering Global & Online Education . Introduction to Computer Science Artificial Intelligence Linear Systems and Optimization Logic Contact Us Stanford University Stanford Home Maps & Directions Search Stanford Emergency Info Terms of Use Privacy Copyright Trademarks Non-Discrimination Accessibility © Stanford University, Stanford, California 94305"
+  },
+  {
+   "url": "https://codeinplace.stanford.edu/?trk=public_profile_certification-title",
+   "status": 200,
+   "text": "Code in Place tag. To begin the development, run `npm start` or `yarn start`. To create a production bundle, use `npm run build` or `yarn build`. -->"
+  }
+ ]
+}

@@ -1,0 +1,296 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{natbib}
+\usepackage{hyperref}
+\usepackage{amsmath}
+\usepackage{array}
+\setlength{\parskip}{0.35em}
+\setlength{\emergencystretch}{1.5em}
+
+\title{Retrieval Augments, but Does Not Replace, Verification: A Four-Batch Audit of Evidence Chains for Social-Media Research Claims}
+\author{Author names (TBD) \\ Affiliation (TBD) \\ Email (TBD)}
+\date{Draft of 18 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Social-media posts about AI research frequently compress papers, repositories, and reports into confident claims. We ask whether retrieval helps an LLM auditor judge such claims against primary sources, and whether open-web search beats a frozen evidence corpus. We construct 525 sub-claims from 100 Chinese-language X posts in four batches, each labelled against a curated evidence chain with one of four verdicts (supported, qualified, unsupported, unverifiable). A single fixed model is run in three arms: closed-book, frozen-corpus BM25, and open-web retrieval. Across the gold versions of the four batches (v0 v1, batch2 v2.1/v3.2, batch3 v2.2, batch4 v2), frozen-corpus retrieval improves four-class accuracy over closed-book by $+9.2$ to $+25.0$ percentage points (all 95\% tweet-clustered bootstrap CIs exclude zero). Open-web retrieval never beats the frozen corpus after v0 (differences $-3.8$ to $-9.9$ pp; all CIs include zero). Raw accuracy remains below the majority-class baseline in every later batch (majority share 57.3--64.5\%), and balanced accuracy is highest for frozen-corpus retrieval (0.527--0.611). Blind annotator agreement is only moderate before adjudication ($\kappa=0.674$--$0.697$) and higher afterwards (0.782--0.948) only because labels were revised toward annotator votes. All annotators are model instances. Retrieval helps, but gold-standard construction and evaluation remain the binding constraints.
+\end{abstract}
+
+\section{Introduction}
+
+Posts on X/Twitter routinely report research findings, open-source releases, and industry reports in compressed, confident language. A reader who wants to know whether such a claim is trustworthy faces three questions: is it \emph{true as stated}, does it \emph{need qualification} (omitted scope, protocol, or time window), or is it \emph{unverifiable} from available sources? We call the chain from a claim to its primary sources an \emph{evidence chain} and treat auditing as a four-way classification problem.
+
+Prior work on claim verification and fact-checking has mostly studied English news claims and short answers \citep{thorne2018fever,wadden2020scifact,schlichtkrull2023averitec}. Here we study Chinese-language social-media claims about AI research and tools, where claims are multi-part, time-sensitive, and often quote numbers or paraphrases of technical reports. We ask:
+
+\begin{itemize}
+\item \textbf{RQ1.} Does retrieval over a source corpus improve an LLM auditor's verdict accuracy over a closed-book auditor?
+\item \textbf{RQ2.} Does open-web retrieval outperform retrieval over a frozen corpus of gold-evidence sources?
+\item \textbf{RQ3.} How reliable are the gold labels themselves, and how does disagreement adjudication affect reported accuracy?
+\end{itemize}
+
+Our contributions are: (1) a four-batch benchmark of 100 posts and 525 sub-claims (v0 141; batch2 121/126; batch3 131; batch4 132 across gold versions), with a rubric (\textsc{Schema} v0 plus the \S6 materiality gate) and frozen gold version chains; (2) a three-arm auditor comparison on one fixed model, with tweet-clustered bootstrap CIs and paired differences; (3) a negative result for open-web retrieval: it does not replicate its v0 advantage in any subsequent batch; and (4) an annotation-agreement audit showing that blind model annotators agree only moderately with gold before adjudication ($\kappa = 0.674$--$0.697$), while adjudication raises $\kappa$ to $0.782$--$0.948$ through selective review rather than independent agreement.
+
+\section{Related Work}
+
+\textbf{Claim verification.} FEVER introduced large-scale verifiable claims derived from Wikipedia with \textsc{supported}/\textsc{refuted}/\textsc{not enough info} labels \citep{thorne2018fever}. SciFact extended verification to scientific claims with abstract-level evidence and rationale sentence selection \citep{wadden2020scifact}, and AVeriTeC collected real-world claims with web evidence \citep{schlichtkrull2023averitec}. Our task differs in three ways: claims are Chinese-language social-media statements; the label set separates \emph{qualified} (true but materially incomplete) from \emph{unsupported}; and the evidence chain is an explicit source-by-source snapshot with time stamps.
+
+\textbf{Retrieval-augmented generation and lexical retrieval.} Retrieval-augmented generation (\textsc{rag}) combines parametric memory with a non-parametric retrieval index \citep{lewis2020rag}. We use a classical lexical ranker, BM25 \citep{robertson2009bm25}, because it is transparent and reproducible, and compare it with an open-web retrieval pipeline. Our frozen-corpus arm is deliberately oracle-like: the corpus is the pool of gold-evidence URLs, so its gold-URL recall is an upper bound rather than a measure of retrieval skill.
+
+\textbf{LLM annotators and agreement.} Using LLMs as judges or annotators is now common \citep{zheng2023judging}. Because annotators here are model instances from different families, we report Cohen's $\kappa$ \citep{cohen1960kappa} and treat post-adjudication agreement as selective rather than independent. We use the same model for all three auditor arms to isolate the effect of evidence.
+
+\section{Data and Annotation}
+
+\subsection{Post selection and sub-claims}
+
+Four batches of Chinese-language X posts about AI research, tools, and industry news were selected in December 2026. v0 (34 posts) is the development batch built from deep-research reports; batch2 (22), batch3 (22; tools/repositories/papers) and batch4 (22; non-tool news/reports/opinion) are replication batches. Each post is decomposed into 5--6 self-contained, checkable sub-claims (facts, numbers, attributions, capabilities, definitions). Table~\ref{tab:gold} summarises sizes and gold-label distributions.
+
+\subsection{Gold labels and materiality gate}
+
+Each sub-claim is labelled against evidence snapshots in one of four classes: \emph{supported} (true as stated under primary sources, no material omission), \emph{qualified} (core fact true but a material condition, protocol, time window, or scope is omitted), \emph{unsupported} (key fact wrong, or conclusion exceeds evidence), and \emph{unverifiable} (no first-hand source retrievable, or opinion only). The rubric (\texttt{audit/SCHEMA.md}, \S6) adds a \emph{materiality gate}: a \emph{qualified} verdict requires that omitting the condition changes whether the claim holds or would mislead a reader; method details and the verifier's own ignorance are not ``omitted conditions''; opinions and unsourced assertions are \emph{unverifiable}. Gold labels were drafted from evidence snapshots by LLM sub-agents and structurally validated; the disputed subset was re-adjudicated. No new sources are added at adjudication time; every revision keeps the previous gold file frozen and writes a new version with a SHA-256 manifest.
+
+\subsection{Blind annotation and adjudication}
+
+For batch2/3/4, a second annotator (a separate model instance) produced blind verdicts from claim + post + evidence snapshot only, without gold labels or model predictions. Agreement is measured by exact four-class accuracy and Cohen's $\kappa$ (Table~\ref{tab:agreement}). Disagreements were adjudicated against the rubric and recorded with per-item decisions. All annotators are model instances, not human experts.
+
+\begin{table}[t]
+\centering
+\caption{Current gold versions (one row per version).}
+\label{tab:gold}
+\small
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llcccc}
+\toprule
+Batch / gold & Posts & Sub-claims & sup / qual / unsup / unver & Majority share & Blind $\kappa$ \\
+\midrule
+v0 v1 & 34 & 141 & 49 / 50 / 25 / 17 & 35.5\% (qual) & --- \\
+batch2 v2.1 (main) & 22 & 121 & 78 / 14 / 12 / 17 & 64.5\% & 0.884 (36 items) \\
+batch2 v3.2 (extended) & 22 & 126 & 78 / 16 / 15 / 17 & 61.9\% & 0.888 (126 items) \\
+batch3 v2.2 & 22 & 131 & 75 / 26 / 6 / 24 & 57.3\% & 0.948$^\dagger$ (131 items) \\
+batch4 v2 & 22 & 132 & 79 / 21 / 4 / 28 & 59.8\% & 0.782 (132 items) \\
+\bottomrule
+\end{tabular}%
+}
+
+\vspace{0.3em}
+\parbox{0.95\linewidth}{\footnotesize $^\dagger$ After two adjudication rounds; pre-adjudication $\kappa$ for batch3 v2 is 0.674 (batch4 v1: 0.697; batch2 v2: 0.586 on 36 items, v3.1: 0.845 on 126 items). v0 has no blind annotation.}
+\end{table}
+
+\section{Experimental Setup}
+
+\subsection{Three auditor arms}
+
+All arms use the same model (\texttt{opencode-go/deepseek-v4.1-flash}; temperature fixed by the gateway; one run per arm), the same system prompt and the same four-class output schema, differing only in the evidence block:
+
+\begin{itemize}
+\item \textbf{Closed-book (CB):} claim text only.
+\item \textbf{Frozen-corpus BM25 (BM25):} top-3 BM25 excerpts (lexical retrieval) from a corpus built from the gold-evidence URL pool of the batch (batch2 v2: 44 docs; batch3 v2: 52 docs; batch4: 55 docs). The corpus is \emph{oracle-like}: its gold-URL recall is an upper bound, not a measure of retrieval skill.
+\item \textbf{Open-web (OW):} the claim text is used as a query; up to six results are fetched, the top-2 pages are retrieved, and the top-3 excerpts are presented as evidence. Queries and pages are timestamped (2026-12-17/18). Engine routing differs by batch (batch3: parallel; batch4: parallel 76 + exa 56 after rate limits; batch2: mixed engines).
+\end{itemize}
+
+\subsection{Metrics and statistics}
+
+The primary metric is \emph{four-class verdict accuracy} (exact match). Because gold verdicts are strongly imbalanced (majority share 35.5--64.5\%), we also report \emph{balanced accuracy} (macro-average of per-class recall), the majority-class baseline, condition-omission recall (keyword micro-averaged; the matching vocabulary is generic and \emph{not comparable across gold versions}), evidence URL validity, and whether the supplied URL matches gold evidence. 95\% CIs are percentile bootstrap intervals clustered by tweet (2,000 resamples); paired differences use the same resampled tweets. Differences are in percentage points (pp). No significance claims are made where a CI includes zero.
+
+\section{Results}
+
+\subsection{Retrieval improves auditing over the closed-book arm}
+
+Table~\ref{tab:acc} and Figure~\ref{fig:acc} show verdict accuracy and balanced accuracy for the five current gold versions. Frozen-corpus retrieval beats closed-book in every batch/version: $+9.2$ pp $[+1.4,+16.7]$ (v0), $+20.7$ $[+13.1,+28.4]$ (batch2 v2.1), $+19.8$ $[+13.0,+26.7]$ (batch2 v3.2), $+19.1$ $[+11.4,+27.3]$ (batch3 v2.2), and $+25.0$ $[+14.4,+36.4]$ (batch4 v2) --- all CIs exclude zero. For the two current replication batches, verdict accuracy rises from 22.9\% to 42.0\% (batch3 v2.2) and from 23.5\% to 48.5\% (batch4 v2). Open-web retrieval also exceeds closed-book in every version except batch3 v2.2, where the CI lower bound is 0.0 ($+9.2$ $[+0.0,+18.5]$).
+
+\begin{table}[t]
+\centering
+\caption{Verdict accuracy (4 classes) with 95\% CI and balanced accuracy, current gold versions. Best accuracy per row in bold.}
+\label{tab:acc}
+\small
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lcccc}
+\toprule
+Gold & Closed-book & Frozen-corpus BM25 & Open-web & Balanced (CB / BM25 / OW) \\
+\midrule
+v0 v1 (n=141) & 19.1\% [11.3, 28.7] & 28.4\% [20.7, 37.0] & \textbf{41.8\%} [33.3, 51.1] & 0.301 / 0.381 / 0.405 \\
+batch2 v2.1 (n=121) & 24.8\% [17.1, 32.8] & \textbf{45.5\%} [36.2, 55.3] & 36.4\% [29.9, 43.0] & 0.380 / 0.564 / 0.342 \\
+batch2 v3.2 (n=126) & 24.6\% [16.9, 32.3] & \textbf{44.4\%} [35.1, 54.3] & 37.3\% [30.1, 44.7] & 0.376 / 0.527 / 0.363 \\
+batch3 v2.2 (n=131) & 22.9\% [15.2, 31.5] & \textbf{42.0\%} [33.6, 50.4] & 32.1\% [25.2, 38.5] & 0.314 / 0.611 / 0.313 \\
+batch4 v2 (n=132) & 23.5\% [14.4, 32.6] & \textbf{48.5\%} [37.1, 59.9] & 44.7\% [35.6, 53.8] & 0.316 / 0.529 / 0.459 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{accuracy_by_gold_version.png}
+\caption{(a) Four-class verdict accuracy for the three arms across current gold versions; dashed lines show the majority-class baseline of each gold version. (b) Balanced accuracy (macro recall). Data from per-batch \texttt{metrics.json}; script \texttt{audit/figures/make\_accuracy\_figure.py}.}
+\label{fig:acc}
+\end{figure}
+
+\subsection{Open-web retrieval does not beat the frozen corpus}
+
+In v0, open-web retrieval outperformed the frozen corpus by $+13.5$ pp $[+4.0,+22.9]$. This did not replicate: open-web minus frozen-corpus was $-9.1$ $[-20.0,+2.5]$ (batch2 v2.1), $-7.1$ $[-17.9,+4.1]$ (batch2 v3.2), $-9.9$ $[-19.9,+0.0]$ (batch3 v2.2), and $-3.8$ $[-15.2,+6.8]$ (batch4 v2) --- all negative point estimates and all CIs include zero. The v0 advantage is the exception, not the rule (Table~\ref{tab:diff}).
+
+\begin{table}[t]
+\centering
+\caption{Paired verdict-accuracy differences (pp, 95\% CI).}
+\label{tab:diff}
+\small
+\begin{tabular}{lccc}
+\toprule
+Gold & Frozen $-$ closed-book & Open-web $-$ closed-book & Open-web $-$ frozen \\
+\midrule
+v0 v1 & $+9.2$ $[+1.4,+16.7]$ & $+22.7$ $[+11.3,+33.6]$ & $+13.5$ $[+4.0,+22.9]$ \\
+batch2 v2.1 & $+20.7$ $[+13.1,+28.4]$ & $+11.6$ $[+2.7,+21.0]$ & $-9.1$ $[-20.0,+2.5]$ \\
+batch2 v3.2 & $+19.8$ $[+13.0,+26.7]$ & $+12.7$ $[+4.0,+21.6]$ & $-7.1$ $[-17.9,+4.1]$ \\
+batch3 v2.2 & $+19.1$ $[+11.4,+27.3]$ & $+9.2$ $[+0.0,+18.5]$ & $-9.9$ $[-19.9,+0.0]$ \\
+batch4 v2 & $+25.0$ $[+14.4,+36.4]$ & $+21.2$ $[+9.8,+32.6]$ & $-3.8$ $[-15.2,+6.8]$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Class imbalance and balanced accuracy}
+
+The majority-class share is 35.5\% (v0), 61.9--64.5\% (batch2), 57.3\% (batch3 v2.2), and 59.8\% (batch4 v2). In every batch after v0 the always-majority baseline exceeds the four-class accuracy of every arm; for example batch4 v2: 59.8\% vs 48.5\% (frozen), 44.7\% (open-web), 23.5\% (closed-book). Balanced accuracy reverses the ranking in favour of frozen-corpus retrieval: 0.611 for batch3 v2.2 (vs 0.314 closed-book, 0.313 open-web, 0.250 majority) and 0.529 for batch4 v2 (0.316 / 0.459 / 0.250). Raw accuracy should not be compared across gold versions; both metrics are reported.
+
+\subsection{Annotation agreement and adjudication}
+
+Table~\ref{tab:agreement} summarises the agreement chain. Blind agreement with gold before adjudication is moderate: $\kappa = 0.674$ (batch3 v2, 131 items) and $\kappa = 0.697$ (batch4 v1, 132 items), both below the 0.8 threshold; batch2's 36-item sample rose from $\kappa = 0.586$ (v2) to 0.884 after adjudication (v2.1), and the full 126 items from $\kappa = 0.845$ (v3.1) to 0.888 (v3.2). Adjudication raised $\kappa$ to 0.882 (batch3 v2.1, 17 adopted / 9 kept), then to 0.948 (batch3 v2.2, after the third-annotator majority re-vote), and to 0.782 for batch4 v2 (7 adopted / 16 kept).
+
+\emph{Important caveat:} the post-adjudication $\kappa$ values are \emph{selective-review agreement} (labels moved toward the annotators' verdicts), not independent reliability estimates. The pre-adjudication values are the honest reliability figures.
+
+\begin{table}[t]
+\centering
+\caption{Agreement chain (blind second annotator vs gold).}
+\label{tab:agreement}
+\small
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lcccl}
+\toprule
+Batch & Blind items & $\kappa$ before adj. & Adjudication & $\kappa$ after adj. \\
+\midrule
+batch2 (36-item sample) & 36 & 0.586 (v2) & 8 revised & 0.884 (v2.1) \\
+batch2 (full) & 126 & 0.845 (v3.1) & 3 revised & 0.888 (v3.2) \\
+batch3 & 131 & 0.674 (v2) & 17 adopted / 9 kept $\to$ 6 flips / 3 kept$^\dagger$ & 0.882 $\to$ 0.948 (v2.2) \\
+batch4 & 132 & 0.697 (v1) & 7 adopted / 16 kept & 0.782 (v2) \\
+\bottomrule
+\end{tabular}%
+}
+
+\vspace{0.3em}
+\parbox{0.95\linewidth}{\footnotesize $^\dagger$ batch3 v2.1 adopted 17 of 26 disagreements; the 9 retained items were then re-voted by two third annotators (Qwen4-35B-A3B 9/9; Kimi-K3.1-Pro 7/9) under a majority rule (Appendix~A), flipping 6 and keeping 3.}
+\end{table}
+
+\subsection{Evidence-chain measures}
+
+For batch3 v2.2, the fraction of claims with $\geq 1$ valid evidence URL is 4.6\% (CB), 79.4\% (frozen), 93.9\% (open-web); the fraction of supplied URLs matching gold evidence is 1.7\%, 69.4\%, 22.3\%; URL validity is 100.0\%, 97.3\%, 97.4\%; keyword condition recall is 76.0\%, 86.0\%, 86.0\%. Batch4 v2 shows the same ordering: claims with a valid URL 2.3\% / 79.5\% / 97.0\%; gold-match 0.0\% / 75.0\% / 24.2\%; URL validity 100.0\% / 100.0\% / 94.1\%; condition recall 59.7\% / 69.4\% / 64.5\%. The frozen arm's gold-URL match rate reflects its oracle-like corpus, not retrieval skill (Table~\ref{tab:evidence}).
+
+\begin{table}[t]
+\centering
+\caption{Evidence-chain metrics (CB / frozen / open-web).}
+\label{tab:evidence}
+\small
+\begin{tabular}{lcc}
+\toprule
+Metric & batch3 v2.2 & batch4 v2 \\
+\midrule
+Claims with $\geq 1$ valid evidence URL & 4.6\% / 79.4\% / 93.9\% & 2.3\% / 79.5\% / 97.0\% \\
+Supplied URL matches gold evidence & 1.7\% / 69.4\% / 22.3\% & 0.0\% / 75.0\% / 24.2\% \\
+Supplied URL validity & 100.0\% / 97.3\% / 97.4\% & 100.0\% / 100.0\% / 94.1\% \\
+Condition recall (keyword micro) & 76.0\% / 86.0\% / 86.0\% & 59.7\% / 69.4\% / 64.5\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Sensitivity to gold versions}
+
+Table~\ref{tab:sensitivity} (Appendix~B) lists all intermediate gold versions (batch3 v1/v2/v2.1/v2.2; batch4 v1/v2). The qualitative conclusions are stable: frozen-corpus retrieval is always highest; the open-web advantage exists only in v0. Adjudication can change absolute accuracy by several points (e.g., batch3 retrieval 45.8\% in v1 vs 42.0\% in v2.2), which is why version and manifest are reported with every result.
+
+\section{Discussion}
+
+Our results support a narrow but consistent claim: lexical retrieval over a curated evidence corpus improves LLM claim auditing over a closed-book model, across four batches and five gold versions. The effect is not marginal: $+9.2$ to $+25.0$ pp on four-class accuracy, and the retrieval arm has the highest balanced accuracy in every later batch. The benefit is consistent with a simple mechanism: the closed-book model defaults to \emph{unverifiable}; in batch4 v2, 76 of 132 claims fall into the over-rejection category \texttt{overreject\_supported}, versus 49 with retrieval. Retrieved excerpts provide the missing number, attribution, or scope condition.
+
+The negative result is equally important: open-web retrieval is not a substitute for the frozen corpus in this setting. Open-web answers are noisier, cite secondary pages, and return fewer gold-URL matches (24.2\% vs 75.0\% in batch4 v2); its verdict accuracy is close to but below the frozen arm in every batch after v0. Because the frozen corpus is constructed from the gold-evidence pool, however, this is an upper bound for the frozen arm, not a deployment recommendation for real-world auditing.
+
+Finally, the annotation audit constrains what can be claimed: blind agreement is below the conventional 0.8 threshold in both batch3 and batch4. Raising $\kappa$ by adjudicating disagreements makes the benchmark more internally coherent but also more circular. We therefore report pre- and post-adjudication agreement side by side and treat the pre-adjudication values as the reliability of the rubric as applied by an independent annotator.
+
+\section{Limitations}
+
+\begin{enumerate}
+\item \textbf{Small samples.} 22--34 posts and 121--141 sub-claims per batch; CIs are wide and clustered by post. The 36-item batch2 agreement sample is particularly small.
+\item \textbf{Model annotators, not humans.} Second/third annotators and gold drafting were done by LLM instances; no human-expert annotation has been collected. $\kappa$ is a model--model agreement statistic.
+\item \textbf{Selective adjudication.} Post-adjudication $\kappa$ (0.782--0.948) is not an independent agreement estimate; pre-adjudication $\kappa$ (0.674--0.697 for batch3/4) is the honest number. Third annotators were also models (Qwen4-35B-A3B; Kimi-K3.1-Pro, 7/9 due to two API failures).
+\item \textbf{Oracle-like frozen corpus.} The corpus is the pool of gold-evidence URLs; its gold-URL recall is an upper bound.
+\item \textbf{Keyword condition recall.} The match vocabulary is generic; condition recall is not comparable across gold versions.
+\item \textbf{Single model, single run.} One model, one run per arm; the gateway fixes temperature; no multi-seed variance estimates.
+\item \textbf{Time-point numbers.} All counts, rankings and monetary figures reflect retrieval snapshots on 2026-12-17/18.
+\item \textbf{Heterogeneous open-web engines.} batch3 uses parallel throughout; batch4 uses parallel 76 + exa 56 after rate limits; batch2 mixes three engines.
+\item \textbf{Gold drafting.} Gold sub-claims were drafted by four parallel sub-agents and structurally validated; only adjudicated subsets were independently re-read. 109 of 132 batch4 claims and most batch3 claims were not line-by-line human-checked.
+\end{enumerate}
+
+\section{Ethics and Data Availability}
+
+All posts are public X posts; only their text and public URLs are used; no private data. Evidence snapshots are retained locally with retrieval timestamps. No human subjects were involved; annotator instances are LLMs and their outputs are not human judgments. Code and data are under \path{notes/xlinks-20261217/audit/}: \path{run_baselines.py}, \path{score.py}, \path{retrieve_openweb.py}, \path{batch3/reclassify_v2_2.py}, \path{batch4/reclassify_v2.py}, \path{batch3/agreement_v2_2.py}, \path{batch4/agreement_v2_2.py}. Reproducibility commands are in Appendix~C and in each batch's \texttt{SUMMARY} file. [TODO: licence and funding statements.]
+
+\appendix
+
+\section{Third-Annotator Review of Retained Disagreements (batch3 and batch4)}
+
+\paragraph{Batch3.} After batch3 v2.1 (17 of 26 disagreements adopted, 9 retained), two third annotators from other model families reviewed the 9 retained items independently: Qwen4-35B-A3B (9/9) and Kimi-K3.1-Pro (7/9; B3031 returned HTTP 503, B3104 HTTP 502). Against the retained v2.1 gold, Qwen agreed on 2/9 (B3012, B3104), agreed with the blind annotator B on 6/9, and disagreed with both on one (B3069); $\kappa$(Qwen, gold) $=-0.34$, $\kappa$(Qwen, B) $=0.41$. Kimi agreed with gold on 2/7 and with B on 4/7; on the 7 overlapping items the two third annotators agreed on 6/7. Under a pre-specified majority rule over \{v2.1 gold, B, Qwen, Kimi\} (ties kept the current label), six items flipped (B3031, B3129 $\to$ supported; B3071, B3105, B3116 $\to$ qualified; B3069 $\to$ unsupported) and three were retained (B3010 tie; B3012; B3104), giving batch3 v2.2 ($\kappa = 0.948$ with B). Full decisions: \texttt{batch3/DECISIONS\_v2\_2.md}.
+
+\paragraph{Batch4.} The same third annotator (Qwen4-35B-A3B) reviewed the 16 disagreements retained in batch4 v2 (gold $\ne$ B). It agreed with v2 gold on 6/16 (37.5\%, $\kappa=0.09$), with B on 7/16 (43.8\%, $\kappa=0.25$), and with neither on 3 items. Its verdict distribution (qualified 6, supported 4, unverifiable 3, unsupported 3) differs from both. If the batch3 v2.2 majority rule were applied to \{v2 gold, B, Qwen\}, 7 of 16 items would flip (B4002 $\to$ supported; B4007 $\to$ unverifiable; B4035 $\to$ qualified; B4072 $\to$ unsupported; B4074 $\to$ unverifiable; B4085 $\to$ supported; B4116 $\to$ supported) and 9 would be retained (three of them with three-way ties: B4045, B4095, B4104). All seven flips agree with B, so batch4 shows the same tendency as batch3: the third-annotator majority favours B over gold. However, we did not materialise a batch4 v3; the gold remains batch4 v2, and these are forecasts only. Details: \texttt{batch4/THIRD\_ANNOTATOR\_KEPT16.md}.
+
+\section{Gold-Version Sensitivity (All Versions)}
+
+\begin{table}[h]
+\centering
+\caption{Verdict accuracy across all gold versions (balanced accuracy in parentheses: CB / BM25 / OW).}
+\label{tab:sensitivity}
+\small
+\begin{tabular}{llcccc}
+\toprule
+Batch / gold & n & Majority & CB & BM25 & OW \\
+\midrule
+batch3 v1 & 131 & 49.6\% & 24.4\% & 45.8\% & 38.9\% \\
+batch3 v2 & 131 & 51.1\% & 22.1\% & 42.7\% & 37.4\% \\
+batch3 v2.1 & 131 & 58.0\% & 22.9\% & 39.7\% & 32.1\% \\
+batch3 v2.2 & 131 & 57.3\% & 22.9\% & 42.0\% & 32.1\% \\
+batch4 v1 & 132 & 56.1\% & 23.5\% & 47.0\% & 44.7\% \\
+batch4 v2 & 132 & 59.8\% & 23.5\% & 48.5\% & 44.7\% \\
+\bottomrule
+\end{tabular}
+
+\vspace{0.3em}
+\parbox{0.95\linewidth}{\footnotesize Balanced accuracy: batch3 v1 0.255 / 0.647 / 0.457; v2 0.253 / 0.502 / 0.440; v2.1 0.313 / 0.586 / 0.313; v2.2 0.314 / 0.611 / 0.313; batch4 v1 0.314 / 0.511 / 0.454; v2 0.316 / 0.529 / 0.459. Sources: \texttt{audit/batch3/results\_v*/metrics.json}, \texttt{audit/batch4/results*/metrics.json}, \texttt{supplement.json}.}
+\end{table}
+
+\section{Reproducibility Commands}
+
+\small
+\begin{verbatim}
+cd notes/xlinks-20261217/audit
+python3 batch3/reclassify_v2_2.py
+python3 batch3/validate_batch3.py batch3/claims_batch3_v2_2.jsonl
+python3 batch3/agreement_v2_2.py claims_batch3_v2_2.jsonl agreement_full_v2_2.json \
+    blind_annotation_b_full.jsonl
+python3 score.py --claims batch3/claims_batch3_v2_2.jsonl \
+    --results-dir batch3/results_v2_2 --runs-dir batch3/runs_v2
+python3 batch3/supplement.py --claims claims_batch3_v2_2.jsonl \
+    --runs-dir runs_v2 --out results_v2_2/supplement.json
+python3 batch4/reclassify_v2.py
+python3 batch4/validate_batch4.py batch4/claims_batch4_v2.jsonl
+python3 batch4/agreement_v2_2.py claims_batch4_v2.jsonl agreement_full_v2.json \
+    blind_annotation_b_full.jsonl
+python3 score.py --claims batch4/claims_batch4_v2.jsonl \
+    --results-dir batch4/results_v2 --runs-dir batch4/runs
+python3 batch4/supplement.py --claims claims_batch4_v2.jsonl \
+    --runs-dir runs --out results_v2/supplement.json
+python3 figures/make_accuracy_figure.py
+\end{verbatim}
+\normalsize
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\end{document}

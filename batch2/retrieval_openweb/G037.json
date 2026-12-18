@@ -1,0 +1,51 @@
+{
+ "id": "G037",
+ "query": "INTACT-JEPA 平均任务成功率 95.61%。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T17:59:14+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GitHub - zju3dv/INTACT-JEPA: INTACT: Isomorphic Intent-to-Action Learning for Search-Free World Models. · GitHub",
+   "url": "https://github.com/zju3dv/INTACT-JEPA",
+   "snippet": "* **[2026-09-14] Evaluation and model update:** Fixed duplicate previous-action insertion during actor-backed evaluation. Under the corrected causal-history protocol, task-specific E1 INTACT reaches **95\\.61 +/- 0.59%** Official Direct macro SR and **96\\.58 +/- 0.44%** with optional Guarded A. We al"
+  },
+  {
+   "title": "INTACT-JEPA: from a goal image to the next move | Nexuain",
+   "url": "https://nexuain.com/blog/intact-jepa-goal-image-direct-robot-control",
+   "snippet": "This is a robotics [preprint, version 2 dated December 3, 2026](https://arxiv.org/html/2607.26056v2) . We found no public record of venue acceptance or independent replication of the reported results. The experiments are the authors', not runs we performed. No public evidence ties INTACT to the vira"
+  },
+  {
+   "title": "INTACT | Intent-to-Action Learning",
+   "url": "https://zju3dv.github.io/INTACT-JEPA/",
+   "snippet": "The relation between latent intent families and their action families survives direct readout."
+  },
+  {
+   "title": "INTACT-JEPA：从一张目标图，到机器人下一步怎么动 | Nexuain",
+   "url": "https://nexuain.com/blog/intact-jepa-goal-image-direct-robot-control?lang=zh",
+   "snippet": "给机器人一帧当前画面、一张目标图，INTACT 就能直接给出动作，不必先从数千套方案里挑选。四项仿真任务说明了这种做法为什么值得研究；真实机器人的结果，适用范围要窄得多。"
+  },
+  {
+   "title": "INTACT-JEPA/README_CN.md at main · zju3dv/INTACT-JEPA · GitHub",
+   "url": "https://github.com/zju3dv/INTACT-JEPA/blob/main/README_CN.md",
+   "snippet": "## 最新动态"
+  },
+  {
+   "title": "Robotics_Notebooks/wiki/entities/paper-intact.md at main · ImChong/Robotics_Notebooks · GitHub",
+   "url": "https://github.com/ImChong/Robotics_Notebooks/blob/main/wiki/entities/paper-intact.md",
+   "snippet": "## 核心信息"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/zju3dv/INTACT-JEPA",
+   "status": 200,
+   "text": "GitHub - zju3dv/INTACT-JEPA: INTACT: Isomorphic Intent-to-Action Learning for Search-Free World Models. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} zju3dv INTACT-JEPA Repository navigation Code Issues Pull requests Actions Security and quality Insights More items INTACT-JEPA Public Notifications You must be signed in to change notification settings Fork 205 ( 205 ) Star 1.2k ( 1.2k ) You must be signed in to star a repository About INTACT: Isomorphic Intent-to-Action Learning for Search-Free World Models. zju3dv.github.io/INTACT-JEPA/ Topics goal-conditioned-control imitation-learning jepa latent-dynamics model-predictive-control pytorch representation-learning robot-learning robotics world-models Resources Readme MIT license Contributing Contributing Cite this repository Activity Custom properties Stars 1.2k stars Watchers 15 watching Forks 205 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 5 Commits 5 Commits Folders and files Name Name Last commit message Last commit date .github .github assets assets checkpoints checkpoints config config docs docs paper_runtime paper_runtime results results scripts scripts tests tests third_party third_party tools tools .env.example .env.example .gitattr"
+  },
+  {
+   "url": "https://nexuain.com/blog/intact-jepa-goal-image-direct-robot-control",
+   "status": 200,
+   "text": "INTACT-JEPA: from a goal image to the next move | Nexuain Skip to content Nexuain Home Services Pricing Blog FAQ Contact Request a technical review Home Blog INTACT-JEPA: from a goal image to the next move AI-Native Engineering INTACT-JEPA: from a goal image to the next move The debate on X raises a useful question: what can a world model that learns to act actually do today? Published 2026-12-16 8 min read JEPA robotics evaluation Conceptual illustration. The debate on X raises a useful question: what can a world model that learns to act actually do today? The evidence is not in the December 13 announcement. It is in what the INTACT authors had already released: a method, code, and a narrowly scoped test on a real robot. In this article JEPA from the ground up: three ideas From predicting an image region to proposing a move Two questions with the same demonstrated answer Direct chooses; the forward model imagines what follows What 95.61% and the milliseconds actually measure A goal image shows the destination, not the route What a team could use without treating a prototype as a product Give a robot a view of where it is and a picture of where it should end up. INTACT learns to propose a move without ranking thousands of plans. Four simulated tasks show why the idea is promising; the real-robot evidence is much narrower. A camera looks down on a T-shaped piece. The target photo shows the same piece a few centimetres to one side, rotated. No arrow tells the robot where to push: should it approach from the left, go around, or push a corner first? One approach simulates many action sequences and picks the one whose predicted outcome is closest to the target. INTACT takes a different approach: teach the model to answer its deployment-time question, “Given what I see and where I want to go, what move should I make now?” This is a robotics preprint, version 2 dated December 3, 2026 . We found no public record of venue acceptance or independent replication of the reported results. The experiments are the authors', not runs we performed. No public evidence ties INTACT to the viral December 13 claim. Imagine two arms asked to leave a cup on the same mark. One compares predicted trajectories before choosing a move; the other learns to propose a move directly from the current scene and goal. Both can look again and adjust. Having a goal and acting step by step are not competing approaches. The difference is how each chooses its action. This analogy was inspired by an animation by Fries based on a third-party project ; it is not footage of INTACT or evidence that the controller follows changes to spoken instructions. JEPA from the ground up: three ideas 1. Encode. Given two photos of a workbench, the key change may be the position of a part rather than a passing reflection. An encoder maps input to a learned vector, called an embedding . It is not a written description or a list of objects. 2. Predict a representation. A typical autoregressive LLM learns to"
+  }
+ ]
+}

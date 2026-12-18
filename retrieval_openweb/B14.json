@@ -1,0 +1,51 @@
+{
+ "id": "B14",
+ "query": "明天炒机器人云大脑！（图中列七家 A 股公司与 JEPA 的关系）",
+ "engine": "exa",
+ "retrieved_at": "2026-12-17T14:15:59+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "jepa概念股-火头军股票博客",
+   "url": "https://www.sanhuba.cn/post/f7-c0-58513.html",
+   "snippet": "# jepa概念股  2026-12-15 13:39:40 1℃  具脑磐石成立于2025年，以类脑智能为底层范式，构建面向真实物理世界的认知世界模型（Cognitive World Model）。公司由“华为具身大脑一号位”朱森华创立并担任CEO，他长期专注AI与脑认知交叉研究，曾在中山大学从事计算机与AI研究，博士毕业于宾夕法尼亚大学认知神经科学专业，并于中科院脑与认知科学国家重点实验室完成博士后研究。"
+  },
+  {
+   "title": "JEPA\"彻底解决\"传闻之后：机器人与端侧两条推演线，谁在受益、谁被重估-火头军股票博客",
+   "url": "https://www.sanhuba.cn/post/d8-45-58743.html",
+   "snippet": "# JEPA\"彻底解决\"传闻之后：机器人与端侧两条推演线，谁在受益、谁被重估  2026-12-16 17:00:39 1℃ 摘要结论"
+  },
+  {
+   "title": "JEPA核心梳理 全称联合嵌入预测架构，传统大模型路线或被颠覆",
+   "url": "https://m.gelonghui.com/p/7774598",
+   "snippet": "# JEPA核心梳理 JEPA（Joint Embedding Predictive Architecture，联合嵌入预测架构）是Meta首席AI科学家Yann LeCun提出的非生成式AI架构，通过在潜空间预测物理状态进行学习，区别于依赖词元自回归的传统大语言模型（LLM）。 产业链核心受益方向包括：技术路线映射（JEPA/世界模型直接布局）、具身感知与3D视觉、物理仿真与工业世界模型、数据采集与端侧AI四大方向。"
+  },
+  {
+   "title": "市场炒作JEPA：印奇的千里科技一字涨停、因开源智驾WA-JEPA-电子工程专辑",
+   "url": "https://www.eet-china.com/mp/a547105.html",
+   "snippet": "原创 车智 2026-12-16 20:17  北京时间 12月 16日， A股市上市公司千里科技（ 601777.SZ）一字板开盘，全天封死在涨停板，表现非常强势。 原因是市场在炒作 JEPA（联合嵌入预测架构），而千里科技旗下的千里智驾开源了 WA-JEPA，也就是面向自动驾驶场景的世界-动作模型，是国内少数公开落地 JEPA范式模型的上市公司，用于智驾仿真与规划，依托吉利有车端量产的基础。"
+  },
+  {
+   "title": "韭研公社-研究优选-最新热度",
+   "url": "https://www.jiuyangongshe.com/study_hot/1_none",
+   "snippet": "潘玮柏迷弟 2026-12-16 13:34:57 世纪华通（002602）直接参股孙俊涵所在3D世界模型公司上海影溯智能科技股份，A股独一份"
+  },
+  {
+   "title": "_股市实战(gssz)股吧_东方财富网股吧",
+   "url": "https://gubaposthk.eastmoney.com/news,gssz,1810999490.html",
+   "snippet": "炒谷养娃2007 发表于 2026-12-16 13:52:40 发布于 湖北  [财富号评论吧] JEPA核心梳理 全称联合嵌入预测架构，传统大模型路线或被颠覆 JEPA核心梳理"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.sanhuba.cn/post/f7-c0-58513.html",
+   "status": 0,
+   "text": ""
+  },
+  {
+   "url": "https://www.sanhuba.cn/post/d8-45-58743.html",
+   "status": 200,
+   "text": "[truncated to 8000 characters]"
+  }
+ ]
+}

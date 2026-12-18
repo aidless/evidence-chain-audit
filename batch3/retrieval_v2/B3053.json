@@ -1,0 +1,25 @@
+{
+ "id": "B3053",
+ "query": "整个架构并不复杂：CPU 实例负责 Agent……",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D023",
+   "url": "https://builder.aws.com/content/3Ml3cwNlOjuiiQ5pmE84jFCyeT9/open-source-protein-binder-design-with-langchain-deep-agents-and-langsmith",
+   "score": 24.092,
+   "excerpt": "llars and huge amounts of trial and error trying to design synthetic binders, but protein interactions are incredibly complex and hard to predict. ﻿ This has driven interest in using AI agents to coordinate these campaigns entirely using computational tools, sending promising candidates for actual synthesis and lab screening. A recent report by researchers at Anthropic showed that, given 24 hours of time on a GPU to run protein design models, Claude could design binders with high ipSAE and DockQ scores, two metrics shown to predict the likelihood that a candidate binder will actually attach to its target protein in the lab. ﻿ However, closed-weight models like Claude are usually more expensive than open ones , and their safety guardrails on usage for biology-related tasks like protein design can also sometimes refuse harmless requests. Their harnesses, such as Claude Science, are also closed source and therefore can't be modified or adapted by users. We wanted to see if open-weight models running on a modern open-source harness could successfully coordinate protein binder design campaigns. ﻿ Architecture ﻿ To test this, we created an agentic protein binder design platform deployed on AWS. ﻿ ﻿ Figure 1: Architecture of our design platform on AWS. ﻿ An agent controller running on a CPU-only Amazon EC2 instance utilizes LangChain's Deep Agents harness, making calls to open-weight "
+  },
+  {
+   "doc_id": "D035",
+   "url": "https://qiita.com/WiseYaroslav28/items/c0e8ebf7df78a58d574b",
+   "score": 17.404,
+   "excerpt": "avity Features (Toolkit) **を作り始めたのは、私と息子のためだけの小さなオープンソースのサイドプロジェクトでした。主にネイティブUIのローカライズと、コンパクションが走る前の穏やかなコンテキストモニターが目的でした。しかしこの1ヶ月でプロジェクトは大きく成長し（Windows、macOS、Linuxを合わせて v3.9.1 の初日だけで500人以上のユーザーがアップデートしてくれました）、クラウドに依存せず、完全ローカルでこの2つのエージェントのボトルネックをきちんとした形で解決することにしました。 🎬 デモ動画（4:38・日本語を含む12言語の音声＆字幕対応）: ▶ YouTubeで視聴する 履歴をクラウドに送信せず、エージェントにローカルの脳を与える まず私の中で譲れなかった1つ目の鉄則は、クラウドへのデータ送信を完全にゼロにすることでした。IDEのチャット履歴には、プライベートなコード、アーキテクチャのトレードオフ、未完成のアイデアが詰まっています。昨日の修正を思い出すためだけに、それらをサードパーティのベクトルDBに預けるというのは、どうにも腑に落ちませんでした。 2つ目の制約は、ベースのインストールサイズをコンパクトに保つことでした。軽量なIDEツールキットの中に200MBもあるニューラルネットワークを同梱してしまうと、単に高速なキーワード検索やUIの微調整だけを求めているすべてのユーザーに負担をかけてしまいます。 そこで私たちは、 node:sqlite をベースにして、ローカルMCPメモリエンジンをレイヤー構造で構築しました。 瞬時の語彙ベース検索（約15ms）： SQLiteの FTS5 BM25+ が常時稼働し、ステミング、ストップワードの処理、 AND → OR のソフトフォールバック、ワークスペースや直近アクセスのブースト、そして32MBを超える巨大なチャット履歴の処理を、何事もなかったかのように軽々とこなします。 3msで動く会話リレーション・グラフ（ memory_graph.js ）： 「何を」言ったかではなく、「どのファイル」を触ったかだけ覚えているということはよくあります。このわずか約1.2MBのローカルSQLiteグラフは、2,000件以上の会話をコンマ数秒でスキャンし、編集されたファイルの共有や、バックティックで囲まれたコードシンボル、 conversation:// リンクなどを通じてスレッド同士を結び付けます。 完全オフライン対応のオプショナルなONNXセマンティック検索（ memory_vectors.js ）： デフォルトでは容量はゼロバイトです。本質的な意味の理解や、共通のキーワードが一切ない自然な言葉でのクロスリンガル検索を行いたい場合は、 (i) → Search タブのスイッチを1つ切り替えるだけで、 Xenova/multilingual-e5-small （約130MB）または onnx-community/embeddinggemma-300m-ONNX （約210MB）を独立したローカルフォルダにダウンロードできます。検索結果はキャリブレーションされたハイブリッドRRFによって融合され、CPU上で完全にオフライン実行され、ワンクリックできれいに削除できます。 ここで"
+  },
+  {
+   "doc_id": "D037",
+   "url": "http://www.tup.tsinghua.edu.cn/booksCenter/book_11491001.html",
+   "score": 12.946,
+   "excerpt": "师申领样书 首页 > 图书 > 图书详情 --> --> AI智能体核心技术剖析与实践 本书系统剖析AI智能体构建原理，涵盖RAG、提示词、认知架构、微调等关键技术，助你打造真正能落地的智能Agent！ 作者：李国江 定价：99元 印次：1-1 ISBN：9787302725589 出版日期：2026.09.01 印刷日期：2026.08.20 图书责编：赵军 图书分类：零售 电子书 在线购买 京东 天猫 电子书 分享 内容简介 作者简介 前言序言 资源下载 查看详情 查看详情 查看详情 随着AI智能体技术的发展，人工智能正从被动响应的“知识生成者”，逐步向具备感知、规划、执行与反馈能力的“自主行动者”实现跨越式演进，深刻重塑各行业的生产力范式。《AI智能体核心技术剖析与实践》立足理论与实践双重维度，系统性拆解AI智能体核心技术体系，为读者提供从基础理论到产业落地的完整知识框架与可遵循的实战指南。 《AI智能体核心技术剖析与实践》以Transformer架构为起点，系统梳理以GPT系列为代表的大语言模型（LLM）的技术发展脉络，深入剖析AI智能体的核心构建模块，并分析Function Calling（函数调用）、MCP等关键技术在Agent能力实现中的作用。同时，《AI智能体核心技术剖析与实践》聚焦工程实践，重点讲解LangChain、LangGraph、AutoGen等主流Agent开发框架，并结合企业级知识问答等典型场景，引导读者掌握生产级智能体的完整构建方法；在此基础上，进一步探讨多智能体协作机制、通信协议以及大模型微调与对齐等关键技术，并展望AI智能体对SaaS生态及企业软件体系的重塑趋势。 《AI智能体核心技术剖析与实践》内容兼顾技术原理与实践价值，适合开发者、产品经理及技术负责人阅读。《AI智能体核心技术剖析与实践》清晰地梳理了智能体技术演进路线图与实战方案，助力读者把握行业趋势，抢占智能体技术发展的先机。 李国江，毕业于东北林业大学计算机科学与技术专业。先后任职于百度、猎豹移动、好未来、掌阅科技等互联网企业，历任资深研发工程师、开发主管等岗位。拥有十余年行业从业经验，对 Python、Java、Golang、大数据、AI、大模型、智能体、Vibe Coding、工作流等技术有着深入研究。撰写的大模型相关文章荣获 ITPUB?IT 新媒体影响力年度优秀文章奖，同时获评阿里云开发者社区专家博主。 前 言 为什么要写这本书 2025年被业界公认为“AI Agent爆发元年”。从GPT-3论文中展示的惊人少样本能力，到ChatGPT引爆全民对话热潮，再到AI Agent能够自主调用工具、规划行程、编写代码，甚至完成一个完整的商业闭环——一路演进之下，我意识到，一场深刻的技术变革已然到来。人工智能不再只是回答问题的“大脑”，而是正在生长出能够感知并改变世界的“手与脚”。 然而，AI Agent的技术栈极其庞杂。从底层的Transformer架构，到高级的思维链（CoT）推理，再到复杂的多智能体协作协议，学习者极易迷失在层出不穷的新概念和碎片化信息之中。初学者面对浩如烟海的论文和开源项目，往往不知从何入手；一线开发者希望构建生产级Agent应用，却发现需要掌握模型选型、工具集成、流程编排、记忆管理等多方面的工程化能力；技术决策者则在寻找一张清晰的路"
+  }
+ ]
+}

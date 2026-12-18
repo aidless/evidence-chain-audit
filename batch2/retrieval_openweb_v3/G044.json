@@ -1,0 +1,51 @@
+{
+ "id": "G044",
+ "query": "Jane Street 是华尔街量化机构（简街资本）。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T17:59:04+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Overview :: Jane Street",
+   "url": "https://janestreet.com/what-we-do",
+   "snippet": "# Trading.  "
+  },
+  {
+   "title": "Home :: Jane Street",
+   "url": "https://www.janestreet.com/",
+   "snippet": "# SOLVING THE PUZZLE OF GLOBAL MARKETS"
+  },
+  {
+   "title": "梁文锋同行赚了2000亿 - 21经济网",
+   "url": "https://www.21jingji.com/article/20260506/herald/12146ef0e6b22a5d06129959a213d7fa.html",
+   "snippet": "# 梁文锋同行赚了2000亿"
+  },
+  {
+   "title": "Jane Street | LinkedIn",
+   "url": "https://linkedin.com/company/jane-street-global",
+   "snippet": "Jane Street’s cover photo"
+  },
+  {
+   "title": "Who We Are :: Jane Street",
+   "url": "https://www.janestreet.com/who-we-are",
+   "snippet": "# Established in 2000. Evolving ever since."
+  },
+  {
+   "title": "Wikipedia https://en.wikipedia.org Jane Street Capital",
+   "url": "https://en.wikipedia.org/wiki/Jane_Street_Capital",
+   "snippet": "# Jane Street Capital"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://janestreet.com/what-we-do",
+   "status": 200,
+   "text": "Overview :: Jane Street Jane Street Group, LLC uses cookies and similar technologies, including third-party cookies, on this Site to provide basic functionalities and perform analytics. You may accept or decline cookies by selecting “Accept” or “Reject”. For information regarding our cookie practices, see Jane Street’s Ad and Cookie Policy . Accept All Reject All WHO WE ARE WHAT WE DO THE LATEST CULTURE JOIN JANE STREET mobile navigation menu toggle CLIENT OFFERING GLOBAL CAPITAL MARKETS BENEFITS OUR OFFICES STREET VIEW PUZZLES DEPARTMENTS OPEN ROLES PROGRAMS AND EVENTS INTERNSHIPS INTERVIEWING Who We Are What We Do OVERVIEW CLIENT OFFERING GLOBAL CAPITAL MARKETS The Latest Culture OVERVIEW BENEFITS OUR OFFICES STREET VIEW PUZZLES Join Jane Street OVERVIEW DEPARTMENTS OPEN ROLES PROGRAMS AND EVENTS INTERNSHIPS INTERVIEWING CONTACT US Disclosures & Policies Privacy Fraud and Impersonation Warnings Trading. Research. Tech. We are a global liquidity provider and trading firm that uses sophisticated quantitative analysis and a deep understanding of market mechanics to help keep prices consistent and reliable. At Jane Street, our work blends human intuition — earned through more than twenty years of experience — with cutting-edge research. Our style is both rigorous and pragmatic. Depending on the problem, we might draw on large-scale machine learning, domain expertise, or pen-and-paper mathematics. We’re a firm of puzzle solvers on and off the clock. At the heart of global markets. Our global presence allows us to trade continuously on more than 200 electronic exchanges and other venues, making us one of the world’s largest market makers. Jane Street became known for its expertise in domestic and international ETFs, but our trading has grown significantly since our early days. Today, we are major players in the Equities, Bonds, and Options markets, among others . Whether it’s in New York, London, Hong Kong, Singapore, or Amsterdam, standing on a Jane Street trading floor feels like being at the center of something much bigger — a lively, cross-continental exchange of ideas. Drawing on machine learning to advance quantitative research. Trading serves as a unique, rapid-feedback platform for ML experimentation, allowing us to incorporate new ideas with relatively little friction. Machine learning has been a key part of Jane Street’s work from the beginning; we’ve leveraged a variety of modeling techniques since our founding in 2000. The depth of our reliance on these models has grown dramatically in the last few years as we’ve adopted ever more sophisticated techniques to improve and inform our trading. Traders and researchers at Jane Street build models, strategies, and systems that price and trade a variety of financial instruments. We analyze large datasets using a variety of machine learning techniques, exploring the latest theory and pushing beyond existing performance limits. Machine learning at Jane Street Technical to the core. Technology is ce"
+  },
+  {
+   "url": "https://www.janestreet.com/",
+   "status": 200,
+   "text": "Home :: Jane Street Jane Street Group, LLC uses cookies and similar technologies, including third-party cookies, on this Site to provide basic functionalities and perform analytics. You may accept or decline cookies by selecting “Accept” or “Reject”. For information regarding our cookie practices, see Jane Street’s Ad and Cookie Policy . Accept All Reject All WHO WE ARE WHAT WE DO THE LATEST CULTURE JOIN JANE STREET mobile navigation menu toggle CLIENT OFFERING GLOBAL CAPITAL MARKETS BENEFITS OUR OFFICES STREET VIEW PUZZLES DEPARTMENTS OPEN ROLES PROGRAMS AND EVENTS INTERNSHIPS INTERVIEWING Who We Are What We Do OVERVIEW CLIENT OFFERING GLOBAL CAPITAL MARKETS The Latest Culture OVERVIEW BENEFITS OUR OFFICES STREET VIEW PUZZLES Join Jane Street OVERVIEW DEPARTMENTS OPEN ROLES PROGRAMS AND EVENTS INTERNSHIPS INTERVIEWING CONTACT US Disclosures & Policies Privacy Fraud and Impersonation Warnings SOLVING THE PUZZLE OF GLOBAL MARKETS Jane Street is a research-driven trading firm where curious people work together on deep problems. Join us We commit our capital, global reach, technology, and expertise to help institutions meet their trading goals. Partner with us Machine learning at Jane Street We believe deep learning is the future of quantitative trading. Learn more Our people, our culture Discover who we are, and how we collaborate. Learn more Technical to the core We build low-latency networks, hack compilers and design distributed systems. Learn more Start your future at Jane Street Strengthen your problem-solving skills with real-world challenges and a supportive community. Immersive internships Direct mentorship, real-world projects, and a week abroad. Events Meet-ups with puzzles, tech talks, games, and more. Multi-day programs Scholarships and stipends for learners of all stages. See the thinking behind our work In depth discussions of every layer of the tech stack. podcast blog Who We Are What We Do The Latest Culture Join Jane Street Contact Us 简体中文 | Disclosures and Policies | Privacy | Cookies | Fraud and Impersonation Warnings Jane Street is an Equal Opportunity Employer © 2026 Jane Street Group, LLC. All rights reserved. Services are provided in the U.S. by Jane Street Capital, LLC and Jane Street Execution Services, LLC, each of which is a SEC-registered broker dealer and member of FINRA ( www.finra.org ). Regulated activities are undertaken in Europe by Jane Street Financial Limited, an investment firm authorized and regulated by the U.K. Financial Conduct Authority, and Jane Street Netherlands B.V., an investment firm authorized and regulated by the Netherlands Authority for the Financial Markets ( Autoriteit Financiële Markten ), and in Hong Kong by Jane Street Hong Kong Limited, a regulated entity under the Hong Kong Securities and Futures Commission (CE No. BAL548). Each of these entities is a wholly owned subsidiary of Jane Street Group, LLC. This material is provided for informational purposes only and does not constitute an offe"
+  }
+ ]
+}

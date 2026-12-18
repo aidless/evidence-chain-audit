@@ -1,0 +1,51 @@
+{
+ "id": "B3054",
+ "query": "PDFMathTranslate 是一个开源项目。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:24:53+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GitHub - PDFMathTranslate/PDFMathTranslate: [EMNLP 2025 Demo] PDF scientific paper translation with preserved formats - 基于 AI 完整保留排版的 PDF 文档全文双语翻译，支持 Google/DeepL/Ollama/OpenAI 等服务，提供 CLI/GUI/MCP/Dock",
+   "url": "https://github.com/Byaidu/PDFMathTranslate",
+   "snippet": "# Byaidu/PDFMathTranslate"
+  },
+  {
+   "title": "GitHub - PDFMathTranslate/PDFMathTranslate: [EMNLP 2025 Demo] PDF scientific paper translation with preserved formats - 基于 AI 完整保留排版的 PDF 文档全文双语翻译，支持 Google/DeepL/Ollama/OpenAI 等服务，提供 CLI/GUI/MCP/Dock",
+   "url": "https://github.com/PDFMathTranslate/PDFMathTranslate",
+   "snippet": "# PDFMathTranslate/PDFMathTranslate"
+  },
+  {
+   "title": "PDFMathTranslate: Scientific Document Translation Preserving Layouts - ACL Anthology",
+   "url": "https://aclanthology.org/2025.emnlp-demos.71",
+   "snippet": "##### Abstract"
+  },
+  {
+   "title": "[2507.03009] PDFMathTranslate: Scientific Document Translation Preserving Layouts",
+   "url": "https://arxiv.org/abs/2507.03009",
+   "snippet": "# Computer Science > Computation and Language"
+  },
+  {
+   "title": "PDF Math Translate · GitHub",
+   "url": "https://github.com/PDFMathTranslate",
+   "snippet": "# Organization: PDF Math Translate (@PDFMathTranslate)"
+  },
+  {
+   "title": "PDFMathTranslate: Scientific Document Translation Preserving Layouts",
+   "url": "https://arxiv.org/html/2507.03009v3",
+   "snippet": "Refer to caption Figure 1: The architecture of PDFMathTranslate"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/Byaidu/PDFMathTranslate",
+   "status": 200,
+   "text": "GitHub - PDFMathTranslate/PDFMathTranslate: [EMNLP 2025 Demo] PDF scientific paper translation with preserved formats - 基于 AI 完整保留排版的 PDF 文档全文双语翻译，支持 Google/DeepL/Ollama/OpenAI 等服务，提供 CLI/GUI/MCP/Docker/Zotero · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} PDFMathTranslate PDFMathTranslate Repository navigation Code Issues 129 ( 129 ) Pull requests 47 ( 47 ) Actions Projects Wiki Security and quality Insights More items PDFMathTranslate Public Sponsor Notifications You must be signed in to change notification settings Fork 3.5k ( 3.5k ) Star 39.1k ( 39.1k ) You must be signed in to star a repository About [EMNLP 2025 Demo] PDF scientific paper translation with preserved formats - 基于 AI 完整保留排版的 PDF 文档全文双语翻译，支持 Google/DeepL/Ollama/OpenAI 等服务，提供 CLI/GUI/MCP/Docker/Zotero pdf2zh.com Topics chinese document edit english japanese korean latex math mcp modify obsidian openai pdf pdf2zh python russian translate translation zotero Resources Readme AGPL-3.0 license Code of conduct Code of conduct Activity Custom properties Stars 39.1k stars Watchers 127 watching Forks 3.5k forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 4,380 Commits 4,380 Commits Folders and files Name Name Last commit message Last commi"
+  },
+  {
+   "url": "https://github.com/PDFMathTranslate/PDFMathTranslate",
+   "status": 200,
+   "text": "GitHub - PDFMathTranslate/PDFMathTranslate: [EMNLP 2025 Demo] PDF scientific paper translation with preserved formats - 基于 AI 完整保留排版的 PDF 文档全文双语翻译，支持 Google/DeepL/Ollama/OpenAI 等服务，提供 CLI/GUI/MCP/Docker/Zotero · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} PDFMathTranslate PDFMathTranslate Repository navigation Code Issues 129 ( 129 ) Pull requests 47 ( 47 ) Actions Projects Wiki Security and quality Insights More items PDFMathTranslate Public Sponsor Notifications You must be signed in to change notification settings Fork 3.5k ( 3.5k ) Star 39.1k ( 39.1k ) You must be signed in to star a repository About [EMNLP 2025 Demo] PDF scientific paper translation with preserved formats - 基于 AI 完整保留排版的 PDF 文档全文双语翻译，支持 Google/DeepL/Ollama/OpenAI 等服务，提供 CLI/GUI/MCP/Docker/Zotero pdf2zh.com Topics chinese document edit english japanese korean latex math mcp modify obsidian openai pdf pdf2zh python russian translate translation zotero Resources Readme AGPL-3.0 license Code of conduct Code of conduct Activity Custom properties Stars 39.1k stars Watchers 127 watching Forks 3.5k forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 4,380 Commits 4,380 Commits Folders and files Name Name Last commit message Last commi"
+  }
+ ]
+}

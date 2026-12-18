@@ -1,0 +1,25 @@
+{
+ "id": "A25",
+ "query": "VL-JEPA 预测答案的 embedding，再单独解码成文本。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D015",
+   "url": "https://arxiv.org/abs/2512.10942",
+   "score": 62.963,
+   "excerpt": "[2512.10942] VL-JEPA: Joint Embedding Predictive Architecture for Vision-language Skip to main content Search Submit Donate Log in Search arXiv Press Enter to search · Advanced search --> Computer Science > Computer Vision and Pattern Recognition arXiv:2512.10942 (cs) [Submitted on 11 Dec 2025 ( v1 ), last revised 2 Feb 2026 (this version, v2)] Title: VL-JEPA: Joint Embedding Predictive Architecture for Vision-language Authors: Delong Chen , Mustafa Shukor , Theo Moutakanni , Willy Chung , Jade Yu , Tejaswi Kasarla , Yejin Bang , Allen Bolourchi , Yann LeCun , Pascale Fung View a PDF of the paper titled VL-JEPA: Joint Embedding Predictive Architecture for Vision-language, by Delong Chen and 9 other authors View PDF HTML (experimental) Abstract: We introduce VL-JEPA, a vision-language model built on a Joint Embedding Predictive Architecture (JEPA). Instead of autoregressively generating tokens as in classical VLMs, VL-JEPA predicts continuous embeddings of the target texts. By learning in an abstract representation space, the model focuses on task-relevant semantics while abstracting away surface-level linguistic variability. In a strictly controlled comparison against standard token-space VLM training with the same vision encoder and training data, VL-JEPA achieves stronger performance while having 50% fewer trainable parameters. At inference time, a lightweight text decoder is"
+  },
+  {
+   "doc_id": "D016",
+   "url": "https://x.com/paradite_/status/2133188431689789472",
+   "score": 55.969,
+   "excerpt": "Zhu Liang on X: \"i've completely explained JEPA. how JEPA works from 0% to 100%: - basically you train an encoder (backbone) that maps inputs to embeddings, and a predictor that predicts a hidden part's embedding (I-JEPA, V-JEPA). - JEPA output is embeddings, not tokens or classes. so you add a… / X Post Log in Sign up Post Log in Sign up Zhu Liang on X: \"i've completely explained JEPA. how JEPA works from 0% to 100%: - basically you train an encoder (backbone) that maps inputs to embeddings, and a predictor that predicts a hidden part's embedding (I-JEPA, V-JEPA). - JEPA output is embeddings, not tokens or classes. so you add a head on the frozen encoder (a linear probe), or use the predictor as a world model and search actions with CEM (V-JEPA 2-AC). - to apply JEPA to llms, add a JEPA auxiliary loss during training (LLM-JEPA), or predict the answer's embedding and decode text separately (VL-JEPA).\" Conversation Log in or sign up for X See what’s happening and join the conversation Continue with phone Continue with Apple Continue with Google or Log in with username or email Relevant people Zhu Liang @ paradite_ Follow building now: frontierlog.ai built in the past: @ai_simulator @16xPrompt @16xEval What’s happening Show more Terms · Privacy · Cookies · Accessibility · Ads Info · More © 2026 X Corp. Zhu Liang @paradite_ i've completely explained JEPA. how JEPA works from 0% to"
+  },
+  {
+   "doc_id": "D014",
+   "url": "https://arxiv.org/abs/2509.14252",
+   "score": 24.56,
+   "excerpt": "[2509.14252] LLM-JEPA: Large Language Models Meet Joint Embedding Predictive Architectures Skip to main content Search Submit Donate Log in Search arXiv Press Enter to search · Advanced search --> Computer Science > Computation and Language arXiv:2509.14252 (cs) [Submitted on 11 Sep 2025 ( v1 ), last revised 7 Oct 2025 (this version, v2)] Title: LLM-JEPA: Large Language Models Meet Joint Embedding Predictive Architectures Authors: Hai Huang , Yann LeCun , Randall Balestriero View a PDF of the paper titled LLM-JEPA: Large Language Models Meet Joint Embedding Predictive Architectures, by Hai Huang and 2 other authors View PDF HTML (experimental) Abstract: Large Language Model (LLM) pretraining, finetuning, and evaluation rely on input-space reconstruction and generative capabilities. Yet, it has been observed in vision that embedding-space training objectives, e.g., with Joint Embedding Predictive Architectures (JEPAs), are far superior to their input-space counterpart. That mismatch in how training is achieved between language and vision opens up a natural question: {\\em can language training methods learn a few tricks from the vision ones?} The lack of JEPA-style LLM is a testimony of the challenge in designing such objectives for language. In this work, we propose a first step in that direction where we develop LLM-JEPA, a JEPA based solution for LLMs applicable both to finetu"
+  }
+ ]
+}

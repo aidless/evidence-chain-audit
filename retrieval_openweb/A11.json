@@ -1,0 +1,51 @@
+{
+ "id": "A11",
+ "query": "预测未来的模型训练时能让后面的画面倒灌影响前面。",
+ "engine": "exa",
+ "retrieved_at": "2026-12-17T14:14:18+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Self Forcing: Bridging the Train-Test Gap in Autoregressive Video Diffusion",
+   "url": "https://doi.org/10.52202/085713-5576",
+   "snippet": "## Abstract We introduce Self Forcing, a novel training paradigm for autoregressive video diffusion models. It addresses the longstanding issue of exposure bias, where models trained on ground-truth context must generate sequences conditioned on their own imperfect outputs during inference. Unlike p"
+  },
+  {
+   "title": "docs/generative-models/causal-streaming-generation.md",
+   "url": "https://github.com/GVCLab/Video-Generation-101/blob/main/docs/generative-models/causal-streaming-generation.md",
+   "snippet": "Self Forcing ... 为了避免完整长 rollout 的反向传播成本，它使用 few-step 模型和 stochastic gradient truncation。 其价值不是一句“使用自己的输出”这么简单，而是把训练状态分布推近真实部署状态。代价是： - 训练变成串行或部分串行，吞吐下降；"
+  },
+  {
+   "title": "End-to-End Training for Autoregressive Video Diffusion via Self-Resampling",
+   "url": "https://arxiv.org/html/2512.15702v1",
+   "snippet": "###### Abstract Autoregressive video diffusion models hold promise for world simulation but are vulnerable to exposure bias arising from the train-test mismatch. While recent works address this via post-training, they typically rely on a bidirectional teacher model or online discriminator. To achiev"
+  },
+  {
+   "title": "[论文解读] Cycle-World：用反向预测循环一致性缓解长视频误差累积",
+   "url": "https://papernotes.org/ECCV2026/video_generation/cycle-world_mitigating_error_accumulation_in_long-term_video_world_models_via_re/",
+   "snippet": "## 研究背景与动机¶ 自回归视频扩散模型逐块生成视频，并把已生成内容作为后续条件，适合持续生成与交互。但训练时如果只见过真实历史，推理时就难以应对自己产生的错误。Self-Forcing 让模型在训练时使用自己的生成历史，LongLive 进一步采用长序列流式微调，缓解这种训练与推理的不一致。即便如此，画面仍可能逐渐变形，主体状态也可能在相邻片段间失去联系。 本文关注的不是单纯噪声增加，而是结构性幻觉：一个局部看起来合理的未来，未必能够解释已经发生的过去。前向分布匹配主要判断生成结果是否像自然视频，没有直接检查当前状态是否保留了足够的历史信息。作者因此引入一个反向预测者，把“重建上一块的难度"
+  },
+  {
+   "title": "Hindsight Forcing: Learning Better History from the Future in Autoregressive Video Diffusion",
+   "url": "https://arxiv.org/pdf/2611.27074v1",
+   "snippet": "###### Abstract Few-step autoregressive video diffusion enables real-time streaming generation, with each generated chunk serving as historical context for subsequent generation. To avoid the memory explosion of backpropagation through time, previous self-rollout methods typically truncate cross-chu"
+  },
+  {
+   "title": "Self-Forcing 到 Self-Forcing++：让自回归视频扩散按推理方式训练 - Jinyang Zhang",
+   "url": "https://cosmicrealm.github.io/posts/2025/12/2026-01-08-blog-video-gen-self-forcing/",
+   "snippet": "student 用 rolling KV cache rollout 出长序列 $V$，长度 $N \\gg K$； 从 $V$ 中均匀抽一个连续窗口 $W = V[i:i+K-1]$； 3. 对窗口做 backward noise initialization，把干净 student rollout 重新加噪；"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://doi.org/10.52202/085713-5576",
+   "status": 200,
+   "text": "Self Forcing: Bridging the Train-Test Gap in Autoregressive Video Diffusion - proceedings.com Skip to main content Toggle menu Search Browse Publisher By Letter a b c d e f g h i j k l m n o p q r s t u v w x y z # 35th IGC Organizing Committee Abo Akademi University, Thermal and Flow Engineering Laboratory Academic Conferences Ltd ACCM-7 Organizing Committee Acoustical Society Of America (ASA) ACS Division of Environmental Chemistry ACS Division of Fuel Chemistry ACS in Focus ACS Northeast Regional Meeting (NERM) ACTA Press Advanced Automotive Batteries (AAB) Advanced Laser Applications Conference (ALAC) AF3P Agustawestland AICPA AIDIC Servizi Srl Air and Waste Management Association (A&WMA) Air Traffic Control Association (ATCA) Air Transport Research Society (ATRS) Airline Group of the Intl Federation of Operational Research Soc (AGIFORS) AMA Service GmbH American Academy of Sciences (AAS) American Association for Wind Engineering (AAWE) American Association of Neuromuscular & Electrodiagnostic Medicine (AANEM) American Association of Petroleum Geologists (AAPG) American Association of Railroad Superintendents (AARS) American Association of Swine Veterinarians (AASV) American Association of Textile Chemists and Colorists (AATCC) American Carbon Society American Ceramic Society (ACerS) American Chemical Society (ACS) American Chemical Society (ACS) Division of Energy and Fuels American Chemical Society (ACS) Division of Petroleum Chemistry, Inc. American Chemistry Council (ACC) American College of Veterinary Internal Medicine (ACVIM) American College of Veterinary Pathologists (ACVP) American Concrete Institute (ACI) American Crystallographic Association (ACA) American Filtration and Separations Society (AFS) American Fire Safety Council (AFSC) American Forage and Grassland Council (AFGC) American Foundry Society (AFS) American Fuel and Petrochemical Manufacturers (AFPM) American Gas Association (AGA) American Institute for Aeronautics and Astronautics (AIAA) American Institute of Chemical Engineers (AIChE) American Institute of Mathematical Sciences (AIMS) American Institute of Physics (AIP) American Institute of Steel Construction (AISC) American Institute of Ultrasound in Medicine (AIUM) American Marketing Association (AMA) American Medical Informatics Association (AMIA) American Nuclear Society (ANS) American Rock Mechanics Association (ARMA) American Seed Trade Association (ASTA) <div class=\"custom-brand\" data-brand-name=\"american-society-for-engineering-educa [truncated to 20000 characters]"
+  },
+  {
+   "url": "https://github.com/GVCLab/Video-Generation-101/blob/main/docs/generative-models/causal-streaming-generation.md",
+   "status": 200,
+   "text": "Video-Generation-101/docs/generative-models/causal-streaming-generation.md at main · GVCLab/Video-Generation-101 · GitHub Skip to content <react-partial partial-name= [truncated to 20000 characters]"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": "B3120",
+ "query": "这个 AI Skill 叫 Idea Evaluator，位于 GitHub 项目 HKUSTDial/Supervisor-Skills（skills/idea-evaluator/SKILL.md），按「更高、更快、更强、更省、更广」五维框架 + 能力匹配给科研 Idea 评估打分。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:32:21+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "HKUSTDial/Supervisor-Skills/skills/idea-evaluator/SKILL.md",
+   "url": "https://github.com/HKUSTDial/Supervisor-Skills/blob/main/skills/idea-evaluator/SKILL.md",
+   "snippet": "# Idea Evaluator"
+  },
+  {
+   "title": "HKUSTDial/Supervisor-Skills/skills/idea-evaluator/references/five-dimensions.md",
+   "url": "https://github.com/HKUSTDial/Supervisor-Skills/blob/main/skills/idea-evaluator/references/five-dimensions.md",
+   "snippet": "# Five-dimension scoring framework"
+  },
+  {
+   "title": "Supervisor-Skills/skills/README.md at main · HKUSTDial/Supervisor-Skills · GitHub",
+   "url": "https://github.com/HKUSTDial/Supervisor-Skills/blob/main/skills/README.md",
+   "snippet": "外部作者贡献、由作者维护的 drawio-reconstruction 和 rebuttal-guidance 在 [`../others/`](https://github.com/HKUSTDial/Supervisor-Skills/blob/main/skills/../others/)，本文件不介绍。"
+  },
+  {
+   "title": "GitHub - HKUSTDial/Supervisor-Skills: 将博导十年科研经验炼化为可直接调用的 AI 技能。从 Idea 构思到论文投稿，你的 AI 科研副导师。 · GitHub",
+   "url": "https://github.com/HKUSTDial/Supervisor-Skills",
+   "snippet": "## 教程结构"
+  },
+  {
+   "title": "Supervisor-Skills/skills/README.en.md at main · HKUSTDial/Supervisor-Skills · GitHub",
+   "url": "https://github.com/HKUSTDial/Supervisor-Skills/blob/main/skills/README.en.md",
+   "snippet": "### Track 1: technical / position paper (new method for an existing problem)"
+  },
+  {
+   "title": "https://raw.githubusercontent.com/HKUSTDial/Supervisor-Skills/HEAD/skills/idea-evaluator/SKILL.md",
+   "url": "https://raw.githubusercontent.com/HKUSTDial/Supervisor-Skills/HEAD/skills/idea-evaluator/SKILL.md",
+   "snippet": "### 4. Five-dimension radar"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/HKUSTDial/Supervisor-Skills/blob/main/skills/idea-evaluator/SKILL.md",
+   "status": 200,
+   "text": "Supervisor-Skills/skills/idea-evaluator/SKILL.md at main · HKUSTDial/Supervisor-Skills · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} HKUSTDial Supervisor-Skills Repository navigation Code Issues 2 ( 2 ) Pull requests 3 ( 3 ) Actions Projects Security and quality Insights More items Files Expand file tree main Breadcrumbs Supervisor-Skills / skills / idea-evaluator / SKILL.md Copy path Blame More file actions Blame More file actions Latest commit History History History 338 lines (272 loc) · 13.8 KB main Breadcrumbs Supervisor-Skills / skills / idea-evaluator / SKILL.md Copy path Top File metadata and controls Preview Code Blame 338 lines (272 loc) · 13.8 KB Raw Copy raw file Download raw file Outline Edit and raw actions name idea-evaluator description Evaluates a preliminary research idea against a five-dimension framework (Higher, Faster, Stronger, Cheaper, Broader) plus idea-lifecycle and student-capability matching, paradigm-shift probing, and a fatal-flaws audit. Returns a reviewer-style verdict; non-STEM ideas route to substitute frameworks. Use when the user has a draft research idea and asks whether it is worth pursuing, asks to 'evaluate this idea', 'score this idea', 'assess feasibility', 'novelty check', 'is this a good research direction"
+  },
+  {
+   "url": "https://github.com/HKUSTDial/Supervisor-Skills/blob/main/skills/idea-evaluator/references/five-dimensions.md",
+   "status": 200,
+   "text": "Supervisor-Skills/skills/idea-evaluator/references/five-dimensions.md at main · HKUSTDial/Supervisor-Skills · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} HKUSTDial Supervisor-Skills Repository navigation Code Issues 2 ( 2 ) Pull requests 3 ( 3 ) Actions Projects Security and quality Insights More items Files Expand file tree main Breadcrumbs Supervisor-Skills / skills / idea-evaluator / references / five-dimensions.md Copy path Blame More file actions Blame More file actions Latest commit History History History 297 lines (230 loc) · 12.3 KB main Breadcrumbs Supervisor-Skills / skills / idea-evaluator / references / five-dimensions.md Copy path Top File metadata and controls Preview Code Blame 297 lines (230 loc) · 12.3 KB Raw Copy raw file Download raw file Outline Edit and raw actions Five-dimension scoring framework Table of contents Origin and purpose Dimension 1: Higher (Effectiveness) Dimension 2: Faster (Efficiency) Dimension 3: Stronger (Robustness and Generalisation) Dimension 4: Cheaper (Data or Solution Cost) Dimension 5: Broader (Cross-Domain and Unification) Scoring rubric Summary table Common scoring failures What counts as grounds: data or mechanism Attribution discipline 1. Origin and purpose This framework comes from the methodology"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": "G039",
+ "query": "与传统 LeWM 方案对比：任务成功率 85.75%→95.61%，训练轮数 10 Epoch→1 Epoch。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T17:59:42+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Fast LeWorldModel",
+   "url": "https://arxiv.org/html/2606.26217v2",
+   "snippet": "Table 1 : Planning success rate (%) across environments. With the same planning objective as LeWM, Fast-LeWM improves the average success rate from 85.8% to 90.5%. Adding the optional self-consistency term to candidate scoring further increases the average success rate to 92.0%."
+  },
+  {
+   "title": "Σ-LeWM: Learning World Models via S-Informationfor Robot Control",
+   "url": "https://arxiv.org/html/2611.12732v1",
+   "snippet": "### 5\\.2 Results on the Standard Benchmarks"
+  },
+  {
+   "title": "Fast LeWorldModel - arXiv.org",
+   "url": "https://arxiv.org/pdf/2606.26217",
+   "snippet": "95"
+  },
+  {
+   "title": "GitHub - geohot0199/JEPA: Here is it what you need. · GitHub",
+   "url": "https://github.com/geohot0199/JEPA",
+   "snippet": "## TL;DR"
+  },
+  {
+   "title": "Fast LeWorldModel",
+   "url": "https://fast-lewm.github.io/static/pdfs/fast_leworldmodel.pdf",
+   "snippet": "Our contributions are:"
+  },
+  {
+   "title": "Fast LeWorldModel: Efficient Latent Planning",
+   "url": "https://www.emergentmind.com/papers/2606.26217",
+   "snippet": "### Summary"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://arxiv.org/html/2606.26217v2",
+   "status": 200,
+   "text": "Fast LeWorldModel Skip to main content Report GitHub Issue × Title: Content selection saved. Describe the issue below: Description: Submit without GitHub Submit in GitHub Why HTML? Report Issue Back to Abstract Download PDF Contents Reading mode Colour theme Abstract 1 Introduction 2 Related Work 3 Method 3.1 Reward-Free Latent World Models 3.2 Autoregressive Rollout in LeWorldModel 3.3 Fast LeWorldModel 3.4 Action-Prefix Encoder 3.5 Parallel Latent Predictor 3.6 Dense Prefix Prediction Objective 3.7 Planning with Action Prefixes and Self-Consistency 4 Experiments 4.1 Planning Performance and Efficiency 4.2 Open-Loop Latent Prediction 4.3 Physical State Probing 4.4 Ablation Study 5 Limitations and Future Work 6 Conclusion References A Multi-Seed Planning Results B Experimental Setup and Implementation Details B.1 Datasets and Shared Protocol B.2 Model Architecture B.3 Training Setup C Training Procedure D Planning Protocol E Runtime Measurement License: CC BY 4.0 arXiv:2606.26217v2 [cs.LG] 28 Sep 2026 Fast LeWorldModel Yuntian Gao Affiliation: Xi’an Jiaotong University Xiangyu Xu Affiliation: Xi’an Jiaotong University Corresponding author Abstract Joint-Embedding Predictive Architectures (JEPAs), including recent LeWorldModel (LeWM), have become a promising foundation for reconstruction-free visual world models. For visual planning, however, LeWM evaluates candidate action sequences by repeatedly applying a local one-step latent transition model. This autoregressive rollout makes planning computationally expensive and causes accumulated latent prediction errors as the horizon grows. We propose Fast LeWorldModel (Fast-LeWM), a fast latent world model that replaces repeated local rollout with action-prefix prediction. Given the current latent state and a candidate action sequence, Fast-LeWM encodes its prefixes and predicts the future latents reached after executing those prefixes in parallel. By making action prefixes the basic prediction unit, Fast-LeWM directly models action effects accumulated over different horizons. Training these multi-horizon predictions jointly encourages the model to learn how states continuously evolve under different action prefixes, rather than only fitting one-step state transitions. During planning, the predictor uses the prefix from the encoded action sequence to evaluate the corresponding future latent directly, without explicitly rolling through each intermediate imagined state. Across multiple tasks, Fast-LeWM improves average success over LeWM while substantially reducing planning time. It also achieves lower open-loop latent prediction loss, with errors growing considerably more slowly as the rollout horizon increases. † † Code: https://github.com/Yuntian-Gao/Fast-LeWorldModel † † Project Page: https://fast-lewm.github.io/ Figure 1 : Planning efficiency and task success rates. (a) Runtime breakdown of the two dominant rollout modules. By replacing autoregressive latent rollout with parallel prefix prediction, o"
+  },
+  {
+   "url": "https://arxiv.org/html/2611.12732v1",
+   "status": 200,
+   "text": "Σ-LeWM: Learning World Models via S-Informationfor Robot Control Skip to main content Report GitHub Issue × Title: Content selection saved. Describe the issue below: Description: Submit without GitHub Submit in GitHub Why HTML? Report Issue Back to Abstract Download PDF Contents Reading mode Colour theme Abstract 1 Introduction 2 Related Works 3 Preliminaries 3.1 LeWorldModel 3.2 Decoupled Contrastive Information Maximisation 4 Methodology 4.1 Overview of Σ \\Sigma -LeWM 4.2 Training 4.3 Theoretical Analysis: An Information-Theoretic Intuition 5 Experiments 5.1 Experimental Setup 5.2 Results on the Standard Benchmarks 5.3 Results on Extended Horizons 5.4 Results on Planning Efficiency 5.5 Robotic Tasks: Gear-Assembly and Cube-Stacking 5.6 Quality of the Latent Representation 5.7 Ablation Study: Why Backward/Inverse are Necessary 6 Conclusion References A Quantitative Probes of the Frozen Representation B Measured Planning Latency License: CC BY 4.0 arXiv:2611.12732v1 [cs.LG] 09 Nov 2026 \\tl_set:Ne \\linkpill linkpill Σ \\Sigma -LeWM: Learning World Models via S-Information for Robot Control Xinrui Zu Michael Przystupa Zhao Yang Shujian Yu Kevin Sebastian Luck Abstract World models have increasingly been applied as a model-based control method for robotics tasks such as manipulation and locomotion. While early world model architectures relied on decoders to prevent mode collapse and learn a predictable latent space, recent works on world models, such as Joint Embedding Predictive Architecture or LeWorldModel, increasingly aim to learn embeddings without a grounding decoder, utilising only a latent forward dynamics predictor and a stabilising entropy term. In this paper, we set out to demonstrate that the further introduction of two additional latent losses to LeWorldModel, a backward dynamics predictor and an inverse dynamics action predictor, enforces further structure on the latent embedding, leading to further gains in both performance and planning efficiency. These are critical properties for improving the applicability of such methods to real-time model-based control of real-world robots. We demonstrate these gains on standard world model benchmarks and two simulated robot manipulation tasks. Xinrui Zu Michael Przystupa Zhao Yang Shujian Yu Kevin Sebastian Luck Vrije Universiteit Amsterdam, The Netherlands \\linkpill Website \\linkpill Code \\linkpill Hugging Face Figure 1: Σ \\Sigma -LeWM introduces two auxiliary tasks for the latent dynamics learning in LeWorldModel (LeWM): Next to learning the standard forward dynamics function in the latent space (left), Σ \\Sigma -LeWM learns also implicitly a backward dynamics (middle) and inverse dynamics function (right). Learning these functions alongside standard LeWM imposes further restrictions and biases on the latent embedding space. At test time actions are found by standard forward planning with the forward dynamics (left) and model-predictive control (MPC) algorithms. 1 Introduction World models have"
+  }
+ ]
+}

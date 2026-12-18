@@ -1,0 +1,25 @@
+{
+ "id": "G104",
+ "query": "它支持 Muse。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D033",
+   "url": "https://promptednews.com/en/news/loyal-6gb-open-ai-model-qwen-3-8-6-gb-laptop",
+   "score": 17.579,
+   "excerpt": " yet. Hugging Face shows buttons for those apps, but the model card tells you to fetch a specific version of llama.cpp, apply a patch from Loyal AI and build the program yourself. Only then does the model load properly. Does Loyal 6GB run on a laptop with 8 GB of RAM? Maybe for short chats, but it's tight. Your operating system and browser already use 2 GB to 4 GB, and long texts need a lot of extra memory. 16 GB of RAM or a graphics card with 8 GB to 12 GB is more realistic. Is Loyal 6GB really better than the original Qwen 3.8? That hasn't been independently confirmed. Loyal AI reports higher scores on six of its own assistant tests, but publishes no numbers for coding, math, general knowledge or other languages. And unlike the original, the model can't look at images. Verified primary sources Spot an error? Report correction Aankondigingspost en benchmark-infographic Loyal 6GB op X ( Loyal AI / X ) Primary source LoyalAI/loyal-6gb model card en runtime-patch ( Loyal AI / Hugging Face ) Primary source Loyal 6GB officiële projectpagina ( Loyal AI ) Primary source Qwen/Qwen3.8-27B officiële modelkaart ( Alibaba Qwen / Hugging Face ) Primary source prism-ml/Ternary-Bonsai-2.5-27B-GGUF modelkaart ( PrismML / Hugging Face ) Primary source Silicon Valley's AI wunderkind launches Underdog, the most private Instinct/Muse competitor yet ( TechCrunch ) Media Investing in Conway, the Cr"
+  },
+  {
+   "doc_id": "D010",
+   "url": "https://github.com/findscripter/everything-skills/blob/main/01-documents/citation-management/SKILL.md",
+   "score": 4.977,
+   "excerpt": "iginal code MIT; original writing CC-BY-4.0; specific third-party notices take precedence; file metadata MIT License. Original adaptation revision unrecorded; this scope note is not an SPDX expression. 何时使用 在研究与写作全过程中系统化管理引文时使用，典型场景： 在 Google Scholar / PubMed 检索特定主题或高被引论文 把 DOI、PMID、arXiv ID 或 URL 转换为规范 BibTeX 提取完整元数据（作者、标题、期刊、年份、卷期页码、DOI 等） 校验既有引文的准确性与完整性、检测重复条目 清洗、排序、统一格式化 .bib 文件 为论文、学位论文构建可复现的参考文献库 不该用的边界： 仅做正文叙事写作、文章结构编排（属写作类技能，本技能只管引文层） 非学术文档的普通参考链接整理、网页书签管理 需要绕过出版商付费墙获取全文（本技能只处理元数据，不抓全文） 输入标识符（DOI/PMID 等）、API 权限或成功标准缺失时，应先停下确认而非臆造 步骤 引文管理遵循五阶段流程： 检索发现：用 Google Scholar（跨学科覆盖最广）或 PubMed（生物医学，3500 万+ 条目）按主题、作者、年份、刊物检索，导出 JSON/BibTeX。 元数据提取：把论文标识符转为完整准确元数据。优先用 DOI（最可靠），经 CrossRef / PubMed E-utilities / arXiv / DataCite 等 API 拉取。 BibTeX 格式化：生成干净、字段顺序统一、标题大小写用 {} 保护、页码用 -- 的条目。 引文校验：核验 DOI 可解析、必填字段齐全、数据一致（年份 4 位、卷期为数字、页码格式正确）、无重复、语法合规。 写作集成：合并、去重、排序、校验后导出最终 .bib，在 LaTeX 中 \\bibliography{final_references} 引用。 指令 原生检索、导出与核验 六个源项目脚本未在固定参考版本中分发，本条改用数据库原生导出、DOI协商及文献管理器；不会承诺不存在的批量自动修复器。 在 PubMed Advanced Search 输入明确查询与日期/文献类型过滤，记录查询、检索日、结果数；用界面的引用导出/Send to Citation manager导出所选条目。Scholar使用界面检索与Cite导出BibTeX；受限时停止，不绕过反爬，不假定能按引用量自动排序。 DOI优先通过出版商页面核对，再用 DOI内容协商 取BibTeX。例如： curl --fail --location --max-time 30 --header ' Accept: application/x-bibtex ' ' https://doi.org/10.1038/s41586-021-03819-2 ' --output citation.bib 先写独立新文件，确认响应是BibTeX而非HTML/错误页后再导入；DOI解析成功只证明标识符存在，不证明它支持正文论断。批量时保留每个标识"
+  },
+  {
+   "doc_id": "D001",
+   "url": "https://github.com/KKKKhazix/khazix-skills",
+   "score": 2.647,
+   "excerpt": "5k ) Star 24.1k ( 24.1k ) You must be signed in to star a repository About 数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents Topics agent-skills ai-agents claude claude-code codex developer-tools llm skills vibe-coding Resources Readme MIT license Activity Stars 24.1k stars Watchers 118 watching Forks 2.5k forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 98 Commits 98 Commits Folders and files Name Name Last commit message Last commit date .claude-plugin .claude-plugin .github/ workflows .github/ workflows agent-cast agent-cast aihot aihot hv-analysis hv-analysis khazix-writer khazix-writer leader leader neat-freak neat-freak scripts scripts storage-analyzer storage-analyzer tests tests .gitattributes .gitattributes .gitignore .gitignore AGENTS.md AGENTS.md LICENSE LICENSE README.en.md README.en.md README.md README.md STATES.md STATES.md View all files Repository files navigation README MIT license More items 中文 · English 🧰 Khazix Skills 我自己每天在用的一些 AI Skill，都开源在这里 都是在自己项目里跑通了一段时间，确实省事，才搬出来开源的。没什么花活，就是几个挺实用的东西。 这里的每个 Skill 都是 Agent 能直接加载的结构化指令集，遵循 Agent Skills 开放标准。Claude Code、Codex、Qoder、Kimi Code、iFlow、CodeBuddy、Cursor 等 40+ 支持该标准的 Agent 都能装。 📋 目录 名字 一句话 讲解 🎭 agent-cast（多模型协作） 让你正在用的 AI 助手，随时叫电脑上装的其他 AI 过来一起出方案、看方案、干活、审改动 详细说明 🧭 "
+  }
+ ]
+}

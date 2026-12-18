@@ -1,0 +1,25 @@
+{
+ "id": "B08",
+ "query": "Skydive 响应速度最高暴涨了 26 倍。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D023",
+   "url": "https://www.leiphone.com/category/academic/BXjWOUI66AzwatGz.html",
+   "score": 50.793,
+   "excerpt": "OpenAI Skydive 引爆具身圈，VLA、WAM 要完？ | 雷峰网 您正在使用IE低版浏览器，为了您的雷峰网账号安全和更好的产品体验，强烈建议使用更快更安全的浏览器 首页 --> --> AI研习社 --> --> 雷峰网公开课 活动中心 GAIR 专题 精选 --> AI慕课学院 --> 爱搞机 极客购 --> --> --> 业界 人工智能 学术 开发者 智能驾驶 新智驾TV --> 数智化 零售数智化 金融数智化 工业数智化 医疗数智化 城市数智化 金融科技 科技巨头 银行AI 金融云 风控与安全 未来医疗 --> 医疗科技 医疗AI 投融资 医疗器械 互联网医疗 生物医药 健康险 芯片 材料设备 芯片设计 晶圆代工 封装测试 --> 政企安全 智慧城市 智慧安防 智慧教育 智慧交通 智慧社区 智慧零售 智慧政务 智慧地产 行业云 工业互联网 工业软件 工业安全 5G工业互联网 工业转型实践 AIoT 物联网 智能硬件 机器人 智能家居 此为临时链接，仅用于文章预览，将在 时失效 人工智能学术 正文 发私信给 张岂萍 发送 0 OpenAI Skydive 引爆具身圈，VLA、WAM 要完？ 本文作者： 张岂萍 2026-12-17 11:14 --> --> 0条评论 --> 导语：顶会论文收官之夜交流会报名中，欢迎扫码报名。 顶会论文收官之夜交流会报名中，欢迎扫码报名。 实时多模态交互、零样本机器人操作和通用模型驱动，正在为具身智能带来新的技术思路。 作者丨张岂萍 “今天看这个Skydive很兴奋呀，有了real-time CUA，real-time RUA还会远吗？” “Skydive is a robot foundation model！” “RUA这回是真的solve了。灵巧手都解决了。” “作为robotics专业的学生，看到Skydive的发布，感觉这是最好的时代，也是最坏的时代。” 12月14日，OpenAI发布Skydive，将ChatGPT的电脑操作能力带入 实 时交互 阶段。 短短两天，国内外开发者已经尝试将Skydive接入双臂机器人、人形机器人和仿真机械臂，测试抓取、放置等操作任务。 这让一条此前主要出现在研究和开发者社区中的技术路线受到更多关注： Robot Use Agent（RUA，机器人操作智能体） 。 让通用大模型像操作电脑一样调用机器人能力，能否成为具身智能开发的新路径？ 围绕实时交互、机器人操作能力，以及RUA与VLA、WAM之间的路线竞争，开发者展开了新一轮讨论。 01 响应速度最高提升26倍， Skydive实现实时多模态交互 Skydive最明显的变化，是让 AI操作电脑从一轮轮等待，变成了持续交互 。 过去，Computer Use Agent（CUA，电脑操作智能体）主要依靠截图完成操作。模型先获取屏幕截图，识别界面，再执行点击或输入。操作完成后，还要重新截图，判断下一步怎么做。每一步都需要等待模型处理，任务一复杂，整个过程就会变慢。 Skydive改变了这套流程。它将电脑桌面的视频流持续传给模型，语音也以实时 音频Token的形式输入。模型可以同时接收画面和语音信息，在观察屏幕变化的同时执行操作。这种交互方式具有全双工（Full Duplex）的特点，即 信息输入与操作输出可以重叠"
+  },
+  {
+   "doc_id": "D027",
+   "url": "https://www.apideck.com/blog/computer-use-agent-vs-api",
+   "score": 50.684,
+   "excerpt": "Computer use agent vs API after OpenAI's 5x faster Skydive Products Solutions Resources Pricing Login Get started for free Toggle theme Home / Blog / Computer use agent vs API after OpenAI's 5x faster Skydive Accounting Industry insights Computer use agent vs API after OpenAI's 5x faster Skydive OpenAI Skydive made its computer use agent 5x faster. Where a computer use agent beats an API, where it fails, and what product features should build on. GJ GJ · Co-founder , Apideck Published Dec 16, 2026 · 10 min read · View as .md On this page The speed numbers measure different things Skydive runs on one person's Mac The vendors' own guidance for developers Ledger screens break agents in ordinary ways Computer use agent vs API, side by side The right jobs for computer use Giving an agent the ledger through an API Ready to get started? Not sure how Apideck can help you scale your business? Get started for free Talk to an expert Discuss with AI Read with Claude Read with ChatGPT On this page The speed numbers measure different things Skydive runs on one person's Mac The vendors' own guidance for developers Ledger screens break agents in ordinary ways Computer use agent vs API, side by side The right jobs for computer use Giving an agent the ledger through an API OpenAI released Skydive on 14 December 2026. It is a computer use agent in the ChatGPT desktop app for macOS that watches a "
+  },
+  {
+   "doc_id": "D019",
+   "url": "https://openai.com/index/meet-skydive",
+   "score": 47.387,
+   "excerpt": "Meet Skydive | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI December 14, 2026 Meet Skydive Use your computer at the speed of thought. Share How Skydive works How Skydive works A new era of computing How we built this A faster safety stack, built for Skydive Limitations Availability Looking ahead Skydive is a new interface for your computer that turns words into actions. Just tell it what you want, by speaking or typing, and watch it happen in real-time at speeds over 10× faster ⁠ than ChatGPT’s existing computer use capabilities . You can access Skydive through the ChatGPT desktop app for macOS. With Skydive, you can see what’s on your screen and click, type, and navigate through your apps on your desktop. You can watch what it’s doing, give feedback, and change direction as you go. When using Skydive with your voice, you can perform any task on your computer just by talking to it. Skydive’s speed lets you work at the pace of your ideas. You make the creative decisions while Skydive handles the execution. As you watch your idea take shape, you can jump in at any moment to guide, refine, or take it in an entirely new direction. Skydive can also o"
+  }
+ ]
+}

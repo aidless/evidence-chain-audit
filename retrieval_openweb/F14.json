@@ -1,0 +1,51 @@
+{
+ "id": "F14",
+ "query": "语言覆盖 Python、Go、Rust、C++ 等多种选择，每一类都配了分步骤的实现教程。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T14:25:06+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GitHub - Zian502/tutorial: A collection of multilingual programming tutorials: From zero to advanced, covering a complete learning path for mainstream programming languages such as C++, Python, Rust, ",
+   "url": "https://github.com/Zian502/tutorial",
+   "snippet": "# Zian502/tutorial"
+  },
+  {
+   "title": "Go, Rust and C++ Side by Side - DEV Community",
+   "url": "https://dev.to/alexmercedcoder/go-rust-and-c-side-by-side-4b7d",
+   "snippet": "Posted on Feb 10, 2021"
+  },
+  {
+   "title": "Python + Go: The basics | Kieran Wood",
+   "url": "https://kieranwood.ca/tech/blog/python-plus-go-basics",
+   "snippet": "For C:"
+  },
+  {
+   "title": "Programming languages tutorials | MySmartCoPilot",
+   "url": "https://mysmartcopilot.com/learn/topics/languages/",
+   "snippet": "[MySmartCoPilot Learn](https://mysmartcopilot.com/learn/)"
+  },
+  {
+   "title": "Go、Rust、Kotlin、Python 与 Java 从性能到生态，全面解读五大主流编程语言-阿里云开发者社区",
+   "url": "https://developer.aliyun.com/article/1688906",
+   "snippet": "````"
+  },
+  {
+   "title": "语言实现 | krahets/hello-algo | DeepWiki - 深度维基",
+   "url": "http://deepwiki.com.cn/krahets/hello-algo/5-language-implementations",
+   "snippet": "本页面全面概述了 Hello Algo 如何在多种编程语言中实现数据结构和算法。该存储库在多种语言中保持一致的实现，允许学习者使用他们偏好的编程语言来学习相同的概念。"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/Zian502/tutorial",
+   "status": 200,
+   "text": "GitHub - Zian502/tutorial: A collection of multilingual programming tutorials: From zero to advanced, covering a complete learning path for mainstream programming languages such as C++, Python, Rust, Go, and Node.js · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} Zian502 tutorial Repository navigation Code Issues Pull requests Actions Projects Security and quality Insights More items tutorial Public Notifications You must be signed in to change notification settings Fork 0 ( 0 ) Star 1 ( 1 ) You must be signed in to star a repository About A collection of multilingual programming tutorials: From zero to advanced, covering a complete learning path for mainstream programming languages such as C++, Python, Rust, Go, and Node.js Resources Readme MIT license Activity Stars 1 star Watchers 0 watching Forks 0 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 17 Commits 17 Commits Folders and files Name Name Last commit message Last commit date Ai/ Agent Ai/ Agent C++/ docs C++/ docs Flutter/ docs Flutter/ docs Go Go Nodejs/ docs Nodejs/ docs Python/ docs Python/ docs Rust/ docs Rust/ docs .DS_Store .DS_Store LICENSE LICENSE README.md README.md View all files Repository files navigation README MIT license "
+  },
+  {
+   "url": "https://dev.to/alexmercedcoder/go-rust-and-c-side-by-side-4b7d",
+   "status": 200,
+   "text": "Go, Rust and C++ Side by Side - DEV Community Skip to content Powered by Algolia Log in Create account DEV Community Add reaction Like Unicorn Exploding Head Raised Hands Fire Jump to Comments Save Boost Pick as gem Copy link Copied to Clipboard Share to X Share to LinkedIn Share to Facebook Share to Mastodon Share Post via... Report Abuse Alex Merced Posted on Feb 10, 2021 Go, Rust and C++ Side by Side # rust # cpp # go Why? Recently I did a blog post where I show the basic syntax in Javascript, Python, Ruby and PHP side by side and got a pretty good response. Figured I'd do the same thing with some lower-level compiled languages. So in this post, I'll be showing how to do many basic things in Go, Rust and C++ (Keep in mind Go and Rust were created to be modern alternatives to situations you'd use C/C++/Java for speed and efficiency). Hello World C++ #include <iostream> using namespace std ; int main () { std :: cout << \"Hello World \\n \" ; } Go package main import \"fmt\" func main (){ fmt . Println ( \"Hello World\" ) } // go run HelloWorld.go Rust fn main () { println! ( \"Hello World!\" ); } // rustc HelloWorld.rs && ./HelloWorld Declaring Variables C++ #include <iostream> using namespace std ; int main () { int num = 5 ; bool isItTrue = true ; char str [] = \"Hello World\" ; std :: cout << \"Hello World \\n \" << str << endl ; } Go package main import \"fmt\" func main (){ var num int = 5 var isItTrue bool = true var hello string = \"Hello World\" dynamicTyping := 6 fmt . Println ( \"Hello World\" ) } Rust fn main () { let x = 5 ; //immutable let mut y = 6 ; //mutable const TYPED_CONSTANT : u32 = 100_000 ; let isItTrue : bool = true ; let aString : str = \"Hello World\" ; println! ( \"Hello World!\" ); } Arrays and Key/Value Pairs C++ #include <iostream> using namespace std ; int main () { int nums [] = { 1 , 2 , 3 , 4 , 5 , 6 }; int five = nums [ 1 ] + nums [ 2 ]; std :: cout << \"Hello World \\n \" ; } Go package main import \"fmt\" func main (){ arr := [ 5 ] int { 1 , 2 , 3 , 4 , 5 } five := arr [ 1 ] + arr [ 2 ] fmt . Println ( \"Hello World\" ) } Rust fn main () { let nums : [ i32 ; 5 ] = [ 1 , 2 , 3 , 4 , 5 ]; let five : i32 = nums [ 1 ] + nums [ 2 ]; println! ( \"Hello World!\" ); } Functions C++ #include <iostream> using namespace std ; int addNums ( int x , int y ){ return x + y ; } int main () { int num = addNums ( 5 , 6 ); //returns 11 std :: cout << \"Hello World \\n \" ; } Go package main import \"fmt\" func addOne ( x int , y int ) int { return x + y } func main (){ num := addOne ( 5 , 6 ) fmt . Println ( \"Hello World\" ) } Rust fn main () { let num : i32 = addOne ( 5 , 6 ); println! ( \"Hello World!\" ); } fn addOne ( x : i32 , y : i32 ) -> i32 { x + y ; } OOP C++ #include <iostream> #include <string> #include <cstring> using namespace std ; class Dog { //property declaration public: string name ; int age ; //constructor sig Dog ( string n , int a ); //method sigs void bark (); }; Dog :: Dog ( string n , int a ){ name = n ; age = a ; } void Dog :: bark (){ std :: "
+  }
+ ]
+}

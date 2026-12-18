@@ -1,0 +1,25 @@
+{
+ "id": "F22",
+ "query": "配图《高频考察点 Top 20（综合中外 JD）》可对照学习。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D053",
+   "url": "https://glasser.ai/skills/keywords/SKILL.md",
+   "score": 25.367,
+   "excerpt": "URS\" != \"-\" ]; then glasser run -p dataforseo -e $I -i \"{\\\"target1\\\":\\\"$THEIRS\\\",\\\"target2\\\":\\\"$YOURS\\\",$L,\\\"intersections\\\":false,\\\"limit\\\":300,\\\"order_by\\\":[\\\"first_domain_serp_element.etv,desc\\\"]}\" --task $T -o raw/gap.json > raw/gap.log 2>&1 & glasser run -p dataforseo -e $I -i \"{\\\"target1\\\":\\\"$THEIRS\\\",\\\"target2\\\":\\\"$YOURS\\\",$L,\\\"intersections\\\":true,\\\"limit\\\":200,\\\"order_by\\\":[\\\"keyword_data.keyword_info.search_volume,desc\\\"]}\" --task $T -o raw/both.json > raw/both.log 2>&1 & fi wait; cd .. for f in keywords/raw/*.log; do [ -s \"${f%.log}.json\" ] && echo \"ok ${f%.log}.json\" || { echo \"FAILED ${f%.log}.json:\"; tail -5 \"$f\"; }; done ``` - `theirs`: the 300 searches that send the competitor the most traffic, out of all it ranks for. - `easy`: of its searches with difficulty 30 or less and 500+ searches a month, the 100 that send it the most traffic: easy searches it already wins. - `gap` (with YOURS): searches it ranks for and the user's site does not, biggest first. - `both` (with YOURS): searches both rank for, biggest first. ## 3 · Line it up — no calls Run as written, from the same folder as step 2. It prints, in the order the report uses them: the totals and how much traffic comes from non-brand searches, their top 15 pages, the same traffic by URL section, keyword-formula candidates, their low-competition searches (the most searched in the top 10, one per page), three k"
+  },
+  {
+   "doc_id": "D037",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.10.05.755809",
+   "score": 22.216,
+   "excerpt": "r on PubMed Search for this author on this site Eric Kauderer-Abrams 1 Anthropic , San Francisco, CA, USA Find this author on Google Scholar Find this author on PubMed Search for this author on this site Nicholas T. Perry 1 Anthropic , San Francisco, CA, USA Find this author on Google Scholar Find this author on PubMed Search for this author on this site ORCID record for Nicholas T. Perry For correspondence: nicholasp{at}anthropic.com mdurrant{at}anthropic.com Matthew G. Durrant 1 Anthropic , San Francisco, CA, USA Find this author on Google Scholar Find this author on PubMed Search for this author on this site ORCID record for Matthew G. Durrant For correspondence: nicholasp{at}anthropic.com mdurrant{at}anthropic.com Abstract Full Text Info/History Metrics Preview PDF Abstract Metagenomic databases hold vast quantities of unexplored genetic material that can seed tools for biotechnology and medicine, but discovery is limited by our ability to examine sequence data at scale. Here, we show that large language models (LLMs) in an autonomous harness can alleviate this bottleneck and surface novel molecular systems. We deployed Claude Code instances to survey reverse transcriptase (RT) loci across 1.9 billion protein clusters. Among the top candidates were array-associated RTs (ART), a novel family of jumbo-phage RTs coupled with an array of ∼200-nucleotide units and a dedicated pa"
+  },
+  {
+   "doc_id": "D019",
+   "url": "https://openai.com/index/meet-skydive",
+   "score": 21.544,
+   "excerpt": "Meet Skydive | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI December 14, 2026 Meet Skydive Use your computer at the speed of thought. Share How Skydive works How Skydive works A new era of computing How we built this A faster safety stack, built for Skydive Limitations Availability Looking ahead Skydive is a new interface for your computer that turns words into actions. Just tell it what you want, by speaking or typing, and watch it happen in real-time at speeds over 10× faster ⁠ than ChatGPT’s existing computer use capabilities . You can access Skydive through the ChatGPT desktop app for macOS. With Skydive, you can see what’s on your screen and click, type, and navigate through your apps on your desktop. You can watch what it’s doing, give feedback, and change direction as you go. When using Skydive with your voice, you can perform any task on your computer just by talking to it. Skydive’s speed lets you work at the pace of your ideas. You make the creative decisions while Skydive handles the execution. As you watch your idea take shape, you can jump in at any moment to guide, refine, or take it in an entirely new direction. Skydive can also o"
+  }
+ ]
+}

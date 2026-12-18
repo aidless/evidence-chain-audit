@@ -1,0 +1,51 @@
+{
+ "id": "B3122",
+ "query": "该 GitHub 项目已有 15K 星标（2026-12-17 抓取时 15.1k）。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:32:25+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Open-source startups tagged #llm | OSSEAN",
+   "url": "https://ossean.com/topic/llm",
+   "snippet": "[Still shipping](https://ossean.com/status) [Categories](https://ossean.com/categories) [Trending](https://ossean.com/trending) [New arrivals](https://ossean.com/new) [Articles](https://ossean.com/articles) [Advertise](https://ossean.com/advertise) [Alternatives](https://ossean.com/alternatives)"
+  },
+  {
+   "title": "grafana/grafana: 78k+ stars, 15k+ forks | GitGenius",
+   "url": "https://www.gitgenius.co/repos/grafana/grafana",
+   "snippet": "3. grafana/grafana"
+  },
+  {
+   "title": "CopilotKit/OpenBot: 15k+ stars, 1.5k+ forks | GitGenius",
+   "url": "https://www.gitgenius.co/repos/CopilotKit/OpenBot",
+   "snippet": "3. CopilotKit/OpenBot"
+  },
+  {
+   "title": "google-gemini/gemini-cli: 109k+ stars, 15k+ forks | GitGenius",
+   "url": "https://www.gitgenius.co/repos/google-gemini/gemini-cli",
+   "snippet": "3. google-gemini/gemini-cli"
+  },
+  {
+   "title": "GitHub 星标飙升榜 — AI Unlock Hub",
+   "url": "https://aiunlockhub.com/github-stars/",
+   "snippet": "# GitHub 星标飙升榜"
+  },
+  {
+   "title": "T3 Code Passes 15,000 GitHub Stars — Project Status",
+   "url": "https://bugswiki.com/news/15k-stars",
+   "snippet": "# T3 Code passes 15,000 GitHub stars"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://ossean.com/topic/llm",
+   "status": 200,
+   "text": "Open-source startups tagged #llm | OSSEAN 🥥 OSSEAN Directory Still shipping Categories Trending New arrivals Articles Advertise Directory Browse Still shipping Categories Trending New arrivals Articles Advertise Alternatives OSSEAN / Topics / #llm Open-source startups tagged #llm Ship status 76 still shipping 7 slowed 10 gone silent 76 of 93 pushed in the last 30 days. Sort by Project What it does Stars Ship status Last push Descending ↓ Still shipping only 93 projects Project ↕ What it does ↕ Stars ↓ Ship status ↕ Last push ↕ firecrawl firecrawl/firecrawl Still shipping Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. 221.1K Still shipping 17 Dec 2026 AutoGPT Significant-Gravitas/AutoGPT Still shipping AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access. 188.5K Still shipping 17 Dec 2026 dify langgenius/dify Still shipping Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack. 163.2K Still shipping 17 Dec 2026 open-webui open-webui/open-webui Still shipping User-friendly AI Interface (Supports Ollama, OpenAI API, ...) 161.3K Still shipping 17 Dec 2026 browser-use browser-use/browser-use Still shipping Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7. 123.7K Still shipping 16 Dec 2026 paperclip paperclipai/paperclip Still shipping The open-source app everyone uses to manage agents at work 122.5K Still shipping 17 Dec 2026 OpenHands All-Hands-AI/OpenHands Still shipping 🙌 OpenHands: AI-Driven Development 95.7K Still shipping 17 Dec 2026 crawl4ai unclecode/crawl4ai Still shipping Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powers it, and you can self-host it. 89.1K Still shipping 16 Dec 2026 anything-llm Mintplex-Labs/anything-llm Still shipping Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience 69.3K Still shipping 17 Dec 2026 context7 upstash/context7 Still shipping Context7 Platform -- Up-to-date docs for AI agents 66.5K Still shipping 16 Dec 2026 cherry-studio CherryHQ/cherry-studio Still shipping Your AI workspace for models, agents, and productivity. 54.5K Still shipping 17 Dec 2026 LocalAI mudler/LocalAI Still shipping LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required. 50.9K Still shipping 17 Dec 2026 paperless-ngx paperless-ngx/paperless-ngx Still shipping A community-supported supercharged document management system: s"
+  },
+  {
+   "url": "https://www.gitgenius.co/repos/grafana/grafana",
+   "status": 0,
+   "text": ""
+  }
+ ]
+}

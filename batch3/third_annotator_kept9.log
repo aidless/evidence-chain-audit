@@ -1,0 +1,9 @@
+B3010 qualified | gold qualified | blind supported
+B3012 qualified | gold qualified | blind supported
+FAIL B3031 HTTP Error 503: Service Unavailable
+B3069 unsupported | gold unverifiable | blind qualified
+B3071 qualified | gold supported | blind qualified
+FAIL B3104 HTTP Error 502: Bad Gateway
+B3105 qualified | gold supported | blind qualified
+B3116 qualified | gold supported | blind qualified
+B3129 supported | gold qualified | blind supported

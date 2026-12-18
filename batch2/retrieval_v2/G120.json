@@ -1,0 +1,25 @@
+{
+ "id": "G120",
+ "query": "压缩后 Loyal 6GB 的工具调用能力比 Qwen 3.8-27B 提升 11 分。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D032",
+   "url": "http://loyal.ai/6gb",
+   "score": 95.44,
+   "excerpt": "Loyal 6GB · Loyal AI Loyal 6GB Size Bonsai Scores Hugging Face Our models Loyal 6GB A 27B ternary model built for local AI and personal assistants, in one 6.16 GB download. It keeps the full 262K context, thinks before it answers and calls tools. The Loyal AI team 6 December 2026 Try it in Loyal Download on Hugging Face 6.16 GB one download tokenizer and chat template included 75.0 BFCL v4 Bonsai 2.5 27B reports 67.2 75.9 IFBench Bonsai 2.5 27B reports 71.0 84.2 τ³-bench Bonsai 2.5 27B reports 73.9 8.7 × smaller than the same model at 16 bits Qwen 3.8 27B at 16 bits 53.8 GB Loyal 6GB 6.16 GB Download size. Same 26.90B parameters, same 262K context. Doing a job for a customer τ-bench tests whether a model can solve a customer’s problem using the company’s tools and following its rules. Benchmark Loyal 6GB τ²-bench 82.4 τ³-bench 84.2 We rescored the original τ² conversations using the updated list of required actions and responses. For τ³, we ran the updated tasks. What it is Loyal 6GB is a 27B model with almost every weight stored as one of three values: −1, 0 or +1. That is what ternary means. A normal model keeps each weight as a 16-bit number, so the same 27B model takes 53.8 GB. Loyal 6GB takes 6.16 GB. Small is the point. It is built for local AI: a personal assistant that runs on your own computer, next to your other apps, so what you ask it stays on your machine. We built"
+  },
+  {
+   "doc_id": "D033",
+   "url": "https://promptednews.com/en/news/loyal-6gb-open-ai-model-qwen-3-8-6-gb-laptop",
+   "score": 92.956,
+   "excerpt": "Loyal 6GB makes Qwen 3.8 almost nine times smaller | Prompted News Prompted News News Tutorials Comparisons Regulation Knowledge Base Glossary Top Models Search... NL EN Home / News / Open AI model Loyal 6GB shrinks Qwen 3.8 to 6 GB, but it won't just start on your laptop yet News 4 min read · Verified: December 16, 2026 Open AI model Loyal 6GB shrinks Qwen 3.8 to 6 GB, but it won't just start on your laptop yet Loyal AI, the US maker of the private assistant Underdog, has released the open AI model Loyal 6GB. It shrinks Alibaba's Qwen 3.8 from 53.8 GB to 6.16 GB, because almost every building block now has just three settings: -1, 0 or +1. On six of its own assistant tests, the maker says it even beats the original. The model page, however, lists caveats the announcement leaves out. PN Prompted News Desk Daily AI news & source verification Published December 16, 2026 Photo by Faraaz Zuberi on Unsplash AI policy Explained in 30 seconds Loyal AI, from US startup Conway Research, shrinks Alibaba's open AI model Qwen3.8-27B from 53.8 GB to a single 6.16 GB file, free under the Apache 2.0 license. Loyal 6GB beats the original on six assistant tests, but those are the maker's own numbers; scores for coding, math and non-English languages are missing. You have to patch and build llama.cpp yourself, the model can't look at images and is still being trained; on an 8 GB laptop, memory f"
+  },
+  {
+   "doc_id": "D001",
+   "url": "https://github.com/KKKKhazix/khazix-skills",
+   "score": 18.086,
+   "excerpt": "e now，或在终端运行 claude plugin update khazix-skills@khazix-skills 。第三方插件目录默认不自动更新，想省心就在 /plugin 的 Marketplaces 里选 khazix-skills，打开 Enable auto-update。 Codex 在终端运行： codex plugin marketplace add KKKKhazix/khazix-skills codex plugin add khazix-skills@khazix-skills 更新： codex plugin marketplace upgrade khazix-skills 。 插件装出来的 Skill 会带 khazix-skills: 前缀（比如 khazix-skills:leader ）。插件和手动复制选一种就行，别两边都装，免得列表里出现两份一样的。 想直接下压缩包或看历史版本，去 Releases 。有些第三方市场同步慢，或者会漏掉里面的脚本和资料，完整版都以这个仓库和 Release 为准。 顺带说一句，以前老教程里提过的 skill-manage ／自演进管理器三件套不在这里分发，现在维护的就是下面这七个。 ✨ Skills 🎭 agent-cast（多模型协作） \"别让一个模型自己写、自己审、自己拍板。需要时叫另一个模型过来配合，最终决定权还在你正在用的主助手手里。\" 让你正在用的 AI 编程助手，随时调用电脑上装的其他 AI 工具过来配合：一起独立出方案、帮忙挑毛病、接一块活在独立目录里写，或者改完代码审一遍。你只管开口，找谁、怎么交代、回来怎么核实，主助手自己会办妥。 平时怎么用 “这个方案也让 Gemini 独立出一份”：各出各的思路，主助手核对完合出一份给你 “让 GPT 看看我的方案”：帮忙查查漏洞和风险，说说换它会怎么做 “这块交给 Codex 来做”：给它一个干净的独立副本干活，不碰当前文件，验收没问题再合进来 “让 GPT 审一下刚才的改动”：自动带上未提交改动和新建文件，按轻重列出问题，主助手回代码核实后再处理 “问问 Gemini 怎么看”：卡壳或拿不准时听听另一个模型的意见；点两个模型就会并行独立看、互不干扰 开箱即用，随时扩展 只需 Python 3.9+，零外部依赖。首次自动扫描本机已安装的命令行工具，用到谁直接叫就行，无需提前折腾。 内置 15 个工具的自动识别：Codex、Claude Code、Antigravity、智谱 ZCode、OpenClaw，以及通过 ACP 协议接入的 Gemini CLI、Grok Build（原 Cursor）、OpenCode、Hermes Agent、pi、DeepSeek Harness、CodeBuddy、Qwen Code、Kimi Code、MiniMax Code。 默认设置随时能调（换模型、改思考深度、换优先顺序），也支持自定义自己的场景，或者把你自己的 Agent 接进来做二次开发。 几点说明 macOS / Linux / Windows 都能用（需要 Python 3.9+）：15 个工具都在 macOS 上实机跑通过，Windows 和 Linux 已做跨平台适配并过了三端测试；注意要叫来配合的工具必须先装好"
+  }
+ ]
+}

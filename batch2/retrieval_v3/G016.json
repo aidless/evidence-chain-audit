@@ -1,0 +1,25 @@
+{
+ "id": "G016",
+ "query": "Hugging Face 发布了 tokenizers v1.0.0。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D004",
+   "url": "https://huggingface.co/blog/tokenizers-v1-release",
+   "score": 94.686,
+   "excerpt": "tokenizers v1.0.0: Faster. Correct. Everywhere. Hugging Face Search models, datasets, users... Ctrl K Models Datasets Spaces Buckets Docs Enterprise Pricing More Website Tasks HuggingChat Container Repos Kernels Collections Organizations Community Blog Posts Daily Papers Hardware Learn Discord Forum GitHub Solutions Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> tokenizers v1.0.0: Faster. Correct. Everywhere. Published December 16, 2026 Update on GitHub Upvote 53 +47 Simon Brandeis sbrandeis Follow Arthur Zucker ArthurZ Follow Luc Georges mcpotato Follow Lysandre lysandre Follow :last-child]:mb-0\"> bitcannon</code>) &amp; dropping the Unicode dependency\",\"children\":[],\"isValid\":true,\"title\":\"1. SIMD bitstreams (<code>bitcannon</code>) &amp; dropping the Unicode dependency\"},{\"id\":\"2-compact-vocabulary-lookups-perfect-hashing-ptrhash\",\"label\":\"2. Compact vocabulary lookups: perfect hashing (<code>PtrHash</code>)\",\"children\":[],\"isValid\":true,\"title\":\"2. Compact vocabulary lookups: perfect hashing (<code>PtrHash</code>)\"},{\"id\":\"3-fast-added-token-matching-a-simd-first-byte-scan\",\"label\":\"3. Fast added-token matching: a SIMD first-byte scan\",\"children\":[],\"isValid\":true,\"title\":\"3. Fast added-token matching: a SIMD first-byte scan\"},{\"id\":\"4-caching-in-front-of-the-bpe-merge"
+  },
+  {
+   "doc_id": "D005",
+   "url": "https://huggingface.co/blog/tokenizers-v1",
+   "score": 60.983,
+   "excerpt": "tokenizers v1: encode, decode and scaling, measured Hugging Face Search models, datasets, users... Ctrl K Models Datasets Spaces Buckets Docs Enterprise Pricing More Website Tasks HuggingChat Container Repos Kernels Collections Organizations Community Blog Posts Daily Papers Hardware Learn Discord Forum GitHub Solutions Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> tokenizers v1: encode, decode and scaling, measured Published September 21, 2026 Update on GitHub Upvote 101 +95 Arthur Zucker ArthurZ Follow Simon Brandeis sbrandeis Follow Luc Georges mcpotato Follow Lysandre lysandre Follow :last-child]:mb-0\"> Results What V1 Is The Split: Bitstreams Instead Of A Regex The Word Cache The Merge Loop Method What This Adds Up To Getting It Progress Towards V1 Release Candidate: Implemented 1.0.0 After 1.0.0 The tokenizer has not historically been the bottleneck within ML workflows. Compute-wise, tokenization is light compared to the heavy modeling happening in the rest of the pipeline. Yet, in some cases, it has rapidly become key to accelerating (or slowing down) your machine learning work. As models become faster and workloads scale, that balance begins to shift. Training on massive datasets, serving many concurrent requests, or repeatedly processing long inputs can put enoug"
+  },
+  {
+   "doc_id": "D032",
+   "url": "http://loyal.ai/6gb",
+   "score": 42.891,
+   "excerpt": "Loyal 6GB · Loyal AI Loyal 6GB Size Bonsai Scores Hugging Face Our models Loyal 6GB A 27B ternary model built for local AI and personal assistants, in one 6.16 GB download. It keeps the full 262K context, thinks before it answers and calls tools. The Loyal AI team 6 December 2026 Try it in Loyal Download on Hugging Face 6.16 GB one download tokenizer and chat template included 75.0 BFCL v4 Bonsai 2.5 27B reports 67.2 75.9 IFBench Bonsai 2.5 27B reports 71.0 84.2 τ³-bench Bonsai 2.5 27B reports 73.9 8.7 × smaller than the same model at 16 bits Qwen 3.8 27B at 16 bits 53.8 GB Loyal 6GB 6.16 GB Download size. Same 26.90B parameters, same 262K context. Doing a job for a customer τ-bench tests whether a model can solve a customer’s problem using the company’s tools and following its rules. Benchmark Loyal 6GB τ²-bench 82.4 τ³-bench 84.2 We rescored the original τ² conversations using the updated list of required actions and responses. For τ³, we ran the updated tasks. What it is Loyal 6GB is a 27B model with almost every weight stored as one of three values: −1, 0 or +1. That is what ternary means. A normal model keeps each weight as a 16-bit number, so the same 27B model takes 53.8 GB. Loyal 6GB takes 6.16 GB. Small is the point. It is built for local AI: a personal assistant that runs on your own computer, next to your other apps, so what you ask it stays on your machine. We built"
+  }
+ ]
+}

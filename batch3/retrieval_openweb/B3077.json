@@ -1,0 +1,51 @@
+{
+ "id": "B3077",
+ "query": "AI 复盘可以自动生成并在盘后定时执行。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:27:18+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "ArvinLovegood/go-stock/docs/2026.09新功能介绍与使用说明.md",
+   "url": "https://github.com/ArvinLovegood/go-stock/blob/dev/docs/2026.09%E6%96%B0%E5%8A%9F%E8%83%BD%E4%BB%8B%E7%BB%8D%E4%B8%8E%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.md",
+   "snippet": "## 📋 功能总览"
+  },
+  {
+   "title": "收盘后我让 AI 自动出一份 A股复盘 HTML：红涨绿跌、能离线看 #WorkBuddy#-腾讯云开发者社区-腾讯云",
+   "url": "https://cloud.tencent.cn/developer/article/2736421?policyId=1003",
+   "snippet": "# 收盘后我让 AI 自动出一份 A股复盘 HTML：红涨绿跌、能离线看 #WorkBuddy#"
+  },
+  {
+   "title": "WorkBuddy_A股复盘自动化实操教程-腾讯云开发者社区-腾讯云",
+   "url": "https://cloud.tencent.com/developer/article/2700651",
+   "snippet": "# WorkBuddy\\_A股复盘自动化实操教程"
+  },
+  {
+   "title": "定时自动化 - D0",
+   "url": "https://docs-d0.donutbrowser.ai/zh/use-cases/scheduled-automation",
+   "snippet": "自动化与面板"
+  },
+  {
+   "title": "定时自动化",
+   "url": "https://docs-d0.getdonut.ai/zh/use-cases/scheduled-automation",
+   "snippet": "# 定时自动化"
+  },
+  {
+   "title": "收盘复盘一小时起步？WorkBuddy 定时任务到点自动给你出报告-腾讯云开发者社区-腾讯云",
+   "url": "https://cloud.tencent.com/developer/article/2775702",
+   "snippet": "# 收盘复盘一小时起步？WorkBuddy 定时任务到点自动给你出报告"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/ArvinLovegood/go-stock/blob/dev/docs/2026.09%E6%96%B0%E5%8A%9F%E8%83%BD%E4%BB%8B%E7%BB%8D%E4%B8%8E%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.md",
+   "status": 200,
+   "text": "go-stock/docs/2026.09新功能介绍与使用说明.md at dev · ArvinLovegood/go-stock · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} ArvinLovegood go-stock Repository navigation Code Issues 1 ( 1 ) Pull requests 6 ( 6 ) Discussions Actions Projects Wiki Security and quality Insights More items Files Expand file tree dev Breadcrumbs go-stock / docs / 2026.09新功能介绍与使用说明.md Copy path Blame More file actions Blame More file actions Latest commit History History History 296 lines (201 loc) · 14.1 KB dev Breadcrumbs go-stock / docs / 2026.09新功能介绍与使用说明.md Copy path Top File metadata and controls Preview Code Blame 296 lines (201 loc) · 14.1 KB Raw Copy raw file Download raw file Outline Edit and raw actions 2026.09 新功能介绍与使用说明 适用版本 ：2026.08.26 - 2026.09.15 期间发布的功能（对应提交 12e1140 ~ 53e22ab ） 更新日期 ：2026-09-16 相关文档 ： go-stock使用手册.md （第 8 章复盘策略、第 17 章更新日志）、 AI对话与视觉理解功能说明.md 📋 功能总览 # 功能 入口 类型 1 每日复盘 菜单「复盘策略 → 每日复盘」 AI 自动化 2 盘前策略 菜单「复盘策略 → 盘前策略」 AI 自动化 3 提示词模板回测（beta） 菜单「复盘策略 → 提示词回测(beta)」 量化验证 4 推荐回测统计 菜单「复盘策略 → 推荐回测统计」 量化验证 5 AI 视觉理解（图片对话） AI 对话输入框「图片」按钮 AI 增强 6 Agent 自我进化层 自动运行（SOUL.md） AI 增强 7 游资动向与游资席位识别 菜单「市场行情 → 游资动向」 数据 8 部委政策新闻 菜单「市场行情 → 政策新闻」 数据 9 K 线六项技术指标 K 线图指标开关 图表 10 其他增强 详见第八节 杂项 一、每日复盘 AI 在收盘后自动生成当日复盘报告，把「看盘—交易—复盘」闭环交给 AI。 1.1 手动生成 进入「复盘策略 → 每日复盘」； 选择日期、AI 配置、提示词模板（默认"
+  },
+  {
+   "url": "https://cloud.tencent.cn/developer/article/2736421?policyId=1003",
+   "status": 200,
+   "text": "收盘后我让 AI 自动出一份 A股复盘 HTML：红涨绿跌、能离线看 #WorkBuddy#-腾讯云开发者社区-腾讯云 真的就是初学者 收盘后我让 AI 自动出一份 A股复盘 HTML：红涨绿跌、能离线看 #WorkBuddy# 原创 关注作者 腾讯云 开发者社区 文档 建议反馈 控制台 登录/注册 首页 学习 活动 专区 圈层 工具 MCP广场 文章/答案/技术大牛 搜索 搜索 关闭 发布 真的就是初学者 社区首页 > 专栏 > 收盘后我让 AI 自动出一份 A股复盘 HTML：红涨绿跌、能离线看 #WorkBuddy# 收盘后我让 AI 自动出一份 A股复盘 HTML：红涨绿跌、能离线看 #WorkBuddy# 原创 真的就是初学者 关注 修改 于 2026-09-03 12:32:52 修改 于 2026-09-03 12:32:52 788 0 举报 收盘后我让 AI 自动出一份 A股复盘 HTML：红涨绿跌、能离线看 #WorkBuddy 提纲 一、背景/痛点：退休了有点 ETF 仓位，想每天看盘后复盘，但手动拼数据又慢又乱 二、试错：手记笔记、纯文字复盘、自己写爬虫，三条路都走不通 三、最终方案（分步实操）：装「A股每日复盘」skill → 跑复盘 → 离线看 HTML → 设成每日自动化 四、避坑清单（表格）：交易日搞错、网络不稳、红绿反色、客户端没开、浏览器拦本地文件 五、收益量化：时间省了多少、复盘质量提升多少 六、小结：电脑小白也能这么玩 一、背景和痛点 退休了，通过豆包了解，拿了点养老钱购买了股票类 ETF 上，具体就三只：沪深300ETF（510300）、科创50ETF（588000）、还有黄金ETF（518880）等着分档建仓。钱不多，但天天惦记，收盘后总想看看今天大盘怎么回事、我那几只漂得怎么样。 最初我靠同花顺自己看。看是能看，但有个毛病：收盘后想\"复盘\"——也就是把今天指数涨跌、哪个板块在涨、涨停的有多少家、资金往哪流——这些凑成一份能回头翻的东西，我得东拼西凑：同花顺看一眼，东财网页抄一段，再打开备忘录手写几句。一份像样的复盘，折腾半个多小时，还老是漏。 我也试过让 AI 直接跟我聊天生成文字复盘。问题是纯文字太干，没有图，涨跌幅我得自己脑补，而且聊完就散在对话框里，第二天想翻找不着。我想要的是一份能存下来、能离线打开、红涨绿跌一眼看清、带图带数的报告。这要求不高，但靠手工人肉拼，真做不到。 二、试错：三条路都走不通 在找到现在的办法之前，我碰了三个坑，挨个说，免得你再踩。 第一条路，手写笔记。前面说了，慢、漏、乱。坚持了不到一周就放弃了，因为第二天根本不想翻自己那些潦草字。 第二条路，让 AI 纯聊天出文字复盘。我直接把\"今天 A 股怎么样\"丢给对话框。它确实能编一段，但两个问题：一是没有图，我这种看了一辈子红绿柱的人，纯文字没感觉；二是它有时候用的是\"训练里记得的\"老数据，不是当天的，你不盯着问日期就容易信了错的。后来我学乖了，每次都要它先报\"今天日期和是不是交易日\"，但它偶尔还是会糊弄。 第三条路，我自己写 Python 抓东财的数据。我是真试了。结果接口老变，今天能抓明天就 403，板块名称对不齐，涨停梯队更是一团乱。我六十岁的人，从头学爬虫不现实，花两天弄出个半残脚本，最后还是废了。 这三条路告诉我一件事：我要的不是\"自己变成程序员\"，而是\"有个东西每天替我把这份报告做出来\"。 三、最终方案：四步跑通，还能自动跑 我现在用的办法就一个核心：WorkBuddy 里的「A股每日复盘」这个 skill。它专门干收盘后复盘这件事，自动抓指数行情、板块排行、涨停梯队、资金流向、题材驱动这些，最后给你生成一份单文件的 HTML 报告，图表用 ECharts 画的，红涨绿跌，金额带 ¥ 和亿/万，关键是不用联网也能打开看。下面是我跑通的四步。 **步骤 1：装上「A股每日复盘」skill** 打开 WorkBuddy，左侧找技能/市场入口，搜「A股每日复盘」（有的版本叫 A股复盘），点安装或启用。我电脑水平一般，这步就是点几下鼠标的事，不用配任何环境变量。装完它就在你的可用技能里了，平时不占地方，要用的时候叫它就行。 **步骤 2：让它跑一次复盘** 在对话框里直接说：「帮我做今天的 A 股收盘复盘」。它会自己判断当天是不是交易日、抓哪些数据。这里有个我踩过的点：一定要在话里强调\"用当前交易日、别用旧日期\"，因为它如果没核对日期，可能拿历史某天的数据凑数。我现在固定加一句「先确认今天日期和是否为交易日，再开始」，它就老实了。跑完它会给你一个 HTML 文件路径，双击就能在浏览器打开。 **步骤 3：离线打开看报告** 生成的 HTML 是个单文件，不依赖网络。我把它丢在电脑一个固定文件夹，收盘后想看就双击，浏览器打开就是一份排版好的复盘：上面是主要指数涨跌，中间是板块排行和资金流向，下面有涨停梯队和情绪指标。颜色按 A 股习惯，涨是红、跌是绿，金额标 ¥ 配亿/万，页脚还注明数据来源。多台电脑，哪台电脑上存了这份文件，哪台就能看，不用登录任何网站。 报告一般分四块内容：技术面（指数、量能）、情绪面（涨跌家数、连板高度）、短线博弈（涨停梯队、龙虎榜概览）、板块拆解（今天谁在涨、为什么涨）。对我就够了——既看大盘环境，也顺带确认我那几只 ETF 今天跟着哪个板块走。 **步骤 4：设成每天自动跑，彻底不用我管** 手动跑一次当然也行，但我这种人最容易\"今天累了我就不看了\"，然后连着一个礼拜没复盘。所以我把这事做成了 WorkBuddy 的自动化任务：每个交易日收盘后自动跑，出来的 HTML 自动存好。 我是这么设的：在自动化里新建一个任务，提示词就写「读取当前交易日，生成 A 股收盘复盘 HTML 报告并保存到 D:\\workbuddy\\复盘\\YYYY-MM-DD.html，先确认日期与是否为交易日再开始」；排程选工作日、下午 15:30。这里有个关键经验——自动化必须做成\"幂等\"的：也就是重复跑也不会出错、不会生成一堆重复文件。我的做法是文件名带日期，跑过当天就有了就不会再覆盖乱；另外再加一个 16:30 的补漏点，万一 15:30 那次网络抽风没跑成，补漏点会再试一次。这样基本不会漏。 设完之后，收盘后该干嘛干嘛，报告自己躺在文件夹里，晚上想翻再翻。这对我这种记性一般的人来说，等于把\"坚持复盘\"这件事外包出去了。 四、避坑清单 下面这些是我真踩过或差点踩的，照着检查能少走弯路。 | 坑 | 现象 | 解法 | | --- | --- | --- | | 没核对交易日 | 报告里是历史某天的数据，你信了错的 | 让 AI 动手前先报\"今天日期 + 是否交易日\"，非交易日直接跳过 | | 网络不稳抓不全 | 报告里板块、涨停梯队空白 | 设 15:30 主跑 + 16:30 补漏两个时间点，漏了自动补 | | 红绿配色被改 | 某些浏览器/主题下颜色反了，看成绿涨 | 打开报告先确认\"涨红跌绿\"，不对就让 AI 重出 | | 客户端没开 | 自动化到点没跑，报告没生成 | 排程设两个时段兜底；长期用就让电脑挂着 WorkBuddy | | 浏览器拦本地文件 | "
+  }
+ ]
+}

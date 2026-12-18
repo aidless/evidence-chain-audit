@@ -1,0 +1,51 @@
+{
+ "id": "B3075",
+ "query": "回测把 T+1、手续费、滑点、止损都算进去了。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:27:02+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "A-share-Lab/A股回测程序完整方案.md at main · Anpoe/A-share-Lab · GitHub",
+   "url": "https://github.com/Anpoe/A-share-Lab/blob/main/A%E8%82%A1%E5%9B%9E%E6%B5%8B%E7%A8%8B%E5%BA%8F%E5%AE%8C%E6%95%B4%E6%96%B9%E6%A1%88.md",
+   "snippet": "# A股回测程序完整方案"
+  },
+  {
+   "title": "交易策略的回测：步骤与指标 | CapitalMEG",
+   "url": "https://www.cmelitegroup.co.tt/zh/knowledge-hub/backtesting",
+   "snippet": "# 交易策略的回测：步骤、指标与陷阱"
+  },
+  {
+   "title": "Trading costs and slippage in backtests | python.financial",
+   "url": "https://python.financial/concepts/transaction-costs-and-slippage",
+   "snippet": "2. [Concepts](https://python.financial/concepts/) /"
+  },
+  {
+   "title": "交易策略的回测：步骤与指标",
+   "url": "https://www.cmelitegroup.com/zh/knowledge-hub/backtesting",
+   "snippet": "## 回测的关键指标，附带一个示例"
+  },
+  {
+   "title": "回测 · XTrading 文档",
+   "url": "https://docs.xtrading.ai/zh/start/backtesting",
+   "snippet": "# 回测"
+  },
+  {
+   "title": "怎么看交易机器人的回测：相信那个数字之前先做 7 项检查",
+   "url": "https://aioindicator.com/zh/blog/how-to-read-a-trading-bot-backtest",
+   "snippet": "每个交易机器人卖的时候都配一张往上走的图。这张图通常是真的：代码在历史价格上跑过，结果就是这样。它说明什么，取决于测试是怎么做的。问几个问题，就能分清一份认真的回测和一份只为好看的回测。这些问题都不需要看代码。"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/Anpoe/A-share-Lab/blob/main/A%E8%82%A1%E5%9B%9E%E6%B5%8B%E7%A8%8B%E5%BA%8F%E5%AE%8C%E6%95%B4%E6%96%B9%E6%A1%88.md",
+   "status": 200,
+   "text": "A-share-Lab/A股回测程序完整方案.md at main · Anpoe/A-share-Lab · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} Anpoe A-share-Lab Repository navigation Code Issues Pull requests Actions Projects Security and quality Insights More items Files Expand file tree main Breadcrumbs A-share-Lab / A股回测程序完整方案.md Copy path Blame More file actions Blame More file actions Latest commit History History History 353 lines (253 loc) · 12.7 KB main Breadcrumbs A-share-Lab / A股回测程序完整方案.md Copy path Top File metadata and controls Preview Code Blame 353 lines (253 loc) · 12.7 KB Raw Copy raw file Download raw file Outline Edit and raw actions A股回测程序完整方案 建议做成一套“事件驱动回测 + 滚动样本外优化”程序。目标不是找出历史曲线最高的一组参数，而是找出扣除真实成本后，在不同年份、不同市场环境下仍然有效的参数区间，否则极容易过拟合。 一、先确定策略时序 默认采用日线策略： T 日收盘后计算图 1 的筛选条件。 按成交额从高到低排序。 T+1 日开盘买入。 持仓后每天收盘判断图 2 的三个出场条件。 触发后，下一个可交易日开盘卖出。 当日刚买入的股票不能卖出，严格执行 T+1。 不能用 T 日完整的收盘价和成交量筛选后，又假设自己以 T 日收盘价买入，这是典型未来函数。交易所现行规则也明确，普通股票买入后在交收前不得卖出；此外还要模拟停牌、涨跌停和无法成交等情况。 上交所交易规则（2026年修订） 、 深交所交易规则（2026年修订） 如果实际操作是在 14:30 或 14:50 筛选并买入，就需要增加分钟数据，按照当时已经产生的数据计算“预测成交量”，不能使用收盘后的最终数据。 二、图 1 入场条件的量化 1. 基础股票池 每个历史交易日动态生成股票池，而不是使用今天仍然上市的股票倒推历史： 沪深 A 股，可配置是否包含北交所。 上市满 60 个交易日。 当天非 ST、非退市整理。 当天没有停牌。 排除当天无法买入的涨停股票。 排除指定板块和代码前缀。 必须保留已经退市的历史股票，防止幸存者偏差。 ST 状态、股票名称、所属板块、总股本和流通股本都要使用当时的数据。 2. 当前页面条件 条件 回测定义 当前默认值"
+  },
+  {
+   "url": "https://www.cmelitegroup.co.tt/zh/knowledge-hub/backtesting",
+   "status": 200,
+   "text": "交易策略的回测：步骤与指标 | CapitalMEG 跳过页眉 您的本金可能面临风险。您的投资可能会亏损。 请点击查看我们的完整 风险免责声明 产品 股票与 ETF 投资美国股票和ETF，按自己的方式交易。 平台 cPro 功能强大的股票交易平台，配备先进的热键，实现超快速执行。 全部封顶 一个由交易者为交易者设计的强大平台。 定价 定价结构 具有竞争力的灵活定价，无隐藏费用。专为帮助您从交易中获得最大收益而设计的账户。 公司名称 关于我们 了解我们的企业概况、使命，以及是什么驱使我们致力于赋能全球交易者。 联系我们 如需账户协助、交易支持或有其他疑问，请联系我们的团队。 常见问题 快速查找有关交易、账户及我们平台的常见问题解答。 学习 趋势与见解 最新市场资讯与洞察 知识中心 帮助您提升交易知识的指南、文章和资源。 帮助中心 查找有关交易、账户管理、交易平台、费用等方面的常见问题解答。 获取免费演示 开设账户 ZH English Español Português Brasileiro 한국어 中文 (简体) 中文 (繁體) 获取免费演示 开设账户 股票交易入门 交易策略的回测：步骤、指标与陷阱 2026年10月26日 7分钟 资本市场精英集团（TT）有限公司 回测是指将交易策略的规则应用于历史市场数据，以考察该策略在过去可能取得的业绩。它能显示该策略在过去是否具有优势，但回测结果仅为假设性结论，无法预测未来的回报。 什么是回测？ 纳斯达克术语表将回测定义为：通过将当前的筛选标准应用于历史时间段，从而生成假设的业绩记录。对于交易者而言，这意味着采用一套固定的入场、出场和仓位管理规则，并逐笔交易地将其应用于历史价格数据中。 Investor.gov 关于业绩声明的公告明确指出：回测业绩仅为假设性数据。它展示的是某项策略 可能取得的 业绩，而非其实际运用真实资金时的表现，且过往业绩无法预测未来结果。 如果使用得当，回测是一种筛选工具。它能筛除那些从未奏效的交易思路，并让你对可能奏效的交易思路抱有切合实际的预期，包括亏损期可能持续多久。这是任何 算法交易 系统必不可少的一步，对于遵循书面计划的自主交易者来说也很有帮助。 如何对交易策略进行回测：分步指南 制定规则时，应确保其无法被主观诠释。 入场点、止损点、目标位、持仓时间及仓位规模必须客观明确。“逢高买入”无法验证；而“当收盘价高于20日高点时买入”则可以验证。 选择市场和时间段。 挑选您实际要交易的交易品种，并选择一个包含上涨、下跌和横盘行情的时间段。 获取干净的数据。 使用与您的交易策略分辨率相同的数据（波段交易使用日线图，日内交易使用盘中K线图），并已对股票拆分和股息进行调整。 将数据拆分。 保留一部分数据，直到最后才查看（即样本外数据集）。 以符合实际情况的方式建模。 将佣金、手续费、买卖价差和滑点纳入考量。假设 市价单的 成交价格会比上一笔交易的价格更差，且不要假设每笔限价单都能成交。 运行测试并记录每笔交易。 记录日期、入场点、出场点、仓位、盈亏以及出场原因。 使用以下指标 来衡量结果 。 检查 一次 样本外数据 ，并进行比较。 在冒真实资金风险之前，先在模拟器上 进行前测 。 数据质量：大多数回测都搞错的部分 错误的数据会导致本不该发生的交易。请检查以下内容： 股票拆分和股息调整。 未经调整的1股拆2股看起来就像股价暴跌了50%。 缺失K线和错误的K线数据。 单次错误的绘制就可能触发实际上并不存在的止损或突破。 已退市股票。 如果您的数据库中仅包含今日交易的股票，则存在存活偏差（见下文）。 时间戳和时区。 日线数据通常标注收盘时间；盘中数据可能以交易所时间或您的当地时间显示。 K线分辨率。 在日线图上，无法判断是高点还是低点先出现。如果止损位和目标位都位于同一根K线内部，则应视为止损位已被触发。 样本内测试与样本外测试 回测存在一个根本缺陷：往往可以找到一种在过去表现良好、但在未来却行不通的策略。应对之策是将用于构建策略的数据与用于评估策略的数据区分开来。 样本内数据 是用于制定和调整规则的数据。 样本外数据 会被保留下来，并在规则确定后使用一次。 一种在样本外表现崩溃的策略，很可能是被噪声所拟合的。出现一定程度的下跌是正常的。 时期 角色 交易 胜率 每笔交易的预期收益 收益因子 2019–2023 样本内 300 48% $34 1.62 2024–2025 样本外 110 44% $18 1.28 在这个假设情境中，优势虽然缩小但依然存在，这比样本外期间与样本内期间完全一致的结果更令人信服。 前向分析 前向分析以滚动方式多次重复样本内/样本外划分： 窗口 针对以下情况进行优化 测试 1 2020年1月 – 2021年12月 2022年1月至6月 2 2020年7月 – 2022年6月 2022年7月至12月 3 2021年1月 – 2022年12月 2023年1月至6月 4 2021年7月 – 2023年6月 2023年7月至12月 将各个测试窗口合并在一起，形成一条样本外记录。如果该策略仅在参数在不同窗口间发生剧烈变化的情况下才有效，那么该策略就比较脆弱。如果一组相似的参数在各个窗口中都适用，那么结果就会更加稳健。 回测的关键指标，附带一个示例 假设某项假设策略在10,000美元的账户上产生了100笔交易，其中已扣除预估成本和滑点。 公制 计算方法 结果 获利交易 计数 45（平均赢$180） 亏损交易 计数 55（平均损失100美元） 胜率 获利交易数 ÷ 总交易数 45 ÷ 100 = 45% 毛利润 45 × 180美元 $8,100 总亏损 55 × 100美元 $5,500 净利润 毛利润 − 毛亏损 2,600 美元 （初始账户余额的 26%） 期望值 (胜率 × 平均获胜金额) − (败率 × 平均亏损金额) (0.45 × $180) − (0.55 × $100) = 每笔交易 $26 收益因子 毛利润 ÷ 毛亏损 8,100 美元 ÷ 5,500 美元 = 1.47 最大回撤 从股价峰值到后续低点的最大跌幅 最高价 11,250 美元至最低价 10,350 美元 = 900 美元，即 8.0% 夏普比率 日均超额收益 ÷ 日收益率标准差，× √252 (0.10% ÷ 1.2%) × 15.87 = 1.32简体中文（ 大陆 ） 它们各自传达的信息： 仅 看胜率 会产生误导。这种策略虽然输多赢少，却依然能盈利，因为其平均赢利是平均亏损的1.8倍。 预期收益 是指如果过去的走势得以延续，您每笔交易可预期的平均收益。该数值必须明显高于您的实际成本。 利润系数 大于1.0意味着毛利润超过了毛亏损。仅略高于1.0的结果可能会因成本的微小变动而化为乌有。 最大回撤 是检验你纪律性的指标。请假设实际交易中的回撤幅度会比回测结果更深。 夏普比率 衡量的是每单位波动率所产生的超额收益。其局限性已有充分论述：该指标假设收益率大致服从正态分布，可能掩盖罕见的大额亏损，且受测算期间的影响，因此不应孤立看待。 常见的回测偏差 前瞻性偏差 当测试中使用了交易发生时尚未可得的资讯时，就会出现“前瞻性偏差”。常见例子包括：根据"
+  }
+ ]
+}

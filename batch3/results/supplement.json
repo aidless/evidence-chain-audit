@@ -1,0 +1,53 @@
+{
+ "n": 131,
+ "gold_dist": {
+  "supported": 65,
+  "qualified": 35,
+  "unverifiable": 29,
+  "unsupported": 2
+ },
+ "majority_class": "supported",
+ "majority_baseline_accuracy": 0.4962,
+ "arms": {
+  "majority": {
+   "accuracy": 0.4962,
+   "balanced_accuracy": 0.25,
+   "recall_by_verdict": {
+    "supported": 1.0,
+    "qualified": 0.0,
+    "unsupported": 0.0,
+    "unverifiable": 0.0
+   }
+  },
+  "llm_only": {
+   "accuracy": 0.2443,
+   "balanced_accuracy": 0.2553,
+   "recall_by_verdict": {
+    "supported": 0.0615,
+    "qualified": 0.0286,
+    "unsupported": 0.0,
+    "unverifiable": 0.931
+   }
+  },
+  "retrieval": {
+   "accuracy": 0.458,
+   "balanced_accuracy": 0.647,
+   "recall_by_verdict": {
+    "supported": 0.2462,
+    "qualified": 0.5143,
+    "unsupported": 1.0,
+    "unverifiable": 0.8276
+   }
+  },
+  "retrieval_openweb": {
+   "accuracy": 0.3893,
+   "balanced_accuracy": 0.4567,
+   "recall_by_verdict": {
+    "supported": 0.2154,
+    "qualified": 0.6286,
+    "unsupported": 0.5,
+    "unverifiable": 0.4828
+   }
+  }
+ }
+}

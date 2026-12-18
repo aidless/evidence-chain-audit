@@ -1,0 +1,46 @@
+{
+ "id": "E13",
+ "query": "Poki 诱导流量收入 50/50 且要求网页独占；CrazyGames 先 Basic Launch（7–21 天不分钱）再 Full Launch；itch.io 默认开发者拿 90%。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T14:23:26+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "CrazyGames Documentation",
+   "url": "https://docs.crazygames.com/",
+   "snippet": "## Launching on CrazyGames"
+  },
+  {
+   "title": "Where to Publish HTML5 Games: Portals, Telegram, Cherry",
+   "url": "https://cherry.fun/learn/guides/where-to-publish-html5-games",
+   "snippet": "## Which places publish HTML5 games, and how does each pay?"
+  },
+  {
+   "title": "Poki vs CrazyGames vs GameDistribution: pay and rules",
+   "url": "https://manalens.dev/blog/poki-vs-crazygames-vs-gamedistribution",
+   "snippet": "# Poki vs CrazyGames vs GameDistribution: pay and rules"
+  },
+  {
+   "title": "Web game portals compared: revenue share, SDKs, limits | Portal Ready",
+   "url": "https://portalready.world/portals",
+   "snippet": "|[CrazyGames](https://portalready.world/portals/crazygames/) portal |No fixed % published: monthly compensation based on plays and ad performance depends on terms or program [source, 2026-09-30](https://files.crazygames.com/documents/developer_terms_20250818.pdf) |Non-exclusive by default; optional "
+  },
+  {
+   "title": "Steam・itch.io・CrazyGames・Poki。個人で作ったゲームをどこに出すか、公式の条件を 4 つ並べた｜せんぷうnote",
+   "url": "https://note.com/senpuu_mamechi/n/n6908ab3743d2",
+   "snippet": "## itch.io：無料で、今日出せる"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://docs.crazygames.com/",
+   "status": 200,
+   "text": "CrazyGames Documentation Skip to content CrazyGames Documentation Introduction Initializing search Submit a game CrazyGames Documentation Introduction Introduction Table of contents Launching on CrazyGames SDK Testing your game Partners Others Requirements Requirements Introduction Technical Gameplay Advertisement Account integration Multiplayer Game covers Quality guidelines SDK SDK Introduction Video ads Banners Game User Data In-game purchases Leaderboards Leaderboards Introduction Leaderboards SDK Leaderboards API Other engines Other engines GDevelop ↗ Defold ↗ Wonderland ↗ Resources Resources General General Mouse control CrazyGames App Basic Launch Guide Game Loading Tips A/B Testing Your Covers Data Dictionary Monetization Monetization Ad Monetization Guide Mastering Rewarded Ads Optimizing Midgame Ads Banner Ad Best Practices Hypercasual & IO Midcore, RPG & Idle Puzzle Action Clicker Word Driving HTML5 HTML5 Sitelock Common fixes Unity Unity Custom build Optimization tips Optimizer package Common Issues Addressables guide Progressive loading guide References References External resources Partners FAQ & Contact Payouts Table of contents Launching on CrazyGames SDK Testing your game Partners Others Introduction Welcome to the documentation page for publishing a web game on CrazyGames. This page covers our game requirements and SDK documentation, while introducing you various resources and guidance to launch successful web-games. By publishing your game on CrazyGames, you can expect these benefits: 🎮 Your games available on desktop and mobile devices 👥 Reach millions of gamers, many of them registered 🤑 Earn revenue with ads (and in-game purchases for selected games only) 💾 Save game progress in the cloud easily 🎯 Engage gamers with in-game friend invites 📈 Get statistics and feedback for your games 🤝 Join an ever-growing community of passionate developers Launching on CrazyGames All game submissions are carefully reviewed by our QA team according to our technical and quality requirements. Please take the time to read our requirements section to ensure your game submission is accepted. Games follow a two-stage launch process: Basic Launch and Full Launch . The goal of this process is to shorten the initial launch timeline and evaluate real-world performance before proceeding to a global release. You can learn more about how we select games for launch on our FAQ page . For tips about launching your game in Basic Launch, see the Basic Launch Guide . The phases are described below: Basic Launch Basic Implementation Full Launch Full Implementation Test your game on our platform with a limited audience for a temporary period of 7 to 21 days. Requires Basic Implementation; no CrazyGames-specific integration and only Basic QA review. Monetization (video ads, banners, in-game purchases) is disabled. Proceed to Full Launch if metrics are good. Your game is selected for global release. Requires Full Implementation of CrazyGames requirements, including"
+  },
+  {
+   "url": "https://cherry.fun/learn/guides/where-to-publish-html5-games",
+   "status": 200,
+   "text": "Where to Publish HTML5 Games: Portals, Telegram, Cherry Skip to content / learn Features Guides Compare Tokens Glossary Blog EN English 한국어 Learn home 日本語 Learn home 简体中文 Learn home Tiếng Việt Learn home Bahasa Indonesia Learn home Русский Learn home Español Learn home Deutsch Learn home Français Learn home Open app Learn home Features Guides Compare Tokens Glossary Blog Open app cherry.fun Learn Guides Where can I publish my HTML5 game and earn from … Where can I publish my HTML5 game and earn from it? Where to publish HTML5 games: itch.io, CrazyGames, Poki and Telegram compared, plus how to list a web game free in Cherry and sell items from day one. Cherry Team · Published Sep 21, 2026 · 9 min read You can publish an HTML5 game on game portals such as itch.io, CrazyGames and Poki, inside Telegram as a mini app, or in Cherry.fun, where you list it yourself for free and players open it already signed in with a Cherry wallet they can pay from. Deciding where to publish HTML5 games comes down to how you want to earn: the portals pay mostly through ads or donations, Telegram sells digital goods only in its own Stars, and a Cherry listing lets your game sell items from the first day. What sets that last option apart is who shows up. Players open your game already signed in with Google, Apple, X or Telegram and holding a wallet, so the first purchase is a tap away, with no account to create and no checkout to fill in. Which places publish HTML5 games, and how does each pay? Five places cover most of what a solo developer can reach without a publisher deal. Place How a game gets in How you earn Conditions to know itch.io Upload a ZIP with an index.html ; uploading is free Browser-played HTML5 games take donations only; you choose the share itch.io keeps on sales, 10% by default Up to 1,000 files and 500 MB extracted CrazyGames Submit for a QA review, then a 7 to 21 day Basic Launch to a small audience A share of ad income after Full Launch; in-game purchases for selected games only Initial download of 50 MB or less; ads only through its SDK Poki Apply through a form with a playable browser build (no login) or a gameplay video; Poki picks every game itself Revenue split 50/50 on Poki traffic, 100% yours on direct players Exclusivity on the open web Telegram mini apps Create a bot with BotFather and attach your web app as a mini app Digital goods must be sold in Telegram Stars Blockchain features use TON only Cherry List it yourself at portal.cherry.fun; free, with no review queue Sell items, charge for access or take a commission, paid from the player’s wallet from day one Transactions are on Solana; players are adults What does each place ask of your game? itch.io itch.io asks the least of you: upload the ZIP and the page goes up. Sellers should read its HTML5 docs first, because every in-browser game there takes payments only as donations, and a paid game has to be a download. On paid sales, open revenue sharing lets you choose anything from 0% to 100"
+  }
+ ]
+}

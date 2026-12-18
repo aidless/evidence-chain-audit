@@ -1,0 +1,51 @@
+{
+ "id": "B4084",
+ "query": "上述“十倍”言论出自 Jack Clark 在 2026 年 12 月接受 Sky News 采访时的表述，报道中的“明年”指 2027 年。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-18T09:35:56+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Anthropic联合创始人：明年AI带来的冲击感将是今年的十倍",
+   "url": "https://www.cls.cn/detail/2563762",
+   "snippet": "Anthropic联合创始人：明年AI带来的冲击感将是今年的十倍"
+  },
+  {
+   "title": "Anthropic 联合创始人克拉克：明年 AI 带来的冲击感将是今年的十倍 - IT之家",
+   "url": "https://www.ithome.com/1/042/966.htm",
+   "snippet": "# Anthropic 联合创始人克拉克：明年 AI 带来的冲击感将是今年的十倍"
+  },
+  {
+   "title": "Anthropic co-founder predicts AI surge in 2027: 'Get some sleep'",
+   "url": "https://www.usatoday.com/story/tech/news/2026/12/17/anthropic-co-founder-predicts-ai-surge-2027/93280732007",
+   "snippet": "Anthropic co-founder Jack Clark gave [insight into AI in 2027](https://usatoday.com/story/tech/2026/12/14/dario-amodei-ai-systems-60-minutes/93231360007/) , saying that the tech's growth will outpace this year's progress."
+  },
+  {
+   "title": "Anthropic co-founder: AI in 2027 will 'feel like 10 times this year' | Science, Climate & Tech News | Sky News",
+   "url": "https://news.sky.com/story/anthropic-co-founder-ai-in-2027-will-feel-like-10-times-this-year-13623953",
+   "snippet": "This is a modal window. This modal can be closed by pressing the Escape key or activating the close button."
+  },
+  {
+   "title": "趁圣诞节多睡点，明年 AI 节奏是今年的十倍-36氪",
+   "url": "https://www.36kr.com/p/4114123072440067",
+   "snippet": "# 趁圣诞节多睡点，明年 AI 节奏是今年的十倍"
+  },
+  {
+   "title": "https://qz.com/anthropic-jack-clark-2027-harder-rest-holidays-121726",
+   "url": "https://qz.com/anthropic-jack-clark-2027-harder-rest-holidays-121726",
+   "snippet": "Lillian Suwanrumpha / Getty Images"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.cls.cn/detail/2563762",
+   "status": 200,
+   "text": "Anthropic联合创始人：明年AI带来的冲击感将是今年的十倍 关于我们 网站声明 联系方式 用户反馈 网站地图 帮助 首页 电报 话题 盯盘 VIP FM 投研 下载 Anthropic联合创始人：明年AI带来的冲击感将是今年的十倍 原创 环球市场情报 2026-12-16 16:45 星期三 财联社 李莹 责编 林琦 ①Anthropic联创Jack Clark预计，明年AI带来的冲击感或将十倍于今年，科研和机器人领域将迎剧变； ②他认为，AI自行研发下一代AI的“递归自我改进”或于2027年成为可能，较其此前预测提前； ③他不认为AI会灭绝人类，但警示生物武器等风险仍不容忽视。 财联社12月16日讯（编辑 李莹） “明年AI带来的冲击感或将十倍于今年，不如趁圣诞节多睡一会儿”，Anthropic联合创始人近日接受采访时作出上述表示。 他同时承认，自己此前关于AI可能灭绝人类的说法过于轻率，但警示生物武器等风险仍不容忽视。 据媒体当地时间12月15日报道， Anthropic联合创始人Jack Clark在接受采访时表示，AI正处于转折点。“我们现在已经看到迹象，AI即将给科学研究和机器人领域带来它在编程领域带来的那种改变。” 谈及2027年的AI发展， Clark说：“明年的感觉会是今年的十倍。” 他建议人们趁圣诞节多睡一会儿，并表示自己也打算这样做。 在科研领域，他以2026年AI在数学研究中的进展作为早期例证，并称AI系统将直接开展前沿科学研究，推动人类进入“一个新的发现时代”。 “十倍”之说是Clark的个人预测，并非Anthropic的产品发布计划。报道指出，AI在科研方面的成果仍需独立验证，机器人在现实世界中的实际作用也有待进一步证明。 递归自我改进或于2027年成为可能 Clark还谈到“递归自我改进”，即AI自行研发下一代AI，并不断重复这一过程。在他看来，这一设想更可能在2027年就具备技术条件，而不必等到2028年。 他对这一时间点的预测已经提前。2026年5月4日，Clark在其个人通讯《Import AI》中估计，到2028年底，AI无需人类参与即可研发后继模型的概率超过60%；2026年10月12日，他在该通讯中改变了判断，认为与2028年相比，完全的递归自我改进在2027年成为可能的概率更大。 即便技术上成为可能，Clark表示，Anthropic仍认为人类应当保持掌控。 不认为AI会灭绝人类，但警示多重风险 5月20日，Clark在牛津大学演讲时曾称，AI导致全人类死亡的可能性并不为零。 此次被问及AI是否会让人类灭绝时，他给出了否定回答，认为人类的韧性极强，并承认自己先前的说法过于轻率。 但他强调，这并不等于否认AI存在严重风险。 他尤其担忧生物武器 ，因为用来加快医学发现的工具，也可能被人用于危险实验，若不认真防范，不排除会造成大量人员死亡。 据报道，谈及可供外界自行下载部署的开放权重模型，Clark认为，它们是维护经济主权的有力工具，但相关风险尚未解决，目前也不清楚怎样的政策应对才算正确。 Clark也谈到了就业，称Anthropic的模型测算显示，白领岗位可能面临明显压力。 至于为何尚未出现白领大规模裁员，他援引公司经济学家的观点称，由于经济总量庞大，AI的影响需要较长时间才会体现在就业数据中。 在安全防护方面，Clark透露，Anthropic已将约100名最优秀的技术人员从能力研发岗位调去从事安全与安保工作。此前，公司首席执行官达里奥·阿莫迪11月30日在个人网站发文称，正将100多名技术人员转入安全相关工作，并将下一代前沿模型的预训练至少推迟六周，从2026年11月延至2027年1月。 Clark认为，政府对AI的掌控将会增强，涉及国家安全的第三方测试也不可避免。 阅 69.82W 要闻 股市 查看更多 关联话题 环球市场情报 17.7W 人关注 人工智能 7.4W 人关注 美股动态 7.32W 人关注 网络安全 2.31W 人关注 生物安全 5724 人关注 关于我们 | 网站声明 | 联系方式 | 用户反馈 | 网站地图 | 友情链接 | 举报电话：021-54679377转617 举报邮箱：editor@cls.cn 财联社 ©2018-2026 上海界面财联社科技股份有限公司 版权所有 沪ICP备14040942号-9 沪公网安备31010402006047号 互联网新闻信息服务许可证：31120170007 沪金信备 [2021] 2号"
+  },
+  {
+   "url": "https://www.ithome.com/1/042/966.htm",
+   "status": 200,
+   "text": "Anthropic 联合创始人克拉克：明年 AI 带来的冲击感将是今年的十倍，所以趁圣诞节多睡会儿觉吧 - IT之家 首页 IT圈 最会买 设置 日夜间 随系统 浅色 深色 主题色 黑色 投稿 订阅 RSS订阅 收藏IT之家 软媒应用 App客户端 要知App 软媒魔方 业界 手机 电脑 测评 视频 AI 苹果 iPhone 鸿蒙 软件 智车 数码 学院 游戏 直播 5G 微软 Win10 Win11 专题 搜索 首页 > 智能时代 > 人工智能 Anthropic 联合创始人克拉克：明年 AI 带来的冲击感将是今年的十倍，所以趁圣诞节多睡会儿觉吧 2026/12/16 17:23:37 来源： IT之家 作者： 沁沧 责编： 沁沧 评论： 感谢IT之家网友 华南吴彦祖 的线索投递！ IT之家 12 月 16 日消息，当地时间 12 月 15 日，英国天空新闻发布了对 Anthropic 联合创始人杰克 · 克拉克（Jack Clark）的专访。 克拉克表示，2027 年人工智能的发展节奏与带来的体感冲击将是 2026 年的十倍，并预计 AI 将像颠覆编程领域一样，对科学研究与机器人领域带来变革性影响。 是的， 明年给人的感觉将是今年的十倍 。所以趁圣诞节多睡会儿觉吧，我自己也打算这么做。 在科研领域，他以 2026 年 AI 在数学研究中的进展作为早期例证，并称 AI 系统将直接开展前沿科学研究，推动人类进入“一个新的发现时代”。 IT之家注意到，克拉克还将 AI 实现“递归自我改进（RSI）”的潜在时间节点从此前的预测提前至 2027 年，并收回了早年关于“AI 导致人类灭绝存在非零概率”的说法，称此前措辞“过于轻率（overly flippant）”，认为人类具有极强的韧性，不会因此灭绝，但仍强调需重点防范生物安全等现实风险。 投诉水文 我要纠错 下载IT之家APP，签到赚金币兑豪礼 相关文章 关键词： 克拉克 ， Anthropic 美国四州联合起诉 OpenAI、Anthropic、谷歌等公司，要求暂缓新模型开发 不到 24 小时马斯克接连为中国绿电发声，称新增电力绝大部分来自太阳能 4.3 万个！Anthropic 内部 AI 智能体数量达员工数 8 倍 马斯克：未来拥有车辆将变成“可选项”，特斯拉 Robotaxi 出行更省钱 Anthropic：公司内部公共频道 97% 的消息由 AI 智能体发出，两个智能体团队一天沟通超 6 万次 Anthropic 加码生物科研 AI，CEO 阿莫迪深度参与 软媒旗下网站： IT之家 最会买 - 返利返现优惠券 iPhone之家 Win7之家 Win10之家 Win11之家 软媒旗下软件： 软媒手机APP应用 魔方 最会买 要知 关于IT之家 | 联系我们 | 加入软媒 | WAP版 | 网站地图 | Archiver IT之家，软媒旗下科技门户网站 - 爱科技，爱这里。 Copyright © RuanMei.com , All Rights Reserved. 青岛软媒网络科技有限公司 版权所有"
+  }
+ ]
+}

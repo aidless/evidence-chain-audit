@@ -1,0 +1,51 @@
+{
+ "id": "G057",
+ "query": "它沉淀了作者半年来与 AI 交互完成论文作图的经验（尤其是最近赶 ICML 的经验）。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T18:01:14+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "More Weird Tricks for Better Figures - BSAIL",
+   "url": "https://uflbsail.net/uncategorized/more-weird-tricks-for-better-figures",
+   "snippet": "by [Daniel Petti](https://uflbsail.net/author/djpetti/)"
+  },
+  {
+   "title": "科学网—实用指南！用Nano Banana Pro制作论文插图，附Prompt - AJE学术交流的博文",
+   "url": "https://blog.sciencenet.cn/home.php?do=blog&id=1513096&mod=space",
+   "snippet": "# 实用指南！用Nano Banana Pro制作论文插图，附Prompt"
+  },
+  {
+   "title": "GitHub - qwdwqfwq/topconf-paper-figure-gallery: 3,516 curated Figure 1 / teasers from ICLR, ICML, NeurIPS, CVPR, ACL, AAAI (2023-2026), with tier badges and FigureForge retrieval-augmented figure draf",
+   "url": "https://github.com/qwdwqfwq/topconf-paper-figure-gallery",
+   "snippet": "**顶会论文主图灵感画廊** 收录六大 ML/AI 顶会 2023–2026 的 Figure 1 / Teaser：概念图、系统框架、流程图、架构图、任务全景。它是排版设计参考，不是论文排名。每张卡片链接原文，并记录会议、年份、作者和视觉模式标签。"
+  },
+  {
+   "title": "让 AI Agent 画出顶会水准的论文配图 | CWYZ",
+   "url": "https://cwyz.com/zh/projects/ai-agent-publication-ready-paper-figures",
+   "snippet": "一位耶鲁计算机博士生公开了自己登上 Nature Machine Intelligence、ICML、NeurIPS 的画图脚本，并整理成 Skill。拆解这套出图规矩的三个原因和可照做的五步 SOP，附一段交给 AI Agent 的开场白。"
+  },
+  {
+   "title": "ICML Poster PaperBanana: Automating Academic Illustration for AI Scientists",
+   "url": "https://icml.cc/virtual/2026/poster/65206",
+   "snippet": "Poster Tue, Jul 7, 2026 • 2:00 PM – 3:45 PM KST HALL A #2100"
+  },
+  {
+   "title": "LiveFigure: Generating Editable Scientific Illustration with VLM Agents",
+   "url": "https://proceedings.mlr.press/v306/shao26f.html",
+   "snippet": "#### Abstract"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://uflbsail.net/uncategorized/more-weird-tricks-for-better-figures",
+   "status": 200,
+   "text": "More Weird Tricks for Better Figures - BSAIL Skip to content Home About Lab Blog Personnel Awards News Coverage Alumni Projects Publications Journal publications Conference papers and presentations Data Student Research Opportunities Graduate Undergraduate Lab Sponsors Contact Us For Students Lab Handbook Resources UF Website UF Ag & Bio Engineering UF International Students eLabFTW CVAT MALLARD Home About Lab Blog Personnel Awards News Coverage Alumni Projects Publications Journal publications Conference papers and presentations Data Student Research Opportunities Graduate Undergraduate Lab Sponsors Contact Us For Students Lab Handbook Resources UF Website UF Ag & Bio Engineering UF International Students eLabFTW CVAT MALLARD © 2019 More Weird Tricks for Better Figures by Daniel Petti on April 23, 2026 I wrote a previous post explaining how I tried to use AI responsibly when creating scientific figures. Since I wrote that, I have finished my first major project using this method (an ASABE conference paper). As so often happens, I discovered a variety of complications, pain points, and other minor issues with my original workflow, to the point where I think a follow-up is warranted. For those of you who didn’t read the first post (and are too lazy to now), here’s the TL;DR: Generate image assets for the figure (icons, etc.) using an image generator Clean up the results manually Composite in Inkscape with appropriate text This hasn’t really changed, but I’ve found a couple tricks to improve the speed and efficacy of this process which are potentially worth sharing. Image Generation I was previously using Google’s Nano Banana model that’s built into Gemini. This is a very good image generator, but it’s a little frustrating to use for this application. One obvious problem with Gemini is that I don’t want to pay for it, and I was worried about reaching the usage limits of the free tier. Therefore, I decided to give OpenAI’s image generator a shot, seeing as Dr. Li could pay for it instead: we have an OpenAI platform account for the lab. I quickly found that OpenAI’s image generation playground is extremely suitable for my needs. This is not necessarily because the generated results are better. It’s more that it offers far more control over the results compared to Gemini. For instance, one of my favorite features is that I can force it to generate images with a transparent background: This saves a common and annoying post-processing step that I previously had to do manually. As it happens, there are some other convenient settings that I can change, including the ability to set the output aspect ratio (sometimes you want landscape instead of square), and an automatic setting to make it generate multiple images at once. I usually do this and pick whichever one I like best. Reference Images One of the most useful techniques that I discovered was the ability to give the model reference images to work off of. For instance, at one point, I found myself with"
+  },
+  {
+   "url": "https://blog.sciencenet.cn/home.php?do=blog&id=1513096&mod=space",
+   "status": 200,
+   "text": "ѧ—ʵָϣNano Banana ProĲͼPrompt - AJEѧĲ ע | ¼ ȫ˿ѧȦ ҳ ΢ RSS AJEѧٷҵ http://blog.sciencenet.cn/u/AJE2017 ҳ ̬ ¼ --> ΢ Ƶ <!––> <!––>ѧƬ --> ҳ ˲ Ƶ С» Album Help ΢ --> ˿ @ ҵĲ ʵָϣNano Banana ProĲͼPrompt 17220 Ķ 2025-12-5 14:43 | ϵͳ: Ľ 2025 11 20 գ GoogleʽƳNano Banana ProҲڹ㷺۵ Gemini 3 Pro Image ֮󣬿ȦȦͼͺܿͱˢľڡֱõͼһ󲽣ֱעˡṹָˣ Google Լҹ޷á ־ҪͼϢͼͼͼ˵ĳֶе㡰ڵȵ㡱ĸо ѧдĽǶȿĸıʵرֱӡǰͼͼϢͼҪֽϻݸ壬 PowerPointIllustrator BioRender һڡNano Banana Pro ֮Ըе±ˣ1.ֺͼͷıעң2.ӽṹĲͼڼһõͼ ζţҪȡרҵͼǰǰѡ޵Сһƽø죬ܸרעݱһأһԼʹþʵʿйϵͳ Nano Banana Pro õĲͼ ȻǾ仰AIʼնã׳Ԥ㣬ʹרҵͼAJEоƹ񣬽оɹŨƵϢͼȣĹ㷺ڡ ʲô Nano Banana ProΪʲôʺвͼ ǿͷᵽģNano Banana Pro Google 2025 귢һͼ༭ Gemini 3 Pro ֧֡һ AI ͼ߲ͬĶλǡǸӽͼεߡڲټܹעʵǻöƯͼнṹǩ̺Ϳռϵͼģȶöࡣһڿй˵ǳؼ ͼԴGoogle вͼѵڡܷۡ׼ȷơṹ߼絰źͨ·еļͷ뷴ʵеĲӹϵϢͼݲ㼶ȨءЩԪر϶ǽṹӾԡNano Banana Pro ڽ prompt ʱǼ򵥵ءŻܽͼ߼ϵѼͷ򡢱עֵλá֮Ĳ㼶ɵͼ׳ִλһ޷͵ϸڡ Nano Banana ProɵT-cell ͼͼԴX һÿ߸еԱĵطȾÿɿȥģ;ѱǩŤŤĸ˳󣬵¿ѧͼʾ޷ֱʹáNano Banana Pro ⷽʹáһֱӽݸ廷ڵĳͼôѡԼʹùгֻͼʾܻοľͼģһࡢͳһӾİ汾ں΢ȱ˿ѧݵϽҲʡ˴Űʱ䡣 ⣬ṩĸ߷ֱҲԿгǳѺá㱨ĸҪķֱʲͣ Nano Banana Pro ڴѾ㹻ӽͼʵʵһǣԷͨԻʽ޸ĳһ֣ôͷػͼõ÷ǳЧ ˵Nano Banana Pro Ʋȡרҵͼÿвͼ׼̱ø˳߿ٴṹȷɼ༭߼ͼʾʱӷͼιнųרעڿѧݱ вͼ Nano Banana Pro Ӧó гдгļͼԼ Nano Banana Pro ʵ֣ԼÿһͶӦһЩԡ 㿪ʼ Nano Banana Pro ͼ һṹֲĲ̣ʺϿ Nano Banana Pro ͼ ׼׶ ȷĿ ͼ;ǸĶ߿ĻͼǸ麣Ϣͼ˭ ռο ׼ͼֻʾͼмͼppt ͼοʾͼΪοͼNano Banana Pro ֧ϴŲοͼ гҪעԪأͨ·ͷ͡ǩȣ Prompt ʹ Thinking ģʽ Gemini дɳͼģʽʹ Nano Banana Pro ɲݸ岼֣ϸ prompt ȷ㣺 / e.g. a signaling pathway diagram of MAPK cascade technical blueprint-style, clean infographic, isometric view ע include labels for proteins A, B, C; arrows showing activation; text callouts describing function /ɫ white background, minimalistic, or muted pastel colors οͼ ϴοͼ prompt ᵽ use the uploaded diagram for layout guidance ɡNano Banana Pro ͨڼʮڸ ǷɶǩǷȷͷ߼Ƿ ⣬༭ܡֲ޸ġʹüԻĳһ make the arrow thicker, add a box around protein name, change font size of label ȡ ѡʷֱʣĲͼ鵼߷ֱʣ2K 4K汾Ա֤ӡˢ ʽһΪ PNG / JPG / WebPȡģPPT Ƽ PNGڿͼø߷ֱ PNG ѡ ҪһޣעĶɫ΢ȣԽͼרҵͼ Illustrator / PowerPoint / Inkscape΢ аʽҪڿͼ塢߿ɫ񣩣Ա֤ͳһ AIǸľ Ȼ Nano Banana Pro ڿвͼṩǰδеıܹߣҲ޷ȫ˹жϡÿͼʱĸǣȷʵܰѻеԵĻͼ̣ѧݱȷͼʾ߼ǷϽȻҪоԼѹء Nano Banana Pro ԽṹֵѾģͺúܶ࣬漰ӻͼʱԿܳϸƫźͨ·еƼͷż֮ᷴĵعϵܱ򻯵ùͷʵ鲽˳ԶŻʵ̲һ¡ЩⲢģ㣬ͼʱܸݡӾԡǡʵʵԡ֣һҪϸУԡ һ㣬ҷıעȻȶżҲ߼ԴرϢϴͼܻΪδᵽԪӶ˵߰ԭĳһģıǩŲһ֡вͼϢͼͬݲðλ⣬ÿһͷעͶһ顣ܶʱһɵͼ PowerPoint Illustratorһ˹Ų޶ȷÿһϸڶʵʵ һǣNano Banana Pro ʱᡰͼʹý䡢ӰǱ׼ɫʣЩЧƯȴһڿѧĹ淶رҽѧͼҪضɫ׼ϵΪ졢µΪҪ˹ͳһͼʾ ⣬ģڴʵĿӻʱҲҪСġ prompt ʹơоݽݡܻݹԴԶȫݣһȫ׼ȷϢͼʱȷ֪ģʹṩݣƶϣٴʡ ֮߾ǹߣֽ׶λ޷ȫ˹Nano Banana Pro ǽǡ⣬ǡöԡ⡣κοѧͼʾȻоԼ֪ʶʵ˼ϸУԡЧǰͼʾɹߣͼ̱ࣻжϿѧݵϵͳͻƫͷաһ㣬ڿгȷʹ AI ͼߵĹؼ 10ɲͼ Prompt ʾ ͼ Prompt Create a clean and accurate mechanistic diagram showing the activation of the MAPK/ERK signaling pathway. Include Ras, Raf, MEK, and ERK with arrows showing phosphorylation steps. Use simple geometric shapes and clear English labels. Avoid artistic effects and keep the style minimal and publication-ready. ϸṹʾͼ Prompt Generate a schematic of a mammalian cell highlighting mitochondria, nucleus, ER, and Golgi. Use consistent line weights and readable English labels. Avoid textures or decorative elements. Present the organelles in a textbook-style layout suitable for scientific figures. ʵͼCRISPR óʵ Prompt Draw a step-by-step workflow for a CRISPR gene knockout experiment, starting with cell culture, plasmid transfection, selection, validation, and"
+  }
+ ]
+}

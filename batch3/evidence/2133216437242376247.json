@@ -1,0 +1,57 @@
+{
+ "tweet_id": "2133216437242376247",
+ "screen": "1nhkjltx",
+ "query": "挺绝望的，AI 幻觉可能永远无法彻底消除。  研究人员通过数学证明发现，无论增加多少训练数据、扩大多少模型参数，都无法彻底解决 AI 幻觉问题。  这是大语言模型 inherent 的计算能力限制。  论文：https://t.co/2d5k9dZDbg",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T22:56:05+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Hallucinations are inevitable but can be made statistically negligible.",
+   "url": "https://arxiv.org/html/2502.12187",
+   "snippet": "###### Abstract"
+  },
+  {
+   "title": "LLMs Will Always Hallucinate, and We Need to Live with This | Springer Nature Link",
+   "url": "https://link.springer.com/chapter/10.1007/978-3-031-99965-9_39",
+   "snippet": "## Abstract"
+  },
+  {
+   "title": "AI hallucinates because it’s trained to fake answers it doesn’t know | Science | AAAS",
+   "url": "https://www.science.org/content/article/ai-hallucinates-because-it-s-trained-fake-answers-it-doesn-t-know",
+   "snippet": "Earlier today, OpenAI completed a controversial restructuring of its for-profit arm into a public benefit corporation: the latest gust in a whirlwind that has swept up hundreds of billions of dollars of global investment for artificial intelligence (AI) tools."
+  },
+  {
+   "title": "[2409.05746] LLMs Will Always Hallucinate, and We Need to Live With This",
+   "url": "https://arxiv.org/abs/2409.05746",
+   "snippet": "# Statistics > Machine Learning"
+  },
+  {
+   "title": "Why OpenAI’s solution to AI hallucinations would kill ChatGPT tomorrow",
+   "url": "https://theconversation.com/why-openais-solution-to-ai-hallucinations-would-kill-chatgpt-tomorrow-265107",
+   "snippet": "[OpenAI’s latest research paper](https://openai.com/index/why-language-models-hallucinate/) diagnoses exactly why ChatGPT and other [large language models](https://en.wikipedia.org/wiki/Large_language_model) can make things up – known in the world of artificial intelligence as “hallucination”. It al"
+  },
+  {
+   "title": "AI幻觉，可以根除吗 - 文化观澜 - 新湖南",
+   "url": "https://www.hunantoday.cn/news/xhn/202612/34512968.html",
+   "snippet": "**近年来幻觉变少了**"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://arxiv.org/html/2502.12187",
+   "status": 200,
+   "text": "Hallucinations are inevitable but can be made statistically negligible. Skip to main content Report GitHub Issue × Title: Content selection saved. Describe the issue below: Description: Submit without GitHub Submit in GitHub Why HTML? Report Issue Back to Abstract Download PDF Contents Reading mode Colour theme Abstract 1 Introduction 1.1 Related work 1.2 Notation 2 Preliminaries 3 Innate computability limitation of LMs 4 Hallucinations can be made statistically negligible 5 Paradox and solution: infinite input instances causing hallucinations but with arbitrarily small probability 5.1 Why can those seemingly contradicting results coexist? 5.2 Infinite set, but with arbitrarily small probability. Which matters in practice? 6 Conclusion acknowledgments-disclosure-of-funding A Proof and optimality of Theorem A.1 Proof strategy for Definition A.2 The input length CDF lower bound is necessary for uniform statistical negligibility A.3 Discussion on training data size B Regarding the proof of Theorem B.1 Proof of Theorem B.2 Motivation of avoiding depending on the axiom of choice (AC) B.3 The dependency of the previous work’s proof on the AC and how we avoided it B.4 Other parts of this paper and the AC C Proof of Proposition D Proof strategy for LM limitations and no-free-lunch-theorem References License: arXiv.org perpetual non-exclusive license arXiv:2502.12187v3 [cs.CL] 15 May 2026 Atsushi Suzuki, Yulan He, Feng Tian, and Zhongyuan Wang Hallucinations are inevitable but can be made statistically negligible. Atsushi Suzuki suzuki@hku.hk Affiliation: Department of Mathematics Affiliation: The University of Hong Kong Affiliation: Pokfulam Road, Hong Kong Yulan He yulan.he@kcl.ac.uk Affiliation: Department of Informatics Affiliation: King’s College London Affiliation: 30 Aldwych, London, WC2B 4BG, United Kingdom Feng Tian feng.tian978@dukekunshan.edu.cn Affiliation: Division of Natural and Applied Sciences Affiliation: Duke Kunshan University Affiliation: No. 8 Duke Avenue, Kunshan City, Jiangsu Province, 215316, China Zhongyuan Wang wzy_hope@163.com Affiliation: School of Computer Science Affiliation: Wuhan University Affiliation: No. 299 Bayi Road, Wuchang District, Wuhan City, Hubei Province, China Abstract Hallucinations, a phenomenon where a language model (LM) generates nonfactual content, pose a significant challenge to the practical deployment of LMs. While many empirical methods have been proposed to mitigate hallucinations, recent studies established a computability-theoretic result showing that any LM will inevitably generate hallucinations on an infinite set of inputs, regardless of the quality and quantity of training datasets and the choice of the language model architecture and training and inference algorithms. Although the computability-theoretic result may seem pessimistic, its significance in practical viewpoints has remained unclear. This paper claims that those ”innate” inevitability results from computability theory and diagonal a"
+  },
+  {
+   "url": "https://link.springer.com/chapter/10.1007/978-3-031-99965-9_39",
+   "status": 200,
+   "text": "LLMs Will Always Hallucinate, and We Need to Live with This | Springer Nature Link Skip to main content Advertisement Log in Menu Find a journal Publish with us Track your research Search Saved research Cart Home Intelligent Systems and Applications Conference paper LLMs Will Always Hallucinate, and We Need to Live with This Conference paper First Online: 20 August 2025 pp 624–648 Cite this conference paper Save conference paper View saved research Intelligent Systems and Applications (IntelliSys 2025) Sourav Banerjee 10 , Ayushi Agarwal 10 & Saloni Singla 10 Part of the book series: Lecture Notes in Networks and Systems ((LNNS,volume 1554)) Included in the following conference series: Intelligent Systems Conference 2088 Accesses 142 Citations 17 Altmetric Abstract As Large Language Models (LLMs) become more ubiquitous across domains, it becomes important to examine their inherent limitations critically. This work argues that hallucinations in language models are not just occasional errors but an inevitable feature of these systems. We demonstrate that hallucinations stem from the fundamental mathematical and logical structure of LLMs. Therefore, eliminating them through architectural improvements, dataset enhancements, or fact-checking mechanisms is impossible. Our analysis draws on computational theory and Gödel’s First Incompleteness Theorem, which references the undecidability of problems like the Halting, Emptiness, and Acceptance Problems. We demonstrate that every stage of the LLM process—from training data compilation to fact retrieval, intent classification, and text generation—will have a non-zero probability of producing hallucinations. Our results conclusively show that no training database can be 100% complete, accurate information retrieval is undecidable, intent classification cannot be perfectly accurate, and generation errors cannot be entirely eliminated due to the undecidability of the halting problem. This work introduces the concepts of “Structural Hallucinations” (as an intrinsic nature of these systems) and “Algorithmic Hallucinations” (mitigable, design-based hallucinations). By establishing the mathematical certainty of hallucinations, we challenge the prevailing notion that they can be fully mitigated. These findings have significant practical implications for AI deployment in critical fields such as healthcare, law, finance, and education, where understanding the inherent limitations of LLMs is essential for responsible implementation and appropriate human oversight. This is a preview of subscription content, log in via an institution to check access. Access this chapter Log in via an institution Subscribe and save Springer+ from €37.37 /Month Receive 10 units per month Download 1 article/chapter for 1 unit Get selected eBooks for 7 units Cancel anytime View plans Buy Now Chapter EUR 29.95 Price includes VAT (China (P.R.)) Available as PDF Read on any device Instant download Own it forever Buy Chapter eBook EUR 181.89 P"
+  },
+  {
+   "url": "https://www.science.org/content/article/ai-hallucinates-because-it-s-trained-fake-answers-it-doesn-t-know",
+   "status": 0,
+   "text": ""
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "G095",
+ "query": "NVIDIA 现在开源做得越来越好，最近一直在发布新的开源模型和项目。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D001",
+   "url": "https://github.com/KKKKhazix/khazix-skills",
+   "score": 24.913,
+   "excerpt": "。 把你脑子里那句模模糊糊、自己都还没想清楚的需求，变成一份目标任务书——粘进目标模式（Claude Code 和 Codex 都是 /goal ）就能让 AI 独立跑几个小时到完成。你全程只做一次复制粘贴。 为什么是「目标」 人和 AI 的协作单位一直在变大：过去是一轮对话，后来是一个任务，2026 年的今天是一个目标——你给它一个目标，它自己拆任务、自己调工具、自己验证、失败自己重试，跑一整夜，你只管验收。 但当 AI 真能跑一整夜，一个以前还能临场补救的问题就变得致命： 你的目标写得对不对 。短任务跑偏你看一眼就能纠正；长程任务跑偏，你睡醒时它已经朝错误方向狂奔了八小时。它越勤奋，浪费得越彻底。 目标里最重要的部分，是「什么不能做」 肯尼迪那句登月宣言，关键不在「登月」，在后半句——把人送上月球， 然后安全带回地球 。多出来的「安全返回」四个字，一笔删掉了「单程票」这个最省钱的解法。 Goal 告诉 AI 往哪走，Harness 告诉它哪些路不许走。 没有 Harness 的 Goal，AI 永远会找到你没想到的捷径。 目标七问（心法） 给 AI 定目标就像派一艘船出海，出海前你必须想清楚七件事，缺一条都不行： # 问题 出海版 落到任务书 1 目的 我们为什么出这趟海，找香料还是探航线 遇到没写到的岔路口，它靠这句自己判断 2 完成态 「出去转一圈」不算，「带回三船香料」才算 具体到靠岸那一刻机器就能判 3 证据 谁上船清点货舱。不能船长说满载就是满载 每条验收都要贴出实际命令输出 4 反作弊 不许劫商船凑数：指标达成，事一件没干 把偷懒路径一条条点名禁止 5 地界 只许走这三条航线；粮食只够三十天 白名单 + 跑满 N 轮即停 6 取舍 风暴里保货还是保船？不说，船长只能猜 「算得对 > 做得全 > 做得快」 7 未知 空白海域别硬闯也别抛锚，记下来绕过去 拿不准的写进待裁决清单，跳过做别的 还有第零问： 这张海图是你自己测的，还是听来的 。所以它动笔前一定先钻进代码库亲手跑一遍——文档里写的命令，实际可能根本不存在。 怎么用 把你的想法直接丢给它（下面随便说哪句都能触发），它会先自己进项目实测调研，挑出最多 5 个真需要你拍板的问题问完，再动笔写任务书。如果你本来就说得很清楚，它也可以不问直接写；拿不准且会影响范围或权限的事，还是会先问你。 帮我给 agent 写个目标 帮我详细拆一下这个目标 写个 goal 提示词 让 agent 自己跑这个项目 写出来的是纯 Markdown，就算你的工具没有 /goal 目标模式，直接整段粘贴发出去也一样跑。如果想让它晚上自己跑完，发之前记得把执行那边的权限切到自动放行—— /goal 不会帮你改权限，手动模式下它一碰到没放行的命令就会停下来等你点同意。一般建议用擅长规划的模型来写任务书、擅长长程执行的模型去干活，具体按你手头有的模型挑就行。 → SKILL.md 💽 storage-analyzer（清理垃圾） \"清 Mac 垃圾这件事，过去十几年都靠 CleanMyMac 这种翻译层软件。现在一个 skill 就够了。\" 随口跟 Agent 说一句\"帮我看看存储\"或\"C 盘满了\"，它会扫一遍整机磁盘，在浏览器里打开一份 交互式 HTML 报告 ：磁盘总览、占用 Top 5、清理优先级、🟢🟡🔴 三"
+  },
+  {
+   "doc_id": "D034",
+   "url": "https://github.com/NVIDIA/AutoFA",
+   "score": 23.528,
+   "excerpt": "GitHub - NVIDIA/AutoFA: Research preview: Diagnose known failure modes and uncover emerging ones in agent traces, building a reusable knowledge bank. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Sto"
+  },
+  {
+   "doc_id": "D008",
+   "url": "https://cs193t.stanford.edu/",
+   "score": 16.821,
+   "excerpt": "Toggle navigation CS193T Thinking with AI Course (expand submenu) Syllabus Common Questions Course Placement Getting Help Honor Code Resources (expand submenu) Ethical AI Tools Optional Extra Readings Ed Discussion Forum Lectures (expand submenu) Lecture 1: Introduction to AI Lecture 2: Core Prompting Lecture 3: Managing Sources Lecture 4: Guest Panel Speakers Lecture 5: AI Taking Action Lecture 6: Control Your AI Lecture 7: Count the Cost Lecture 8: Staying Sharp Lecture 9: Standing on Shoulders Assignments (expand submenu) About Assignments Assignment 1: AI Foundations Assignment 2: Models + Prompting Assignment 3: Managing Sources + Context Assignment 4A: Deep Research Assignment 4B: Claude Science Assignment 5A: ChatGPT Work / Claude Cowork Assignment 5B: ChatGPT in Chrome / Claude in Chrome Assignment 6: Claude Code and Codex Assignment 7: Evals: Grading the Graders Assignment 8: APIs and API Keys Assignment 9: Your Voice, Your Skills, and Your Project Final Project (expand submenu) Important Dates Early Advice Rubric Poster Resources Tutorials (expand submenu) About Tutorial 🗓Schedule CS193T Thinking with AI Autumn 2026 Lectures in NVIDIA Aud (Huang Building), Tuesdays 1:30-2:50 Teaching Team Cynthia Bailey Instructor 🕙 Office hours: Mon/Wed 1:30-3:00pm CoDa E116 cbl@stanford.edu Piper Fleming Head TA 🕙 Office hours: During tutorial! Drop into any block and find a floater"
+  }
+ ]
+}

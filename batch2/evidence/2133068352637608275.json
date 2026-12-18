@@ -1,0 +1,57 @@
+{
+ "tweet_id": "2133068352637608275",
+ "screen": "TommyLin777",
+ "query": "瑞士巴塞尔大学医院把这套工具开源了。做医学影像的同学，光看这两张图就知道它能省掉多少勾轮廓的活了。  项目叫 TotalSegmentator，可以从 CT 或 MRI 里分出不同的解剖结构。 https://t.co/vNJFStbqKv",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T15:04:17+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GitHub - wasserth/TotalSegmentator: Tool for robust segmentation of >100 important anatomical structures in CT and MR images · GitHub",
+   "url": "https://github.com/wasserth/TotalSegmentator?tab%E2%80%AF=%E2%80%AFreadme-ov-file",
+   "snippet": "# wasserth/TotalSegmentator"
+  },
+  {
+   "title": "GitHub - StanfordMIMI/TotalSegmentator: Tool for robust segmentation of 104 important anatomical structures in CT images · GitHub",
+   "url": "https://github.com/StanfordMIMI/TotalSegmentator",
+   "snippet": "# StanfordMIMI/TotalSegmentator"
+  },
+  {
+   "title": "GitHub - RS-labhub/TotalSegmentator: Tool for robust segmentation of >100 important anatomical structures in CT images · GitHub",
+   "url": "https://github.com/RS-labhub/TotalSegmentator",
+   "snippet": "# RS-labhub/TotalSegmentator"
+  },
+  {
+   "title": "TotalSegmentator MRI dataset: 1296 MRI images with segmentations for 50 anatomical regions | Zenodo",
+   "url": "https://zenodo.org/records/22688334",
+   "snippet": "## Description"
+  },
+  {
+   "title": "AI Model Automatically Segments MRI Images | RSNA",
+   "url": "https://www.rsna.org/news/2025/february/ai-model-automatically-segments-mri-images",
+   "snippet": "# Researchers Develop AI Model to Automatically Segment MRI Images"
+  },
+  {
+   "title": "Dataset with segmentations of 117 important anatomical structures in 1939 CT images | Zenodo",
+   "url": "https://zenodo.org/records/22688904",
+   "snippet": "## Description"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/wasserth/TotalSegmentator?tab%E2%80%AF=%E2%80%AFreadme-ov-file",
+   "status": 200,
+   "text": "GitHub - wasserth/TotalSegmentator: Tool for robust segmentation of >100 important anatomical structures in CT and MR images · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} wasserth TotalSegmentator Repository navigation Code Issues 77 ( 77 ) Pull requests 20 ( 20 ) Actions Projects Security and quality Insights More items TotalSegmentator Public Notifications You must be signed in to change notification settings Fork 528 ( 528 ) Star 3.2k ( 3.2k ) You must be signed in to star a repository About Tool for robust segmentation of >100 important anatomical structures in CT and MR images Resources Readme Apache-2.0 license Contributing Contributing Activity Stars 3.2k stars Watchers 39 watching Forks 528 forks Report repository master Branches Tags Go to file Code Open more actions menu Latest commit History 1,147 Commits 1,147 Commits Folders and files Name Name Last commit message Last commit date .github .github resources resources skills/ totalsegmentator skills/ totalsegmentator tests tests totalsegmentator totalsegmentator totalsegmentator_mcp totalsegmentator_mcp .dockerignore .dockerignore .gitignore .gitignore .pre-commit-config.yaml .pre-commit-config.yaml AGENTS.md AGENTS.md CHANGELOG.md CHANGELOG.md CONTRIBUTING.md CONTRIBUTING.md Dockerfile D"
+  },
+  {
+   "url": "https://github.com/StanfordMIMI/TotalSegmentator",
+   "status": 200,
+   "text": "GitHub - StanfordMIMI/TotalSegmentator: Tool for robust segmentation of 104 important anatomical structures in CT images · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} StanfordMIMI TotalSegmentator Repository navigation Code Pull requests Actions Projects Security and quality Insights More items TotalSegmentator Public forked from wasserth / TotalSegmentator Notifications You must be signed in to change notification settings Fork 2 ( 2 ) Star 1 ( 1 ) You must be signed in to star a repository About Tool for robust segmentation of 104 important anatomical structures in CT images Resources Readme License Activity Custom properties Stars 1 star Watchers 0 watching Forks 2 forks Report repository master Branches Tags Go to file Code Open more actions menu Latest commit History 228 Commits 228 Commits Folders and files Name Name Last commit message Last commit date .github/ workflows .github/ workflows bin bin resources resources tests tests totalsegmentator totalsegmentator .dockerignore .dockerignore .gitignore .gitignore CHANGELOG.md CHANGELOG.md Dockerfile Dockerfile LICENSE LICENSE README.md README.md run_server.sh run_server.sh server.py server.py setup.py setup.py test_server.py test_server.py tests.sh tests.sh View all files Repository files navig"
+  },
+  {
+   "url": "https://github.com/RS-labhub/TotalSegmentator",
+   "status": 200,
+   "text": "GitHub - RS-labhub/TotalSegmentator: Tool for robust segmentation of >100 important anatomical structures in CT images · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} RS-labhub TotalSegmentator Repository navigation Code Pull requests Actions Projects Security and quality Insights More items TotalSegmentator Public forked from wasserth / TotalSegmentator Notifications You must be signed in to change notification settings Fork 0 ( 0 ) Star 0 ( 0 ) You must be signed in to star a repository About Tool for robust segmentation of >100 important anatomical structures in CT images Resources Readme License Contributing Contributing Activity Stars 0 stars Watchers 0 watching Forks 0 forks Report repository master Branches Tags Go to file Code Open more actions menu Latest commit History 438 Commits 438 Commits Folders and files Name Name Last commit message Last commit date .github/ workflows .github/ workflows resources resources tests tests totalsegmentator totalsegmentator .dockerignore .dockerignore .gitignore .gitignore CHANGELOG.md CHANGELOG.md CONTRIBUTING.md CONTRIBUTING.md Dockerfile Dockerfile LICENSE LICENSE README.md README.md setup.py setup.py View all files Repository files navigation README Contributing License More items TotalSegmentator Tool "
+  }
+ ]
+}

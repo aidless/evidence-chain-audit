@@ -1,0 +1,51 @@
+{
+ "id": "B3105",
+ "query": "论文给出定理：在「好视角」（同一场景的两个独立观测）上训练的 JEPA 会收敛到同一表征（至多差一个旋转），与训练模态无关。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:31:14+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Proving and Improving the PlatonicRepresentation Hypothesis with JEPAs",
+   "url": "https://arxiv.org/html/2610.39302",
+   "snippet": "### 2\\.1  The Platonic Representation Theorem"
+  },
+  {
+   "title": "Proving and Improving the Platonic Representation Hypothesis with JEPAs | alphaXiv",
+   "url": "https://www.alphaxiv.org/abs/2610.39302",
+   "snippet": "## Abstract"
+  },
+  {
+   "title": "论文精读｜柏拉图表示定理与单算法训练基础模型：两篇重塑训练理论的工作 | MessageDaily",
+   "url": "https://inkeast.github.io/MessageDaily/posts/2026-11-01-representation-theory-unified-training-duo",
+   "snippet": "两篇论文一个从表示论切入、一个从优化目标切入，看似分属两个领域，实际上做的是同一件事： **把被当作算法问题对待的训练难题，还原为数据分布设计问题** 。论文一说的是「视图（正样本对）决定你学到世界的哪一部分」；论文二说的是「阶段边界只是混合权重的突变，算法本身从头到尾可以不变」。合起来读，会看到一种正在成形的研究纲领：训练科学的核心变量不是 loss 函数的动物园，而是喂给同一个简单目标的那些数据（以及数据之间的关系）所张成的空间。"
+  },
+  {
+   "title": "LeCun and Balestriero Show How JEPAs Can Learn Shared Representations · SVGN.io SVGN Interactive",
+   "url": "https://svgn.io/p/news-20261102-01-jepa-shared-representations",
+   "snippet": "Balestriero and LeCun investigate how to make that agreement happen deliberately. Their vehicle is the Joint-Embedding Predictive Architecture, or JEPA: a family of approaches that learn by relating representations rather than reconstructing every pixel or predicting every word."
+  },
+  {
+   "title": "Platonic Representations, Proven? A Practical Reading of the JEPA Paper | Muzammil Nawaz Khan",
+   "url": "https://muzammil-nawaz-khan.vercel.app/blog/platonic-representation-jepa",
+   "snippet": "On 29 October 2026, Randall Balestriero and Yann LeCun posted [Proving and Improving the Platonic Representation Hypothesis with JEPAs](https://arxiv.org/abs/2610.39302) (arXiv 2610.39302, v1). Every figure below comes from the paper. The suggestions under \"What I would try\" are my own reading, and "
+  },
+  {
+   "title": "Proving and Improving the Platonic Representation ...",
+   "url": "https://huggingface.co/papers/2610.39302",
+   "snippet": "Contribution 1: We turn the PRH into a theorem. In an idealized model, any number of JEPAs trained separately on renderings of one world learn the same embedding up to one rotation each when their positive pairs relate the same world states and their minimizers are unique up to rotation, as we prove"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://arxiv.org/html/2610.39302",
+   "status": 200,
+   "text": "Proving and Improving the PlatonicRepresentation Hypothesis with JEPAs Skip to main content Report GitHub Issue × Title: Content selection saved. Describe the issue below: Description: Submit without GitHub Submit in GitHub Why HTML? Report Issue Back to Abstract Download PDF Contents Reading mode Colour theme 1 Introduction 2 Shared Positives Provably Make Representations Platonic 2.1 The Platonic Representation Theorem World, modalities, and positive pairs. 2.2 When Positives Differ What pairs are for. 2.3 Good-View and Bad-View JEPAs Views and data together. How much data, and which. 2.4 Next-Token Prediction is a Bad-View JEPA 3 Good Views Improve Alignment Setup. Metrics. 3.1 Good Views Align Across Modalities 3.2 Trimming Makes Good Views, the Rest Barely Matters 3.3 Good Views Help on Both Sides 3.4 Good-View JEPAs Beat a Pretrained Language Model and Approach Pair-Trained Encoders 4 Next-Token Prediction Scales Poorly Compared to Good-View JEPAs 4.1 Good Views Scale on Web Text 4.2 Good Views Need 42 Times Fewer Samples 4.3 A 109M Text JEPA Beats Language Models up to 72B Parameters 4.4 A Scaling Law for the PRH 5 Platonic Representations as a Tool 5.1 Captioning Without Training a Network on Image–Caption Pairs 5.2 Alignment Without Any Pair 6 Related Work 7 Conclusion References A Proofs A.1 Notation and Objectives Notation. Objectives of the form ( ). A.2 The Platonic Representation Theorem ( ) A.3 When Positives Differ ( ) A.4 Good-View and Bad-View JEPAs ( ) Special cases and scope. A.5 Next-Token Prediction is a Bad-View JEPA ( ) A.6 Numerical Checks B Experimental details Code. Image encoder. Text encoders. Optimization. MSR-VTT. PRH protocol. C Additional results Text encoders alone. Next-token overfitting. Nuisance on real encoders. Which texts give the gain. Data kind in the synthetic world. The scaling law in detail. Robustness of the good-view recipe. Few pairs and no pairs. Video. Alignment without any pair, in detail. Decoder noise. Scaling the captioner. Projector outputs. Transfer to COCO. Frozen image encoders. Text-only quality. Uncertainty on WIT. Image JEPAs trained from scratch. Scaling to the texts of 940M images. WIT captions in the training texts. WIT, PRH protocol. A second alignment metric. Larger language models. A second benchmark. Other vision families. License: CC BY 4.0 arXiv:2610.39302v1 [cs.AI] 29 Oct 2026 Proving and Improving the Platonic Representation Hypothesis with JEPAs Randall Balestriero Affiliation: Brown University Affiliation: AMI LabsCorrespondence: rbalestr@brown.edu Code Live demo Yann LeCun Affiliation: New York University Affiliation: AMI LabsCorrespondence: rbalestr@brown.edu Code Live demo 1 Introduction Whether different observers of one world end up with the same picture of it is a question with roots dating back millennia, from the shadows of Plato’s cave to perception as unconscious inference [ 48 , 63 ] and the reduction of redundancy in sensory messages [ 7 ] . Deep networks revive"
+  },
+  {
+   "url": "https://www.alphaxiv.org/abs/2610.39302",
+   "status": 200,
+   "text": "Proving and Improving the Platonic Representation Hypothesis with JEPAs | alphaXiv Blog Send Feedback? Abstract Paper Submitted 29 Oct 2026 en Proving and Improving the Platonic Representation Hypothesis with JEPAs #1 in October Brown University NYU AMI Labs Randall Balestriero Yann LeCun Abstract Whether models trained on different modalities converge to the same representation of the world is central to AI. The Platonic Representation Hypothesis (PRH) conjectures that they do as they scale, but without a proof it offers neither a guarantee nor a recipe. We turn the hypothesis into a theorem. First, we prove a Platonic Representation Theorem : Joint-Embedding Predictive Architectures (JEPAs) trained separately on any number of modalities learn the same representation up to one rotation whenever their positive pairs are two observations of one scene [p 3 ] -- good views --and their misalignment is bounded otherwise. Second, we show that next-token prediction is a JEPA with bad views , parts of a single document, which explains why language models align with vision only through scale. Third, we validate the theory from 145k captions to the texts of 940M web images, and uncover a scaling law of alignment that predicts unseen runs within seed noise. Good views need 42 times fewer training samples than next-token prediction on the same corpus to reach the same alignment , [p 11 ] and a 109M-parameter text JEPA aligns with DINOv2 and CLIP's image encoders better than every language model we evaluated, up to 72B parameters, and than CLIP's text encoder: next-token prediction is a remarkably inefficient route to platonic representations. As a showcase, one rotation turns separately trained encoders into an image captioner (CIDEr .838 on COCO) . [p 13 ] Even that rotation needs no pair: on the latest pair-free benchmark, our text JEPA beats every zero-shot accuracy reported with language models up to 8B parameters, e.g., 64% against at most 56% top-5 on ImageNet-100. Positive views, and not scale alone, are thus the lever to build platonic representations. Show more View Paper 695 Save 1 Cite Video explainer AI Overview Copy Edit Image encoders and language encoders are routinely trained apart, yet using one to help the other only works if their representations line up. The Platonic Representation Hypothesis (PRH) describes such alignment as something that emerges with scale, but it offers no recipe for producing it. This paper argues that the lever is the choice of positive views , the examples an objective treats as related. A model trained on different descriptions of the same scene can learn a representation tied to the scene, while one trained on corruptions of a single description tends to preserve that description's wording. In the experiments, a 109M-parameter text model trained on scene-related views aligns with an image encoder better than much larger language models do, and same-corpus controls trained on other objectives do worse. [p 2 ] Left"
+  }
+ ]
+}

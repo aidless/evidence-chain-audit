@@ -1,0 +1,25 @@
+{
+ "id": "B3001",
+ "query": "AnyCrawl 是一个用 Node.js/TypeScript 写的爬虫/抓取工具。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D001",
+   "url": "https://github.com/any4ai/AnyCrawl",
+   "score": 74.784,
+   "excerpt": "GitHub - any4ai/AnyCrawl: AnyCrawl 🚀: A Node.js/TypeScript crawler that turns websites into LLM-ready data and extracts structured SERP results from Google/Bing/Baidu/etc. Native multi-threading for bulk processing. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation R"
+  },
+  {
+   "doc_id": "D002",
+   "url": "https://anycrawl.dev/",
+   "score": 62.233,
+   "excerpt": "? Purchase credits only when you need them. ✨ No monthly commitment • Credits never expire • Perfect for occasional use Popular 1K credits $ 4.99 one-time Pay as You Go Perfect for occasional use Includes: • Unlimited concurrent crawls • Rotating proxy support • Standard support • Credits never expire Buy Now 5K credits $ 19.99 one-time Pay as You Go Great for larger projects Includes: • Unlimited concurrent crawls • Rotating proxy support • Standard support • Credits never expire Buy Now Need a custom plan? We offer custom plans for enterprises with specific requirements. Contact our sales team for a tailored solution. Contact Sales Ready to get started? Join thousands of developers and businesses who trust AnyCrawl for their web scraping needs. Start Free Trial Contact Sales FAQ Frequently Asked Questions Find answers to common questions about AnyCrawl. What is AnyCrawl? Is web crawling legal? What data formats does AnyCrawl support? Do you handle JavaScript-rendered websites? How does pricing work? What counts as a credit? Can I schedule recurring crawls? Do you offer proxy support? Still have questions? Contact our support team Ready to start crawling? Join thousands of customers who use AnyCrawl to extract web data effortlessly. Read documentation Get started free AnyCrawl AnyCrawl 🚀: A Node.js/TypeScript crawler that turns websites into LLM-ready data and extracts structu"
+  },
+  {
+   "doc_id": "D003",
+   "url": "https://anycrawl.dev/blogs/anycrawl-introduction",
+   "score": 31.506,
+   "excerpt": "AnyCrawl: High-performance AI Crawler | AnyCrawl Blog | AnyCrawl AnyCrawl Templates Playground Monitoring Blog Pricing FAQ Docs Toggle theme Log in GitHub Toggle theme Featured Post AnyCrawl: High-performance AI Crawler AnyCrawl Team August 28, 2025 8 min read AnyCrawl Web Scraping API Data Extraction Crawling AnyCrawl: Power Your AI Apps with Structured Data In today's data-driven world, extracting structured data from web pages has become a core requirement for businesses and developers. AnyCrawl, as a powerful web scraping platform, provides you with a complete solution from single-page data extraction to large-scale website crawling. What is AnyCrawl? AnyCrawl is a professional web data scraping API service, specifically optimized for Large Language Models (LLMs), capable of converting any webpage into structured data. Whether you need to scrape a single page or crawl an entire website, AnyCrawl provides efficient and reliable solutions. Core Advantages 🚀 Instant Response : Scrape API provides synchronous results with no waiting required 🏗️ Multi-Engine Support : Supports three scraping engines: Cheerio, Playwright, and Puppeteer ⚡ Native High Concurrency : No need to worry about concurrency limits, supports large-scale parallel processing 🎯 LLM Optimized : Automatically generates Markdown format, perfectly compatible with AI models 🔧 Flexible Configuration : Rich parameter"
+  }
+ ]
+}

@@ -1,0 +1,140 @@
+{
+ "n": 36,
+ "accuracy": 0.6944,
+ "cohen_kappa": 0.5862,
+ "confusion": {
+  "unverifiable->unverifiable": 4,
+  "supported->supported": 11,
+  "qualified->qualified": 7,
+  "qualified->supported": 2,
+  "unsupported->unsupported": 3,
+  "qualified->unsupported": 8,
+  "unsupported->qualified": 1
+ },
+ "per_gold_class": {
+  "supported": {
+   "n": 11,
+   "agree": 1.0
+  },
+  "qualified": {
+   "n": 17,
+   "agree": 0.412
+  },
+  "unsupported": {
+   "n": 4,
+   "agree": 0.75
+  },
+  "unverifiable": {
+   "n": 4,
+   "agree": 1.0
+  }
+ },
+ "condition_hits": "19/21",
+ "disagreements": [
+  {
+   "id": "G047",
+   "tweet_no": 10,
+   "gold": "qualified",
+   "b": "supported",
+   "claim": "已经有 140 万人装了。",
+   "b_reason": "2026-12-17 快照官网显示 1.8M skill installs，与 140 万同量级同方向，按口径判 supported 并记抓取时点。",
+   "gold_note": "「140 万人装了」把安装次数说成人数，且截取的数字（1.4M vs 1.8M）也不同。"
+  },
+  {
+   "id": "G073",
+   "tweet_no": 16,
+   "gold": "qualified",
+   "b": "supported",
+   "claim": "《强化学习的数学基础》这本书现已开源。",
+   "b_reason": "公开仓库含 Book-all-in-one.pdf 及各章 PDF、讲义，全书可公开获取，开源（公开）说法成立。",
+   "gold_note": "「开源」拉伸了词义：公开的是免费书稿/讲义，出版版有版权且需付费。"
+  },
+  {
+   "id": "G108",
+   "tweet_no": 2,
+   "gold": "qualified",
+   "b": "unsupported",
+   "claim": "这套工具可以直接用于临床影像的轮廓勾画，替代放射科医生手工勾画。",
+   "b_reason": "仓库自述该工具不是医疗器械、不用于临床，推文将其表述为可直接用于临床轮廓勾画并替代医生，与一手声明相反。",
+   "gold_note": "推文把它说成医学影像打工人能省掉勾轮廓的活；README 明确它不是医疗器械、不用于临床应用，临床链条里的使用只能作为获批系统组件。"
+  },
+  {
+   "id": "G109",
+   "tweet_no": 3,
+   "gold": "qualified",
+   "b": "unsupported",
+   "claim": "geo-sleuth 对未见过的照片也能给出示例那样的定位结果（示例照就是它泛化精度的证据）。",
+   "b_reason": "README 自述示例是回归检查、不是 unseen 精度，且把盲测集列为未来工作，用示例照证明泛化不成立。",
+   "gold_note": "定位能力属实，但示例是「已解过的回归样本」；推文把它当新照片也能复现的证据读会高估其未见精度。"
+  },
+  {
+   "id": "G110",
+   "tweet_no": 4,
+   "gold": "qualified",
+   "b": "unsupported",
+   "claim": "tokenizers 1.0.0 的重写是完整的，可以直接替换 0.23 使用。",
+   "b_reason": "官方博客 What's next 明说 1.0.0 无训练 API、若干 0.23 功能未移植，不是「完整的可直接替换」。",
+   "gold_note": "重写属实，但不是「完整无缺口的等价替换」：训练 API 缺失、部分 0.23 功能未移植、transformers 仍 pin 0.23。"
+  },
+  {
+   "id": "G113",
+   "tweet_no": 6,
+   "gold": "qualified",
+   "b": "unsupported",
+   "claim": "公众可以像斯坦福学生一样免费获得这门课的完整体验（录像、练习、助教支持与学分）。",
+   "b_reason": "官网 Auditors 段明确：auditors do not attend in person or receive support/advice from course staff，学分需付费上 Stanford Online，与「像学生一样免费获得完整体验」相反。",
+   "gold_note": "「录像和练习免费」属实；但「同样免费向公众开放」若读成完整课程体验（助教、学分）就不成立。"
+  },
+  {
+   "id": "G115",
+   "tweet_no": 11,
+   "gold": "qualified",
+   "b": "unsupported",
+   "claim": "AI 拍照认食物、靠聊天记饮食是开箱即用的能力（不必再自己配置模型服务）。",
+   "b_reason": "README 写 AI features are completely optional，FAQ 写需在 Web UI 配置 LLM provider credentials 才能启用 chatbot，不是开箱即用。",
+   "gold_note": "功能存在，但需要用户自带 LLM 凭据并配置；推文未给这个前提。"
+  },
+  {
+   "id": "G116",
+   "tweet_no": 12,
+   "gold": "qualified",
+   "b": "unsupported",
+   "claim": "这套开源 Harness 能端到端自动产出论文配图（中途不需要用户选风格或做图片目检）。",
+   "b_reason": "README 明确描述固定的风格选择停点与人工目检环节，claim 的「中途不需要用户选风格或目检」与一手说明相反。",
+   "gold_note": "把「Harness」读成全自动流水线会漏掉 README 明写的风格选择停点与人工目检要求。"
+  },
+  {
+   "id": "G118",
+   "tweet_no": 17,
+   "gold": "qualified",
+   "b": "unsupported",
+   "claim": "mattpocock/skills 只覆盖几个容易翻车的单点环节，不覆盖从需求、实现到评审的完整开发流程。",
+   "b_reason": "README 与使用指南都展示从需求追问、规格、工单、实现、TDD 到 code-review、retro 的完整主流程，claim 说「不覆盖完整开发流程」与证据相反。",
+   "gold_note": "「不接管流程」是作者定位；但「只帮几个环节」与 README 的整条流程 skill 覆盖相矛盾，说小了能力边界。"
+  },
+  {
+   "id": "G119",
+   "tweet_no": 22,
+   "gold": "qualified",
+   "b": "unsupported",
+   "claim": "「全丢给它自己去扫」意味着全流程无需人工介入（需要登录的站点也由它自动完成，扫码/验证码都不用你管）。",
+   "b_reason": "README 明确写登录是你在浏览器窗口里自己扫码/输验证码完成的、不碰账号密码，且识别登录墙会跳过本轮，与「扫码/验证码都不用你管」相反。",
+   "gold_note": "「自己去扫」不等于全自动无人值守；登录站点要人扫码，且只给链接结论、不替用户领券/下单。"
+  },
+  {
+   "id": "G120",
+   "tweet_no": 19,
+   "gold": "unsupported",
+   "b": "qualified",
+   "claim": "压缩后 Loyal 6GB 的工具调用能力比 Qwen 3.8-27B 提升 11 分。",
+   "b_reason": "Loyal 页面确有 84.2 vs 72.8（差 11.4）的分数，但那是任务完成基准，工具调用两项只高约 4–5 分，claim 把 11 分归到工具调用能力上。",
+   "gold_note": "把 τ³ 任务完成的 +11.4 挪到「工具调用」上；按厂商自己的工具调用基准只提升约 4–5 分。"
+  }
+ ],
+ "blind_verdict_counts": {
+  "unverifiable": 4,
+  "supported": 13,
+  "qualified": 8,
+  "unsupported": 11
+ }
+}

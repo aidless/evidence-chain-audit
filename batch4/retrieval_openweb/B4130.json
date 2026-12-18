@@ -1,0 +1,51 @@
+{
+ "id": "B4130",
+ "query": "该漏洞目前无任何缓解措施。",
+ "engine": "exa",
+ "retrieved_at": "2026-12-18T09:45:18+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Cisco Secure Firewall ASA 与 FTD：CVSS 10.0 漏洞 CVE-2026-131524 已确认遭在野利用 | Skylance",
+   "url": "https://skylancesecurity.com/zh/briefings/global-2026-12-16-cisco-asa-vulnerability",
+   "snippet": "Cisco Secure Firewall ASA 与 FTD：CVSS 10.0 漏洞 CVE-2026-131524 已确认遭在野利用 | Skylance 🌍全球· 2026-12-16·约 4 分钟阅读 # Cisco Secure Firewall ASA 与 FTD：CVSS 10.0 漏洞 CVE-2026-131524 已确认遭在野利用"
+  },
+  {
+   "title": "SonicWall SMA1000系列现两大高危漏洞，已遭在野利用-网络与安全-至顶网",
+   "url": "https://www.zhiding.cn/network_security/2026/0903/3198342.shtml",
+   "snippet": "# SonicWall SMA1000系列现两大高危漏洞，已遭在野利用  SonicWall披露其Secure Mobile Access 1000系列设备存在两个严重安全漏洞，均已被攻击者在野利用。CVE-2026-83548评级为满分10（严重），允许未经认证的远程攻击者绕过身份验证访问敏感功能；CVE-2026-83549评级7.8（高危），可致攻击者冒充管理员执行任意系统命令，实现远程代码执行。两个漏洞均无缓解措施，官方已发布补丁并建议受影响用户立即修复。 2026-09-03 · 阅读约5分钟"
+  },
+  {
+   "title": "西門子 SICAM FCM Configurator 路徑遍歷 CVSS 9.8，修補還沒到，長工先擋網路 – ICSDA中華民國資通安全發展協會",
+   "url": "https://icsda.org.tw/siemens-cve-2026-121879/",
+   "snippet": "# 西門子 SICAM FCM Configurator 路徑遍歷 CVSS 9.8，修補還沒到，長工先擋網路  2026.12.09 4 分鐘閱讀 27 次瀏覽 資安漏洞  > 資料截止：2026 年 12 月 8 日 20:41（台北時間），最後追蹤查證：2026 年 12 月 13 日。修補進度可能變動，請以文末來源的最新內容為準。"
+  },
+  {
+   "title": "CVE-2026-123007：NGINX HTTP/2 漏洞修复 | ITD",
+   "url": "https://itdef.net/zh-CN/alerts/cve-2026-123007",
+   "snippet": "# CVE-2026-123007 — NGINX（Plus 与 Open Source）HTTP/2 模块堆溢出（CVSS v4 9.2）：解读与修复（已在 1.31.9 和 1.30.7 中修复） CVE-2026-123007 是 NGINX HTTP/2 模块中的堆溢出漏洞（CVSS v4 9.2）。已在 Open Source 1.31.9 和 1.30.7、Plus 37.3.0.1 和 37.0.8.1 中修复。  发布于 2026-11-19 更新于 2026-11-24 最后核实 2026-11-24 4 分钟阅读"
+  },
+  {
+   "title": "Oracle24Shell：Oracle Database 认证前 RCE（CVE-2026-127507） | Ostorlab",
+   "url": "https://blog.ostorlab.co/zh/oracle-database-pre-auth-rce-cve-2026-127507.html",
+   "snippet": "# Oracle24Shell：Oracle Database 认证前 RCE（CVE-2026-127507） Oracle XML DB 因空的 aws 请求头发生 16 位长度下溢，并在 65,535 字节外写入 NUL；已在 19.33、21c 和 23.26.4 修复。  Ostorlab Team 2026年12月16日 · 阅读时长 11 分钟 "
+  },
+  {
+   "title": "CVE-2026-119618：Apache HTTP Server 漏洞修复 | ITD",
+   "url": "https://itdef.net/zh-CN/alerts/cve-2026-119618",
+   "snippet": "# CVE-2026-119618 — Apache HTTP Server mod_http2 堆损坏与远程代码执行（2.4.55 至 2.4.70 受影响，已在 2.4.71 中修复）：解析与对策 CVE-2026-119618：Apache mod_http2 缺陷（2.4.55-2.4.70），可能导致RCE。已在2.4.71修复。未见实际利用；Red Hat称有公开研究。 本页目录 8"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://skylancesecurity.com/zh/briefings/global-2026-12-16-cisco-asa-vulnerability",
+   "status": 200,
+   "text": "Cisco Secure Firewall ASA 与 FTD：CVSS 10.0 漏洞 CVE-2026-131524 已确认遭在野利用 | Skylance 跳至正文 Skylance 平台 安全服务 安全简报 方案定价 公司 预约安全评估 平台 安全服务 外部攻击面评估 盘点暴露在公网的域名、端口与云资产 Web 与 API 渗透测试 测试网站、SaaS 后台与接口权限漏洞 云与网络基础设施测试 验证服务器、VPN、内网及云配置风险 VA - 漏洞评估与复测 扫描告警去重、CVSS v4.0 定级与补丁复测 外部暴露持续监测 周期性资产变更追踪与分析师风险简报 安全意识演练与合规评审 员工钓鱼演练、架构安全评审与客户安全尽调支持 公司 关于 Skylance 工程团队、安全准则与美国怀俄明州公司主体 运作方式 从签署授权范围到验证修复的四个阶段 常见问题 关于授权范围、生产安全与交付标准的解答 安全简报 方案定价 预约安全评估 联系应急响应 安全简报 复制 导出 Markdown 🌍 全球 · 2026-12-16 · 约 4 分钟阅读 官方/权威通报 CVE-2026-131524 深度研判 Cisco Secure Firewall ASA 与 FTD：CVSS 10.0 漏洞 CVE-2026-131524 已确认遭在野利用 事件摘要 Cisco 发布官方安全公告，确认旗下 Secure Firewall ASA 与 FTD 软件存在最高严重级别远程代码执行漏洞 CVE-2026-131524，CVSS 3.1 评分为 10.0，且已遭到在野主动利用。 漏洞源于 VPN Web 服务器内部缓冲区处理不当，波及启用特定 IKEv2 或 SSL VPN 服务的设备。Cisco 于 2026 年 11 月获悉在野利用，并在 12 月 16 日正式披露，此前 9 月安全加固版本已包含该修复。 目前无任何缓解措施或替代方案，Cisco 强烈建议尽快升级至修复版本。本文依据 Cisco 官方安全公告与 BleepingComputer 报道整理，受影响受害者与利用规模尚未公开。 事件要点 受影响机构 部署易受攻击版本 Cisco Secure Firewall ASA 或 FTD 软件并启用相关 VPN 服务的组织 事件概况 VPN Web 服务器曝出 CVSS 10.0 漏洞 CVE-2026-131524，可致设备崩溃或远程代码执行，已被积极利用 入侵途径 攻击者向启用带 client services 的 IKEv2 远程访问 VPN 或 SSL VPN 的设备发送特制 HTTP 请求 核实情况 证据级别①：Cisco 官方安全公告与 PSIRT 确认存在在野利用，BleepingComputer 同步报道 波及数据 目前公开信息未披露具体受害者、利用规模或数据访问情况；成功利用可导致拒绝服务或完全控制设备 官方回应与进展 Cisco 已发布修复更新（始于 2026 年 9 月安全加固版本），无可用缓解方案，强烈建议升级 事件经过与技术研判 事件经过与影响范围 2026 年 12 月 16 日，Cisco 公开披露 Secure Firewall ASA 与 FTD 软件中的最高严重级别漏洞 CVE-2026-131524 。该漏洞 CVSS 3.1 评分为 10.0，向量为 CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H。 据 Cisco 公告与 BleepingComputer 报道，Cisco 在处理 TAC 技术支持案例时发现这一缺陷。2026 年 11 月，Cisco PSIRT 获悉该漏洞已在真实攻击环境中遭到主动利用。 受影响范围为运行易受攻击版本、且启用了带 client services 的 IKEv2 远程访问 VPN 或 SSL VPN 的 ASA 与 FTD 设备。成功利用可导致设备崩溃形成拒绝服务，或执行任意代码，进而让攻击者完全控制受影响设备。 技术成因位于 ASA 与 FTD 的 VPN Web 服务器内部缓冲区处理不当。远程攻击者无需身份认证或用户交互，仅向暴露面发送特制 HTTP 请求即可触发漏洞。 Cisco 表示目前不存在可消除该风险的临时缓解措施或替代方案（workaround），唯一处置路径是升级至官方修复版本。该缺陷实际上已在 2026 年 9 月安全加固公告列出的首个修复版本中得到修补，直至 12 月 16 日才对外公开细节。 BleepingComputer 补充指出，9 月安全加固公告列出的版本虽然修复了 CVE-2026-131524 ，但并不包含另一份安全公告所披露其他 SSL VPN 漏洞的补丁。因此运维团队升级时不能仅停留在 9 月首个修复基线。 Cisco Secure Firewall ASA 与 FTD 是广泛部署于网络边界的防火墙软件平台，内置面向公网的远程访问 VPN Web 服务。此次漏洞从 TAC 支持案例中浮现，并由 Cisco PSIRT 统筹漏洞响应与公告发布。 由于 2026 年 9 月安全加固更新与另一份 SSL VPN 独立公告存在补丁边界差异，仍在运行旧版固件或仅按单一公告升级的边界设备仍面临叠加暴露风险。目前 Cisco 官方公告与公开报道均未提及相关监管通报或执法行动。 公网暴露的 VPN Web 服务一旦存在缓冲区处理缺陷且缺乏配置级缓解开关，单个特制 HTTP 请求就能演变为无认证设备接管。 01 一是边界防火墙升级需跨公告合并核对版本基线，避免修补 CVE-2026-131524 后仍遗漏其他 SSL VPN 修复。 02 二是对无替代方案的零交互边界服务，应建立面向历史利用窗口的崩溃与日志回溯机制。 目前公开信息未披露受 CVE-2026-131524 影响的具体受害机构、在野利用规模、攻击者归因以及是否存在设备数据外泄，上述事实仍有待后续官方通报或公开调查进一步确认。 自查与处置 已核查 0 / 4 项 导出自查清单 立即盘点全网 Cisco Secure Firewall ASA 与 FTD 设备，筛选启用带 client services 的 IKEv2 远程访问 VPN 或 SSL VPN 的实例。 核对设备当前版本与 Cisco 2026 年 9 月安全加固公告中的首个修复版本，并确认目标升级版本同时覆盖另一份独立公告中的 SSL VPN 漏洞修复。 由于官方确认无可用 workaround，优先安排公网暴露 VPN 设备的紧急升级窗口，并在维护前复核远程访问服务是否确有必要对外开放。 回溯自 2026 年 11 月以来的 VPN Web 服务器 HTTP 日志、异常崩溃转储与非计划重启记录，排查可疑代码执行或未授权配置改动。 不确定自家外网是否也存在同类暴露面？ 免费申请 1 页纯被动外部暴露面快照 → 原始通报 · cisco.com ↗ · 延伸信源 · bleepingcomputer.com ↗ · VA - 漏洞评估与复测 → 暴露面与泄露监测 → 每周威胁与勒索简报摘要 订阅周报 免费 1 页暴露面快照 · CVE-20"
+  },
+  {
+   "url": "https://www.zhiding.cn/network_security/2026/0903/3198342.shtml",
+   "status": 200,
+   "text": "SonicWall SMA1000ϵΣ©Ұ-밲ȫ- Ƽ Ƽ Solidot AIʵ ǿ ԭTalk ԻƼ ¼Ԫ AIѧ ʾ¼ ʾ¼ ߷ɵĵ ҳ ˹ Դ оƬ AIʩ 洢 밲ȫ ģ AIӦ 洢 ˲AI 밲ȫ AI AIѧ빫 ܾ ð칫 Ѷ AIʵ ǿ ߷ɵĵ ʾ¼ ʾ¼ ԭTalk ¼Ԫ ҳ / 밲ȫ / SonicWall SMA1000ϵΣ©Ұ SonicWall¶Secure Mobile Access 1000ϵ豸ذȫ©ѱҰáCVE-2026-83548Ϊ10أδ֤Զ̹ƹ֤йܣCVE-2026-835497.8Σ¹ðԱִϵͳʵԶ̴ִС©޻ʩٷѷӰû޸ 2026-09-03 ĶԼ5 J SonicWallһ¶Secure Mobile Access 1000ϵ豸شȫ©߾Ұã˾ÿ©޸ȫʽ©Ϊ߶Σգһƹ֤Զ̹ © SonicWallڰȫнһ©CVE-2026-8354810/أΪ\"SMA1000豸Work PlaceдڵԤ֤SSRF©Դһ·\"δ֤Զ̹߿ɽ©ȡйܵδȨʣִδȨĲ ڶ©CVE-2026-835497.8/ΣSMA1000豸̨AMCУðԱݣ\"ִϵͳʵԶ̴ִ\" ©޻ʩӰ̼汾Ϊ12.4.3-0345312.5.0-02835˾ͻϵ֧֣ȷ豸Ƿѱ֡ רǿҽ򲹶 ©ʣ簲ȫʺרҷ׷׺IT밲ȫŶӾ޲ Aikido SecurityҵCISO Mike WilkesʾпܻõĲǷȨޣϵͳȨ˸еǡ\"SonicWallѱֵ豸ˢûԱTOTPƣⱾ˵ԡ\" LexisNexis Risk SolutionsCISO Flavio Villanustre©Ϊ\"ﵽΣյȼ\"ָԵĲԭSMA1000Ϊȫƶ豸ĲʽԼͨߵĿɴԡ \"CVE-2026-83548вΪκ֤¶ϵͳ޸ġ֮Чƾݼϵͳ۸İȫá©׵߸˷ʿƻƣΪṩ˹㷺Ĳռ䣬©޸Աֳ־ûפ\" ȫʡFormerGovִжBrian LevineԴ˱ʾͬ\"Ԥ֤SSRF©δ֤Ĺߴ˱ӦӴĿƽӿڣע©ִתΪ豸ִЩ豸λ߽粢Զ̷ʣǹ߿أֱӺ͸ȡƾݣֲ־ûŲʵʩƶ\" IDCоܼPhilip Harrisжϱʾͬǿ©γɹδ֤SSRF봥ע©λãrootȨ߽豸ʵԶ̴ִС ¹ģʽ Harrisرָ˴©ʱģʽ塣\"ͬһƷ߼ǰշݡ\"Ԯ7¶һ\"ͬ\"SSRFע빥VolexityоԱ׷ݷ֣ùڲǰ622ձѿʼ⵽á \"ǰΪUTA0533в֯ãINC֯ģȫԼ900ܺߡ\"жУͨոƾݡỰݿTOTP֤ӣں͸֮ܺǰѽĳ־ûʡ Wilkesָ˴βǹ¼——ȥ12УSonicWallƷ1822¶CVE©°ڵĶȫ¼޷̵˵\"ӲƷԵĽǶ˾PSIRT©Żȹҳ࣬ʵ㲻ʲôֵҫԡ\" Q&A Q1CVE-2026-83548©ʲôΣ ACVE-2026-83548SonicWall SMA1000豸еһԤ֤SSRF©ִ10֡κЧƾݼԶ豸޸İȫãйִܲδȨΣյǣ©޸Կֳܱ־ûפƹʿƻơ Q2SonicWall SMA1000©ûʱʩ AĿǰûκʱʩͨSonicWallӰ̼汾12.4.3-0345312.5.0-02835ʽûװ绳豸ѱ֣SonicWall豸ˢû͹Ա뼰TOTPƣͬʱϵٷֽ֧ȷϡ Q3SonicWallƷ©Ƶ A൱Ͼȥ12ڣSonicWallƷ1822¶CVE©˰ڵĶȫ¼˴¶©ǰͬһƷϵSSRFע빥߶ƣѱINC֯ãȫԼ900ܺߣòƷ߳ذȫв Networkworld 簲ȫ CVE-2026-83548 SonicWall LIVE INDEX ̬ȴ ˾ OpenAI Anthropic DeepSeek Ѷ Ϊ Ʒ Claude ChatGPT Gemini Grok OpenClaw ɽķ ѫ ķ RECOMMENDED ƼĶ 01 ȸ跢 Gemini 3.8 ģͣȫ 02 Palo Alto Networks5ԪչAI˾Console 03 AristaǰԤAIȫ⽫©¶ 04 CrowdStrike CEOAIƽҵȫһս MAGAZINE AIʾ¼ ڿ J AWS re:Invent 2026AgentΪƼû AIСҵףΪʲôӮÿͻ AIΪʦĻ飬δ 33̨10ſҵһι֤ PEC 2026 AIߴ ߵĲѧAIȴ˸硱 RELATED STORIES ѷ Alexa for Shopping 簲ȫ ѷAIܣʶðѷթƭʼ ѷ Alexa 簲ȫ ѷAI¹ܣʶթƭϢ RAND ˹ 簲ȫ AI빩ӦӪͱշս վ Ŷ ƸϢ Ʒز ϵ վ Ƽ J Solidot J © 2026 ڶʮάϢ޹˾ Ȩ ICP15039648-7 ICP֤161336 11010802021500 (2025) 0096-033 ()ֵ20868 ٱ绰010-62641205 δ˾ٱרߣ010-62641208 ٱ䣺jubao@zhiding.cn кϢٱר https://www.12377.cn ٱù"
+  }
+ ]
+}

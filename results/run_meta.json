@@ -1,0 +1,15 @@
+{
+ "arms": [
+  "llm_only",
+  "retrieval"
+ ],
+ "model": "opencode-go/deepseek-v4.1-flash",
+ "endpoint": "http://127.0.0.1:3425/v1/chat/completions (local OpenAI-compatible gateway)",
+ "max_tokens": 2600,
+ "temperature": "provider forces 1 (temperature param rejected; run script omits it)",
+ "retrieval": "BM25 top-3 over frozen corpus.jsonl (73 urls, 68 usable), excerpt 1100 chars per hit in prompt",
+ "prompt_source": "run_baselines.py SYSTEM + build_prompt",
+ "bootstrap": "cluster by tweet_id, 2000 draws, seed 20261217",
+ "run_at": "2026-12-17 14:05:02",
+ "note": "prompt identical across arms except evidence block; no gold info in prompts"
+}

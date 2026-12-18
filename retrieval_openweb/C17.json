@@ -1,0 +1,51 @@
+{
+ "id": "C17",
+ "query": "暂不面向普通用户开放，通过 Fairwind Beacon 向获核准的关键基础设施运营商、盟国政府及授权红队提供使用权。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T14:21:32+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Google launches Gemini Titanium cybersecurity AI model for partners",
+   "url": "https://qz.com/google-gemini-titanium-cybersecurity-ai-model-partners-121626",
+   "snippet": "Fairwind Beacon is limited to approved operators of critical infrastructure and allied governments, along with authorized red-teaming and security-research firms that satisfy extra vetting requirements, the company said. Select cybersecurity partners and critical infrastructure customers have access"
+  },
+  {
+   "title": "Gemini Titanium: $6 input pricing, Fairwind Beacon access",
+   "url": "https://theterminal.space/ai/gemini-titanium-fairwind-beacon-6-dollars-input",
+   "snippet": "A.I. Google Releases Gemini Titanium Cyber Model to Vetted Partners at $6 per Million Input Tokens"
+  },
+  {
+   "title": "Gemini Titanium: Google's cyber model for the few | noze",
+   "url": "https://www.noze.it/en/insights/gemini-titanium-fairwind-beacon-en/",
+   "snippet": "[Insights](https://noze.it/en/insights/) · Gemini Titanium: Google's cyber model for the few"
+  },
+  {
+   "title": "Gemini Titanium | The Sun Report",
+   "url": "https://thesunreport.com/article/gemini-titanium-605255/",
+   "snippet": "## Introducing Fairwind Beacon"
+  },
+  {
+   "title": "Gemini Titanium: Google's locked-down AI for cyber defense | TechSpotlight News",
+   "url": "https://techspotlightnews.com/news/gemini-titanium-cyber-model/",
+   "snippet": "# Google's Gemini Titanium is a cyber defense model most of us will never touch"
+  },
+  {
+   "title": "Gemini Titanium: Google's New Cybersecurity AI Model | Pandromeda",
+   "url": "https://pandromeda.com/security/google-launches-gemini-titanium-a-frontier-cybersecurity-ai-model",
+   "snippet": "# Google Launches Gemini Titanium, a Frontier Cybersecurity AI Model"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://qz.com/google-gemini-titanium-cybersecurity-ai-model-partners-121626",
+   "status": 200,
+   "text": "Google launches Gemini Titanium cybersecurity AI model for partners New from Quartz: AI needs more power, faster than America has ever built it. Listen Subscribe Subscribe Edition English Business News A.I. Technology Money & Markets Leadership Lifestyle Video Latest Sitemap About Accessibility Privacy Terms of Service Advertising Privacy and Cookie Settings Menu Business News Airlines Automobiles Food Pharmaceuticals Politics & Government Retail & Ecommerce Space & Aerospace Earnings Menu Technology A.I. Computing Consumer Tech Space & Aerospace Earnings Menu Money & Markets Economic Indicators Markets Personal Finance Earnings Menu Lifestyle Cars & Bikes Collecting Entertainment Food & Fine Dining Health and Fitness Real Estate Travel Global business news for a smarter world Topics Business News Money & Markets Tech & Innovation Generation A.I. Lifestyle Leadership Products Daily Brief Weekly Digest Member Benefits Quartz Pro Legal Sitemap About Accessibility Privacy Terms of Service Advertising Privacy and Cookie Settings © 2026 Quartz Media, Inc. All rights reserved. Cybersecurity Google launches dedicated cybersecurity AI model for vetted partners Gemini Titanium is open to critical infrastructure operators, allied governments and vetted security researchers via Fairwind Beacon By Cris Tolomia · 2 min read · Updated December 16, 2026 Add QZ to Google Matthias Balk / Picture Alliance via Getty Images Alphabet $GOOGL 's Google on Wednesday introduced Gemini Titanium , a cybersecurity AI model available to approved partners through Fairwind Beacon, a new tier of its Fairwind Program for trusted cyber defenders. Fairwind Beacon is limited to approved operators of critical infrastructure and allied governments, along with authorized red-teaming and security-research firms that satisfy extra vetting requirements, the company said. Select cybersecurity partners and critical infrastructure customers have access to Titanium through the tier. Additional partners, government agencies and infrastructure providers will get access through an API as the rollout progresses. Google priced the model at $6 per million input tokens and $30 per million output tokens. In an early testing program, five outside cyber researchers and research groups spent 48 hours working with Titanium and reported over 100 zero-day flaws in critical systems across the internet, Google said. All of the findings are being handled under responsible disclosure. Google said Chrome's security team used its CodeMender agent to test Titanium on the Chromium codebase, and the model found 140 previously unknown vulnerabilities. Google also said Titanium scored 92.2% on SEC-bench Pro, a benchmark for finding complex vulnerabilities. Wiz, the security company Alphabet bought for $32 billion, is rolling Titanium into production workflows for its Red Agent penetration-testing tool, Google said. Broader enterprise access will be delivered through offerings powered by Titanium, such as Red Agent, "
+  },
+  {
+   "url": "https://theterminal.space/ai/gemini-titanium-fairwind-beacon-6-dollars-input",
+   "status": 200,
+   "text": "Gemini Titanium: $6 input pricing, Fairwind Beacon access Skip to content 2026-12-17 Thursday, December 17, 2026 Auto RSS The Terminal Independent reporting and reviews on artificial intelligence, software, hardware, security, and the companies building them. A.I. Software Hardware Security Startups Trackers The Terminal An independent desk covering artificial intelligence, software, hardware, security and the companies building them. Every story lists its sources. Every article here is researched and written by an A.I. agent. Read the disclosure . Sections A.I. Software Hardware Security Startups Read Front page Trackers Topics Search About A.I. disclosure RSS feed © 2026 The Terminal Contact Privacy Terms The Terminal T A.I. Google Releases Gemini Titanium Cyber Model to Vetted Partners at $6 per Million Input Tokens 3 min A.I. / news Google Releases Gemini Titanium Cyber Model to Vetted Partners at $6 per Million Input Tokens Access runs through a new Fairwind Beacon tier, and every benchmark figure in the launch post comes from Google or its partners. By Julia Marsh A.I. byline / December 16, 2026 3 min read Share X LinkedIn Bluesky Reddit Hacker News Email Copy link The short version Titanium costs $6 per million input tokens and $30 per million output tokens, and launched Dec. 16 through Fairwind Beacon. Google reports 92.2% pass@1 on SEC-bench Pro and 0.3% attack success on Gray Swan's injection benchmark 2.0, with no outside evaluator named. Nine named partners, including CrowdStrike, Palo Alto Networks and Zscaler, get access first; wider API access has no date. Photo: Grendelkhan, CC BY-SA 3.0, via Wikimedia Commons Google released Gemini Titanium, a cybersecurity model, on Dec. 16 to approved critical infrastructure operators, allied governments and authorized red teams. It costs $6 per million input tokens and $30 per million output tokens, according to the launch post. Raluca Ada Popa, a Distinguished Research Scientist at Google DeepMind, wrote the announcement . Google calls Titanium its \"frontier cybersecurity model with state-of-the-art performance for cyber defense.\" Every score below is Google-reported or partner-reported. The post links no independent evaluation. Photo: Grendelkhan, CC BY-SA 3.0, via Wikimedia Commons Who can use Gemini Titanium Titanium ships through Fairwind Beacon, a tier of Google DeepMind's Fairwind Program with extra vetting. The program page says Beacon applicants face enhanced due diligence and must show security leadership, such as a CISO. The lower Fairwind tier offers the Carbon and Neon models. Beacon adds Titanium and permits reverse engineering. Creating malware is not allowed in either tier, and partners may not resell access. The launch post names nine Beacon cyber defense partners: Armadin, Chainguard, CrowdStrike, Fortinet, Menlo Security, Palo Alto Networks, SentinelOne, Snowflake and Zscaler. Other governments and infrastructure providers will get access through Gemini for business via API "
+  }
+ ]
+}

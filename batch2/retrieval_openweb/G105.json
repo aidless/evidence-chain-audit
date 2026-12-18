@@ -1,0 +1,51 @@
+{
+ "id": "G105",
+ "query": "数码真低价、银行话费券、各家免费 AI 额度，全丢给它自己去扫。",
+ "engine": "keenable",
+ "retrieved_at": "2026-12-17T18:08:54+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GitHub - gyf2026/zhao-yang-mao: 找羊毛 · 通用 Agent 技能（WorkBuddy / Claude Code / 任意支持 skills 的客户端）：帮你把想要的东西买到最佳优惠，全网比价、核对历史低价、算清券后到手价，顺带捞银行立减金、话费红包、免费试用、AI 免费额度。全程只读不下单，同款只推一次。",
+   "url": "https://github.com/gyf2026/zhao-yang-mao",
+   "snippet": "| **薅羊毛** | 银行立减金、话费充值、红包抽奖、免费领 | 建行每周三 60-20 银联券、2.8 元充 10 元话费 | | **盯 AI 免费额度** | 各家 API 试用额度、免费模型、学生优惠 | 某家新模型送 5 亿 token、Gemini 学生套餐免费一年 | [...] - 同款只推一次，除非真降价 - 扫到的都记台账，问得回来；查不到就说没扫到，不虚构价格和历史低价"
+  },
+  {
+   "title": "黄小寒 on X: \"每个月花几百块订阅 AI，我突然想到了一件事。 能不能让 AI 自己把会员费薅回来？🤣 结果一查 GitHub，还真有人专门开发了一个 Skill，名字就叫 zhao-yang-mao。 现在连薅羊毛都能交给 AI Agent 了。 AI 模型限时免费、API 额度 ChatGPT、Claude、Gemini 订阅优惠 手机话费、流量、外卖红包 银行立减金、各类会员福利 京东",
+   "url": "https://x.com/Andy_whhh/status/2133103571113836566",
+   "snippet": "每个月花几百块订阅 AI，我突然想到了一件事。 能不能让 AI 自己把会员费薅回来？🤣 结果一查 GitHub，还真有人专门开发了一个 Skill，名字就叫 zhao-yang-mao。 现在连薅羊毛都能交给 AI Agent 了。 AI 模型限时免费、API 额度 ChatGPT、Claude、Gemini 订阅优惠 手机话费、流量、外卖红包 银行立减金、各类会员福利 京东、淘宝历史低价和降价提醒 我整理了 12 个可以交给 AI 蹲守的羊毛渠道和工具，部分免登录、免 API Key。 连自动监控的提示词都给你们写好了。 建议收藏，最后一个特别实用。👇 [...] 不用写代码就能用的信息"
+  },
+  {
+   "title": "每日领羊毛：免费 AI 额度与官方 API 福利汇总 | 模真真",
+   "url": "https://mozhenzhen.com/wool",
+   "snippet": "各家 AI 每天、每月免费送的额度，都在这儿。 [...] 约 ¥25/月 国内版免费账号每月登录领 500 积分，当月用完，按官方积分增购价折算 能用：Seed-2.1-Turbo、DeepSeek-V4.1-Flash、DeepSeek-V4-Pro 已收进羊毛裤 · 下个月再来领 约 ¥16.7/月能接 API 免费档每月送 2.50 美元推理额度，可调用托管的文字和语音模型 能用：Gemini 4 Hydrogen、Gemini 4 Neon、Gemini 3.8 Flash、Gemini 3.5 Flash、Gemini 3.1 Pro、Gemini 3 Flash、DeepSeek"
+  },
+  {
+   "title": "全网 AI 产品免费权益清单（截至 2026.12.09）",
+   "url": "https://post.m.smzdm.com/p/a6z5dvgn",
+   "snippet": "**免费额度**：每日专属免费额度，额度内按 0 倍率计费，不扣套餐 Credits、也不扣每天领的通用积分，账号余额为 0 照样能调。M4 是 MiniMax 目前最强模型，2.74 万亿参数、原生多模态、100 万上下文，适合复杂编程、前端页面、3D 场景和跨文件重构。 **参与方式**：免报名、免领券。把客户端升到最新版，在模型选择器里选中 MiniMax M4 就自动生效。覆盖 Qoder 主端、IDE、JetBrains 插件、CLI、QoderWake、Cloud Agents、移动端、网页版八个端，同一账号各端共用一份额度。每天 0 点重置，当天没用完不结转；超出免费额度后界面会"
+  },
+  {
+   "title": "GitHub - haiying-ai/ai-freebie-radar: Daily-verified radar of free AI credits, GPU compute and API quotas across 80+ platforms",
+   "url": "https://github.com/haiying-ai/ai-freebie-radar",
+   "snippet": "**每天自动核验更新 92 个 AI 平台的免费额度，一页看全，到期自动下架。** [...] | 平台 | 额度 | 分类 | |---|---|---| | **智谱 AutoClaw** | 2亿 Tokens（官网标价值120元） | 模型API额度 | | **智谱 ZCode** | 1亿 GLM-5.4 Tokens（每账号限领一次） · 至 2026-12-14 | 对话积分 | | **Agnes AI** | 文本/生图/生视频 Flash 型号 API ¥0（不限量） | 模型API额度 | | **TRAE** | 每日限额内扣 0 积分 · 至 2026-12-16 "
+  },
+  {
+   "title": "免费算力：45 项各平台官方免费 AI 额度与 9 场 AI 赛事",
+   "url": "https://ai-zhiku.com/free",
+   "snippet": "**部分额度只能在自家工具里用**华为 DevEco Code、GitHub Copilot、TRAE 的免费模型不能当通用 API 拿到别的客户端调用。 [...] 是。额度全部来自各平台官方的新人活动与长期免费档，不需要付费。部分平台要求实名认证，这是平台防止批量注册的要求，不是收费。"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/gyf2026/zhao-yang-mao",
+   "status": 200,
+   "text": "GitHub - gyf2026/zhao-yang-mao: 找羊毛 · 通用 Agent 技能（WorkBuddy / Claude Code / 任意支持 skills 的客户端）：帮你把想要的东西买到最佳优惠，全网比价、核对历史低价、算清券后到手价，顺带捞银行立减金、话费红包、免费试用、AI 免费额度。全程只读不下单，同款只推一次。 · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} gyf2026 zhao-yang-mao Repository navigation Code Issues Pull requests Actions Projects Security and quality Insights More items zhao-yang-mao Public Notifications You must be signed in to change notification settings Fork 2 ( 2 ) Star 58 ( 58 ) You must be signed in to star a repository About 找羊毛 · 通用 Agent 技能（WorkBuddy / Claude Code / 任意支持 skills 的客户端）：帮你把想要的东西买到最佳优惠，全网比价、核对历史低价、算清券后到手价，顺带捞银行立减金、话费红包、免费试用、AI 免费额度。全程只读不下单，同款只推一次。 Topics agent-skill claude-skill deal-hunter deals python scraping smzdm workbuddy-skill Resources Readme MIT license Activity Stars 58 stars Watchers 0 watching Forks 2 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 33 Commits 33 Commits Folders and files Name Name Last commit message Last commit date assets assets references references scripts scripts .gitignore .gitignore LICENSE LICENSE README.md README.md SKILL.md SKILL.md View all files Repository files navigation README MIT license More items 找羊毛 让你想买的东西，拿到此刻最好的价。 通用 Agent 技能 · WorkBuddy / Claude C"
+  },
+  {
+   "url": "https://x.com/Andy_whhh/status/2133103571113836566",
+   "status": 200,
+   "text": "黄小寒 on X: \"每个月花几百块订阅 AI，我突然想到了一件事。 能不能让 AI 自己把会员费薅回来？🤣 结果一查 GitHub，还真有人专门开发了一个 Skill，名字就叫 zhao-yang-mao。 现在连薅羊毛都能交给 AI Agent 了。 AI 模型限时免费、API 额度 ChatGPT、Claude、Gemini 订阅优惠 手机话费、流量、外卖红包 银行立减金、各类会员福利 京东、淘宝历史低价和降价提醒 我整理了 12 个可以交给 AI 蹲守的羊毛渠道和工具，部分免登录、免 API Key。 连自动监控的提示词都给你们写好了。 建议收藏，最后一个特别实用。👇\" / X Post Log in Sign up Post Log in Sign up 黄小寒 on X: \"每个月花几百块订阅 AI，我突然想到了一件事。 能不能让 AI 自己把会员费薅回来？🤣 结果一查 GitHub，还真有人专门开发了一个 Skill，名字就叫 zhao-yang-mao。 现在连薅羊毛都能交给 AI Agent 了。 AI 模型限时免费、API 额度 ChatGPT、Claude、Gemini 订阅优惠 手机话费、流量、外卖红包 银行立减金、各类会员福利 京东、淘宝历史低价和降价提醒 我整理了 12 个可以交给 AI 蹲守的羊毛渠道和工具，部分免登录、免 API Key。 连自动监控的提示词都给你们写好了。 建议收藏，最后一个特别实用。👇\" Conversation Log in or sign up for X See what’s happening and join the conversation Continue with phone Continue with Apple Continue with Google or Log in with username or email Relevant people 黄小寒 @ Andy_whhh Follow 🔧专注分享AI工具，网站，搞钱，技巧，自媒体 💡为你打破信息差，提高效率 📖使用自媒体+AI单日变现5位数 What’s happening Show more Terms · Privacy · Cookies · Accessibility · Ads Info · More © 2026 X Corp. 黄小寒 @Andy_whhh Show translation 每个月花几百块订阅 AI，我突然想到了一件事。 能不能让 AI 自己把会员费薅回来？🤣 结果一查 GitHub，还真有人专门开发了一个 Skill，名字就叫 zhao-yang-mao。 现在连薅羊毛都能交给 AI Agent 了。 AI 模型限时免费、API 额度 ChatGPT、Claude、Gemini 订阅优惠 手机话费、流量、外卖红包 银行立减金、各类会员福利 京东、淘宝历史低价和降价提醒 我整理了 12 个可以交给 AI 蹲守的羊毛渠道和工具，部分免登录、免 API Key。 连自动监控的提示词都给你们写好了。 建议收藏，最后一个特别实用。👇 7:34 AM · Dec 16, 2026 · 1,159 Views 23 14 5 黄小寒 @Andy_whhh Dec 16 不用写代码就能用的信息源 ① LINUX DO 福利羊毛区 AI 免费额度、模型限免、服务器、域名、银行优惠，程序员的羊毛聚集地。 linux.do/c/welfare/36 ② V2EX 免费赠送区 软件兑换码、会员资格、独立开发者赠送的产品权益。 v2ex.com/go/free ③ Telegram 白嫖推送 各种免费资源、AI Show more linux.do 福利羊毛 正经人谁花那个钱啊～ 此版块供羊毛、抽奖等福利使用。 1 3 337 黄小寒 @Andy_whhh Dec 16 直接给 AI Agent 接上信息源 ⑤ 线报酷 MCP（重点推荐） 这个是真有意思。 公共接口免登录、免密钥，支持关键词搜索、价格筛选、热门优惠和历史价格查询。 公共版提供 12 个只读工具，个人版另有 18 个工具。 MCP 接入地址： new.xianbao.fun/api/mcp 使用教程： new.xianbao.fun/agent.html ⑥ Show more new.xianbao.fun 线报酷 - 专注线报活动与优惠促销分享 专注线报活动分享与精品软件分享的线报网站 1 90 黄小寒 @Andy_whhh Dec 16 GitHub 上已经有人把轮子造好了 ⑧ zhao-yang-mao｜专门薅羊毛的 Skill 支持 Claude Code、WorkBuddy 等客户端，自动比价、核对历史低价、筛选优惠。 github.com/gyf2026/zhao-y… ⑨ freebie-radar｜白嫖雷达 聚合超过 100 个信息源，用 AI 过滤假福利，区分免费领取、抽奖、试用和推广，还支持 TG Show more GitHub - gyf2026/zhao-yang-mao: 找羊毛 · 通用 Agent 技能（WorkBuddy / Claude Code / 任意支持 skills 的客户端）：帮你把... From github.com 1 150 黄小寒 @Andy_whhh Dec 16 直接复制这段提示词给你的 Agent 你是我的私人优惠情报助手。 每天上午9点和晚上8点，检查我提供的信息源， 优先筛选以下内容： 1. ChatGPT、Claude、Gemini 等订阅优惠 2. AI 模型限免、免费 API 额度 3. 免费服务器、域名、开发者工具 4. 手机话费、流量、银行立减金 5. Show more 1 240"
+  }
+ ]
+}

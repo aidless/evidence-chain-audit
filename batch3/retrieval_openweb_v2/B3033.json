@@ -1,0 +1,51 @@
+{
+ "id": "B3033",
+ "query": "作者与业内大佬不断交流来改进 aleph-tx。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-18T08:55:33+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "aleph(1) — texlive-binaries — Debian testing — Debian Manpages",
+   "url": "https://manpages.debian.org/testing/texlive-binaries/aleph.1.en.html",
+   "snippet": "|ALEPH(1) |General Commands Manual |ALEPH(1) |"
+  },
+  {
+   "title": "GitHub - alephdata/aleph: Search and browse documents and data; find the people and companies you look for. · GitHub",
+   "url": "https://github.com/alephdata/aleph",
+   "snippet": "## README.rst"
+  },
+  {
+   "title": "Aleph Alpha opens every training stage · D-CSIL™",
+   "url": "https://www.derringtoncollaborativeai.com/briefing/aleph-alpha-bienenelfe-mini-checkpoints",
+   "snippet": "AI News · 2026-12-13 · 1:02 PM CT"
+  },
+  {
+   "title": "Bienenelfe-Mini im Check: Was Aleph Alphas 0,65-Milliarden-Rechner wirklich taugt – Tokenstrom",
+   "url": "https://tokenstrom.de/posts/bienenelfe-mini-im-check-was-aleph-alphas-0-65-milliarden-rechner-wirk/",
+   "snippet": "# Bienenelfe-Mini im Check: Was Aleph Alphas 0,65-Milliarden-Rechner wirklich taugt"
+  },
+  {
+   "title": "Aleph-Alpha/Kolibri-1.1 · Hugging Face",
+   "url": "https://huggingface.co/Aleph-Alpha/Kolibri-1.1",
+   "snippet": "# [](#kolibri-11) Kolibri 1.1"
+  },
+  {
+   "title": "Bienenelfe-Mini: 11.9B MoE Model for Efficient AI — Analytics Digest",
+   "url": "https://analyticsdigest.com/articles/aleph-alpha-ships-bienenelfe-mini-11-9b-param-moe-under-apache-2-0",
+   "snippet": "[ML in Production](https://analyticsdigest.com/categories/ml-production) · 4min read"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://manpages.debian.org/testing/texlive-binaries/aleph.1.en.html",
+   "status": 200,
+   "text": "aleph(1) — texlive-binaries — Debian testing — Debian Manpages MANPAGES Skip Quicknav Index About Manpages FAQ Service Information / testing / texlive-binaries / aleph(1) links language-indep link package tracker raw man page table of contents NAME SYNOPSIS DESCRIPTION OPTIONS ENVIRONMENT BUGS FILES SEE ALSO AUTHORS other versions trixie 2024.20240313.70630+ds-6 testing 2026.20260303.78225+ds-6 unstable 2026.20260303.78225+ds-6 Scroll to navigation ALEPH(1) General Commands Manual ALEPH(1) NAME ¶ aleph - extended TeX with Unicode and bidirectional typesetting support SYNOPSIS ¶ aleph [ options ] [ & format ] [ file [ more-input ] | [ \\ more-input ] DESCRIPTION ¶ Run the Aleph typesetter on file , usually creating file.dvi . If the file argument has no extension, \".tex\" will be appended to it. See tex(1) for details of command-line parsing. Aleph is no longer being actively developed; see LuaTeX for current activity with Unicode and TeX. Aleph is still maintained and distributed for the sake of supporting existing documents. Aleph is essentially the extended TeX engine Omega, plus the etex(1) extensions. Omega was developed starting in the 1990s to support Unicode and bidirectional typesetting. To support this, it implements \"Omega translation process\" files ( .otp ), which are compiled into \"Omega compiled process\" files ( .ocp ). Omega, and hence Aleph, also has its own extended font formats, analogous to TeX's: Omega metric files ( .ofm ) and Omega virtual fonts ( .ovf ), along with their corresponding human-readable \"property list\" forms ( .opl and .ovp ). OPTIONS ¶ See tex(1) . The -enc, -mltex, -translate-file, and -8bit options are not present in Aleph. There are no Aleph-specific options. ENVIRONMENT ¶ See tex(1) . BUGS ¶ See tex(1) . FILES ¶ $TEXMFMAIN/tex/plain/config/aleph.ini The driver file that builds the Aleph format file, aleph.fmt , in TeX Live. SEE ALSO ¶ tex(1) , luatex(1) . ofm2opl(1) , opl2ofm(1) , ovf2ovp(1) , ovp2ovf(1) . otangle(1) , odvicopy(1) , odvitype(1) . Aleph package page on CTAN: https://ctan.org/pkg/aleph Omega package page on CTAN: https://ctan.org/pkg/omega Clearly, this manual page is a bare minimum. Unfortunately, there is no comprehensive documentation on either Omega or Aleph. The Web2c ( https://tug.org/web2c ) and Kpathsea ( https://tug.org/kpathsea ) manuals have brief mentions of the programs and file formats. Perhaps most usefully, a number of articles were published in TUGboat on their development and usage, mostly by John Plaice and Yannis Haralambous: https://tug.org/TUGboat . Other than that, use the source. AUTHORS ¶ TeX was created by Donald E. Knuth. The primary authors of the Aleph enhancements are John Plaice and Yannis Haralambous, as they are the authors of Omega. The e-TeX extensions were primarily written by Peter Breitenlohner, and added to Aleph by Giuseppe Bilotta. Public discussion list and bug reports: https://lists.tug.org/tex-k 15 January 2026 Web2C 2026 Source file: aleph.1.en.gz (f"
+  },
+  {
+   "url": "https://github.com/alephdata/aleph",
+   "status": 200,
+   "text": "GitHub - alephdata/aleph: Search and browse documents and data; find the people and companies you look for. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} alephdata aleph Repository navigation Code Issues 266 ( 266 ) Pull requests 105 ( 105 ) Discussions Actions Projects Security and quality Insights More items aleph Public Notifications You must be signed in to change notification settings Fork 370 ( 370 ) Star 2.5k ( 2.5k ) You must be signed in to star a repository About Search and browse documents and data; find the people and companies you look for. Topics data-search graph-database investigative-journalism journalism osint python Resources Readme MIT license Code of conduct Code of conduct Contributing Contributing Security policy Security policy Activity Custom properties Stars 2.5k stars Watchers 55 watching Forks 370 forks Report repository develop Branches Tags Go to file Code Open more actions menu Latest commit History 11,519 Commits 11,519 Commits Folders and files Name Name Last commit message Last commit date .github .github .tx .tx aleph aleph contrib contrib docs docs e2e e2e helm helm mappings mappings site/ aleph.occrp.org/ pages site/ aleph.occrp.org/ pages ui ui .bumpversion.cfg .bumpversion.cfg .dockerignore .dockerignore .flake"
+  }
+ ]
+}

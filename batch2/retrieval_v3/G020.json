@@ -1,0 +1,25 @@
+{
+ "id": "G020",
+ "query": "tokenizer 是每个模型推理都要过的关口，平时没人注意，慢起来全链路陪跑。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D005",
+   "url": "https://huggingface.co/blog/tokenizers-v1",
+   "score": 26.782,
+   "excerpt": "tokenizers v1: encode, decode and scaling, measured Hugging Face Search models, datasets, users... Ctrl K Models Datasets Spaces Buckets Docs Enterprise Pricing More Website Tasks HuggingChat Container Repos Kernels Collections Organizations Community Blog Posts Daily Papers Hardware Learn Discord Forum GitHub Solutions Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> tokenizers v1: encode, decode and scaling, measured Published September 21, 2026 Update on GitHub Upvote 101 +95 Arthur Zucker ArthurZ Follow Simon Brandeis sbrandeis Follow Luc Georges mcpotato Follow Lysandre lysandre Follow :last-child]:mb-0\"> Results What V1 Is The Split: Bitstreams Instead Of A Regex The Word Cache The Merge Loop Method What This Adds Up To Getting It Progress Towards V1 Release Candidate: Implemented 1.0.0 After 1.0.0 The tokenizer has not historically been the bottleneck within ML workflows. Compute-wise, tokenization is light compared to the heavy modeling happening in the rest of the pipeline. Yet, in some cases, it has rapidly become key to accelerating (or slowing down) your machine learning work. As models become faster and workloads scale, that balance begins to shift. Training on massive datasets, serving many concurrent requests, or repeatedly processing long inputs can put enoug"
+  },
+  {
+   "doc_id": "D004",
+   "url": "https://huggingface.co/blog/tokenizers-v1-release",
+   "score": 24.6,
+   "excerpt": "tokenizers v1.0.0: Faster. Correct. Everywhere. Hugging Face Search models, datasets, users... Ctrl K Models Datasets Spaces Buckets Docs Enterprise Pricing More Website Tasks HuggingChat Container Repos Kernels Collections Organizations Community Blog Posts Daily Papers Hardware Learn Discord Forum GitHub Solutions Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> tokenizers v1.0.0: Faster. Correct. Everywhere. Published December 16, 2026 Update on GitHub Upvote 53 +47 Simon Brandeis sbrandeis Follow Arthur Zucker ArthurZ Follow Luc Georges mcpotato Follow Lysandre lysandre Follow :last-child]:mb-0\"> bitcannon</code>) &amp; dropping the Unicode dependency\",\"children\":[],\"isValid\":true,\"title\":\"1. SIMD bitstreams (<code>bitcannon</code>) &amp; dropping the Unicode dependency\"},{\"id\":\"2-compact-vocabulary-lookups-perfect-hashing-ptrhash\",\"label\":\"2. Compact vocabulary lookups: perfect hashing (<code>PtrHash</code>)\",\"children\":[],\"isValid\":true,\"title\":\"2. Compact vocabulary lookups: perfect hashing (<code>PtrHash</code>)\"},{\"id\":\"3-fast-added-token-matching-a-simd-first-byte-scan\",\"label\":\"3. Fast added-token matching: a SIMD first-byte scan\",\"children\":[],\"isValid\":true,\"title\":\"3. Fast added-token matching: a SIMD first-byte scan\"},{\"id\":\"4-caching-in-front-of-the-bpe-merge"
+  },
+  {
+   "doc_id": "D030",
+   "url": "https://juejin.cn/post/7715369397736538121",
+   "score": 18.814,
+   "excerpt": "整个过程，一旦过程出 bug 就很难修；而这套技能不替你做决定，只把工程基本功变成可重复的实践，并且“适用于任何模型”。 怎么上手：30 秒装好 README 给的安装方式按 Agent 分流，命令均引自 README 原文： Claude Code（插件，自动更新）： claude plugin install mattpocock-skills@claude-plugins-official Codex： 先 codex plugin marketplace add mattpocock/skills ，再 codex plugin add mattpocock-skills@mattpocock ，启动时自动更新 GitHub Copilot（CLI 与 VS Code）： copilot plugin marketplace add mattpocock/skills 后 copilot plugin install mattpocock-skills@mattpocock ；VS Code 里用 Chat: Install Plugin From Source，填仓库地址即可 Gemini CLI： 分别安装 skills/engineering 与 skills/productivity 两个路径，更新时重跑一遍命令 其他 Agent（Cursor、OpenCode、Windsurf 等）： npx skills@latest add mattpocock/skills -a <agent> ，安装时记得勾上 setup-matt-pocock-skills 装好后，在每个仓库里跑一次 /setup-matt-pocock-skills ：它会问你用哪个 issue 跟踪器（GitHub、GitLab 或本地文件）、triage 时打什么标签、文档存在哪里。配一次，之后这个仓库的技能就按你的规矩工作。作者还留了个订阅入口：想跟进技能更新，可以加入他的 newsletter，README 称已有约 6 万名开发者订阅。 适合谁 每天用 Claude Code、Codex、Copilot 或 Gemini CLI 写真实项目的人最适合——尤其是已经被 Agent“写了一堆能跑但没法改的代码”折磨过的人；带团队做 AI 辅助开发的技术负责人，可以直接把这套技能作为团队的默认工作方式；刚开始把 Agent 引进工作流的新手，用 /grill-me 和 /tdd 这两个就能先避开最常见的两个坑。 注意事项 第一，插件和 skills.sh 二选一。 插件会自动更新；skills.sh 是把可编辑的文件复制进你的项目、手动更新。README 明确提醒：每个 Agent 只装一种，两者都装会导致每个技能出现两次。 第二，技能是方法论，不是保险。 它能逼你把需求问清楚、把测试写扎实，但不能保证 Agent 一次写对； /tdd 和 /diagnosing-bugs 的价值恰恰在于承认这一点，用反馈回路兜底。 第三， /setup-matt-pocock-skills 每个仓库都要跑一次。 不跑它，triage 标签、文档位置这些约定就没落到实处，技能只能按默认方式工作。 第四，改之前先读 SCOPE.md 和 CONTRIBUTING.md。 作者把“什"
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+LLMDONE=0
+RETDONE=0
+OWRETDONE=0
+OWDONE=0
+   126 batch2/runs_v3/llm_only.predictions.jsonl
+   126 batch2/runs_v3/retrieval_openweb.predictions.jsonl
+   126 batch2/runs_v3/retrieval.predictions.jsonl
+   378 total

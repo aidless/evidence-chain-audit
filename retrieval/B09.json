@@ -1,0 +1,25 @@
+{
+ "id": "B09",
+ "query": "Skydive 能做到每秒操作 5 次。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D023",
+   "url": "https://www.leiphone.com/category/academic/BXjWOUI66AzwatGz.html",
+   "score": 39.447,
+   "excerpt": "PRO上的任务成功率分别达到99%和87%，执行过程中无需访问仿真器的特权状态，和任务成功判定条件。 RUA为机器人任务开发提供了另一种思路。 开发者可以利用通用大模型理解任务、组织机器人已有的控制功能，并根据执行反馈调整操作。这有机会减少部分新任务对专项数据采集、模型训练和人工编程的依赖。 不过，现有RUA方案仍面临 推理延迟较高、依赖高性能闭源模型 等问题。机器人需要持续和环境交互，频繁等待模型决策会影响操作效率。 近期研究已经开始探索解决方案。12月3日发布的Fast-RUA通过强化学习与三维操作工具，把单轮决策延迟缩短到1秒以内。12月10日发布的Unified-RUA尝试把多模态推理、工具调用与连续动作生成整合进同一个模型。 03 Agent接入机器人， 具身智能圈关注三个新问题 我们梳理了近两日X、小红书上的相关帖子，并与部分具身智能开发者进行了交流。讨论主要集中在三个方面： 通用 Agent 的机器人操作能力 实时多模态交互如何迁移到物理世 界 以及 RUA 与 VLA、WAM 等技术路线之争 ▎ 第一，Agent操作机器人的能力边界在哪里？ 仿真测试率先出现。微软AI研究科学家Aravind Rajeswaran展示了Skydive控制Panda仿真机械臂完成积木堆叠的过程，任务中途还能根据语音指令，将目标颜色从红色改为黄色。 国内开发者也将Skydive接入宇树G1仿真环境，让机器人仅凭视频画面和键盘指令搬运瓶子。G1的行走由已有强化学习策略控制，手臂动作通过逆运动学实现。 随后，测试开始延伸到真实机器人。美国机器人公司Tutor Intelligence的团队搭建了一个网页控制界面，让Skydive通过语音指令和四路摄像头画面操作双臂机器人，首次尝试便在约66秒内将积木放入盒子。 另一组演示中，Skydive还控制真实机械臂绘制大象鼻子，整个任务用时约106秒。 截至12月16日，GitHub社区维护的Skydive机器人项目清单已收录77个项目和演示， 其中64项涉及机器人操作任务 ，涵盖仿真、真实机器人等不同场景。 这些演示说明，Agent已经可以调用现有机器人能力，但目前仍依赖已有运动策略、控制接口和操作程序。单次演示也还不能说明模型已经具备稳定的跨任务操作能力。 ▎ 第二，实时交互如何迁移到机器人？ 演示之外，开发者聊得更具体了。 新加坡国立大学助理教授、NVIDIA研究科学家Jiafei Duan提出“Physical Turing Test”（物理图灵测试）。在他看来， 如果AI控制机器人足够自然，让人分不清是AI还是人在远程操控，就算达到了这个标准。 Skydive第一次让他有了这种感觉。 加州大学伯克利分校博士生薛浩儒等人发布ROMA及首个模型Ora。他们提到，Skydive让自回归模型实时操作电脑成为现实，而团队过去一年的工作，就是把类似能力带进物理世界。Ora把推理Token和机器人动作Token放进同一序列，支持以30Hz输出动作。 不过，模型响应快只是控制链路中的一环。机器人公司Dexmate联合创始人兼CTO秦誉哲提醒，如果摄像头画面和机器人关节状态差10毫秒，在机械臂每秒移动1米时，就可能产生约1厘米的位置偏差。 模型算得快，传感器信息和动作执行还得准确同步。 关于Skydive全双工交互背后的实现方式"
+  },
+  {
+   "doc_id": "D019",
+   "url": "https://openai.com/index/meet-skydive",
+   "score": 35.954,
+   "excerpt": "Meet Skydive | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI December 14, 2026 Meet Skydive Use your computer at the speed of thought. Share How Skydive works How Skydive works A new era of computing How we built this A faster safety stack, built for Skydive Limitations Availability Looking ahead Skydive is a new interface for your computer that turns words into actions. Just tell it what you want, by speaking or typing, and watch it happen in real-time at speeds over 10× faster ⁠ than ChatGPT’s existing computer use capabilities . You can access Skydive through the ChatGPT desktop app for macOS. With Skydive, you can see what’s on your screen and click, type, and navigate through your apps on your desktop. You can watch what it’s doing, give feedback, and change direction as you go. When using Skydive with your voice, you can perform any task on your computer just by talking to it. Skydive’s speed lets you work at the pace of your ideas. You make the creative decisions while Skydive handles the execution. As you watch your idea take shape, you can jump in at any moment to guide, refine, or take it in an entirely new direction. Skydive can also o"
+  },
+  {
+   "doc_id": "D027",
+   "url": "https://www.apideck.com/blog/computer-use-agent-vs-api",
+   "score": 35.007,
+   "excerpt": "Computer use agent vs API after OpenAI's 5x faster Skydive Products Solutions Resources Pricing Login Get started for free Toggle theme Home / Blog / Computer use agent vs API after OpenAI's 5x faster Skydive Accounting Industry insights Computer use agent vs API after OpenAI's 5x faster Skydive OpenAI Skydive made its computer use agent 5x faster. Where a computer use agent beats an API, where it fails, and what product features should build on. GJ GJ · Co-founder , Apideck Published Dec 16, 2026 · 10 min read · View as .md On this page The speed numbers measure different things Skydive runs on one person's Mac The vendors' own guidance for developers Ledger screens break agents in ordinary ways Computer use agent vs API, side by side The right jobs for computer use Giving an agent the ledger through an API Ready to get started? Not sure how Apideck can help you scale your business? Get started for free Talk to an expert Discuss with AI Read with Claude Read with ChatGPT On this page The speed numbers measure different things Skydive runs on one person's Mac The vendors' own guidance for developers Ledger screens break agents in ordinary ways Computer use agent vs API, side by side The right jobs for computer use Giving an agent the ledger through an API OpenAI released Skydive on 14 December 2026. It is a computer use agent in the ChatGPT desktop app for macOS that watches a "
+  }
+ ]
+}

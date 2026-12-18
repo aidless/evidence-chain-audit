@@ -1,0 +1,51 @@
+{
+ "id": "B4043",
+ "query": "NaiveAI 是清华大学副教授代季峰创办的大模型公司。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-18T09:33:43+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "NaiveAI",
+   "url": "https://www.naive.ai/",
+   "snippet": "* [Models Models](https://naive.ai/en/#model)"
+  },
+  {
+   "title": "NaiveAI",
+   "url": "https://www.naiveai.com/",
+   "snippet": "* [模型 模型](https://naiveai.com/zh/#model)"
+  },
+  {
+   "title": "【中國AI】清華教授創Naive AI　新模型最快本月登場　成立7個月估值逾14億美元",
+   "url": "https://inews.hket.com/article/4196517/%E3%80%90%E4%B8%AD%E5%9C%8BAI%E3%80%91%E6%B8%85%E8%8F%AF%E6%95%99%E6%8E%88%E5%89%B5Naive%20AI%E3%80%80%E6%96%B0%E6%A8%A1%E5%9E%8B%E6%9C%80%E5%BF%AB%E6%9C%AC%E6%9C%88%E7%99%BB%E5%A0%B4%E3%80%80%E6%88%90%E7%AB%8B7%E5%80%8B%E6%9C%88%E4%BC%B0%E5%80%BC%E9%80%BE14%E5%84%84%E7%BE%8E%E5%85%83",
+   "snippet": "# 【中國AI】清華教授創Naive AI 新模型最快本月登場 成立7個月估值逾14億美元"
+  },
+  {
+   "title": "NaiveAI | LinkedIn",
+   "url": "https://linkedin.com/company/naiveai",
+   "snippet": "# NaiveAI"
+  },
+  {
+   "title": "NaiveAI | LinkedIn",
+   "url": "https://linkedin.com/company/143885776",
+   "snippet": "# NaiveAI"
+  },
+  {
+   "title": "用AI造的，刚刚，代季峰团队首个模型开源-36氪",
+   "url": "https://36kr.com/p/4002641497509762",
+   "snippet": "# 用AI造的，刚刚，代季峰团队首个模型开源"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.naive.ai/",
+   "status": 0,
+   "text": ""
+  },
+  {
+   "url": "https://www.naiveai.com/",
+   "status": 0,
+   "text": ""
+  }
+ ]
+}

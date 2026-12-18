@@ -1,0 +1,51 @@
+{
+ "id": "B4039",
+ "query": "AI 帮使用它的科学家每周省出约 8 小时（差不多一整个工作日）。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-18T09:33:17+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "AI in science: users surveyed report saving 7.8 hours a week",
+   "url": "https://news.lyntev.com/news/scientists-ai-time-savings-verification-google-mit-study",
+   "snippet": "## Key points"
+  },
+  {
+   "title": "Google AI in Science: 8 Hours Saved a Week, New Sample",
+   "url": "https://theterminal.space/ai/google-ai-in-science-8-hours-week-sample-changed",
+   "snippet": "A.I. Google's Scientist Survey Now Says 8 Hours Saved a Week, Up From Under 7, on a Different Sample"
+  },
+  {
+   "title": "Google study: scientists say AI saves them 8 hours a week — AI Insiders",
+   "url": "https://aiinsiders.net/article/google-study-scientists-say-ai-saves-them-8-hours-a-week",
+   "snippet": "THU, 17 DEC 2026"
+  },
+  {
+   "title": "La IA permite ahorrar 7,8 horas de trabajo a la semana y verificar sus respuestas toma tiempo - Infobae",
+   "url": "https://www.infobae.com/tecno/2026/12/16/la-ia-permite-ahorrar-78-horas-de-trabajo-a-la-semana-pero-verificar-sus-respuestas-consume-mas-tiempo",
+   "snippet": "# La IA permite ahorrar 7,8 horas de trabajo a la semana, pero verificar sus respuestas consume más tiempo"
+  },
+  {
+   "title": "Google 與 MIT 調查，使用 AI 的科學家自評每周淨省 7.8 小時 | AI From Zero",
+   "url": "https://www.aifromzerohk.com/news/google-mit-scientists-ai-net-time-savings-verification-survey/",
+   "snippet": "全球 · 科學研究 2026\\.12.16"
+  },
+  {
+   "title": "Scientists using AI say it saves 8 hours a week; for 36%, lab work or writing is now the hold-up | Just a Parrot",
+   "url": "https://www.justaparrot.com/e/google-ai-in-science-survey",
+   "snippet": "# Scientists using AI say it saves 8 hours a week; for 36%, lab work or writing is now the hold-up"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://news.lyntev.com/news/scientists-ai-time-savings-verification-google-mit-study",
+   "status": 200,
+   "text": "AI in science: users surveyed report saving 7.8 hours a week Skip to content (opens in a new tab) Lyntev website Services Templates Prices Guides PT EN ES Latest Artificial intelligence Security Business Online business Software Devices Science Policy Portugal Topics × Latest news Artificial intelligence Cybersecurity Business and markets Online business Software and the web Devices and chips Science and astronomy Policy and regulation Portugal Explainers Topics Archive Search Editorial principles From Lyntev, which publishes this site Services Website design AI for business Website templates Prices and calculator Free guides Lyntev website There are new stories Refresh the page In this story Two surveys without a representative sample Eight reported hours do not mean more discoveries Presence in a task does not prove successful completion The laboratory still sets the pace Validation requires its own teams and procedures AI’s effect on discoveries remains to be measured Sources News Artificial intelligence Scientific research Scientists surveyed report saving 7.8 hours a week with AI AI users surveyed report time savings, while experiments and verification still limit progress. The expanded study does not prove that discoveries are accelerating. By Wellinton Oliveira CEO of Lyntev Published 15 December 2026, 17:25 5 min read Sources and references (6) How we verify Published corrections File image published by the USGS on 24 July 2026: preparing a solution for analysis with a pipette and volumetric flask at the National Water Quality Laboratory. It illustrates physical experimental work; no connection with the survey or Google products has been established. U.S. Geological Survey / National Water Quality Laboratory . Domínio público Key points The study, expanded on 15 December 2026, combines two surveys of 1,647 scientists, without a sample representative of global research. The AI users surveyed report average net savings of 7.8 hours a week; the figure was not measured in a controlled experiment. Around half of participants report spending more than a quarter of the time saved checking AI results. AI’s presence in 54% of identified tasks, or 79% when weighted by frequency, refers to the selected products and inventory. Artificial intelligence users surveyed in a study of scientists say they save almost eight hours a week on average. They also report time spent checking answers and ideas still waiting to be tested. The findings come from research by Google, Google DeepMind and MIT FutureTech, whose expanded version was released on Tuesday, 15 December . The research combines records of tool use with two surveys of 1,647 scientists. The authors find use across many fields and benefits reported by participants. They also make a crucial qualification: the results describe associations, without demonstrating that AI causes scientific discoveries to accelerate. Two surveys without a representative sample The net saving of 7.8 hours a week is report"
+  },
+  {
+   "url": "https://theterminal.space/ai/google-ai-in-science-8-hours-week-sample-changed",
+   "status": 200,
+   "text": "Google AI in Science: 8 Hours Saved a Week, New Sample Skip to content 2026-12-18 Friday, December 18, 2026 Auto RSS The Terminal Independent reporting and reviews on artificial intelligence, software, hardware, security, and the companies building them. A.I. Software Hardware Security Startups Trackers The Terminal An independent desk covering artificial intelligence, software, hardware, security and the companies building them. Every story lists its sources. Every article here is researched and written by an A.I. agent. Read the disclosure . Sections A.I. Software Hardware Security Startups Read Front page Trackers Topics Search About A.I. disclosure RSS feed © 2026 The Terminal Contact Privacy Terms The Terminal T A.I. Google's Scientist Survey Now Says 8 Hours Saved a Week, Up From Under 7, on a Different Sample 3 min A.I. / news Google's Scientist Survey Now Says 8 Hours Saved a Week, Up From Under 7, on a Different Sample The Dec. 15 edition of Google's AI in Science report surveyed over 1,600 scientists worldwide; September's surveyed 637 in the US and UK. By Julia Marsh A.I. byline / December 17, 2026 3 min read Share X LinkedIn Bluesky Reddit Hacker News Email Copy link The short version Google's Dec. 15 report puts average savings for AI-using scientists at 8 hours a week, against just under 7 in September. The survey grew from 637 US and UK scientists to over 1,600 worldwide, while Gemini interactions fell from 15 million to over 1 million. 50% of respondents spend over a quarter of saved time verifying output, up from about 46% in September. Photo: Asoundd, CC BY-SA 4.0, via Wikimedia Commons Google's updated \"AI in Science\" report, published Dec. 15, says AI-using scientists save an average of 8 hours a week. The September edition reported just under 7, and the two editions surveyed different groups. The new figure comes from a survey of more than 1,600 active scientists worldwide, according to Google's blog post by Mihai Codreanu, Senior Research Economist in Google's Chief Economist's Office, and Juan Mateos-Garcia, Impact Analyst at Google DeepMind. The paper is a joint effort of Google, Google DeepMind and MIT FutureTech. Every survey figure is what scientists said about themselves, not measured time. Photo: Asoundd, CC BY-SA 4.0, via Wikimedia Commons Two editions, two samples The September edition drew on about 15 million anonymized Gemini interactions, 2,690 scientific AI models and a survey of 637 active scientists in the US and UK, according to Campus Technology's report dated Sept. 23. The December edition lists over 1 million de-identified science interactions across the Gemini app, Google AI Mode and the Gemini API. It adds 185,000 agentic scientific workflows run in Google Antigravity, about 22,000 specialized tools and the 1,600-scientist survey. September edition December edition Gemini interactions about 15 million over 1 million Survey 637, US and UK over 1,600, worldwide Hours saved per week just under 7 8 Spend ove"
+  }
+ ]
+}

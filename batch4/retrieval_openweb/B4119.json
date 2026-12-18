@@ -1,0 +1,51 @@
+{
+ "id": "B4119",
+ "query": "Fairwind Beacon 只面向获批的关键基础设施运营者、盟国政府以及通过额外审查的红队/安全研究机构开放。",
+ "engine": "exa",
+ "retrieved_at": "2026-12-18T09:44:30+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "The Fairwind Program: Gemini Cyber Models for Defenders — Google DeepMind",
+   "url": "https://deepmind.google/fairwind-program/",
+   "snippet": "The Fairwind Program puts Google’s dedicated Gemini cyber models directly into the hands of high-priority defenders — from critical infrastructure operators and healthcare providers to allied governments and security teams — before new threats arrive. By giving trusted defenders an early advantage, "
+  },
+  {
+   "title": "Google says Gemini Titanium helped researchers find over 100 zero-days | AI.info",
+   "url": "https://ai.info/news/google-gemini-titanium-zero-days-fairwind-beacon",
+   "snippet": "## Who can use it Fairwind Beacon is intended for critical infrastructure defense and specialized security testing. Direct access is reserved for approved critical infrastructure operators, allied governments, and authorized red-team and security research providers that meet additional review standa"
+  },
+  {
+   "title": "Introducing Gemini Titanium for frontier cyber defense - SCANNN◔",
+   "url": "https://scannn.com/introducing-gemini-titanium-for-frontier-cyber-defense/",
+   "snippet": "# Introducing Gemini Titanium for frontier cyber defense ## Introducing Fairwind Beacon To match strong dual-use capabilities with proportional vetting and safeguards, we’re introducing a new tier to the Fairwind Program, our trusted cyber defenders program."
+  },
+  {
+   "title": "Gemini Titanium is gated behind Fairwind Beacon: who qualifies and when to wait | Automater News",
+   "url": "https://automater.ai/news/gemini-titanium-fairwind-beacon-access/",
+   "snippet": "Automater Newsroom · December 16, 2026 at 1:43 PM ET Introduced on Dec. 16 to find, exploit, patch and reverse-engineer software flaws, Titanium is restricted to approved partners in Fairwind Beacon, a new, tightly vetted tier of Google’s Fairwind Program. Google’s Dec. 16 announcement splits Fairwi"
+  },
+  {
+   "title": "Google Opens Gemini Titanium Cyber Model to Vetted Defenders Through Fairwind Beacon - Nakoda News",
+   "url": "https://news.nakoda.ai/article/google-gemini-titanium-cyber-model-fairwind-beacon-vetted-access",
+   "snippet": "16 Dec 2026, 9:07 pm GST· 2 min read Google is offering Gemini Titanium only through its vetted Fairwind Beacon tier for critical infrastructure operators, allied governments and authorised security testers. Photo: Google DeepMind / Handout Google has released Gemini Titanium, a cybersecurity model "
+  },
+  {
+   "title": "Gemini Titanium 不公开卖：Google 把最强网络能力锁进 Fairwind Beacon 分层发行 | VibeFix",
+   "url": "https://vibefix.work/zh/explore/google-gemini-titanium-fairwind-beacon-december-2026",
+   "snippet": "资讯 VibeFix 内容整理 2026年12月17日·更新于 2026年12月17日 需要先说清的是，本文涉及的全部数字都来自 Google 或其合作伙伴的自报，未经独立验证，读的时候请把它们当作厂商口径，而不是第三方结论。 ## 先看门槛：Beacon 不是谁都能进的"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://deepmind.google/fairwind-program/",
+   "status": 200,
+   "text": "The Fairwind Program: Gemini Cyber Models for Defenders — Google DeepMind Skip to main content Explore our next generation AI systems Explore models Gemini Gemini Build intelligent agents Gemini Omni Create anything from anything Nano Banana Create and edit detailed images Gemini Audio Talk, create and control audio Specialized models Veo Generate cinematic video with audio Lyria Generate high fidelity music and audio Genie Generate and explore interactive worlds Gemini Robotics Perceive, reason, use tools and interact Open models Gemma Build responsible AI applications at scale Our latest AI breakthroughs and updates from the lab Explore research Breakthroughs SIMA An agent that plays, reasons, and learns with you Genie Generate and explore interactive worlds AlphaGo Mastering the game of Go Gemini Robotics Perceive, reason, use tools and interact Learn more Evals Publications Responsibility Frontier safety Unlocking a new era of discovery with AI Explore science Breakthroughs AlphaFold Predict protein structures with high accuracy AlphaGenome Using AI to understand the human genome WeatherNext Fast and accurate AI weather forecasting AlphaEarth Map our planet in unprecedented detail AlphaEvolve Design advanced algorithms for math and applications in computing Learn more Gemini for Science Experimental Tools Science on Antigravity Our mission is to build AI responsibly to benefit humanity About Google DeepMind Responsibility Ensuring AI safety through proactive security, even against evolving threats News Discover our latest AI breakthroughs, projects, and updates Careers We’re looking for people who want to make a real, positive impact on the world Learn more Education Our National Partnerships for AI Accelerator programs The Podcast DeepMind Institute Models Explore our next generation AI systems Explore models Gemini Gemini Build intelligent agents Gemini Omni Create anything from anything Nano Banana Create and edit detailed images Gemini Audio Talk, create and control audio Specialized models Veo Generate cinematic video with audio Lyria Generate high fidelity music and audio Genie Generate and explore interactive worlds Gemini Robotics Perceive, reason, use tools and interact Open models Gemma Build responsible AI applications at scale Research Our latest AI breakthroughs and updates from the lab Explore research Breakthroughs SIMA An agent that plays, reasons, and learns with you Genie Generate and explore interactive worlds AlphaGo Mastering the game of Go Gemini Robotics Perceive, reason, use tools and interact Learn more Evals Publications Responsibility Frontier safety Science Unlocking a new era of discovery with AI Explore science Breakthroughs AlphaFold Predict protein structures with high accuracy AlphaGenome Using AI to understand the human genome WeatherNext Fast and accurate AI weather forecasting AlphaEarth Map our planet in unprecedented detail AlphaEvolve Design advanced algorithms for math and applications in computing Lear"
+  },
+  {
+   "url": "https://ai.info/news/google-gemini-titanium-zero-days-fairwind-beacon",
+   "status": 200,
+   "text": "Google says Gemini Titanium helped researchers find over 100 zero-days | AI.info Observatory Analysis Resources Trackers EN Search ⌘K Skip to content AI.info News Tools Papers Learn The measure 01 Browser testing and patches 02 Tests with Wiz and Mandiant 03 Who can use it opening · 3 min left The Pulse · Tools & Products Google says Gemini Titanium helped researchers find over 100 zero-days Google says five researchers and research groups found and reported more than 100 zero-days during 48 hours of access to Gemini Titanium. The cybersecurity model is available to approved partners through a new Fairwind Beacon tier with additional vetting. Sundar Pichai · Photo: Maurizio Pesce from Milan, Italia · CC BY 2.0 · cut out · via Wikimedia Commons · Object: AI-generated image AI.info Team · · fact-checked · against 2 sources ↓ · Published 16 Dec 2026 370 The story’s figure More than 370 cumulative agent-hours of prior testing on that target had produced no critical findings, according to Wiz. As printed by wiz.io 2 ↓ Five security researchers and research groups found and reported more than 100 zero-days in critical internet systems during 48 hours of access to Gemini Titanium, Google DeepMind says. The cybersecurity model is available to approved partners through Fairwind Beacon, a new tier of Google's cyber defense program that requires additional vetting. Google introduced Titanium on Dec. 16 and has begun rolling it out to select teams inside the company. The findings from the early research program are going through responsible disclosure, according to Google. Browser testing and patches The Chrome security team used CodeMender, Google's automated vulnerability discovery and patching agent, to test Titanium on the Chromium codebase. Google says the model found five times as many verified vulnerabilities as competing models in its class, including 140 previously unknown vulnerabilities. For patching, Titanium generated higher-quality patches than other leading models tested in more than 97% of cases, the company says. The Chrome team's pipeline for identifying and patching vulnerabilities landed more than 2,000 security fixes in 2026. Tests with Wiz and Mandiant Wiz evaluated Titanium in Red Agent, its AI-powered penetration tester, across authorized environments. In one test, the model followed a route buried in a JavaScript file through an internal proxy allowlist bypass that enabled unauthenticated cloud access, moving from the initial clue to the full bypass in 15 minutes in a single run, Google says. More than 370 cumulative agent-hours of prior testing on that target had produced no critical findings, according to Wiz. 2 The security company says it worked with Google DeepMind on training and evaluating the model over the past three months. Wiz and Google DeepMind also built an autonomous penetration-testing benchmark with 42 simulated environments modeled on attack paths encountered in the real world. 2 Wiz reports that Titanium solved 76."
+  }
+ ]
+}

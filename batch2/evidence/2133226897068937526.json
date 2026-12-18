@@ -1,0 +1,57 @@
+{
+ "tweet_id": "2133226897068937526",
+ "screen": "savvy_luvvvv",
+ "query": "卧槽，这篇论文有点狠  一群中国研究者发了篇论文，标题会让所有 agent 框架坐立不安：「the end of harness engineering」  核心观点一句话：手写模型外面那层程序，作为一门手艺，到头了  人写的 harness，是某个下午针对某个任务的一次猜测 上线之后跑好几个月，没人读，也没人打分  循环写的 https://t.co/ND7o0wc2pP",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T15:07:15+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Chinese researchers argue harness engineering is… · AGI Hunt",
+   "url": "https://agihunt.info/en/p/1a14c993b5408275d422a6ed19d",
+   "snippet": "# Chinese researchers argue harness engineering is over: the eval set becomes the job"
+  },
+  {
+   "title": "Paper argues 'The End of Harness Engineering'… · AGI Hunt",
+   "url": "https://agihunt.info/en/p/1a1d757fbd2fca0386071984479",
+   "snippet": "# Paper argues 'The End of Harness Engineering': loops rewrite agent harnesses, humans just write the exam"
+  },
+  {
+   "title": "Agent systems with harness engineering: a systematic survey",
+   "url": "https://journal.hep.com.cn/fcs/EN/10.1007/s11704-026-61123-6",
+   "snippet": "### **Abstract**"
+  },
+  {
+   "title": "AI Harness Engineering: A Runtime Substrate for Foundation-Model Software Agents",
+   "url": "https://arxiv.org/html/2605.13357",
+   "snippet": "arXiv:2605.13357v1 [cs.SE] 13 May 2026"
+  },
+  {
+   "title": "Agent Harness Engineering: A Survey",
+   "url": "https://picrew.github.io/LLM-Harness",
+   "snippet": "[Paper](https://picrew.github.io/main.pdf) [OpenReview](https://openreview.net/forum?id=eONq7FdiHa) [Huggingface](https://huggingface.co/datasets/ChenLiu1996/Agent-Harness-Engineering) [GitHub](https://github.com/Picrew/awesome-agent-harness) [Website](https://picrew.github.io/LLM-Harness/) [BibTeX]"
+  },
+  {
+   "title": "Agent Harness Engineering: A Comprehensive Survey",
+   "url": "http://www.getorchestra.io/guides/agent-harness-engineering-survey",
+   "snippet": "October 11, 2026"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://agihunt.info/en/p/1a14c993b5408275d422a6ed19d",
+   "status": 200,
+   "text": "AGI Hunt · AI 快讯 / AI 日报 · 实时更新的 AI 资讯站"
+  },
+  {
+   "url": "https://agihunt.info/en/p/1a1d757fbd2fca0386071984479",
+   "status": 0,
+   "text": ""
+  },
+  {
+   "url": "https://journal.hep.com.cn/fcs/EN/10.1007/s11704-026-61123-6",
+   "status": 200,
+   "text": "Agent systems with harness engineering: a systematic survey --> Home Journals Subscription Submission Metrics Top followed articles on altmetrics --> Top read articles on mendeley Editorial policy Open access About us Sign in --> Front. Comput. Sci. About the journal Aims & scope Description Editorial board Abstracting / indexing Contact us Browse Just accepted All volumes and issues Collections Featured articles Most accessed Most cited Collections Multimedia collections Authors & reviewers Online submission Call for papers Guidelines for authors Download templates Guidelines for reviewers Adv search About the journal Aims & scope Description Editorial board Abstracting / indexing Contact us Browse Just accepted All volumes and issues Collections Featured articles Most accessed Most cited Collections Multimedia collections Authors & reviewers Online submission Call for papers Guidelines for authors Download templates Guidelines for reviewers --> Agent systems with harness engineering: a systematic survey Xinyu TANG , Han PENG , Guoxin CHEN , Yuze SHI , Zitao SU , Peiyu LIU , Wayne Xin ZHAO , Yawen LI , Zhe XUE Front. Comput. Sci. ›› 2027, Vol. 21 ›› Issue (1) : 2101365 PDF (7983KB) --> Front. Comput. Sci. ›› 2027, Vol. 21 ›› Issue (1) :2101365 DOI: 10.1007/s11704-026-61123-6 Artificial Intelligence REVIEW ARTICLE Agent systems with harness engineering: a systematic survey Xinyu TANG 1 , 2 , ‡ , Han PENG 1 , 2 , ‡ , Guoxin CHEN 1 , 2 , Yuze SHI 3 , Zitao SU 1 , 2 , Peiyu LIU 4 , Wayne Xin ZHAO 1 , 2 , Yawen LI 5 , Zhe XUE 3 Author information + 1 . Gaoling School of Artificial Intelligence, Renmin University of China, Beijing 100872, China 2 . Beijing Key Laboratory of Research on Large Models and Intelligent Governance, Beijing 100872, China 3 . School of Computer Science, Beijing University of Posts and Telecommunications, Beijing 100876, China 4 . School of Artificial Intelligence and Data Science, University of International Business and Economics, Beijing 100029, China 5 . School of Economics and Management, Beijing University of Posts and Telecommunications, Beijing 100876, China batmanfly@gmail.com yawenli_fcs@163.com Show less History + Received Accepted Published Online 2026-06-02 2026-09-13 2026-09-16 Issue Date Revised Date 2026-12-08 --> PDF (7983KB) --> i This article has been updated . A Correction to this article was published on . i The Original Article was published on i The Original Article was published on i This article has been updated i This article was retracted on i This article has been updated Abstract Constructing agents that operate effectively in open environments has remained a central goal of artificial intelligence research. Large language models have recently shifted the design space for such agents, yet even strong models, when placed in an inadequately supported runtime, fail systematically on extended tasks: they lose continuity of plans, call tools with poorly formed arguments, and continue acting without cons"
+  }
+ ]
+}

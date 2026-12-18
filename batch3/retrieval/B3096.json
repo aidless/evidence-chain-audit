@@ -1,0 +1,25 @@
+{
+ "id": "B3096",
+ "query": "上海交大放出了《动手学大模型》（Dive into LLMs）。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D036",
+   "url": "https://sjtullm.gitbook.io/dive-into-llms",
+   "score": 83.032,
+   "excerpt": "前言 | 动手学大模型 Dive into LLMs For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending .md to page URLs. Skip to content 动手学大模型 Dive into LLMs ⌘ Ctrl k 动手学大模型 Dive into LLMs 前言 1. 预训练语言模型微调与部署 2. 提示学习&思维链 3. 大模型知识编辑 4. 模型水印 Powered by GitBook On this page Copy On this page 前言 《动手学大模型》系列编程实践教程 项目动机 《动手学大模型》系列编程实践教程，由上海交通大学《人工智能安全技术》课程讲义拓展而来（教师： 张倬胜 ），旨在提供大模型相关的入门编程参考。通过简单实践，帮助同学快速入门大模型，更好地开展课程设计或学术研究。如果对您有帮助，欢迎 star 。 教程目录 教程内容 简介 地址 微调与部署 预训练模型微调与部署指南：想提升预训练模型在指定任务上的性能？让我们选择合适的预训练模型，在特定任务上进行微调，并将微调后的模型部署成方便使用的Demo！ [ Slides ] [ Tutorial ] 提示学习与思维链 大模型的API调用与推理指南：“AI在线求鼓励？大模型对一些问题的回答令人大跌眼镜，但它可能只是想要一句「鼓励」 [ Slides ] [ Tutorial ] 知识编辑 语言模型的编辑方法和工具：想操控语言模型在对指定知识的记忆？让我们选择合适的编辑方法，对特定知识进行编辑，并将对编辑后的模型进行验证！ [ Slides ] [ Tutorial ] 模型水印 语言模型的文本水印：在语言模型生成的内容中嵌入人类不可见的水印 [ Slides ] [ Tutorial ] 多模态模型 TBD TBD 后门攻击 TBD TBD 免责声明 本教程所有内容仅仅来自于贡献者的个人经验、互联网数据、日常科研工作中的相关积累。所有技巧仅供参考，不保证百分百正确。若有任何问题，欢迎提交 Issue 或 PR。另本项目所用徽章来自互联网，如侵犯了您的图片版权请联系我们删除，谢谢。 欢迎贡献 本教程目前是一个正在进行中的项目，如有疏漏在所难免，欢迎任何的PR及issue讨论。 贡献者列表 感谢以下同学对本项目的支持与贡献: 上海交通大学 袁童鑫 上海交通大学 马欣贝 上海交通大学 何志威 Next 1. 预训练语言模型微调与部署 Last updated 2 years ago 《动手学大模型》系列编程实践教程 项目动机 教程目录 免责声明 欢迎贡献 贡献者列表"
+  },
+  {
+   "doc_id": "D035",
+   "url": "https://github.com/Lordog/dive-into-llms",
+   "score": 71.065,
+   "excerpt": "ith another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} Lordog dive-into-llms Repository navigation Code Issues 13 ( 13 ) Pull requests 7 ( 7 ) Actions Projects Security and quality Insights More items dive-into-llms Public Notifications You must be signed in to change notification settings Fork 7.5k ( 7.5k ) Star 62.4k ( 62.4k ) You must be signed in to star a repository About 《动手学大模型Dive into LLMs》系列编程实践教程 Resources Readme Activity Stars 62.4k stars Watchers 381 watching Forks 7.5k forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 73 Commits 73 Commits Folders and files Name Name Last commit message Last commit date documents documents pics/ icon pics/ icon .gitignore .gitignore README.md README.md View all files Repository files navigation README More items 《动手学大模型》系列编程实践教程 项目动机 / 教程目录 / 贡献者列表 💡 Updates 2025/06/06 感谢各位朋友们的关注和积极反馈！我们从以下两个方面对本教程进行了更新： 上线国产化《大模型开发全流程》公益教程（含PPT、实验手册和视频），此处特别感谢华为昇腾社区的支持！ 在原系列编程实践教程的基础上进行内容更新，并增加了新的主题（数学推理、GUI Agent、大模型对齐、隐写术等）！ 🎯 项目动机 《动手学大模型》系列编程实践教程，由上海交通大学《自然语言处理前沿技术》（NIS8021）、《人工智能安全技术》课程（NIS3353）讲义拓展而来（教师： 张倬胜 ），旨在提供大模型相关的入门编程参考。本教程属公益性质、完全免费。通过简单实践，帮助同学们快速入门大模型，更好地开展课程设计或学术研究。 📚 教程目录 教程内容 简介 地址 微调与部署 预训练模型微"
+  },
+  {
+   "doc_id": "D037",
+   "url": "https://txtmix.com/posts/tech/dive-into-llms-sjtu-tutorial",
+   "score": 26.645,
+   "excerpt": "《动手学大模型》：上海交大 3 万+ Star 的 LLM 编程实践教程——微调/提示工程/知识编辑/RLHF 全覆盖 - Text Matrix 跳到正文 Text Matrix 技术笔记 行业快讯 视频精读 财富自由 思考与随笔 搜索 Text Matrix 搜索 技术笔记 行业快讯 视频精读 财富自由 思考与随笔 目录 《动手学大模型》：上海交大 3 万+ Star 的 LLM 编程实践教程——微调/提示工程/知识编辑/RLHF 全覆盖 posts posts 2026-04-16T01:30:00+08:00 dive-into-llms 是上海交通大学出品的 3 万+ Star 大模型教程，用 Jupyter Notebook 覆盖微调部署、提示学习、思维链、知识编辑、数学推理、文本水印、越狱攻击、隐写术、多模态、GUI Agent、RLHF 对齐等 11 个主题，并与华为昇腾联合推出国产化教程。 技术笔记 LLM, RLHF TextMatrix 收录于 技术笔记 2026-04-16 预计阅读 22 分钟 目录 1. 项目概览 2. 教程内容详解 完整课程地图 三条学习线 3. 主题一：微调与部署 4. 主题二：提示学习与思维链 5. 主题三：知识编辑 6. 主题四：数学推理 7. 主题五：模型水印 8. 主题六：越狱攻击 9. 主题七：大模型隐写 10. 主题八：多模态模型 11. 主题九：GUI 智能体 12. 主题十：智能体安全 13. 主题十一：RLHF 安全对齐 14. 一次任务如何穿过这套教程 15. 国产化：华为昇腾《大模型开发全流程》 16. 谁该用、怎么用、从哪开始 17. 常见问题 相关资源 《动手学大模型》：不教你看懂论文，教你把模型跑通 《动手学大模型》的价值不在任何单章的深度，而在于把「让模型干活」和「约束模型」这两件事放进了同一个仓库，并且全部以可运行的 Notebook 交付。 前一条主线由微调、提示学习、知识编辑、数学推理构成，解决「怎么让模型完成任务」；后一条主线由水印、越狱、隐写、RLHF（基于人类反馈的强化学习，Reinforcement Learning from Human Feedback）对齐构成，解决「模型会被怎样操纵、又该如何约束」。多数大模型课程只覆盖其中一面，这套教程两面都做，这一点就把它和同类教程区分开了。 另一个区别落在交付上：它不教「看懂论文」，教「跑通代码」。每个主题配课件、中文教程文档和可运行脚本，读者在一台机器上就能把流程走一遍，从微调一个模型，一直走到给模型做安全对齐。 项目 信息 GitHub Lordog/dive-into-llms Stars 30,000+ 类型 编程实践教程（Jupyter Notebook） 来源 上海交通大学 教师 张倬胜 语言 中文 读完后，你能判断自己该从哪条学习线入手、每章要花多少算力、哪些技术点值得上手复现，而不是只能转述「这是个 3 万 Star 的教程」。要做到这一步，下面先给课程地图和三条学习线，再逐章拆开 11 个主题的机制、代价与运行配置，用一个跨章节任务把链路串起来，最后落到国产化路线和分人群的起点建议。 1. 项目概览 教程完全免费，属公益项目，重实践。课程源自交大《自然语言处理前沿技术》（NIS8021）和《人工智"
+  }
+ ]
+}

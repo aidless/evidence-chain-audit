@@ -1,0 +1,51 @@
+{
+ "id": "B4054",
+ "query": "钱包每签一笔交易都要临时生成一个随机数（nonce）；该随机数若重复或部分可预测，签名就可能泄露私钥。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-18T09:33:50+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "SCWE-114: ECDSA Nonce Reuse - OWASP Smart Contract Security",
+   "url": "https://scs.owasp.org/SCWE/SCSVS-CRYPTO/SCWE-114",
+   "snippet": "## Description [¶](#description)"
+  },
+  {
+   "title": "Identifying Key Leakage of Bitcoin Users | Springer Nature Link",
+   "url": "https://link.springer.com/chapter/10.1007/978-3-030-00470-5_29",
+   "snippet": "### [Short Paper: Oops...I Did It Again. I Reused My Nonce](https://link.springer.com/chapter/10.1007/978-3-032-36697-9_9?fromPaywallRec=false)"
+  },
+  {
+   "title": "安全存储之外（二）：钱包密码学的安全实现",
+   "url": "https://www.jinse2.com/blockchain/3740912.html",
+   "snippet": "此次检查的 V8 源码使用 64 位种子，相应上限为 2⁶⁴ 种。这些上限只适用于所检查的初始化路径和固定调用位置，不能据此确定事件中受害者使用的具体浏览器构建版本，也不能据此断定实际攻击成本。"
+  },
+  {
+   "title": "钱包安全不止于存储：六起事件揭示密钥生成与签名实现缺陷 | 币圈梦",
+   "url": "https://www.coinqm.com/news/361354.html",
+   "snippet": "[首页](https://coinqm.com/) [新闻](https://coinqm.com/) 钱包安全不止于存储：六起事件揭示密钥生成与签名实现缺陷"
+  },
+  {
+   "title": "Anti-klepto explained: how the BitBox02 protects you against leaking private keys",
+   "url": "https://blog.bitbox.swiss/en/anti-klepto-explained-protection-against-leaking-private-keys",
+   "snippet": "## What is this about?"
+  },
+  {
+   "title": "Nonce | IEEE Technology Navigator",
+   "url": "https://technav.ieee.org/topic/nonce",
+   "snippet": "# Nonce"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://scs.owasp.org/SCWE/SCSVS-CRYPTO/SCWE-114",
+   "status": 200,
+   "text": "SCWE-114: ECDSA Nonce Reuse - OWASP Smart Contract Security Skip to content OWASP Smart Contract Security SCWE-114: ECDSA Nonce Reuse Initializing search OWASP/owasp-scs Home SCSVS Smart Contract Top 10 Handbooks SCSTG SCWE SCS Checklist News 🎙 Talks ⭐ Contribute 💙 Donate 💬 Connect with Us OWASP Smart Contract Security OWASP/owasp-scs Home SCSVS SCSVS Intro Intro Frontispiece Preface Utilizing the SCSVS Assessment and Certification SCSVS-ARCH SCSVS-ARCH S1. Architecture, Design, and Threat Modeling Controls Controls SCSVS-ARCH-1 SCSVS-ARCH-2 SCSVS-ARCH-3 SCSVS-CODE SCSVS-CODE S2. Policies, Procedures, and Code Management Controls Controls SCSVS-CODE-1 SCSVS-CODE-2 SCSVS-CODE-3 SCSVS-GOV SCSVS-GOV S3. Business Logic and Economic Security Controls Controls SCSVS-GOV-1 SCSVS-GOV-2 SCSVS-GOV-3 SCSVS-AUTH SCSVS-AUTH S4. Access Control and Authentication Controls Controls SCSVS-AUTH-1 SCSVS-AUTH-2 SCSVS-AUTH-3 SCSVS-COMM SCSVS-COMM S5. Secure Interactions and Communications Controls Controls SCSVS-COMM-1 SCSVS-COMM-2 SCSVS-COMM-3 SCSVS-COMM-4 SCSVS-CRYPTO SCSVS-CRYPTO S6. Cryptographic Practices Controls Controls SCSVS-CRYPTO-1 SCSVS-CRYPTO-2 SCSVS-CRYPTO-3 SCSVS-ORACLE SCSVS-ORACLE S7. Arithmetic and Logic Security Controls Controls SCSVS-ORACLE-1 SCSVS-ORACLE-2 SCSVS-BLOCK SCSVS-BLOCK S8. Denial of Service (DoS) Controls Controls SCSVS-BLOCK-1 SCSVS-BLOCK-2 SCSVS-BRIDGE SCSVS-BRIDGE S9. Blockchain Data and State Management Controls Controls SCSVS-BRIDGE-1 SCSVS-BRIDGE-2 SCSVS-BRIDGE-3 SCSVS-BRIDGE-4 SCSVS-DEFI SCSVS-DEFI S10. Gas Usage, Efficiency, and Limitations Controls Controls SCSVS-DEFI-1 SCSVS-DEFI-2 SCSVS-COMP SCSVS-COMP S11. Component-Specific Security Controls Controls SCSVS-COMP-1 SCSVS-COMP-2 SCSVS-COMP-3 SCSVS-COMP-4 SCSVS-COMP-5 SCSVS-COMP-6 Appendix Appendix Appendix A: Glossary Appendix B: References Smart Contract Top 10 Smart Contract Top 10 Alternate Top 15 — Web3 Attack Vectors (Beyond Smart Contracts) SC01:2026 Access Control Vulnerabilities SC02:2026 Business Logic Vulnerabilities SC03:2026 Price Oracle Manipulation SC04:2026 Flash Loan–Facilitated Attacks SC05:2026 Lack of Input Validation SC06:2026 Unchecked External Calls SC07:2026 Arithmetic Errors (Rounding & Precision) SC08:2026 Reentrancy Attacks SC09:2026 Integer Overflow and Underflow SC10:2026 Proxy & Upgradeability Vulnerabilities Methodology & Data Methodology & Data Methodology Data Sources Archive Archive 2025 2025 Top10:2025 SC01:2025 Access Control Vulnerabilities SC02:2025 Price Oracle Manipulation SC03:2025 Logic Errors SC04:2025 Lack of Input Validation SC05:2025 Reentrancy SC06:2025 Unchecked External Calls SC07:2025 Flash Loan Attacks SC08:2025 Integer Overflow and Underflow SC09:2025 Insecure Randomness SC10:2025 Denial Of Service 2023 2023 Top10:2023 Handbooks Handbooks 01 · CDN & Front-End Supply Chain 01 · CDN & Front-End Supply Chain Part I: Foundations Part II: CDN and Content Delivery Part III: Front-End Supply Chain Part IV: Threat Models by Componen"
+  },
+  {
+   "url": "https://link.springer.com/chapter/10.1007/978-3-030-00470-5_29",
+   "status": 200,
+   "text": "Identifying Key Leakage of Bitcoin Users | Springer Nature Link Skip to main content Advertisement Log in Menu Find a journal Publish with us Track your research Search Saved research Cart Home Research in Attacks, Intrusions, and Defenses Conference paper Identifying Key Leakage of Bitcoin Users Conference paper Open Access First Online: 07 September 2018 pp 623–643 Cite this conference paper You have full access to this open access conference paper Save conference paper View saved research Research in Attacks, Intrusions, and Defenses (RAID 2018) Identifying Key Leakage of Bitcoin Users Michael Brengel 17 & Christian Rossow 17 Part of the book series: Lecture Notes in Computer Science ((LNSC,volume 11050)) Included in the following conference series: International Symposium on Research in Attacks, Intrusions, and Defenses 26k Accesses 32 Citations 13 Altmetric Abstract We study key leakage in the context of cryptocurrencies. First, we consider the problem of explicit key leakage occurring on open-source intelligence platforms. To do this, we monitor the Pastebin feed from Sep 2017–Mar 2018 to find exposed secret Bitcoin keys, revealing that attackers could have stolen 22.40 BTC worth roughly $178,000 given current exchange rates. Then, we focus on implicit key leakage by exploiting the wrong usage of cryptographic primitives and scan Bitcoin’s blockchain for ECDSA nonce reuse. We systematically outline how an attacker can use duplicate r values to leak nonces and secret keys, which goes beyond the simple case where the same nonce and the same key have been used in conjunction more than once. Our results show that ECDSA nonce reuse has been a recurring problem in the Bitcoin ecosystem and has already been exploited by attackers. In fact, an attacker could have exploited nonce reuse to steal 412.80 BTC worth roughly $3.3 million. You have full access to this open access chapter, Download conference paper PDF Similar content being viewed by others Short Paper: Oops...I Did It Again. I Reused My Nonce Chapter © 2027 Biased Nonce Sense: Lattice Attacks Against Weak ECDSA Signatures in Cryptocurrencies Chapter © 2019 The Curious Case of the Half-Half Bitcoin ECDSA Nonces Chapter © 2023 Explore related subjects Discover the latest articles, books and news in related subjects, suggested using machine learning. Computer Crime Cryptology Cybercrime Blockchain DNA computing and cryptography Financial crime Blockchain Technology Applications in Security and Privacy 1 Introduction Cryptocurrencies have become popular entities in global financial markets. A prime example of such a currency is Bitcoin [ 17 ] with a current market capitalization of over $135 billion [ 1 ] or Ethereum [ 23 ] with a current market capitalization of over $44 billion [ 2 ]. As such, it comes as no surprise that malicious actors constantly try to steal those currencies, i.e., change ownership of cryptocurrency assets without consent of the legitimate owners. The decentralized and a"
+  }
+ ]
+}

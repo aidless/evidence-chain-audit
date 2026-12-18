@@ -1,0 +1,25 @@
+{
+ "id": "A06",
+ "query": "Roll-JEPA 不到 2000 万参数，比 7B 大模型小 350 倍。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D002",
+   "url": "https://github.com/teee000/Roll-JEPA",
+   "score": 44.421,
+   "excerpt": "GitHub - teee000/Roll-JEPA: Roll-JEPA achieves 96.7% success across 40 jointly trained LIBERO tasks with a 20M-parameter policy trained in just 2 hours on a single RTX 5090. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Comm"
+  },
+  {
+   "doc_id": "D047",
+   "url": "https://developers.weixin.qq.com/minigame/introduction/commercialization/guide/virtual-payment.html",
+   "score": 18.504,
+   "excerpt": "游戏支付能力发货规范 虚拟支付进件 虚拟支付技术篇 【基础】游戏币能力 【基础】道具直购能力 充值中心 微信小游戏官方商城 广告变现 广告开通 广告变现组件 激励视频广告 banner广告 插屏广告 原生模板广告 微信小游戏畅玩权益 广告数据接口 外部应用投放分析 社交能力接入指南 文档指引 能力介绍 获取用户信息 转发分享 关系链 关系链互动提醒 聊天工具 擂台赛组件 排行榜 推荐组件 社交组件 游戏圈 社交玩法示例 朋友互动 组队邀请 给好友送道具 好友排行 在玩朋友 群互动 群任务 群擂台 群抽奖 游戏公会 特色能力接入指南 优质代言人激励（试运行） 社交红包拉新能力介绍 WeCare公益计划 小游戏CPS推荐组件 现金发放能力 智能内容运营能力介绍 平台邀请有礼组件能力介绍 优秀游戏案例 开发者优秀案例分享 畅销榜游戏 更新日志 商业能力 / 商业政策 / 虚拟支付激励政策 虚拟支付激励政策 复制给 LLM 查看 Markdown 最后一次编辑于 2026-11-05 （安卓鸿蒙PC端） 为持续鼓励开发者更好的内容创作及优质内容发展，微信小游戏升级26年<首发新游激励金>。升级内容如下： ① 首发新游阶段二激励开放每月结算申领，无需累计5kw再一次性结算\u0005 ② 自2026年9月22日起，首发新游激励金（阶段一和阶段二）仅支持转给当前小游戏的广告主账户投放使用 能力详情可前往「微信公众平台MP-虚拟支付-广告金管理」查看。细则汇总如下： 1. 现金激励 获得流水60%的现金激励。 2. 激励政策 所有游戏可享受 【基础激励金】 通用激励规则 每款游戏可获得月净流水10%的基础激励金。 以投放方式解锁，消耗达标后获得投放额50%的激励金。 老游限时激励规则 针对部分老游在基础激励金通用申领规则的基础上，限时新增一个申领选项。 生效游戏：首次日流水达10万元的日期距今3年以上，且游戏评级为S级或A级。 发放条件：需满足上述条件的老游完成现金投放消耗达到 1 倍申领额后，即可解锁激励金发放至对应的广告账户。 使用范围：仅允许转出到当前主体和关联主体下的广告账户，转出广告账户后不允许二次转移。 生效时间：2026年12月31日前 【成长激励金】 近30天安卓现金投放每满200万元，可获得5%的成长激励金。多次投放达标可多次申领。 首发期游戏可享受 首发期定义：采用微信小游戏平台技术开发并在微信小游戏平台首发上线、持续运营的小游戏。 自2026年1月1日至12月31日，实行26年IAP激励计划，若符合“首发期”条件，额外享受「首发新游激励金」「首发成长激励金」。 【首发新游激励金】 激励规则 若为首发新游可享激励： ①阶段一 任一首发游戏于新游期可享“首1千万流水不分成”，按月获得月净流水40%的激励金（单款激励上限400万） ②阶段二 若游戏在新游期月流水达到1千万，解锁阶段二激励“5千万流水不分成”。阶段二自月流水>1kw起为期6个月，针对月流水>1kw后的1kw~5kw部分，按月获得月净流水40%的激励金，单款激励上限1600万。（结合阶段一，单款享受5kw流水不分成，激励金总上限2000万） 注-相关周期与判定说明： 【阶段一】：首发游戏于累计流水>10万的12个月内为新游期。在新游期内，0~1千万累计流水期间，40%激励金随月流水结算。若期间判"
+  },
+  {
+   "doc_id": "D061",
+   "url": "https://web.stanford.edu/class/cs224n/",
+   "score": 17.573,
+   "excerpt": "models that did not require traditional, task-specific feature engineering. In the 2020s amazing further progress was made through the scaling of Large Language Models, such as ChatGPT. In this course, students will gain a thorough introduction to both the basics of Deep Learning for NLP and the latest cutting-edge research on Large Language Models (LLMs). Through lectures, assignments and a final project, students will learn the necessary skills to design, implement, and understand their own neural network models, using the Pytorch framework. “Take it. CS221 taught me algorithms. CS229 taught me math. CS224N taught me how to write machine learning models.” – A CS224N student on Carta Previous offerings Below you can find archived websites and student project reports from previous years. Disclaimer: assignments change from year to year; please do not do assignments from previous years! CS224N Websites : Winter 2025 / Spring 2024 / Winter 2024 / Winter 2023 / Winter 2022 / Winter 2021 / Winter 2020 / Winter 2019 / Winter 2018 / Winter 2017 / Autumn 2015 / Autumn 2014 / Autumn 2013 / Autumn 2012 / Autumn 2011 / Winter 2011 / Spring 2010 / Spring 2009 / Spring 2008 / Spring 2007 / Spring 2006 / Spring 2005 / Spring 2004 / Spring 2003 / Spring 2002 / Spring 2000 CS224N Lecture Videos : Spring 2024 / Winter 2023 / Winter 2021 / Winter 2019 / Winter 2017 CS224N Reports : Winter 2024 "
+  }
+ ]
+}

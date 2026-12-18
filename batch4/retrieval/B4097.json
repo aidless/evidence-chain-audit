@@ -1,0 +1,25 @@
+{
+ "id": "B4097",
+ "query": "“Transformers are officially cooked”——标准 Transformer 架构已经“完蛋/被终结”。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D042",
+   "url": "https://arxiv.org/html/2605.23872",
+   "score": 47.605,
+   "excerpt": "Training-Free Looped Transformers Report GitHub Issue × Title: Content selection saved. Describe the issue below: Description: Submit without GitHub Submit in GitHub arXiv is now an independent nonprofit! Learn more × Back to arXiv Why HTML? Report Issue Back to Abstract Download PDF Abstract 1 Introduction 2 Training-free looped transformers 2.1 Loop wrapper 2.2 Block-mode versus layer-mode iteration 2.3 Loop strategies 3 Experiments Main findings. Robustness. Comparisons and transfer. 3.1 Experimental setup 3.2 The depth fraction rule 3.3 Layer-mode for MoE 3.4 Results on knowledge-based MC tasks 3.5 Cross-architecture summary 3.6 Ablations 3.7 Comparison with other looped transformer methods 4 Related work Looped and recurrent-depth transformers. Inference-time compute and latent reasoning. Numerical analysis methods. 5 Conclusion References A Notation and glossary B Proofs B.1 Proof of ( ) B.2 Proof of ( ) C Decode loop algorithm C.1 Decode-time looped forward pass C.2 Snapshot/restore C.3 decode_mode variants D Per-cell configurations D.1 Patterns visible in the per-cell table E Strategy ablation tables E.1 Anderson, heavy-ball, Aitken, α \\alpha -schedules E.2 Norm stabilization and polynomial blending E.3 Layer-mode replicates the result F Compute and reproducibility F.1 Software stack F.2 Per-model resource footprint G Failed configurations log G.1 Catastrophic collapse "
+  },
+  {
+   "doc_id": "D041",
+   "url": "https://arxiv.org/html/2602.14759",
+   "score": 45.352,
+   "excerpt": "INNER LOOP INFERENCE FOR PRETRAINED TRANSFORMERS: UNLOCKING LATENT CAPABILITIES WITHOUT TRAINING Report GitHub Issue × Title: Content selection saved. Describe the issue below: Description: Submit without GitHub Submit in GitHub arXiv is now an independent nonprofit! Learn more × Back to arXiv Why HTML? Report Issue Back to Abstract Download PDF Abstract I Introduction II Methodology II-A Naive Looping II-B Regularized Looping Naive looping (special case) Uniform Moving average Auto-alignment III Experimental setup III-A Model III-B Datasets IV Experimental Results IV-A Assessing the naive looping method IV-B Layer Selection (ablation) IV-C Main Results IV-D Latent Trajectories Visualization V Conclusion VI Acknowledgements References License: CC BY 4.0 arXiv:2602.14759v2 [cs.LG] 02 Mar 2026 INNER LOOP INFERENCE FOR PRETRAINED TRANSFORMERS: UNLOCKING LATENT CAPABILITIES WITHOUT TRAINING Jonathan Lys, Vincent Gripon, Bastien Pasdeloup, Axel Marmoret Affiliation: IMT Atlantique, Lab-STICC, UMR CNRS 6285, Brest, France name.surname@imt-atlantique.fr Lukas Mauch, Fabien Cardinaux, Ghouthi Boukli Hacene Affiliation: Sony Europe Ltd. Stuttgart Technology Center, EUREC, Germany Name.Surname@sony.com Abstract Deep Learning architectures, and in particular Transformers, are conventionally viewed as a composition of layers. These layers are actually often obtained as the sum of two contr"
+  },
+  {
+   "doc_id": "D043",
+   "url": "https://arxiv.org/html/2211.17192",
+   "score": 44.672,
+   "excerpt": "Fast Inference from Transformers via Speculative Decoding Report GitHub Issue × Title: Content selection saved. Describe the issue below: Description: Submit without GitHub Submit in GitHub arXiv is now an independent nonprofit! Learn more × Back to arXiv Why HTML? Report Issue Back to Abstract Download PDF Abstract 1 Introduction 2 Speculative Decoding 2.1 Overview 2.2 Standardized Sampling 2.3 Speculative Sampling 3 Analysis 3.1 Number of Generated Tokens 3.2 Calculating α \\alpha 3.3 Walltime Improvement 3.4 Number of Arithmetic Operations 3.5 Choosing γ \\gamma 3.6 Approximation Models 4 Experiments 4.1 Empirical Walltime Improvement Setup Results 4.2 Empirical α \\alpha Values GPT-like (97M params) LaMDA (137B params) 5 Related work 6 Discussion References A Appendix A.1 Correctness of Speculative Sampling A.2 Speculative Sampling vs. Rejection Sampling A.3 Theoretical Predictions vs. Empirical Runtimes A.4 Application to Beam Search A.5 Lenience License: CC BY 4.0 arXiv:2211.17192v2 [cs.LG] 18 May 2023 Fast Inference from Transformers via Speculative Decoding Yaniv Leviathan Affiliation: Google Research, Mountain View, CA, USA Correspondence to: leviathan@google.com Matan Kalman Affiliation: Google Research, Mountain View, CA, USA Yossi Matias Affiliation: Google Research, Mountain View, CA, USA Abstract Inference from large autoregressive models like Transformers is slow - "
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": "D09",
+ "query": "支持零样本预测，无需额外训练。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T14:22:24+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "基于 Amazon SageMaker AI 部署 Chronos-Bolt 实现零样本时序预测 | 亚马逊AWS官方博客",
+   "url": "https://aws.amazon.com/cn/blogs/china/sagemaker-ai-deploy-chronos-bolt-implement-prediction",
+   "snippet": "# 基于 Amazon SageMaker AI 部署 Chronos-Bolt 实现零样本时序预测"
+  },
+  {
+   "title": "零样本时序预测：Mistral Timestral 本地实测-腾讯云开发者社区-腾讯云",
+   "url": "https://developer.cloud.tencent.com/article/2762835",
+   "snippet": "> 零样本时序预测，2 亿参数也能在本地毫秒级推理——Mistral 把时间序列基础模型的门槛拉到了前所未有的低。"
+  },
+  {
+   "title": "用大模型做时间序列预测，零样本也能出结果：time-series-foundation-models/lag-llama - 蝶动AI导航",
+   "url": "https://www.diedong.com/time-series-foundation-models-lag-llama.html",
+   "snippet": "lag-llama"
+  },
+  {
+   "title": "零样本文本分类——低资源场景下文本分类的利器（1）-阿里云开发者社区",
+   "url": "https://developer.aliyun.com/article/1287137",
+   "snippet": "# 零样本文本分类——低资源场景下文本分类的利器（1）"
+  },
+  {
+   "title": "使用CLIP模型实现零样本图像分类的代码实践-开发者社区-阿里云",
+   "url": "https://developer.aliyun.com/article/1363494",
+   "snippet": "**简介：** 多模态对比语言图像预训练CLIP：打破语言与视觉的界限"
+  },
+  {
+   "title": "谷歌开源时间序列预测模型TimesFM原理与运行指南-开发者社区-阿里云",
+   "url": "https://developer.aliyun.com/article/1649191",
+   "snippet": "**简介：** TimesFM 2.0 是谷歌研究团队开源的时间序列预测模型，支持长达2048个时间点的单变量预测，具备零样本学习能力，适用于零售、金融、交通等多个领域。"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://aws.amazon.com/cn/blogs/china/sagemaker-ai-deploy-chronos-bolt-implement-prediction",
+   "status": 200,
+   "text": "基于 Amazon SageMaker AI 部署 Chronos-Bolt 实现零样本时序预测 | 亚马逊AWS官方博客 64步），建议评估 Chronos-2。\"> 64步），建议评估 Chronos-2。\"> Skip to Main Content 想了解专为中国区域提供的云产品？请访问 www.amazonaws.cn 。申请中国区域免费套餐请访问 www.amazonaws.cn/free 。 Filter: 全部 AWS 网站 AWS 网站 English 联系我们 AWS Marketplace 支持 我的账户 re:Invent 探索 AWS 产品 解决方案 定价 资源 搜索 Filter: 全部 登录控制台 创建账户 探索主题 re:Invent 2026 发布内容 re:Invent 2026 的所有新服务和功能 使用 Amazon Ergo 进行构建 适用于智能体工作的快速、低成本前沿开放权重模型 Best of AWS re:Invent 免费注册参加 12 月 15 日举行的 60 多场热门会议和的现场问答 自动推理 AWS Greenlight 让智能体保持在边界内并专注于任务 智能体的共享知识 借助 AWS Context，帮助智能体理解您的业务运作方式 错过 re:Invent？ 按需流式传输来自 re:Invent 2026 的主题演讲和会议 新闻与公告 AWS Blog 关于 AWS AWS 是全球功能完备的云服务，助力企业加速创新、降低成本、更高效地扩展 为何选择 AWS 入门 安全性 合规性 信任中心 可持续性 我们的影响力 全球基础设施 诚聘英才 精选产品 分析 应用程序集成 人工智能 商业应用程序 计算 客户体验 数据库 开发人员工具 终端用户计算 游戏技术 管理工具 媒体服务 迁移与现代化 多云和混合 联网和内容分发 运维 安全与身份 存储 供应链 查看全部产品 转型中心 迁移以实现现代化 → 现代化以释放数据 → 释放数据以运行人工智能 迁移和现代化 消除技术债务，推进基础设施现代化并迁移上云 数据与分析 面向智能体人工智能，打造可持续的稳健数据基础 人工智能 获得生产就绪的人工智能，可大规模实现自动化、构建、创造、决策以及互动 精选产品 开始使用以下任一精选服务或浏览全部 查看全部产品 AWS Quick 专为工作场景打造的人工智能助手 AWS Transform 借助智能体人工智能消除技术债务，完成遗留系统与代码现代化改造 Amazon Aurora 面向 PostgreSQL、MySQL 与 DSQL 的无服务器关系数据库服务 Amazon Bedrock 可大规模运行推理并构建智能体的可信平台 Amazon Ergo 一款快速、高性价比的前沿开放权重模型，专为软件工程和智能体工作流而设计 Amazon EC2 安全可调整的计算容量，适配几乎所有工作负载 最新资讯 探索全新功能与前沿技术 客户成功案例 了解全球客户如何加速云转型 精选 按行业 按组织类型 解决方案库 面向各类组织的解决方案 从初创企业到大型企业，找到贴合需求的 AWS 解决方案。获取定制化资源、定价模式与支持等级。 分析解决方案 探索可应对分析领域各种使用案例的精选解决方案 人工智能解决方案 探索可应对人工智能领域各种使用案例的精选解决方案 迁移与现代化解决方案 探索精选解决方案，适配各类迁移与现代化使用案例 最新资讯 探索全新功能与前沿技术 客户成功案例 了解全球客户如何加速云转型 定价概述和工具 AWS 定价 一站式了解定价和计划 AWS 定价计算器 估算架构解决方案的成本 AWS 免费套餐 免费获取使用 AWS 产品和服务的实践经验 AWS 优惠 探索不同的优惠计划以获得实践经验 AWS 节省计划 以更低的价格提供灵活的定价模式 单一产品定价 Amazon S3 Amazon Bedrock Amazon RDS Amazon EC2 Amazon SageMaker 浏览全部产品定价 学习 文档 获取所有 AWS 服务和工具的详细技术指南和参考资料 培训与认证 培养并验证您的 AWS 云技能与专业技术能力 云术语词汇表 深入了解云计算核心概念 白皮书 依托专家指南与示意图，拓展您的云知识 云基础知识 常见 AWS 任务分步指南 教程 按照分步指引快速上手 连接与支持 构建者中心 在 AWS 社区中学习、构建并与构建者交流 活动与网络研讨会 与云计算社区的 AWS 专家交流、协作并向他们学习 合作伙伴网络 携手 AWS 合作伙伴拓展业务 Marketplace 查找、测试、购买及部署第三方软件 支持 访问主动指导、问题解决方案以及有用的工具 专业服务 依托专家指引与成套解决方案，加速业务转型 AWS Blog 首页 博客 版本 亚马逊AWS官方博客 基于 Amazon SageMaker AI 部署 Chronos-Bolt 实现零样本时序预测 by awschina on 24 7月 2026 in Artificial Intelligence Permalink Share 摘要：时间序列预测在零售库存管理、能源负荷调度、金融风险评估、运维容量规划等场景中扮演着关键角色。传统方案如 DeepAR 等深度学习模型精度较高，但面临训练周期长、数据需求大、维护成本高等挑战。亚马逊云科技推出了 Chronos 系列时序预测基础模型，包括 Chronos-Bolt 和 Chronos-2。Chronos-Bolt 于 2024 年底推出，是一款基于 T5 Transformer 架构的预训练时序预测基础模型，在近 1000 亿条时序观测数据上完成预训练，支持零样本（zero-shot）预测，无需额外训练即可在新数据集上生成高质量预测结果。Chronos-2 是 2025 年底推出的，进一步支持多变量预测、协变量和更长上下文（8192 步）等。本文基于客户运维场景简化训练推理流程、面向纯单变量、短期预测、追求推理延迟的需求场景，选择 Chronos-Bolt 作为演示，将介绍 Chronos-Bolt 的核心技术原理、适用场景，并通过一个完整 POC 演示如何在 Amazon SageMaker AI JumpStart 上快速完成部署与推理。若业务涉及多变量、协变量融合或长期预测（>64步），建议评估 Chronos-2。 目录 01 一、时序预测的背景与挑战 02 二、Chronos-Bolt 技术原理 03 三、预测模式：确定性预测与概率预测 04 四、适用场景与模型选型 05 五、实践：通过 SageMaker AI JumpStart 部署 Chronos-Bolt 06 六、成本分析 07 七、进阶能力 08 八、总结与建议 09 九、参考资源 一、时序预测的背景与挑战 时间序列预测长期以来依赖两类方法：统计模型（如 ETS、ARIMA）和深度学习模型（如 DeepAR、PatchTST）。统计模型在数据有限时仍是强基线，但无法跨多个序列共享知识；深度学习模型虽然可以在多条时序上联合训练，但存在以下痛点： 训练数据量要求高：DeepAR 通常需要 300"
+  },
+  {
+   "url": "https://developer.cloud.tencent.com/article/2762835",
+   "status": 200,
+   "text": "零样本时序预测：Mistral Timestral 本地实测-腾讯云开发者社区-腾讯云 陈文茂 零样本时序预测：Mistral Timestral 本地实测 原创 关注作者 腾讯云 开发者社区 文档 建议反馈 控制台 登录/注册 首页 学习 活动 专区 圈层 工具 MCP广场 文章/答案/技术大牛 搜索 搜索 关闭 发布 陈文茂 社区首页 > 专栏 > 零样本时序预测：Mistral Timestral 本地实测 零样本时序预测：Mistral Timestral 本地实测 原创 陈文茂 关注 发布 于 2026-10-16 20:21:59 发布 于 2026-10-16 20:21:59 412 0 举报 零样本时序预测，2 亿参数也能在本地毫秒级推理——Mistral 把时间序列基础模型的门槛拉到了前所未有的低。 4 个尺寸 21 个分位数 32K 上下文 ≈20ms GPU 推理 5M～209M 自带区间 历史步长 209M 实测 时间序列预测，一直是数据科学里既常见又难搞的问题——电力负荷、气象、水位、流量、传感器指标，到处都需要。传统做法要么针对每个数据集重新训练模型，要么在数据漂移时频繁微调， 成本高、周期长 。 Mistral 前几天开源了一个时间序列基础模型家族 Timestral ：不做语言任务，专门读一串历史数字，预测它下一步往哪走，还自带不确定性区间。官方说最大的 2.09 亿参数版本，在三个主流基准上都排第一（预训练与零样本模型中）。 我第一时间把它部署到了本地，用真实的气象时序数据做了完整测试。这篇文章把模型介绍和实测结果一起给你。 01 模型概览 Timestral 是 Mistral 的第一个时间序列基础模型（TSFM），提供四个尺寸：500 万、2800 万、1.23 亿、2.09 亿参数。 四个型号，权重最小仅 21 MB 它的核心定位是 零样本预测 ：不用针对你的数据重新训练，直接给历史数据就能预测未来。和传统做法的区别，一张图就能看清： 传统逐数据集训练 vs 零样本直接预测 几个关键能力 多变量联合预测 ：一个序列里的多个变量（气温、湿度、降水）一起预测，捕捉变量间耦合关系 协变量支持 ：可传“过去已知”和“未来已知”的辅助信息，如节假日、计划事件、周期特征 21 个分位数输出 ：每个时间步输出 0.01 到 0.99 的 21 个分位数，直接给出预测不确定性范围 长上下文 + CPU 可跑 ：最多接收 32768 个历史时间步，CPU / GPU 都能推理 许可证方面：源代码 Apache 2.0，模型权重 Modified MIT。要注意的是，按 Hugging Face 上的许可证原文， 如果你所在公司（或雇主）上个月的全球合并收入超过 2000 万美元，就不能使用这份许可授予的任何权利 （不只是商用），需要另向 Mistral 申请商业授权；个人和绝大多数中小企业不受影响。 02 本地部署 部署过程出乎意料地简单。代码仓库只依赖 PyTorch、NumPy、safetensors 和 huggingface_hub，没有花哨的框架。两种装法任选其一： 代码语言： bash 复制 # 方式一：直接 pip 安装 pip install git+https://github.com/mistralai/timestral.git # 方式二：克隆源码，可编辑安装 git clone https://github.com/mistralai/timestral.git cd timestral && pip install -e . 权重从 Hugging Face 下载，四个模型加起来约 1.4 GB。下载后，用 TimestralForecaster 一行加载： 代码语言： python 复制 from timestral import TimestralForecaster forecaster = TimestralForecaster.from_pretrained(\"mistralai/Timestral-209M\") 预测调用也非常简洁： 代码语言： python 复制 import numpy as np context = np.random.randn(2, 1, 2000).cumsum(-1) forecast = forecaster.forecast(context, prediction_length=96) forecast.quantiles.shape # (2, 1, 96, 21) forecast.median # 中位数预测 forecast.quantile(0.9) # 90% 分位数 整个依赖极简、API 清晰，从下载到跑通， 一杯咖啡的功夫 。 03 真实数据测试 为了验证它的零样本能力，我没有用官方 benchmark 数据，而是取了一段真实的气象观测数据（某西南城市的逐小时气温序列），用前 600 小时预测后 48 小时，再跟真实观测值对比。 测试配置 上下文：600 个历史时间步（25 天） 预测目标：未来 48 小时（2 天） 数据：真实气象观测，含明显日周期和趋势 评价：MAE、90% 区间覆盖率、CRPS 看结果之前，先用一张图说清楚“分位数”和“覆盖率”是什么意思： 21 个分位数与 90% 区间覆盖率的读法 四模型精度对比 四模型精度对比：MAE、90% 区间覆盖率、CRPS 四个模型的 MAE 都在 1.1～1.4°C 之间，对一个含日周期、有趋势、还带噪声的冬季气温序列来说，这个精度相当不错 90% 预测区间覆盖率 0.92～1.00，都不低于理想值 0.90，没有出现区间过窄、漏掉真实值的情况；其中 209M 达到 1.00，说明它的区间偏宽、偏保守 模型并不是越大越好：这组数据上 28M 的 MAE（1.11）和 CRPS（0.436）都是最好的 ，209M 的 MAE（1.40）反而最高；最小的 5M（1.15）也和 28M 很接近，小模型在简单场景下完全够用 实测结论 ：这只是一条序列、一次 48 小时预测，不能代表官方基准排名；但它至少说明：在自己的数据上，先从小模型试起，不一定要直接上 209M。 预测效果可视化 下面这张图是 209M 模型的预测效果。黑色虚线是真实未来值，红色实线是中位数预测，红色阴影是 80% 和 90% 分位数区间： 209M 模型预测效果：中位数 + 分位数区间带 中位数预测紧跟真实值的变化趋势，日周期的相位也基本对上了 分位数区间把真实值完整包在里面；结合 1.00 的覆盖率看，209M 的区间偏宽，略显保守 越往后预测，区间越宽——这是符合直觉的，不确定性随时间累积 多变量联合预测 我又测了气温 + 湿度两个变量联合预测。模型同时输出两个变量的预测，且能捕捉它们之间的耦合关系： 气温中位数和真实值吻合良好 湿度虽然波动更大，但预测的中位趋势也基本合理 输出形状 (1, 2, 48, 21)，两个变量各有一套分位数 这在实际业务里很有用——监测站点同时上报多个指标， 可以一次性联合预测 ，而不是每个指标单独建模。 04 性能表现 Ti"
+  }
+ ]
+}

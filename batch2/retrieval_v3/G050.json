@@ -1,0 +1,25 @@
+{
+ "id": "G050",
+ "query": "SparkyFitness 是一个可以自己搭（self-hosted）的健康管理平台。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D018",
+   "url": "https://github.com/CodeWithCJ/SparkyFitness",
+   "score": 61.202,
+   "excerpt": "ess Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} CodeWithCJ SparkyFitness Repository navigation Code Issues 144 ( 144 ) Pull requests 20 ( 20 ) Discussions Actions Projects Wiki Security and quality 16 ( 16 ) Insights More items SparkyFitness Public Notifications You must be signed in to change notification settings Fork 543 ( 543 ) Star 7.4k ( 7.4k ) You must be signed in to star a repository About SparkyFitness: Built for Families. Powered by AI. Track food, fitness, water, and health — together. codewithcj.github.io/SparkyFitness/ Topics ai artificial-intelligence fitness fitness-app fitness-tracker health health-coaching healthcheck self-hosted selfhosted Resources Readme License Code of conduct Code of conduct Contributin"
+  },
+  {
+   "doc_id": "D038",
+   "url": "https://github.com/CodeWithCJ/SparkyFitness/blob/main/docs/src/faq.md",
+   "score": 54.646,
+   "excerpt": " is a comprehensive fitness tracking and management application designed to help users monitor their nutrition, exercise, and body measurements. It provides tools for daily progress tracking, goal setting, and insightful reports to support a healthy lifestyle. Is SparkyFitness free? Why a custom license? SparkyFitness uses a custom license to retain commercial rights. Building and maintaining the project requires significant resources (hardware, developer accounts, infrastructure, AI tools, etc.). If companies commercially host the project, it is reasonable to ask them to obtain permission or contribute back. Recently, several hosting providers began offering SparkyFitness. While some reached out to discuss partnerships and revenue sharing, others did not. This reinforced the decision to keep commercial hosting under a separate license rather than adopting a standard open-source license that would relinquish that control. The intention is not to prevent individuals from using or self-hosting the project, but to ensure that if SparkyFitness becomes commercially valuable, the project itself can remain sustainable. The licensing model may be revisited as the project grows, but this currently represents the fairest balance. Will SparkyFitness be free forever? Currently there are no plans to charge self-hosted users. However, maintaining the project involves ongoing expenses such as"
+  },
+  {
+   "doc_id": "D001",
+   "url": "https://github.com/KKKKhazix/khazix-skills",
+   "score": 16.114,
+   "excerpt": "样的。 想直接下压缩包或看历史版本，去 Releases 。有些第三方市场同步慢，或者会漏掉里面的脚本和资料，完整版都以这个仓库和 Release 为准。 顺带说一句，以前老教程里提过的 skill-manage ／自演进管理器三件套不在这里分发，现在维护的就是下面这七个。 ✨ Skills 🎭 agent-cast（多模型协作） \"别让一个模型自己写、自己审、自己拍板。需要时叫另一个模型过来配合，最终决定权还在你正在用的主助手手里。\" 让你正在用的 AI 编程助手，随时调用电脑上装的其他 AI 工具过来配合：一起独立出方案、帮忙挑毛病、接一块活在独立目录里写，或者改完代码审一遍。你只管开口，找谁、怎么交代、回来怎么核实，主助手自己会办妥。 平时怎么用 “这个方案也让 Gemini 独立出一份”：各出各的思路，主助手核对完合出一份给你 “让 GPT 看看我的方案”：帮忙查查漏洞和风险，说说换它会怎么做 “这块交给 Codex 来做”：给它一个干净的独立副本干活，不碰当前文件，验收没问题再合进来 “让 GPT 审一下刚才的改动”：自动带上未提交改动和新建文件，按轻重列出问题，主助手回代码核实后再处理 “问问 Gemini 怎么看”：卡壳或拿不准时听听另一个模型的意见；点两个模型就会并行独立看、互不干扰 开箱即用，随时扩展 只需 Python 3.9+，零外部依赖。首次自动扫描本机已安装的命令行工具，用到谁直接叫就行，无需提前折腾。 内置 15 个工具的自动识别：Codex、Claude Code、Antigravity、智谱 ZCode、OpenClaw，以及通过 ACP 协议接入的 Gemini CLI、Grok Build（原 Cursor）、OpenCode、Hermes Agent、pi、DeepSeek Harness、CodeBuddy、Qwen Code、Kimi Code、MiniMax Code。 默认设置随时能调（换模型、改思考深度、换优先顺序），也支持自定义自己的场景，或者把你自己的 Agent 接进来做二次开发。 几点说明 macOS / Linux / Windows 都能用（需要 Python 3.9+）：15 个工具都在 macOS 上实机跑通过，Windows 和 Linux 已做跨平台适配并过了三端测试；注意要叫来配合的工具必须先装好命令行版并登录，光有网页版不行。 只读场景靠提示约束加事后比对目录，不是系统级的硬隔离， 别拿它去审来历不明的外部代码或陌生仓库 。 配置存在 ~/.config/agent-cast/ ，多个助手共用一份，里面不存任何密钥。 → SKILL.md · 详细说明 · 自定义与二次开发 🧭 leader（领导） \"你说让测试变绿，最省力的办法不是修代码，是把测试删了。\" 它只解决一件事：帮你定义目标。 把你脑子里那句模模糊糊、自己都还没想清楚的需求，变成一份目标任务书——粘进目标模式（Claude Code 和 Codex 都是 /goal ）就能让 AI 独立跑几个小时到完成。你全程只做一次复制粘贴。 为什么是「目标」 人和 AI 的协作单位一直在变大：过去是一轮对话，后来是一个任务，2026 年的今天是一个目标——你给它一个目标，它自己拆任务、自己调工具、自己验证、失败自己重试，跑一整夜"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": "G065",
+ "query": "有一篇标题为《the end of harness engineering》的论文（由一群中国研究者发表）。",
+ "engine": "tavily",
+ "retrieved_at": "2026-12-17T18:06:46+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Harness Engineering Is Not Dead: Fact-Checking the Viral \"Demise\" Paper Against the Original Text｜shiva",
+   "url": "https://note.com/shiva_id/n/n094ecb3a4dc7?hl=en",
+   "snippet": "# Harness Engineering Is Not Dead: Fact-Checking the Viral \"Demise\" Paper Against the Original Text"
+  },
+  {
+   "title": "0xMarioNawfal on X: \"Chinese researchers published a paper called “The End of Harness Engineering,” arguing that manually…\"",
+   "url": "https://x.com/RoundtableSpace/status/2121872076990714219?lang=en",
+   "snippet": "# 0xMarioNawfal on X: \"Chinese researchers published a paper called “The End of Harness Engineering,” arguing that manually…\""
+  },
+  {
+   "title": "论文— AI Pulse · 主题知识库",
+   "url": "https://ai-pulse-lab.com/topics/%E8%AE%BA%E6%96%87",
+   "snippet": "中国研究人员发布《The End of Harness Engineering》论文(4B). X2026 年11 月20 ... Youssef El Guebaly 及合作者发布基于ODE的离散扩散模型采样器研究. X2026"
+  },
+  {
+   "title": "冻结主模型，让Agent框架自进化：两篇论文指向自动优化 - tiwen",
+   "url": "https://tiwen.com/news/tech/agent-11.html",
+   "snippet": "中国研究团队发表6页论文《The End of Harness Engineering》，提出不再手写prompt、工具与编排逻辑来搭建agent harness，而是让框架在主LLM完全冻结"
+  },
+  {
+   "title": "凍結主模型，讓Agent框架自進化：兩篇論文指向自動優化 - tiwen",
+   "url": "https://tiwen.com/news/zh-tw/tech/agent-11.html",
+   "snippet": "中國研究團隊發表6頁論文《The End of Harness Engineering》，提出不再手寫prompt、工具與編排邏輯來搭建agent harness，而是讓框架在主LLM完全凍結"
+  },
+  {
+   "title": "Md Ismail Sojal on Facebook: \"Chinese researchers just dropped a paper called \"The End of Harness Engineering\" and it reads like a…\"",
+   "url": "https://www.facebook.com/0xSojalSec/posts/chinese-researchers-just-dropped-a-paper-called-the-end-of-harness-engineering-a/1657725195881877",
+   "snippet": "# Md Ismail Sojal on Facebook: \"Chinese researchers just dropped a paper called \"The End of Harness Engineering\" and it reads like a…\""
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://note.com/shiva_id/n/n094ecb3a4dc7?hl=en",
+   "status": 200,
+   "text": "Harness Engineering Is Not Dead: Fact-Checking the Viral \"Demise\" Paper Against the Original Text｜shiva メインコンテンツへスキップ Translated by AI · Show original Harness Engineering Is Not Dead: Fact-Checking the Viral \"Demise\" Paper Against the Original Text shiva Nov 28, 2026 19:51 A human-written harness is merely one hypothesis. Stop writing code for agents and start building tests instead. A paper summary along these lines is currently spreading on X (I read it using X's automatic translation). A harness is a program that acts like an operations manual and a toolbox handed to an AI. According to the post, a Chinese research team published a six-page paper titled \"The End of Harness Engineering.\" The gist is that without modifying the AI model itself, a small AI rewrites this manual every time, meaning humans only ever need to create problem sets for scoring. The introductory post I saw had roughly 24,000 views as of November 28. In late October, an English post conveying the same message had already appeared, garnering over 80,000 views by the same date. This is bound to catch the eye of anyone trying to integrate AI agents into their operations—all the more so if you find yourself manually tweaking instructions and verification setups week after week. So, I went looking for the original text. In my search, however, no paper with that title turned up on arXiv or in search results. At the top of the attached image, \"Reading notes\" was written in small print. It wasn't the paper itself, but rather a one-page summary diagram someone had made of it. In this article, I identify the paper believed to be the original source, read through its main text and appendices, and fact-check which parts of the viral explanation are accurate and where it goes too far. Bottom Line First What is remarkable : When a small 4B AI (B stands for billion, referring to the count of internal parameters and serving as a proxy for scale) was trained on \"how to fix harnesses,\" it generated, on average, better revisions (0.62 vs. 0.56) than the 35B model used as its role model, even on task types unseen during training. This study showed that the method of fixing harnesses itself can become a learnable, transferable skill. Common misconceptions : Claims like \"six pages,\" \"freezing a giant model like Claude,\" and \"humans only write evaluation sets\" either conflict with the original text or extrapolate beyond what the paper actually verified. The original paper spans 36 pages, including appendices. The experimental tasks were reasoning puzzles and Wikipedia-style QA, using compact 4B and 8B models for the base AI. Key takeaway : The average score (0.62) of the proposed fixes generated in a single pass by the fine-tuned small AI still fell short of a general-purpose, human-written harness capable of up to five rounds of Python execution (0.69). What is coming to an end is not the work of writing harnesses, but the practice of cycling through improvements without a yardstick to measure t"
+  },
+  {
+   "url": "https://x.com/RoundtableSpace/status/2121872076990714219?lang=en",
+   "status": 200,
+   "text": "0xMarioNawfal on X: \"Chinese researchers published a paper called “The End of Harness Engineering,” arguing that manually designing and coding everything around an AI model may be ending, because a small 4B model can improve the agent’s harness while the main model stays fixed. → The small model s… / X Post Log in Sign up Post Log in Sign up 0xMarioNawfal on X: \"Chinese researchers published a paper called “The End of Harness Engineering,” arguing that manually designing and coding everything around an AI model may be ending, because a small 4B model can improve the agent’s harness while the main model stays fixed. → The small model studies the system’s failures and proposes 8 changes → Each change is tested against a set of questions and only the one that improves results is kept → The human role shifts from coding and tweaking to designing tests and success criteria\" Conversation Log in or sign up for X See what’s happening and join the conversation Continue with phone Continue with Apple Continue with Google or Log in with username or email Relevant people 0xMarioNawfal @ RoundtableSpace Follow The Roundtable Show’s Official Account What’s happening Show more Terms · Privacy · Cookies · Accessibility · Ads Info · More © 2026 X Corp. 0xMarioNawfal @RoundtableSpace Chinese researchers published a paper called “The End of Harness Engineering,” arguing that manually designing and coding everything around an AI model may be ending, because a small 4B model can improve the agent’s harness while the main model stays fixed. → The small model studies the system’s failures and proposes 8 changes → Each change is tested against a set of questions and only the one that improves results is kept → The human role shifts from coding and tweaking to designing tests and success criteria 00:26 7:45 AM · Nov 15, 2026 · 58.3K Views 15 21 180 194 Prottush @prottushx Nov 15 so the new job is writing good evals, not good code? 2 317 Victor @victor_explore Nov 15 the catch with letting a small model rewrite the harness: it optimizes for whatever your evaluator scores. \"the last harness you'll ever build\" (arxiv 2604.21003) adds an adversarial evaluator agent that diagnoses failures before any edit. skip it and you get reward hacking 1 256 dkmog @dkmogah9 Nov 15 @bot explain 1 248"
+  }
+ ]
+}

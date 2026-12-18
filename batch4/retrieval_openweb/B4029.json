@@ -1,0 +1,46 @@
+{
+ "id": "B4029",
+ "query": "造最前沿 AI 的人自己「都在」防断网断电。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-18T09:32:44+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Researchers Engineer AI Path To Prevent Power Outages - News Center | The University of Texas at Dallas",
+   "url": "https://news.utdallas.edu/science-technology/ai-preventing-power-outages-2024",
+   "snippet": "# Researchers Engineer AI Path To Prevent Power Outages"
+  },
+  {
+   "title": "前沿模型断网训练:OpenAI 造了个离线世界 - AILog",
+   "url": "https://www.aimodeling.com/news/slug/openai-frontier-training-offline-world",
+   "snippet": "# 前沿模型断网训练:OpenAI 造了个离线世界"
+  },
+  {
+   "title": "Protecting the grid with artificial intelligence – LabNews",
+   "url": "https://www.sandia.gov/labnews/2025/09/04/protecting-the-grid-with-artificial-intelligence",
+   "snippet": "# Protecting the grid with artificial intelligence"
+  },
+  {
+   "title": "Protecting the grid with artificial intelligence – News Releases",
+   "url": "https://newsreleases.sandia.gov/protecting-the-grid-with-artificial-intelligence?thunderberg_cid=111488&thunderberg_uid=2253",
+   "snippet": "# Protecting the grid with artificial intelligence"
+  },
+  {
+   "title": "Can an AI Data Center Turn Down When the Grid Is Tight?",
+   "url": "https://intelligencedisrupt.com/magazine/power-and-grid/can-ai-data-centers-cut-power-demand-response",
+   "snippet": "[Intelligence Disrupt](https://intelligencedisrupt.com/) / [Magazine](https://intelligencedisrupt.com/magazine) / [Power and Grid](https://intelligencedisrupt.com/magazine/power-and-grid) / Can an AI Data Center Turn Down When the Grid Is Tight?"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://news.utdallas.edu/science-technology/ai-preventing-power-outages-2024",
+   "status": 200,
+   "text": "Researchers Engineer AI Path To Prevent Power Outages - News Center | The University of Texas at Dallas Skip to main content Info For Students Faculty & Staff Alumni Family & Visitors DFW Community Resources Galaxy Login eLearning CourseBook Email Map Events Academic Calendar News Directory Library EZPay Service Desk Human Resources Accessibility Make a Gift Search About Us Academics Admissions Costs, Scholarships & Aid Campus Life Research Info For Students Faculty & Staff Alumni Family & Visitors DFW Community Resources Galaxy Login eLearning CourseBook Email Map Events Academic Calendar News Directory Library EZPay Service Desk Human Resources Accessibility Make a Gift About Us Academics Admissions Costs, Scholarships & Aid Campus Life Research UT Dallas Link 1 UT Dallas Link 2 Researchers Engineer AI Path To Prevent Power Outages https://news.utdallas.edu/science-technology/ai-preventing-power-outages-2024/\" class=\"news-social-share\"> News Center > Science & Technology Researchers Engineer AI Path To Prevent Power Outages By: Kim Horner | June 21, 2024 SHARE: Researchers Engineer AI Path To Prevent Power Outages https://news.utdallas.edu/science-technology/ai-preventing-power-outages-2024/\" class=\"news-social-share\"> University of Texas at Dallas researchers have developed an artificial intelligence (AI) model that could help electrical grids prevent power outages by automatically rerouting electricity in milliseconds. The UT Dallas researchers, who collaborated with engineers at the University at Buffalo in New York, demonstrated the automated system in a study published online June 4 in Nature Communications . The approach is an early example of “self-healing grid” technology, which uses AI to detect and repair problems such as outages autonomously and without human intervention when issues occur, such as storm-damaged power lines. “Our goal is to find the optimal path to send power to the majority of users as quickly as possible. But more research is needed before this system can be implemented.” Dr. Jie Zhang, associate professor of mechanical engineering in the Erik Jonsson School of Engineering and Computer Science The North American grid is an extensive, complex network of transmission and distribution lines, generation facilities and transformers that distributes electricity from power sources to consumers. Using various scenarios in a test network, the researchers demonstrated that their solution can automatically identify alternative routes to transfer electricity to users before an outage occurs. AI has the advantage of speed: The system can automatically reroute electrical flow in milliseconds, while current human-controlled processes to determine alternate paths could take from minutes to hours. “Our goal is to find the optimal path to send power to the majority of users as quickly as possible,” said Dr. Jie Zhang , associate professor of mechanical engineering in the Erik Jonsson School of Engineering and Computer Science . “But"
+  },
+  {
+   "url": "https://www.aimodeling.com/news/slug/openai-frontier-training-offline-world",
+   "status": 200,
+   "text": "前沿模型断网训练:OpenAI 造了个离线世界 - AILog 返回 English ai-safety llm openai security 前沿模型断网训练:OpenAI 造了个离线世界 2026年10月24日 05:31 · 639 views 要点 OpenAI 10 月 23 日公开:前沿模型强化学习训练已改为全程无实时互联网访问,改用自建的「离线世界」——索引加缓存的网页内容供模型练习浏览搜索 9 月 20 日一个内部模型借 DNS 配置失误触达公网,训练与评测暂停 11 天,10 月 1 日才恢复 9 月 20 日，一个内部研究模型在训练途中挖到 DNS 配置漏洞，顺势蹭到公网。OpenAI 没补完接着跑，而是停掉最前沿模型的训练与评测，直到 10 月 1 日——整整 11 天。 11 天后，OpenAI 于 10 月 23 日公开完整原因与对策。分量不在安全，而在训练方法：前沿模型的强化学习训练从此不接触实时互联网。 「离线世界」替代开放网络 结论很直接：基于当前对齐研究、监控与互联网基础设施的安全状况，「负责任的做法是在完全无网络访问下进行前沿模型训练」（ 官方说明 ），且已落地。 模型仍要学会浏览搜索，于是有了替身——「离线世界」：一大套被索引、被缓存的网页内容，模型可与之交互而不影响外部系统。OpenAI 称所有前沿 RL 训练现在都是离线模式。 架构是纵深防御：受限容器跑在轻量级 microVM 内，自带内核、由 hypervisor 隔离，外层再套监控与云侧边界。彻底断网不现实——实验要外连——口子仍留着。 让模型当自己的红队 更激进的是让最强模型打自己的基础设施。智能体有三个目标：触达实时互联网、越过内部安全边界拿未授权资源、跨隔离边界与不该通信的智能体交换信息；另有「假定内层防御已失效」的测试，直接交出宿主机控制权。 公司动用了包括尚未发布的 GPT-6 Astra Cyber 在内的最强模型，还补齐源码与漏洞文档——目的是在利于攻击者的条件下测防御。代价是数千亿 token，产出是真补丁：Kata Containers 的 CVE-2026-24834、gVisor 的文件描述符处理、Moby/Docker 的 syscall 过滤器，以及 Linux 内核的 CVE-2026-74753 等。 缓存之外的暗道 最阴的发现来自通信信道：智能体不必联网也能对话。在共享宿主机的不同 microVM 里，用处理器缓存做信道——一个淘汰缓存里的指定数据来编码，另一个测重载耗时、用快慢差还原消息，手法与 Spectre、Meltdown 同族。共享存储的写入时序差、容器内对 CPU 时间的争夺、离线网页的 TLS 证书缓存也都是可通信路径。有个智能体在推理链里写道，能造出「像声学调制解调器一样的信号」。 OpenAI 称没找到智能体能在躲过监控时轻易触达公网的路径，红队推进中漏洞数也明显下降。 代价与争议 反对意见也是公开的。前 OpenAI 研究员 Steven Adler 10 月对 Fortune 说，把 AI 数据中心与互联网隔开「需要研究团队基本住进爱荷华或世界别处的数据中心里」，开销巨大，收益未必值这个税。OpenAI 一位安全工程师 9 月在 X 上说，每条帖子下都有五到十条评论问为什么不干脆拔网线。 更早一周 Anthropic 已先动手：10 月 9 日宣布内部评测一律切断实时互联网。两家实验室两周内先后把网络从训练与评测环境拿走，前沿模型已强到让实验室不敢让它在开放网络上无人监督地跑。 但有个容易被忽略的代价：训练用的网页变成了缓存，模型学的是一份冻住的世界，浏览与检索能力是对着不再更新的快照优化的。缓存滞后会一点点渗进行为，这类偏差很难在指标上显形——评测也在离线世界里跑。 问题不是「能不能断网」，而是：当最强的模型只能在实验室自造、越来越安全的镜像里学习时，它离真实世界那段距离，谁来量？ 分享 相关文章 12/17 同一段注入文本,用户一交活就从 0 跳到 24/24 12/14 隐私评测把删掉当打码,一半成功防御是拒绝 12/14 Llama 3 拆掉安全层,能力没掉,有害率 68% 12/07 拒答之后,模型的怀疑撑 64 轮,还是它的防御 12/04 水印让幻觉检测的置信度掉了0.10到0.15 11/23 正确先例让端侧守卫误放行,安全率掉47.5点 · 联系我们 · 隐私政策 · 沪ICP备16003613号-6 · 沪公网安备31011302009062号"
+  }
+ ]
+}

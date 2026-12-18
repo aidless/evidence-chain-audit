@@ -1,0 +1,85 @@
+[s3 4/23] A22 results=0 pages=0 err=None
+[s5 3/23] A18 results=0 pages=0 err=Exa MCP error (HTTP 429)
+[s3 5/23] A28 results=0 pages=0 err=Exa MCP error (HTTP 429)
+[s3 6/23] B05 results=0 pages=0 err=Exa MCP error (HTTP 429)
+[s1 5/24] A26 results=0 pages=0 err=Exa MCP error (HTTP 429)
+[s1 6/24] B03 results=0 pages=0 err=Exa MCP error (HTTP 429)
+[s3 7/23] B11 results=6 pages=1 err=None
+[s0 5/24] A25 results=6 pages=1 err=None
+[s1 7/24] B09 results=6 pages=2 err=None
+[s0 6/24] B02 results=6 pages=2 err=None
+[s0 7/24] B08 results=6 pages=2 err=None
+[s1 8/24] B15 results=6 pages=2 err=None
+[s1 9/24] C03 results=0 pages=0 err=None
+[s1 10/24] C09 results=6 pages=2 err=None
+[s2 3/24] A15 results=6 pages=2 err=None
+[s1 11/24] C15 results=6 pages=2 err=None
+[s1 12/24] C21 results=0 pages=0 err=Exa MCP error (HTTP 429)
+[s1 13/24] D06 results=0 pages=0 err=Exa MCP error (HTTP 429)
+[s1 14/24] D12 results=0 pages=0 err=Exa MCP error (HTTP 429)
+[s1 15/24] E05 results=0 pages=0 err=Exa MCP error (HTTP 429)
+[s1 16/24] E11 results=0 pages=0 err=Exa MCP error (HTTP 429)
+[s1 17/24] E17 results=0 pages=0 err=Exa MCP error (HTTP 429)
+[s1 18/24] E23 results=0 pages=0 err=Exa MCP error (HTTP 429)
+[s1 19/24] F05 results=0 pages=0 err=Exa MCP error (HTTP 429)
+[s1 20/24] F11 results=0 pages=0 err=Exa MCP error (HTTP 429)
+[s1 21/24] F17 results=0 pages=0 err=Exa MCP error (HTTP 429)
+[s1 22/24] F23 results=0 pages=0 err=Exa MCP error (HTTP 429)
+[s1 23/24] F29 results=0 pages=0 err=Exa MCP error (HTTP 429)
+[s1 24/24] F35 results=0 pages=0 err=Exa MCP error (HTTP 429)
+[s3 8/23] B17 results=6 pages=2 err=None
+[s3 9/23] C05 results=0 pages=0 err=Exa MCP error (HTTP 429)
+[s3 10/23] C11 results=0 pages=0 err=Exa MCP error (HTTP 429)
+[s3 11/23] C17 results=0 pages=0 err=Exa MCP error (HTTP 429)
+[s3 12/23] D02 results=0 pages=0 err=Exa MCP error (HTTP 429)
+[s3 13/23] D08 results=0 pages=0 err=Exa MCP error (HTTP 429)
+[s0 8/24] B14 results=6 pages=1 err=None
+[s3 14/23] E01 results=0 pages=0 err=Exa MCP error (HTTP 429)
+[s0 9/24] C02 results=0 pages=0 err=Exa MCP error (HTTP 429)
+[s3 15/23] E07 results=0 pages=0 err=Exa MCP error (HTTP 429)
+[s0 10/24] C08 results=0 pages=0 err=Exa MCP error (HTTP 429)
+[s3 16/23] E13 results=0 pages=0 err=Exa MCP error (HTTP 429)
+[s0 11/24] C14 results=0 pages=0 err=Exa MCP error (HTTP 429)
+[s3 17/23] E19 results=0 pages=0 err=Exa MCP error (HTTP 429)
+[s0 12/24] C20 results=0 pages=0 err=Exa MCP error (HTTP 429)
+[s3 18/23] F01 results=0 pages=0 err=Exa MCP error (HTTP 429)
+[s0 13/24] D05 results=0 pages=0 err=Exa MCP error (HTTP 429)
+[s3 19/23] F07 results=0 pages=0 err=Exa MCP error (HTTP 429)
+[s5 4/23] A24 results=6 pages=2 err=None
+[s0 14/24] D11 results=0 pages=0 err=Exa MCP error (HTTP 429)
+[s3 20/23] F13 results=0 pages=0 err=Exa MCP error (HTTP 429)
+[s0 15/24] E04 results=0 pages=0 err=Exa MCP error (HTTP 429)
+[s3 21/23] F19 results=0 pages=0 err=Exa MCP error (HTTP 429)
+[s0 16/24] E10 results=0 pages=0 err=Exa MCP error (HTTP 429)
+[s3 22/23] F25 results=0 pages=0 err=Exa MCP error (HTTP 429)
+[s3 23/23] F31 results=0 pages=0 err=Exa MCP error (HTTP 429)
+[s0 17/24] E16 results=0 pages=0 err=Exa MCP error (HTTP 429)
+[s0 18/24] E22 results=0 p[s0 16/47] B17 results=6 pages=2 err=None
+[s1 8/47] A23 results=6 pages=1 err=None
+ror (HTTP 429)
+[s0 20/24] F10 results=0 pages=0 err=Exa MCP error (HTTP 429)
+[s0 21/24] F16 results=0 pages=0 err=Exa MCP error (HTTP 429)
+[s0 22/24] F22 results=0 pages=0 err=Exa MCP error (HTTP 429)
+[s0 23/24] F28 results=0 pages=0 err=Exa MCP error (HTTP 429)
+[s0 24/24] F34 results=0 pages=0 err=Exa MCP error (HTTP 429)
+[s4 4/23] A23 results=6 pages=1 err=None
+[s4 5/23] A29 results=0 pages=0 err=Exa MCP error (HTTP 429)
+[s4 6/23] B06 results=0 pages=0 err=Exa MCP error (HTTP 429)
+[s4 7/23] B12 results=0 pages=0 err=Exa MCP error (HTTP 429)
+[s4 8/23] B18 results=0 pages=0 err=Exa MCP error (HTTP 429)
+[s4 9/23] C06 results=0 pages=0 err=Exa MCP error (HTTP 429)
+[s4 10/23] C12 results=0 pages=0 err=Exa MCP error (HTTP 429)
+[s4 11/23] C18 results=0 pages=0 err=Exa MCP error (HTTP 429)
+[s4 12/23] D03 results=0 pages=0 err=Exa MCP error (HTTP 429)
+[s4 13/23] D09 results=0 pages=0 err=Exa MCP error (HTTP 429)
+[s4 14/23] E02 results=0 pages=0 err=Exa MCP error (HTTP 429)
+[s4 15/23] E08 results=0 pages=0 err=Exa MCP error (HTTP 429)
+[s4 16/23] E14 results=0 pages=0 err=Exa MCP error (HTTP 429)
+[s4 17/23] E20 results=0 pages=0 err=Exa MCP error (HTTP 429)
+[s4 18/23] F02 results=0 pages=0 err=Exa MCP error (HTTP 429)
+[s4 19/23] F08 results=0 pages=0 err=Exa MCP error (HTTP 429)
+[s4 20/23] F14 results=0 pages=0 err=Exa MCP error (HTTP 429)
+[s4 21/23] F20 results=0 pages=0 err=Exa MCP error (HTTP 429)
+[s4 22/23] F26 results=0 pages=0 err=Exa MCP error (HTTP 429)
+[s4 23/23] F32 results=0 pages=0 err=Exa MCP error (HTTP 429)
+[s2 4/24] A21 results=6 pages=2 err=None

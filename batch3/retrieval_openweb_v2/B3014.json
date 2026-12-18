@@ -1,0 +1,51 @@
+{
+ "id": "B3014",
+ "query": "该项目（Claurst）是用 Rust 从零实现的终端编码代理。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:19:41+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GitHub - Kuberwastaken/claurst: Agentic Coding for Builders who Ship · GitHub",
+   "url": "https://github.com/kuberwastaken/claurst",
+   "snippet": "# kuberwastaken/claurst"
+  },
+  {
+   "title": "GitHub - Kuberwastaken/claurst: Agentic Coding for Builders who Ship · GitHub",
+   "url": "https://github.com/Kuberwastaken/claurst",
+   "snippet": "# Kuberwastaken/claurst"
+  },
+  {
+   "title": "GitHub - Kuberwastaken/claurst: Your favorite Terminal Coding Agent, now in Rust · GitHub",
+   "url": "http://github.com/kuberwastaken/claude-code",
+   "snippet": "## README.md"
+  },
+  {
+   "title": "Claurst Hits 10K Stars as Open-Source Rust Coding Agent Rivals Claude Code | AlphaSignal",
+   "url": "https://alphasignal.ai/news/claurst-hits-10k-stars-as-open-source-rust-coding-agent-rivals-claude-code",
+   "snippet": "---"
+  },
+  {
+   "title": "Kuberwastaken/claurst | DeepWiki",
+   "url": "https://deepwiki.com/Kuberwastaken/claurst/1-project-overview",
+   "snippet": "The **claurst** project is a clean-room, standalone reimplementation of the Claude Code CLI in async Rust. It reproduces the behavior, tool semantics, and architecture of the original TypeScript implementation without utilizing any of its proprietary source code [README.md 18-22](https://github.com/"
+  },
+  {
+   "title": "claurst - Moses Yebei",
+   "url": "https://moses-y.github.io/blog/claurst.html",
+   "snippet": "November 12, 2026 4 min read Rust fork"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/kuberwastaken/claurst",
+   "status": 200,
+   "text": "GitHub - Kuberwastaken/claurst: Agentic Coding for Builders who Ship · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} Kuberwastaken claurst Repository navigation Code Issues 29 ( 29 ) Pull requests 14 ( 14 ) Discussions Actions Projects Security and quality Insights More items claurst Public Sponsor Notifications You must be signed in to change notification settings Fork 7.6k ( 7.6k ) Star 10.4k ( 10.4k ) You must be signed in to star a repository About Agentic Coding for Builders who Ship claurst.kuber.studio/ Topics claude claude-code claurst cli codex gemini rust tui Resources Readme GPL-3.0 license Activity Stars 10.4k stars Watchers 102 watching Forks 7.6k forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 998 Commits 998 Commits Folders and files Name Name Last commit message Last commit date .devcontainer .devcontainer .github .github .vscode .vscode docs docs editors/ vscode editors/ vscode npm npm public public scripts scripts session session spec spec src-rust src-rust .gitignore .gitignore AGENTS.md AGENTS.md CNAME CNAME LICENSE.md LICENSE.md README.md README.md favicon.ico favicon.ico index.html index.html install.ps1 install.ps1 install.sh install.sh View all files Repository files navig"
+  },
+  {
+   "url": "https://github.com/Kuberwastaken/claurst",
+   "status": 200,
+   "text": "GitHub - Kuberwastaken/claurst: Agentic Coding for Builders who Ship · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} Kuberwastaken claurst Repository navigation Code Issues 29 ( 29 ) Pull requests 14 ( 14 ) Discussions Actions Projects Security and quality Insights More items claurst Public Sponsor Notifications You must be signed in to change notification settings Fork 7.6k ( 7.6k ) Star 10.4k ( 10.4k ) You must be signed in to star a repository About Agentic Coding for Builders who Ship claurst.kuber.studio/ Topics claude claude-code claurst cli codex gemini rust tui Resources Readme GPL-3.0 license Activity Stars 10.4k stars Watchers 102 watching Forks 7.6k forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 998 Commits 998 Commits Folders and files Name Name Last commit message Last commit date .devcontainer .devcontainer .github .github .vscode .vscode docs docs editors/ vscode editors/ vscode npm npm public public scripts scripts session session spec spec src-rust src-rust .gitignore .gitignore AGENTS.md AGENTS.md CNAME CNAME LICENSE.md LICENSE.md README.md README.md favicon.ico favicon.ico index.html index.html install.ps1 install.ps1 install.sh install.sh View all files Repository files navig"
+  }
+ ]
+}

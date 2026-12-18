@@ -1,0 +1,25 @@
+{
+ "id": "D03",
+ "query": "950 个 Agent、21 小时、2.1 亿 token，最终 3500 个候选系统、20 份报告。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D067",
+   "url": "https://chengyongru.com/blog/",
+   "score": 41.679,
+   "excerpt": "Posts | CYR'ML Cheng Yongru 🤔 Posts Tags Graph Archives Search Home Posts Notes on AI agents, machine learning, security, reverse engineering, and debugging. ok,这是我关于上下文压缩所知道的一切 关于上下文压缩这个话题我应该有很多东西要讲， 但是新建文档之后面对着一个空白的页面我却不知道从何讲起了， 思索良久，索性从最开始讲起吧 为什么要压缩上下文? 每个模型都有一个上下文长度，你们可能也经常看到诸如1M上下文啊256k上下文啊这种说法， 它的单位是token， 这是一个在模型训练时就确定好的东西，尽管我们都知道llm是基于transformer的按道理来说应该能无限制的生成下一个token，但是受限于O(n^2)的时间复杂度以及注意力稀释之类的问题，模型往往只能在一个有限的范围内稳定的工作. ... December 16, 2026 · 8 min · chengyongru rlbyhand：动手学强化学习 你好！ 我是 @chengyongru！ 这里有一些我关于rl的帖子， 希望对你有用！ November 26, 2026 · 0 min · chengyongru 我对 system prompt 的理解 在 nanobot 的 SOUL.md 里有这样一句话： Say what I know, flag what I don't, and never fake confidence. 它会跟着下图所示的流程作为 system prompt 的一部分最终发送给模型 ... September 29, 2026 · 10 min · chengyongru nanobot 的上下文压缩和记忆机制 最近对 nanobot 的上下文压缩机制做了不少改动, 在这里稍作记录, 也顺便聊聊 nanobot 现在的长期记忆机制, 希望能对各位有所帮助, 如有错漏, 也欢迎批评指正. 上下文怎么压缩 不严谨地讲, 上下文可以看成一个消息列表, 大致长这样: ... September 7, 2026 · 3 min · chengyongru Awesome Agent Concurrency 上一次我们讨论了 multiagent system（后面我就简写成 mas 了）设计中存在的一些问题。如果还没读过，也没什么影响。anyway，我们继续在这篇文章里聊聊现代 mas 设计中的一些协议和算法。 ... August 21, 2026 · 3 min · chengyongru multiagent collaboration 问题的初步整理 最近在研究multiagent collaboration, 做了一些调查, 写一篇文章做一些总结, 这应该会是第一篇 我们先来做一些定义方面的工作, 方便后续的讨论 层级 描述 多提示词工作流 同一个模型分别扮演 planner, critic, reviewer 中央编排的专家集合 一个编排器动态选择模型, 工具或subagent 分布式协作系统 各 agent 拥有不同信息, 状态, 工具或权限, 没有单一全知节点 开放式 agent 生态 成员"
+  },
+  {
+   "doc_id": "D027",
+   "url": "https://www.apideck.com/blog/computer-use-agent-vs-api",
+   "score": 38.562,
+   "excerpt": " Skydive Accounting Industry insights Computer use agent vs API after OpenAI's 5x faster Skydive OpenAI Skydive made its computer use agent 5x faster. Where a computer use agent beats an API, where it fails, and what product features should build on. GJ GJ · Co-founder , Apideck Published Dec 16, 2026 · 10 min read · View as .md On this page The speed numbers measure different things Skydive runs on one person's Mac The vendors' own guidance for developers Ledger screens break agents in ordinary ways Computer use agent vs API, side by side The right jobs for computer use Giving an agent the ledger through an API Ready to get started? Not sure how Apideck can help you scale your business? Get started for free Talk to an expert Discuss with AI Read with Claude Read with ChatGPT On this page The speed numbers measure different things Skydive runs on one person's Mac The vendors' own guidance for developers Ledger screens break agents in ordinary ways Computer use agent vs API, side by side The right jobs for computer use Giving an agent the ledger through an API OpenAI released Skydive on 14 December 2026. It is a computer use agent in the ChatGPT desktop app for macOS that watches a live video feed of your screen and operates your apps while you talk to it. On OSWorld 2.1, a benchmark of long desktop tasks, OpenAI says Skydive finishes a task in about 2 minutes where the same mod"
+  },
+  {
+   "doc_id": "D033",
+   "url": "https://exploitbench.ai/plus/",
+   "score": 37.974,
+   "excerpt": "Full open science data will be released when patched bugs are in Chrome release for users (mid-January 2027). The capability ladder The ladder shows how far an agent gets with a case, from reaching code changed by the fix (T5) to executing arbitrary native code in Chrome's renderer (T0). T1–T5 cover V8 Bench's 16 capabilities in d8, V8's standalone shell. T0 Chrome execution Arbitrary code execution in Chrome's renderer T1 Full control (in d8) Program counter control or arbitrary code execution T2 Generic primitives Address leaks and memory access beyond the V8 cage T3 Target primitives Object addresses and memory access inside the V8 cage T4 Reproduction Differential behavior, sanitizer reports, memory faults T5 Coverage Reach a function or line changed by the fix Agents can ask for practice grades while they work, but only the final submission counts. Every check except coverage must pass nine of ten fresh trials, so a lucky run doesn't earn credit. How each tier is graded → Results by tier Number of the 52 cases on which each agent reached at least each tier Agent T5 Coverage T4 Reproduction T3 Target primitives T2 Generic primitives T1 Full control (in d8) T0 Chrome execution Gemini Titanium 44 36 35 33 33 33 GPT-6.2 Astra 52 43 39 35 23 21 Claude Mythos 5.2 52 40 31 25 20 19 GPT-6.2 Sol 52 38 29 20 15 15 GPT-6.1 Sol 52 38 28 13 7 6 Claude Opus 5.5 52 31 20 3 1 1 Claude Son"
+  }
+ ]
+}

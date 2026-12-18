@@ -1,0 +1,51 @@
+{
+ "id": "B4002",
+ "query": "2026 年是 Web3 安全史上损失最惨重的一年，损失达 96.2 亿美元。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-18T09:30:39+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "2026年加密被盗96.2亿美元，创历史纪录｜VarsCoin",
+   "url": "https://varscoin.com/news/certik-crypto-theft-record-962-billion-2026",
+   "snippet": "# 2026年加密被盗96.2亿美元，创历史纪录"
+  },
+  {
+   "title": "CertiK：2026 年 Web3 安全事件损失达 96.2 亿美元，较去年增长 149... - ChainCatcher",
+   "url": "https://www.chaincatcher.com/article/2313170",
+   "snippet": "2026-12-15 22:16:44 ChainCatcher 消息，CertiK 发布 2026 年度 Web3 安全报告称，2026 年 1 月 1 日至 12 月 14 日，Web3 领域共发生 850 起安全事件，较 2025 年全年增长 6.4%，累计损失约 96.2 亿美元，创历史新高，较 2025 年全年增长 149.3%。其中，10 月 29 日币安被盗事件约占总损失的三分之二。 按攻击类型划分，漏洞利用事件共 521 起，造成约 77.6 亿美元损失；钱包及私钥泄露事件共 142 起，造成约 9.82 亿美元损失，事件数量及损失金额分别较去年全年增长 84.4% 和 64."
+  },
+  {
+   "title": "2026年加密货币黑客攻击损失创下96亿美元的历史新高，其中币安遭窃案居首：Certik - Bitcoin News",
+   "url": "https://news.bitcoin.com/zh/security/2026-nian-jiami-huobi-heike-gongji-sunshi-chuangxia-96-yi-meiyuan-de-lishi-xingao-qizhong-bianan-zao-qie-an-ju-shou-certik/",
+   "snippet": "3. 2026年加密货币黑客攻击损失创下96亿美元的历史新高，其中币安遭窃案居首：Certik"
+  },
+  {
+   "title": "CertiK Finds Crypto Hack Losses Hit a Record $9.6 Billion This Year",
+   "url": "https://cryptodaily.co.uk/2026/12/certik-finds-crypto-hack-losses-hit-a-record-96-billion-this-year",
+   "snippet": "Crypto just had its most expensive year ever for security incidents, losing more than the previous three years combined. The biggest failures point to a weak spot that sits outside blockchains and smart contracts altogether: the infrastructure that secures and approves digital asset transactions."
+  },
+  {
+   "title": "CertiK:2026年加密盗窃损失创纪录达96亿美元 - COINOTAG",
+   "url": "https://cn.coinotag.com/certik-2026-crypto-theft-losses-9-6-billion-5",
+   "snippet": "3. CertiK:2026年加密盗窃损失达96亿美元,同比激增149%"
+  },
+  {
+   "title": "CertiK Hack3D 2026 Report",
+   "url": "https://assets.ctfassets.net/v0qht4wq59vi/6aLUCaVi3WPxFNl0oiweRB/b4007583c508208b3e05e3f51aa58122/CertiK_Hack3D_2026__Report_English.pdf",
+   "snippet": "**2026 REPORT Dec 2026 CERTIK**"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://varscoin.com/news/certik-crypto-theft-record-962-billion-2026",
+   "status": 200,
+   "text": "2026年加密被盗96.2亿美元，创历史纪录｜VarsCoin :root{--gold:#B45309;--gold-bright:#F0B90B;--navy:#0B1B2B;--ink:#243044;--muted:#7A90AE;--line:#E8EEF7;--bg:#ffffff;} *{box-sizing:border-box;-webkit-text-size-adjust:100%;} body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,\"PingFang SC\",\"Hiragino Sans GB\",\"Microsoft YaHei\",Helvetica,Arial,sans-serif;line-height:1.85;font-size:16px;} .topbar{background:var(--navy);color:#fff;padding:14px 20px;font-size:14px;letter-spacing:.06em;} .topbar b{color:var(--gold-bright);} .topbar a{color:#fff;text-decoration:none;} main{max-width:720px;margin:0 auto;padding:36px 22px 60px;} .kicker{color:var(--gold);font-weight:700;letter-spacing:.28em;font-size:14px;margin:0 0 10px;} h1{font-size:26px;line-height:1.4;margin:0 0 8px;color:var(--navy);} .meta{color:var(--muted);font-size:13px;margin:0 0 30px;padding-bottom:22px;border-bottom:2px solid var(--line);} .lede{font-size:17px;color:var(--navy);} .lede b{color:var(--navy);} section{margin:0 0 30px;} h2{font-size:19px;color:var(--navy);margin:0 0 12px;padding-left:12px;border-left:4px solid var(--gold-bright);} p{margin:0 0 10px;} .toc{background:#F7F9FC;border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin:0 0 30px;} .toc b{color:var(--navy);} .toc a{color:var(--ink);text-decoration:none;} .toc li{margin:4px 0;} figure{margin:0 0 30px;} figure img{width:100%;border-radius:12px;display:block;} figcaption{color:var(--muted);font-size:13px;margin-top:8px;text-align:center;} table{width:100%;border-collapse:collapse;margin:12px 0 8px;font-size:14px;line-height:1.7;} thead th{background:var(--navy);color:#fff;text-align:left;padding:10px 12px;} tbody td{border-bottom:1px solid var(--line);padding:10px 12px;vertical-align:top;} .table-note{color:var(--muted);font-size:14px;margin:0 0 10px;} .risk{background:#FFF8E7;border:1px solid var(--gold-bright);border-radius:10px;padding:14px 18px;} .update{background:#F7F9FC;border:1px solid var(--gold-bright);border-left:4px solid var(--gold-bright);border-radius:10px;padding:14px 18px;margin:0 0 30px;} .sources{font-size:13px;color:var(--muted);line-height:1.9;} .sources h2{font-size:15px;} .sources a{color:var(--muted);} footer{text-align:center;color:var(--muted);font-size:12px;padding:26px 20px 40px;border-top:1px solid var(--line);} footer b{color:var(--gold);} @media (max-width:480px){h1{font-size:22px;}main{padding:26px 16px 40px;}} .layout{max-width:1080px;margin:0 auto;display:grid;grid-template-columns:1fr 300px;gap:36px;padding:36px 22px 60px;} .layout main{max-width:none;margin:0;padding:0;} .side{align-self:start;position:sticky;top:24px;display:flex;flex-direction:column;gap:24px;} .widget{border:1px solid var(--line);border-radius:12px;padding:18px;} .widget h3{font-size:16px;color:var(--navy);margin:0 0 12px;padding-left:10px;border-left:4px solid var(--gold-bright);} .widget ul{margin:0;padding-left:18px;} .widget li{margin:6px 0;font-size:14px;line-height:1.7;} "
+  },
+  {
+   "url": "https://www.chaincatcher.com/article/2313170",
+   "status": 200,
+   "text": "CertiK：2026 年 Web3 安全损失达 96.2 亿美元，创历史新高 - ChainCatcher 扫码下载 首页 快讯 深度 日历 数据 发现 BTC $45,331.82 +1.52% ETH $1,451.38 +5.09% BNB $439.33 +1.63% XRP $0.7722 +4.97% SOL $56.34 +3.28% TRX $0.2788 -0.28% DOGE $0.0463 +4.58% ADA $0.1301 +8.01% BCH $181.54 +2.06% LINK $7.58 +8.54% HYPE $63.05 -3.09% AAVE $92.30 +4.96% SUI $0.5706 +7.78% XLM $0.1201 +5.72% ZEC $659.38 +1.54% AAPL $329.82 +0.93% AMZN $258.52 +3.09% GOOGL $277.02 +3.63% MSFT $439.03 +3.21% META $699.34 +2.83% NVDA $134.38 +7.70% TSLA $373.41 +1.92% SNDK $90.31 -2.13% INTC $57.03 +5.73% SPCX $150.79 +2.09% MU $797.86 -1.27% AMD $493.00 +7.51% BTC $45,331.82 +1.52% ETH $1,451.38 +5.09% BNB $439.33 +1.63% XRP $0.7722 +4.97% SOL $56.34 +3.28% TRX $0.2788 -0.28% DOGE $0.0463 +4.58% ADA $0.1301 +8.01% BCH $181.54 +2.06% LINK $7.58 +8.54% HYPE $63.05 -3.09% AAVE $92.30 +4.96% SUI $0.5706 +7.78% XLM $0.1201 +5.72% ZEC $659.38 +1.54% AAPL $329.82 +0.93% AMZN $258.52 +3.09% GOOGL $277.02 +3.63% MSFT $439.03 +3.21% META $699.34 +2.83% NVDA $134.38 +7.70% TSLA $373.41 +1.92% SNDK $90.31 -2.13% INTC $57.03 +5.73% SPCX $150.79 +2.09% MU $797.86 -1.27% AMD $493.00 +7.51% 首页 文章 快讯 专题 专栏 知识库 日历 市场 图表 活动 工具导航 首页 快讯 CertiK：2026 年 Web3 安全损失达 96.2 亿美元，创历史新高 CertiK：2026 年 Web3 安全损失达 96.2 亿美元，创历史新高 2026-12-15 22:16:44 12月15日，CertiK 发布《CertiK Hack3D：2026年度报告》。数据显示，截至12月14日，全球 Web3 领域共发生 850 起安全事件，累计损失约 96.2 亿美元，较 2025 年全年增长 149.3%，创历史新高。 其中，10 月 29 日发生的币安被盗事件占统计期内总损失的近三分之二。即便分别剔除 2026 年的币安事件和 2025 年的 Bybit 事件，损失金额仍增长 33.9%。此外，钱包及私钥被盗造成约 9.82 亿美元损失，成为仅次于漏洞利用的第二大损失来源。 报告还指出，多起重大安全事件暴露出交易授权及签名系统的安全隐患。着眼于数字资产的长期安全，CertiK 持续开展后量子密码学（PQC）研究，并推出后量子密码学追踪看板，追踪各区块链网络的抗量子迁移进展。 解读 来源 链捕手ChainCatcher提醒，请广大读者理性看待区块链，切实提高风险意识，警惕各类虚拟代币发行与炒作， 站内所有内容仅系市场信息或相关方观点，不构成任何形式投资建议。如发现站内内容含敏感信息，可点击 “举报” ，我们会及时处理。 关联标签 安全事件 CertiK 相关阅读 Telos：确认 EVM 遭遇安全事件，相关服务及流动性暂时下线 2026-12-17 14:57 Bybit Card 第三方支付处理商 Thredd 遭安全事件：部分用户信息泄露 2026-12-17 01:54 Chainflip 公布金库被盗事件赔付顺序 2026-12-16 00:30 Etherscan 披露部分服务器遭漏洞利用 2026-12-14 15:02 关联标签 安全事件 CertiK Copyright © 2023 关于我们 媒体资源 申请专栏 商务合作 隐私政策 风险提示 招聘 琼ICP备2021009392号 琼ICP备2021009392号 ChainCatcher 与创新者共建Web3世界 打开App"
+  }
+ ]
+}

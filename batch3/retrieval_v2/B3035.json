@@ -1,0 +1,25 @@
+{
+ "id": "B3035",
+ "query": "作者已把 aleph-tx 开源发布（欢迎借鉴交流）。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D018",
+   "url": "https://raw.githubusercontent.com/AlephTX/aleph-tx/main/LICENSE",
+   "score": 26.313,
+   "excerpt": "MIT License\n\nCopyright (c) 2026 AlephTX\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n"
+  },
+  {
+   "doc_id": "D015",
+   "url": "https://raw.githubusercontent.com/AlephTX/aleph-tx/main/AGENTS.md",
+   "score": 26.165,
+   "excerpt": "# AlephTX engineering guide\n\n## Sensitive data and Git\n\nKeep credentials, private account and runtime records, and uncertain artifacts\nout of Git and tool output. Use synthetic or irreversibly redacted fixtures.\nReview explicit paths before staging, staged blobs before committing, and every\noutgoing commit before pushing. On a finding, stop the push or unstage the\naffected paths and preserve local evidence. Report paths, categories, line\nnumbers, and commit IDs. Commit and push only when requested for the change.\nVerify the destination and use a Conventional Commit subject.\n\n## Working boundaries\n\nUse offline tests and replay by default. Orders, cancellations, deployments,\nrestarts, and account or recovery changes require explicit authorization.\nRead the [trading runbook](docs/LIVE_TRADING.md) and the route's own runbook\nbefore operating a runner; `make trade MODE=check` validates only the\n`lighter_inventory_mm` profile, so other runners need their own `--check`,\n`--shadow` and `--canary-preflight`.\nKeep sealed research holdouts W41–W43 inaccessible during development.\n\nPreserve local changes and runtime evidence. Check the ignored\n`AGENT_HANDOFF.md` for locks and pending work. Update its live state and newest\n10 entries after milestones, archiving overflow under `.agent-state/archive/`.\n\nStart with the [README](README.md) for current capabilities and entry points.\n"
+  },
+  {
+   "doc_id": "D014",
+   "url": "https://github.com/AlephTX/aleph-tx",
+   "score": 25.769,
+   "excerpt": "GitHub - AlephTX/aleph-tx: Perpetual futures trading software by AlphaWink: multi-venue order book capture, arrival-ordered replay and supervised execution in Rust and Go. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Commun"
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "tweet_id": "2133149134169497785",
+ "screen": "ggboy16888",
+ "query": "我靠，独立游戏开发者的好消息啊！已经 140 万人装了，GitHub 上 1.3 万星。  🔥 这个库叫 awesome-gamedev-agent-skills，是一套游戏开发 Agent 技能集合。支持 Godot、Unity、Unreal 等引擎，喂给 AI 编码工具，它就懂游戏开发规范，写代码稳不少，Game Jam 神器。  https://t.co/QAmjJvPkF9 https://t.co/Lc1AV5UTZ1",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T15:06:04+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Game Development Agent Skills for AI Coding Agents",
+   "url": "https://gamedev-skills.github.io/awesome-gamedev-agent-skills",
+   "snippet": "# Game dev skills for your AI coding agent"
+  },
+  {
+   "title": "GitHub - gamedev-skills/awesome-gamedev-agent-skills: Make games with your AI coding agent: 79 game-dev skills and a router for Godot, Unity, Unreal, Roblox, three.js, Phaser and 6 more engines. Check",
+   "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+   "snippet": "## README.md"
+  },
+  {
+   "title": "Releases · gamedev-skills/awesome-gamedev-agent-skills · GitHub",
+   "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/releases",
+   "snippet": "# Releases"
+  },
+  {
+   "title": "Release v2.0.0: make games with your AI coding agent · gamedev-skills/awesome-gamedev-agent-skills",
+   "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/releases/tag/v2.0.0",
+   "snippet": "## Make games with your AI coding agent, in the engine you already use"
+  },
+  {
+   "title": "gamedev-skills/awesome-gamedev-agent-skills/CHANGELOG.md",
+   "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/CHANGELOG.md",
+   "snippet": "- Unity 6.7 LTS is the baseline for new Unity projects; 6.3 LTS stays supported for existing"
+  },
+  {
+   "title": "gamedev-skills/awesome-gamedev-agent-skills/evals/RESULTS.md",
+   "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/evals/RESULTS.md",
+   "snippet": "# Eval results (2026-11-11)"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://gamedev-skills.github.io/awesome-gamedev-agent-skills",
+   "status": 200,
+   "text": "Game Development Agent Skills for AI Coding Agents Skip to main content gamedev-skills Skills Engines Install Search skills / GitHub Skills Engines Install How it picks skills GitHub Game dev skills for your AI coding agent 82 skills · 12 engines · one install New in 3.0: Game Loop builds a playable game from a rough idea and playtests it. $ npx skills add gamedev-skills/ awesome-gamedev-agent-skills -y Copy 15.5k stars on GitHub 1.8M skill installs Works with and more Just ask. It picks the right skills. Your agent reads the request, spots your engine and loads only the skills that fit, out of all 82. Double jump in Godot Unity RPG inventory Roguelike dungeon Puzzle in Ebitengine Ship to itch.io Add a double jump to my Godot player Loading 2 skills for Godot Godot 2D movement Platformer run and jump, top-down 8-direction motion, slopes and one-way platforms with a headless landing test Genre Platformer Designs 2D platformer movement and levels The other 80 skills stay unloaded until a task needs them. Pick your engine Godot 4.8 16 skills Unity 6.7 LTS 9 skills Roblox 8 skills Unreal Engine 5.9 6 skills three.js r187 3 skills Phaser 4.3 2 skills Ebitengine 2.10.7 1 skill PixiJS 8.23 1 skill Bevy 0.20 1 skill pygame-ce 2.5.8 1 skill LÖVE 11.5 1 skill Defold 1.14.2 1 skill 16 skills Any engine AI, saves, shaders, camera, audio and game feel 9 skills Genres Platformers, roguelikes, RPGs, tower defense and more 6 skills Workflows Game Loop, jams, prototypes, Steam and itch.io All 82 skills Search / Godot 16 2D movement 3D essentials Animation Audio C# / .NET Export & builds GDScript GDScript headless testing Multiplayer Nodes & scenes Physics Resources Shaders Signals & groups TileMap UI / Control nodes See all Unity 9 Animation Build pipeline Build size C# scripting Input System NavMesh Physics ScriptableObject architecture 2D tilemap See all Unreal 6 Behavior Trees, EQS and StateTree Blueprints C++ gameplay Enhanced Input Niagara VFX Packaging & cooking See all Ebitengine 1 Ebitengine game See all Web engines 7 Phaser 4 arcade physics Phaser 4 core PixiJS 8 rendering for games three.js glTF loading three.js materials and lighting three.js scene setup Browser game playtesting See all Other engines 12 Bevy ECS Defold core LÖVE core pygame core Roblox characters Roblox DataStores Roblox Luau scripting Roblox networking Roblox physics Roblox simulator economy Roblox Studio workflow Roblox UI See all Any engine 16 Behavior trees and utility AI Audio design Camera systems Create game assets Dialogue systems Game AI architecture Game feel Game UI/UX Game Visuals Input systems Level design Performance optimization Physics tuning Procedural generation Save systems Shader programming See all Genres 9 Card game FPS shooter Platformer Puzzle Roguelike RPG Survival crafting Tower defense Visual novel See all Workflows 6 Game docs Game jam Game Loop itch.io publish Prototype fast Steam publish See all Teach your agent game dev. $ npx skills add gamedev-skills/ a"
+  },
+  {
+   "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+   "status": 200,
+   "text": "GitHub - gamedev-skills/awesome-gamedev-agent-skills: Game dev agent skills for Claude Code, Codex, Cursor and more. 82 game development skills for Godot, Unity, Unreal, Bevy, Phaser, three.js, Roblox and 5 more engines, with a router that picks what your project needs. Game Loop turns a rough idea into a playable game and refines it through playtests. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} gamedev-skills awesome-gamedev-agent-skills Repository navigation Code Issues 7 ( 7 ) Pull requests 12 ( 12 ) Actions Projects Security and quality Insights More items awesome-gamedev-agent-skills Public Notifications You must be signed in to change notification settings Fork 1.7k ( 1.7k ) Star 16k ( 16k ) You must be signed in to star a repository About Game dev agent skills for Claude Code, Codex, Cursor and more. 82 game development skills for Godot, Unity, Unreal, Bevy, Phaser, three.js, Roblox and 5 more engines, with a router that picks what your project needs. Game Loop turns a rough idea into a playable game and refines it through playtests. gamedev-skills.github.io/awesome-gamedev-agent-skills/ Topics agent-skills awesome-list bevy claude-code codex cursor game-dev game-development gamedev gemini-cli github-copilot godot godot-engine kiro phaser r"
+  },
+  {
+   "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/releases",
+   "status": 200,
+   "text": "Releases · gamedev-skills/awesome-gamedev-agent-skills · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} gamedev-skills awesome-gamedev-agent-skills Repository navigation Code Issues 7 ( 7 ) Pull requests 12 ( 12 ) Actions Projects Security and quality Insights More items Releases Tags On this page Awesome GameDev 3.0.1 — Meet Game Loop Awesome GameDev 3.0 — Game Loop v2.0.0: make games with your AI coding agent v1.1.0: cross-engine disciplines + broader agent support v1.0.0: chore: trim internal/redundant docs Collapse sidebar Releases --> Releases · gamedev-skills/awesome-gamedev-agent-skills Awesome GameDev 3.0.1 — Meet Game Loop Awesome GameDev 3.0.1 — Meet Game Loop Latest Latest Compare Choose a tag to compare Sorry, something went wrong. Filter Loading Sorry, something went wrong. Uh oh! There was an error while loading. Please reload this page . No results found View all tags AbhishekBarali released this 14 Dec 20:06 v3.0.1 3c9662a This commit was created on GitHub.com and signed with GitHub’s verified signature . GPG key ID: B5690EEEBB952194 Verified Learn about vigilant mode . Your AI coding agent can be your first playtester. Give Game Loop a rough idea and it can choose an engine, build a playable game and try the controls. Each playtest hel"
+  }
+ ]
+}

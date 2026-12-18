@@ -1,0 +1,51 @@
+{
+ "id": "B3037",
+ "query": "MoneyPrinterTurbo 的 GitHub star 已经超过 10 万。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:22:38+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "MoneyPrinterTurbo (harry0703): A pragmatic LLM-to… | GitRank",
+   "url": "https://gitrank.cc/en/repo/harry0703/MoneyPrinterTurbo",
+   "snippet": "harry0703/MoneyPrinterTurbo"
+  },
+  {
+   "title": "MoneyPrinterTurbo (harry0703/MoneyPrinterTurbo)",
+   "url": "https://ossradar.net/repo/harry0703/MoneyPrinterTurbo",
+   "snippet": "# MoneyPrinterTurbo (harry0703/MoneyPrinterTurbo)"
+  },
+  {
+   "title": "MoneyPrinterTurbo — Open-Source AI Tool (2026)",
+   "url": "https://pickopensource.com/project/moneyprinterturbo",
+   "snippet": "MoneyPrinterTurbo logo"
+  },
+  {
+   "title": "harry0703/MoneyPrinterTurbo: An automated AI workflow tool… | RepoRadar",
+   "url": "https://reporadar.spreix.com/repos/harry0703/MoneyPrinterTurbo",
+   "snippet": "# [harry0703](https://github.com/harry0703) / MoneyPrinterTurbo Public"
+  },
+  {
+   "title": "harry0703/MoneyPrinterTurbo",
+   "url": "https://gitdiscover.org/repositories/harry0703/MoneyPrinterTurbo",
+   "snippet": "# harry0703/MoneyPrinterTurbo"
+  },
+  {
+   "title": "MoneyPrinterTurbo Review, Pricing & Alternatives 2026 | AI Indigo",
+   "url": "https://aiindigo.com/tool/moneyprinterturbo",
+   "snippet": "# MoneyPrinterTurbo"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://gitrank.cc/en/repo/harry0703/MoneyPrinterTurbo",
+   "status": 200,
+   "text": "MoneyPrinterTurbo (harry0703): A pragmatic LLM-to… | GitRank Git Rank Rankings Chronicle Categories Artificial Intelligence Local models, AI agents, inference and RAG Skills & Plugins Skills, MCP servers, agent plugins and rules Media & Images Video editing, image tools, audio and photo libraries Productivity Notes, documents, collaboration and everyday automation Developer Tools Editors, API clients, frameworks and terminal tools Systems & Services Databases, networking, infrastructure and operating systems Learning Resources Roadmaps, tutorials, books and resource collections Games & Creative Open games, emulators, creative coding and playful projects Alternatives Collections 中文 Git Rank 中文 Rankings Chronicle Domains Alts Radar Back to discovery GitRank / Media & Images / MoneyPrinterTurbo README badge GitRank live score card Open SVG Compact badge Full score card Light Dark Score 7d Velocity Domain Tier Dynamic SVG · follows GitRank data updates · links to project details Select format: Markdown HTML SVG Image URL For GitHub README.md & Markdown editors [![harry0703/MoneyPrinterTurbo on GitRank](https://gitrank.cc/api/badge/harry0703/MoneyPrinterTurbo.svg?type=card)](https://gitrank.cc/en/repo/harry0703/MoneyPrinterTurbo/) Copy badge code Share on X Copy HN/Reddit link Save project Share harry0703 MoneyPrinterTurbo B GitRank 76 /100 Recently maintained A pragmatic LLM-to-FFmpeg short-video pipeline: script generation, stock footage search, TTS and subtitle burn-in in one WebUI/API. Real value is the glued workflow, not magic output quality. Open on GitHub Compare vs ArcReel Commercial Safe SemVer / Tag Active today Media & Images Web apps Text to speech Video tools Workflow automation Video editing & conversion Stars 149,487 Forks 16.2% 24,144 7-day growth +901 Language MIT Python div:empty)]:hidden\"> AI Architect Deep Review Independent review grounded in real README, root tree, and top Open Issues Architect Curated Architect Verdict A pragmatic LLM-to-FFmpeg short-video pipeline: script generation, stock footage search, TTS and subtitle burn-in in one WebUI/API. Real value is the glued workflow, not magic output quality. Irreplaceability 22 /30 Usability 19 /25 Engineering 18 /25 Vitality 17 /20 Verified Strengths End-to-end chain: LLM script, keyword extraction, stock footage matching, TTS voiceover, subtitle burn-in via FFmpeg Ships WebUI, REST API and CLI entrypoints with Docker, GPU and release compose files Multi-provider LLM config via config.toml, so you can swap models without code changes Selection Caveats & Trade-offs README leads with affiliate sponsor banners, and output quality hinges entirely on stock footage plus LLM quality open issues keep asking for local text-to-image/video and custom model providers, revealing real capability gaps. Quickstart & Prerequisites Needs Python 3.11+ or Docker, plus an LLM API key and a Pexels key in config.toml first run with image pull and deps is roughly 10-20 minutes, CPU-only works but rend"
+  },
+  {
+   "url": "https://ossradar.net/repo/harry0703/MoneyPrinterTurbo",
+   "status": 200,
+   "text": "MoneyPrinterTurbo: +808 stars this week · OSS Radar OSS Radar Leaderboard New ★ Watchlist Sponsor About ◐ System ← Back Home / Categories / LLM tooling / MoneyPrinterTurbo harry0703 / MoneyPrinterTurbo Generate HD short videos from a topic or keyword with an automated AI workflow. Why it matters: useful plumbing for shipping LLM-powered features. GitHub description: 利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow. View on GitHub ☆ Watch Share Compare Stars 150k Last 24h +114 Last 7 days +808 Forks 24k Related repos All MoneyPrinterTurbo alternatives → AutoClip zhouxiaoka/autoclip +689 stars this week open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. lumreels lumtekvn/lumreels +186 stars this week Text to vertical video in 160+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. popost PopostAI/popost +3.3k est. stars this week Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable… rea-video JuneYaooo/rea-video +2k stars this week Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. Who it's for Creators and developers who want to produce short vertical videos from a topic or keyword without editing by hand, including people automating video production through an API or CLI. Generate a complete short video from a topic: script, stock footage, subtitles, and background music Batch-produce multiple finished videos from a list of topics Plug video generation into an automated pipeline via its API or CLI Star history GitHub stars over time. A steeper line means the repo is gaining attention faster. Last 48 hours · + 3k stars Daily, since Nov 17, 2026 · 144k → 150k × Catch the next breakout repo early The 10 fastest-rising open-source AI & dev tools, one email every day. Email address Subscribe Top 10 rising repos, one email every day. Free, unsubscribe anytime. Discussed on Hacker News Hacker News is a popular tech discussion site. 1 story links to this repo, with 2 upvotes (points) in total. Show HN: Generate short videos with one click using AI LLM 2 points · 0 comments · Nov 15, 2024 Maintainer? Add the badge to your README Shows your live OSS Radar rank and links back here. Updates hourly. How the badge works . [![Trending on OSS Radar](https://ossradar.net/badge/harry0703/MoneyPrinterTurbo)](https://ossradar.net/repo/harry0703/MoneyPrinterTurbo) Copy Markdown <a href=\"https://ossradar.net/repo/harry0703/MoneyPrinterTurbo\"><img src=\"https://ossradar.net/badge/harry0703/MoneyPrinterTurbo\" alt=\"Trending on OSS Radar\"></a> Copy HTML About MoneyPrinterTurbo harry0703/MoneyPrinterTurbo is a Python project in the LLM tooling category, created 3 years ago. It has 150k GitHub stars and 24k forks, and gained +808 stars over the last"
+  }
+ ]
+}

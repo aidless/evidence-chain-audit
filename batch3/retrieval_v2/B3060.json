@@ -1,0 +1,25 @@
+{
+ "id": "B3060",
+ "query": "这是一套开源系统，所有功能、整个流程都已开源。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D026",
+   "url": "https://x.com/czzzzzzJ_/article/2122266042491642027",
+   "score": 26.567,
+   "excerpt": "被问爆的 AI 自媒体工作台，我直接开源了：一个人管 7 个平台的发布 + 监控系统｜麦田 | 麦当mdldm (@czzzzzzJ_) on X 被问爆的 AI 自媒体工作台，我直接开源了：一个人管 7 个平台的发布 + 监控系统｜麦田 麦当mdldm @ czzzzzzJ_ Nov 16 8 min read 175 405 2.2K 495K 我一个人，管着七个平台。 B站、抖音、小红书、视频号、YouTube、X，再加上我自己的知识站。每期视频都要发一遍，每个平台的数据每天都要看一遍。 前几天我随手在推上发了一张自己工作台的截图，就是我管这七个平台用的那个页面，本来就是想晒一下。结果评论和私信里问得最多的居然是同一句话：这个界面怎么做的，能不能给我一份。 还有好多朋友说，就是喜欢这个审美，喜欢这个样式。 说实话我挺意外的。那行吧，既然大家喜欢，干脆开源。 它叫麦田。 名字没什么讲究，就是我自己天天在里面「种内容、收数据」。 我是一个自媒体博主，自己还有一个知识站，平时主要做长视频。同一条视频，要发到六个平台，每个平台的素材、文案、发布形式都不一样。以前一期视频全部发完，要花我一个小时左右。现在 Agent 写文案、插件去填、麦田盯着，我要做的基本只剩一件事：国内那四家，最后自己点一下发布。 所以它其实是一套东西：自动化发布，加上运营监控，加上流量监控。 如果你也在做内容，想做多平台分发，或者手里已经有好几个平台的账号，想把数据放在一起盯着看，希望我这套东西能帮上你一点。 省流版 ：所有功能、整个流程，已经全部开源了。懒得看的直接拿走： - 麦田 https://github.com/CzzzzzzJ/mdldm-maitian - 麦田发布助手（Chrome 插件） https://github.com/CzzzzzzJ/mdldm-maitian-publisher - 一行安装：bash -c \"$(curl -fsSL https://raw.githubusercontent.com/CzzzzzzJ/mdldm-maitian/main/scripts/install.sh )\" 想知道它到底能干嘛，接着往下看。 中间是粉丝：七个平台加起来一共多少粉，今天、近 7 天、近 30 天各涨了多少。柱子是每天的净增，发视频的日子会标出来，哪一期带粉了，一眼就看得到。 右边这块我最喜欢，它直接用人话告诉我：这周哪个平台涨粉最多，这一期发布当天有没有带来额外涨粉，哪个平台互动率最高。不用我自己去算。 这一期到底行不行？ 点进任何一期，能看到它在每个平台的状态、链接和播放走势。 这里最有用的是复盘。发布后第 1、3、7 天，麦田各给我推一次，而且是拿同一天比同一天。 为什么要这么比？新视频才发了一天，你拿它去跟老视频攒了好几天的播放比，那永远是输的。同一天对同一天，才看得出这一期到底行不行。我上一期发出去一天两万两千多播放，是上一期同一天的六倍，看到的时候还挺开心的。 哪个平台值得我花力气？ 转化页，哪个渠道带来了多少注册、会员、收入，每一期从播放到注册、到会员、到收入，一层一层的漏斗。这一块为什么对我这么重要，下一节细说。 除了这三块，还有几个页面是日常用的：日历，看上周到未来两周排了哪些内容；流量，看每一期在每个平台的播放和互动；档案和系统"
+  },
+  {
+   "doc_id": "D027",
+   "url": "https://xtracticle.com/czzzzzzJ_/status/2122266042491642027",
+   "score": 25.743,
+   "excerpt": "被问爆的 AI 自媒体工作台，我直接开源了：一个人管 7 个平台的发布 + 监控系统｜麦田 — 麦当mdldm (@czzzzzzJ_) | Xtracticle Xtracticle X Article Downloader Download X (Twitter) articles, threads and posts as PDF, Markdown, EPUB or text — free, no login. Watch the 30-second demo 0:34 Extract Tip: change x.com to xtracticle.com in any post link to open it here. Add to Chrome — free Add to Edge — free Export bookmarks Save posts and export your bookmarks right on X. Not now 被问爆的 AI 自媒体工作台，我直接开源了：一个人管 7 个平台的发布 + 监控系统｜麦田 by 麦当mdldm ( @czzzzzzJ_ ) · November 16, 2026 · 6 min read 我一个人，管着七个平台。 B站、抖音、小红书、视频号、YouTube、X，再加上我自己的知识站。每期视频都要发一遍，每个平台的数据每天都要看一遍。 前几天我随手在推上发了一张自己工作台的截图，就是我管这七个平台用的那个页面，本来就是想晒一下。结果评论和私信里问得最多的居然是同一句话：这个界面怎么做的，能不能给我一份。 还有好多朋友说，就是喜欢这个审美，喜欢这个样式。 说实话我挺意外的。那行吧，既然大家喜欢，干脆开源。 它叫麦田。 名字没什么讲究，就是我自己天天在里面「种内容、收数据」。 我是一个自媒体博主，自己还有一个知识站，平时主要做长视频。同一条视频，要发到六个平台，每个平台的素材、文案、发布形式都不一样。以前一期视频全部发完，要花我一个小时左右。现在 Agent 写文案、插件去填、麦田盯着，我要做的基本只剩一件事：国内那四家，最后自己点一下发布。 所以它其实是一套东西：自动化发布，加上运营监控，加上流量监控。 如果你也在做内容，想做多平台分发，或者手里已经有好几个平台的账号，想把数据放在一起盯着看，希望我这套东西能帮上你一点。 省流版 ：所有功能、整个流程，已经全部开源了。懒得看的直接拿走： 麦田 https://github.com/CzzzzzzJ/mdldm-maitian 麦田发布助手（Chrome 插件） https://github.com/CzzzzzzJ/mdldm-maitian-publisher 一行安装：bash -c \"$(curl -fsSL https://raw.githubusercontent.com/CzzzzzzJ/mdldm-maitian/main/scripts/install.sh)\" 想知道它到底能干嘛，接着往下看。 中间是粉丝：七个平台加起来一共多少粉，今天、近 7 天、近 30 天各涨了多少。柱子是每天的净增，发视频的日子会标出来，哪一期带粉了，一眼就看得到。 右边这块我最喜欢，它直接用人话告诉我：这周哪个平台涨粉最多，这一期发布当天"
+  },
+  {
+   "doc_id": "D033",
+   "url": "https://www.bilibili.com/video/BV1itWu6EEy9/",
+   "score": 15.695,
+   "excerpt": "5 款 Skill 拆解 06:38 Grok Bot 入门：从零搭你的 AI Agent 12:07 11 分钟用 Claude Code 搭你的首个 AI Agent 10:55 谷歌官方课：设计智能体系统的三种方式 09:05 2027 年 31 个改变生活的 Claude 用法 14:26 DeepSeek 接上 REA，逆向重建应用太猛了 06:50 AI建站教程｜5个关键模式，廉价感全消 11:19 Anthropic 给 Fable 5.2 的十条提示词新规 10:42 别再为 AI 付订阅了：5 个更强的开源替代 14:56 CapCut 插件进 ChatGPT：用提示词剪视频 08:22 重度用户如何让 Claude 额度撑过一周 10:10 Grok Bot 能做什么：30种用法盘点 14:03 Meta Muse 更新：Spaces 把聊天收成仪表盘 17:44 ChatGPT 在 Word 里怎么用？看完你就能知道 05:03 Anthropic 给 Claude 新加了 Whiteboard、Sheets 和 Data 09:49 这次 Claude 更新全变了（手机上的 Claude Code） 12:32 删掉 25 万行后 AI 跑得更顺 45:21 让你的 Claude Code 实时上网取数据 11:55 Anthropic 公布 Fable 5.2 的提示词写法 13:21 DeepSeek + REA：43 美分复刻 3D 网站 07:51 Grokbot：零代码做 App，还能替我砍价 48:34 Fable 5.2 做游戏实测：成本、提示词与画质技巧 16:17 Taste Skill 作者公开完整 AI 设计工作流 15:23 Matt Pocock 主仓库模式：让 Agent 跨所有仓库工作 08:56 AI 编程必会的 Git 入门课（超简单） 13:25 程序员必看 Skills：把PR从手动变成自动化 07:58 大家都在学的 Fable 5.2 设计工作流 16:22 DeepSeek + REA 用开源模型复刻 Claude Code 26:56 n8n Nod 教程：免费开源，搭一个 24 小时在线的常驻智能体 12:37 ChatGPT/Work/Codex/Dots 一次讲清该用哪个 09:22 ChatGPT + CapCut 全流程拆解｜45 秒开场 08:32 10 分钟掌握用 Claude 做数据分析 08:51 给我 13 分钟，让你把 Claude 用得出奇地好 12:34 Claude Code 动效 Skill：260 个动画一次装好 12:17 程序员收藏：看懂 Claude Code 的 Code Mode 14:47 Claude Code 改造电视：广告全关，自建主界面 09:27 3 个免费设计 Skill，让 Claude 的 UI 更有质感 13:27 66种影片风格，Claude Code 逐帧用代码画出来 03:29 我用 GrokBot 替掉整个团队（重大更新） 18:13 DeepSeek + REA：克隆任意应用 22:18 Google 一条规则，治好了 Claude Code 的分心病 12:30 Claude Code 团队的 5 个工作习惯"
+  }
+ ]
+}

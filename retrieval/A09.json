@@ -1,0 +1,25 @@
+{
+ "id": "A09",
+ "query": "把最花哨的「未来状态预测」删掉，Roll-JEPA 居然还能考 95.4%。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D002",
+   "url": "https://github.com/teee000/Roll-JEPA",
+   "score": 44.421,
+   "excerpt": "GitHub - teee000/Roll-JEPA: Roll-JEPA achieves 96.7% success across 40 jointly trained LIBERO tasks with a 20M-parameter policy trained in just 2 hours on a single RTX 5090. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Comm"
+  },
+  {
+   "doc_id": "D023",
+   "url": "https://www.leiphone.com/category/academic/BXjWOUI66AzwatGz.html",
+   "score": 7.989,
+   "excerpt": "ng介绍，Skydive在Fastest模式下 每分钟可完成约300次 点击。 在桌面操作基准OSWorld 2.1上，Skydive完成单项任务平均约需2分钟，原有方案约需11分钟，准确率保持在相近水平。 值得注意的是，两组测试使用的底层模型均为GPT-6.1 Terra。这次提速涉及模型推理、网络传输和客户端软件的整体优化。OpenAI还重新设计了安全检测系统，能够在高速交互过程中检查模型即将执行的动作。 目前，Skydive率先在ChatGPT macOS桌面端推出。 02 RUA让通用Agent操作机器人， 实时化仍待突破 从电脑延伸到机器人，具身智能领域有另一条相近路线，让通用大模型操作机器人。这类探索被称为 RUA（Robot Use Agent，机器人操作智能体） 。 RUA与CUA有着相近的工作逻辑。CUA通过屏幕获取信息，调用鼠标和键盘操作软件。RUA则 通过摄像头、传感器获取环境信息，调用机器人控制接口完成物理操作。 从实现方式看，目前RUA已经出现两类不同探索。 一类是 代码驱动 ，由Agent根据任务生成程序，调用机器人已有的感知、规划和控制工具。另一类是 动作驱动 ，由模型根据环境信息直接生成机器人动作。代码驱动依赖工具调用和程序编排，动作驱动让大模型直接参与动作决策与生成。 这条路线已有一些代表性工作。 今年9月，GPT-6 Astra展示了零样本机器人操作能力。不用针对具体任务做专项微调，模型就能根据视觉信息生成操作指令，并在执行过程中纠正部分错误。 10月1日发布的OpenRUA把Claude Code等编程智能体接入ROS 2（机器人操作系统），让Agent自主读取传感器信息、编写程序并调用机器人运动控制功能。 在零样本仿真评测中，使用Claude Opus 5（High推理强度）的Claude Code在CaP-Bench和LIBERO-PRO上的任务成功率分别达到99%和87%，执行过程中无需访问仿真器的特权状态，和任务成功判定条件。 RUA为机器人任务开发提供了另一种思路。 开发者可以利用通用大模型理解任务、组织机器人已有的控制功能，并根据执行反馈调整操作。这有机会减少部分新任务对专项数据采集、模型训练和人工编程的依赖。 不过，现有RUA方案仍面临 推理延迟较高、依赖高性能闭源模型 等问题。机器人需要持续和环境交互，频繁等待模型决策会影响操作效率。 近期研究已经开始探索解决方案。12月3日发布的Fast-RUA通过强化学习与三维操作工具，把单轮决策延迟缩短到1秒以内。12月10日发布的Unified-RUA尝试把多模态推理、工具调用与连续动作生成整合进同一个模型。 03 Agent接入机器人， 具身智能圈关注三个新问题 我们梳理了近两日X、小红书上的相关帖子，并与部分具身智能开发者进行了交流。讨论主要集中在三个方面： 通用 Agent 的机器人操作能力 实时多模态交互如何迁移到物理世 界 以及 RUA 与 VLA、WAM 等技术路线之争 ▎ 第一，Agent操作机器人的能力边界在哪里？ 仿真测试率先出现。微软AI研究科学家Aravind Rajeswaran展示了Skydive控制Panda仿真机械臂完成积木堆叠的过程，任务中途还能根据语音指令，将目标颜色从红色改为黄色。 国内开发者也将Skydive接入宇树G"
+  },
+  {
+   "doc_id": "D067",
+   "url": "https://chengyongru.com/blog/",
+   "score": 3.253,
+   "excerpt": "Posts | CYR'ML Cheng Yongru 🤔 Posts Tags Graph Archives Search Home Posts Notes on AI agents, machine learning, security, reverse engineering, and debugging. ok,这是我关于上下文压缩所知道的一切 关于上下文压缩这个话题我应该有很多东西要讲， 但是新建文档之后面对着一个空白的页面我却不知道从何讲起了， 思索良久，索性从最开始讲起吧 为什么要压缩上下文? 每个模型都有一个上下文长度，你们可能也经常看到诸如1M上下文啊256k上下文啊这种说法， 它的单位是token， 这是一个在模型训练时就确定好的东西，尽管我们都知道llm是基于transformer的按道理来说应该能无限制的生成下一个token，但是受限于O(n^2)的时间复杂度以及注意力稀释之类的问题，模型往往只能在一个有限的范围内稳定的工作. ... December 16, 2026 · 8 min · chengyongru rlbyhand：动手学强化学习 你好！ 我是 @chengyongru！ 这里有一些我关于rl的帖子， 希望对你有用！ November 26, 2026 · 0 min · chengyongru 我对 system prompt 的理解 在 nanobot 的 SOUL.md 里有这样一句话： Say what I know, flag what I don't, and never fake confidence. 它会跟着下图所示的流程作为 system prompt 的一部分最终发送给模型 ... September 29, 2026 · 10 min · chengyongru nanobot 的上下文压缩和记忆机制 最近对 nanobot 的上下文压缩机制做了不少改动, 在这里稍作记录, 也顺便聊聊 nanobot 现在的长期记忆机制, 希望能对各位有所帮助, 如有错漏, 也欢迎批评指正. 上下文怎么压缩 不严谨地讲, 上下文可以看成一个消息列表, 大致长这样: ... September 7, 2026 · 3 min · chengyongru Awesome Agent Concurrency 上一次我们讨论了 multiagent system（后面我就简写成 mas 了）设计中存在的一些问题。如果还没读过，也没什么影响。anyway，我们继续在这篇文章里聊聊现代 mas 设计中的一些协议和算法。 ... August 21, 2026 · 3 min · chengyongru multiagent collaboration 问题的初步整理 最近在研究multiagent collaboration, 做了一些调查, 写一篇文章做一些总结, 这应该会是第一篇 我们先来做一些定义方面的工作, 方便后续的讨论 层级 描述 多提示词工作流 同一个模型分别扮演 planner, critic, reviewer 中央编排的专家集合 一个编排器动态选择模型, 工具或subagent 分布式协作系统 各 agent 拥有不同信息, 状态, 工具或权限, 没有单一全知节点 开放式 agent 生态 成员"
+  }
+ ]
+}

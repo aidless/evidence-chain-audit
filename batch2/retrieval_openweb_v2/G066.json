@@ -1,0 +1,51 @@
+{
+ "id": "G066",
+ "query": "这篇论文的核心观点是：手写模型外面那层程序（harness），作为一门手艺，到头了。",
+ "engine": "keenable",
+ "retrieved_at": "2026-12-17T18:07:55+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+   "url": "https://arxiv.org/abs/2612.02442?context=cs.CL",
+   "snippet": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool sui"
+  },
+  {
+   "title": "ModHarness-RL: Recasting Harnesses as Learnable and Evolving Programs for Agentic RL 精读",
+   "url": "https://inkeast.github.io/MessageDaily/posts/2026-11-17-modharness-rl-paper-reading",
+   "snippet": "**不可扩展**：一个有效的 harness 取决于任务领域、训练数据、模型本身和上下文预算四重因素。换个模型、换个预算，最优 harness 就变了——为每种组合手工调一套，是『手工作坊』式的劳动，无法规模化。所以它应该**从数据中自动得出**。 [...] 这就引出论文的核心问题：**如何让 harness 变成可从数据优化的对象，并让它与模型训练同步优化？**"
+  },
+  {
+   "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses 精读",
+   "url": "https://inkeast.github.io/MessageDaily/posts/2026-12-02-freehand-agent-harness-paper-reading",
+   "snippet": "要理解这篇论文，先要明白 **harness（线束/执行框架）** 是什么。大模型本身只是一个\"文本进、文本出\"的函数：你发一段上下文，它回一段文本，然后就停了。而 Agent（智能体）之所以能连续干活——写代码、操作电脑、跑实验——靠的是模型外面套的那层循环软件：把上下文组装好发给模型、执行模型要求的动作、把环境返回的观察结果追加回上下文，如此往复直到任务完成。这层循环软件就叫 [...] 这篇论文的主张就是把这一教训延伸到 harness 层：**harness 里每一处预设，都是\"在模型见到任务之前\"替它做的决定；随着模型越来越擅长利用任务中的实时证据，天平必然翻转——预设从拐杖变成牢笼"
+  },
+  {
+   "title": "权重在练,harness 也在练:脚手架成了可学习程序",
+   "url": "https://aimodeling.com/news/slug/modharness-rl-harness-evolves-with-policy",
+   "snippet": "训练 agent 的强化学习有个不太起眼的怪状态:模型权重每一步都在变,但包在模型外面那层 harness——决定它能看到自己哪些交互记录、什么时候收到提示指导的脚手架——通常是人手写好,从第一步到最后一步一动不动。11 月 13 日,Zelin He 等八位来自宾州州立大学、LinkedIn 和加州大学圣巴巴拉的作者在 arXiv 放出预印本 ModHarness-RL,把这件事翻了出来:harness 不必是死的,它可以写成程序,从训练数据里学出来,再跟着模型一起演化。 ### 手写的 harness 撞上两个矛盾 论文先摆问题。一个有效的 harness 要按任务、数据、模型和上下文预算"
+  },
+  {
+   "title": "Agent Harness 真的死了吗:三组实测数据与数据飞轮",
+   "url": "https://qifeidoc.com/posts/agent-harness-dead",
+   "snippet": "Harness 直译是「马具」——套在马身上的缰绳和车辕。马有力气,但不套上这一套东西,它拉不了车。放到 AI 里,模型就是那匹马,Harness 就是包在模型外面、让它能真正干活的那一层软件。 它管的事很杂:给什么提示词、能用哪些工具、记忆怎么存、对话太长怎么压缩、哪些事要拦住不让做、任务在哪台机器上跑、断了怎么接着跑。你天天用的 Claude Code、Codex、Cursor Agent,说白了都是一个模型加一套 Harness。模型可以换,外面这一层决定了它用起来顺不顺手。 更实用的拆法是分两层: | 层 | 管什么 | 性质 | |---|---|---| | **运行时层(runt"
+  },
+  {
+   "title": "2026-12-02 — Freehand 苦涩的教训来到智能体运行框架：一个 shell、可编辑记忆与计量表 - 每日论文精读",
+   "url": "https://yingwang.github.io/paper-reads/papers/2026-12-02-freehand-bitter-lesson-agent-harnesses",
+   "snippet": "这篇论文讨论的对象不是模型本身，而是包在模型外面的那一层程序。一个大模型智能体要真正去修改代码、操作电脑或者运行科学计算，单有模型是不够的，还需要一段程序负责把上下文发给模型、执行模型要求的动作、再把执行结果送回给模型。这段程序在业内被称为 harness，本文译作「运行框架」。Codex、Claude Code、Gemini CLI 这些常见的命令行工具，本质上就是各家厂商为自家模型配备的运行框架。 过去两年，运行框架这一层的演化方向相当一致，那就是越做越重。系统提示词从几百字增长到几千字，内置工具从三五个增长到二三十个，此外还有运行时插入的提醒、自动触发的上下文压缩、循环检测器与子智能体编"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://arxiv.org/abs/2612.02442?context=cs.CL",
+   "status": 200,
+   "text": "[2612.02442] Freehand: The Bitter Lesson Comes to Agent Harnesses Skip to main content Search Submit Donate Log in Search arXiv Press Enter to search · Advanced search --> Computer Science > Artificial Intelligence arXiv:2612.02442 (cs) [Submitted on 1 Dec 2026 ( v1 ), last revised 9 Dec 2026 (this version, v2)] Title: Freehand: The Bitter Lesson Comes to Agent Harnesses Authors: Zezi Zeng , Yuke Zhao , Muzhao Tian , Yifan Yang , Qi Dai , Bei Liu , Kai Qiu , Zhaoxin Luo , Ji Li , Rao Fu , Carlos Castro , Shengyu Fu , Bohan Zhuang , Jihua Zhu , Chong Luo View a PDF of the paper titled Freehand: The Bitter Lesson Comes to Agent Harnesses, by Zezi Zeng and 14 other authors View PDF HTML (experimental) Abstract: The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool suites and timeouts fix how to act, and threshold compaction decides what to remember -- and every such decision is fixed before the model has seen the task. For weaker models these presets are a crutch; for frontier models they become a cage. We introduce Freehand, a general-purpose harness built on one rule: give the model a shell, its own memory, and a meter -- and let it decide everything else. Across five domains and three frontier model families, Freehand is better, cheaper, and faster at the same time. It outscores the first-party harness of every model (Codex, Claude Code, and Gemini CLI) in all 11 settings, by 5.1 points on average at 45% lower cost, and runs fastest on average: in a controlled side-by-side rerun, each of the other harnesses takes 17-62% longer. It also outperforms OpenCode, Pi, DeepSeek Harness, and a bash-only harness that still fixes its workflow and timeouts, while with lower-tier models the first-party harnesses win again. As models grow stronger, the best harness is the one that decides the least. Code: this https URL Comments: 34 pages, 7 figures, 17 tables Subjects: Artificial Intelligence (cs.AI) ; Computation and Language (cs.CL); Software Engineering (cs.SE) Cite as: arXiv:2612.02442 [cs.AI] (or arXiv:2612.02442v2 [cs.AI] for this version) https://doi.org/10.48550/arXiv.2612.02442 Focus to learn more arXiv-issued DOI via DataCite Submission history From: Zezi Zeng [ view email ] [v1] Tue, 1 Dec 2026 18:59:11 UTC (1,176 KB) [v2] Wed, 9 Dec 2026 16:03:09 UTC (1,012 KB) Full-text links: Access Paper: View a PDF of the paper titled Freehand: The Bitter Lesson Comes to Agent Harnesses, by Zezi Zeng and 14 other authors View PDF HTML (experimental) TeX Source view license Additional Features Audio Summary Current browse context: cs.CL < prev | next > new | recent | 2026-12 Change to browse by: cs cs.AI cs.SE References & Citations SciX Google Scholar Semantic Scholar export BibTeX citation Loading... BibTeX formatted cit"
+  },
+  {
+   "url": "https://inkeast.github.io/MessageDaily/posts/2026-11-17-modharness-rl-paper-reading",
+   "status": 200,
+   "text": "ModHarness-RL: Recasting Harnesses as Learnable and Evolving Programs for Agentic RL 精读 | MessageDaily MessageDaily Posts Archives Tags Home Posts ModHarness-RL: Recasting Harnesses as Learnable and Evolving Programs for Agentic RL 精读 November 17, 2026 · 9 min 论文链接 ： arxiv.org/abs/2611.18533 发表时间 ：2026年11月 机构 ：LinkedIn（核心提出与算力支持）+ Penn State University（一作 Zelin He，实习期间完成）+ UC Santa Barbara。属企业-高校合作：一作为 PSU 学生，在 LinkedIn 实习期间完成本研究；Shiyu Chang 兼职 UCSB。 领域标签 ：cs.AI / Agentic RL / LLM Agent 一、论文背景 # 要读懂这篇论文，需要先弄清三个层层递进的概念：什么是 Agentic RL、什么是 harness、以及为什么『把 harness 变成可学习的程序』是一件值得做的事。 1.1 从 LLM 到 Agentic RL：会自己做事的模型 # 传统的大语言模型（LLM）像一位『一问一答』的顾问：你给一段文字，它回一段文字。而 LLM Agent 把模型变成了『自己动手做事』的执行者——它接到一个任务（比如修一个 bug），然后连续多轮地思考、调用工具（搜索代码、执行 shell 命令、查数据库）、观察结果、再决定下一步，直到任务完成。ReAct 这类经典工作确立了『推理与行动交错』的基本范式，AgentBench 则展示了这种交互在各类环境中的广泛适用性。 Agentic 强化学习（Agentic RL） 就是训练这类 agent 的方法：让环境给出一个可自动验证的奖励（比如 bug 修没修对、SQL 查询结果对不对），用强化学习（RL）直接优化模型参数，使其学会更好地完成多轮交互任务。近年的综述（如 The Landscape of Agentic Reinforcement Learning for LLMs: A Survey ）把它视为从『被动文本生成器』到『嵌入动态环境的自主决策者』的范式转变。本文训练用的 GRPO 算法（Group Relative Policy Optimization）出自 DeepSeekMath：对每个任务采样一组轨迹，用组内奖励的归一化优势来更新策略，是目前开源社区最常用的 agent RL 算法之一。 1.2 Harness：模型外面那层『脚手架』 # 一个 agent 的表现，并不只取决于模型权重。 Harness（脚手架/驾驭层） 指的是包裹在模型外面的工程层，它决定两件事： 模型看到什么 ——多轮交互的完整记录（历史）如何装进有限的上下文窗口； 模型被如何引导 ——什么时候给它附加提示、检查清单、行为规范。 这个概念在软件工程 agent 领域最为成熟。SWE-agent 的经典发现是： agent-计算机接口（ACI）的设计会主导 agent 的表现 ——同样的模型，接上不同的工具界面和历史组织方式，成绩可以差出一大截。直观地说，harness 就像飞机的驾驶舱仪表系统：引擎（模型）再强，如果仪表盘（harness）把关键信息埋在一堆噪音里，飞行员也会迷路。 harness 里有两大类组件与本文直接相关： 上下文管理 ：交互越攒越多，冗长的工具输出会淹没那一点点真正关键的信息。『Lost in the Middle』和 Chroma 的 Context Rot 研究都表明，名义上下文容量 ≠ 可用证据量——塞得越满，模型对中间内容的利用率越差。于是有了 MemGPT（把上下文当操作系统式的分级内存管理）、ReSum（周期性摘要搜索轨迹）这类压缩/记忆方案。 行为引导 ：模型会犯一些反复出现的错误（比如无意义地重复同一个工具调用），于是有了附加指令、接口约束、护栏等引导手段。 1.3 现状的核心缺陷：harness 是『手工写死』的 # 问题来了：现有 Agentic RL 工作里，harness 几乎总是 人工预先写好、训练全程固定不变 。这带来两个挑战（论文原话归纳）： 不可扩展 ：一个有效的 harness 取决于任务领域、训练数据、模型本身和上下文预算四重因素。换个模型、换个预算，最优 harness 就变了——为每种组合手工调一套，是『手工作坊』式的劳动，无法规模化。所以它应该 从数据中自动得出 。 会过时 ：RL 训练中模型行为在不断变化。旧失败模式可能自己消失（RL 自己就能修掉一些错误），新失败模式又会冒出来。训练开始时写的 harness，到训练中后期可能已经不对症。所以 harness 应该 随模型一起演化 ——并且只针对那些模型自己学不会的顽固失败做干预。 这就引出论文的核心问题： 如何让 harness 变成可从数据优化的对象，并让它与模型训练同步优化？ 近期已有一批工作尝试在训练中调整 harness（按预设日程衰减脚手架、交替改写 scaffold 与权重更新、从故障中编辑 harness 模块等），但它们的更新空间要么事先固定、要么绑定在任务特定的 scaffold 上——本质仍是在人工设计的空间里做选择或修补。没有任何工作提供一条通用路径： 从类型化的交互状态中推导出 harness 操作，并与模型一同优化 。这正是 ModHarness-RL 的位置。 二、论文定位和关联工作 # ModHarness-RL 处在两条研究脉络的交汇点上：『训练期间更新 harness/上下文』与『训练期间共演化记忆/技能/提示』。下面按谱系梳理（链接均可核验）。 2.1 谱系一：harness 与上下文的训练期优化 # 这一谱系直接把 harness（或上下文管理）与模型权重放在一起更新，是本文最近的竞品带。 工作 核心思想 与本文的关键区别 HarnessForge （ arxiv:2606.01779 ，本文最强 harness 类基线） LLM 从观测故障中归因，编辑 planning/action/memory 模块，生成可执行 harness，再对齐策略 更新空间绑定在三类固定模块上；本文则是定义在类型化 STATE 上的任意程序，且逐触发器重放验证 Co-Harness （ arxiv:2607.22688 ） harness 与模型权重共同演化 依赖模型在线改写 harness；本文 harness 是确定性程序，无需模型调用即可运行 SIA / WHALE / VACE （论文引用：arxiv:2605.27276 / 2609.00196 / 2609.37105） 交替 scaffold 重写与权重更新 / 简单的联合 harness-权重优化配方 / 验证门控的交替共演化 更新空间事先工程化定义；本文从轨迹数据中推导程序并按失"
+  }
+ ]
+}

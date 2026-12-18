@@ -1,0 +1,51 @@
+{
+ "id": "B3121",
+ "query": "项目由香港科技大学（广州）骆昱宇老师团队发起（README 自述作者为骆昱宇助理教授）。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:32:32+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GitHub - HKUSTDial/Supervisor-Skills: 将博导十年科研经验炼化为可直接调用的 AI 技能。从 Idea 构思到论文投稿，你的 AI 科研副导师。 · GitHub",
+   "url": "https://github.com/HKUSTDial/Supervisor-Skills",
+   "snippet": "# HKUSTDial/Supervisor-Skills"
+  },
+  {
+   "title": "Yuyu Luo (骆昱宇) | HKUST(GZ)",
+   "url": "https://luoyuyu.vip/",
+   "snippet": "logo Yuyu Luo"
+  },
+  {
+   "title": "Data-effective and data-efficient ML – Data Science and Analytics Thrust",
+   "url": "https://dsa.hkust-gz.edu.cn/zh/blog/2024/04/08/data-effective-and-data-efficient-ml",
+   "snippet": "科研项目"
+  },
+  {
+   "title": "蒸馏博导科研经验！港科大骆昱宇老师开源Supervisor-Skills，NeurIPS投稿前一键评审",
+   "url": "https://aiorang.com/article/kOmOhQB.html",
+   "snippet": "# 蒸馏博导科研经验！港科大骆昱宇老师开源Supervisor-Skills，NeurIPS投稿前一键评审"
+  },
+  {
+   "title": "Faculty Profile | HKUST(GZ)",
+   "url": "https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page/LUO-Yuyu/yuyuluo",
+   "snippet": "FAILED"
+  },
+  {
+   "title": "Supervisor-Skills/README.md at main · HKUSTDial ... - GitHub",
+   "url": "https://github.com/HKUSTDial/Supervisor-Skills/blob/main/README.md",
+   "snippet": "# Supervisor-Skills: 将博导十年科研经验，炼化为你的 AI 副导师。"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/HKUSTDial/Supervisor-Skills",
+   "status": 200,
+   "text": "GitHub - HKUSTDial/Supervisor-Skills: 将博导十年科研经验炼化为可直接调用的 AI 技能。从 Idea 构思到论文投稿，你的 AI 科研副导师。 · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} HKUSTDial Supervisor-Skills Repository navigation Code Issues 2 ( 2 ) Pull requests 3 ( 3 ) Actions Projects Security and quality Insights More items Supervisor-Skills Public Notifications You must be signed in to change notification settings Fork 898 ( 898 ) Star 15.1k ( 15.1k ) You must be signed in to star a repository About 将博导十年科研经验炼化为可直接调用的 AI 技能。从 Idea 构思到论文投稿，你的 AI 科研副导师。 Topics ai-research ai-researcher awesome awesome-list phd-research research-skills skills vibe-research Resources Readme License Contributing Contributing Activity Custom properties Stars 15.1k stars Watchers 38 watching Forks 898 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 89 Commits 89 Commits Folders and files Name Name Last commit message Last commit date .github/ workflows .github/ workflows assets assets handbook-en handbook-en handbook handbook others others scripts scripts skills skills .gitignore .gitignore CHANGELOG.md CHANGELOG.md CONTRIBUTING.md CONTRIBUTING.md LICENSE LICENSE README.en.md README.en.md README.md README.md llms.txt llms.txt requirements-lint.txt require"
+  },
+  {
+   "url": "https://luoyuyu.vip/",
+   "status": 200,
+   "text": "Yuyu Luo (骆昱宇) | HKUST(GZ)"
+  }
+ ]
+}

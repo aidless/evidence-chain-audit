@@ -1,0 +1,51 @@
+{
+ "id": "B4097",
+ "query": "“Transformers are officially cooked”——标准 Transformer 架构已经“完蛋/被终结”。",
+ "engine": "exa",
+ "retrieved_at": "2026-12-18T09:41:17+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "The End of Transformers? On Challenging Attention and the Rise of Sub-Quadratic Architectures",
+   "url": "https://arxiv.org/pdf/2510.05364",
+   "snippet": "arXiv:2510.05364. cs.CL. Submitted 2025-10-06. ## Authors Alexander M. Fichtl, Jeremias Bohn, Josefin Kelber, Edoardo Mosca and Georg Groh"
+  },
+  {
+   "title": "LSTM之父劝不动Altman，但Transformer“亲爹”已跑路：一个赛道里卷没意思，无脑scaling也不行 - InfoQ",
+   "url": "https://www.infoq.cn/news/VpQfr4EHzUu3cMOVRsNY",
+   "snippet": "## 从不再研究 Transformer 说起 Llion：虽然我当年参与发明了 Transformer，但幸运的是，可能除了另外七位共同作者外，没有人像我一样在这个领域深耕了这么久。所以我在今年早些时候做了一个决定：大幅减少我在 Transformer 上的研究投入。原因是我强烈感觉到这个领域已经过度饱和了。并不是说 Transformer 已经无事可做，而是我想趁这个机会去做一些完全不同的事情，让自己在研究方向上拥有更多的探索空间。 其实在 Transformer 刚出现那几年，AI 研究的氛围和现在完全不同。现在这种事情已经很难发生了，最大的原因是：我们拥有的研究自由度比过去少了很多。"
+  },
+  {
+   "title": "【Transformer 与注意力机制】58｜后 Transformer 时代：混合架构、记忆瓶颈与推理扩展 | 土法炼钢 · 系统与基础设施",
+   "url": "https://quant67.com/post/transformer/58-future/58-future.html",
+   "snippet": "于是，“Transformer 会不会突然被替代”本身就是个过时问题。真实发生的变化是架构从“每层每 token 都做全量稠密检索”的单体范式，解耦成按层按需分工的混合系统：绝大多数层负责低成本携带压缩状态或局部滑窗，极少数层保留精确全局注意力或压缩潜空间，再把长程推理拆成 Test-Time Compute 串行步长，把知识库和算术外包给外部工具与存储。 | 命题类别 | 已由受控对照 / 数学证明确认的结论 | 仍属开放的研究假说或未经广泛独立复现 | | --- | --- | --- |"
+  },
+  {
+   "title": "红杉资本对谈：Transformer 的天花板到了，AGI 需要会“持续学习”的新架构|算法|大模型|神经网络|jerry|transformer_网易订阅",
+   "url": "https://www.163.com/dy/article/L36U8NS10511N33R.html",
+   "snippet": "2026-07-31 22:40:01 来源: 硅星人 北京 举报  红杉资本最新播客对谈中，前OpenAI推理负责人Jerry Tworek与前Google Gemini预训练负责人Rohan Anil首次联合发声，详解他们为何离开顶级实验室、自立门户创立Core Automation。他们的核心论断相当大胆：Transformer架构已经走到尽头，通往AGI的真正瓶颈不是规模，而是架构本身。 本文编译自红杉资本最新一期博客内容，原文链接：https://www.youtube.com/watch?v=2RJiaf0SY8s，以下是完整编译。"
+  },
+  {
+   "title": "“我受够了Transformer”：其作者Llion Jones称AI领域已僵化，正错失下一个突破_澎湃号·湃客_澎湃新闻-The Paper",
+   "url": "https://www.thepaper.cn/newsDetail_forward_31847643",
+   "snippet": "他说：「当前技术如此强大和灵活的事实阻止了我们去寻找更 他谨慎地澄清，他并非在贬低正在进行的 Transformer 研究。「在现有技术上仍有大量非常重要的工作要做，并将在未来几年带来巨大价值。我只是说，鉴于我们目前拥有的人才和资源，我们完全有能力做得更多。」 Jones 总结道：「坦率地说，从我的角度来看，这不是一场竞赛。我们都有相同的目标。我们都希望看到这项技术进步，以便我们所有人都能从中受益。因此，如果我们能够共同调高探索旋钮，然后公开分享我们的发现，我们就能更快地实现目标。」"
+  },
+  {
+   "title": "Transformer vs Post-Transformer 讨论",
+   "url": "https://readcopilot.ionichina.com/articles/7475",
+   "snippet": "Llionは、現在のトランスフォーマーの成功は構造そのものによるものではなく、並列処理に優れたハードウェア（GPU/TPU）に適応できたことによる「計算資源の力技」による側面が大きいと分析。それと並行して全く異なる前提に立つアーキテクチャを探る重要性を提起しました。 さらに、今後の研究コミュニティに対して、既存のベンチマークや現在のハードウェアの制約から解放されるべきだと提唱。「次の革新的なアーキテクチャは、初期段階ではトランスフォーマーより遅く、精度も劣るかもしれない。しかし、それを恐れずに全く異なる前"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://arxiv.org/pdf/2510.05364",
+   "status": 200,
+   "text": "%PDF-1.7 % 1 0 obj > stream x\\Ys۸~_dn9ܷ[qqT`1E*$e \u0000\u0000n{a*E\u0002\u00077r p ; p= ߱\b\bȶȈ}ψ ۊC2lǳ \u001b(aN\u001b\u000e \u0000y+/߰c\u001bX\u0001nBq,G$6 /0i8Ip\b7Ď åu\u000er,\u0000\u0004 ,#\u00026\\?\u0002\\d\u0001ўg\u0014\u0000l÷Cl\u0018\u001bb\u000f #\u0016\u001ba :!6 nd`;F\u001002B\u001b@ 9t} # \u001aa\u000f5\" @*r\u0002\u0007FN\u000f \u0017\u0019Q d؈ \u0010\u000f\u0000\u0006\u0018\u0000\u0003\b+|.B ܳ- \u0017`z9.\b@\u0000v\u0014\u0012 \u0003z\u0011\u0001[\u0012L\b6\u0005$\u0019 \u0006u-\b3\u0005 =\u0012\u001a\"x\u001bRƅC\u0003\u0005X\u0002l/|, \u0013ُg\u0003\u001bg$u\u000f&\u0007!\u0017- #9tb(\u0011v\u000e}\u0011\u0006\u0004\u0014b0\u0002> P3\\8\u0016\u0010\u0017.\u0002# G\u0019\u0014\u0019 Һ\u0018pAKc \u000fv 1iX\u0004\u00069\u0018eY@#XGf C\u0007vE\bA\bv7; ه@賎\u000f(_A\u0001\u0006y\u0013D;{\u0007 P K\u0011LTlN &\u0003#]V E\u0011 vC \u0003t\u0001l&J4\u0012\u0003^}ꥐU\u0015w`)H qp\u0001>yM8h$\u0006_{=qy]ձirs0;\u001a \u0001߾|I\u0000;A_w.wit tF\u0002\u000f?>R98`X4r= ؼ+ C\u0001WLHs݀ˀˬ0j\u0018BBIr\u00017j Q?x\u0003U\u0016۞ԖЙr|\u0014?@\u0019ʬ4[Œ\u000fmIw(S\u0014;\u0002\u0018\u0001U\u00185 \u0001hxra(#3ʒjm6튚Uz( vu3߮\u00012Ǒ C*A\"hd^\u0018~qgx\\-]\u0014O;F\u0002N&\u0005K\u001839\u0004\u0013GT:odUo0e\u001b\b^(F`]\bvwvyaʋN#T*e6_\u0004%%ę%5 E&w#A\u00141Ճ\"D\u000eQNN-0FSt\u0002Br6(1q$BmPm;8:$]\u0012;YJ\u0010h\u0013o(tBzxtBKa\u0004 Њi \u0011 IP,EFQd K^0\u000f\u0003\u00052=ff֠jnU*\u0003\u001a= x>4\u0013_̠Kf9H'%\b\u0007Ȅ: 6Wyba O\u0017H̥ 'Nx\u0011!Nˋ\u0019vGLxXONk 菴\u0006]hp OGG>! \u001a KV 5a}:5~\u000fZ2-^v=\u0019$,I+hfHփ.hma\"\u0005\u001a\u0017mo0NnY_$\u0013JG?z [\u0007yTr Qϒ%u.X]l )C^_\u0010\u0005øKX/Mџ7t\u0018 'zD\u0012a^?\u0018#x\u0013j\"P%0\u0010]= \u001aɵ *c+\u001bf(!\u000eigj| Dh \u0010CKZ\u0012\u0004uq\u001bqwo| zX>\" {!/Kn\u0013N 3AO)7W$DUu%4T\u0007D%#\u0012niDՔv\u0007ͤI\u0013+ bWecTX,k+{\u0012KYNYk*& =@UG*ָ߯\u0019W aO= ' 2EQK=v0ܔ v6Om7\u0007u\u001b\u0016@m~;}|\u000fqf N |#sGjI:zQղ\u0007%֫.\u000er\u0007U g\u000f\u000e ]\u0003Y`C+6gOR.\u0016 \u0000+$H\u0010OʢLf?wU-\u0010x\u001a\u0005\u0003+[\u0010QȺY` \u001ab]\u0005ԮIqJN\u001b\u0014 Kƶ\u0015c7IѠ\u0006X6[(@P̒e\u0016cUKK^_y+X\u0016 %鬽.mi\u000f u価\u000fi\u000e\u0002kKz\u0013\u0018^\u0015\u0005ϣ`}fD\u000e% O Wuғ\u00195ʀ2)fgB \u0007\u0013P\u000eA{#l9/=\u0013C۲6z\u0003\u0002.pTour\u0016% C8E:C:$\u0004\u0001OYRW$a/VfPי-Iuj\u0013 rdn(L\u00042Vn,DHt\u0003k\u000fݵ(T] f6[rT^\u0014m\u0002(A]{\u001bi 6Ae$;\b%m\u0014Y\u001aDy#i\\ Mс \u0017 .\bcFWP0\u0005_\u0019\"-SQت?4߰L&+nm7>\u0016,Y9vB TcG\u0001gyNw ik)\u0002wj\u0002\u0001@q?-9Al[Cv\u0012XF %W4I\u00109umZr\u000emRŮj,nZENf[8UI7믒 걄yla!Tӓވ~(xwwxY3w3lK Z0 ;6UyWQ)G*n,֌\u0000ڱ ch+QiVY'\u000fY6ffU\u0002Q*F2A XP%\u000e!E\u00152\u0019/ڨx6aC>0lu\b#\\ }u UtvJSgՎeel9#}M\u0014:]\u0015\u001b$\u0004Ry W4\u000fCW(Xj\u0000w;dV~:TmZ߷,\u000eȺ(2`\u001bbbw}Sݲ\u0012,nQ =j\u0014%?u\u0016j\"TKb%ɽ.9 \u000e\u00045thdm.6IE\u001bWuRV9\u0012\u001aYik=!K\u0003#;=bic +x]1+۫\u000edzƶ5\u0007\\\u0017\u0012Y\"\u001b/\u0010k\u0010J(M*i{{8gH-Y6+HOc{Jş\u0017e\\\u0012\u0003U\u001b\"8>`tGN2#{zr0͋\u0015[\u0001΍t՜\u0017r\u0006.\u0000q=\b\u0018U1\u0018JF¤:x`h[\u001aK\u0014 b* \u00100~3\u001aXA\u0019PtLȇF\\\"\u001a* > endobj 99 0 obj > stream xmTn0\u0010\u0015CƆ@L\u0015E\"\u0010 j\u0004.R\u0003C~8iZ)Ayo 7?n\u0012kNy$냛G׎ծ U[7|SlfM[kwʽ5g x=\u000e\u0013i6;RV׵_n85]֚̽u[\u0011OsE͡i P{ L\u001aՑ @4=tb/y\u001a\u000fVv\u0017L Mn\bݞArjwf4P׏ީFT]Nrî}sBZ2pmmR?\\r\u0013s > stream xmTn0\u0010\u0015CƆ@L\u0015E\"\u0010 h\u0014.R\u0003C~8iZ)Ayo 7?^$ŝPIs\u000777EW ]}==硫nTشxGɛz?{k\u0014۝=` 4vN߷\u0014u8\u001bNM>(s&`ywS0jzQshz\u0002+\u0004&TuS~H\u0006xq\u001aq `P\u0017 \u0013AI }3\u0017Nh25\u0004gNE'b\u0018kkؿs \u0003%|V \u001a!\u000f3\u0014\u001a?\u0014fc91ӊ9|\u001au\u0004 6ZcWCab d1׮eF-9Ag깐\u00073Z=\u0017I=\u0017 6-7p\u0015?)pegT > stream x[mo6\u0012_w B$P\u0014h\u0001-\u0010=^\u0010\u0018{qvM )irj8,Dq)jpf8!)Y)9#n^\u0015[P68ܣB2gl2oZ$\u0006\u000fMf\u0006o;k\u0018gL\u0019\u00194T l'oeeeK\b6XбFXGN\u0005g\u0002 \u0005\\Q9 IE\u001036+2+\u0017J\u0000 סO\u0019ͨ>v\u0004\u000e&q^A\u0005K` \u0002 } rVG`vE\b\bwRF oT(%VExh\u0014 6x \u0003\u0019=\u0006v'\u0015 \u0007D̫\u0004r\u0005\be\u0005\u001aݑ6!R5= \u0011#43Ac_alz|wSa\u0001Hg.n >\u0006\b;\u0002sp # \u0002WrjUn\u000f\u0007vj\u0012\u0003~ziKʥm\u0014\u0012D-\u0018k' ڲ\u0004귛7\u0001\u0011]\\k =\bG;\u0005H \u0000һ\b\u0017\u0000ק϶+g|#PqӅ<>;jN%x\u0006GxV%^\by\u0007lSm: aۜA\u0010X\u001b1\u00190T\u0007c1#& f\u0017xegPNckyoTl1\u001bT\"!'ُ\u0003 ~\u0012\u000eũq\u0012#\u0018ClU!`\u0011$4qQg\u0001i,J6m(}K\u0000jM a߯Kv]d\u0001\u0006V!c\u0016bA?j % /fW \\ؐ3cg\u0005 \u001b޽? i\u0010#ＤM\u0015 IbD_ &[^\u0013ԭPT*Abb>\u0013h *vR.cUed7i\u0017q\u0016D 5\" UTEdj45\u0018y;,o>I\u0006s\u0015\u0019s\u0015|#9O*%*C~3oR\u0015ָ t?\\\u001a&J^\u0010\u0004+[Sf.IcYUVƺQ惛Bo\u0018/?\u0013Ż\u0017% -F7䶋n}\u0016A\u00047\\\u0011=F\u0015O q_i endstream endobj 202 0 obj > stream xmTn0\u0010\u0015CƆ@L\u0015E\"\u0010 j\u0014.R\u0003C~8M])A̼7W? ^$ PIs\u0007WWEW\u000e ]}~{SCWmݨMi7mv9I+ڴ\u0014g{ҏÄ~\u001aF )\u0002\u0005P ǦkZ\u0013n;@1zz5= 7m=x \u0005\u0002\u0013Fgu \u000fP}?i]X\u0013 :M1\u0001ȈK\u0001,\u0001x΍t\u0016\u0016,\u0011\u0001\u0003@F*\u0019&\" C, \u0019zdW\u0005X\u0013Pv-\u0019\u0005h\u0005\u0016akH/]\u0018\u0000d\"b\u0018tv\"gg?|\u0000\u000e\u00142JB^G5k\u0019d\u0006wt,uV\u0015T Jb9;kBX\u0019!00a0b\u0013w3W \u001aM\";\b\\88̿\u00129E\u0017\u0004arʱs ށ?\u0012c>+q\u0006 p\u0010~PrL h\u0018i˜c>:\u0006q-+01~k2# Ϡ3\\OLq\u0005Rυ>¹M \\)s9O \\Y!\u0019\u0015\u000fO >\\\\/ Au\u001a\u0006*\u000e[\u0000ӺkzT%C\u0019\u0005\u001b0t endstream endobj 203 0 obj > stream xmTMo0\u0010Wx\u000f\u0003 $ ! 8l[jWHL7\u0012IP\b\u001b"
+  },
+  {
+   "url": "https://www.infoq.cn/news/VpQfr4EHzUu3cMOVRsNY",
+   "status": 200,
+   "text": "1764750743305 --> LSTM之父劝不动Altman，但Transformer“亲爹”已跑路：一个赛道里卷没意思，无脑scaling也不行_AI&大模型_褚杏娟_InfoQ精选文章"
+  }
+ ]
+}

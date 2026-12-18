@@ -1,0 +1,51 @@
+{
+ "id": "B3045",
+ "query": "153 道竞赛数学题准确率 87.78%（Python 辅助）。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:23:55+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "bojieli/ai-agent-book/chapter5/code-for-math/README.md",
+   "url": "https://github.com/bojieli/ai-agent-book/blob/main/chapter5/code-for-math/README.md",
+   "snippet": "# Experiment 5-3: Code Tools for Math / 实验 5-3：用代码辅助数学解题"
+  },
+  {
+   "title": "Competition-MATH | EvalScope",
+   "url": "https://evalscope.readthedocs.io/zh-cn/v1.14.1/benchmarks/competition_math.html",
+   "snippet": "# Competition-MATH \\#"
+  },
+  {
+   "title": "Can AI Win Gold? Assessing AI Math LLMs in K-12 International Competitions | Proceedings of the 2025 4th International Conference on Artificial Intelligence and Education",
+   "url": "https://dl.acm.org/doi/full/10.1145/3797552.3797806",
+   "snippet": "Our research builds on the background mentioned above.For instance, we tested the 2017-UKMT-SMC-P25 with these six types of AI Math LLMs, as shown in Figure [1](#fig1) . Finally, our research will focus on the following contributions:"
+  },
+  {
+   "title": "R1-Distill-Math-Test - ModelScope 魔搭社区",
+   "url": "https://modelscope.cn/datasets/modelscope/R1-Distill-Math-Test",
+   "snippet": "NOTE"
+  },
+  {
+   "title": "MATH: Measuring Mathematical Problem Solving – Inspect Evals",
+   "url": "https://ukgovernmentbeis.github.io/inspect_evals/evals/mathematics/math",
+   "snippet": "# MATH: Measuring Mathematical Problem Solving"
+  },
+  {
+   "title": "NuminaMath-1.5|数学教育数据集|问题解答数据集",
+   "url": "https://www.selectdataset.com/dataset/e591418169819e122e07f91feb4ee64a/numinamath-1.5",
+   "snippet": "\\# NuminaMath 1.5 数据集卡片 ## 数据集说明 - \\*\\*项目主页:\\*\\* https://projectnumina.ai - \\*\\*代码仓库:\\*\\* - \\*\\*相关论文:\\*\\* https://github.com/project-numina/aimo-progress-prize/blob/main/report/numina\\_dataset.pdf - \\*\\*排行榜:\\*\\* - \\*\\*联系人:\\*\\* [李佳（Jia Li）](jia@projectnumina.ai) ### 数据集概述 本数据集为广受欢迎的[NuminaMath](https"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/bojieli/ai-agent-book/blob/main/chapter5/code-for-math/README.md",
+   "status": 0,
+   "text": ""
+  },
+  {
+   "url": "https://evalscope.readthedocs.io/zh-cn/v1.14.1/benchmarks/competition_math.html",
+   "status": 200,
+   "text": "Competition-MATH | EvalScope Skip to content EvalScope 文档 博客 Toggle navigation menu ⌘ K EvalScope 文档 博客 🚀 快速开始 简介 安装 快速上手 可视化 参数说明 支持的数据集 LLM评测集 AA-LCR AGIEval AIME-2024 AIME-2025 AIME-2026 AlpacaEval2.0 AMC AnatEM ANLI ARC ARC-AGI-2 ARC-Challenge-Indic ArenaHard ArXiv-Math ArxivRollBench ArxivRollBench-Full BANKING77 BBH BC2GM BC4CHEMD BC5CDR BhashaBench-Multi (Ayurveda) BhashaBench-Multi (Finance) BhashaBench-Multi (Krishi) BhashaBench-Multi (Legal) BhashaBench-V1 (Ayurveda) BhashaBench-V1 (Finance) BhashaBench-V1 (Krishi) BhashaBench-V1 (Legal) BigCodeBench BigCodeBench-Hard BioMixQA BIRD-SQL Mini-Dev BoolQ BroadTwitterCorpus C-Eval Chinese-SimpleQA CL-bench CMATH C-MMLU CoinFlip CommonsenseQA Competition-MATH CoNLL2003 CoNLL++ ContractNLI (classification) Copious CrossNER Data-Collection DocMath DrivelologyBinaryClassification DrivelologyMultilabelClassification DrivelologyNarrativeSelection DrivelologyNarrativeWriting DROP DS-1000 EQ-Bench FinNER FinQA FRAMES GeneralArena General Decision General-MCQ General-QA GeniaNER GPQA-Diamond GSM8K GSM8K-Indic HaluEval HarveyNER HealthBench HellaSwag HellaSwag-Hindi Humanity's-Last-Exam HMMT25 HMMT26 HMMT-Nov-2025 HumanEval HumanEvalPlus IFBench IFEval IMO-AnswerBench BoolQ-Indic IndicParam IQuiz JevBench public subset JNLPBA JNLPBA-Rare KINA Live-Code-Bench LoCoMo LogiQA LongBench-v2 LongMemEval MaritimeBench MATH-500 MathQA MBPP MBPP-Plus Med-MCQA MGSM MILU Minerva-Math MIT-Movie-Trivia MIT-Restaurant MMLU MMLU-Pro MMLU-Redux MMMLU MRI-MCQA MT-Bench Multi-IF MultiNERD MultiPL-E HumanEval MultiPL-E MBPP MusicTrivia MuSR NCBI Needle-in-a-Haystack $OneMillion-Bench OntoNotes5 OpenDecisions OpenAI MRCR PerspectiveGap Prompt Writing PerspectiveGap Role Assignment PIQA PLawBench PolyMath PRBench ProcessBench PubMedQA QASC RACE RefCOCO RewardBench v1 (pairwise) SafetyBench Sanskriti SciCode SciQ Seed-TTS-Eval SimpleQA SIQA SPaRC STS-B Decision SuperGPQA SWE-bench_Lite SWE-bench_Verified SWE-bench_Verified_mini TableBench TAT-QA ToolBench-Static TriviaQA TriviaQA-Indic-MCQ TruthfulQA TweeBankNER TweetNER7 Winogrande WMT2024++ WNUT2017 ZebraLogicBench VLM评测集 A-OKVQA AI2D AIR-Bench-Chat AIR-Bench-Foundation BabyVision BLINK CCBench CC-OCR-V2 ChartQA CharXiv CMMMU CMMU CommonVoice15 CountQA DocVQA EmbSpatial-Bench ERQA FLEURS General-VMCQ General-VQA GSM8K-V HallusionBench HiPhO InfoVQA LibriSpeech LogicVista Maritime-OCR-Bench MathVerse MathVision MathVista MeasureBench MedXpertQA MIA-Bench MicroVQA MMBench MMStar MMAU MMMU MMMU-PRO MSR-VTT MSVD MVBench OCRBench OCRBench-v2 olmOCR-Bench OlympiadBench OmniBench OmniDocBench OmniDocBench-v1.6 PerceptionBench PhyX-MC PhyX-OE PMC-VQA POPE RealWorldQA Ref-Adv-s ScienceQA ScreenSpot-Pro SEED-Bench-2-Plus SimpleVQA SLAKE SURDS THCHS-30 TIR-Bench TORGO TVBench Video-MME-v2 VisFactor VisualOverload VisuLogic VLMs Are Biased VQAv2 V*Bench VTCBench WenetSpeech WorldVQA ZeroBench AGENT评测集 ACEBench AutomationBench BFCL-v3 BFCL-v4 BrowseComp Claw-Eval DeepSWE DeepSearchQA "
+  }
+ ]
+}

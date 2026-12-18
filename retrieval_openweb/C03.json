@@ -1,0 +1,51 @@
+{
+ "id": "C03",
+ "query": "木马自带 26 条核心指令和 256 个寄存器，故意用大量全零字节拉低信息熵，全程不申请可执行内存。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T14:20:37+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Where Address-Space Randomisation Gets Its Entropy — MerceMay",
+   "url": "https://mercemay.com/articles/security/binary-exploitation/aslr-entropy-and-information-leaks",
+   "snippet": "## The leak, and why one is usually enough"
+  },
+  {
+   "title": "02.自己给自己挪个地儿 | Justice's Site",
+   "url": "https://justice.bj.cn/post/21.linux/linux-0.11%E6%BA%90%E7%A0%81%E8%A7%A3%E8%AF%BB/%E7%AC%AC1%E9%83%A8%E5%88%86/02.%E8%87%AA%E5%B7%B1%E7%BB%99%E8%87%AA%E5%B7%B1%E6%8C%AA%E4%B8%AA%E5%9C%B0%E5%84%BF",
+   "snippet": "# [](#02自己给自己挪个地儿) [02\\.自己给自己挪个地儿](#contents:02自己给自己挪个地儿)"
+  },
+  {
+   "title": "【译】Zenbleed 攻击",
+   "url": "https://qrz.today/notes/translation/zenbleed",
+   "snippet": "## 介绍 [](#介绍)"
+  },
+  {
+   "title": "逆向被虚拟机所保护的二进制文件 | CN-SEC 中文网",
+   "url": "https://cn-sec.com/archives/57734.html",
+   "snippet": "在了解相关代码混淆器的虚拟机指令集执行机制后，逆向工程一个使用该指令集的虚拟机所保护程序还是比较容易的。只需要花费少量的时间来研究一下这个架构的指令集操作码。然而悲剧的是，现在的虚拟机代码混淆器大多数都使用自定义指令集。换句话说，每个指令都被赋予一个自定义的操作码（通常都是随机的）和自定义的格式，逆向人员需要逆向解码每个操作码的含义。这简直会玩死人！举个栗子，让我们来看看32位的x86指令集和我们将在本文中介绍的自定义指令集之间的区别："
+  },
+  {
+   "title": "逆向被虚拟机所保护的二进制文件From:http://resources.infosecinstitute.com/re - 掘金",
+   "url": "https://juejin.cn/post/6844903572518207502",
+   "snippet": "# 0x02 第一条指令"
+  },
+  {
+   "title": "计算地址实现内存免杀 | CN-SEC 中文网",
+   "url": "https://cn-sec.com/archives/2428232.html",
+   "snippet": "# 0x02 流程"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://mercemay.com/articles/security/binary-exploitation/aslr-entropy-and-information-leaks",
+   "status": 200,
+   "text": "Where Address-Space Randomisation Gets Its Entropy — MerceMay Skip to content MerceMay . Technical Library Topics Archive Tags About Search / Home / Security Engineering / Binary Exploitation Security Engineering · Binary Exploitation Where Address-Space Randomisation Gets Its Entropy Which regions are randomised, how many bits of entropy each actually receives, and why a single leaked pointer can undo the whole arrangement. Archive date October 10, 2026 · 7 min read · intermediate Randomisation is a defence measured in bits. A region placed at a random offset from a range of 2^n possible positions requires n bits of guessing to locate, and every address in that region inherits the same n bits. When an attack needs a specific address, the cost of the attack is set by the smallest of those n values, not the largest. That is why the interesting questions about randomisation are not whether it exists but which regions get how many bits, and where a leak can convert an n-bit guess into a known address. The regions and their ranges On x86-64 Linux, several mappings are randomised independently. The executable itself, when built position-independent, is loaded at a random base in the low address space. Shared libraries and the heap are placed relative to a random mmap base. The stack has its own random offset near the top of the user range. The vDSO and the environment block move with them. The granularity is a page, 4096 bytes, because the loader cannot place a mapping at an offset that is not page-aligned. That is why the low twelve bits of every randomised address are fixed: the page offset within a mapping is determined by the file layout, not by the loader. A two-byte partial overwrite reaches anywhere in the same 64 KiB window regardless of randomisation, which is the reason such overwrites are a standard technique rather than a curiosity. The number of bits varies by region and by kernel configuration. The mmap base on 64-bit x86 gets on the order of 28 bits in the common configuration, which is roughly a range of 256 GiB at page granularity. The stack receives fewer, on the order of 22 bits, because its range is bounded by the address space reserved for it and by the requirement that it stay near the top of the user half. The executable base under PIE is randomised across a comparable but separately derived range. On 32-bit x86 the totals are far smaller, eight to sixteen bits for the major regions, which is why 32-bit systems fell to brute force long before 64-bit ones did. These figures are configuration-dependent and have changed across kernel versions. The stable statement is the relationship: the entropy is bounded by the size of the range the region may occupy divided by the page size, and the range is chosen to leave room for the region to grow. Why the regions are independently randomised A single random offset applied to the whole address space would be cheaper to implement and much weaker. If every region moved together, one leaked ad"
+  },
+  {
+   "url": "https://justice.bj.cn/post/21.linux/linux-0.11%E6%BA%90%E7%A0%81%E8%A7%A3%E8%AF%BB/%E7%AC%AC1%E9%83%A8%E5%88%86/02.%E8%87%AA%E5%B7%B1%E7%BB%99%E8%87%AA%E5%B7%B1%E6%8C%AA%E4%B8%AA%E5%9C%B0%E5%84%BF",
+   "status": 200,
+   "text": "02.自己给自己挪个地儿 | Justice's Site Justice's Site 偶遇 点滴 浮光 掠影 落雪 leetcode 数据结构 算法 语言 工具 架构 Rust AI 惊鸿 linux-0.11源码 使用Rust编写OS 自由哲学的数学原理 红楼梦续 三国之夷陵之火 萃英 拾贝 泉水别忆 Vibe游戏 关于 02.自己给自己挪个地儿 2022.1.2 2026.11.22 滴水穿石 195 1 分钟 02.自己给自己挪个地儿 书接上回，上回书咱们说到，CPU 执行操作系统的最开始的两行代码。 1 2 mov ax , 0x07c0 mov ds , ax 将数据段寄存器 ds 的值变成了 0x07c0 ，方便了之后访问内存时利用这个 段基址 进行寻址。 接下来我们带着这两行代码，继续往下看几行。 1 2 3 4 5 6 7 8 mov ax , 0x07c0 mov ds , ax mov ax , 0x9000 mov es , ax mov cx , # 256 sub si , si sub di , di rep movw 此时 ds 寄存器的值已经是 0x07c0 了，然后又通过同样的方式将 es 寄存器的值变成 0x9000 ，接着又把 cx 寄存器的值变成 256 （代码里确实是用十进制表示的，与其他地方有些不一致，不过无所谓）。 再往下看有两个 sub 指令，这个 sub 指令很简单，比如 1 sub a , b 就表示 a = a - b 那么代码中的 1 sub si , si 就表示 si = si - si 所以如果 sub 后面的两个寄存器一模一样，就相当于把这个寄存器里的值 清零 ，这是一个基本玩法。 那就非常简单了，经过这些指令后，以下几个寄存器分别被附上了指定的值，我们梳理一下。 1 2 3 4 5 ds = 0x07c0 es = 0x9000 cx = 256 si = 0 di = 0 还记得上一讲画的 CPU 寄存器的总图么？此时就是这样了 干嘛要给这些毫不相干的寄存器附上值呢？其实就是为下一条指令服务的，就是 1 rep movw 其中 rep 表示重复执行后面的指令。 而后面的指令 movw 表示复制一个 字 （word 16位），那其实就是 不断重复地复制一个字 。 那下面自然就有三连问： 重复执行多少次呢？ cx 寄存器中的值，也就是 256 次。 从哪复制到哪呢？从 ds:si 处复制到 es:di 处。 一次复制多少呢？一个字，16 位，也就是两个字节。 上面是直译，那把这段话翻译成更人话的方式讲出来就是: 将内存地址 0x7c00 处开始往后的 512 字节的数据，原封不动复制到 0x90000 处 。 就是下图的第二步。 没错，就是这么折腾了一下。 现在，操作系统最开头的代码，已经被挪到了 0x90000 这个位置了。再往后是一个 跳转 指令。 1 2 3 4 jmpi go , 0x9000 go: mov ax , cs mov ds , ax 仔细想想或许你能猜到它想干嘛。 jmpi 是一个 段间跳转指令 ，表示跳转到 0x9000:go 处执行。 还记得上一讲说的 段基址 : 偏移地址 这种格式的内存地址要如何计算吧？段基址仍然要先左移四位，因此结论就是跳转到 0x90000 + go 这个内存地址处执行。忘记的赶紧回去看看，这才过了一回哦，要稳扎稳打。 再说 go，go 就是一个 标签 ，最终编译成机器码的时候会被翻译成一个值，这个值就是 go 这个标签在文件内的偏移地址。 这个偏移地址再加上 0x90000，就刚好是 go 标签后面那段代码 mov ax,cs 此时所在的内存地址了。 那假如 mov ax,cx 这行代码位于最终编译好后的二进制文件的 0x08 处，那 go 就等于 0x08，而最终 CPU 跳转到的地址就是 0x90008 处。 所以到此为止，前两回的内容，其实就是一段 512 字节的代码和数据，从硬盘的启动区先是被移动到了内存 0x7c00 处，然后又立刻被移动到 0x90000 处，并且跳转到此处往后再稍稍偏移 go 这个标签所代表的偏移地址处，也就是 mov ax,cs 这行指令的位置。 作者 ： Justice 链接 ： https://justice.bj.cn/post/21.linux/linux-0.11源码解读/第1部分/02.自己给自己挪个地儿/ 许可 ： CC BY-NC-SA 4.0 linux linux-0.11源码解读 赞赏支持 微信打赏 支付宝打赏 比特币打赏 相关文章： 48.信号 47.读取硬盘数据的细节 46.读硬盘数据全流程 45.解析并执行 shell 命令 44.进程的阻塞与唤醒 < 01.最开始的两行代码 03.做好最最基础的准备工作 > search icon / 或 Ctrl / ⌘ K 搜索 to navigate to select ESC to close #{ isset image } #{image} #{ end } #{title} #{ isset description } #{description} #{ end } #{content} #{ isset categories } #{categories} #{ end } #{ isset tags } #{tags} #{ end } © 2013–2026 Justice 本站访客数 | 本站访问量"
+  }
+ ]
+}

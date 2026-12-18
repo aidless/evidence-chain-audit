@@ -1,0 +1,57 @@
+{
+ "tweet_id": "2117639213810139566",
+ "screen": "Ntbperst",
+ "query": "AnyCrawl 🚀: A Nodejs/TypeScript crawler that turns websites into LLM-ready data and extracts structured SERP results from Google/Bing/Baidu/etc. Native multi-threading for bulk processing.",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T22:51:37+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GitHub - any4ai/AnyCrawl: AnyCrawl 🚀: A Node.js/TypeScript crawler that turns websites into LLM-ready data and extracts structured SERP results from Google/Bing/Baidu/etc. Native multi-threading for b",
+   "url": "https://github.com/any4ai/AnyCrawl",
+   "snippet": "# any4ai/AnyCrawl"
+  },
+  {
+   "title": "AnyCrawl - Turn Web into AI | AI Web Crawler/Scraping API",
+   "url": "https://anycrawl.dev/",
+   "snippet": "# Turn Web into AI  "
+  },
+  {
+   "title": "AnyCrawl: High-performance AI Crawler | AnyCrawl Blog | AnyCrawl",
+   "url": "https://anycrawl.dev/blogs/anycrawl-introduction",
+   "snippet": "# AnyCrawl: Power Your AI Apps with Structured Data"
+  },
+  {
+   "title": "Quick Start - AnyCrawl Docs",
+   "url": "https://docs.anycrawl.dev/",
+   "snippet": "[](https://github.com/AnyForAI/AnyCrawl)"
+  },
+  {
+   "title": "AnyCrawl review: TypeScript crawler for LLM-ready data and SERP results",
+   "url": "https://hysenlabs.com/projects/any4ai-anycrawl",
+   "snippet": "Open-source project"
+  },
+  {
+   "title": "AnyCrawl - Open Collective",
+   "url": "https://opencollective.com/anycrawl",
+   "snippet": "# AnyCrawl"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/any4ai/AnyCrawl",
+   "status": 200,
+   "text": "GitHub - any4ai/AnyCrawl: AnyCrawl 🚀: A Node.js/TypeScript crawler that turns websites into LLM-ready data and extracts structured SERP results from Google/Bing/Baidu/etc. Native multi-threading for bulk processing. · GitHub"
+  },
+  {
+   "url": "https://anycrawl.dev/",
+   "status": 200,
+   "text": "AnyCrawl - Turn Web into AI | AI Web Crawler/Scraping API ((a,b,c,d,e,f,g,h)=>{let i=document.documentElement,j=[\"light\",\"dark\"];function"
+  },
+  {
+   "url": "https://anycrawl.dev/blogs/anycrawl-introduction",
+   "status": 200,
+   "text": "AnyCrawl: High-performance AI Crawler | AnyCrawl Blog | AnyCrawl AnyCrawl Templates Playground Monitoring Blog Pricing FAQ Docs Toggle theme Log in GitHub Toggle theme Featured Post AnyCrawl: High-performance AI Crawler AnyCrawl Team August 28, 2025 8 min read AnyCrawl Web Scraping API Data Extraction Crawling AnyCrawl: Power Your AI Apps with Structured Data In today's data-driven world, extracting structured data from web pages has become a core requirement for businesses and developers. AnyCrawl, as a powerful web scraping platform, provides you with a complete solution from single-page data extraction to large-scale website crawling. What is AnyCrawl? AnyCrawl is a professional web data scraping API service, specifically optimized for Large Language Models (LLMs), capable of converting any webpage into structured data. Whether you need to scrape a single page or crawl an entire website, AnyCrawl provides efficient and reliable solutions. Core Advantages 🚀 Instant Response : Scrape API provides synchronous results with no waiting required 🏗️ Multi-Engine Support : Supports three scraping engines: Cheerio, Playwright, and Puppeteer ⚡ Native High Concurrency : No need to worry about concurrency limits, supports large-scale parallel processing 🎯 LLM Optimized : Automatically generates Markdown format, perfectly compatible with AI models 🔧 Flexible Configuration : Rich parameter options to meet various complex requirements 🌐 Proxy Support : Built-in high-quality proxies to break through geographical restrictions Two Core Functions 1. Scrape API - Single Page Data Extraction Scrape API is specifically designed for extracting data from individual web pages, returning results synchronously without the need for polling or callbacks. Basic Usage curl -X POST \"https://api.anycrawl.dev/v1/scrape\" \\ -H \"Authorization: Bearer <your-api-key>\" \\ -H \"Content-Type: application/json\" \\ -d '{ \"url\": \"https://example.com\", \"engine\": \"cheerio\" }' bash JavaScript Example const response = await fetch('https://api.anycrawl.dev/v1/scrape', { method: 'POST', headers: { Authorization: 'Bearer YOUR_API_KEY', 'Content-Type': 'application/json', }, body: JSON.stringify({ url: 'https://example.com', engine: 'playwright', formats: ['markdown', 'html'], wait_for: 2000, }), }); const result = await response.json(); console.log(result.data.markdown); javascript Python Example import requests response = requests.post( 'https://api.anycrawl.dev/v1/scrape', headers={ 'Authorization': 'Bearer YOUR_API_KEY', 'Content-Type': 'application/json' }, json={ 'url': 'https://example.com', 'engine': 'cheerio', 'formats': ['markdown', 'text'], 'timeout': 30000 } ) data = response.json() print(data['data']['markdown']) python 2. Crawl API - Full Site Data Crawling Crawl API is used for discovering and processing multiple pages, processed asynchronously , suitable for large-scale data scraping tasks. Creating a Crawl Job curl -X POST \"https://api.anycrawl.dev/v1/crawl\" \\ -H \"Authorization: Bea"
+  }
+ ]
+}

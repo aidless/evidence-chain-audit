@@ -1,0 +1,51 @@
+{
+ "id": "G020",
+ "query": "tokenizer 是每个模型推理都要过的关口，平时没人注意，慢起来全链路陪跑。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T17:55:40+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "LLM Tokenizer 前处理池生产实战：用异步 Tokenizer Pool、长度感知队列与 CPU 亲和避免 GPU 饥饿 | LLM Pioneer Hub",
+   "url": "https://oh-bug.com/zh/posts/llm-tokenizer-preprocessing-pool-production",
+   "snippet": "# LLM Tokenizer 前处理池生产实战：用异步 Tokenizer Pool、长度感知队列与 CPU 亲和避免 GPU 饥饿"
+  },
+  {
+   "title": "模型不慢，卡在“切词”：为什么分词速度会成为 AI Agent 的隐藏瓶颈",
+   "url": "https://blog.ccino.org/p/tokenization-agent-latency-2026/",
+   "snippet": "## [模型不慢，卡在“切词”：为什么分词速度会成为 AI Agent 的隐藏瓶颈](https://blog.ccino.org/p/tokenization-agent-latency-2026/)"
+  },
+  {
+   "title": "LLM Tokenizer Preprocessing Pool in Production: Avoiding GPU Starvation with Async Tokenizer Pools, Length-Aware Queues, and CPU Affinity | LLM Pioneer Hub",
+   "url": "https://oh-bug.com/posts/llm-tokenizer-preprocessing-pool-production-practices",
+   "snippet": "# LLM Tokenizer Preprocessing Pool in Production: Avoiding GPU Starvation with Async Tokenizer Pools, Length-Aware Queues, and CPU Affinity"
+  },
+  {
+   "title": "tokenizers v1: encode, decode and scaling, measured",
+   "url": "https://huggingface.co/blog/tokenizers-v1",
+   "snippet": "The tokenizer has not historically been the bottleneck within ML workflows. Compute-wise, tokenization is light compared to the heavy modeling happening in the rest of the pipeline. Yet, in some cases, it has rapidly become key to accelerating (or slowing down) your machine learning work."
+  },
+  {
+   "title": "第 2 章 一个请求的旅程 | zero-to-sglang",
+   "url": "https://datawhalechina.github.io/zero-to-sglang/ch/part2/%E7%AC%AC2%E7%AB%A0_%E4%B8%80%E4%B8%AA%E8%AF%B7%E6%B1%82%E7%9A%84%E6%97%85%E7%A8%8B.html",
+   "snippet": "# 第 2 章 一个请求的旅程 [​](#第-2-章-一个请求的旅程)"
+  },
+  {
+   "title": "Tokenization、Chat Template 与词表入门：文本如何变 Tensor，为何错一换行就废掉前缀缓存 · AkiYang",
+   "url": "https://akiyangdev.github.io/llm-inference-notes/articles/fundamentals/tokenization-chat-template-and-vocab-primer",
+   "snippet": "线上做大模型推理优化时，经常会碰到一件让人哭笑不得的事。"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://oh-bug.com/zh/posts/llm-tokenizer-preprocessing-pool-production",
+   "status": 200,
+   "text": "LLM Tokenizer 前处理池生产实战：用异步 Tokenizer Pool、长度感知队列与 CPU 亲和避免 GPU 饥饿 | LLM Pioneer Hub LLM Pioneer Hub 文章 标签 关于 RSS English 文章 LLM Tokenizer 前处理池生产实战：用异步 Tokenizer Pool、长度感知队列与 CPU 亲和避免 GPU 饥饿 大模型服务的瓶颈不一定在GPU。本文讲清如何拆分Tokenizer前处理池，利用异步批量编码、长度感知队列、CPU亲和与背压指标，避免长提示词阻塞请求并让GPU持续获得可执行批次。 发布于 2026/07/22 LLM Serving Tokenizer Performance Engineering CPU Optimization vLLM LLM Tokenizer 前处理池生产实战：用异步 Tokenizer Pool、长度感知队列与 CPU 亲和避免 GPU 饥饿 背景：GPU 利用率不高，接口为什么仍然很慢 大模型在线服务通常把注意力集中在 GPU：批处理大小、KV Cache、显存占用和解码速度。但一个请求真正进入模型前，还要经过 Chat Template 渲染、文本规范化、预分词、词表查找、特殊 Token 注入、截断和长度校验 。这些工作主要运行在 CPU。 当并发升高或提示词变长时，Tokenizer 可能先于 GPU 成为瓶颈。典型现象包括： GPU 利用率出现周期性空洞，但 API 的排队时间持续增加； 短请求被少量超长 Prompt 阻塞，TTFT 尾延迟明显抬高； API 事件循环被同步 Tokenization 占住，连接建立、取消和流式返回同时变慢； 扩容 GPU 后吞吐没有同比增长，CPU 使用率和上下文切换反而先到上限； 不同副本使用不同 Tokenizer 或 Chat Template，产生 Token 数量和截断位置漂移。 这类问题不能只靠”再加一张 GPU”解决。需要把 Tokenization 当成一个独立的生产阶段治理。 核心原理：Tokenization 是一条 CPU 流水线，而不是一个函数调用 Hugging Face Tokenizers 将编码过程拆为 Normalization、Pre-tokenization、Model 和 Post-processing 。其中任何一步都可能因输入语言、正则规则、特殊 Token 或 Offset 跟踪而改变成本。 因此，容量规划不能只看请求数。更合理的负载单位至少包括： 维度 说明 输入字节数与字符数 原始文本规模差异可达几个数量级 实际 Prompt Token 数 直接决定模型推理成本 是否需要字符 Offset 影响解码与流式返回的定位 是否执行 Chat Template 模板渲染需额外 CPU 与内存 截断、Padding 与特殊 Token 改变最终序列长度 Tokenizer 类型及实现 Rust Fast、Python Slow 性能差异显著 同样是一个请求，几百字的短问答与几十万字符的日志分析，对 CPU 的消耗并不在一个数量级。 异步不等于无限并发 vLLM 的较早版本提供 tokenizer_pool_size ，用于把同步 Tokenization 移出请求主路径；较新的实现则通过 Renderer 的线程池并发执行 Tokenization、Chat Template 和多模态前处理。Hugging Face Tokenizers 也提供批量和异步编码接口。 关键不在于”能不能异步”，而在于 并发是否有边界 。如果每个请求都无上限地创建线程或任务，系统会出现： 线程争用与上下文切换开销飙升； CPU 缓存抖动； 事件循环延迟增大； 内存占用不可控。 正确做法是固定 Worker Pool，并为它配置独立队列、超时和容量指标。 Tokenizer 实例需要线程安全边界 Tokenizer 在加载完成后应被视为不可变制品。运行时不要动态调用 add_tokens 、 add_special_tokens 或修改 Chat Template。vLLM 当前实现会为 Fast Tokenizer 建立深拷贝池，以便公共接口在并发下安全借用实例。 发布单元应同时固定： model_id : example-model tokenizer_revision : sha256:... chat_template_revision : sha256:... add_special_tokens : true truncation_side : left padding_side : left max_input_tokens : 32768 模型、Tokenizer、模板和截断策略必须作为一个整体版本发布。 长度感知队列用于控制队头阻塞 如果所有 Prompt 共用一个 FIFO 队列，一条超长输入可能占用 Tokenizer Worker 较长时间，使后续大量短请求等待。可将请求按粗略成本分为短、中、长三个队列，再使用加权轮询调度。 粗略成本不必先完整 Tokenize，可以使用以下信号估算： 输入字节数 输入字符数 消息数量 附件数量 历史字符/Token 比 完整 Token 数只用于最终校验。 长度感知不能演变成”短请求永远优先”。 生产调度应加入 等待时间晋升 ：当长请求等待超过阈值后，提高其优先级，避免饥饿。 from dataclasses import dataclass from time import monotonic @dataclass ( frozen = True ) class TokenizeJob : request_id: str text: str enqueued_at: float def estimated_cost (job: TokenizeJob) -> int : return len (job.text.encode( \"utf-8\" )) def priority (job: TokenizeJob) -> tuple[ int , float ]: cost_bucket = min (estimated_cost(job) // 4096 , 3 ) waited = monotonic() - job.enqueued_at # 等待越久，优先级逐步提升，避免长请求饥饿 aging_credit = int (waited // 0.2 ) return max ( 0 , cost_bucket - aging_credit), job.enqueued_at 实际系统还需加入租户公平、取消传播、超时和队列上限。 工程落地 第一步：把总延迟拆成可定位的阶段 至少记录以下时间： request_parse_ms chat_template_ms tokenize_queue_ms tokenize_cpu_ms engine_queue_ms gpu_prefill_ms time_to_first_token_ms 如果只有总 TTFT 与"
+  },
+  {
+   "url": "https://blog.ccino.org/p/tokenization-agent-latency-2026/",
+   "status": 200,
+   "text": "模型不慢，卡在“切词”：为什么分词速度会成为 AI Agent 的隐藏瓶颈 奇诺分享 | 重在分享 Archives Search Links About Channel Chat Discuss Excalidraw Gsearch home 暗色模式 目录 “千倍提速”该怎么读 先别急着换分词器，先把上下文浪费找出来 分词器、上下文工程和 Agent harness，各管一段 参考来源 程序员 模型不慢，卡在“切词”：为什么分词速度会成为 AI Agent 的隐藏瓶颈 GigaToken 宣称可将部分语言模型分词场景提速约千倍。真正值得拆解的不是跑分本身，而是 AI Agent 在读文件、拼上下文和反复调用工具时，输入准备为何会逐渐成为端到端延迟的隐藏部分。 Jul 23, 2026 阅读时长: 1 分钟 GitHub 上有个叫 GigaToken 的开源项目，最近在 Hacker News 上拿到了 331 分、63 条评论。它做的事很具体：把语言模型的 tokenization（分词）做到 GB/s 级别；按项目公布的部分基准，相对 Hugging Face tokenizers 可快约 1000 倍。 先别急着把这个数字当成结论。它来自项目自己的 benchmark，而不是一份独立复现报告。仓库使用双路 AMD EPYC 9565、Apple M4 Max 和 Ryzen 7 9800X3D 测试；最高倍率出现在 Rust 直接读取整文件、且输入没有预切分的路径上，对比库则走了预切分批处理。换到 SentencePiece（句子片段）类 tokenizer，增益可能只剩个位数到几十倍；若为了兼容 Hugging Face 或 tiktoken 的 Python 调用方式，速度也会掉下来。 这个项目有意思的地方，不是它承诺了一个惊人的跑分，而是它逼人重新看一眼 Agent 的等待时间。模型开始输出前，程序往往还在整理它要读的材料。 一次 Agent 回合，除了模型推理，还要做不少准备工作 普通聊天的路径很短。你输入一句话，客户端把它编码成 token，模型处理输入，再逐字生成回复。输入短、轮次少，分词这一步通常埋在总延迟里，很难被人单独注意到。 Agent 的回合要长得多。拿一个“帮我修测试”的任务来说，它可能先读项目说明，再打开几个源码文件，运行测试，收集报错，把日志塞回上下文，继续判断下一步。每次工具返回结果，系统都得重新组织材料，然后再把新一轮输入送进模型。 把这段过程摊开，大致是这样的： 1 2 3 4 5 6 7 8 9 10 11 读取文件 / 日志 / 搜索结果 ↓ 清洗、截断、拼接上下文 ↓ tokenization（分词） ↓ prefill（预填充：模型处理全部输入） ↓ 生成下一步动作 → 调用工具 → 获得新结果 ↓ 回到上下文装配 分词不是 prefill。前者是把文本映射成 token ID；后者是模型真正读取这些 token、建立注意力状态。再往后，还有输出生成、网络传输、工具执行、检索和磁盘 I/O。任何一个环节都可能慢。 但 Agent 的特点是，它会反复走这条链。文件越多、日志越长、工具回执越碎，输入准备就越容易从一个小常数，变成一笔反复支付的时间账。 在聊天里不显眼，为什么到了 Agent 里会冒出来 Agent 不一定每轮都输入更多文字，但它很容易把同一批文字处理很多遍。 例如，第一次让 Agent 看一个仓库，它可能读了 README、配置和三个核心文件。工具调用回来以后，若运行时只是把“旧上下文 + 新日志”整段重拼，前面已经出现过的说明和代码还得再编码一次。回合多起来，重复工作也跟着堆上去。 上下文窗口变大，确实让更多材料能装进一次请求；可每一轮放什么、哪些内容已经处理过、重复输入由谁承担延迟，还是得由运行时自己处理。 对用户来说，表面症状通常是首个回复迟迟不来，或工具执行明明很快，Agent 却在两轮动作之间停顿很久。模型服务端可能在忙 prefill，也可能是客户端或运行时还在切分大段文本、序列化工具结果。没有分段埋点，团队往往会把这些等待统称为“模型慢了”。 这正是 GigaToken 值得关注的地方。它不能证明每个 Agent 都卡在分词，也不该替代对整条调用链的测量。它只是把模型 API 前面那段常被忽略的输入管线，重新摆到了工程师面前。 “千倍提速”该怎么读 GigaToken 的高性能路径很有针对性：它直接用 Rust 读取文件，尽量并行处理，绕开 Python 层的数据搬运，并利用 SIMD（单指令多数据）等底层优化。离线语料处理、批量索引、长文件预处理，或能直接控制输入管线的服务端任务，可能更容易吃到这类优化的好处。 把它接进现有 Agent，并不会让所有交互立刻快千倍。至少有三件事要先算清。 先分开看真实请求的耗时。大模型接收长输入时，prefill 往往本身就很重；工具调用如果耗时几秒，分词从 50 毫秒降到 1 毫秒，用户未必能感到同样数量级的变化。 输入形态也会改变结果。整文件读取、预先切分的小批次、Python 字符串列表、流式增量文本，对缓存、并行度和内存访问模式的要求完全不同。项目仓库提到预 token 缓存有长尾问题，缓存规模可能很快膨胀，这部分成本不能略过。 兼容性也有成本。GigaToken 提供 Hugging Face 和 tiktoken 兼容模式，不过项目说明，最高性能来自原生 API 和文件级路径。已经绑定 Python 生态的 Agent，能否替换、替换后 token 边界和特殊标记是否一致，都需要逐项验证。 分词吞吐会不会成为瓶颈，取决于工作负载。大文件、离线批处理更有可能受影响；在线 Agent 是否受影响，得看自己的 trace（调用链追踪）。 先别急着换分词器，先把上下文浪费找出来 大多数团队甚至不需要改 tokenizer，也能让 Agent 少等一会儿。 最直接的是按需读取。不要为了让模型“了解项目”，先把整个目录树和所有文件内容一口气送进去。先让 Agent 根据任务检索文件名、符号和少量片段，只有需要时才展开全文。这样既缩短输入准备，也减少模型在无关材料里走神的机会。 接着是把重复内容变成引用，而不是副本。项目约定、环境信息、已读文件摘要可以保存为稳定状态；后续回合只追加变化的 diff、报错和新证据。一个运行时如果每轮都把完整 README、历史命令输出和旧补丁重发一遍，换再快的分词器也只是更快地做重复劳动。 工具回执同样值得整理。命令输出不是越原始越好。测试失败时，保留失败用例、关键栈帧和环境差异，往往比把数千行日志完整塞回模型更能帮助下一步判断。日志需要全文时，可以让 Agent 显式展开，而不是默认携带。 最后是把时间拆开记。至少分开记录：检索/文件读取、上下文拼接、分词、prefill、首 token、完整生成、工具执行。只有知道哪段在涨，才知道该优化缓存、调模型、缩上下文，还是换底层 tokenizer。 这些做法听起来没有“千倍提速”那么醒目，却更接近 Agent 产品里的日常收益。因为它们同时减少了延迟、token 消耗和错误干扰。 分词器、上下文工程和"
+  }
+ ]
+}

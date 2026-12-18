@@ -1,0 +1,51 @@
+{
+ "id": "B4038",
+ "query": "该研究还分析了超过 18.5 万条（Google）Antigravity 智能体科研轨迹。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-18T09:33:05+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Google, Google DeepMind and MIT FutureTech add 186,525 Antigravity agent runs and a 71-country survey to their AI in Science study: 11.5% of the agent runs name a specialised AI tool - AI4S.fyi",
+   "url": "https://ai4s.fyi/timeline/e/google-ai-in-science-early-insights-antigravity-1647-scientists",
+   "snippet": "[← Timeline](https://ai4s.fyi/timeline) · [December 2026](https://ai4s.fyi/timeline/2026-12)"
+  },
+  {
+   "title": "Google、Google DeepMind 与 MIT FutureTech 给 AI 与科学研究补入 186,525 条 Antigravity 智能体记录和 71 国调查：11.5% 的智能体记录提到专用 AI 工具 - AI4S.fyi",
+   "url": "https://ai4s.fyi/zh/timeline/e/google-ai-in-science-early-insights-antigravity-1647-scientists",
+   "snippet": "[← 时间线](https://ai4s.fyi/zh/timeline) · [2026 年 12 月](https://ai4s.fyi/zh/timeline/2026-12)"
+  },
+  {
+   "title": "Google Antigravity Workflows Studied in AI in Science Paper",
+   "url": "https://extrapolator.ai/2026/12/15/google-antigravity-science-data/",
+   "snippet": "# Google Antigravity Workflows Studied in AI in Science Paper"
+  },
+  {
+   "title": "Google study: scientists save 8 hours a week with AI – AgenticFeed",
+   "url": "https://agenticfeed.io/google-deepmind-mit-ai-in-science-study-agents-verification/",
+   "snippet": "# Scientists save 8 hours a week with AI, Google study finds"
+  },
+  {
+   "title": "Google study: scientists say AI saves them 8 hours a week — AI Insiders",
+   "url": "https://aiinsiders.net/article/google-study-scientists-say-ai-saves-them-8-hours-a-week",
+   "snippet": "THU, 17 DEC 2026"
+  },
+  {
+   "title": "科学家如何使用 AI？每周省下约 8 小时之后 · xbreak",
+   "url": "https://xbreak.ai/zh/echo/google-ai-in-science-verification-bottleneck/",
+   "snippet": "# 科学家如何使用 AI？每周省下约 8 小时之后"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://ai4s.fyi/timeline/e/google-ai-in-science-early-insights-antigravity-1647-scientists",
+   "status": 200,
+   "text": "Google, Google DeepMind and MIT FutureTech add 186,525 Antigravity agent runs and a 71-country survey to their AI in Science study: 11.5% of the agent runs name a specialised AI tool - AI4S.fyi Timeline Commentary Interviews Companies People Funding About Search 中文 中 ← Timeline · December 2026 Research December 15, 2026 Google, Google DeepMind and MIT FutureTech add 186,525 Antigravity agent runs and a 71-country survey to their AI in Science study: 11.5% of the agent runs name a specialised AI tool arXiv 2609.28504 ↗ Google · Google DeepMind · MIT FutureTech What happened Google , Google DeepMind and MIT FutureTech posted a revised AI in Science: Early Insights with four sources: 1,025,266 science interactions with Gemini, 186,525 science trajectories from the Antigravity agent platform, an inventory of 22,778 specialised AI models and tools, and surveys of 1,647 scientists, 1,010 in a new 71-country wave. AI use appeared in 203 of 217 subfields and 54% of 3,742 research tasks. AI users report saving 7.8 hours a week; 65.5% of the new wave's AI users say AI helps them answer questions they could not before. Why it matters Agents reach for specialised models: 11.5% of the Antigravity runs name one, which the authors read as an early sign of agents that call domain models for the scientist, and checking makes up 12.1% of the agents' tasks. Coverage splits by field, 81% of computer science tasks against 29% in pharmacology, and the tasks AI does not reach are mostly physical: sample handling, cell culture, animal work. Asked what would help, scientists rank benchmarks and auditing tools, training and peer-review reform (46% to 49%) ahead of open data, subsidised compute, lab partnerships and validation grants (about 23% to 25%). Evidence and limits Time saved, new questions and shifted bottlenecks are respondents' own reports, from screened online samples the authors call non-representative and report unweighted. The two waves differ in sampling and wording, so pooled figures do not show change over time. About 2% of the agent runs name a tool from outside computer science. All logs come from Google's own products with enterprise use excluded, most authors work at Google, and it is an arXiv preprint, not peer-reviewed. In detail Version 3 of arXiv 2609.28504, posted on 15 December 2026 with a Google blog post by Mihai Codreanu and Juan Mateos-Garcia , rebuilds the September study. The Gemini data are 364,108 science interactions filtered from about 15 million sampled in April 2026 and 661,158 from about 60 million conversations sampled over four weeks in September, not fully comparable, the authors say. The Antigravity data are 186,525 science trajectories from consumer accounts between 15 October and 5 November, Gemini traffic only, split into 365,151 research tasks. A third party surveyed scientists for Google DeepMind in two waves: 637 in the US and UK in July and August, and 1,010 in 71 countries from 28 October, 534 in low- and middle-income c"
+  },
+  {
+   "url": "https://ai4s.fyi/zh/timeline/e/google-ai-in-science-early-insights-antigravity-1647-scientists",
+   "status": 200,
+   "text": "Google、Google DeepMind 与 MIT FutureTech 给 AI 与科学研究补入 186,525 条 Antigravity 智能体记录和 71 国调查：11.5% 的智能体记录提到专用 AI 工具 - AI4S.fyi 时间线 评论 访谈 公司 人物 融资 关于 搜索 EN ← 时间线 · 2026 年 12 月 研究 2026 年 12 月 15 日 Google、Google DeepMind 与 MIT FutureTech 给 AI 与科学研究补入 186,525 条 Antigravity 智能体记录和 71 国调查：11.5% 的智能体记录提到专用 AI 工具 arXiv 2609.28504 ↗ Google · Google DeepMind · 麻省理工学院科赫综合癌症研究所 发生了什么 Google 、 Google DeepMind 与 MIT FutureTech 发布《AI in Science: Early Insights》修订版，用了四类数据：1,025,266 次 Gemini 科研交互、Antigravity 智能体平台上的 186,525 条科研轨迹、22,778 个专用 AI 模型与工具的清单，以及对 1,647 名科学家的两轮调查，新一轮 1,010 人来自 71 国。AI 使用见于 217 个子领域中的 203 个和 3,742 项科研任务的 54%。AI 用户自报每周省 7.8 小时；新一轮 AI 用户中 65.5% 说 AI 让他们能回答以前答不了的 问题。 为什么重要 智能体已经在调用专用模型：11.5% 的 Antigravity 轨迹提到了某个专用工具，作者认为这是智能体替科学家调用领域模型的早期迹象；核查类工作占智能体所做任务的 12.1%。覆盖面因学科而异，计算机科学 81% 的任务有 AI 参与，药理学只有 29%；AI 没有触及的任务大多在物理世界：样本处理、细胞培养、动物操作。问到什么最有帮助，科学家把基准与审计工具、培训和同行评审改革（46% 至 49%）排在开放数据、算力补贴、实验室合作和验证经费（约 23% 至 25%） 之前。 证据与边界 节省的时间、能回答新问题、瓶颈后移，都是受访者自报，样本是经过筛选的在线样本，作者说明不具代表性，结果未加权。两轮调查的抽样和措辞不同，合并后的数字不能读作随时间的变化。智能体轨迹中，提到计算机科学以外专用工具的只有约 2%。所有日志都来自 Google 自家产品，不含企业账户；多数作者供职于 Google；这是 arXiv 预印本，未经同行 评审。 详细 arXiv 2609.28504 的第 3 版于 2026 年 12 月 15 日发布，同日 Google 博客刊出 Mihai Codreanu 和 Juan Mateos-Garcia 的文章，重做了 9 月的研究。Gemini 数据是从 2026 年 4 月抽取的约 1500 万次交互中筛出的 364,108 次科研交互，加上从 9 月四周内约 6000 万次对话中筛出的 661,158 次，作者说两者不完全可比。Antigravity 数据是 10 月 15 日至 11 月 5 日消费者账户上的 186,525 条科研轨迹，只含 Gemini 流量，拆成 365,151 项科研任务。调查由第三方受 Google DeepMind 委托分两轮进行：7-8 月美英 637 人，10 月 28 日起 71 国 1,010 人，其中 534 人在中低收入 国家。 在 MIT FutureTech 分类的 3,742 项任务中，54% 有某种 AI 参与；按论文提及频率加权是 79%：计算机科学 81%，数学约 71%，药理学 29%。细分到最低层，几类 AI 几乎不重叠：聊天和智能体写代码、做统计、起草文稿，专用工具做预测、分割和生成。11.5% 的 Antigravity 轨迹提到清单里的工具，提到计算机科学以外工具的约 2%；生命科学轨迹中超过 7% 提到 AlphaFold、ESM-2 等工具。工具开发很集中，中国占清单的 44.2%，美国 19.3%，而引用这些工具的国家和地区有 177 个。 约五分之四的 AI 用户说净省了时间，4% 说净耗了时间；AI 用户平均每周省 7.8 小时，全体受访者约 7 小时。36% 说主要瓶颈后移，说前移的 12%；37% 说未经检验的假设越积越多；一半人把省下时间的四分之一以上用来核查 AI 输出；38% 说 AI 把自己推向更稳妥的问题，说推向更冒险问题的 28%。在一个随机情景实验里，被告知被 AI 而不是被同行抢先发现的科学家，更不愿投入提升自身技能，更可能 转行。 与 9 月版相比，Gemini 科研样本从约 36 万次增至 1,025,266 次，工具清单从 2,690 个知名模型扩到 22,778 个工具，引用居前 1% 的比例因此从 49% 降到 21%。合并后的调查数字也变了：瓶颈后移从 44% 到 36%，假设积压从 41% 到 37%，转向稳妥课题从 49% 到 38%。作者说两轮在地域、资历、业界比例和措辞上都不同。8 小时是 AI 用户的平均值；全体受访者约 7 小时，9 月是 6.9 小时。署名新增 Demis Hassabis 和 Shree Pandya；9 月写明的调查机构 More in Common，这一版只称第 三方。 展开详细 收起 关于这条记录 作者 Mihai Codreanu 、 Alex Imas 、 Juan Mateos-Garcia 发生 2026 年 12 月 15 日 上线 2026 年 12 月 16 日 编辑 Dekun Sun 来源 arXiv 2609.28504 arxiv.org ↗ 读到了哪一步 arXiv 2609.28504 v3 (2026-12-15) PDF read: introduction, data sections, field results, task coverage, verification, survey section, limitations and survey appendix; appendices 1-3 and the network analysis not read; v2 (2026-09-25) read for the earlier figures; Google's blog post of 2026-12-15 read in full 机构 Google 总部在美国加州山景城的科技公司；旗下部门包括 Google Research、Google Cloud、Google Quantum AI 和 Google.org 。 Google DeepMind 十个公开方向，从 90 亿个变异的预测数据库到接上真实 CVD 反应器的闭环合成；伦敦材料实验室在建，药物设计在 Isomorphic Labs 单列。 麻省理工学院科赫综合癌症研究所 麻省理工学院，位于美国马萨诸塞州剑桥的私立研究型 大学。 AI4S.fyi 上的 关联 9"
+  }
+ ]
+}

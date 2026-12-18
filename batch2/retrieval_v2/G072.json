@@ -1,0 +1,25 @@
+{
+ "id": "G072",
+ "query": "TouchGAL、失落小站、量子 ACG 等站点都在 gamge 的收录之中。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D025",
+   "url": "https://github.com/yisubox/gamge",
+   "score": 95.263,
+   "excerpt": "ub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} yisubox gamge Repository navigation Code Issues 1 ( 1 ) Pull requests Actions Projects Security and quality Insights More items gamge Public Notifications You must be signed in to change notification settings Fork 173 ( 173 ) Star 2.9k ( 2.9k ) You must be signed in to star a repository About 黄油网址整理 Resources Readme Activity Stars 2.9k stars Watchers 6 watching Forks 173 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 3 Commits 3 Commits Folders and files Name Name Last commit message Last commit date README.md README.md View all files Repository files navigation README More items 黄油免费网址分享 名称 网站 简介 91绅士资源 https://91xiazai.xyz/ 免费 南+ 免空资源区 https://snow-plus.net/thread.php?fid-6.html 论坛性质 ACGCBK - ACGBUSTER https://www.acgcbk.com/https://www.acgcbk11.vip/ 积分下载 ACG嘤嘤怪 https://acgyyg.ru 免费 失落小站 - galgame资源站 https://www.shinnku.com 免费 量子ACG https://lzacg.org 免费 我的Galgame资源发布站 - 忧郁的loli_忧郁的弟弟 https://www.ttloli.com 免费 ACG资源网 - 带"
+  },
+  {
+   "doc_id": "D026",
+   "url": "https://gittrend.io/repo/yisubox/gamge",
+   "score": 49.269,
+   "excerpt": "t day · Dec 3 #22,512 across all languages Daily stars · last 30 days Nov 18 Dec 2 Dec 17 7 days + 445 64 a day · + 21 forks 30 days + 1.0k 34 a day · + 62 forks 90 days + 2.0k 23 a day · + 123 forks gamge gained 1.0k stars in the last 30 days, about 34 a day , and now has 2.9k . It is about 2 years old and has averaged roughly 1.6k stars a year. It ranks # 22,512 by stars across all repositories on GitTrend. It crossed 1.0k stars on Oct 12, 2026 and crossed 2.5k stars on Dec 13, 2026 . GitTrend daily lists Trending Record Trending today 112 days on trending #77 best · Dec 3, 2026 Jun 6, 2026 first appearance Today on the list today gamge has appeared on GitTrend's daily trending lists on 112 days since Jun 6, 2026, peaking at #77 on Dec 3, 2026. It is on the list today (exploding). Last 30 days Nov 17 Dec 16 Exploding Rising Trending Stable No activity See today's trending repositories → Guide to gamge Overview A markdown file that lists free adult game and resource websites. Each entry contains a name, URL, and brief description. The list is curated and updated regularly. It focuses on providing free access to adult content. Key Features Comprehensive list of free adult game sites. Direct URLs and concise descriptions. Provides passwords for protected downloads. Covers Galgame, ACG, and adult games. Regularly updated with new entries. Simple markdown table, easy to read. How "
+  },
+  {
+   "doc_id": "D015",
+   "url": "https://techmoon.xyz/janestreet-agent-skills",
+   "score": 5.21,
+   "excerpt": "才載入，所以長篇參考資料在真正需要之前幾乎零成本。對 socratic-tutor 這種上百行的行為規則來說，放在技能裡比塞進全域設定檔合理得多：平常工作時它只剩描述欄的一點篇幅，說出教學短語的那一刻才整份生效。 想貢獻的人先看政策：它不收新技能 11 月 17 日那次 README 更新，補上了兩段很有訊息量的政策。Jane Street 說，這些技能是從內部 repo 匯出的，他們每天都在用，分享是希望大家看見這套經驗；但因為想分享的是「他們自己覺得有用的東西」，所以不收新技能，也不收改寫既有技能文字的 pull request，你改了覺得更好用，請留著自己的版本。有東西壞了歡迎開 issue，但他們不保證每一個都會處理。README 也誠實交代了先行者：蘇格拉底式教學遠早於 LLM，市面上早有同類提示詞，這份技能是內部自寫，據他們所知並非衍生自任何既有實作。 repo 裡另有一份制式的 CONTRIBUTING.md，寫的是要求 DCO 簽署、歡迎 pull request 的標準開源流程。兩份文件並不矛盾，只是分工不同：CONTRIBUTING 講法律程序，README 講實際意向。對外部開發者來說，真正有約束力的訊息是後者，別抱著「幫 Jane Street 擴充技能庫」的期待去開分支。 11 月 17 日新增的貢獻政策：技能從內部儲存庫匯出、不收新技能與改寫提案，Prior art 段交代蘇格拉底法早於 LLM（圖片來源：GitHub） 授權方面，LICENSE.md 是標準 MIT 條文，著作權人 Jane Street Group, LLC，聯絡信箱一併列出。MIT 允許商用、修改、散布與私用，唯一條件是保留版權聲明，把 socratic-tutor 改編成團隊內部訓練用的版本完全沒有授權障礙。 規則可驗，效果不可驗 這 102 行規則能把「怎麼嚴格」寫成可執行的判準（兩次獨立驗證、非提示回憶、無預警複習），學習效果卻無法從規則文字推得：它取決於底層模型對規則的服從程度，不同模型表現可能差很大，想確認效果，對代理說一聲 teach me 試一輪最實在。 兩個會漂移的數字也要留意：星數與 fork 數隨時在變，文中數字是 2026 年 11 月 21 日 03:35 UTC 的 API 快照，動手前以 GitHub 現況為準；Jane Street 雖然不收外部新技能，但內部 repo 未來仍可能再匯出新目錄，屆時「只有一個技能」的描述就會過期。 這個技能的價值場景很明確：學新框架、準備技術面試、帶新人 onboarding，或任何「看 AI 寫完就以為自己會了」的高風險學習。如果你要的只是快速拿到一段能跑的程式碼，蘇格拉底式的追問只會拖慢你，維持平常的對話模式就好；反過來說，當你發現自己連「為什麼這樣寫」都答不上來時，把這份檔案掛上去，讓代理用問題把你逼回推理現場，正是它被寫出來的目的。 GOOGLE FAVORITES · 優先看見 TECHMOON 喜歡這篇實測與 AI 快訊？把 TechMoon 加入 Google 我的收藏 在 Google 勾選 techmoon.xyz 後，已登入帳號於焦點新聞、Discover，以及支援該功能的 AI Overviews 與 AI Mode 個人化結果中，更容易優先看到本站內容。 將 Te"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": "G064",
+ "query": "它还包括各层参数范数（随训练）的变化。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T18:00:50+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Effects of Parameter Norm Growth During Transformer Training:Inductive Bias from Gradient Descent",
+   "url": "https://arxiv.org/html/2010.09697v5",
+   "snippet": "As the parameters grow in magnitude, we prove that the network approximates a discretized network with saturated activation functions. Such “saturated” networks are known to have a reduced capacity compared to the full network family that can be described in terms of formal languages and automata. O"
+  },
+  {
+   "title": "Effects of Parameter Norm Growth During Transformer Training: Inductive Bias from Gradient Descent",
+   "url": "https://aclanthology.org/2021.emnlp-main.133.pdf",
+   "snippet": "This work aims to put this con- jecture on more solid theoretical footing: we argue that approximate saturation arises in transformers as a result of norm growth during training. <sup>4</sup>"
+  },
+  {
+   "title": "MuP之上：4. 坚守参数的稳定性 - 科学空间|Scientific Spaces",
+   "url": "https://kexue.fm/archives/11729",
+   "snippet": "24 Apr"
+  },
+  {
+   "title": "训练指标监控与 Profiling | MindSpore Transformers master 文档 | 昇思MindSpore社区",
+   "url": "https://www.mindspore.cn/mindformers/docs/zh-CN/master/feature/monitor.html",
+   "snippet": "## 一、训练指标监控 [](#一训练指标监控)"
+  },
+  {
+   "title": "MuP之上：4. 坚守参数的稳定性 - 科学空间|Scientific Spaces",
+   "url": "https://www.spaces.ac.cn/archives/11729",
+   "snippet": "我们希望这三个指标都是 \\\\Theta(1) ，那么就是希望参数及其增量分别满足 \\\\Vert\\\\boldsymbol{W}\\\\Vert\\_2 = \\\\Theta(\\\\sqrt{d\\_{out}/d\\_{in}}) 和 \\\\Vert\\\\Delta\\\\boldsymbol{W}\\\\Vert\\_2 = \\\\Theta(\\\\sqrt{d\\_{out}/d\\_{in}}) 。在 [《MuP之上：3. 特殊情况特殊处理》](https://spaces.ac.cn/archives/11647) 中我们对Embedding、LM Head等层做了计算，结论也是类似的，只不过对应的范数有所不同。"
+  },
+  {
+   "title": "Are All Layers Created Equal?",
+   "url": "http://jmlr.org/papers/volume23/20-069/20-069.pdf",
+   "snippet": "As a result, the representation at a particular layer recursively depends on all the layers beneath. This complex dependency makes it challenging to isolate and inspect each layer independently in theoretical studies. In this paper, we introduce and use the following two empirical probes to inspect "
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://arxiv.org/html/2010.09697v5",
+   "status": 200,
+   "text": "Effects of Parameter Norm Growth During Transformer Training:Inductive Bias from Gradient Descent Skip to main content Report GitHub Issue × Title: Content selection saved. Describe the issue below: Description: Submit without GitHub Submit in GitHub Why HTML? Report Issue Back to Abstract Download PDF Contents Reading mode Colour theme Abstract 1 Introduction 2 Background and Related Work 2.1 GD and Deep Learning Theory 2.2 NLP and Formal Language Theory 3 Norm Growth in Transformers 4 Effect of Norm Growth 4.1 Saturated Transformers Large transformers are highly saturated. Small transformers reach full saturation. 4.2 Power of Saturated Attention 4.3 Learned Attention Patterns 5 Explanation for Norm Growth 5.1 Setup 5.2 Homogeneity 5.3 Aligned Dynamics 5.4 Misaligned Dynamics 5.5 Evaluation 5.6 Weight Decay 6 Conclusion References A Experimental Details Tokenization Compute T5 Measuring Norms B Norm Growth and Saturation C Approximate Homogeneity C.1 Consistency C.2 Closure Properties C.3 Saturating Activation Functions Case 1 Case 2 D Transformers D.1 Transformer Definition D.2 Results E Sum Derivation E.1 Aligned Case E.2 Misaligned Case F Weight Decay License: arXiv.org perpetual non-exclusive license arXiv:2010.09697v5 [cs.LG] 07 Mar 2023 Effects of Parameter Norm Growth During Transformer Training: Inductive Bias from Gradient Descent William Merrill 1 1 footnotemark: 1 2 2 footnotemark: 2 Vivek Ramanujan 1 1 footnotemark: 1 3 3 footnotemark: 3 Yoav Goldberg 1 1 footnotemark: 1 4 4 footnotemark: 4 Roy Schwartz 5 5 footnotemark: 5 Noah A. Smith 1 1 footnotemark: 1 3 3 footnotemark: 3 Affiliation: 1 1 footnotemark: 1 Allen Institute for AI 2 2 footnotemark: 2 New York University 3 3 footnotemark: 3 University of Washington Affiliation: 4 4 footnotemark: 4 Bar Ilan University 5 5 footnotemark: 5 Hebrew University of Jerusalem Affiliation: willm@nyu.edu ramanv@cs.washington.edu Affiliation: {yoavg,noah}@allenai.org roys@cs.huji.ac.il Abstract The capacity of neural networks like the widely adopted transformer is known to be very high. Evidence is emerging that they learn successfully due to inductive bias in the training routine, typically a variant of gradient descent (GD). To better understand this bias, we study the tendency for transformer parameters to grow in magnitude ( ℓ 2 \\ell_{2} norm) during training, and its implications for the emergent representations within self attention layers. Empirically, we document norm growth in the training of transformer language models, including T5 during its pretraining. As the parameters grow in magnitude, we prove that the network approximates a discretized network with saturated activation functions. Such “saturated” networks are known to have a reduced capacity compared to the full network family that can be described in terms of formal languages and automata. Our results suggest saturation is a new characterization of an inductive bias implicit in GD of particular interest for NLP. We leverage t"
+  },
+  {
+   "url": "https://aclanthology.org/2021.emnlp-main.133.pdf",
+   "status": 200,
+   "text": "%PDF-1.3 % 1 0 obj > endobj 2 0 obj > endobj 3 0 obj > endobj 4 0 obj > endobj 5 0 obj > endobj 6 0 obj > endobj 7 0 obj > endobj 8 0 obj > endobj 9 0 obj > endobj 10 0 obj > endobj 11 0 obj > endobj 12 0 obj > endobj 13 0 obj > /Border [0 0 0] /C [1 0 0] /H /I /Rect [120.563 496.564 131.024 510.28] /Subtype /Link /Type /Annot>> endobj 14 0 obj > /Border [0 0 0] /C [0 1 0] /H /I /Rect [222.469 496.564 290.13 510.28] /Subtype /Link /Type /Annot>> endobj 15 0 obj > /Border [0 0 0] /C [0 1 0] /H /I /Rect [69.87 483.014 100.236 494.944] /Subtype /Link /Type /Annot>> endobj 16 0 obj > /Border [0 0 0] /C [0 1 0] /H /I /Rect [103.74 483.014 127.943 494.944] /Subtype /Link /Type /Annot>> endobj 17 0 obj > /Border [0 0 0] /C [1 0 0] /H /I /Rect [152.311 455.916 179.669 467.666] /Subtype /Link /Type /Annot>> endobj 18 0 obj > /Border [0 0 0] /C [1 0 0] /H /I /Rect [226.943 87.854 237.722 97.867] /Subtype /Link /Type /Annot>> endobj 19 0 obj > stream /pdfrw_0 Do endstream endobj 20 0 obj > stream xXˎ\u0012Wh)\u0003c\u000e \u0004s \bh`\u0016,6\u0016\"K$O9dQg\u0011\u0018H*\u0016O*''㳧?ODb9˳,ɸbVds\u0019^X\u0013&\\5ëqY xA\u0017QJ7wo\u0015ER\"Yr8\u001a`r4\u00176=}WN[ijmJj\u0003v%M4}_JJu42\u000fˮ ff\\b:$sV\u0010W6d-\u0004+!s>p) \"K\\Ef}ЪNaFk,\u000e\u0018\u0014 V\u0001&\u0011/\u0003\u0018 ޹CO͡g\u0012\u0015xg\u001aۺ y maĦX- \u00169 Ό,B,T\u0005 \u0019 Ρ~Խ\u0018/\u0006N9sfL>]X?S \u001bӈe6r&ۘO%k9 kşEh\u001ay,{BREUun{#=*:Ijrzfl]a0\u0014:xᯠ!\\1ع\u001a1֠2\u0001w8V]ubFJcų)kJL+Xm]q4\u0012b,|=--{w6[tk٩\u000f\\%Lg/hf\u0015x6DoQ\u0015 la)+H\u0005\u001b* Cpad 1W;\u0014$Cdw>$\u0014) ̺\u0002kP\u0006Y.a0Ģ]Cc\u000f5FN(3\u00133\u0002\u0006@$Pj.`/ \u0005^,\u0005F*\u0018`\u0007\u0013rn\u000e\u001bUG+u6p Oo^;a\u0007\u0010\u0005,2ى+l7c\u0001\\.#CϋE ˓ gW\\sLN\\sd>HD3>\"pQ 5!C'w\u0007Rp467\u0017$>\u0016\u0010{ѭ'_6d endstream endobj 21 0 obj > endobj 22 0 obj > /ProcSet [/PDF /Text] /XObject >>> endobj 23 0 obj > endobj 24 0 obj > endobj 25 0 obj > endobj 26 0 obj > endobj 27 0 obj > endobj 28 0 obj > /A2 > /A3 >>> /Font > /Pattern > /ProcSet [/PDF /Text /ImageB /ImageC /ImageI] /Shading > /XObject >>> /Subtype /Form /Type /XObject>> stream x[[o\u0015\u0011~_1\u001b)~y\u0004! C\u0007c1@|gLu\u0017aKH=;]}{ƌW\u0019/G=^ь/r\u001b\u0014Sk5\u001a7_\u000eÛ)\b\u0017\u0010i/O\\gU\u001bX{U^Y' }\u0018p!)cG\u001b2x3 Nd[e̦RsVЀ$=\u0019B\u000fWO4z#\u0019&7gtt\u001at E!B\u0000 Q9c=6 1wh#&w\u0014\u0018 $dgW\u000fD+/\u0017Fi\u001b\u0002\u0004\u0000_`\u0006;ųcf{hs\u000f4ҹ yHqںr yrF\u0007=uCx\u000es\b?C9\u0004s\u0007\u0019mzuÐ\u000f{vݸ춵w޻hwk\u0018!h7\u0015b\u0004MnM]%/\u0019\u0010\u0019= .\u0015#}E[KR/ *} i\u0000 \u0015ǌ 5Uݾg580 `\u001br?ޛ̗U矦n\u0012yq^:7^\u0002_}:\u0019\u0004^tzSegn 3`\"? P s>\u0011L\u0005ǌܭ{1\u0012T~ m >>> /Subtype /Form /Type /XObject>> stream /FullPage Do endstream endobj 30 0 obj > stream x3PHW0Pp2@B݌\u0014 , , \u0015B\u0014,,̌\u0015LL\u0015BR\u00145 - 5cC\\C\u0000\u0010 endstream endobj 31 0 obj > /ProcSet [/PDF /Text]>> endobj 32 0 obj > endobj 33 0 obj > endobj 34 0 obj > endobj 35 0 obj [250 333 250 278 500 500 500 500 500 500 500 500 500 500 278 278 564 564 564 444 921 722 667 667 722 611 556 722 722 333 389 722 611 889 722 722 556 722 667 556 611 722 722 944 722 722 611 333 278 333 469 500 333 444 500 444 500 444 333 500 500 278 278 500 278 778 500 500 500 500 333 389 278 500 500 722 500 500 444 480 200 480 541 0 0 0 333 500 444 1000 500 500 333 1000 556 333 889 0 0 0 0 0 0 444 444 350 500] endobj 36 0 obj > stream xڭwUP.nA\u0002\u0004-;\u0004w \u000e4ָ\u0013=84\u0012,h\b\u0004\u000f\u001aSEW}˞%zWUS|f\u00123w0r\u0000ؘY\u0001J@{SW\u00175\u0007{%\u0007>\u0005&5 +W Z\u0004 t\u0000I-\u0001Z\u0016\u0000 3\u0000;;\u000f\u001a \u0006\u00034Դ\u0019\u0019?S -o.@+\u0010\u0002\u0004~ \u0007~\u0000-\u0000@; 4NZI\u0003 m\u0001p6\u0003\u0001\u0000 @3 \u0005=\u0019`\u000f\u0001`\u00002\u0007՚ \u001b \u0004ha\u0006| 0p\u0011hl\u000ftqy\u0006\u0000]\u0000V& \u000e\u0000 \u0002\u000e\u0017af{\u0003Sqp\u00019\u0003 *\u0012R\u0013lm\u0002+ p|4w0smo0oV \u0010\u0002\u0000[xe"
+  }
+ ]
+}

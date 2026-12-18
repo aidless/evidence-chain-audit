@@ -1,0 +1,25 @@
+{
+ "id": "B4132",
+ "query": "未认证的远程攻击者可发送特制 HTTP 请求，以 root 权限执行任意代码，或触发设备崩溃造成拒绝服务。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D055",
+   "url": "https://www.helpnetsecurity.com/2026/12/17/cve-2026-131524-cisco-firewalls-dos",
+   "score": 37.913,
+   "excerpt": "Maximum-severity RCE flaw in Cisco firewalls under active attack (CVE-2026-131524) - Help Net Security Help Net Security newsletters : Daily and weekly news, cybersecurity jobs, open source projects, breaking news – subscribe here! News Features CISO AI Videos Product showcase Industry news Reviews Whitepapers Events Newsletters Please turn on your JavaScript for this page to function normally. Sinisa Markovic , Managing Editor, Help Net Security December 17, 2026 Share Maximum-severity RCE flaw in Cisco firewalls under active attack (CVE-2026-131524) Attackers are exploiting CVE-2026-131524, a remote code execution vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) and Secure Firewall Threat Defense (FTD) software, Cisco warned on Wednesday. “This vulnerability is due to improper handling of an internal buffer. An attacker could exploit this vulnerability by sending crafted HTTP requests to an affected device. A successful exploit could allow the attacker to trigger a crash, resulting in a denial of service (DoS) condition, or to execute arbitrary code as root, possibly resulting in the complete compromise of the affected device,” the security advisory reads. The flaw, tracked as CVE-2026-131524, has a CVSS score of 10.0 and can be exploited without authentication. The software releases that fix it came out in September as part of a "
+  },
+  {
+   "doc_id": "D054",
+   "url": "https://www.rapid7.com/blog/post/etr-cve-2026-131524-critical-rce-vulnerability-in-cisco-asa-and-ftd/",
+   "score": 34.338,
+   "excerpt": "ss Security where your customers need it Become a partner Company Company About Us Leadership Team Our Customers Careers Contact Us Media Newsroom Awards and Recognition Investors In the community Social Good Culture Boston Bruins Partnership Contact Get demo Rapid7 Intelligence CVE-2026-131524, Critical RCE Vulnerability in Cisco ASA and FTD Rapid7 Dec 16, 2026 | Last updated on Dec 17, 2026 | 3 min read CVE-2026-131524, Critical RCE Vulnerability in Cisco ASA and FTD Table of contents Overview Mitigation guidance Rapid7 customers Updates CVE-2026-131524, Critical RCE Vulnerability in Cisco ASA and FTD Table of contents Overview Mitigation guidance Rapid7 customers Updates Table of contents Overview Mitigation guidance Rapid7 customers Updates Overview On December 16, 2026, Cisco confirmed active exploitation of CVE-2026-131524 , a critical remote code execution (RCE) vulnerability in the VPN web server shared by Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software. Cisco’s Product Security Incident Response Team (PSIRT) learned of the exploitation in November 2026. CVE-2026-131524 is a heap-based buffer overflow (CWE-122) with a CVSS v3.1 base score of 10.0. By sending crafted HTTP requests to the VPN web server, an unauthenticated remote attacker could execute arbitrary code as root or crash the device, caus"
+  },
+  {
+   "doc_id": "D047",
+   "url": "http://tech.ifeng.com/c/8yvByS5hCy7",
+   "score": 24.64,
+   "excerpt": "高温超导新突破：镧钪氢材料升温后零电阻可维持至14℃，但压力仍是难题_凤凰网 首页 资讯 视频 直播 凤凰卫视 财经 娱乐 体育 时尚 汽车 房产 科技 军事 文化 旅游 佛教 国学 数码 更多 健康 公益 教育 酒业 美食 科技 > 原创 > 正文 从零下269℃到逼近0℃，中国科学家刷新超导温度纪录 凤凰网科技 下载客户端 独家抢先看 2026年12月17日 07:43:08 来自北京市 Updated 2026年12月17日 08:54:22 凤凰网科技讯 北京时间12月17日，据《自然》杂志报道，科学家在高温超导领域取得重大突破。中德三支研究团队通过独立实验，在超高压环境下，将一种由镧、钪和氢组成的材料的超导转变起始温度推进至接近水的冰点，刷新了高压超导温度纪录。 当地时间12月16日，《自然》杂志同期发表了三篇相关研究论文，其中两篇来自吉林大学研究团队，另一篇来自德国马克斯·普朗克研究所相关团队。 吉林大学两支研究团队均在镧钪氢（La–Sc–H）三元化合物中观测到超过270 K（约零下3℃）的超导转变起始温度。 其中， 吉林大学一支研究团队在降温实验中测得的最高零电阻温度达到262 K（约零下11℃），在升温实验中记录到的这一数值更是达到287 K（约14℃）。 不过，升温过程中的测温结果可能受到实验装置热传导等因素的影响，尚不能简单认定该材料能够在14℃下稳定实现超导。 从零下269℃到逼近0℃，人类探索了115年 超导是指某些材料在特定条件下呈现零电阻、迈斯纳效应等特征的物理现象。电流在处于超导状态的材料中流动时，可以避免因电阻产生的能量损耗。 通常情况下，超导材料需要冷却至某个临界温度以下，才能进入超导状态。因此，在其他条件相同的情况下，材料的超导临界温度越高，对制冷设备的要求就越低，也就越有利于实际应用。 1911年，荷兰物理学家昂内斯首次发现超导现象。当时，他需要将汞冷却至约零下269℃，才能观察到电阻突然消失的现象。 此后的100多年里，科学家一直在努力提高超导材料的临界温度。 上世纪90年代，科学家已经在高压条件下将铜氧化物超导材料的临界温度提高至约零下109℃。2015年，德国马克斯·普朗克化学研究所的科研团队利用高压下的硫氢化合物，将这一温度提高至约零下70℃。 2019年，科学家又通过镧氢化合物，将高压超导转变温度进一步提高至约零下23℃至零下13℃。 如今，距离人类首次发现超导现象已经过去115年，科学家通过引入新的元素，将高压超导转变起始温度进一步推进至接近0℃。 吉林大学升温实验测得14℃零电阻，意味着什么？ 早在2024年，时任吉林大学教授的马琰铭及其合作者就曾从理论上预测，在镧和氢组成的化合物中加入钪元素，有望进一步提高超导转变温度。 此次，吉林大学研究团队利用激光加热和金刚石压砧技术，在195至268吉帕（GPa）的压力下合成了镧钪氢超导材料，并在14个独立样品中开展了可重复性实验。 研究人员发现，在逐步降低温度的过程中，该材料开始出现超导转变的温度超过270 K（约零下3℃），最高在262 K（约零下11℃）时测得零电阻。 值得关注的是，研究团队在论文中披露， 在对样品进行升温测量的过程中，记录到的最高零电阻温度达到287 K（约14℃）。 不过，研究人员也在论文中指出，升温和降温实验曲线之间出现的表观热滞"
+  }
+ ]
+}

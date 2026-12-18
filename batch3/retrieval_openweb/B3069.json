@@ -1,0 +1,51 @@
+{
+ "id": "B3069",
+ "query": "这个开源项目能抓取 Reddit 的帖子和高赞评论。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:26:48+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GitHub - ChocoData-com/reddit-post-scraper: Reddit Post Scraper for extracting post titles, scores, upvote ratios, selftext and nested comment threads from Reddit.com. Updated 2026. · GitHub",
+   "url": "https://github.com/ChocoData-com/reddit-post-scraper",
+   "snippet": "## README.md"
+  },
+  {
+   "title": "GitHub - ChocoData-com/reddit-scraper: Reddit Scraper for extracting posts, scores, comments, upvote ratios, subreddit listings and search results from Reddit.com. Updated 2026. · GitHub",
+   "url": "https://github.com/ChocoData-com/reddit-scraper",
+   "snippet": "**Reddit Scraper for extracting posts, scores, comments, upvote ratios, subreddit listings and search results from Reddit.com.** This repo has a free Reddit web scraping script you can run right now, and a Reddit data API with 4 endpoints returning real structured JSON."
+  },
+  {
+   "title": "GitHub - c4pi/reddhog: Reddit Scraper · GitHub",
+   "url": "https://github.com/c4pi/reddhog",
+   "snippet": "## README.md"
+  },
+  {
+   "title": "GitHub - ChocoData-com/reddit-subreddit-scraper: Reddit Subreddit Scraper for extracting post listings, scores, upvote ratios, comment counts and authors from Reddit.com. Updated 2026. · GitHub",
+   "url": "https://github.com/ChocoData-com/reddit-subreddit-scraper",
+   "snippet": "## README.md"
+  },
+  {
+   "title": "GitHub - reduck-ai/reddit-mcp: A Reddit MCP server that works as you: search Reddit, read full threads with every comment, read a subreddit, and post or reply, from Claude, ChatGPT or Cursor. No API k",
+   "url": "https://github.com/reduck-ai/reddit-mcp",
+   "snippet": "# reduck-ai/reddit-mcp"
+  },
+  {
+   "title": "GitHub - Perufitlife/apify-reddit-scraper: Reddit scraper for Apify: posts and comments with upvote scores, reply depth and parent IDs. No login, no API key. · GitHub",
+   "url": "https://github.com/Perufitlife/apify-reddit-scraper",
+   "snippet": "# Perufitlife/apify-reddit-scraper"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/ChocoData-com/reddit-post-scraper",
+   "status": 200,
+   "text": "GitHub - ChocoData-com/reddit-post-scraper: Reddit Post Scraper for extracting post titles, scores, upvote ratios, selftext and nested comment threads from Reddit.com. Updated 2026. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} ChocoData-com reddit-post-scraper Repository navigation Code Issues Pull requests Actions Projects Security and quality Insights More items reddit-post-scraper Public Notifications You must be signed in to change notification settings Fork 0 ( 0 ) Star 1 ( 1 ) You must be signed in to star a repository About Reddit Post Scraper for extracting post titles, scores, upvote ratios, selftext and nested comment threads from Reddit.com. Updated 2026. chocodata.com/scraper-api/reddit-post?utm_source=github&utm_medium=repo&utm_campaign=reddit-post-scraper Topics comment-scraper python reddit-api reddit-comment-scraper reddit-comments-scraper reddit-data reddit-post-api reddit-post-comments reddit-post-data reddit-post-scraper reddit-post-scraper-api reddit-post-scraping reddit-scraper reddit-scraper-api reddit-scraping reddit-thread-scraper scrape-reddit-post scraping-api social-media-scraping web-scraping Resources Readme MIT license Activity Custom properties Stars 1 star Watchers 0 watching Forks 0 forks Report repository main Bran"
+  },
+  {
+   "url": "https://github.com/ChocoData-com/reddit-scraper",
+   "status": 200,
+   "text": "GitHub - ChocoData-com/reddit-scraper: Reddit Scraper for extracting posts, scores, comments, upvote ratios, subreddit listings and search results from Reddit.com. Updated 2026. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} ChocoData-com reddit-scraper Repository navigation Code Issues Pull requests Actions Security and quality Insights More items reddit-scraper Public Notifications You must be signed in to change notification settings Fork 0 ( 0 ) Star 1 ( 1 ) You must be signed in to star a repository About Reddit Scraper for extracting posts, scores, comments, upvote ratios, subreddit listings and search results from Reddit.com. Updated 2026. chocodata.com/scraper-api/reddit?utm_source=github&utm_medium=repo&utm_campaign=reddit-scraper Topics how-to-scrape-reddit python reddit-api reddit-comment-scraper reddit-comments reddit-data reddit-data-scraper reddit-post-scraper reddit-scraper reddit-scraper-api reddit-scraper-github reddit-scraper-python reddit-scraping scrape-reddit scraping-api scraping-reddit social-listening social-media-scraping subreddit-scraper web-scraping Resources Readme MIT license Activity Custom properties Stars 1 star Watchers 0 watching Forks 0 forks Report repository main Branches Tags Go to file Code Open more actions me"
+  }
+ ]
+}

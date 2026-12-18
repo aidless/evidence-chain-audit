@@ -1,0 +1,51 @@
+{
+ "id": "B4024",
+ "query": "该调查覆盖了 1600 名（以上）科学家。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-18T09:32:02+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "What 580,000 ChatGPT messages reveal about how scientists use AI | Nature",
+   "url": "https://www.nature.com/articles/d41586-026-03898-z",
+   "snippet": "* NEWS"
+  },
+  {
+   "title": "Scientists using AI: time saved, harder questions",
+   "url": "https://news.ondevice-tools.com/articles/scientists-using-ai/",
+   "snippet": "# Scientists using AI save time and tackle harder questions"
+  },
+  {
+   "title": "AI in Science Report: 8 Hours Saved, Then the Checks - i10X News",
+   "url": "https://i10x.ai/news/google-ai-in-science-report-scientists-save-8-hours-verification-antigravity-pilot",
+   "snippet": "# AI saves scientists 8 hours a week, but checking its work eats into it"
+  },
+  {
+   "title": "https://saidthebot.com/story/2026-12-16/scientists-ai-new-research-questions",
+   "url": "https://saidthebot.com/story/2026-12-16/scientists-ai-new-research-questions",
+   "snippet": "AI research · Revised paper · 3 min read"
+  },
+  {
+   "title": "科学家如何使用 AI？每周省下约 8 小时之后 · xbreak",
+   "url": "https://xbreak.ai/zh/echo/google-ai-in-science-verification-bottleneck/",
+   "snippet": "# 科学家如何使用 AI？每周省下约 8 小时之后"
+  },
+  {
+   "title": "Google、Google DeepMind 与 MIT FutureTech 给 AI 与科学研究补入 186,525 条 Antigravity 智能体记录和 71 国调查：11.5% 的智能体记录提到专用 AI 工具 - AI4S.fyi",
+   "url": "https://ai4s.fyi/zh/timeline/e/google-ai-in-science-early-insights-antigravity-1647-scientists",
+   "snippet": "[← 时间线](https://ai4s.fyi/zh/timeline) · [2026 年 12 月](https://ai4s.fyi/zh/timeline/2026-12)"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.nature.com/articles/d41586-026-03898-z",
+   "status": 200,
+   "text": "What 580,000 ChatGPT messages reveal about how scientists use AI | Nature Skip to main content Thank you for visiting nature.com. You are using a browser version with limited support for CSS. To obtain the best experience, we recommend you use a more up to date browser (or turn off compatibility mode in Internet Explorer). In the meantime, to ensure continued support, we are displaying the site without styles and JavaScript. Advertisement View all journals Saved research Search Account Log in Content Explore content About the journal Publish with us Subscribe Sign up for alerts RSS feed nature news article NEWS 30 November 2026 What 580,000 ChatGPT messages reveal about how scientists use AI Study from OpenAI finds that scientists are using AI models to aid understanding, write papers, analyse results and develop software. By Sarah Wild Sarah Wild View author publications Search author on: PubMed Google Scholar Email Bluesky Facebook LinkedIn Reddit Whatsapp X Save article View saved research OpenAI analysed more than 580,000 messages sent by those using ChatGPT for Academic Researchers. Credit: Tom Werner/Getty More than two-thirds of scientists who signed up to a premium, research-focused version of ChatGPT have used the model to generate ideas for their work, finds an analysis by OpenAI . “One of the most consequential ways AI may impact our world is actually through the channel of science, influencing things like scientific discovery,” says Carl Shan, a data scientist on OpenAI’s economic research team and a co-author of the report , which was released on 6 November. The study, which has not been peer reviewed, analysed more than 580,000 messages sent this year by 1,819 scientists using OpenAI’s ChatGPT for Academic Researchers plan. Researchers applied to use the free plan, which was launched in July and gives them access to the company’s latest artificial-intelligence models. Source: OpenAI report: Science at the Frontier: How Scientists use ChatGPT The scientists involved included postdoctoral researchers and faculty members in academia, and came from disciplines ranging from biology to mathematics. The OpenAI team also surveyed 251 of the scientists, asking their views on AI and its impact on research. The OpenAI team grouped the messages according to the tasks the scientists were trying to accomplish, such as writing or ideation. The authors found that more than half of the average scientist’s messages to ChatGPT were linked to reading and writing. There is “a large gap between how widely AI is used in writing and how rarely that use is acknowledged”, says Sebastian Porsdam Mann, an ethicist at the Center for Advanced Studies in Bioscience Innovation Law at the University of Copenhagen. “Most journal policies permit this, but ask authors to declare it,” he says, but few actually do. Good ideas? More than two-thirds of researchers used ChatGPT to generate and refine ideas (see ‘AI-powered research’). But other researchers are suspicious o"
+  },
+  {
+   "url": "https://news.ondevice-tools.com/articles/scientists-using-ai/",
+   "status": 200,
+   "text": "Scientists using AI: time saved, harder questions Skip to content News by OnDevice Latest Categories AI Windows Android Apple Security Search news… / Light Dark Auto OnDevice Tools AI 5 sections Windows 5 sections Android 5 sections Apple 5 sections Cybersecurity 5 sections Gadgets 5 sections Software 5 sections Gaming 4 sections Internet & Social 5 sections Tech Business 4 sections Start here Latest news Every story, newest first All tags Companies, products and topics AI All AI news AI models, assistants, releases, practical tools and research announcements. Chatbots & Assistants ChatGPT, Gemini, Copilot, Claude and other AI assistants. Generative AI Image, video, music and text generation. AI Models & Research New models, benchmarks and research papers. AI Tools & Apps Practical AI features in apps and devices. AI Policy & Safety Regulation, safety, copyright and ethics around AI. Latest in AI Allstate cyberattack in November linked to AI-driven attacks 16 December 2026 Goodfire funding reaches $200 million at $2.1 billion valuation 16 December 2026 Gemini Decision 2 launches as faster frontier decision model 15 December 2026 Windows All Windows news Microsoft updates, features, Windows Insider builds, fixes and compatibility. Windows 11 New features and changes in Windows 11. Windows Updates Patch Tuesday, cumulative updates and known issues. Insider Builds Preview builds from the Windows Insider Program. Microsoft 365 & Office Word, Excel, Outlook, Teams and Microsoft 365. Windows 10 Windows 10 support, extended updates and upgrades. Latest in Windows MSI EdgeMesa N AI+ mini PC brings Nvidia RTX Spark local AI 15 December 2026 Windows 11 UEFI requirement will end legacy BIOS bypasses 15 December 2026 Nightmare Eclipse death reports are still unconfirmed 15 December 2026 Android All Android news Android releases, app updates, and developments across Google and the device ecosystem. Android OS Android versions, betas and system updates. Google Pixel Pixel phones, watches and feature drops. Samsung Galaxy Galaxy phones, One UI and Samsung devices. Android Apps Google Play apps and Google app updates. Wear OS & Wearables Wear OS watches and Android wearables. Latest in Android Xiaomi 18T India certification revealed by BIS model number 16 December 2026 Motorola foldable phone launch set for 6 January at CES 2027 15 December 2026 Motorola teases Razr Flex 27 foldable ahead of CES 15 December 2026 Apple All Apple news iPhone, iPad, Mac, Apple Watch and Apple services: updates, features and fixes. iPhone & iOS iPhone models and iOS updates. Mac & macOS MacBook, iMac and macOS releases. iPad & iPadOS iPad models and iPadOS updates. Apple Watch Apple Watch and watchOS. Apple Services iCloud, App Store, Apple Music and Apple TV. Latest in Apple iPhone 18 camera bump may be absent on alleged dummy 18 December 2026 Apple Vision Pro described as a dead product by retail staff 17 December 2026 AI video analysis can guess iPhone passcodes from obscured foo"
+  }
+ ]
+}

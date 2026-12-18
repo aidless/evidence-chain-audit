@@ -1,0 +1,51 @@
+{
+ "id": "E22",
+ "query": "上百个 iPhone 同屏管理，不用买真机（一台电脑开一墙模拟器）。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T14:23:56+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "iPhone Farm No jailbreak or trusted apps required",
+   "url": "https://www.phonefarmbox.com/products/iphone-farm",
+   "snippet": "# iPhone Farm No jailbreak or trusted apps required"
+  },
+  {
+   "title": "What is VMOS Cast | VMOS Cast Documentation",
+   "url": "https://docs.vmoscast.com/en/introduction/product-intro",
+   "snippet": "# What is VMOS Cast [​](#what-is-vmos-cast)"
+  },
+  {
+   "title": "Control iPhone from PC — 1 to 30 iPhones at Once | DrakoCtrl",
+   "url": "https://drakoctrl.com/en/",
+   "snippet": "15-Day Free Trial Available"
+  },
+  {
+   "title": "Device Hub Pro: Android emulators, phones and iOS simulators on your Mac",
+   "url": "https://gitemre.github.io/device-hub-pro",
+   "snippet": "# Android and iOS devices, side by side on your Mac."
+  },
+  {
+   "title": "iOS智控-帮助中心 - DuoPlus 云手机",
+   "url": "https://help.duoplus.cn/docs/iOS-zhi-kong",
+   "snippet": "# iOS智控"
+  },
+  {
+   "title": "VMOS投屏是什么 | VMOS投屏 帮助文档",
+   "url": "https://docs.vmoscast.com/zh/introduction/product-intro.html",
+   "snippet": "# VMOS投屏是什么 [​](#vmos投屏是什么)"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.phonefarmbox.com/products/iphone-farm",
+   "status": 200,
+   "text": "iPhone Farm No jailbreak or trusted apps required --> Buy in"
+  },
+  {
+   "url": "https://docs.vmoscast.com/en/introduction/product-intro",
+   "status": 200,
+   "text": "What is VMOS Cast | VMOS Cast Documentation Skip to content VMOS Cast Documentation Search Main Navigation PC Overview PC Manual PC Releases Mobile App Privacy Official site English 简体中文 English 简体中文 Appearance Menu Back to top Sidebar Navigation Introduction What is VMOS Cast Real Devices vs Cloud Phones Quick Start Step 1: Download & Install Step 2: Connect Your First Device Step 3: Your First Three Moves Connection Guide Enabling USB Debugging USB Cable Connection LAN (Wi-Fi) Connection Troubleshooting a Connection Feature Guide Device Wall & Groups Group Control & Batch Ops Single Device Focus Window Complete Product Manual Frequently Asked Questions Release History How to Report Issues Privacy Policy On this page What is VMOS Cast ​ VMOS Cast is a desktop client for controlling phones in bulk. It gathers the live screens of Android devices and iPhones or iPads on your local network into a single device wall , and lets you operate them from the computer with your mouse and keyboard — one device in detail, or many at once. Nothing is installed on the phone, and no account is required. Pictures and commands stay on the local network; no cloud server is involved. How it works ​ 1 Connect a device Android handsets over a USB cable or a wireless debugging pairing code, cloud phones by IP:5555 , iPhones from Control Center via Screen Mirroring 2 Watch the device wall One live picture per device — searchable by model or address, filterable by status, and organised into groups 3 Operate Open one device for precise control, or select several and run the same action across all of them Three steps from connection to control What it can do ​ Multi-device wall One live picture per device, dozens on one screen Card size, scaling mode and refresh rate are adjustable Search by model or IP, filter by six statuses Focus window Click, drag and scroll the device directly Type from the computer keyboard, IME included Volume, screen on/off, rotate, screenshot, terminal Group control One device leads, the rest follow Taps, swipes and drags mirror in real time Select two or more devices that are already streaming Multi-view A whole group inside a single window Every pane is directly clickable Drag panes to reorder, or expand one on its own Batch operations Install, push files, uninstall, screenshot Run commands, copy info, Home / Back Per-device results, with a reason for each failure Groups and filters Create groups and move selected devices into them Group, search and status filters stack Multi-view follows the group's membership Six core capabilities The card's right-click menu also covers renaming, device details, converting a USB connection to a network one, and rebooting or shutting the device down. One device: the focus window ​ Click the picture on any card to open that device in its own window. The wall stays visible behind it. On the computer On the device Click Tap Click and drag Swipe, drag Scroll wheel Scroll a list Keyboard Text and keys go to the focu"
+  }
+ ]
+}

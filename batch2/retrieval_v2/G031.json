@@ -1,0 +1,25 @@
+{
+ "id": "G031",
+ "query": "这个 Skill 专门解决科研文献引用管理问题。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D001",
+   "url": "https://github.com/KKKKhazix/khazix-skills",
+   "score": 19.974,
+   "excerpt": "hazix-skills codex plugin add khazix-skills@khazix-skills 更新： codex plugin marketplace upgrade khazix-skills 。 插件装出来的 Skill 会带 khazix-skills: 前缀（比如 khazix-skills:leader ）。插件和手动复制选一种就行，别两边都装，免得列表里出现两份一样的。 想直接下压缩包或看历史版本，去 Releases 。有些第三方市场同步慢，或者会漏掉里面的脚本和资料，完整版都以这个仓库和 Release 为准。 顺带说一句，以前老教程里提过的 skill-manage ／自演进管理器三件套不在这里分发，现在维护的就是下面这七个。 ✨ Skills 🎭 agent-cast（多模型协作） \"别让一个模型自己写、自己审、自己拍板。需要时叫另一个模型过来配合，最终决定权还在你正在用的主助手手里。\" 让你正在用的 AI 编程助手，随时调用电脑上装的其他 AI 工具过来配合：一起独立出方案、帮忙挑毛病、接一块活在独立目录里写，或者改完代码审一遍。你只管开口，找谁、怎么交代、回来怎么核实，主助手自己会办妥。 平时怎么用 “这个方案也让 Gemini 独立出一份”：各出各的思路，主助手核对完合出一份给你 “让 GPT 看看我的方案”：帮忙查查漏洞和风险，说说换它会怎么做 “这块交给 Codex 来做”：给它一个干净的独立副本干活，不碰当前文件，验收没问题再合进来 “让 GPT 审一下刚才的改动”：自动带上未提交改动和新建文件，按轻重列出问题，主助手回代码核实后再处理 “问问 Gemini 怎么看”：卡壳或拿不准时听听另一个模型的意见；点两个模型就会并行独立看、互不干扰 开箱即用，随时扩展 只需 Python 3.9+，零外部依赖。首次自动扫描本机已安装的命令行工具，用到谁直接叫就行，无需提前折腾。 内置 15 个工具的自动识别：Codex、Claude Code、Antigravity、智谱 ZCode、OpenClaw，以及通过 ACP 协议接入的 Gemini CLI、Grok Build（原 Cursor）、OpenCode、Hermes Agent、pi、DeepSeek Harness、CodeBuddy、Qwen Code、Kimi Code、MiniMax Code。 默认设置随时能调（换模型、改思考深度、换优先顺序），也支持自定义自己的场景，或者把你自己的 Agent 接进来做二次开发。 几点说明 macOS / Linux / Windows 都能用（需要 Python 3.9+）：15 个工具都在 macOS 上实机跑通过，Windows 和 Linux 已做跨平台适配并过了三端测试；注意要叫来配合的工具必须先装好命令行版并登录，光有网页版不行。 只读场景靠提示约束加事后比对目录，不是系统级的硬隔离， 别拿它去审来历不明的外部代码或陌生仓库 。 配置存在 ~/.config/agent-cast/ ，多个助手共用一份，里面不存任何密钥。 → SKILL.md · 详细说明 · 自定义与二次开发 🧭 leader（领导） \"你说让测试变绿，最省力的办法不是修代码，是把测试删了。\" 它只解决一件事：帮你定义目标"
+  },
+  {
+   "doc_id": "D010",
+   "url": "https://github.com/findscripter/everything-skills/blob/main/01-documents/citation-management/SKILL.md",
+   "score": 17.674,
+   "excerpt": " level 进阶 status stable agents claude-code codex cursor gemini-cli tools browser Zotero curl LaTeX requires related scientific-database-lookup academic-paper-writer scientific-manuscript-writing fact-checking combines_with academic-paper-writer scientific-manuscript-writing license MIT source sickn33/agentic-awesome-skills source_license MIT source_license_scope Fixed comparison scope: Sickn33: original code MIT; original writing CC-BY-4.0; specific third-party notices take precedence; file metadata MIT License. Original adaptation revision unrecorded; this scope note is not an SPDX expression. 何时使用 在研究与写作全过程中系统化管理引文时使用，典型场景： 在 Google Scholar / PubMed 检索特定主题或高被引论文 把 DOI、PMID、arXiv ID 或 URL 转换为规范 BibTeX 提取完整元数据（作者、标题、期刊、年份、卷期页码、DOI 等） 校验既有引文的准确性与完整性、检测重复条目 清洗、排序、统一格式化 .bib 文件 为论文、学位论文构建可复现的参考文献库 不该用的边界： 仅做正文叙事写作、文章结构编排（属写作类技能，本技能只管引文层） 非学术文档的普通参考链接整理、网页书签管理 需要绕过出版商付费墙获取全文（本技能只处理元数据，不抓全文） 输入标识符（DOI/PMID 等）、API 权限或成功标准缺失时，应先停下确认而非臆造 步骤 引文管理遵循五阶段流程： 检索发现：用 Google Scholar（跨学科覆盖最广）或 PubMed（生物医学，3500 万+ 条目）按主题、作者、年份、刊物检索，导出 JSON/BibTeX。 元数据提取：把论文标识符转为完整准确元数据。优先用 DOI（最可靠），经 CrossRef / PubMed E-utilities / arXiv / DataCite 等 API 拉取。 BibTeX 格式化：生成干净、字段顺序统一、标题大小写用 {} 保护、页码用 -- 的条目。 引文校验：核验 DOI 可解析、必填字段齐全、数据一致（年份 4 位、卷期为数字、页码格式正确）、无重复、语法合规。 写作集成：合并、去重、排序、校验后导出最终 .bib，在 LaTeX 中 \\bibliography{final_references} 引用。 指令 原生检索、导出与核验 六个源项目脚本未在固定参考版本中分发，本条改用数据库原生导出、DOI协商及文献管理器；不会承诺不存在的批量自动修复器。 在 Pu"
+  },
+  {
+   "doc_id": "D017",
+   "url": "https://gamedev-skills.github.io/awesome-gamedev-agent-skills",
+   "score": 10.669,
+   "excerpt": "Game Development Agent Skills for AI Coding Agents Skip to main content gamedev-skills Skills Engines Install Search skills / GitHub Skills Engines Install How it picks skills GitHub Game dev skills for your AI coding agent 82 skills · 12 engines · one install New in 3.0: Game Loop builds a playable game from a rough idea and playtests it. $ npx skills add gamedev-skills/ awesome-gamedev-agent-skills -y Copy 15.5k stars on GitHub 1.8M skill installs Works with and more Just ask. It picks the right skills. Your agent reads the request, spots your engine and loads only the skills that fit, out of all 82. Double jump in Godot Unity RPG inventory Roguelike dungeon Puzzle in Ebitengine Ship to itch.io Add a double jump to my Godot player Loading 2 skills for Godot Godot 2D movement Platformer run and jump, top-down 8-direction motion, slopes and one-way platforms with a headless landing test Genre Platformer Designs 2D platformer movement and levels The other 80 skills stay unloaded until a task needs them. Pick your engine Godot 4.8 16 skills Unity 6.7 LTS 9 skills Roblox 8 skills Unreal Engine 5.9 6 skills three.js r187 3 skills Phaser 4.3 2 skills Ebitengine 2.10.7 1 skill PixiJS 8.23 1 skill Bevy 0.20 1 skill pygame-ce 2.5.8 1 skill LÖVE 11.5 1 skill Defold 1.14.2 1 skill 16 skills Any engine AI, saves, shaders, camera, audio and game feel 9 skills Genres Platformers, roguelikes"
+  }
+ ]
+}

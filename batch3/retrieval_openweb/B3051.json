@@ -1,0 +1,51 @@
+{
+ "id": "B3051",
+ "query": "在蛋白质结合体设计任务上对标 Anthropic 此前的 Claude Agent 实验。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:24:40+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Protein binder design with Deep Agents and open-weight models",
+   "url": "https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models",
+   "snippet": "Recently, Anthropic published [a study](https://anthropic.com/research/Claude-accelerates-protein-design) demonstrating that a swarm of Claude agents armed with tens of thousands of hours of GPU compute to run protein design models could successfully design binders that attached to their targets wit"
+  },
+  {
+   "title": "How Claude is uplifting biomolecular modeling \\ Anthropic",
+   "url": "http://www.anthropic.com/research/claude-uplifts-biomolecular-modeling",
+   "snippet": "Here, we present new results showing how an internal, general-purpose research model was able to optimize more than 30 deep learning models trained for a variety of biological tasks, such as structure prediction and protein design, as well as for genomics and protein language models. On average, Cla"
+  },
+  {
+   "title": "Autonomous de novo protein binder design with Claude",
+   "url": "https://www-cdn.anthropic.com/30bf50e22a01388bb29bf077ee3f244531594b7a.pdf",
+   "snippet": "## Autonomous _de novo_ protein binder design with Claude"
+  },
+  {
+   "title": "麻省理工科技评论-AlphaFold危矣，Claude和GPT都可以直接设计蛋白了，效果还惊人的好",
+   "url": "https://www.mittrchina.com/news/detail/17295",
+   "snippet": "在 OpenAI 发布报告的三个月前，Anthropic 也展示过另一条思路：让通用模型作为智能体，去自主调度现有的专有工具。"
+  },
+  {
+   "title": "Anthropic says any lab can now let a language model agent run the whole protein design stack",
+   "url": "https://the-decoder.com/anthropic-says-any-lab-can-now-let-a-language-model-agent-run-the-whole-protein-design-stack",
+   "snippet": "Nano Banana Pro prompted by THE DECODER"
+  },
+  {
+   "title": "Claude accelerates protein design and analytical chemistry \\ Anthropic",
+   "url": "https://www.anthropic.com/research/Claude-accelerates-protein-design?trk=organization_guest_main-feed-card_feed-article-content%3Fwtime%3D%7Bseek_to_second_number%7D&wtime=%7Bseek_to_second_number%7D",
+   "snippet": "Science"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models",
+   "status": 200,
+   "text": "Protein binder design with Deep Agents and open-weight models New: LangSmith Managed Agents. The simplest way to build and deploy persistent agents. New users can build for free through 12/31. | Learn more ↗ Products LangSmith Platform Agent Improvement Engine Improve agents autonomously Observability See exactly what your agents are doing Evaluation Score and improve agent performance Agent Runtime Managed Agents Build and deploy persistent agents Agent Server Ship and scale agents in production Sandboxes Run agent-generated code safely Fleet Agents for the whole company Agent Governance LLM Gateway Control agent model calls Open Source Agent Frameworks deepagents Build long-running agents for complex tasks langgraph Build agents with low-level control langchain Quick start agents with any model provider Resources Learn Academy Free courses on building agents Certification Become a certified agent engineer Blog Product news and deep dives Documentation Guides and API references Library Guides, reports, and ebooks Max Agency Podcast on building agents Webinars Live and recorded expert sessions YouTube Video tutorials and walkthroughs Interrupt On-Demand Recorded sessions from Interrupt events Connect Community Connect with other agent builders Meetups Local, community-led gatherings Events Find events online and near you Roundtable: Scaling Agents in Healthcare & Life Sciences Jan 20 · Virtual LangSmith Hands-on Labs Jan 13 · Virtual Work with us Professional Services Expert guidance for building and scaling agents Partner Overview Explore our partner ecosystem Docs Customers Pricing Try LangSmith Get a demo Try LangSmith Get a demo Deep Agents Open Source LangSmith Advancing scientific discovery with Deep Agents, LangSmith and open-weight models Michael Cunningham December 15, 2026 6 min Go back to blog Create agents Create agents Share Protein minibinders are biomolecules engineered to stick to a target protein to capture it or change its function. They have important applications in biotechnology, such as antibiotics, antivenoms, sensors to detect biomarkers in patient samples, and, potentially, treatments for cancer. Designing and testing them is traditionally a difficult process of trial and error taking months of work by specialists and costing hundreds of thousands of dollars, which has led researchers to start experimenting with using LLM agents to coordinate campaigns to produce them. Recently, Anthropic published a study demonstrating that a swarm of Claude agents armed with tens of thousands of hours of GPU compute to run protein design models could successfully design binders that attached to their targets with high affinity in lab. A follow-up showed that, when the design models were optimized, Claude could achieve a similar ipSAE score—a computational metric that suggests that a protein may successfully bind—after just 24 hours on an NVIDIA H100 GPU. To further our mission of letting organizations own their own intelligence , we tes"
+  },
+  {
+   "url": "http://www.anthropic.com/research/claude-uplifts-biomolecular-modeling",
+   "status": 200,
+   "text": "How Claude is uplifting biomolecular modeling \\ Anthropic Skip to main content News Research Policy Commitments Company Try Claude 01 Accelerating protein structure prediction and design models How Claude is uplifting biomolecular modeling 01 Accelerating protein structure prediction and design models 02 Enabling modeling of massive biomolecular systems 03 Claude efficiently designs de novo protein binders 04 Co-sponsoring a protein design competition with Adaptyv Bio Published Sep 17, 2026 Team Science Topics Life sciences Discovery Open source Coding Partnerships Compute & energy See more... In this post, we share how Claude made the open-source models that scientists use to predict and design biomolecules faster and more memory-efficient. Claude, working within Claude Science, optimized more than 30 of these models in just under four weeks, speeding them up roughly 4x on average. It also created a low-memory mode that enables the accurate prediction of biomolecular systems larger than 10,000 tokens (amino acids, nucleotides, and atoms from small molecules and ions) on a single NVIDIA GPU node. We are open-sourcing all of the optimized code and announcing a protein design competition co-sponsored with Adaptyv Bio, backed by up to $1 million in Claude credits and wet lab validation for over 5,000 designs. Related articles Announcements Oct 28, 2026 AI for Science expands to foundations and research institutions View more Recently, we shared results demonstrating Claude’s abilities to design de novo protein binders through expert-level orchestration of open-source protein design and structure prediction models. De novo binders are small, computationally designed proteins that attach tightly to a specific target molecule to activate, block, or deliver something to it. Although this was an encouraging demonstration of AI’s scientific capabilities and an early step towards advancing drug discovery, it took more resources than would be available to the vast majority of protein designers. We allowed Claude to spend up to $10,000 per target on the AI infrastructure platform Modal, roughly equivalent to 2,500 NVIDIA H100 GPU hours. To make such research more accessible, we began to explore inference optimizations to run these models more efficiently. As an early result of these optimizations, Claude Mythos 5.1 accelerated seven open-source biology models, enabling them to run up to 2.5 times faster. Here, we present new results showing how an internal, general-purpose research model was able to optimize more than 30 deep learning models trained for a variety of biological tasks, such as structure prediction and protein design, as well as for genomics and protein language models. On average, Claude was able to speed up such tasks roughly 4x while sacrificing a minimal amount of precision, and nearly 2x with identical outputs. Claude also improved the memory utilization of these models, making it possible to predict biomolecular systems of unprecedented s"
+  }
+ ]
+}

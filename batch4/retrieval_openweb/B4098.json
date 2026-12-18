@@ -1,0 +1,51 @@
+{
+ "id": "B4098",
+ "query": "这项循环推理技术是 Google DeepMind 证明的。",
+ "engine": "exa",
+ "retrieved_at": "2026-12-18T09:41:30+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Cogentic: Multi-Agent Orchestration for Automated Proof Discovery",
+   "url": "https://arxiv.org/html/2609.40324v2",
+   "snippet": "# Cogentic: Multi-Agent Orchestration for Automated Proof Discovery  Yang Cai Affiliation: Google Research Vineet Gupta Affiliation: Google Research Yanchen Jiang Affiliation: Google Research Christopher Liaw Affiliation: Google Research Aranyak Mehta Affiliation: Google Research Grigoris Velegkas A"
+  },
+  {
+   "title": "AlphaProof 解出 9 题 — Frontier Now",
+   "url": "https://frontiernow.dev/zh/news/alphaproof-nexus-science/",
+   "snippet": "Google DeepMind 的 AI 证明系统 AlphaProof Nexus 10 月 8 日登上《Science》，论文题为 Advancing mathematics research with AI-driven formal proof search（第 394 卷第 6820 期，234–239 页）。论文记录这套系统自主解出 353 个开放埃尔德什问题中的 9 个——其中 2 个已经悬置 56 年——并证明了 OEIS 数列百科 492 条开放猜想中的 44 条。它用 Gemini 3.1 Pro 起草证明，每写一步就交给 Lean 编译器核对，报错信息反喂给模型改下一版。"
+  },
+  {
+   "title": "DeepMind 证明智能体登上 Science，解出 9 道 Erdős 题 - News - Cocoloop",
+   "url": "https://news.cocoloop.cn/2026/10/alphaproof-nexus-science-erdos/",
+   "snippet": "AI数学 2026-10-12  # DeepMind 证明智能体登上 Science，解出 9 道 Erdős 题 Cocoloop 编辑部 · 基于公开来源核验"
+  },
+  {
+   "title": "重磅！刚刚DeepMind再登Nature，AlphaProof首夺国际数学奥林匹克银牌",
+   "url": "https://eu.36kr.com/zh/p/3550989555513221",
+   "snippet": "今日，首个达到国际数学奥林匹克竞赛（IMO）银牌水平的人工智能（AI）模型——AlphaProof，登上了权威科学期刊 Nature。 去年，Google DeepMind 凭借 AlphaProof 这一奥赛级人工智能模型，引发了学界轰动，被业内比喻为“登月”时刻。 据论文描述，AlphaProof 这一成果证明了“自动化系统已具备攻克传统认为无法解决的数学难题的能力”，不仅是技术层面的里程碑，也为“可验证的机器推理”提供了可行路径。"
+  },
+  {
+   "title": "AlphaProof Nexus:AI 解决埃尔德什问题",
+   "url": "https://kga-it.com/zh/blog/alphaproof-nexus-deepmind-science-erdos-lean",
+   "snippet": "## 发布 2026 年 10 月 8 日,《科学》(Science) 刊发了 Google DeepMind 关于 AlphaProof Nexus 的同行评审论文。系统使用 基于大模型的智能体,在 Lean 中搜索数学证明,Lean 会由计算机 机械地验证 每一步。 ## 成果"
+  },
+  {
+   "title": "Boundless Socratic Learning with Language Games",
+   "url": "https://arxiv.org/pdf/2411.16905v1",
+   "snippet": "An agent trained within a closed system can master any desired capability, as long as the following three conditions hold: (a) it receives sufficiently informative and aligned feedback, (b) its coverage of experience/data is broad enough, and (c) it has sufficient capacity and resource. In this posi"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://arxiv.org/html/2609.40324v2",
+   "status": 200,
+   "text": "Cogentic: Multi-Agent Orchestration for Automated Proof Discovery Skip to main content Report GitHub Issue × Title: Content selection saved. Describe the issue below: Description: Submit without GitHub Submit in GitHub Why HTML? Report Issue Back to Abstract Download PDF Contents Reading mode Colour theme Abstract 1 Introduction 2 The Harness Components. Workflow. 2.1 Directions and Assignments 2.2 Verification 2.3 Cross-Round Communication 2.4 Process Level Adaptation 2.5 Termination and Output 3 Results 3.1 Efficient Online Inverse Linear Optimization 3.2 Competition Complexity for Two-Sided Markets 3.3 Anytime Regret with n n Experts 3.4 Simple versus Optimal Revenue for an Additive Buyer 3.5 Price of Anarchy for Autobidding Auctions 4 Discussion References A Prompts Used for the Problems A.1 Efficient Online Inverse Linear Optimization A.2 Recruiting Two Traders Suffices for Two-Sided Markets A.3 Anytime Algorithm for Prediction with Expert Advice A.4 Selling Separately vs. Bundling A.5 Autobidding License: CC BY-NC-SA 4.0 arXiv:2609.40324v2 [cs.AI] 01 Oct 2026 \\uselogo Cogentic: Multi-Agent Orchestration for Automated Proof Discovery Yang Cai Affiliation: Google Research Vineet Gupta Affiliation: Google Research Yanchen Jiang Affiliation: Google Research Christopher Liaw Affiliation: Google Research Aranyak Mehta Affiliation: Google Research Grigoris Velegkas Affiliation: Google Research Di Wang Affiliation: Google Research Abstract We present Cogentic, a multi-agent harness for automated proof discovery on open research problems. While frontier language models can generate strong mathematical ideas in a single shot, single-shot generation is often insufficient for open problems that require exploring multiple competing conjectures, overcoming subtle technical obstructions, and retaining intermediate progress over a long horizon. Cogentic addresses these challenges through an iterative prove–verify loop in which an orchestrator allocates a population of independent provers across distinct proof directions, subjects their output to adversarial verification by several specialized components, and promotes confirmed intermediate results into a persistent verified ledger that later rounds build on. The harness is designed to be able to solve research-level math and theoretical computer science problems. Using either Gemini 3.1 Pro or an early version of Gemini 4 Argon as the base model, Cogentic produced novel results on open problems across online learning, auction theory, and mechanism design. Each result was independently verified by domain experts and is developed in full in companion papers. We list these results, and new ones as they are verified, at https://sites.google.com/view/cogentic . keywords multi-agent orchestration, automated proof discovery, LLM reasoning, adversarial verification, inference efficiency † † footnotetext: Authors are listed in alphabetical order. The following authors have additional affiliations beyond Google Rese"
+  },
+  {
+   "url": "https://frontiernow.dev/zh/news/alphaproof-nexus-science/",
+   "status": 200,
+   "text": "AlphaProof 解出 9 题 — Frontier Now 跳到主要内容 Frontier Now 新闻 GitHub 产品 Skills Prompts MCP 文章 搜索 首页 › 新闻 › DeepMind AlphaProof Nexus 解出 9 个埃尔德什问题，登上 Science 研究 #多智能体 DeepMind AlphaProof Nexus 解出 9 个埃尔德什问题，登上 Science DeepMind 的 AlphaProof Nexus 解出 9 个埃尔德什开放问题、44 条 OEIS 猜想，经同行评审登上 Science。 F 作者 Frontier Now 编辑部 发布 2026-10-12 事件时间 2026-10-08 Google DeepMind 的 AI 证明系统 AlphaProof Nexus 10 月 8 日登上《Science》，论文题为 Advancing mathematics research with AI-driven formal proof search（第 394 卷第 6820 期，234–239 页）。论文记录这套系统自主解出 353 个开放埃尔德什问题中的 9 个——其中 2 个已经悬置 56 年——并证明了 OEIS 数列百科 492 条开放猜想中的 44 条。它用 Gemini 3.1 Pro 起草证明，每写一步就交给 Lean 编译器核对，报错信息反喂给模型改下一版。 要点 结果 ：9/353 个开放埃尔德什问题、44/492 条 OEIS 猜想，2026 年 10 月 8 日刊于《Science》第 394 卷第 6820 期。 最简配置同样有效 ：只用商用大模型加 Lean 循环的基础版智能体——不调用 DeepMind 专用的 AlphaProof 证明工具——也解出了全部 9 题，代价是最难题上花费更多算力。 全部可查 ：Lean 证明与配套的自然语言证明开源于 google-deepmind/alphaproof-nexus-results 仓库（Apache-2.0 与 CC-BY 4.0），预印本口径每个问题的推理成本只要数百美元。 背景 埃尔德什问题是匈牙利数学家保罗·埃尔德什留下的猜想清单，覆盖组合数学、数论、图论与几何，erdosproblems.com 逐条登记；OEIS 是整数数列在线百科，同样囤积着大量没人证明得了的猜想。 这批结果本身并不新鲜：2026 年 5 月 21 日的 arXiv 预印本（arXiv:2605.22763）已经给出 9/353 和 44/492 这两个数字，IT之家 5 月 26 日也报道过系统的四层架构。10 月 8 日真正的增量是学术承认——同一批结果通过了《Science》的同行评审，而证明本身在此前已先行公开。 同期正好有一个对照：OpenAI 10 月 6 日把 722 份 AI 数学手稿直接开源到 GitHub，没有走期刊评审，IAS 顾问组此前还公开要求它停止这类测试（见本站报道： OpenAI 公开 722 篇 AI 数学论文 ）。同一个星期，两条路线各走各的。 事实部分 论文与预印本给出的可核对数字如下。 指标 数字 出处 埃尔德什问题 尝试 353 个，解出 9 个 论文摘要（Crossref 元数据核实） 悬置最久的两个 56 年 The Decoder、IT之家 OEIS 猜想 尝试 492 条，证明 44 条 论文摘要 其他结果 1 个悬置 15 年的 Hilbert 函数问题；凸优化已知界限改进 IT之家（预印本转述） 推理成本 每题约数百美元 预印本摘要 刊物 Science 第 394 卷第 6820 期，234–239 页，2026-10-08 Crossref 系统的工作方式是一个循环：Gemini 3.1 Pro 用形式化语言 Lean 起草证明，编译器逐步核对每步推理是否符合公理与规则，出错就把报错交回模型，如此反复。预印本按能力递增排了四层：Agent A 只有模型加编译器；Agent B 接入 DeepMind 的专用证明工具 AlphaProof 补全缺口；Agent C 再加类似 AlphaEvolve 的进化机制，让多份草稿共享、评分、排序；Agent D 全都要。团队原本指望最复杂的 Agent D 才啃得动埃尔德什问题，结果最简单的 Agent A 也全部解出，只是在最难题上花掉更多算力。论文摘要把这点写成原话：Even a basic agent alternating LLM-based generation with Lean-based verification replicated the Erdős successes. 按论文摘要的说法，这套系统已经部署进组合数学、优化、图论、代数几何和量子光学的科研流程。 各方说法 《Science》同期配发的评论给这件事定了调：AI 用于科研级数学的时代已经到来（据科技日报）。 担忧也写在同一篇报道里。科技日报引述部分数学家的意见：大规模用 AI 做数学会削弱人们探索问题、理解证明的动力。团队的回应是，即便 AI 证明失败，它的尝试也能帮数学家更好地理解问题、找到新思路。 The Decoder 把这篇论文和 OpenAI 的发布放在一句话里对照：DeepMind put its work through peer review。OpenAI 那边引发的学界反弹，由《纽约时报》等媒体跟进报道过（同见本站 10 月 7 日报道）。 怎么试 结果仓库是 github.com/google-deepmind/alphaproof-nexus-results。想核对证明，按 README 的两条命令来： lake exe cache get lake build 仓库只收成功案例——README 原话是 contains only problems where successful proofs were discovered。完整的尝试清单在 erdos_problems_attempted.txt ，未解问题的形式化放在同组织的 formal-conjectures 仓库。自然语言证明按 CC-BY 4.0 许可，可以直接引用。 编辑判断 对做智能体的开发者，这篇论文最值得细读的是摘要里的一个词 replicated：把确定性验证器放进循环，通用大模型就够用；四层架构里的进化机制和专用工具，反而没被证明是必要的。反馈信号越硬，智能体越稳——这个经验在写代码的智能体上是相通的。 诚实的一面也要说：9/353 的通过率不到 3%；仓库只收成功证明，失败数据要去另一个仓库找；数字 5 月就公开了，这次的增量是学术承认，不是新突破。还有一点论文没给细节：评审对 Lean 证明实际核查到什么程度。这会影响「经过同行评审的 AI 证明」这句话的分量，值得继续盯。 分享本文 复制链接 分享卡片 X Facebook LinkedIn 微博 系统分享 分享卡片 ✕ 正在生成卡片… 长按图片可直接保存或发送给朋友 保存图片 复制图片 标签 #多智能体 相关内容 新闻 20"
+  }
+ ]
+}

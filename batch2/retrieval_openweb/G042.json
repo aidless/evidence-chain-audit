@@ -1,0 +1,51 @@
+{
+ "id": "G042",
+ "query": "这个 Skill 背后是「苏格拉底教学法」，就是不停追问，让你在思考问题的过程中学会概念。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T17:58:36+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GitHub - joeseesun/qiaomu-learning: 用苏格拉底式逐问学习把教材、截图、PDF、笔记、题目或一个主题变成主动推导对话。Use when the learner明确要求“苏格拉底式学习”“逐问带我学”“一次只问一个问题”“先别告诉我答案”“边问边引导我推出来”、interactive quiz、active recall or question-led tutori",
+   "url": "https://github.com/joeseesun/qiaomu-learning",
+   "snippet": "## 安装"
+  },
+  {
+   "title": "GitHub - justinhuangai/socrates-skill: 苏格拉底.skill — 用追问澄清含混概念、看见隐藏前提，并检验说法里的矛盾。Socrates.skill — Clarify vague concepts, surface hidden assumptions, and test contradictions through Socratic questioning",
+   "url": "https://github.com/justinhuangai/socrates-skill",
+   "snippet": "# justinhuangai/socrates-skill"
+  },
+  {
+   "title": "GitHub - nuwa-skills/socrates-skill: 苏格拉底.skill — 提问术/批判性思维/认知谦逊的思维操作系统 · GitHub",
+   "url": "https://github.com/nuwa-skills/socrates-skill",
+   "snippet": "# nuwa-skills/socrates-skill"
+  },
+  {
+   "title": "5KB 提示词、零行代码，20 天 GitHub 破万星：Jane Street 把一个严格私教做成了 SKILL.md｜日拱一卒",
+   "url": "https://jackssybin.cn/articles/2026/11/23/socratic-tutor",
+   "snippet": "最近 GitHub 上有个数据挺反直觉：量化交易巨头 Jane Street 在 11 月初开源了一个叫 [agent\\_skills](https://github.com/janestreet/agent_skills) 的仓库，没有一行可执行代码，核心就是一个 5KB 左右的 Markdown 文件，结果上线约 20 天 Star 就破了万。我克隆下来逐行读完，发现它火得并不偶然——它卖的根本不是功能，而是一套把\"LLM 直接给答案\"整个反过来的教学协议。"
+  },
+  {
+   "title": "第一性原理 + 苏格拉底式提问引导技能：用提问代替直接给答案 - 夜雨飘零",
+   "url": "https://blog.yeyupiaoling.cn/article/1795456287570",
+   "snippet": "# 第一性原理 + 苏格拉底式提问引导技能：用提问代替直接给答案"
+  },
+  {
+   "title": "用苏格拉底式提问法引导学生思考 – 微助教·精彩课堂好帮手",
+   "url": "https://portal.teachermate.com.cn/%E7%94%A8%E8%8B%8F%E6%A0%BC%E6%8B%89%E5%BA%95%E5%BC%8F%E6%8F%90%E9%97%AE%E6%B3%95%E5%BC%95%E5%AF%BC%E5%AD%A6%E7%94%9F%E6%80%9D%E8%80%83",
+   "snippet": "# 用苏格拉底式提问法引导学生思考"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/joeseesun/qiaomu-learning",
+   "status": 200,
+   "text": "GitHub - joeseesun/qiaomu-learning: 用苏格拉底式逐问学习把教材、截图、PDF、笔记、题目或一个主题变成主动推导对话。Use when the learner明确要求“苏格拉底式学习”“逐问带我学”“一次只问一个问题”“先别告诉我答案”“边问边引导我推出来”、interactive quiz、active recall or question-led tutoring。每个活跃回合只问一个简短、可回答的问题，并根据学习者上一步的推理调整难度；遇到陌生抽象概念时可使用具名人物的小故事，空间、因果、流程、几何或图形关系确有帮助时可调用 Codex 内置生图并提供文字替代。不用于只要直接解释、摘要、翻译、代做/解题、批量出题、评分、写苏 · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} joeseesun qiaomu-learning Repository navigation Code Issues Pull requests Actions Projects Security and quality Insights More items qiaomu-learning Public Notifications You must be signed in to change notification settings Fork 7 ( 7 ) Star 77 ( 77 ) You must be signed in to star a repository About 用苏格拉底式逐问学习把教材、截图、PDF、笔记、题目或一个主题变成主动推导对话。Use when the learner明确要求“苏格拉底式学习”“逐问带我学”“一次只问一个问题”“先别告诉我答案”“边问边引导我推出来”、interactive quiz、active recall or question-led tutoring。每个活跃回合只问一个简短、可回答的问题，并根据学习者上一步的推理调整难度；遇到陌生抽象概念时可使用具名人物的小故事，空间、因果、流程、几何或图形关系确有帮助时可调用 Codex 内置生图并提供文字替代。不用于只要直接解释、摘要、翻译、代做/解题、批量出题、评分、写苏 Resources Readme MIT license Activity Stars 77 stars Watchers 0 watching Forks 7 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 9 Commits 9 Commits Folders and files Name Name Last commit message Last commit date agents agents a"
+  },
+  {
+   "url": "https://github.com/justinhuangai/socrates-skill",
+   "status": 200,
+   "text": "GitHub - huangmingche/socrates-skill: Clarify concepts, surface hidden assumptions, and test claims for contradictions through Socratic questioning. 通过苏格拉底式追问澄清概念、揭示隐藏前提并检查论述中的矛盾。 · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} huangmingche socrates-skill Repository navigation Code Issues Pull requests Actions Projects Security and quality Insights More items socrates-skill Public Notifications You must be signed in to change notification settings Fork 1 ( 1 ) Star 7 ( 7 ) You must be signed in to star a repository About Clarify concepts, surface hidden assumptions, and test claims for contradictions through Socratic questioning. 通过苏格拉底式追问澄清概念、揭示隐藏前提并检查论述中的矛盾。 Topics codex critical-thinking dialogue philosophy questioning reasoning skill socrates socratic-method Resources Readme MIT license Activity Stars 7 stars Watchers 0 watching Forks 1 fork Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 1 Commit 1 Commit Folders and files Name Name Last commit message Last commit date references references scripts scripts tests tests .gitignore .gitignore LICENSE LICENSE README.md README.md README.zh-CN.md README.zh-CN.md SKILL.md SKILL.md requirements.txt requirements.txt View all files Repository files navigati"
+  }
+ ]
+}

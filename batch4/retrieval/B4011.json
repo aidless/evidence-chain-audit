@@ -1,0 +1,25 @@
+{
+ "id": "B4011",
+ "query": "AI 学术界不应被 FOMO 带偏去卷 LLM 主流赛道，应提前布局 2–3 年后的事。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D004",
+   "url": "https://elsewhere.news/en/yunqipartners/fomo",
+   "score": 44.78,
+   "excerpt": "Yu Chen of Yunqi Capital: After FOMO, Where Is the Next Opportunity? | elsewhere Articles Podcasts Bench beta About 中 Yu Chen of Yunqi Capital: After FOMO, Where Is the Next Opportunity? 云启资本 · December 10, 2026 · 0 · 27 Large Models Move Toward \"Self-Evolution,\" Embodied AI Returns to \"Scenario Penetration\" In 2026, the AI investment market went through a rapid swing from frenzy to calm. In the first half, capital enthusiasm kept building, and a wave of startups emerged across AI subsectors. In the second half, as market liquidity shifted, investors began to reassess technical progress, commercialization capability, and valuation logic. As consensus keeps shifting, where is the next opportunity worth betting on? From the compute and data bottlenecks of large models, to the real-world deployment of embodied AI, to directions like AI Infra, AI for Science, and Physical AI, Yunqi Capital managing partner Yu Chen shared his observations on the AI industry's evolution in 2026 and his judgment on the next stage of investment opportunities at SuperLink, an influential venture capital IP event hosted by Zero2IPO (01945.HK) and PEDaily. This edition of \"Yunqi Insights\" shares his key views with you. The following content is adapted from the PEDaily WeChat account. 1 This Year's Consensus and Non-Consensus FOMO in the First Half, a Cooldown in the Second Host: You invested in MiniMax, o"
+  },
+  {
+   "doc_id": "D023",
+   "url": "https://www.52nlp.cn/ainlp-17eff4c443fcb9fc6993",
+   "score": 31.477,
+   "excerpt": "浙大博士生宣称彻底解决JEPA，杨立昆回了个👀：吵翻天的JEPA到底卡在哪 – 我爱自然语言处理 跳至内容 周五. 12 月 18th, 2026 我爱自然语言处理 I Love Natural Language Processing Home AINLP 技术交流群 课程图谱 关于 微博 人工智能 大模型 浙大博士生宣称彻底解决JEPA，杨立昆回了个👀：吵翻天的JEPA到底卡在哪 作者 52nlp 2026年12月15号 #INTACT, #JEPA, #SADL, #Yann LeCun, #世界模型 前两天，浙江大学计算机学院一年级博士生孙俊涵发了一条只有三句话的帖子：“我已经彻底解决了JEPA。一个新时代——多模态时代——正在到来。我会把它开源。”随后又在回复里补了一句：“LLM真的走错路了。” 真正把这条帖子点爆的，是JEPA架构的提出者、图灵奖得主Yann LeCun（杨立昆）本人。他在评论区回了一个👀。截至今天，原帖浏览量冲破887万，点赞超过2.8万，回复超过3,000条，国内外技术社区瞬间分成两派： 支持者称其有望成为Transformer级别的突破，质疑者则直接甩出“又一个LK-99” ——因为热闹吵了两天，对应这次“彻底解决”的论文、代码和演示链接，目前一条都还没放出来。 吵归吵，这场风波刚好把过去四年一直活在LLM阴影里的 JEPA（联合嵌入预测架构，Joint-Embedding Predictive Architecture） 推回了台前。 JEPA和LLM差在哪 2022年6月，LeCun 发表论文《通往自主机器智能之路》（A Path Towards Autonomous Machine Intelligence），正式提出JEPA。那之后他几乎成了整个AI圈对大语言模型批评最猛烈的声音之一。2025年底，这位在Meta待了十余年的首席AI科学家干脆离职，在巴黎联合创办AMI Labs，担任执行主席，2026年初拿下10.3亿美元种子轮融资，全部押注JEPA与物理世界模型。 他和大模型主流路线的核心分歧，落在 预测对象 上。 以ChatGPT、Claude为代表的自回归LLM，以及Sora这类像素级视频生成模型，走的是 生成式预测 ：给定上文预测下一个词，或者给定前几帧预测下一帧的每一个像素。在离散的文本世界里，这条路跑出了惊人效果；但放到连续、高维、充满随机噪声的物理世界里，像素级预测会遇到天然瓶颈——风吹过树梢时每片树叶的精确抖动、水面上随机闪烁的波纹，根本无法也不必逐像素预测。强行让模型把算力花在重建这些无关细节上，反而容易抓不住真正决定物理因果的结构。 JEPA换了打法，选择 不重建原始像素，只在抽象的表征空间里做预测 。 LeWorldModel论文图1：JEPA世界模型在潜空间完成基于动作的下一状态预测，并通过SIGReg对潜表征分布做高斯正则化 拿LeCun团队2026年3月发表的LeWorldModel论文来看，JEPA的骨架非常干净： 编码器（Encoder） ：把当前观测画面和下一时刻画面，分别压缩成紧凑的潜空间向量，过滤掉光照微变、背景杂波等无关像素细节。 预测器（Predictor） ：吃进当前潜状态和即将执行的动作，直接在潜空间里推演下一时刻应该变成什么潜状态。 损失函数 ：直接在潜空间里比较"
+  },
+  {
+   "doc_id": "D031",
+   "url": "https://www.xbstack.com/ai/jepa-world-model/",
+   "score": 27.444,
+   "excerpt": "JEPA 会发生表征坍塌？ SADL 的供需约束、消融与失效边界 三、INTACT：从预测动作结果到直接生成动作 INTACT 在真实机器人上表现如何？必须区分三类评估 四、12 月 16 日的 SADL 工程进展：时间信息泄漏与配置兼容 五、XBSTACK 最小独立验证：为什么仅有因果掩码不够 固定提交的上游测试：3 项通过 独立追加测试：直接检查扰动与梯度 如何独立运行上游模块测试 社区重建项目的最新纠错：为什么演示不是完整证据 六、如何验证 JEPA：六项独立工程验收标准 JEPA、LLM、VLA、扩散策略和传统世界模型怎么选？ 多模态与 AGI：哪些能力仍需要证明？ 七、18M 参数、端侧 AI 与算力需求 算力需求会如何变化：从 GPU 数量转向有效任务成本 机器人未来：从世界模型到养老机器人、家庭服务与无人工厂 养老机器人能否真正落地？ 无人工厂需要 JEPA 吗？ JEPA 与“硅基生命”：不要把智能系统等同于生命 八、结论：现在应关注什么？ 后续研究如何更新与验证 版权、AI 辅助研究与更正说明 主要来源 当前 URL 为中文版本。 Read this article in English → 截至 2026 年 12 月 16 日公开资料复核，孙俊涵已宣布新的 JEPA 研究，但本轮仍未找到能够与该声明对应的正式论文、原作者代码、模型权重或独立复现。 目前真正可核验的是他此前参与的 SADL、INTACT 研究，以及今天凌晨 SADL 合并的训练归一化修复。第三方重建项目也在今天更新了评估说明，但不是原作者发布。 JEPA（Joint Embedding Predictive Architecture，联合嵌入预测架构）通过预测抽象表征而不是直接重建全部像素或生成所有 Token 来学习可用于下游任务的信息。对于机器人，它有望减少对候选动作的大规模搜索；对于多模态系统，它提供一种学习视觉、语言与行动关系的路线。但低预测损失、小参数量和漂亮演示都不是通用智能的证明。 本文面向 AI 开发者、机器人研究者及希望弄清热点的读者：先梳理最新事实与各方回应，再比较世界模型技术路线，结合论文和固定源码解释 SADL 与 INTACT，最后给出 XBSTACK 的独立数学、CPU 单元测试及 PyTorch 扰动/梯度对照。本站没有运行尚未公开的新模型，也没有执行真实机器人测试。 阅读路径： 想了解热点，先看最新消息和社区回应；想理解技术，阅读 JEPA 训练、SADL、INTACT 与独立验证；关心未来应用，则看机器人、养老与无人工厂一节。 先看最新消息：孙俊涵到底宣布了什么？ AI 生成示意图。图中 SADL 12 月 15 日合并日期按 UTC 计，北京时间为 12 月 16 日凌晨；截至本文核查时，未找到与新声明对应的官方成果。 孙俊涵在 个人研究主页 自述为浙江大学计算机专业一年级博士生，研究方向包括预测表征、世界模型和具身控制。他是 SADL 与 INTACT 预印本的第一作者；两项工作均由多位合作者共同完成，不能把整个团队的研究成果归为单人发明。论文列出的通讯作者为章国锋与赵浩。 日期（北京时间为主，原始论文按其提交日） 发生的事实 证据与边界 2026-07-28 INTACT 首次提交 直接动作控制研究，非此次新模型 2026-"
+  }
+ ]
+}

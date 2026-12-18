@@ -1,0 +1,25 @@
+{
+ "id": "G026",
+ "query": "斯坦福今年（2026）开设了一门名为 Thinking with AI 的课程。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D009",
+   "url": "https://oakedu.sg/en/articles/stanford-thinking-with-ai-course",
+   "score": 36.981,
+   "excerpt": "Learn AI at Stanford: Zero Coding, Free Videos and Homework | OakEdu SG Oak Education Home Services About Resources Articles Contact ZH Login By Jerry Z Published December 15, 2026 10 min read Home Articles Stanford Thinking with AI Learning Learn AI from Stanford: No Experience Needed, Free Videos and Assignments In Autumn 2026 Stanford ran an AI course that needs no coding background: CS193T Thinking with AI. All 9 lecture recordings are free. It teaches how to use the tools, and also when not to hand work to AI. We read the course site, the assignments and the lecture recordings, and pulled out what matters most for parents and secondary students. The Course First Assignment Working with AI Staying Sharp For Parents 9 Lectures Limitations Key Takeaways • CS193T Thinking with AI is a Stanford computer science course from Autumn 2026: no prerequisites, 2 units, pass or no pass, no final exam; it ends with a student-built AI system and a poster showcase. • In week 1, students tell AI to help with homework \"but not too much\", then beg it for the answer to see if it holds; the same week they draft the course's own AI policy. • The methods are concrete: treat AI as a smart new intern, have it ask you at least 10 questions first, and make it report how much it actually read. • Lecture 8's principle: to learn, using AI should make you spend more time, work harder and struggle more, "
+  },
+  {
+   "doc_id": "D008",
+   "url": "https://cs193t.stanford.edu/",
+   "score": 35.845,
+   "excerpt": "Toggle navigation CS193T Thinking with AI Course (expand submenu) Syllabus Common Questions Course Placement Getting Help Honor Code Resources (expand submenu) Ethical AI Tools Optional Extra Readings Ed Discussion Forum Lectures (expand submenu) Lecture 1: Introduction to AI Lecture 2: Core Prompting Lecture 3: Managing Sources Lecture 4: Guest Panel Speakers Lecture 5: AI Taking Action Lecture 6: Control Your AI Lecture 7: Count the Cost Lecture 8: Staying Sharp Lecture 9: Standing on Shoulders Assignments (expand submenu) About Assignments Assignment 1: AI Foundations Assignment 2: Models + Prompting Assignment 3: Managing Sources + Context Assignment 4A: Deep Research Assignment 4B: Claude Science Assignment 5A: ChatGPT Work / Claude Cowork Assignment 5B: ChatGPT in Chrome / Claude in Chrome Assignment 6: Claude Code and Codex Assignment 7: Evals: Grading the Graders Assignment 8: APIs and API Keys Assignment 9: Your Voice, Your Skills, and Your Project Final Project (expand submenu) Important Dates Early Advice Rubric Poster Resources Tutorials (expand submenu) About Tutorial 🗓Schedule CS193T Thinking with AI Autumn 2026 Lectures in NVIDIA Aud (Huang Building), Tuesdays 1:30-2:50 Teaching Team Cynthia Bailey Instructor 🕙 Office hours: Mon/Wed 1:30-3:00pm CoDa E116 cbl@stanford.edu Piper Fleming Head TA 🕙 Office hours: During tutorial! Drop into any block and find a floater"
+  },
+  {
+   "doc_id": "D030",
+   "url": "https://juejin.cn/post/7715369397736538121",
+   "score": 11.476,
+   "excerpt": "今日 GitHub 最热开源：mattpocock/skills，33.9 万星的 AI 编程技能包，让 Agent 按真工程师的方法干活 - 掘金 首页 沸点 课程 APP AI用量 作品广场 搜索历史 清空 创作者中心 写文章 发沸点 写笔记 写代码 草稿箱 创作灵感 查看更多 登录 注册 今日 GitHub 最热开源：mattpocock/skills，33.9 万星的 AI 编程技能包，让 Agent 按真工程师的方法干活 Yangpo 2026-12-05 81 阅读6分钟 一句话讲清：mattpocock/skills 是 Matt Pocock 每天真实在用的那套 AI 编程助手技能合集——不是帮你“vibe coding”的魔法提示词，而是把几十年软件工程经验压缩成 27 个小而可组合的技能，让 Claude Code、Codex、Copilot、Gemini CLI 这些 Agent 在动手之前先对齐需求、写代码时有反馈回路、做完之后还能保持架构不腐烂。 项目：mattpocock / skills；仓库： github.com/mattpocock/… ；2026 年 12 月 5 日 GitHub Trending 日榜第 1 位；总 star 339,576，fork 28,706；当日新增 694 star；作者 Matt Pocock（TypeScript 教学作者，aihero.dev），MIT 协议；仓库创建于 2026 年 2 月 3 日，现有 590 次提交、10 个 Release。 先看数字：不到一年冲到 33.9 万星 这个仓库 2026 年 2 月 3 日才创建，到今天不到十个月，总 star 已经 339,576，fork 28,706，watcher 1,716。今天一天又涨了 694 star，登顶 GitHub Trending 日榜第一。 这个量级说明一件事：AI 编程助手已经进了大量开发者的日常工作流，但大家共同的痛点不是“AI 会不会写代码”，而是“AI 写出来的东西能不能用、好不好改”。这个项目火，正是因为它直面了这四个失败模式——作者在 README 里原话说，这些技能就是为了修他在 Claude Code、Codex 等 Agent 上反复看到的毛病。 它解决的四个真问题 第一，Agent 没理解你要什么。 软件开发最常见的失败就是需求错位，你以为对方懂了，做出来才发现完全不是那回事，AI 时代也一样。解法是开工前先“拷问”一轮： /grill-me 会就你的计划追问到底，直到设计树的每个分支都敲定； /grill-with-docs 在此基础上还会顺手帮你建领域模型、写进术语表和架构决策记录（ADR）。作者说，这是他最受欢迎的技能，每次改动前都值得用一次。 第二，Agent 话太多、术语对不上。 刚进项目的 Agent 不懂你们的行话，20 个词才能说清 1 个词的意思。解法是建立一套共享语言：项目里的 GLOSSARY.md 把啰嗦表述统一成术语。好处不只是读起来顺——变量、函数、文件命名随之统一，代码库更好导航，Agent 思考花的 token 也更少。 第三，代码跑不起来。 对齐了需求，写出的代码还是可能是坏的，根源是缺少反馈回路：没有静态类型、浏览器验证和自动化测试，Agent"
+  }
+ ]
+}

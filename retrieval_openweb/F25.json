@@ -1,0 +1,41 @@
+{
+ "id": "F25",
+ "query": "Anthropic 工程师直接放话：在 Anthropic，90% 的工程师已经在用自动生成提示词的系统。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T14:26:14+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Anthropic engineer: \"90% of our engineers were already using... | 24vids",
+   "url": "https://www.24vids.com/video/anthropic-engineer90-of-our-engineers-were-already-using-selfimproving-p-tw-2099854062040543556",
+   "snippet": "# Anthropic engineer: \"90% of our engineers were already using self-improving loops Now everyone is moving toward agentic graphs\" \"Prompting is basically over\" In just 10 minutes, she builds her full Claude Code system live from a completely empty terminal Agents → Loops → Graphs → Self-Improving Sy"
+  },
+  {
+   "title": "Anthropic官方 深入探讨prompt工程 | 全文脱水中文版-腾讯云开发者社区-腾讯云",
+   "url": "https://cloud.tencent.com/developer/article/2463132",
+   "snippet": "[Prompt工程的主要目标是什么？](https://copilot.tencent.com/chat?s=%20Prompt%E5%B7%A5%E7%A8%8B%E7%9A%84%E4%B8%BB%E8%A6%81%E7%9B%AE%E6%A0%87%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F&gwzcw.9271036.9271036.9271036)"
+  },
+  {
+   "title": "How AI Is Transforming Work at Anthropic \\ Anthropic",
+   "url": "http://anthropic.com/research/how-ai-is-transforming-work-at-anthropic",
+   "snippet": "Turning the lens inward, in August 2025 we surveyed 132 Anthropic engineers and researchers, conducted 53 in-depth qualitative interviews, and studied internal [Claude Code](https://anthropic.com/claude-code) usage data to find out how AI use is changing things at Anthropic. We find that AI use is r"
+  },
+  {
+   "title": "Anthropic官方 深入探讨prompt工程 | 全文脱水中文版|示例|原理|实验_网易订阅",
+   "url": "https://www.163.com/dy/article/JFTGHQVR0519EA27.html",
+   "snippet": "本文是2024.9.6Anthropic官方在youtube的一个播客全文的“脱水”版，"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.24vids.com/video/anthropic-engineer90-of-our-engineers-were-already-using-selfimproving-p-tw-2099854062040543556",
+   "status": 0,
+   "text": ""
+  },
+  {
+   "url": "https://cloud.tencent.com/developer/article/2463132",
+   "status": 200,
+   "text": "Anthropic官方 深入探讨prompt工程 | 全文脱水中文版-腾讯云开发者社区-腾讯云 Ai学习的老章 Anthropic官方 深入探讨prompt工程 | 全文脱水中文版 关注作者 腾讯云 开发者社区 文档 建议反馈 控制台 登录/注册 首页 学习 活动 专区 圈层 工具 MCP广场 文章/答案/技术大牛 搜索 搜索 关闭 发布 Ai学习的老章 社区首页 > 专栏 > Anthropic官方 深入探讨prompt工程 | 全文脱水中文版 Anthropic官方 深入探讨prompt工程 | 全文脱水中文版 Ai学习的老章 关注 发布 于 2024-11-01 17:18:58 发布 于 2024-11-01 17:18:58 1.8K 0 举报 文章被收录于专栏： 机器学习与统计学 机器学习与统计学 本文是2024.9.6Anthropic官方在youtube的一个播客全文的“脱水”版， 代码语言： javascript 复制 原视频标题 AI prompt engineering: A deep dive 播客视频链接 https://www.youtube.com/watch?v=T9aRN5JkmL8 内容英文原文有 18.2k token 这个内容是比较好的，难得的世界第一梯队的模型厂来分享他们对prompt工程的经验，而且是比较新的内容。 这个材料有两个作用：1是知道有哪些视角，2是知道即使是Anthropic也只知道这些。 什么是“脱水”版 本文是对于播客全文的一个整理，力求保留所有信息和每个信息是由谁说的，目标是能够让读者在任何情况下都不必去看原文。 本文 也是一个阶段性的技术能力展示，全部内容都由workflow自动生成 ，我做了3处左右的人工修正。 文中的粗体是我人工标注的我认为重要的信息。 当然这个方案还比较早期，还有完善空间。另外，本文的改写目标是最大限度的保留原始信息和保留原始来源（说话人），这并非是完全为了读者的阅读体验优化的。 该技术方案在其他实际场景中应用时应该为实际场景的用户需求进行优化。 而本文是给追求高效获取信息、希望不遗漏主要信息、并能溯源每个观点来源的读者准备的。这类读者确实很少。 我人工比较了前45min的内容，已经能够达到期望的目标，大概只有2处左右我觉得想保留但被遗失的信息。 正文 AI 提示工程：深入探讨 (00:00:00) 这是一场专注于prompt engineering的圆桌讨论。讨论将从研究、消费者和企业多个视角出发，旨在收集广泛的观点，深入探讨prompt engineering的本质和内涵。 参与讨论的四位专家分别是：Alex Albert，现任Anthropic开发者关系负责人，此前在prompt engineering团队担任工程师，涉足解决方案架构和研究工作；David Hershey，主要负责客户服务工作，专注于协助客户进行fine-tuning以及解决语言模型应用和系统构建中的各类问题；Amanda Askell，负责领导一个致力于提升Claude诚实度和友善度的微调团队；Zach Whitten，作为prompt engineer（与Alex就谁是Anthropic首位prompt engineer仍有争议），从个别客户服务转向开发prompt generator和教育材料，致力于提升社会整体的prompting水平。 (00:02:03) 在讨论提示工程的定义时，Zach Whitten认为 提示工程的本质是尝试让模型完成任务，通过清晰的沟通来实现原本无法完成的目标。这个过程类似于与人交流，需要理解模型的特性 ，而Amanda在这方面是最专业的专家。 提示工程中的工程体现在其独特的试错过程。 Zach指出，与模型交互的优势在于可以随时重置到初始状态，这使得工程师能够独立尝试不同方法而不会相互干扰。此外，提示工程还涉及将提示整合到更大的系统中。 David Hershey将提示视为编程模型的一种方式，虽然本质上是清晰沟通，但需要考虑数据来源、访问权限、检索增强生成（RAG）等因素，以及延迟和数据量的权衡。这些系统性思考使提示工程成为一个独特的专业领域。 David强调， 提示应避免过度抽象，关键是清晰地描述任务 。同时， 提示需要像代码一样进行版本控制和实验管理。 这形成了一个独特的范式： 文本提示实际上承担了代码的功能，需要采用相应的管理方法 。 怎样成为一名优秀的及时工程师 (00:06:27) Amanda Askell从招聘角度分享了对优秀提示工程师特质的见解。她认为 提示工程师需要具备 Zach提到的 清晰沟通能力，能够准确地陈述事物、理解任务、思考和描述概念 。虽然有人质疑应该使用写作者而非工程师这一称谓，Amanda表示她曾经也同情这种观点，但现在认为这个职位确实具有工程特性。 她解释道， 人们往往误认为提示工程是写一次就完成的工作，但实际上这是一个持续迭代的过程 。她举例说明，在15分钟内可能需要向模型发送数百个提示，不断来回调整。提示工程师需要具备强大的迭代能力，能够识别模型的误解并进行修正。 Amanda强调， 优秀的提示工程师还需要能预见并应对各种可能出错的情况 。一个常见错误是仅考虑典型案例而忽视边界情况。例如，在设计提取字母G开头名字的提示时，需要考虑数据集中没有符合条件的名字、输入不是有效数据集、输入为空字符串等各种情况。David和Zach补充说，工程师常常假设用户会输入措辞完美的问题，但实际上用户可能完全不使用大写字母，经常出现拼写错误，没有标点符号，甚至只是输入一些没有问句结构的随机词汇。因此， 提示工程师需要基于实际用户行为而非理想情况来设计提示。 (00:09:33) Zach Whitten强调了 在提示工程中仔细阅读模型输出的重要性。正如机器学习领域中查看数据是基本原则一样 ，提示工程中同样需要密切关注模型的响应。他举例说明，许多人在提示中使用think step by step指令，却没有验证模型是否确实按步骤思考。模型可能会从更抽象或一般的角度理解这个指令，而不是按字面要求写下具体的思考步骤。如果不认真阅读模型输出，这种偏差就可能被忽视。 Alex Albert补充指出， 提示工程师需要理解模型如何解读指令 。在企业应用场景中，提示工程师处于一个特殊位置，既要考虑如何编写指令让模型理解，又要预判用户将如何与模型交互，在这种三方关系中发挥桥梁作用。 (00:10:38) David Hershey指出，在提示工程中， 写下任务指令是一项极其具有挑战性的工作 。这涉及到需要理清自己头脑中已知而AI模型未知的信息，并去除所有隐含的假设，清晰地向模型传达完整的任务信息。 这种能力是区分优秀提示工程师和糟糕提示工程师的关键。 许多人在写提示词时往往只是简单地写下自己知道的内容，而没有系统地分析完成任务所需的完整信息集。 常见的问题是提示词过度依赖于写作者对任务的先验理解，导致对不了解具体用例的人来说毫无意义。优秀的提示工程师能够跳出自己的认知框架，向这个知识广博但又有其特殊局限性的系统准确传达所需信息。 Amanda Askell和Alex Albert通过实例进一步说"
+  }
+ ]
+}

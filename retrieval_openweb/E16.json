@@ -1,0 +1,51 @@
+{
+ "id": "E16",
+ "query": "把提示词复制到 Claude Code / Cursor / Codex，让 agent 按 SKILL.md 执行即可。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T14:23:35+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Codex 技能（skills）怎么用：自己写一个、装官方的技能、显式和隐式调用，以及和 AGENTS.md 怎么分工",
+   "url": "https://chunduai.com/tutorials/codex-skills",
+   "snippet": "这篇教程解决一个问题： **把一件反复做的事（写提交信息、修 CI、做安全检查）教给 Codex 一次，以后一句话就能让它照同样的流程做。** 这就是技能（skill）。"
+  },
+  {
+   "title": "Extend Claude with skills - Claude Code Docs claude.com https://code.claude.com › docs › skills",
+   "url": "https://code.claude.com/docs/en/skills",
+   "snippet": "# Extend Claude with skills"
+  },
+  {
+   "title": "How to Use Claude Skills in Codex, Cursor and Copilot",
+   "url": "https://skillcritic.com/learn/use-claude-skills-in-codex-cursor-copilot/",
+   "snippet": "# Claude skills in other coding agents: folders, commands and limits"
+  },
+  {
+   "title": "Use Claude Code Skills in Cursor and Codex",
+   "url": "https://www.claudeagents.co/blog/use-claude-code-skills-in-cursor-and-codex",
+   "snippet": "Key takeaways"
+  },
+  {
+   "title": "Agent Skills – Codex | OpenAI Developers",
+   "url": "https://developers.openai.com/codex/skills",
+   "snippet": "Skill Creator Create or update a skill System"
+  },
+  {
+   "title": "Agent Skills in Codex, Cursor, Gemini CLI, Copilot, OpenCode",
+   "url": "https://claudeskills.page/guides/agent-skills-in-other-tools",
+   "snippet": "## Which tools read SKILL.md, and from where?"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://chunduai.com/tutorials/codex-skills",
+   "status": 200,
+   "text": "Codex 技能（skills）怎么用：自己写一个、装官方的技能、显式和隐式调用，以及和 AGENTS.md 怎么分工 纯度AI 首页 Claude Codex DeepSeek Harness Gemini 教程 快讯 工具 中转站 检测中转站 首页 Codex Codex 教程 Codex 技能（skills）怎么用：自己写一个、装官方的技能、显式和隐式调用，以及和 AGENTS.md 怎么分工 0% 本页目录 技能是什么，和 AGENTS.md、MCP、插件怎么分工 技能放在哪 自己写一个技能（实测） 点名和让它自己选，差在哪（实测） 装官方的技能 关掉一个技能，或者只许点名调用（实测） 技能里的脚本和沙箱 从自定义提示词迁过来 另外两种建技能的办法 下一步 本文怎么来的 已读 0% Codex Codex 教程 系列第 2 / 4 篇 Codex 技能（skills）怎么用：自己写一个、装官方的技能、显式和隐式调用，以及和 AGENTS.md 怎么分工 在服务器上实测的 Codex 技能教程：技能是什么、放在哪，自己写一个带脚本的技能，用 $ 点名和让它自己选差在哪，用 skill-installer 装官方技能，怎么关掉、怎么只许点名调用，以及和 AGENTS.md、插件怎么分工。 发布 2026-11-06 · 约 13 分钟读完 · 经人工审核（ 2026-11-06 ）· 本站的内容怎么来的 本站已实测，测试日期：2026-11-06。 本页目录（11 节） 技能是什么，和 AGENTS.md、MCP、插件怎么分工 技能放在哪 自己写一个技能（实测） 点名和让它自己选，差在哪（实测） 装官方的技能 关掉一个技能，或者只许点名调用（实测） 技能里的脚本和沙箱 从自定义提示词迁过来 另外两种建技能的办法 下一步 本文怎么来的 这篇教程解决一个问题： 把一件反复做的事（写提交信息、修 CI、做安全检查）教给 Codex 一次，以后一句话就能让它照同样的流程做。 这就是技能（skill）。 先说结论： 技能就是一个文件夹 ：一个 SKILL.md （名字、描述和步骤），可以再带脚本、参考资料和模板。Codex 平时只看每个技能的名字、描述和路径，决定用了才去读全文。 两种调用 ：输入 $技能名 点名调用（显式），或者让 Codex 按描述自己挑（隐式）。本站实测， 点名调用每次都用上了；让它自己挑时，换个说法就可能没用上 。要稳定，就点名。 放在哪 ：项目里的 .agents/skills/ ，个人的 ~/.agents/skills/ 。用自带的 $skill-installer 装的技能，实测放在 ~/.codex/skills/ 下。 装官方的技能 ： $skill-installer 技能名 ，从官方的 openai/skills 仓库下载。这个仓库的 README 已经标为弃用，官方现在推荐用插件分发，但安装照样能用（本站 11 月 6 日实测）。 关掉或限制 ：在 config.toml 里用 [[skills.config]] 关掉某个技能；在技能里加 agents/openai.yaml ，写 allow_implicit_invocation: false ，就只能点名调用。 和 AGENTS.md 的分工 ：AGENTS.md 放每次都要守的规矩，每次会话都读；技能放某一类任务的做法，用到才读。要分享给别人装，就打成 插件 。 实测环境 日期 2026-11-06 系统 Ubuntu 24.04（64 位），本站的测试服务器，普通用户 版本 codex-cli 0.166.0 模型 通过中转站（酷站AI OpenAI 分组）调用 gpt-6.1-sol 怎么测的 用 codex exec 在只读沙箱里跑，看它读了哪些文件、跑了哪些命令、最后输出什么。一共调用模型 8 次 没有实测的 桌面应用和 IDE 扩展里的技能界面、交互界面里的 /skills 、 $skill-creator 、Record & Replay（只有 macOS）、技能脚本越过沙箱时的审批 技能是什么，和 AGENTS.md、MCP、插件怎么分工 Codex 能定制的东西有好几样，官方的说法是它们互相补充，不是二选一： 管什么 什么时候读 放在哪 AGENTS.md 每次都要守的规矩：构建和测试命令、代码风格、审查要求 每次会话开始就读 仓库根目录和子目录，个人的在 ~/.codex/AGENTS.md 技能 某一类任务的做法：步骤、模板、脚本 先只看名字和描述，决定用了才读全文 .agents/skills/ 、 ~/.agents/skills/ MCP 连到外部系统：issue 系统、设计工具、文档服务 用到对应工具时 config.toml 插件 能安装、能分享的打包：一个或几个技能，加上 MCP 服务器、hooks 装上以后按里面的内容 插件目录里装 自定义提示词 已弃用，用技能代替 — ~/.codex/prompts/ 技能遵循开放的 Agent Skills 标准 ，同一个技能文件夹在 ChatGPT 里也能用。 技能占多少上下文。 Codex 一开始只把每个技能的名字、描述和 SKILL.md 的路径放进上下文，默认最多占模型上下文窗口的 2%（不知道窗口多大时是 8000 个字符）。技能装多了，它先把描述截短，再多就可能有技能列不进去，并给出警告。这个上限可以用 skills.max_context_tokens 调，最多 10000 个 token。它只管这份清单；选中一个技能以后，那个技能的 SKILL.md 照样整篇读进来。 所以描述要写短、写准。GPT-6 以后技能该怎么精简，见 《GPT-6 时代怎么给 Codex 写指令》 。 技能放在哪 官方文档列的位置： 范围 位置 适合放什么 仓库 当前目录下的 .agents/skills/ 只和这个模块有关的 仓库 当前目录往上、一直到仓库根目录，每一层的 .agents/skills/ 子目录共用的、整个仓库共用的 个人 ~/.agents/skills/ 你自己在所有项目里都用的 管理员 /etc/codex/skills/ 机器上所有用户共用的，比如给自动化用的 系统 Codex 自带 skill-creator 、 skill-installer 等，默认打开 本站实测看到的另外两处： 自带的系统技能放在 ~/.codex/skills/.system/ 下 （设了 CODEX_HOME 的，在那个目录下）。0.166.0 第一次运行后，里面有 5 个： imagegen 、 openai-docs 、 review-agent 、 skill-creator 、 skill-installer 。其中 review-agent 没有出现在模型看到的技能清单里。 用 $skill-installer 装的技能放在 ~/.codex/skills/技能名/ ，而不是上表里的 ~/.agents/skills/ 。这是 skill-installer 自己的说明里写的，本站装完也确实在那里，Codex 也认。 "
+  },
+  {
+   "url": "https://code.claude.com/docs/en/skills",
+   "status": 200,
+   "text": "Extend Claude with skills - Claude Code Docs Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further. Skip to main content Assistant Responses are generated using AI and may contain mistakes. Claude Code Docs home page English Search... ⌘ K Ask Assistant ⌘ I Claude Developer Platform Open Claude Code Open Claude Code Search... Navigation Skills Extend Claude with skills Getting started Build with Claude Code Plugins Administration Configuration Reference Agent SDK Resources Agents and parallel work Overview Create custom subagents Agent view Run agent teams Cross-session messaging Dynamic workflows Isolate sessions with worktrees MCP Quickstart Reference Skills Extend Claude with skills Artifacts Share session output as artifacts Automation Automate with hooks Push external events to Claude Run prompts on a schedule Goals Programmatic usage Launch sessions from links Guides Monorepos and large repos Troubleshooting Troubleshoot installation and login Troubleshoot performance and stability Debug configuration Error reference On this page Back to top Bundled skills Check your setup with /doctor Run and verify your app Run your checks before each commit Work on Claude API projects Getting started Create your first skill Choose where skills load Load skills in monorepos and subdirectories Load skills from a directory outside the project Run a same-named skill from an added directory Resolve skills that share a name Use skills in Cowork and cloud sessions Skills synced from claude.ai Where synced skills load Turn off skill sync When a synced skill name matches another command Names reserved for synced skills How Claude Code handles the frontmatter of a synced skill How Claude Code handles the body of a synced skill Skills from MCP servers Features Claude Code ignores in MCP skills Edit a skill during a session Remove a skill Configure skills Types of skill content Frontmatter reference Using skill frontmatter outside Claude Code How a skill gets its command name Characters a skill name can’t hold Available string substitutions Add supporting files Control who invokes a skill Where you write the skill’s name Skill content lifecycle Pre-approve tools for a skill When managed settings lock hooks to plugins When only managed permission rules apply Pass arguments to skills Stack several skills in one message Advanced patterns Inject dynamic context How injected commands run When an injected command fails When no shell command was run Permission checks on injected commands Run skills in a subagent Example: Research skill using Explore agent Restrict Claude’s skill access Override skill visibility from settings Find unused skills Evaluate and iterate on a skill Run evals with skill-creator Share skills Troubleshooting Skill not triggering Skill paths don’t match Skill triggers too often Claude stops following a skill Skill descriptions are cut short Angle brackets in"
+  }
+ ]
+}

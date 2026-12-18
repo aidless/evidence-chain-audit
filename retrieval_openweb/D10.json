@@ -1,0 +1,46 @@
+{
+ "id": "D10",
+ "query": "价格预测 RankIC 比领先时序基础模型提升 93%，比最佳非预训练基线提升 87%。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T14:22:48+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Kronos: A Foundation Model for the Language of Financial Markets",
+   "url": "https://arxiv.org/html/2508.02739",
+   "snippet": "We validate the efficacy of Kronos through comprehensive experiments across a range of quantitative finance tasks, with a high-level summary presented in Figure [1](#S1.F1) . On the core task of price series forecasting, Kronos establishes a new state-of-the-art, boosting the RankIC by 93% over the "
+  },
+  {
+   "title": "Kronos: candlesticks as a language, read from the code up",
+   "url": "https://ai.thesatyajit.com/articles/kronos-financial-foundation-model",
+   "snippet": "# Kronos: candlesticks as a language, read from the code up"
+  },
+  {
+   "title": "Kronos: a foundation model for candlesticks, and the scrutiny it invites | Tim Frenzel",
+   "url": "https://tim-frenzel.com/insights/kronos-foundation-model-for-financial-candlesticks",
+   "snippet": "# Kronos: a foundation model for candlesticks, and the scrutiny it invites"
+  },
+  {
+   "title": "AI论文速读 | Kronos: 金融市场语言基础模型-腾讯云开发者社区-腾讯云",
+   "url": "https://cloud.tencent.com/developer/article/2575420",
+   "snippet": "**论文标题** ：Kronos: A Foundation Model for the Language of Financial Markets"
+  },
+  {
+   "title": "Kronos：面向金融市场语言的基础模型 | alphaXiv",
+   "url": "https://www.alphaxiv.org/zh/abs/2508.02739",
+   "snippet": "提交于 2025年8月2日"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://arxiv.org/html/2508.02739",
+   "status": 200,
+   "text": "Kronos: A Foundation Model for the Language of Financial Markets Skip to main content Report GitHub Issue × Title: Content selection saved. Describe the issue below: Description: Submit without GitHub Submit in GitHub Why HTML? Report Issue Back to Abstract Download PDF Contents Reading mode Colour theme Abstract 1 Introduction 2 Preliminary 3 Methodology K-line Tokenization Hierarchical Autoregressive Modeling Model Pre-training Dataset Model Training Inference 4 Experiments Experimental Setup Main Results Prediction Tasks Generative Tasks Investment Simulation Ablation Study Test-Time Scaling 5 Conclusion References A Related Work Time Series Tokenization General-Purpose Time Series Foundation Models Financial Time Series Foundation Models B Dataset Details Data Preprocessing and Cleaning Missing Value Processing Low-Quality Segment Filtering C Implementation Details Input Preprocessing Model Architecture Temporal Embeddings. K-line Tokenization. Transformer Block Architecture. Training Configuration Inference Hyperparameters Pre-training Data Rebalancing D Experimental Design and Implementation Tasks and Evaluation Metrics Baselines and Configurations Task Implementation Details Forecasting Task Setup Assets Frequencies and Horizons Metric Calculation Details Synthetic K-line Generation Setup Datasets and Generation Parameters Evaluation Metrics Investment Simulation Setup Data Strategy Signal and Backtest Parameters and Costs Details of Ablation Study Baselines Experimental Environment E Additional Results Impact of Inference Sampling Hyperparameters Ablation on Tokenizer Architecture K-line Reconstruction Visualizations Cumulative Return Curve Visualizations F Full Experiment Results G Forecast Showcases H Discussion Has K-line data embedded enough information to drive the price movement of capital market in short term? (Q1) What makes Krono’s tokenizer work? (Q2) Noise Suppression and Stability Learning in a Compact and Discrete State Space Hyperspherical geometry for tail sensitivity Analysis of Subtoken Factorization (Q3) License: arXiv.org perpetual non-exclusive license arXiv:2508.02739v1 [q-fin.ST] 02 Aug 2025 Kronos: A Foundation Model for the Language of Financial Markets Yu Shi Zongliang Fu Shuo Chen Bohan Zhao Wei Xu Changshui Zhang Jian Li Abstract The success of large-scale pre-training paradigm, exemplified by Large Language Models (LLMs), has inspired the development of Time Series Foundation Models (TSFMs). However, their application to financial candlestick (K-line) data remains limited, often underperforming non-pre-trained architectures. Moreover, existing TSFMs often overlook crucial downstream tasks such as volatility prediction and synthetic data generation. To address these limitations, we propose Kronos, a unified, scalable pre-training framework tailored to financial K-line modeling . Kronos introduces a specialized tokenizer that discretizes continuous market information into token sequences, preserving both price dy"
+  },
+  {
+   "url": "https://ai.thesatyajit.com/articles/kronos-financial-foundation-model",
+   "status": 200,
+   "text": "Kronos: candlesticks as a language, read from the code up ~/satyajit projects articles blog resume about ⌘K Kronos: candlesticks as a language, read from the code up md json mcp copy↗ai 2026-10-10 · 28 min · finance · time-series · tokenization · autoregressive · calibration · benchmarks · pretraining Why read this Essential · top 10% Kronos's tokenizer and sampler from the code, a real-data tokenizer widget, the headline ratios rebuilt, and 8,533 live-demo forecasts scored. Analysis found nowhere else Interactive explanations Runs on a laptop CPU · LLM architecture · MIT · Practitioner model How this was scored Is it new? 2 of 3: A real new idea, method or capability Can I trust it? 2 of 3: Measures key facts from files, code or configs Can I run it? 2 of 3: Open code or weights with real limits Will I understand it? 3 of 3: Mechanism carried by interactives built from real code or data Can I act on it? 2 of 3: A concrete recipe, numbers or comparison Will it last? 2 of 3: A reference for a year or more Does it affect many? 1 of 3: A specialist community Only here? 3 of 3: The only place this analysis exists Score 75 of 100, ranked 81 of 833 rated articles. Each question is answered 0–3 by hand, and a 3 is rare. How articles are scored Kronos calls itself \"the first open-source foundation model for financial candlesticks\". The pitch is a neat one: a candlestick chart is a language, so tokenize it and train a GPT on it. The paper ( arXiv 2508.02739 , accepted at AAAI 2026) reports a 93% RankIC improvement over the best time-series foundation model, and the repository links a live Bitcoin forecast that refreshes every hour. I wanted to know two things. How do you turn an open-high-low-close-volume bar into a token without throwing away what matters? And what do those big percentages measure? The first answer is clever and worth stealing. The second is less exciting than the abstract makes it sound. Along the way I found that the live demo has kept every forecast it ever made in its git history, 8,571 commits of them, so I scored them. shiyu-coder/Kronos @67b630e · snapshot 2026-12-07 Kronos: A Foundation Model for the Language of Financial Markets stars 48.5K tracked files 92 license MIT branch master forks 8.0K open issues 303 tests 6 files source 259.9 kB commit date 2026-04-13 source by language Python 212.9 kB HTML 46.0 kB Shell 1.0 kB GitHub REST API , 2026-12-07 — branch, createdAt, description, forks, license, openIssues, pushedAt, stars local clone , 2026-10-10 at 67b630e — fileCount, hasTests, licenseFile, shallow, testFileCount shallow clone: counts describe the pinned tree, not the history A candle, before it is a token A K-line (the Chinese and Japanese name for a candlestick) is one bar of market data: open, high, low and close prices, plus volume and \"amount\", the money traded. Kronos takes all six, which the paper calls OHLCVA. The first thing KronosPredictor.predict does to them is throw away the price level. Each column is z-score"
+  }
+ ]
+}

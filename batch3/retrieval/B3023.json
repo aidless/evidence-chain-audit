@@ -1,0 +1,25 @@
+{
+ "id": "B3023",
+ "query": "支持平台包括 Instagram（ins）、TikTok、YouTube、X、Threads、LinkedIn、Reddit、Lemon8、小红书、抖音、微信、微博、B站、快手等。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D008",
+   "url": "https://popost.ai/zh/docs",
+   "score": 191.063,
+   "excerpt": "频 导出 MP4 或剪映草稿 图文编辑与导出 打开图文画布并编辑 只修改图文中的一页 对照参考检查整组图文 导出图文并检查下载 模板与创作方法 用模板社区找创作起点 复用个人创作方法 素材、角色与灵感 准备商品图、品牌素材和参考 收藏帖子，之后接着做 准备角色与声音 工程与账户 保存可编辑工程 登录并找到自己的内容 了解哪些操作消耗算力 查看扣费、退款与任务记录 常见问题与版本 查阅输入、编辑和导出格式 解决导入、生成、编辑或导出问题 版本与更新 Popost：社媒视频与图文工作流 认识 Popost 让参考成为自己的社媒内容 从参考或自己的想法开始，制作社媒视频、单图与多页图文。保留可编辑工程，继续调整文字、素材、布局或时间。 两个使用入口 直接使用网页工作台 登录后制作图文、选择社区模板、管理资产与收藏灵感。当前视频标签会引导到已安装 Skill 的 Agent 中制作。 打开网页工作台 在已有 AI Agent 中使用 在 Codex、Claude Code 等支持的 Agent 中安装 Skill，复刻或创作视频与图文，并继续修改交付的工程。 安装 Skill 安装一次，下次从参考开始 将下面的命令与需求发给 Agent。第二行是给 Agent 的自然语言要求，不是终端命令。 npm install -g popost && popost install 帮我安装 popost.ai 并复刻爆款内容。 选择需要的工作流 选择需要的工作流 任务 从哪里开始 保留哪些结果 社媒视频 在 Agent 中使用已安装 Skill MP4、可编辑视频工程与 Studio 入口 单图与多页图文 网页工作台或已安装 Skill 成图、可编辑 HTML 画布与工程 收藏参考 我的灵感或已连接的 Skill 账户中实际可取得的来源媒体、文案与链接 独立文字、图层、字幕和开放的时间线属性可以继续编辑。已融入图片或视频像素的细节，需要修改素材或重新生成。 从参考到可继续修改的工程 提供来源、说明改编要求，再检查制作计划。Agent 选择适合的制作步骤，发布前由你核对完整结果。 做第一个视频 做第一篇图文 编辑视频 编辑图文 章节 开始使用 选择使用入口，做完第一篇图文或第一个视频。 Agent 接入 安装 Popost Skill，完成账户授权。 网页工作台 找到创作入口，设置输出规格，写好第一条需求。 准备参考与发起创作 查询支持平台，找到图文和视频的创作起点。 视频复刻与编辑 复刻镜头和节奏，在 Video Studio 编辑并导出。 图文编辑与导出 修改标题和图层、对照参考并导出。 模板与创作方法 用模板开工，复用自己的排版和写作方式。 素材、角色与灵感 准备商品与角色素材，收藏帖子留待下次使用。 工程与账户 保留可编辑源文件，查找账号内容和算力记录。 常见问题与版本 查阅格式、排查问题、查看更新。 开始前可能想了解 可以使用哪些参考？ 可使用自己的需求、本地图片、截图或视频。平台链接工作流支持 TikTok、抖音、小红书、Instagram、X、YouTube、Threads、LinkedIn、Reddit、哔哩哔哩、Lemon8、快手、微信公众号、微信视频号和微博，但受来源访问与解析能力影响。YouTube 链接可保存可用的封面与帖子信息；哔哩哔哩视频最高"
+  },
+  {
+   "doc_id": "D047",
+   "url": "https://bitcoinmagazine.com/news/ai-built-paper-claims-new-method-bitcoin",
+   "score": 83.941,
+   "excerpt": "AI Paper Claims New Attack On Bitcoin’s Elliptic Curve × Bitcoin Magazine News Bitcoin Magazine Portfolio Tracker & Media Get it Facebook Instagram Linkedin Rumble X Youtube BMTV NEWS BUSINESS CULTURE MARKETS POLITICS TAKES TECHNICAL VIDEOS LEARN GUIDES GLOSSARY MAGAZINES STORE BOOKS ABOUT ABOUT BITCOIN MAGAZINE ADVERTISE EDITORIAL POLICY JOBS PRIVACY POLICY TERMS OF USE CONTACT US BTC INC MAGAZINES BOOKS CONFERENCE CORPORATIONS UTXO Search CONFERENCE CORPORATIONS UTXO Facebook Twitter Youtube Rumble Linkedin Instagram BMTV NEWS BUSINESS CULTURE MARKETS POLITICS TAKES TECHNICAL VIDEOS LEARN GUIDES GLOSSARY MAGAZINES BOOKS STORE Search Home NEWS AI-Built Paper Claims New Method for Bitcoin’s Elliptic Curve Keys, Author Sees... NEWS AI-Built Paper Claims New Method for Bitcoin’s Elliptic Curve Keys, Author Sees No Practical Threat By Micah Zimmerman December 16, 2026 Share Facebook X Linkedin ReddIt Email Telegram Copy URL Prefer us on Google Download App Download App Kaiyi Zhang, a postdoc at Tsinghua University, posted a preprint on GitHub on Tuesday claiming a classical algorithm that solves the elliptic curve discrete logarithm problem in what mathematicians call L[1/2] time, drawing responses from Bitcoin developers as the bitcoin price traded near its lowest level since Dec. 5. The problem, known as ECDLP, is the task of working out a private key from its public key. It is "
+  },
+  {
+   "doc_id": "D025",
+   "url": "https://jia.baoyu2023.top/archives/mian-fei-de-youtube-tiktok-reddit-shu-ju-jie-kou-wo-yong-claude-da-le-tao-0-yuan-bao-kuan-xuan-ti-lei-da-fu-gui-ze-he-ti-shi-ci",
+   "score": 82.915,
+   "excerpt": "免费的 YouTube、TikTok、Reddit 数据接口？！我用 Claude 搭了套0元爆款选题雷达（附规则和提示词） - 极境 极境 首页 about 2026年12月14日 14771 字 36 分钟 免费的 YouTube、TikTok、Reddit 数据接口？！我用 Claude 搭了套0元爆款选题雷达（附规则和提示词） 免费的 YouTube、TikTok、Reddit 数据接口？？？ 搜索、字幕、评论，一分钱不花？ 做内容的朋友们，找爆款选题这件事，终于能交给 AI 了！！！ 先看结果：Nano Banana 3 上线第三天，雷达帮我挑出了这个选题 12 月 10 日晚上，我拿 Google 刚上线第三天的 Nano Banana 3 实跑了一轮。用免费接口从 YouTube、TikTok、Reddit 抓回 39 条 内容，隔 2 小时复扫算增速，全程 40 次调用 花了 $0 。 29 条视频里先拦掉 4 条广告、1 条卖课引流和 1 条跑题讲 Midjourney 的水帖，过硬筛剩 23 条（Reddit 10 帖单拿出来扒评论痛点）。 TikTok 播放最高的是 Google Gemini 官号那条（28.2 万播放），但两小时增速只排第 6，每小时只涨 +732 播放、+6.5 赞，早就慢下来了。 冲上增速第 1 的是 @isa_marcial 发了 15.8 小时的一条局部编辑实测：总量第 3 → 增速第 1，每小时 +5,003 播放、+563 赞 ，播放增速约是官号的 6.8 倍。 把它和 Reddit 评论区一条 89 赞 痛点（吐槽 AI 出的像素画实际规格对不上预期）揉在一起，雷达定出选题： 《Nano Banana 3 说能只改一个东西、别的不动：我准备怎么验》 。不跟着官号复读通告，直接抓增速最猛的具体卖点，带着用户真担心当场核对。 下面我按新用户的顺序，一步一步带你把这套 能长期跑的爆款选题雷达 搭起来。整套结构就两样东西：一个负责判断和写稿的 AI 大脑（我用 Claude），再接一个能拉真实互动和发布时间的社媒数据底座。 文章里的模板、规则文件和每一步提示词，我都已经在本地从头真跑了一遍。建议先收藏，回头对着电脑 10 分钟就能搭完。 第 0 步：先选数据底座，再一句话接进 Claude 能给雷达供社媒数据的接口服务，市面上其实不少，比如 AIsa、Glasser、TikHub、ScrapeCreators，各有各的长处，按自己常盯的平台挑就行。 下面以 Monid （ monid.ai ）为例来演示。它是一个按次计费的聚合数据网关，一个 Key 挂了 4,400+ 接口，覆盖抖音、X、Instagram、Amazon 等；其中 YouTube、TikTok、Reddit 三个平台的常用搜索、字幕和评论是 $0 免费接口（每小时 50 次、每天 200 次），其他平台按次付费，不是全站免费。新手先拿免费的三个平台跑通，需要补抖音和 X 时再按次加。 装好 Claude（桌面端或 Claude Code 都可以）后，直接在对话框里发这一句： —— 提示词开始 —— set up https://monid.ai/SKILL.md —— 提示词结束 —— 它会自己读完接口说明。你按提示去官网建一个 API"
+  }
+ ]
+}

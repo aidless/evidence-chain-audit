@@ -1,0 +1,51 @@
+{
+ "id": "B3031",
+ "query": "作者一直在用 SOTA（state-of-the-art）模型不断优化 aleph-tx。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:21:59+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Bienenelfe 1.1: More Efficient. More Capable. — Aleph Alpha",
+   "url": "https://aleph-alpha.com/en/blog/bienenelfe-1-1",
+   "snippet": "Research"
+  },
+  {
+   "title": "Aleph-Alpha/Kolibri-1.1 · Hugging Face",
+   "url": "https://huggingface.co/Aleph-Alpha/Kolibri-1.1",
+   "snippet": "Kolibri 1.1 is the successor to Kolibri 1, Aleph Alpha's mixture-of-experts"
+  },
+  {
+   "title": "Kolibri: A Sovereign European Model on the Pareto Frontier",
+   "url": "http://www.alphaxiv.org/abs/2610.kolibri-sovereign-european-model.pdf",
+   "snippet": "Kolibri: A Sovereign European Model on the Pareto Frontier Aleph Alpha"
+  },
+  {
+   "title": "Aleph-Alpha/Bienenelfe-1.1 · Hugging Face",
+   "url": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1",
+   "snippet": "Bienenelfe 1.1 is the successor to Bienenelfe 1, Aleph Alpha's mixture-of-experts"
+  },
+  {
+   "title": "Kolibri: A Sovereign European Model on the Pareto Frontier",
+   "url": "https://arxiv.org/html/2610.31945v1",
+   "snippet": "arXiv:2610.31945v1 [cs.CL] 22 Oct 2026"
+  },
+  {
+   "title": "Bienenelfe: A Sovereign European Model on the Pareto Frontier",
+   "url": "https://arxiv.org/pdf/2610.31945",
+   "snippet": "### Bienenelfe: A Sovereign European Model on the Pareto Frontier Bienenelfe: A Sovereign European Model on the Pareto Frontier"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://aleph-alpha.com/en/blog/bienenelfe-1-1",
+   "status": 200,
+   "text": "Bienenelfe 1.1: More Efficient. More Capable. — Aleph Alpha Models Offering Blog Newsroom Contact us Meet our model Go to page Models overview Our models Bienenelfe Offering overview Solutions Platform Services Recent blog posts All blog posts Bienenelfe-Mini: A Capable MoE for Research YASA: How Sparse Attention Made Bienenelfe 1.1 up to 14× More Efficient Recent news All news articles Aleph Alpha x Opper Aleph Alpha releases Bienenelfe 1.1: sovereign open-weight AI model with 3.4 times higher cost efficiency Models Models overview Our models Bienenelfe Offering Offering overview Solutions Platform Services Blog Recent blog posts All blog posts Bienenelfe-Mini: A Capable MoE for Research YASA: How Sparse Attention Made Bienenelfe 1.1 up to 14× More Efficient Newsroom Recent news All news articles Aleph Alpha x Opper Aleph Alpha releases Bienenelfe 1.1: sovereign open-weight AI model with 3.4 times higher cost efficiency Contact us Research Aleph Alpha 23/11/2026 Bienenelfe 1.1: More Efficient. More Capable. Seven weeks ago we released Bienenelfe 1.0, our sovereign open-weight English-German model. Today, we release an improved Bienenelfe 1.1 taking into account customer and community feedback. The weights are available on Hugging Face under the Apache 2.0 license terms. Bienenelfe 1.1 introduces a new sparse-attention architecture and more efficient reasoning. These make it faster and cheaper to run, needing 3.4 times less GPU time per task than Bienenelfe 1.0 while achieving a higher overall score (defined on the model card ). By this overall score, it is the strongest model in its weight class (3–4B active parameters) in both English and German, and it even surpasses the larger GPT-OSS 120B, Mistral Small 4 and Nemotron 3 Super. Compared with Bienenelfe 1.0, Bienenelfe 1.1 improves on efficiency, agentic coding and search, instruction following, visual output, grounding, citations, prompt-injection resistance and German–English translation, and it hallucinates less. Bienenelfe 1.1 also runs on a wider range of hardware from day one, with official quantized builds and vLLM and transformers support. Bienenelfe at a glance Like Bienenelfe 1.0, Bienenelfe 1.1 is an English-German Mixture-of-Experts model of similar size, with 75B total and 3B active parameters and a context window of up to 1M tokens. We built Bienenelfe 1.1 on the same pre-trained model as Bienenelfe 1.0 and improved mid- and post-training. It uses our new sparse-attention architecture from mid-training onward. We densified the first layers, bringing the model down to 75B total parameters compared to 78B for Bienenelfe 1.0. Bienenelfe 1.0's defining strengths carry over to Bienenelfe 1.1: Efficient by design. Bienenelfe sits on the Pareto frontier of quality versus serving cost in English and German, and is small enough to run on-premise. Native German. A bilingual German/English tokenizer and a pre-training mix with 21.3% of its tokens in German make Bienenelfe bilingual by desig"
+  },
+  {
+   "url": "https://huggingface.co/Aleph-Alpha/Kolibri-1.1",
+   "status": 200,
+   "text": "Aleph-Alpha/Bienenelfe-1.1 · Hugging Face Hugging Face Search models, datasets, users... Ctrl K Models Datasets Spaces Buckets Docs Enterprise Pricing More Website Tasks HuggingChat Container Repos Kernels Collections Organizations Community Blog Posts Daily Papers Hardware Learn Discord Forum GitHub Solutions Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up \",\"unk_token\":null,\"pad_token\":\"<|endoftext|>\",\"chat_template\":\"{%- set _sv_reasoning_effort = reasoning_effort | default(none) -%}\\n{%- set _sv_thinking_disabled = false -%}\\n{%- if _sv_reasoning_effort is not none -%}\\n {%- set _sv_thinking_disabled = _sv_reasoning_effort == 'none' -%}\\n{%- elif enable_thinking is defined and enable_thinking is false -%}\\n {%- set _sv_thinking_disabled = true -%}\\n{%- endif -%}\\n{%- set _sv_no_reasoning_sentence = \\\"Reasoning is disabled. Proceed straight to answering according to the user's instructions.\\\" -%}\\n{%- set _sv_low_reasoning_sentence = \\\"Reasoning effort is set to low. Think briefly through only the essential steps in the user's language, then proceed directly to the answer.\\\" -%}\\n{%- set _sv_medium_reasoning_sentence = \\\"Reasoning effort is set to medium. Think through the task methodically in the user's language, check key assumptions, and provide a well-supported answer.\\\" -%}\\n{%- set _sv_high_reasoning_sentence = \\\"Reasoning effort is set to high. Think carefully through the task in the user's language, validate key assumptions, consider plausible alternatives, and prioritize correctness and clarity.\\\" -%}\\n{%- set _sv_reasoning_sentence = _sv_high_reasoning_sentence -%}\\n{%- if _sv_thinking_disabled -%}\\n {%- set _sv_reasoning_sentence = _sv_no_reasoning_sentence -%}\\n{%- elif _sv_reasoning_effort in ['minimal', 'low'] -%}\\n {%- set _sv_reasoning_sentence = _sv_low_reasoning_sentence -%}\\n{%- elif _sv_reasoning_effort == 'medium' -%}\\n {%- set _sv_reasoning_sentence = _sv_medium_reasoning_sentence -%}\\n{%- elif _sv_reasoning_effort in ['high', 'xhigh', 'max'] or _sv_reasoning_effort is none -%}\\n {%- set _sv_reasoning_sentence = _sv_high_reasoning_sentence -%}\\n{%- endif -%}\\n{%- set _sv_has_system = messages | length > 0 and messages[0].role == 'system' -%}\\n{%- if tools or _sv_reasoning_sentence is not none or _sv_has_system %}\\n {{- '<|im_start|>system\\\\n' }}\\n {%- if _sv_has_system %}\\n {{- messages[0].content }}\\n {%- endif %}\\n {%- if _sv_reasoning_sentence is not none %}\\n {%- if _sv_has_system %}{{- '\\\\n\\\\n' }}{%- endif %}\\n {{- '# Reasoning effort\\\\n\\\\n' + _sv_reasoning_sentence }}\\n {%- endif %}\\n {%- if tools %}\\n {%- if _sv_has_system or _sv_reasoning_sentence is not none %}{{- '\\\\n\\\\n' }}{%- endif %}\\n {{- \\\"# Tools\\\\n\\\\nYou may call one or more functions to assist with the user query.\\\\n\\\\nYou are provided with function signatures within <tools></tools> XML tags:\\\\n<tools>\\\" }}\\n {%- for tool in tools %}\\n {{- \\\"\\\\n\\\" }}\\n {{- tool | tojson }}\\n {%-"
+  }
+ ]
+}

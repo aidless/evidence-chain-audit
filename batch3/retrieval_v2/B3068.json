@@ -1,0 +1,25 @@
+{
+ "id": "B3068",
+ "query": "该工具能够抓取 TikTok 上的内容与互动数据。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D030",
+   "url": "https://jia.baoyu2023.top/archives/mian-fei-de-youtube-tiktok-reddit-shu-ju-jie-kou-wo-yong-claude-da-le-tao-0-yuan-bao-kuan-xuan-ti-lei-da-fu-gui-ze-he-ti-shi-ci",
+   "score": 31.343,
+   "excerpt": "。 下面我按新用户的顺序，一步一步带你把这套 能长期跑的爆款选题雷达 搭起来。整套结构就两样东西：一个负责判断和写稿的 AI 大脑（我用 Claude），再接一个能拉真实互动和发布时间的社媒数据底座。 文章里的模板、规则文件和每一步提示词，我都已经在本地从头真跑了一遍。建议先收藏，回头对着电脑 10 分钟就能搭完。 第 0 步：先选数据底座，再一句话接进 Claude 能给雷达供社媒数据的接口服务，市面上其实不少，比如 AIsa、Glasser、TikHub、ScrapeCreators，各有各的长处，按自己常盯的平台挑就行。 下面以 Monid （ monid.ai ）为例来演示。它是一个按次计费的聚合数据网关，一个 Key 挂了 4,400+ 接口，覆盖抖音、X、Instagram、Amazon 等；其中 YouTube、TikTok、Reddit 三个平台的常用搜索、字幕和评论是 $0 免费接口（每小时 50 次、每天 200 次），其他平台按次付费，不是全站免费。新手先拿免费的三个平台跑通，需要补抖音和 X 时再按次加。 装好 Claude（桌面端或 Claude Code 都可以）后，直接在对话框里发这一句： —— 提示词开始 —— set up https://monid.ai/SKILL.md —— 提示词结束 —— 它会自己读完接口说明。你按提示去官网建一个 API Key 配进本机，就能直接让 Claude 调数据了。 跑到什么样算成功 ：终端跑 monid whoami 显示你的账号名，跑 monid balance 能正常返回余额且无报错。 第 1 步：定雷达盯什么（建 topics.md ） 选题雷达和泛泛的信息流最大的区别，就是 不贪多 。在工作目录新建 topics.md ，只填你账号真要拍的 3 到 5 个话题： 我的选题雷达清单（ topics.md ） 盯哪些话题（先填 3–5 个） Nano Banana 3（主赛道：AI 生图工具） AI video generator（次赛道：AI 视频工具） AI agent workflow（自动化工作流） solo travel Japan（备选跨领域） espresso machine（备选跨领域） 盯哪些平台 免费底盘（$0）：YouTube（搜索+字幕）、TikTok（搜索）、Reddit（搜索+评论） 按需收费扩展：抖音、X 跑到什么样算成功 ：目录里存好 topics.md ，里面只有你未来两周真打算拍的 3 到 5 个方向，没有无关热词。 第 2 步：写死「选题筛子」（建 radar-rules.md ） 想长期跑，必须把判断标准存成一份固定的 radar-rules.md 放在同目录下，直接复制下面这份： 爆款选题雷达规则（ radar-rules.md ） 每次跑选题雷达，严格按下面 5 条执行： 时效硬红线：缺发布时间或超 48 小时的旧内容不进热点池；12 小时内的优先。 只认增速：首次扫描存 T0（ID、播、赞、评、藏、时间）；隔 2 小时复扫存 T1，按每小时新增播放（Δviews/h）和新增点赞重排，2 小时零增长或减速的标「已减速」。 看收藏率：浏览过万但收藏率低于 0.2% 的情绪水帖降权；收藏接近或超过点赞（藏赞比 ≥ 1）的教程帖加权。 "
+  },
+  {
+   "doc_id": "D008",
+   "url": "https://popost.ai/zh/docs",
+   "score": 24.982,
+   "excerpt": "社媒爆款视频与图文复刻教程及 Agent 接入指南 · Popost 跳到正文 Agent 插件 功能 复刻社媒视频 复刻社媒图文 编辑视频 编辑图文 模板社区 解决方案 TikTok 视频复刻 YouTube 视频复刻 Instagram 视频复刻 X 视频复刻 小红书 视频复刻 抖音 视频复刻 Threads 视频复刻 LinkedIn 视频复刻 Reddit 视频复刻 B站 视频复刻 Lemon8 视频复刻 快手 视频复刻 微信视频号 视频复刻 微博 视频复刻 TikTok 带货图文 Instagram 图文复刻 小红书 图文复刻 X 图文复刻 抖音 图文复刻 Threads 图文复刻 LinkedIn 图文复刻 Reddit 图文复刻 B站 图文复刻 Lemon8 图文复刻 快手 图文复刻 微信公众号 图文复刻 微博 图文复刻 教程与案例 产品对比 全部教程 博客 资源目录 模板社区 价格 中文 网页端 登录 目录 首页 开始使用 认识 Popost 做第一篇图文 做第一个视频 Agent 接入 Agent 接入指南 授权 Agent 连接账户 网页工作台 找到网页工作台的入口 写一条能开工的指令 设置页数、比例和语言 准备参考与发起创作 支持哪些社媒链接和本地参考 没有参考时，原创一组图文 视频复刻与编辑 复刻视频的钩子、结构和节奏 在 Video Studio 继续改视频 导出 MP4 或剪映草稿 图文编辑与导出 打开图文画布并编辑 只修改图文中的一页 对照参考检查整组图文 导出图文并检查下载 模板与创作方法 用模板社区找创作起点 复用个人创作方法 素材、角色与灵感 准备商品图、品牌素材和参考 收藏帖子，之后接着做 准备角色与声音 工程与账户 保存可编辑工程 登录并找到自己的内容 了解哪些操作消耗算力 查看扣费、退款与任务记录 常见问题与版本 查阅输入、编辑和导出格式 解决导入、生成、编辑或导出问题 版本与更新 Popost：社媒视频与图文工作流 认识 Popost 让参考成为自己的社媒内容 从参考或自己的想法开始，制作社媒视频、单图与多页图文。保留可编辑工程，继续调整文字、素材、布局或时间。 两个使用入口 直接使用网页工作台 登录后制作图文、选择社区模板、管理资产与收藏灵感。当前视频标签会引导到已安装 Skill 的 Agent 中制作。 打开网页工作台 在已有 AI Agent 中使用 在 Codex、Claude Code 等支持的 Agent 中安装 Skill，复刻或创作视频与图文，并继续修改交付的工程。 安装 Skill 安装一次，下次从参考开始 将下面的命令与需求发给 Agent。第二行是给 Agent 的自然语言要求，不是终端命令。 npm install -g popost && popost install 帮我安装 popost.ai 并复刻爆款内容。 选择需要的工作流 选择需要的工作流 任务 从哪里开始 保留哪些结果 社媒视频 在 Agent 中使用已安装 Skill MP4、可编辑视频工程与 Studio 入口 单图与多页图文 网页工作台或已安装 Skill 成图、可编辑 HTML 画布与工程 收藏参考 我的灵感或已连接的 Skill 账户中实际可取得的来源媒体、文案与链接 独立文字、图层、字幕和开放的时间线属性"
+  },
+  {
+   "doc_id": "D010",
+   "url": "https://alphasignal.ai/repo/popost-turns-any-tiktok-link-into-an-editable-ai-video-project",
+   "score": 22.513,
+   "excerpt": "Popost Remakes Viral Videos in Codex and Claude Code Skip to main content Feed Topics Companies Editorial Newsletter Search ⌘K Sign in Sign up Back Menu Popost Turns Any TikTok Link Into an Editable AI Video Project Popost is an open-source Skill that lets AI agents like Codex and Claude Code reverse-engineer viral videos and carousels from a link, delivering editable projects. AlphaSignal · Dec 15, 2026 Upvote 182 · Details By AlphaSignal newsroom Author By AlphaSignal newsroom Type Repo Topics Video Agents Subtopics Video generation Agent frameworks Tool use Set AI source Copy page Repo , Full Access Takeaways Popost is an open-source Skill that lets AI agents remake viral videos and carousels from a link. Works with 20+ agents including Codex, Claude Code, DSH, and WorkBuddy via a one-line npm install. Supports links from TikTok, Instagram, YouTube, X, Xiaohongshu, and Douyin, plus local files. Delivers editable projects, not baked MP4s: canvas editor for carousels, Studio for videos. Ships 200+ viral templates and exports to MP4, PNG, HTML, or CapCut/Jianying . Free to run locally; you pay only for image and video model usage through your provider. Popost is a new open-source project that packages social-content production as a Skill for coding agents. After installing it in Codex, Claude Code, DSH, WorkBuddy, or another compatible host, users can paste a TikTok or Instagra"
+  }
+ ]
+}

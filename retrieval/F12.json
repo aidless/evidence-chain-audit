@@ -1,0 +1,25 @@
+{
+ "id": "F12",
+ "query": "GitHub 上那个拿到 56 万 Star 的项目就是 Build Your Own X。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D064",
+   "url": "https://github.com/codecrafters-io/build-your-own-x",
+   "score": 60.689,
+   "excerpt": "e AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} codecrafters-io build-your-own-x Repository navigation Code Issues 281 ( 281 ) Pull requests 382 ( 382 ) Actions Security and quality Insights More items build-your-own-x Public Notifications You must be signed in to change notification settings Fork 53.1k ( 53.1k ) Star 570k ( 570k ) You must be signed in to star a repository About Master programming by recreating your favorite technologies from scratch. codecrafters.io Topics awesome-list free programming tutorial-code tutorial-exercises tutorials Resources Readme Activity Custom properties Stars 569.6k stars Watchers 6.8k watching Forks 53.1k forks Report repository master Branches Tags Go to file Code Open more actions menu Latest commit Histo"
+  },
+  {
+   "doc_id": "D011",
+   "url": "https://github.com/galilai-group/prh-proof",
+   "score": 54.674,
+   "excerpt": "GitHub - galilai-group/prh-proof · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe Gi"
+  },
+  {
+   "doc_id": "D065",
+   "url": "https://github.com/Prism-Shadow/awesome-rsi",
+   "score": 52.758,
+   "excerpt": "GitHub - Prism-Shadow/awesome-rsi: An Open Index of RSI Papers · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partner"
+  }
+ ]
+}

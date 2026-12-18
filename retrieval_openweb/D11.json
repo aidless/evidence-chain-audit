@@ -1,0 +1,51 @@
+{
+ "id": "D11",
+ "query": "论文入选 AAAI 2026 人工智能顶会。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T14:22:28+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "哈工大 SCIR 17 篇论文被 AAAI 2026 录用",
+   "url": "https://ir.hit.edu.cn/2025/1124/c19589a382767/page.htm",
+   "snippet": "# 哈工大 SCIR 17 篇论文被 AAAI 2026 录用"
+  },
+  {
+   "title": "我校计算机学院、人工智能学院多篇论文被人工智能领域顶级国际会议AAAI2026录用-内蒙古大学",
+   "url": "https://www.imu.edu.cn/info/1031/13622.htm",
+   "snippet": "## 我校计算机学院、人工智能学院多篇论文被人工智能领域顶级国际会议AAAI2026录用"
+  },
+  {
+   "title": "我校博士研究生学术论文入选人工智能领域顶级国际会议AAAI-西邮新闻网",
+   "url": "https://news.xupt.edu.cn/info/1002/26931.htm",
+   "snippet": "我校博士研究生学术论文入选人工智能领域顶级国际会议AAAI"
+  },
+  {
+   "title": "我校计算机学院、人工智能学院多篇论文被人工智能领域顶级国际会议AAAI2026录用-内蒙古大学新闻网",
+   "url": "https://news.imu.edu.cn/info/1003/47530.htm",
+   "snippet": "|论文题目：HISE-KT: Synergizing Heterogeneous Information Networks and LLMs for Explainable Knowledge Tracing with Meta-Path Optimization 作者：段智议（内蒙古大学研究员），史子星（内蒙古大学2024级硕士研究生），袁宏宇（内蒙古大学2025级博士研究生），王琪（吉林大学副教授） 论文简介：知识追踪（KT）旨在挖掘学生知识状态的演变轨迹，并预测其未来的问题回答表现。然而，现有基于异构信息网络（HINs）的方法容易因元路径的手动或随机选择而引入噪声，且缺乏对元路径实例的必"
+  },
+  {
+   "title": "Bridging Neurons and Symbols for Natural Language Processing and Knowledge Graph Reasoning @ AAAI 2026 - NeusymBridge Workshop",
+   "url": "https://neusymbridge.github.io/2026_accepted_papers.html",
+   "snippet": "## The List of Accepted Papers"
+  },
+  {
+   "title": "喜讯 | 理工学院师生共4篇论文被国际人工智能领域顶级会议AAAI 2026收录 | 香港中文大学（深圳）理工学院",
+   "url": "https://sse.cuhk.edu.cn/article/2194",
+   "snippet": "* 喜讯 | 理工学院师生共4篇论文被国际人工智能领域顶级会议AAAI 2026收录"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://ir.hit.edu.cn/2025/1124/c19589a382767/page.htm",
+   "status": 200,
+   "text": "哈工大 SCIR 17 篇论文被 AAAI 2026 录用 哈工大主页 首页 中心概况 成员介绍 科研队伍 语言智能体(LA)研究室 情感计算(SC)研究室 近期新闻 成员介绍 发布物 科研项目 加入我们 具身智能(EI)研究室 决策智能与脑智计算(DI)研究室 近期新闻 成员介绍 发表论文 科研项目 联系我们 知识计算(KC)研究室 可信生成(TG)研究室 健康智能(HI)研究室 问答系统(QA)研究室 科研项目 发表论文 技术资源 演示系统 中心新闻 你的位置： 首页 中心新闻 中心新闻 哈工大 SCIR 17 篇论文被 AAAI 2026 录用 发布时间：2025年11月24日 19:41:40 阅读次数： 1778 分享至: AAAI 由国际人工智能促进协会（Association for the Advancement of Artificial Intelligence, AAAI）主办，是人工智能领域历史最悠久、内容覆盖最广的国际顶级会议之一，也是中国计算机学会（CCF）推荐的 A 类国际学术会议。AAAI 2026 （The 40th Annual AAAI Conference on Artificial Intelligence）计划于 2026 年 1 月 20 日至 1 月 27 日在新加坡召开。本届大会主赛道共收到 23680 篇有效投稿，经过严格评审，最终录取 4167 论文，录取率仅为 17.6%。 哈尔滨工业大学社会计算与交互机器人研究中心有 17 篇论文被 AAAI 2026 录用。下面是论文列表及介绍： 1. 题目：RPTS: Tree-Structured Reasoning Process Scoring for Faithful Multimodal Evaluation 作者：王昊峰，张宇 录用类别：Oral 简介：大型视觉语言模型（LVLM）在多模态推理方面表现卓越，并在各类多模态基准测试中展现出令人印象深刻的性能。然而，现有基准测试大多通过选择题或简答题形式进行评估，未能考量模型的推理过程。虽然部分基准尝试评估推理过程，但其方法往往过于简化，仅在对答案错误时检查推理链。这种做法忽略了有缺陷的推理却得出正确答案的情况。此外，现有基准未能充分考虑模态间关系对推理过程的影响。为解决这一问题，我们提出推理过程树评分（RPTS）——一种基于树状结构的推理过程评估指标。具体而言，我们将推理步骤组织为推理树，利用其层级化信息为每个推理步骤分配加权忠实度分数。通过动态调整权重，RPTS不仅能评估推理的整体正确性，还能精确定位模型在推理过程中的失败环节。为验证RPTS在实际多模态场景中的有效性，我们构建了包含374张图像和390个推理实例的新基准RPTS-Eval。每个实例均包含作为推理树叶节点的可靠视觉-文本线索。此外，我们定义了三种模态间关系类型，以探究多模态交互如何影响推理过程。通过对代表性LVLM（如GPT4o、Llava-Next等）的评估，我们揭示了这些模型在多模态推理中的局限性，并凸显了开源模型与闭源商业模型之间的差异。我们相信该基准将推动多模态推理研究领域的持续发展。 2.题目：Causal Tracing of Object Representations in Large Vision Language Models: Mechanistic Interpretability and Hallucination Mitigation 作者：李启明*，叶泽凯*，冯骁骋，钟蔚弘，马伟涛，冯夏冲 录用类别：Oral 简介：尽管大规模视觉语言模型（LVLMs）取得了显著进展，其机制可解释性仍亟待深入研究。现有研究缺乏全面性，未能覆盖视觉与文本 token、模型关键组件及模型全层级结构，限制了其在提升模型输出可信度和幻觉缓解等下游任务中的实际指导作用。为此，我们提出细粒度跨模态因果追踪框架（Fine-grained Cross-modal Causal Tracing），系统量化视觉对象感知中的因果作用。FCCT 实现对全部视觉与文本 token、模型三大核心组件（多头自注意力 MHSA、前馈网络 FFN 与隐状态）以及全解码层的细粒度分析。我们的研究首次揭示：最后一个 token 位于中间层的MHSA 在跨模态信息聚合中发挥关键作用，以及 FFN 在视觉对象表征的存储与传递上呈现三阶段层次结构。基于此，我们提出推理阶段、无需训练的中间表征注入方法（Intermediate Representation Injection），通过精准干预特定组件与层级的跨模态表征，强化视觉对象信息流，从而提升了模型的感知能力并缓解幻觉。在五个广泛使用的基准和多种 LVLM 上的实验表明，IRI 在保持推理速度和基础性能的同时，实现了当前最优性能。 3. 题目：CCFQA: A Benchmark for Cross-Lingual and Cross-Modal Speech and Text Factuality Evaluation 作者：都业兴，刘开元，潘囿丞，初征，杨博，冯骁骋，相洋，刘铭 录用类别：Poster 简介：随着大语言模型在多语言环境中的日益普及，确保无幻觉的事实准确性变得尤为关键。然而，现有评估多模态大语言模型可靠性的基准主要聚焦于文本或视觉模态，且以英语为中心，这在处理多语言输入（尤其是语音）时形成了评估空白。为填补这一空白，我们提出了创新的跨语言与跨模态事实性基准（CCFQA）。该基准包含涵盖8种语言的平行语音-文本事实问答数据集，旨在系统评估多模态大语言模型的跨语言与跨模态事实性能力。实验结果表明，当前多模态大语言模型在CCFQA基准上仍面临显著挑战。此外，我们提出一种少样本迁移学习策略，能够将大语言模型的英语问答能力有效迁移至多语言语音问答任务，仅通过5样本训练即可达到与GPT-4o-mini-Audio相竞争的性能。我们发布CCFQA作为基础研究资源，以推动构建具有更强大、可靠语音理解能力的多模态大语言模型。（代码与数据集： https://github.com/yxduir/ccfqa） 4. 题目：The Visual Prism: Refracting Images into Parallel Multilingual Descriptions with Structured Visual Guidance 作者：付成鹏，冯骁骋，黄毅翀，霍文帅，李宝航，相洋，刘挺 录用类别：Poster 简介：平行语料是机器翻译的核心资源，即使在大语言模型（LLM）时代仍至关重要，常用于预训练和微调以增强模型的多语言能力。然而，高质量平行语料的人工标注成本极高，因需具备多语种专业能力的标注者。为降低构建成本，已有研究探索基于图像的语料合成方法，通过为同一图像生成多语种描述构建伪平行语料。然而，此类语料存在“多语言关注点分歧”问题，即模型在不同语言生成过程中关注图像的不同语义区域。为此，我们提出 PRISMS 方法，利用语义图提供结构化视觉引导以统一多语言描述焦点。为增强模型对引导的遵循性，我们结合了基于自生成指令数据的有监督微调，以及基于语义"
+  },
+  {
+   "url": "https://www.imu.edu.cn/info/1031/13622.htm",
+   "status": 0,
+   "text": ""
+  }
+ ]
+}

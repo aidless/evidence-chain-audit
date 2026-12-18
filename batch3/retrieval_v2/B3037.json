@@ -1,0 +1,25 @@
+{
+ "id": "B3037",
+ "query": "MoneyPrinterTurbo 的 GitHub star 已经超过 10 万。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D019",
+   "url": "https://github.com/harry0703/MoneyPrinterTurbo",
+   "score": 56.454,
+   "excerpt": "GitHub - harry0703/MoneyPrinterTurbo: 利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer "
+  },
+  {
+   "doc_id": "D029",
+   "url": "https://github.com/bradautomates/content-ideas",
+   "score": 23.151,
+   "excerpt": "ex-skill competitors content-ideas creators instagram social-media tiktok trends youtube Resources Readme MIT license Activity Stars 287 stars Watchers 1 watching Forks 46 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 4 Commits 4 Commits Folders and files Name Name Last commit message Last commit date .agents/ plugins .agents/ plugins .claude-plugin .claude-plugin .codex-plugin .codex-plugin .github/ workflows .github/ workflows commands commands hooks hooks scripts scripts skills/ content-ideas skills/ content-ideas tests tests .gitattributes .gitattributes .gitignore .gitignore AGENTS.md AGENTS.md CLAUDE.md CLAUDE.md FILE-SCHEMAS.md FILE-SCHEMAS.md LICENSE LICENSE README.md README.md hero.png hero.png pyproject.toml pyproject.toml uv.lock uv.lock View all files Repository files navigation README MIT license More items /content-ideas An AI content idea generator that does your morning research for you — it reads what's working across X, Instagram, TikTok, and YouTube, then hands you a daily \"For You\" feed of content ideas framed against your own brand. I built this for my own YouTube channel and used it to grow from 700 to over 10,000 subscribers in three months. It's not just for YouTubers — it's for anyone who has to keep producing content: creators, businesses and marketers, personal brands, founders, agencies, newsl"
+  },
+  {
+   "doc_id": "D001",
+   "url": "https://github.com/any4ai/AnyCrawl",
+   "score": 22.405,
+   "excerpt": "GitHub - any4ai/AnyCrawl: AnyCrawl 🚀: A Node.js/TypeScript crawler that turns websites into LLM-ready data and extracts structured SERP results from Google/Bing/Baidu/etc. Native multi-threading for bulk processing. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation R"
+  }
+ ]
+}

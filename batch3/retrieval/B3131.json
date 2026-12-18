@@ -1,0 +1,25 @@
+{
+ "id": "B3131",
+ "query": "OpenAI 已（紧急）封禁了他的账号。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D041",
+   "url": "https://help.openai.com/en/articles/20001270-openai-academy-courses",
+   "score": 15.277,
+   "excerpt": "OpenAI Academy courses | OpenAI Help Center OpenAI Support Language English Login All Collections ChatGPT OpenAI Academy courses OpenAI Academy courses Learn what OpenAI Academy courses are, who they are for, how to access them, and how assessments and OpenAI Academy badges work. Updated: 5 days ago Overview This article covers courses available through OpenAI Academy . For information about the OpenAI Certified app in ChatGPT, see: OpenAI Certified App . OpenAI Academy offers free, self-paced courses to help you build practical AI skills. Courses cover using AI at work, building with AI, leading AI adoption, and teaching and learning with AI. You can choose the courses that match your role and goals. Sign in with your ChatGPT account to enroll and save your progress. Courses are hosted on Gradual , which manages enrollment and progress tracking. Availability OpenAI Academy courses are available globally to anyone with a ChatGPT account. Courses are free and do not require a workspace membership. Learners can access courses as individuals or through an organization. Courses are designed for different levels of experience, including introductory learning and technical courses for developers. OpenAI Academy badges recognize that a learner completed a course and passed its respective assessment with a score of 80% or higher. Learners who complete every course and pass each assessm"
+  },
+  {
+   "doc_id": "D045",
+   "url": "https://stockanalysis.com/news/openai-model-theoretical-attack-bitcoin-cryptography/",
+   "score": 14.503,
+   "excerpt": "GPT-6.3 Astra helps Chinese researcher devise theoretical attack on cryptography behind bitcoin Skip to main content Help Log In Sign Up Home Watchlist Stocks Stock Screener Stock Exchanges By Country Comparison Tool Earnings Calendar Earnings Calls New By Industry Stock Lists Top Stocks Corporate Actions IPOs Recent IPOs IPO Calendar IPO Lockups IPO Statistics IPO News IPO Screener ETFs ETF Screener Comparison Tool New Launches ETF Providers Analysts News Trending Private Companies Technical Chart Fundamental Chart Market Movers Top Gainers Top Losers Most Active Premarket After Hours Market Heatmap Market Newsletter Stock Analysis Pro Tools Collapse Sign Up Log In Help Company News GPT-6.3 Astra helps Chinese researcher devise theoretical attack on cryptography behind bitcoin Editor: Kris Gunnars · Dec 16, 2026 2:04 PM ET Share Tsinghua University's main building in Beijing in June 2018. Photo by mpalis / depositphotos.com A researcher at China's Tsinghua University says he used the newest model from OpenAI to find a new theoretical attack on the cryptography that protects bitcoin and much of the internet. The method is too slow to threaten systems in use today. Kaiyi Zhang, a postdoctoral researcher, estimates that breaking a standard 256-bit key would take about 2¹⁵¹ steps. The best existing method needs about 2¹²⁸, or roughly 8 million times fewer. Zhang's paper, dated Dec"
+  },
+  {
+   "doc_id": "D011",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "score": 12.464,
+   "excerpt": "Introducing GPT‑6.3 Astra | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI GPT-6.3 Astra Expanding what you can build with AI. Try GPT‑6.3 Astra (opens in a new window) Software and hardware engineering Software and hardware engineering Visual and audio intelligence Professional work Persistent mode Safety and alignment Pricing and availability We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work. It’s smarter, faster, and a better collaborator. GPT‑6.3 Astra sets a new frontier across coding, visual design, and professional work. Together, these advances unlock the ability to build things end to end that no model could before. On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Benchmark GPT-6.3 Astra Claude Opus 5.5 Claude Fable 5.2 Gemini 4 Neon Vals Index v2.3 Professional work 71.7% $15.94 68.6% $24.93 70.4% $17.93 69.8% $7.36 AA Intelligence Index v5.0.2 General capabilities 64.0 $6.13 59.1 $10.04 64.8 $26.54 61.5 $6.44 Terminal-Bench 4.1 Agentic coding 67.3% $4.40 65.8% $14.30 65.8% $49.98 61.2% $5.82 FrontierCode-AA 2.0 Agentic codi"
+  }
+ ]
+}

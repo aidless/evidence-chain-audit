@@ -1,0 +1,51 @@
+{
+ "id": "B3124",
+ "query": "推文「它可以帮你：• …」的能力清单从第一个要点起被截断（tweets.jsonl 文本长度 189 字符），具体条目无法核对。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:32:43+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Tweepy配置tweet_mode='extended'仍无法获取超140字推文全文",
+   "url": "https://www.volcengine.com/article/4548131",
+   "snippet": "# Tweepy配置tweet\\_mode='extended'仍无法获取超140字推文全文"
+  },
+  {
+   "title": "ChatGPT Prompts for Twitter: Tweets and Threads",
+   "url": "https://postinstantly.com/prompts/chatgpt-prompts-for-tweets",
+   "snippet": "This page also covers the parts most prompt lists skip: why ChatGPT's own character counts are unreliable, how to save your X rules once so you stop pasting them, three worked examples from notes to finished post, eight sample tweets for different jobs and tones, and fixes for the problems people hi"
+  },
+  {
+   "title": "Managing Large Twitter Datasets | Springer Nature Link",
+   "url": "https://link.springer.com/chapter/10.1007/978-3-031-52719-7_3",
+   "snippet": "metadata (data about the text) falls heavily on the former: for each of the documents in a corpus the bulk of the data is the document itself, the metadata usually being a very small proportion of each text."
+  },
+  {
+   "title": "使用Tweepy挖掘推文时带图推文被截断如何获取完整文本",
+   "url": "https://www.volcengine.com/article/4935635",
+   "snippet": "# 使用Tweepy挖掘推文时带图推文被截断如何获取完整文本"
+  },
+  {
+   "title": "tweepy API下载推文遇内容截断 如何获取完整推文全文",
+   "url": "https://www.volcengine.com/article/4551668",
+   "snippet": "# tweepy API下载推文遇内容截断 如何获取完整推文全文"
+  },
+  {
+   "title": "Tweepy调用Twitter API拉取推文截断 如何获取完整内容",
+   "url": "https://www.volcengine.com/article/2893978",
+   "snippet": "# Tweepy调用Twitter API拉取推文截断 如何获取完整内容"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.volcengine.com/article/4548131",
+   "status": 200,
+   "text": "Tweepy配置tweet_mode='extended'仍无法获取超140字推文全文 优惠活动 大模型 产品 解决方案 定价 更多 登录 注册 方舟 Agent Plan 超全模态模型 × Harness 升级，升级解锁 ArkClaw，最新支持 DeepSeek-V4 系列与 GLM-5.1 立即购买 前往使用 Tweepy配置tweet_mode='extended'仍无法获取超140字推文全文 云上老周 2026-11-18 配置 tweet_mode='extended' 仍出现推文截断的排查与解决 # 常见踩坑点与对应方案 # 旧版Tweepy参数透传失效 3.5.0版本以下的Tweepy存在封装bug：即便代码中传入 tweet_mode='extended' ， Cursor 对象也不会将该参数正确拼接到Twitter API的请求地址中，接口会默认返回140字符截断的旧格式内容。此时代码中取到的 tweet.full_text 实际是兼容层模拟的截断文本，并非接口返回的完整长文。 对应方案：升级Tweepy到3.5.0及以上版本，v4.x版本中需注意旧的 api.search 方法已更名为 api.search_tweets ，方法改名后参数逻辑完全一致。 嵌套类推文的取值逻辑错误 当抓取到的内容为转推、带引用的推文时， tweet 对象顶层的 full_text 存在内容缺失： 转推场景下，顶层字段仅保留转推标识，被转发的原长文本实际存储在 tweet.retweeted_status.full_text 字段中 带引用的推文场景下，被引用的第三方完整内容实际存储在 tweet.quoted_status.full_text 字段中 仅直接取顶层 full_text 时，遇到这类嵌套结构的长推文，就会出现内容截断、结尾带省略号的现象。 历史推文本身的长度限制 2017年Twitter才将单条推文的长度上限从140字符提升到280字符，如果拉取的是规则调整前发布的旧推文，本身内容长度就不超过140字符，不存在更长的完整文本可拉取。 修正后的实现代码 # 适配嵌套结构的取值逻辑，确保参数正确传递： import tweepy as tw import pandas as pd # 初始化API实例 auth = tw.OAuthHandler(consumer_key, consumer_secret) auth.set_access_token(access_token, access_token_secret) api = tw.API(auth, wait_on_rate_limit=True) def get_full_tweet(tweet): # 转推场景：保留标准转推格式，同时取原推文完整长文本 if hasattr(tweet, 'retweeted_status'): rt_prefix = f\"RT @{tweet.retweeted_status.user.screen_name}: \" return rt_prefix + tweet.retweeted_status.full_text # 普通原创推文直接取顶层完整文本 return tweet.full_text # 拉取推文，显式传入tweet_mode参数 tweets = tw.Cursor( api.search_tweets, q=search_words, lang=\"en\", since=date_since, until=date_until, tweet_mode='extended' ).items(10) users_locs = [] for tweet in tweets: full_content = get_full_tweet(tweet) users_locs.append([ tweet.user.screen_name, tweet.user.location, full_content, tweet.created_at ]) tweet_text = pd.DataFrame( data=users_locs, columns=['user', 'location', 'text', 'date'] ) 辅助校验手段 # 如果修正后仍存在截断问题，可以先打印单条推文的原始返回结构验证： for tweet in tweets: print(tweet._json) break 核对返回的JSON结构中是否存在 full_text 字段、字段内容是否为完整文本，确认接口侧返回是否符合预期，排除参数透传失效的问题。 内容的提问来源于stack exchange，提问作者Alex205 相关产品推荐 方舟 Agent Plan 超全模态模型 × Harness 升级，最新支持 Deepseek-V4.1-Flash、GLM-5.3 系列、Doubao-Seedream-5.0-pro、Kimi-K3 (部分)， 限时 9.9 元起 产品介绍 相关文档 相关产品推荐 方舟 Agent Plan 超全模态模型 × Harness 升级，最新支持 Deepseek-V4.1-Flash、GLM-5.3 系列、Doubao-Seedream-5.0-pro、Kimi-K3 (部分)， 限时 9.9 元起 产品介绍 相关文档 火山引擎 最新活动 全面开放 Doubao-Seedance-2.5 全新模型升级 模型再升级,30秒超长叙事, 模态参考扩容 HOT 方舟 Codingplan 模型自由，工具不限，最新支持 Deepseek-V4 系列、GLM-5.3 系列 HOT 方舟 Agent plan 超全模态模型 × Harness 升级，最新支持 Deepseek-V4.1-Flash、GLM-5.3 系列 HOT 新用户特惠专场 大模型19元起，Al应用9.9元畅享，新人首购爆款尽享优惠 最近更新时间： 2026.11.18 20:54:03"
+  },
+  {
+   "url": "https://postinstantly.com/prompts/chatgpt-prompts-for-tweets",
+   "status": 200,
+   "text": "ChatGPT Prompts for Twitter: Tweets and Threads Features Use cases Free tools Resources Pricing PostInstantly Checking account… Built from Reddit complaints Home / Prompts / ChatGPT prompts for tweets ChatGPT Prompts for Twitter: Tweets and Threads By Sanju Joseph , Founder of PostInstantly · Updated October 13, 2026 A good ChatGPT prompt for Twitter (now X) gives it three things: your own rough idea, who the post is for, and the rules X actually counts by. That means 280 characters for accounts without Premium , every link counted as 23 and every emoji as 2. Build a prompt below, or copy one of the 23 ready-made prompts further down. Then edit the draft yourself and check its length here before you post. Writing a thread? Jump to the thread prompts . This page also covers the parts most prompt lists skip: why ChatGPT's own character counts are unreliable, how to save your X rules once so you stop pasting them, three worked examples from notes to finished post, eight sample tweets for different jobs and tones, and fixes for the problems people hit most often. Rules checked 13 October 2026 against X's help centre and developer docs, and OpenAI's help centre. 1. Build your prompt What should the tweet do? Share a lesson Ask a question Give an opinion Announce something Share a link Reply to a post Your rough notes Who is it for? Optional: paste 2 or 3 posts you wrote, so the drafts sound like you I'll add a link Options 3 5 8 Your prompt Copy prompt You are helping me draft a post for X (Twitter). I will edit and rewrite the final version myself, so give me options to work from. What the post needs to do: Share one lesson I learned. Open with the lesson itself, not the background. Keep one concrete detail from my notes in the post. Who it is for: [who should care about this post] My notes: \"\"\"[paste your rough notes here]\"\"\" Rules: - Each option must fit in 280 characters as X counts them. Every emoji counts as 2 characters. Aim for about 240 so I have room to edit. - No hashtags unless one is essential, and never more than 2. - No emoji unless my notes use them. - Plain, everyday words. Avoid filler like \"game-changer\", \"unlock\", \"here's the thing\" and \"in today's world\". - Do not invent numbers, quotes, names or results that are not in my notes. If something is missing, leave a [gap] for me to fill. - Write 3 options, each with a different first line. Number them. 2. Check the draft you pick Paste one option back here after you've edited it. This counts the way X does, not the way ChatGPT guesses. 0 / 280 280 left Links 0 × 23 Emoji 0 × 2 Wide chars 0 × 2 “Wide chars” are letters X counts as two, such as Chinese, Japanese and Korean characters and the “fancy font” letters some generators make. Links are spotted by their http, www or common domain endings, so an unusual address may be missed. The X rules to put in every tweet prompt ChatGPT doesn't know how X counts characters unless you say so. Each row below is a rule from X's own pages and the "
+  }
+ ]
+}

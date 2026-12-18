@@ -1,0 +1,189 @@
+{
+ "n": 132,
+ "accuracy": 0.8788,
+ "cohen_kappa": 0.782,
+ "confusion": {
+  "supported->supported": 76,
+  "qualified->supported": 7,
+  "unverifiable->unverifiable": 26,
+  "supported->unverifiable": 2,
+  "qualified->qualified": 11,
+  "qualified->unverifiable": 3,
+  "unverifiable->qualified": 1,
+  "unverifiable->unsupported": 1,
+  "unsupported->unsupported": 3,
+  "unsupported->qualified": 1,
+  "supported->qualified": 1
+ },
+ "per_gold_class": {
+  "supported": {
+   "n": 79,
+   "agree": 0.962
+  },
+  "qualified": {
+   "n": 21,
+   "agree": 0.524
+  },
+  "unsupported": {
+   "n": 4,
+   "agree": 0.75
+  },
+  "unverifiable": {
+   "n": 28,
+   "agree": 0.929
+  }
+ },
+ "condition_hits": "37/62",
+ "disagreements": [
+  {
+   "id": "B4002",
+   "tweet_no": 1,
+   "gold": "qualified",
+   "b": "supported",
+   "claim": "2026 年是 Web3 安全史上损失最惨重的一年，损失达 96.2 亿美元。",
+   "b_reason": "官网写明 2026 年截至 12 月 14 日损失 $9.62B，为 record（创纪录），与推文 96.2 亿美元一致（口径为截至 12/14 的毛损失）。",
+   "gold_note": "96.2 亿美元与『创纪录』在报告页面逐字对上（截至 2026-12-14，850 起）；但原推省略了『毛损失（含已冻结/追回）』『截至 12 月 14 日』与厂商自报口径，按原样读会误当全年净损失。"
+  },
+  {
+   "id": "B4007",
+   "tweet_no": 2,
+   "gold": "supported",
+   "b": "unverifiable",
+   "claim": "「吃屁（Dust-eating）」指追热点、吸别人「汽车尾气」式的跟风行为。",
+   "b_reason": "三页证据都未出现该词或得名由来，无法核验定义。",
+   "gold_note": "作者自造的口语定义（追热点=吃别人尾气），按 SCHEMA §6.3 定义性陈述判 supported；无外部可核事实，evidence 为空。"
+  },
+  {
+   "id": "B4016",
+   "tweet_no": 3,
+   "gold": "qualified",
+   "b": "unverifiable",
+   "claim": "用户也持续为情绪价值买单。",
+   "b_reason": "「用户持续为情绪价值买单」是推断/主观概括，单月榜单无法证明持续性。",
+   "gold_note": "头部单客付费确实深、品类仍是最赚钱的出海品类；但 11 月收入环比下滑且受平台下架影响，『持续买单』需要限定口径与时点。"
+  },
+  {
+   "id": "B4035",
+   "tweet_no": 6,
+   "gold": "unverifiable",
+   "b": "qualified",
+   "claim": "2025 年 10 月之后，Anthropic 自家模型的迭代速度直接翻倍。",
+   "b_reason": "Digg 收录的 @deedydas 帖称 2025 年 10 月后 AECI 年增速由 15.3 点升至约 33 点（约翻倍），属二手解读。",
+   "gold_note": "『翻倍』对应 15.3→约 33 AECI 分/年（约 2.1 倍），但全部来自一张社交帖的附图 1，非 Anthropic 官方数据，无法核实。"
+  },
+  {
+   "id": "B4039",
+   "tweet_no": 7,
+   "gold": "qualified",
+   "b": "supported",
+   "claim": "AI 帮使用它的科学家每周省出约 8 小时（差不多一整个工作日）。",
+   "b_reason": "使用 AI 的受访科学家自报平均每周净省约 7.8 小时（约 8 小时），xbreak 明确。",
+   "gold_note": "数字本身能对上（约 8 小时、约 7.8 小时），但它是问卷自报的均值、调查人群是「使用 AI 的科学家」而非全体科学家，原推文按事实陈述读会让人误以为是实测的客观省时。"
+  },
+  {
+   "id": "B4040",
+   "tweet_no": 7,
+   "gold": "qualified",
+   "b": "supported",
+   "claim": "有了 AI，科学家连以前做不了、甚至无从下手的研究都能做了。",
+   "b_reason": "约三分之二 AI 用户称现在能处理过去很难办到甚至无从着手的问题。",
+   "gold_note": "「连以前做不了的研究都能做了」是对约 2/3 受访者自述的绝对化改写；无客观测量支撑，故判 qualified。"
+  },
+  {
+   "id": "B4041",
+   "tweet_no": 7,
+   "gold": "qualified",
+   "b": "supported",
+   "claim": "调查显示，更多科学家倾向于选择风险更低的课题。",
+   "b_reason": "38% 受访者感到 AI 让自己偏向稳妥、可基准化的问题，28% 表示在冒更大风险。",
+   "gold_note": "38% vs 28% 的数字可对上，但推文把「感到被推向稳妥问题」读成「倾向于选择风险更低课题」，且「更多人」可能被读成多数；这是自报感受、非实际选择。"
+  },
+  {
+   "id": "B4045",
+   "tweet_no": 8,
+   "gold": "supported",
+   "b": "unverifiable",
+   "claim": "NaiveAI 官方直接宣称其产品「已经搞定了 Skydive」。",
+   "b_reason": "报道只称对标 Skydive 与展示实机 Demo，未找到该官方引语。",
+   "gold_note": "该句是 NaiveAI 在 X 原帖（推文引用的 @naiveailab 2133075433205948916）的原话 'We've already solved Skydive.'；快照新闻页只报道其发布对标 Skydive 的 Demo，未逐字收录该句，属厂商自述、无第三方验证——故只能证实「官方宣称」，不能证实其实际搞定 Skydive。"
+  },
+  {
+   "id": "B4072",
+   "tweet_no": 12,
+   "gold": "unverifiable",
+   "b": "unsupported",
+   "claim": "全网刷屏的“孙圣”致敬帖“彻底反转”，舆论因此认定孙俊涵名不副实。",
+   "b_reason": "证据显示该声明引发热议并受到质疑、尚不足以支撑“彻底解决”的论断，但没有任何材料支持“致敬帖彻底反转”或“舆论认定其名不副实”。",
+   "gold_note": "可核证的只有“存在大量质疑”和“过往成果为局部改进”的报道；无法证实“致敬帖被揭穿为反讽”或“舆论彻底反转”。"
+  },
+  {
+   "id": "B4074",
+   "tweet_no": 13,
+   "gold": "qualified",
+   "b": "unverifiable",
+   "claim": "单纯利用 AI 降本增效，已经无法充分释放模型快速迭代所带来的生产力。",
+   "b_reason": "证据文章支持“投入增加未必然带来利润改善”的论述，但“已经无法充分释放生产力”是主观论断，无一手数据可验证。",
+   "gold_note": "“多数企业只做工具级降本增效回报有限”有数据支持；但原句以全称语气断言“已经无法充分释放”，省略了高绩效企业通过流程重设计获得回报这一反例与调查年份/截面口径，按原样读会绝对化。"
+  },
+  {
+   "id": "B4085",
+   "tweet_no": 15,
+   "gold": "qualified",
+   "b": "supported",
+   "claim": "这个“Claude 智能体发现酶系统”的故事出自 Anthropic 的最新播客。",
+   "b_reason": "Anthropic官方播客页面为Episode 03“The latest from our biology team”（2026-12-17），nabulines也标注故事出自Anthropic最新播客。",
+   "gold_note": "故事本身确属 Anthropic 播客内容，但“最新播客”的时点表述会让人以为这是新发现；实际是 9 月旧研究、12 月 11 日第 2 集的复盘，最新第 3 集是后续更新。"
+  },
+  {
+   "id": "B4089",
+   "tweet_no": 15,
+   "gold": "qualified",
+   "b": "supported",
+   "claim": "Claude 挖出了一个“以前没人完整描述过的酶系统”，而且它长得跟 CRISPR 很像。",
+   "b_reason": "Anthropic官方页面标题为“Claude discovers a novel enzyme system with CRISPR-like repeats”，nabulines称“previously uncharacterized…similarities to CRISPR”。",
+   "gold_note": "“与 CRISPR 相似的重复序列”有官方 show notes 支持，但“以前没人完整描述过的酶系统”把“新系统”拉伸成“全新酶”，且忽略功能未知、待实验室验证的限定。"
+  },
+  {
+   "id": "B4095",
+   "tweet_no": 16,
+   "gold": "qualified",
+   "b": "unverifiable",
+   "claim": "该演讲给出的数据是：一次通过的错误减少 97%，验收提速 30%。",
+   "b_reason": "证据只有同一推文的转述，未提供原始演讲材料与统计口径，无法核实该数据。",
+   "gold_note": "数字可在 Hux 帖全文对上，但属自报、无口径；推文以“数据结果”呈现，按 vendor/self-report 规则判 qualified。注：该条来自推文正文被截断后的续文（由快照中的同文存档补全）。"
+  },
+  {
+   "id": "B4099",
+   "tweet_no": 17,
+   "gold": "unsupported",
+   "b": "qualified",
+   "claim": "只要一行推理代码（one-line inference hack），就能让任意冻结 AI 模型“思考两次”。",
+   "b_reason": "“冻结模型、免训练推理时循环”属实，但“一行代码”和“任意模型”是夸张表述，论文有明确的层选择与稳定化设置。",
+   "gold_note": "核心事实（冻结模型 + 推理时循环）成立，但“一行代码”和“任意模型”都是过度简化/绝对化，且省略了实现与调参门槛；按 SCHEMA 判 unsupported。"
+  },
+  {
+   "id": "B4104",
+   "tweet_no": 18,
+   "gold": "supported",
+   "b": "qualified",
+   "claim": "该指数显示 AI 生成代码的占比已接近七成：2026 年 10 月 AI 撰写代码占合并代码的 69.7%。",
+   "b_reason": "数字69.7%（2026年10月）在指数中可查，但官方注明AI-authored比例为自报，claim把它表述为“占合并代码”略去口径。",
+   "gold_note": "69.7%（约七成）可在官方指数逐字对上（2026-10，n=227）；注意该占比是开发者自报口径，不是系统直接测量。"
+  },
+  {
+   "id": "B4116",
+   "tweet_no": 20,
+   "gold": "qualified",
+   "b": "supported",
+   "claim": "在 48 小时测试中，5 组外部研究人员用 Gemini Titanium 挖出并报告了 100 多个零日漏洞。",
+   "b_reason": "CNBC称48小时测试中五名外部研究者发现100多个此前未知的关键漏洞；TNW称“more than 100 zero-day flaws”。",
+   "gold_note": "48 小时、5 组、100 多个的数字均出自 Google 自述（CNBC/TNW 均标注为 Google 称），没有独立复现；推文把厂商通报当成既成事实，属于把自述当一手证据。"
+  }
+ ],
+ "blind_verdict_counts": {
+  "supported": 83,
+  "unverifiable": 31,
+  "qualified": 14,
+  "unsupported": 4
+ }
+}

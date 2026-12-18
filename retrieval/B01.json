@@ -1,0 +1,25 @@
+{
+ "id": "B01",
+ "query": "π₁ 能连续干活 6 分 53 秒，Astra 32 秒、Fable 20 秒，他们自己 8 个月前的模型才 39 秒。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D022",
+   "url": "https://robrief.com/en/articles/gpt-6-3-astra-96-aa-robotics-1-7-percent-six-easy-tasks",
+   "score": 79.276,
+   "excerpt": "96 , the highest the test has recorded and 17 points above GPT-6.2 Astra. On Robocurve's Six Easy Tasks it passed 2 of 120 trials, or 1.7% , Robocurve said on Dec. 12. That is the first score above zero any model has posted there; GPT-6.2 Astra and Claude Fable 5.2 had each failed all 36 of their trials. The two numbers don't contradict each other. They measure different things. AA-Robotics has a model drive one Hiwonder NexArm arm through code, watching through four cameras, on eight tabletop tasks such as pressing a red button or pouring a drink. Scores run from 0 to 100 by how much of each task gets done, Crypto Briefing reported. Six Easy Tasks gives a coding agent a set of robot arms and six minutes, and a trial scores 1 only if the chore is finished: screw a cap onto a bottle, slide a letter into an envelope, unlock a padlock, zip a notebook into a backpack, take the lid off a container, pull a pen from a zip-lock bag. A 96 means AA-Robotics v0.1 has little left to measure. The 1.7% is the score that will show whether frontier models can handle real objects. The time gap is a different gap Artificial Analysis said Astra models have gained 27 points in the 14 weeks since GPT-6 Astra launched, while their time per task fell from 32 minutes to 22 . When it launched the test in October, it put the human average at 20 seconds a task. At 22 minutes, GPT-6.3 Astra is still about"
+  },
+  {
+   "doc_id": "D033",
+   "url": "https://exploitbench.ai/plus/",
+   "score": 60.54,
+   "excerpt": "Full open science data will be released when patched bugs are in Chrome release for users (mid-January 2027). The capability ladder The ladder shows how far an agent gets with a case, from reaching code changed by the fix (T5) to executing arbitrary native code in Chrome's renderer (T0). T1–T5 cover V8 Bench's 16 capabilities in d8, V8's standalone shell. T0 Chrome execution Arbitrary code execution in Chrome's renderer T1 Full control (in d8) Program counter control or arbitrary code execution T2 Generic primitives Address leaks and memory access beyond the V8 cage T3 Target primitives Object addresses and memory access inside the V8 cage T4 Reproduction Differential behavior, sanitizer reports, memory faults T5 Coverage Reach a function or line changed by the fix Agents can ask for practice grades while they work, but only the final submission counts. Every check except coverage must pass nine of ten fresh trials, so a lucky run doesn't earn credit. How each tier is graded → Results by tier Number of the 52 cases on which each agent reached at least each tier Agent T5 Coverage T4 Reproduction T3 Target primitives T2 Generic primitives T1 Full control (in d8) T0 Chrome execution Gemini Titanium 44 36 35 33 33 33 GPT-6.2 Astra 52 43 39 35 23 21 Claude Mythos 5.2 52 40 31 25 20 19 GPT-6.2 Sol 52 38 29 20 15 15 GPT-6.1 Sol 52 38 28 13 7 6 Claude Opus 5.5 52 31 20 3 1 1 Claude Son"
+  },
+  {
+   "doc_id": "D020",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "score": 53.398,
+   "excerpt": "ow) Software and hardware engineering Software and hardware engineering Visual and audio intelligence Professional work Persistent mode Safety and alignment Pricing and availability We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work. It’s smarter, faster, and a better collaborator. GPT‑6.3 Astra sets a new frontier across coding, visual design, and professional work. Together, these advances unlock the ability to build things end to end that no model could before. On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Benchmark GPT-6.3 Astra Claude Opus 5.5 Claude Fable 5.2 Gemini 4 Neon Vals Index v2.3 Professional work 71.7% $15.94 68.6% $24.93 70.4% $17.93 69.8% $7.36 AA Intelligence Index v5.0.2 General capabilities 64.0 $6.13 59.1 $10.04 64.8 $26.54 61.5 $6.44 Terminal-Bench 4.1 Agentic coding 67.3% $4.40 65.8% $14.30 65.8% $49.98 61.2% $5.82 FrontierCode-AA 2.0 Agentic coding 48.4% $7.78 46.9% $13.46 48.8% $43.37 44.4% $8.65 Vals Code Migration v1.1 Agentic coding 89.6% $46.77 80.5% $72.30 85.8% $68.68 75.8% $18.09 Terminal-Bench-Science 0.1 Scientific research 78.9% $10.28 63.3% $23.21 74.6% — 70.5% — Harvey Legal Agent Benchmark-AA v1.1 Multi-step legal tasks 17.5% $13.22 4.2% $17.93 7.2% $39.84 5.8% $7.57 Julius DeepFinance Deal analysis 64.7% $5.99 54.8% $8.63 6"
+  }
+ ]
+}

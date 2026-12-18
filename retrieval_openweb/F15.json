@@ -1,0 +1,51 @@
+{
+ "id": "F15",
+ "query": "Awesome RSI 把相关论文按 benchmarks、methods、systems 做成了可筛选清单。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T14:25:40+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Awesome RSI — Recursive Self-Improvement Papers",
+   "url": "https://prism-shadow.github.io/awesome-rsi/benchmarks",
+   "snippet": "[awesome **rsi**](https://prism-shadow.github.io/awesome-rsi/)"
+  },
+  {
+   "title": "Awesome RSI — Recursive Self-Improvement Papers",
+   "url": "https://prism-shadow.github.io/awesome-rsi/methods?feedback=Binary",
+   "snippet": "**133** of 171 methods and systems Binary × Clear all"
+  },
+  {
+   "title": "Awesome RSI — Recursive Self-Improvement Papers",
+   "url": "https://prism-shadow.github.io/awesome-rsi/methods?source=Train%2Fdev+set",
+   "snippet": "**100** of 171 methods and systems Train/dev set × Clear all"
+  },
+  {
+   "title": "Awesome RSI — Recursive Self-Improvement Papers",
+   "url": "https://prism-shadow.github.io/awesome-rsi/methods?feedback=Non-binary",
+   "snippet": "**126** of 171 methods and systems Non-binary × Clear all"
+  },
+  {
+   "title": "Awesome RSI — Recursive Self-Improvement Papers",
+   "url": "https://prism-shadow.github.io/awesome-rsi/methods?feedback=Ground+truth",
+   "snippet": "**26** of 171 methods and systems Ground truth × Clear all"
+  },
+  {
+   "title": "Awesome RSI — Recursive Self-Improvement Papers",
+   "url": "https://prism-shadow.github.io/awesome-rsi/methods?scope=General",
+   "snippet": "**Institutions** Huazhong University of Science and Technology · Unicom Data Intelligence, China Unicom · Xiamen University · Beijing Jiaotong University"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://prism-shadow.github.io/awesome-rsi/benchmarks",
+   "status": 200,
+   "text": "Benchmarks — Awesome RSI"
+  },
+  {
+   "url": "https://prism-shadow.github.io/awesome-rsi/methods?feedback=Binary",
+   "status": 200,
+   "text": "Methods & Systems — Awesome RSI"
+  }
+ ]
+}

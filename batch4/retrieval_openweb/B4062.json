@@ -1,0 +1,51 @@
+{
+ "id": "B4062",
+ "query": "该工作提出 Attention Routing Kernels（Ark）：由学到的路由器按 token 决定条目进入 KV 缓存（走 softmax/指数核）还是压缩进循环状态（走线性核）。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-18T09:34:25+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Not Every Token Deserves Softmax",
+   "url": "https://arxiv.org/html/2612.06276v1",
+   "snippet": "This coarseness is at odds with how Transformers actually retrieve. [Bick et al. (2025c)](#bib.bib11) show that although retrieval depends on exact attention, it runs through only a handful of heads, and within those heads only a few tokens are recalled."
+  },
+  {
+   "title": "[2612.06276] Not Every Token Deserves Softmax - arXiv.org",
+   "url": "https://arxiv.org/abs/2612.06276",
+   "snippet": "> Abstract: Softmax and linear attention sit at opposite ends of a memory tradeoff because they compare tokens with different kernels. The former uses an exponential kernel and caches every token, growing memory linearly with length; the latter uses a linear kernel, which factorizes so that the past"
+  },
+  {
+   "title": " Ark Part-1: Not Every Token Deserves Softmax | Goomba Lab ",
+   "url": "https://goombalab.github.io/blog/2026/ark-part1",
+   "snippet": "**Attention Routing Kernels (Ark)** take the ark’s approach. Ark is a new attention layer that decides, token by token, what to retain exactly in a KV cache and what to compress into a recurrent state. Across 400M–2B parameters it is competitive with Transformers and hybrid models while storing a fr"
+  },
+  {
+   "title": " Ark Part-2: Results | Goomba Lab ",
+   "url": "https://goombalab.github.io/blog/2026/ark-part2",
+   "snippet": "# Ark Part-2: Results [Paper (arXiv)](https://arxiv.org/abs/2612.06276) · [Code (GitHub)](https://github.com/goombalab/ark)"
+  },
+  {
+   "title": " Ark Part-3: Kernels and Systems | Goomba Lab ",
+   "url": "https://goombalab.github.io/blog/2026/ark-part3",
+   "snippet": "[Part 2](https://goombalab.github.io/blog/2026/ark-part2/) showed that Ark stores far less than Transformers and hybrids at similar quality. That smaller memory also buys speed: decoding from a 64K-token prompt (2B models, batch 8, 256 generated tokens, one H100), Ark is **3\\.8×** faster than FlashA"
+  },
+  {
+   "title": "Ark: Choosing Which Tokens Deserve Softmax — Technical Review | Zhongzhu (Charlie) Zhou",
+   "url": "https://www.zhongzhuzhou.org/blog/2026-12-13-ark-technical-review-en/",
+   "snippet": "## 1\\. What I take from this paper"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://arxiv.org/html/2612.06276v1",
+   "status": 200,
+   "text": "Not Every Token Deserves Softmax Skip to main content Report GitHub Issue × Title: Content selection saved. Describe the issue below: Description: Submit without GitHub Submit in GitHub Why HTML? Report Issue Back to Abstract Download PDF Contents Reading mode Colour theme Abstract 1 Introduction Contributions. 2 Background 2.1 Causal Attention Heads and KV groups. Temporal Decay. 2.2 Computing Causal Attention Softmax attention. Linear attention. 3 Attention Routing Kernels (Ark) 3.1 Token-Level Routing 3.2 Router Training Objective 3.3 Block Design Branch-specific query and key adapters. Per-branch query–key normalization. 4 Efficient Computation of Ark 4.1 Exponential Branch: Packed Attention 4.2 Linear Branch: Log-Space Chunkwise Recurrence 1. Local attention and chunk summaries. 2. State scan. 3. Query readout. 4.3 Merging the Branches 4.4 Decoding 4.5 Cost and Memory Prefill and training work. Decode memory accesses. 5 Empirical Validation Setup. Table conventions. 5.1 Quality–Memory Trade-off Recall across scales ( ). Synthetic long-context tasks ( and ). Document QA ( ). Language modeling ( ). Learned routing vs. inference-time eviction ( ). 5.2 Throughput Comparison 6 Design Ablations Linear feature map ( ). Projections, normalization, and convolution ( ). Positional information ( ). Sampled-query supervision ( ). Learned vs. content-agnostic routing ( ). 7 How Ark Uses Its Two Memories 7.1 Retrieval Needs the Exponential Kernel Retrieval needs the exponential kernel, but only for a few entries. Ark relies on both memories. 7.2 Retrieval Needs the Answer Tokens in the KV Cache 8 Related Work The Retrieval Problem of SSMs. Approximating Attention. Sparse Attention. Recurrent Memory Models. Recurrent and KV Memory Hybrids. KV-Cache Eviction. KV-Cache Reduction. 9 Conclusion Limitations and future directions. References A Experimental Details A.1 Training Recipe A.2 Evaluation Protocol RULER variants. Language-modeling and open-book QA tasks. A.3 Model Configurations A.4 Memory-Size Calculation Details Hybrid models. Fully recurrent baselines. A.5 Training-Free KV Eviction Baselines A.6 Details for Answer-Token Rerouting A.7 Throughput Benchmark B Additional Evaluation & Ablation Tables B.1 Additional Evaluation Tables B.2 Additional Ablation Details Number of sampled query positions. Block architecture. C Extended Implementation Details C.1 Exponential Branch: Packed Causal Attention Mathematical formulation. Implementation. Forgetting matrix. C.2 Linear Branch: Log-Space Chunkwise Recurrence Mathematical formulation. No metadata. Forgetting matrix. Implementation. C.3 Branch Combination C.4 Packed Softmax Prefill Algorithms C.5 Log-Space Linear Prefill Algorithms C.6 Log-Space Decode Algorithms KV-cache append and exponential-branch attention. Merging the branches. C.7 Decode Memory-Access Model License: CC BY 4.0 arXiv:2612.06276v1 [cs.LG] 03 Dec 2026 Not Every Token Deserves Softmax Aviv Bick 1,3 Arshia Afzal 2 Roger Waleffe 3 Aakash La"
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.06276",
+   "status": 200,
+   "text": "[2612.06276] Not Every Token Deserves Softmax Skip to main content Search Submit Donate Log in Search arXiv Press Enter to search · Advanced search --> Computer Science > Machine Learning arXiv:2612.06276 (cs) [Submitted on 3 Dec 2026] Title: Not Every Token Deserves Softmax Authors: Aviv Bick , Arshia Afzal , Roger Waleffe , Aakash Lahoti , Mostofa Patwary , Mohammad Shoeybi , Bryan Catanzaro , Eric P. Xing , Albert Gu View a PDF of the paper titled Not Every Token Deserves Softmax, by Aviv Bick and 8 other authors View PDF HTML (experimental) Abstract: Softmax and linear attention sit at opposite ends of a memory tradeoff because they compare tokens with different kernels. The former uses an exponential kernel and caches every token, growing memory linearly with length; the latter uses a linear kernel, which factorizes so that the past compresses into a fixed-size recurrent state, at the cost of limited recall. In both cases the kernel is fixed, so neither adapts computation or memory to the input. We introduce Attention Routing Kernels (Ark), an architecture that chooses the kernel separately for each token, in every layer and KV group. A learned router sends each token to exactly one of two memories: tokens that need the exponential kernel stay in a KV cache, and the rest are folded into a fixed-size recurrent state. Every query reads both memories. The routing split governs cost: training combines a linear-time recurrent pass with pairwise attention over retained keys, while inference carries a fixed-size recurrent state plus the retained entries in the KV cache. Across 400M--2B parameters, Ark is competitive with Transformers and with hybrids that interleave softmax- and linear-attention layers, while storing about 90% and 25--53% less memory, respectively. Ark's smaller memory thus speeds up long-context decoding: at 64K, the 2B model is $1.8\\times$ faster than a GLA hybrid and $3.8\\times$ faster than FlashAttention-4. Code is available at this https URL . Subjects: Machine Learning (cs.LG) Cite as: arXiv:2612.06276 [cs.LG] (or arXiv:2612.06276v1 [cs.LG] for this version) https://doi.org/10.48550/arXiv.2612.06276 Focus to learn more arXiv-issued DOI via DataCite (pending registration) Submission history From: Aviv Bick [ view email ] [v1] Thu, 3 Dec 2026 18:52:12 UTC (126 KB) Full-text links: Access Paper: View a PDF of the paper titled Not Every Token Deserves Softmax, by Aviv Bick and 8 other authors View PDF HTML (experimental) TeX Source view license Additional Features Audio Summary Current browse context: cs.LG < prev | next > new | recent | 2026-12 Change to browse by: cs References & Citations SciX Google Scholar Semantic Scholar export BibTeX citation Loading... BibTeX formatted citation × loading... Data provided by: Bookmark Bibliographic Tools Bibliographic and Citation Tools Bibliographic Explorer Toggle Bibliographic Explorer ( What is the Explorer? ) Connected Papers Toggle Connected Papers ( What is Connected Papers? ) Litm"
+  }
+ ]
+}

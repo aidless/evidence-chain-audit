@@ -1,0 +1,51 @@
+{
+ "id": "B4020",
+ "query": "Google DeepMind 最新发布了一份 AI 科研报告。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-18T09:31:42+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "New research shows how scientists are using Google AI to advance discovery",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026",
+   "snippet": ""
+  },
+  {
+   "title": "AI in Science Report: 8 Hours Saved, Then the Checks - i10X News",
+   "url": "https://i10x.ai/news/google-ai-in-science-report-scientists-save-8-hours-verification-antigravity-pilot",
+   "snippet": "[Agents](https://i10x.ai/news/category/agents) [Google](https://i10x.ai/news/company/google) [Gemini](https://i10x.ai/news/product/gemini)"
+  },
+  {
+   "title": "谷歌、DeepMind与MIT FutureTech发布科研AI新数据：近八成使用者每周省下约8小时 | 郭震 AI",
+   "url": "https://zglg.work/ai/news/zh/2026-12-15-google-deepmind-and-mit-futuretech-map-how-scientists-really-use-ai",
+   "snippet": "# 谷歌、DeepMind与MIT FutureTech发布科研AI新数据：近八成使用者每周省下约8小时"
+  },
+  {
+   "title": "Google、Google DeepMind 与 MIT FutureTech 给 AI 与科学研究补入 186,525 条 Antigravity 智能体记录和 71 国调查：11.5% 的智能体记录提到专用 AI 工具 - AI4S.fyi",
+   "url": "https://ai4s.fyi/zh/timeline/e/google-ai-in-science-early-insights-antigravity-1647-scientists",
+   "snippet": "[← 时间线](https://ai4s.fyi/zh/timeline) · [2026 年 12 月](https://ai4s.fyi/zh/timeline/2026-12)"
+  },
+  {
+   "title": "Finding faster quantum algorithms with agents and formal verification — Google DeepMind",
+   "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification?full=1",
+   "snippet": "How using agent teams and formal verification can improve quantum algorithms for modelling fusion energy, chemistry and enzymes"
+  },
+  {
+   "title": "Google AI in Science: 8 Hours Saved a Week, New Sample",
+   "url": "https://theterminal.space/ai/google-ai-in-science-8-hours-week-sample-changed",
+   "snippet": "A.I. Google's Scientist Survey Now Says 8 Hours Saved a Week, Up From Under 7, on a Different Sample"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026",
+   "status": 200,
+   "text": "New research shows how scientists are using Google AI to advance discovery Skip to main content How scientists really use AI, according to new data Innovation & AI Products & platforms Company news Feed Newsletter Back Innovation & AI See all in Innovation & AI Models & Research Google DeepMind Google Research Google Labs Gemini models Quantum computing See all Products Developer tools Gemini app Gemini Notebook See all Infrastructure & cloud Global network Google Cloud See all Technology Safety & Security Health See all Learn more: Google DeepMind blog Google Research blog Google Developers blog Google Cloud blog Back Products & platforms See all in Products & platforms Products Search Maps Chrome Google Photos Google Workspace Learning & Education Shopping See all Platforms Android Google Play Wear OS See all Devices Pixel Google Nest Fitbit Chromebook Googlebook See all Learn more: Google Ads & Commerce blog Waze blog YouTube blog Back Company news See all in Company news Outreach & initiatives Creating opportunity Safety & security Google.org Public policy Sustainability Health See all Leadership Sundar Pichai, CEO More authors See all Inside Google Around the globe Life at Google See all Learn more: Google Security blog Innovation & AI Innovation & AI See all in Innovation & AI Models & Research Google DeepMind Google Research Google Labs Gemini models Quantum computing See all Products Developer tools Gemini app Gemini Notebook See all Infrastructure & cloud Global network Google Cloud See all Technology Safety & Security Health See all Learn more: Google DeepMind blog Google Research blog Google Developers blog Google Cloud blog Products & platforms Products & platforms See all in Products & platforms Products Search Maps Chrome Google Photos Google Workspace Learning & Education Shopping See all Platforms Android Google Play Wear OS See all Devices Pixel Google Nest Fitbit Chromebook Googlebook See all Learn more: Google Ads & Commerce blog Waze blog YouTube blog Company news Company news See all in Company news Outreach & initiatives Creating opportunity Safety & security Google.org Public policy Sustainability Health See all Leadership Sundar Pichai, CEO More authors See all Inside Google Around the globe Life at Google See all Learn more: Google Security blog Feed How scientists really use AI, according to new data Share x.com Facebook LinkedIn Mail Copy link [] Preferences Global (English) Africa (English) Australia (English) Brasil (Português) Canada (English) Canada (Français) Česko (Čeština) Deutschland (Deutsch) España (Español) France (Français) Greece (Ελληνικά) India (English) Indonesia (Bahasa Indonesia) Ireland (English) Italia (Italiano) 日本 (日本語) 대한민국 (한국어) Latinoamérica (Español) Malaysia (English) الشرق الأوسط وشمال أفريقيا (اللغة العربية) MENA (English) Nederlands (Nederland) New Zealand (English) Polska (Polski) Portugal (Português) România (Română) Sverige (Svenska) ประเทศไทย (ไทย) Türkiye (Türkçe) 台灣 (中文) Dark mode Lin"
+  },
+  {
+   "url": "https://i10x.ai/news/google-ai-in-science-report-scientists-save-8-hours-verification-antigravity-pilot",
+   "status": 200,
+   "text": "AI in Science Report: 8 Hours Saved, Then the Checks - i10X News Skip to content News Features Discover Pricing Consulting Log In Register AI Models AI Chat Chat Arena All Models See all Create Images & Videos Create AI Images Create AI Videos Remove Backgrounds Image Upscaler See all Create Workflows & Agents Create Workflow Create Agents Create Chatbots See all Work with PDFs & Docs Ask questions about a PDF Write better emails Detect AI writing Detect Plagiarism See all Marketing & SEO Create SEO Content Create Social Media Strategy Spot Market Trends See all Features AI Chat Chat Arena All Models Create AI Images Create AI Videos Create Workflow Create Agents Work with PDFs & Docs Marketing & SEO Discover Pricing Consulting Log In Register Latest AI Security Topics Agents Coding Video & Image Browsers & Assistants Business Policy & Safety Infrastructure Startups Health & Medical Research Engineering & Robotics Finance Education Climate & Energy Studies Companies O OpenAI A Anthropic G Google M Meta x xAI M Microsoft N Nvidia M Mistral AI Models All model news O ChatGPT A Claude G Gemini x Grok D DeepSeek K Kimi M Mistral M Muse M Llama Q Qwen a Ergo Data All datasets Overview, search and filters Recently updated Latest refreshes first Data stories All our own analyses, newest first Startups & Funding AI Funding Index AI Unicorns List AI M&A Tracker AI Startup Graveyard Finance & Markets AI Capex Tracker AI Stocks Tracker Banks Using AI Health FDA AI Medical Device Tracker Engineering & Robotics Humanoid Robot Price Tracker Robot AI Model Comparison Climate & Energy AI Energy Meter Big Tech Energy Deals Education AI in Education Policy Tracker AI Tools for Education Compared Cross-topic Hype vs. Reality Score AI Country Comparison X Conversation Barometer AI Jobs Barometer AI ROI Calculator Quarterly reports Startups Health & Medical Research Engineering & Robotics Finance Education Climate & Energy Search news Search news Search News sections menu, current: News Agents i10X News Close menu ✕ Search news Latest AI Security Topics Agents Coding Video & Image Browsers & Assistants Business Policy & Safety Infrastructure Startups Health & Medical Research Engineering & Robotics Finance Education Climate & Energy Studies Companies OpenAI Anthropic Google Meta xAI Microsoft Nvidia Mistral AI Models All model news ChatGPT Claude Gemini Grok DeepSeek Kimi Mistral Muse Llama Qwen Ergo Data All datasets Recently updated Data stories Startups & Funding AI Funding Index AI Unicorns List AI M&A Tracker AI Startup Graveyard Finance & Markets AI Capex Tracker AI Stocks Tracker Banks Using AI Health FDA AI Medical Device Tracker Engineering & Robotics Humanoid Robot Price Tracker Robot AI Model Comparison Climate & Energy AI Energy Meter Big Tech Energy Deals Education AI in Education Policy Tracker AI Tools for Education Compared Cross-topic Hype vs. Reality Score AI Country Comparison X Conversation Barometer AI Jobs Barometer AI ROI Calculator Quarterly r"
+  }
+ ]
+}

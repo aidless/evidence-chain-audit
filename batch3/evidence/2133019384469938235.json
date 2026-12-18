@@ -1,0 +1,57 @@
+{
+ "tweet_id": "2133019384469938235",
+ "screen": "servasyy_ai",
+ "query": "Codex 新出的 GPT Astra 6.3，全网都在疯玩它的 3D？？？ 其实它最厉害的是看视频，整条片子丢给它，它自己就能拆出全片理解，而不是一帧一帧读。  所以我直接用 Astra 6.3 + 开源 popost 复刻爆款视频。 https://t.co/Mo3nUSDdg9",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T22:53:09+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Introducing GPT‑6.3 Astra | OpenAI",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "snippet": "## Visual and audio intelligence"
+  },
+  {
+   "title": "How to Make 3D Models with GPT-6.3 Astra in Blender",
+   "url": "https://www.tripo3d.ai/blog/gpt-6-3-astra-3d-models",
+   "snippet": "# How to Make 3D Models with GPT-6.3 Astra"
+  },
+  {
+   "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+   "snippet": "## GPT-6.3 Astra is a beast at video creation and 3D modeling"
+  },
+  {
+   "title": "A deep dive into GPT-6.3 Astra - Flavio Copes",
+   "url": "https://flaviocopes.com/gpt-6-3-astra/",
+   "snippet": "# A deep dive into GPT-6.3 Astra"
+  },
+  {
+   "title": "We are not ready for this... — Riley Brown · Modern Creator",
+   "url": "https://moderncreator.app/2026-12-12-riley-brown-we-are-not-ready-for-this",
+   "snippet": "[Riley Brown](https://moderncreator.app/creators/riley-brown) · YouTube"
+  },
+  {
+   "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio | The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+   "snippet": "OpenAI is [rolling out GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/) , its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text tr"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "status": 200,
+   "text": "Introducing GPT‑6.3 Astra | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI GPT-6.3 Astra Expanding what you can build with AI. Try GPT‑6.3 Astra (opens in a new window) Software and hardware engineering Software and hardware engineering Visual and audio intelligence Professional work Persistent mode Safety and alignment Pricing and availability We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work. It’s smarter, faster, and a better collaborator. GPT‑6.3 Astra sets a new frontier across coding, visual design, and professional work. Together, these advances unlock the ability to build things end to end that no model could before. On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Benchmark GPT-6.3 Astra Claude Opus 5.5 Claude Fable 5.2 Gemini 4 Neon Vals Index v2.3 Professional work 71.7% $15.94 68.6% $24.93 70.4% $17.93 69.8% $7.36 AA Intelligence Index v5.0.2 General capabilities 64.0 $6.13 59.1 $10.04 64.8 $26.54 61.5 $6.44 Terminal-Bench 4.1 Agentic coding 67.3% $4.40 65.8% $14.30 65.8% $49.98 61.2% $5.82 FrontierCode-AA 2.0 Agentic coding 48.4% $7.78 46.9% $13.46 48.8% $43.37 44.4% $8.65 Vals Code Migration v1.1 Agentic coding 89.6% $46.77 80.5% $72.30 85.8% $68.68 75.8% $18.09 Terminal-Bench-Science 0.1 Scientific research 78.9% $10.28 63.3% $23.21 74.6% — 70.5% — Harvey Legal Agent Benchmark-AA v1.1 Multi-step legal tasks 17.5% $13.22 4.2% $17.93 7.2% $39.84 5.8% $7.57 Julius DeepFinance Deal analysis 64.7% $5.99 54.8% $8.63 62.0% $37.77 — Data Science (internal) Business data analysis 51.0% $13.83 38.9% $15.74 43.5% $42.31 45.7% $5.24 At medium effort, a setting people more commonly use for day-to-day work, GPT‑6.3 Astra achieves the highest scores and the lowest cost per task across key benchmarks. AA Intelligence Index v5.0.2 Terminal-Bench 4.1 (AA) FrontierCode-AA 2.0 We’re increasing GPT-6.3 Astra usage by 3x compared to GPT-6.2 Astra for ChatGPT Plus, Pro, and Business users to put our frontier model within reach of more people, for more of their work. And in the API, we’re increasing the speeds at which we serve both standard and fast modes by 25%, making GPT-6.3 Astra our fastest frontier model to date. GPT-6.3 Astra is also a better collaborator—it communicates clearly, uses your context effectively, and better gets what you mean. Early testers especially appreciated how approachable it felt, even when working through complex ideas. And for the first time, Astra can perceive motion and sound directly. This allows it to understand how speech, audio, and action fit together, picking up on details that a transcript or still frames would miss. Software and hardware engineering Internal designers an"
+  },
+  {
+   "url": "https://www.tripo3d.ai/blog/gpt-6-3-astra-3d-models",
+   "status": 200,
+   "text": "How to Make 3D Models with GPT-6.3 Astra in Blender Research Products Features Solution Pricing Creator Hub Resources Shop Try Tripo Studio Try Tripo Studio Blog Guides How to Make 3D Models with GPT-6.3 Astra How to Make 3D Models with GPT-6.3 Astra T Tripo Team Updated on December 17, 2026 14 min read Contents Contents What Is GPT-6.3 Astra? Can GPT-6.3 Astra Make 3D Models? 3D Geometry Comparison: Tripo vs. GPT-6.3 Astra & Top LLMs 1. Camping backpack 2. Realistic character 3. Stylized courier 4. Anime character 5. Delivery scooter 6. Saddled bighorn ram Key takeaways from the six comparisons Walkthrough: Rigging and Animating a 3D Rider with GPT-6.3 Astra and Tripo Step 1. Prepare and fit the three Tripo meshes Step 2. Rig the character and test the joints Step 3. Make the eyes and mouth work in motion Step 4. Animate the throttle, launch, and sudden stop Step 5. Render the loop and check the export Conclusion Frequently Asked Questions Can GPT-6.3 Astra make 3D models from a single image? How did GPT-6.3 Astra help build and animate the rider in Blender? Do I need Blender to use GPT-6.3 Astra with Tripo? Can GPT-6.3 Astra generate STL files for 3D printing? What 3D file formats can GPT-6.3 Astra and Tripo output? How does Persistent Mode help with 3D modeling? Where can I access GPT-6.3 Astra, and what does it cost? How do GPT-6.3 Astra and Tripo work together for 3D modeling? “ TL;DR GPT-6.3 Astra can model in 3D by writing Python for Blender. You can also generate a mesh from an image in Tripo Studio or have Astra request one through Tripo Studio MCP . We tested four tools on six single-view references. Tripo generated each mesh directly. GPT-6.3 Astra, Claude Fable 5.2, and Gemini 4 Neon each wrote Blender scripts. Tripo captured fabric folds and layered hair. Astra reproduced straps and horn ridges, though faces looked more angular. Claude modeled the scooter’s rear shocks in detail, while Gemini simplified features like the courier’s cape. We used video for both pose and motion. For the 360° turntable, Astra modeled a motorcycle rider from the opening pose of a reference clip. For the riding loop, Astra in Codex requested three textured meshes through Tripo Studio MCP. Tripo generated the meshes, and Astra wrote Blender scripts to rig and animate the rider. Starting with those meshes let us focus on matching the timing of the reference video. 3D vibe coding lets creators describe what they want in plain language and have an AI agent build a model with Python in Blender or generate a mesh in Tripo Studio via Tripo Studio MCP . How well can GPT-6.3 Astra match a shape from a single image or recreate the timing of a movement from video? We tested it on six reference images, then asked it to animate a rider in Blender. What Is GPT-6.3 Astra? GPT-6.3 Astra is OpenAI’s flagship multimodal model, released on December 11, 2026 as the successor to GPT-6.2 Astra for heavy engineering, visual design, and agentic workflows. It is OpenAI’s first fro"
+  },
+  {
+   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+   "status": 0,
+   "text": ""
+  }
+ ]
+}

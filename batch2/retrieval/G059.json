@@ -1,0 +1,25 @@
+{
+ "id": "G059",
+ "query": "以学术论文的标准来看，效果相当不错。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D019",
+   "url": "https://github.com/Azhi-ss/academic-figure-skills",
+   "score": 18.757,
+   "excerpt": " 2 的画法重画我的框架；保留风格，不复制内容\" 先看有哪些 skill（不安装）： npx skills add Azhi-ss/academic-figure-skills -l 构造、诊断与修订画图提示词 直接调用 fig-draw ，不另建第二套 prompt 编译器： 你可以这样说 交付 “根据这些机制构造英文画图 prompt，先不要生图” 设计简报、完整 prompt、待核实项 “诊断这个 prompt 为什么容易画乱，不改文件” 问题位置、影响和最小修正建议 “颜色丰富一些，但节点、文字、连线不动，修改 prompt” 改动与保留清单、完整新 prompt “按照这个 prompt 直接画图，不用返回提示词” 校验后的内部 prompt、图片和逐版本审核 设计顺序是：读者要看懂什么 → 有证据的结构 → 选定风格或参考图 → 再定布局、锚点和文字 → 把每条边写死 → 出图 → 对照原图检查。风格在布局定稿前就定下，不是写完提示词后补一句形容词。已经选过的风格直接沿用，改图时不再弹菜单。箭头画错时只改端点，不把已定的主区和机制行收成一排等大图标。手绘角色、公式卡和微型图都可以用，但不是每个格子都必须有。多 agent 讨论必须来自材料里的真实交互。 具体见 提示词设计逻辑 、 规范编译器与可填充样板 和 矢量后端 。本次提炼参考 Nuwa 的主题框架方法；成品技能没有 Nuwa 运行时依赖。 审核记录与图片正确性分开 新 RenderAudit v2 将记录绑定到实际 image/spec SHA-256，并逐节点、逐边记录 pass / fail / unverified 。可使用 init_render_audit.py --clean-metadata 一键去元数据并生成全量节点/边账本骨架，再目检填表并用校验器验证： python3 fig-draw/scripts/init_render_audit.py \\ --spec figure.spec.json --image figure.png --out figure.audit.json --clean-metadata python3 fig-draw/scripts/validate_render_audit.py \\ --spec figure.spec.json --image figure.png figure.audit.json 返回码：0 是记录完整且全部断言通过；1 是记录有效但未通过验收；2 是记录缺项、版本绑定不符或状态矛盾。它不能看图，不能证明审核者的断言真实；FigureSpec 校验与记录校验都不能代替实际图片目检。旧 v1 审核只保留为历史，新图重新生成 v2 审核。 顶会级配图风格全景展示 (Style Showcase Gallery) 本技能包内置多种面向学术论文的标准化配图风格。所有提示词均归一化为 结构化紧凑段落（Compact Prose） ，严禁 Markdown 字符泄漏。默认不在画布顶部重复论文 caption；当用户或参考图明确要求时，可保留一个短小、非横幅式的总标题： 现代前沿技术框线风 (Modern Technical Vector) 对标论文： DeepSeek-V3 (arXiv:2412.19437) Fig "
+  },
+  {
+   "doc_id": "D010",
+   "url": "https://github.com/findscripter/everything-skills/blob/main/01-documents/citation-management/SKILL.md",
+   "score": 12.198,
+   "excerpt": "4 loc) · 7.9 KB Raw Copy raw file Download raw file Outline Edit and raw actions name citation-management title 研究写作引文系统化管理 description 当撰写论文/学位论文需要系统管理参考文献时使用；做学术检索、元数据提取、引文校验并产出规范 BibTeX 与校验报告；不适用于正文叙事写作或非学术文档排版。触发词：BibTeX、DOI、引文管理、参考文献、PubMed domain 文书/writing triggers BibTeX DOI 引文管理 参考文献 文献检索 PubMed Google Scholar arXiv PMID 引文校验 去重 元数据提取 bibliography tags 文书 misc 学术写作 引文管理 bibtex 文献检索 元数据 校验 level 进阶 status stable agents claude-code codex cursor gemini-cli tools browser Zotero curl LaTeX requires related scientific-database-lookup academic-paper-writer scientific-manuscript-writing fact-checking combines_with academic-paper-writer scientific-manuscript-writing license MIT source sickn33/agentic-awesome-skills source_license MIT source_license_scope Fixed comparison scope: Sickn33: original code MIT; original writing CC-BY-4.0; specific third-party notices take precedence; file metadata MIT License. Original adaptation revision unrecorded; this scope note is not an SPDX expression. 何时使用 在研究与写作全过程中系统化管理引文时使用，典型场景： 在 Google Scholar / PubMed 检索特定主题或高被引论文 把 DOI、PMID、arXiv ID 或 URL 转换为规范 BibTeX 提取完整元数据（作者、标题、期刊、年份、卷期页码、DOI 等） 校验既有引文的准确性与完整性、检测重复条目 清洗、排序、统一格式化 .bib 文件 为论文、学位论文构建可复现的参考文献库 不该用的边界： 仅做正文叙事写作、文章结构编排（属写作类技能，本技能只管引文层） 非学术文档的普通参考链接整理、网页书签管理 需要绕过出版商付费墙获取全文（本技能只处理元数据，不抓全文） 输入标识符（DOI/PMID 等）、API 权限或成功标准缺失时，应先停下确认而非臆造 步骤 引文管理遵循五阶段流程： 检索发现：用 Google Scholar（跨学科覆盖最广）或 PubMed（生"
+  },
+  {
+   "doc_id": "D021",
+   "url": "https://www.alphaxiv.org/zh/abs/2611.35517",
+   "score": 11.694,
+   "excerpt": "律是基础模型训练的基石，但标准缩放定律在很大程度上仅限于评估终止检查点处的交叉熵损失，因而对一般可观测量的连续动态缺乏探索。在这项工作中，我们为大型语言模型（LLM）和多模态语言模型（MMLM）建立了通用缩放定律，能够准确刻画损失、评估指标和参数范数在任意时刻、任意规模下的变化轨迹。为建立这一统一框架，我们整合了三个关键支柱：传统的终点缩放定律、凸优化理论，以及改进的坍缩变换。我们在多种模型架构、优化器、训练超参数、计算量区间和模态上系统验证了这一框架，并提供了一套有理论依据的通用缩放方法。 查看论文 109 保存 codahale/usl4j 引用 AI 概述 复制 编辑 假设你即将启动一次规模庞大的训练，并想在训练结束很久之前就知道验证损失会如何变化。传统缩放定律无法告诉你：它只能预测终止检查点处的损失。 [p 1 ] 论文的做法是将预测拆成两部分。单独已知的终点定律提供损失的绝对尺度，而从较小规模训练中学到的归一化轨迹则给出训练过程中损失相对于终点的变化方式。 [p 1 ] 最引人注目的演示是对 MAI-Base-2（一个拥有 2.8 万亿参数的模型）进行回溯预测：利用一系列规模递增的较小训练，以及目标模型最初的三个检查点，最终加权验证损失与预测值的误差仅为 0.3%。 [p 10 ] 这项工作分析的是已发布的检查点，并非声称作者训练了 MAI-Base-2 或缩短了它的训练时间。 MAI-Base-2（L102，总参数量为 2.8T）的预测。左：虚线为预测值，与观测到的加权验证损失随计算量的变化对比。中：L18–L42 阶梯式训练运行的归一化损失与归一化步数，以及用于拟合的三个 L102 检查点（叉号）和留出的 L102 检查点（圆点）。右：终点定律由 Microsoft AI 提供，并非由作者拟合。 从终点到轨迹 核心方法是缩放坍缩：将训练进度和损失归一化后，不同模型规模和训练预算下的损失曲线会彼此对齐。坍缩现象本身并非本文首创。Shikai Qiu 等人（ Scaling Collapse Reveals Universal Dynamics in Compute-Optimally Trained Neural Networks ）在计算量最优训练的模型中展示了这一现象，主要是在规模较小的实验中；Shane Bergsma 等人（ Scaling with Collapse ）则将其拓展到实际的 LLM 系列，这些系列采用固定的每参数词元数（TPP），并将该方法用于提前停止和诊断。本文的新增之处在于将相对轨迹与绝对终点定律结合起来，使二者互为补充：在归一化进度的每一个固定位置，都适用相同的计算量指数，因此可以预测任意时刻、任意规模下的损失。 [p 5 ] 为使曲线更紧密地对齐，作者通过最小化归一化曲线之间的差异，拟合训练进度偏移量和损失偏移量。其动机来自凸优化分析：该分析表明，在初始预热期之后会出现类似凸优化的行为；但这一拟合并未证明预热期是对齐效果改善的唯一原因。 [p 4 ] 不同尺度下的坍缩也取决于超参数。对于符合条件的衰减学习率计划（不包括恒定学习率），将峰值学习率和权重衰减按训练时长的平方根倒数进行缩放，可以保持优化时间尺度。 [p 3 ] 形式化结果针对的是梯度和参数有界的凸随机优化，并非关于神经网络的证明；实验发现，这种缩"
+  }
+ ]
+}

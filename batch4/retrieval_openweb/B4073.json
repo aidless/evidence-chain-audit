@@ -1,0 +1,51 @@
+{
+ "id": "B4073",
+ "query": "从 2027 年开始，越来越多的企业会从组织架构和内部业务流程入手，进行真正的 AI 原生化改造。",
+ "engine": "exa",
+ "retrieved_at": "2026-12-18T09:38:02+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "从试点到规模化 打造AI原生企业",
+   "url": "https://www.deloitte.com/content/dam/assets-zone1/cn/zh/docs/collections/2026/deloitte-cn-building-the-ai-native-enterprise-zh-20261026.pdf",
+   "snippet": "组织壁垒、数据孤岛、平台与人才短板，以及薄弱的价值衡量，共同制约 • 以就绪度评估系统识别能力差距，明确企业转型的建设重点。 • 以重点应用牵引流程再造与能力建设，推动 AI 从试点走向规模化。 ... 通过将 AI 融入日常运营，推动用例从独立项目走向可持续运营的产品，形成可复制、可扩展的价 值创造能力。 "
+  },
+  {
+   "title": "重构企业“操作系统”，跳出试点陷阱，解锁AI端到端规模化价值 – McKinsey Greater China",
+   "url": "https://www.mckinsey.com.cn/%e9%87%8d%e6%9e%84%e4%bc%81%e4%b8%9a%e6%93%8d%e4%bd%9c%e7%b3%bb%e7%bb%9f%ef%bc%8c%e8%b7%b3%e5%87%ba%e8%af%95%e7%82%b9%e9%99%b7%e9%98%b1%ef%bc%8c%e8%a7%a3%e9%94%81ai%e7%ab%af%e5%88%b0/",
+   "snippet": "它开始要求企业证明： AI项目是否进入企业核心业务流程？是否改变经营指标？是否带来端到端价值？是否从试点走向规模化，从工具走向系统，从效率改善走向商业模式重构？ 我们的判断是：短期内，市场对企业级AI应用的质疑是合理的；但中长期看，低估AI对企业流程、组织和经营系统的重塑能力，同样是危险的。未来3到10年，企业级AI的竞争将不再是“谁买了更多AI工具”，而是谁能够将智能体、AI工作流及运营模式真正嵌入企业核心业务流程和组织运作方式中。 从表面看，企业AI采用速度非常快。很多公司已 ... 但这类应用大多仍处于“局部效率改善”阶段，尚未形成真正意义上的企业级价值创造。"
+  },
+  {
+   "title": "AI 原生组织是什么？10 项企业自检清单与落地路径｜CRBPO",
+   "url": "https://www.crbpo.com/insights/ai-native-organization-10-point-self-assessment",
+   "snippet": "AI 原生组织不是用 AI 替代人，而是围绕 AI 的能力边界，重新设计工作方式、岗位分工、协作流程和治理规则，让人与 AI 各自发挥所长，把零散的个人效率提升，转化为组织级的效率增长、知识沉淀和利润提升。 +AI：流程、岗位、分工不变，只用 AI 加快局部环节。价值停留在个人效率层面，难以沉淀为组织能力，也很难直接转化为利润。 AI 原生：从零开始思考「这件事怎样做最优」，把 AI 作为核心生产要素嵌入全流程，重构人机分工、协作模式和决策机制。价值是组织级的，可复用、可积累，能形成壁垒。"
+  },
+  {
+   "title": "The AI Native Index 2026",
+   "url": "https://camo.hku.hk/ai-native-index/downloads/AI_Native_Index_2026_CN.pdf",
+   "snippet": "摘要 AI 在企业中的应用已相当普遍。借助 AI，知识工作达到“合格”水平所需的技能与时间大幅减少，企  业做到“80 分”已非难事。然而，正因“80 分”不再稀缺，仅凭使用 AI，已难以使一家企业脱颖而 "
+  },
+  {
+   "title": "从“用AI”到“成为AI组织”_澎湃号·湃客_澎湃新闻-The Paper",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34072951",
+   "snippet": "2026-09-15 16:56 来源：澎湃新闻·澎湃号·湃客 本文作者：谭亮（香港大学经管学院实务教授） 越来越多企业将AI接入业务流程，投入增加带来效率提升，却没有带来必然的利润改善。差距往往不在模型能力。AI原生组织并非“更多使用AI”，而是让AI进入核心价值创造与决策链路。"
+  },
+  {
+   "title": "AI智能体组织： 5个人管理100个智能体员工 – McKinsey Greater China",
+   "url": "https://www.mckinsey.com.cn/ai%e6%99%ba%e8%83%bd%e4%bd%93%e7%bb%84%e7%bb%87%ef%bc%9a-5%e4%b8%aa%e4%ba%ba%e7%ae%a1%e7%90%86100%e4%b8%aa%e6%99%ba%e8%83%bd%e4%bd%93%e5%91%98%e5%b7%a5/",
+   "snippet": "释放这一范式潜力，既依赖AI能力持续跃迁，也受监管等外部因素制约。数据显示，自2019年以来，AI可稳定完成任务的时长大约每7个月翻一番；自2024年起这一周期 进一步缩短至四个月。截至本文撰写时，AI能稳定执行约两小时任务<sup>7</sup>。若延续这一趋势，到2027年，AI系统有望 在无需人工监督的情况下连续工作四天。其进化速度令人震撼，AI正从需要全程指导的“实习生”，成长为可独立工作的“成熟员工”，甚至有望演进为能够参与制定和推动战略的“高级管理者”。 不同组织范式长期并存，但对企业领导者而言，智能体型组织正成为抢占竞争优势的重要抓手。通过构建以结果为导向、去中心化运行的智能体网"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.deloitte.com/content/dam/assets-zone1/cn/zh/docs/collections/2026/deloitte-cn-building-the-ai-native-enterprise-zh-20261026.pdf",
+   "status": 200,
+   "text": "%PDF-1.7 % 866 0 obj > endobj 894 0 obj >/Encrypt 867 0 R/Filter/FlateDecode/ID[ ]/Index[866 49]/Info 865 0 R/Length 136/Prev 8617970/Root 868 0 R/Size 915/Type/XRef/W[1 3 1]>>stream hbbd`\u0010``b``e\u0005L?A$C.d\u000f\"9+\u0005\u0000\\A$s:;\u0001\u0001f\u0000 \u000efCtE8@\u0019H2l\u00058DV?\u0000 f2\u0000b\u0006l\u00021\u0006$\u001b\u0003\u0013#\u0003W \u0019\u0018Dg @\u0001\u0000l\u0019 endstream endobj startxref 0 %%EOF 914 0 obj >stream -&z $o2\u0006s \u001b}Ӳ)?2pTO\u0017S\u0014*q\u0011C\u0014R ? YՃX}GAv\u00183\u0010ۯ\u000fG ,b\u0010wMI״sd\u0006ӆaeŖ)D\u0003*\bW\u0007 o4\u001ael }\"y (}fH\u0018jUw]fSUְo^'q[\u0016q$ T\u000fZm\u0016;Z#\"`JO\u0004:/D`\u0017\u0010S=8 \u0010ťLp1̉jO3cw]~] g[pT)@Cen endstream endobj 867 0 obj >>>/Filter/Standard/Length 256/O(W5-\u0016\u0012rm1i \\\\ >v\u0002R>o\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000)/OE(\u001048C\\({S\u0007F.rXc)/P -1340/Perms(\u001a4\u0000C>i)/R 6/StmF/StdCF/StrF/StdCF/U(\b dI}\u00104Nh,\u0013K\u0013mY=69\\(-$\u0015E\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000)/UE(̛' Jg?TPnapkń\u0019`% )/V 5>> endobj 868 0 obj >>> endobj 869 0 obj > endobj 870 0 obj >stream DL$FC~F\u000f6ˣ)3q~ٹ,c\u0004sX&TySla\u0002*\u001bO}\u001bHeNA \u00003]j |Qծ\u000e\u0011k \u0013 #? `Sd7\u0000\u0014\u001b\u0015OWg4!\\ *\u0006\u0013\\- \u0000[ǌ]+\u0007`mW)`5fu9'\u0015N1̪d5uu }[(\u000e ejB[Iq\u0000\u001b2*xd|\u0000!3ׂvp7&Unk\u0000PdY4\u001a?g9- | H\u0016wu+P\b\u0015a*\u0001e SL vѓh$:f! nM4\u0007\u00042Jl/?$\u0018%dǴ\u0010aXg\u0005NpSreQ$KԖl|Kk_p~;T O\u0004\\lS!LNHRÞ \u0019x\u0011\u0000Cˎ\u000f\u0018P Ɇ$ ?\u0006\u00078OC&֑Gd2T0\u0013O#\u0006/\u0000 f\u0014\u000eB\u001a Tld\u0003\u0011JX]3|N>5y\u0017jznD\u0003G\u0018Niג \u0012N\u000e\u0002Otb˅sCrD2\u0007\u0019&=:\u0011\u0002{5kv\"e\b\u00130Tb H\u000f9Hu7w1ʵ+c o3Kq>(crB@ *}\u0007\"J\u0012{YNX \u0003وEz+ӎ?,6F DL\u0012\u0016ō{%G\u0018-z^ G\u0003&o2-\u0000 IQ\u0001>7\u0011qY\u001b~TviyD[-oc06T͵92u\u0000\\pXH\u0002K_t$'DNւ8\\A|04Z)|#Q Dݺ]\u0014\u0007/\u0000w\u0000ю #\u0000nDX o O\u0014`E=CjM \u0003#BR]J\u0002\"mo=- 9\u0019^\u001a!+\"{1v\u0015b*W\u0001 N2e\u0004s j\u0002W3S4 xX 6852X\u001ayT2TZOU[110;Yo \u0003{ ߙH\u001a=\u0004 {\\G| \u0007v[\u0003|j\u0018S&4 F \u0006AhA9d3T`; vY* ᆽ\u0010¼\u0000t \bo2>uC𣳓`鮽JӃuΫҏ\u0017-X2?r\u0003D\u0018Wϵ]\u0012e9A=ԍ\u0002Qގk^\u0014]\u0012 rͥ{\be?-\u0019X+-(ji41u͇\u000fʺ f(%+|Ӹu~{z\u0004-~xt2~ Q:Q\u0001q'\u0007\u0000uO\u0013tطeuqSI\u0018\u0004>\bvi4[\u0015i`\u0019\u000179 ttE >stream :0zL; \u0000$\u0007D7-'\u0002(\"qPLq\u0001\u0019aʊ jP[ :\u0011C> B\u0001; T\u000e g\u0014*JHvh\u0003\u0017\u0017 Mt$\u0013Z\u0005 ؊ #=ۜ:e0?\u0019ʞ>7`c&.b+n>~#\u0002i# \u0000n Zm9 d;MtuW C!ib&! D\u0006ܽr\u0007\u000f\u0004=O\u000en$\u0019\u0017$Yo̐\u0000$B^3AX\\=Dt ͎qtG^\u0017}-\u001a0! =\u0016E\u0018QɜC> ^_`_z閇thV\bjX\u0019+ / \u0016k\u0012O\u0005~YG/V+{ȢL\u0005 q8B6\u0002{ݹ G!ԁ0'Z7+O/\u0013:\u0014υ=1m\"ӗwe\u0004U?>Abx*[#\u0000I~6QCdL*a\u0004&Beէ beobv|Q FP\u0003#W \u0012G&z 'Ap㛂GI OΕa^u '.\u0019Ã\u0000\u0003\u0007\u0019z[SUƂv7z\u00143bU\u0017\u0003wN[b\u00009Ϊ7:\u00043=VI'>I/QɏY\u0018\b-9 \u0017\u000e\u0015T=1Kr! H_\u000e \u0003Ǭ\u0017^@I\u0001as՝!c\b-0\u0011\u0003 t2B߽O\u0015 IQ\u00041X\u0016\u001a4|HC jKX!p` N\u0001\u0004) Dbm\u0015\u0018?SN \u0005I\u0007u\u0017uM Pݟi{{j\u0014\u0004 7m^#5>= )HF,+\u0003Jv`)\u001aW\u0001άn[d\u001a$~\u0016vm\u0001\u0006\"U'6eFH\u0011ԇ\u0016y 1#hF\u0002Hm|K!7\u0005*DP#*:-Y\u0017dH8>Yf4+h2\"\u001a1yj7\u0018 ZbN{\u001a#\u0011\u0017YhDڞ:\\|V\b\u000f?\u0019lD)^.Ri-Ŀ? _r zcuݵVƹ݁7k\u0001e1Te#\u000f`1r(mA\u000fWZR΍/{8^5εLڑց8NK +P[ ؎1 \u000fۊN\u0004EDBAt\u0011$}?]\u0005P\u0012*P&JEԺ \u001bU(\u000enT)ǝğUEس mBOh\u0010$\u0006VAdWx2 'fH GW/Ґ\u0001J\u0013vG^!F#x\u0016f{)1*\b\u0013;O\u00105I\u0015?\u0016άkPiBH%@u44wL`\u0012R\u0014c+LTx\u0000\u0011Aa endstream endobj 872 0 obj >stream ?u y\\dⳎ\u0013ݷ~`H\u00140[K73~ ]͂|ctӝ3[Rj w\u0003\u0017\u0011em,_!mϙĨ[\u001b+Zӵfi$cP|~4aK^K4\b:V^rn2\u0010´\u0017_~ ,`R:I|P}bA\u0010A 6> 4ClFc%V:r*\u0013,Z \u0001\u001bJW/0j\u0012V\u0000 x(p\u0017\u000e_=R$=@#1o]}}I\u0018٫ #\u0004\\nNLb\u0013n ~ uL L*S\u0003,9fB\u0017>!&f䕵\bI-A\"Vr^8*\u000e {{~\b׶xr׬2i+h\u0018miD\u0016+ҢF!CDgDd@ڎǻu|4\u0011ط>Z4YSˇ8\u0012X\u0015\u0004\b\u0010>\u0017}M M\u0005R|byyTAV\u0014ȃoQX)/\u0016An%J9 Jsآc :NJ쁍\u0017\"\u0003y pG%'XY_7PK hګ]\u0015zVh#b؆j\u0006#\u0017zS\u0004y\u001a/-v疀\u0005\u0006 HFd{;]M5 ie\bܵ%S,\u000ey \u0015\u0005#+[a =Z\u0017D\bOM\\u\u0003k)YMW~ ts i k.\u0014a\u0001[µC\u001b 'ʞƪ\u0011wV i~f# [0\u0007\u0004+&X]t\u001b\u000fGLg7'Mt\u0018ATRG\u0016PG!c'\\,q=4\u0017\u00132^5\u0007Q|C{8hM.\u0007F cV$\u00107wRBD6MB 1.!-:gݫ0\u0010iKN\u0007N7\u0005Fm.+}D\b6~\bXΓ1)7Z h N\u0006ܶT\u0015f;\u0017DC5T\"`ŝCl`k\u0002P]\u0012+&aJS hk@\u001bOMe\u001al\u0012I;9ἥ@j۟ 淞\u0002f|ia\u0018^%^F;\u0011\u0018⽾L^;(&n\u0011nQ`AG~ʟ\u0019U\u0015Ao\u0012E.\u0017m%\u00017Zw\bfN4]d 7\u001alQ\u0012\u0006T '=(`I 0Y\u0007Lel$@D ~` i\u00147\u000fR݃.\u0000V\u0000c)\u0017z[i\u0006s[ \b[®E©hM9\u000fM\u0002NG48Ȼ\u0018~{\u001a͹G\u0017&%{\bh\u001a|\\`#UtrB\\"
+  },
+  {
+   "url": "https://www.mckinsey.com.cn/%e9%87%8d%e6%9e%84%e4%bc%81%e4%b8%9a%e6%93%8d%e4%bd%9c%e7%b3%bb%e7%bb%9f%ef%bc%8c%e8%b7%b3%e5%87%ba%e8%af%95%e7%82%b9%e9%99%b7%e9%98%b1%ef%bc%8c%e8%a7%a3%e9%94%81ai%e7%ab%af%e5%88%b0/",
+   "status": 0,
+   "text": ""
+  }
+ ]
+}

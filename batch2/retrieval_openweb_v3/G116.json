@@ -1,0 +1,51 @@
+{
+ "id": "G116",
+ "query": "这套开源 Harness 能端到端自动产出论文配图（中途不需要用户选风格或做图片目检）。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T21:12:39+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GitHub - Yaxin9Luo/AutoDesign: The open-source design agent and harness, better than Claude Design on academic communication artifacts production. This DesignHarness can also be used with any coding h",
+   "url": "https://github.com/Yaxin9Luo/AutoDesign",
+   "snippet": "# Yaxin9Luo/AutoDesign"
+  },
+  {
+   "title": "GitHub - Azhi-ss/academic-figure-skills: Academic paper figure skills for Claude Code, Codex, Cursor & Gemini CLI: fig-analyze (repo/paper) -> fig-draw (style previews, FigureSpec, RenderAudit) -> fig",
+   "url": "https://github.com/Azhi-ss/academic-figure-skills",
+   "snippet": "# Azhi-ss/academic-figure-skills"
+  },
+  {
+   "title": "GitHub - llmsresearch/paperbanana: Open source implementation and extension of Google Research’s PaperBanana for automated academic figures, diagrams, and research visuals, expanded to new domains lik",
+   "url": "https://github.com/llmsresearch/paperbanana",
+   "snippet": "# llmsresearch/paperbanana"
+  },
+  {
+   "title": "GitHub - 296711867/figcraft-skills: Agent skills for publication-quality paper figures — replicate reference figures as probed-geometry SVG, draw parametric diagram sources, re-render data figures fai",
+   "url": "https://github.com/296711867/figcraft-skills",
+   "snippet": "# 🎨 figcraft-skills"
+  },
+  {
+   "title": "GitHub - Fanglei-Liu/Academic-Figure-Generator-OpenAI: OpenAI-powered academic figure generator: analyze papers with GPT-6 Astra, create structured prompts, and generate/edit publication-ready figures",
+   "url": "https://github.com/Fanglei-Liu/Academic-Figure-Generator-OpenAI",
+   "snippet": "# Fanglei-Liu/Academic-Figure-Generator-OpenAI"
+  },
+  {
+   "title": "GitHub - Mylszd/PaperBanana-CN: AI 驱动的学术论文配图生成工具 — 全中文界面，一键安装，国内直连 · GitHub",
+   "url": "https://github.com/Mylszd/PaperBanana-CN",
+   "snippet": "## README.md"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/Yaxin9Luo/AutoDesign",
+   "status": 200,
+   "text": "GitHub - Yaxin9Luo/AutoDesign: The open-source design agent and harness, better than Claude Design on academic communication artifacts production. This DesignHarness can also be used with any coding harness you like ( Codex/Claude Code/Kimi Code/Pi/OpenCode etc..) and any agentic model you want. · GitHub"
+  },
+  {
+   "url": "https://github.com/Azhi-ss/academic-figure-skills",
+   "status": 0,
+   "text": ""
+  }
+ ]
+}

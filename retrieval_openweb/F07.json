@@ -1,0 +1,46 @@
+{
+ "id": "F07",
+ "query": "把 3 门课链接和提示词发给 Codex/Claude/Gemini，即可自主访问课程、复现代码/实验并转成 Skills。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T14:24:50+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GitHub - michalstrnadel/source-to-skill: Turn YouTube videos, podcasts, meetings, papers, books, docs sites (llms.txt) and notes into agent skills for Claude Code, Codex, Cursor & Gemini CLI. Exact-se",
+   "url": "https://github.com/michalstrnadel/source-to-skill",
+   "snippet": "## README.md"
+  },
+  {
+   "title": "GitHub - CyrusZhang23/AI-learning-by-claude-code: 动手式 AI 编码工具系统课程（Claude Code 为主线，含 Codex/Gemini 对比）｜Hands-on, coached, step-by-step course for mastering AI coding tools · GitHub",
+   "url": "https://github.com/CyrusZhang23/AI-learning-by-claude-code",
+   "snippet": "## README.md"
+  },
+  {
+   "title": "GitHub - PranitMohnot/repo-learner-suite: Agent skills for learning unfamiliar codebases — analysis,  curriculum, Jupyter exercises, Socratic tutoring, and adaptive quizzes. Single source installs to ",
+   "url": "https://github.com/PranitMohnot/repo-learner-suite",
+   "snippet": "## Skills"
+  },
+  {
+   "title": "GitHub - lowwwbank/anything-to-course: Universal AI agent skill that turns any material into learning-science-based self-study courses with retrieval practice, spaced repetition, and tutor mode. · Git",
+   "url": "https://github.com/lowwwbank/anything-to-course",
+   "snippet": "[anything-to-course: turn source material into a self-study course workflow](https://github.com/lowwwbank/anything-to-course/blob/main/assets/social-preview.jpg)"
+  },
+  {
+   "title": "GitHub - YukunHe16/obsidian-course-learning: Reusable Codex and Claude Code skill plus Obsidian vault framework for source-grounded course notes, deadline tracking, Socratic quizzes, and spaced review",
+   "url": "http://github.itlym.cn/YukunHe16/obsidian-course-learning",
+   "snippet": "It turns lecture PDFs and other course sources into:"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/michalstrnadel/source-to-skill",
+   "status": 200,
+   "text": "GitHub - michalstrnadel/source-to-skill: Turn YouTube videos, podcasts, meetings, papers, books, docs sites (llms.txt) and notes into agent skills for Claude Code, Codex, Cursor & Gemini CLI. Exact-second links, built-in evals, local Whisper, no API keys. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} michalstrnadel source-to-skill Repository navigation Code Issues Pull requests Discussions Actions Projects Security and quality Insights More items source-to-skill Public Notifications You must be signed in to change notification settings Fork 0 ( 0 ) Star 12 ( 12 ) You must be signed in to star a repository About Turn YouTube videos, podcasts, meetings, papers, books, docs sites (llms.txt) and notes into agent skills for Claude Code, Codex, Cursor & Gemini CLI. Exact-second links, built-in evals, local Whisper, no API keys. michalstrnadel.github.io/source-to-skill/ Topics agent-skills ai-agents arxiv claude-code claude-code-plugin claude-skills codex epub github-copilot knowledge-base llm llms-txt notebooklm-alternative pdf podcast skill-generator transcription whisper youtube youtube-transcript Resources Readme MIT license Code of conduct Code of conduct Contributing Contributing Security policy Security policy Cite this repository Activity Stars 12 "
+  },
+  {
+   "url": "https://github.com/CyrusZhang23/AI-learning-by-claude-code",
+   "status": 200,
+   "text": "GitHub - CyrusZhang23/AI-learning-by-claude-code: 动手式 AI 编码工具系统课程（Claude Code 为主线，含 Codex/Gemini 对比）｜Hands-on, coached, step-by-step course for mastering AI coding tools · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} CyrusZhang23 AI-learning-by-claude-code Repository navigation Code Issues Pull requests Actions Projects Security and quality Insights More items AI-learning-by-claude-code Public Notifications You must be signed in to change notification settings Fork 1 ( 1 ) Star 5 ( 5 ) You must be signed in to star a repository About 动手式 AI 编码工具系统课程（Claude Code 为主线，含 Codex/Gemini 对比）｜Hands-on, coached, step-by-step course for mastering AI coding tools Topics agents ai-coding claude-code codex curriculum mcp skills tutorial Resources Readme CC-BY-4.0 license Activity Stars 5 stars Watchers 0 watching Forks 1 fork Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 12 Commits 12 Commits Folders and files Name Name Last commit message Last commit date .claude/ commands .claude/ commands .cursor .cursor docs docs labs labs .gitignore .gitignore AGENTS.md AGENTS.md CLAUDE.md CLAUDE.md LICENSE LICENSE README.en.md README.en.md README.md README.md View all files Repository files navigation README CC-BY-4.0 licen"
+  }
+ ]
+}

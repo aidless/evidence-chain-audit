@@ -1,0 +1,68 @@
+{
+ "n": 16,
+ "qwen_vs_gold": {
+  "agree": 6,
+  "accuracy": 0.375,
+  "cohen_kappa": 0.0857
+ },
+ "qwen_vs_blind": {
+  "agree": 7,
+  "accuracy": 0.4375,
+  "cohen_kappa": 0.25
+ },
+ "neither": 3,
+ "qwen_dist": {
+  "supported": 4,
+  "unverifiable": 3,
+  "qualified": 6,
+  "unsupported": 3
+ },
+ "flips_if_majority": [
+  {
+   "id": "B4002",
+   "from": "qualified",
+   "to": "supported"
+  },
+  {
+   "id": "B4007",
+   "from": "supported",
+   "to": "unverifiable"
+  },
+  {
+   "id": "B4035",
+   "from": "unverifiable",
+   "to": "qualified"
+  },
+  {
+   "id": "B4072",
+   "from": "unverifiable",
+   "to": "unsupported"
+  },
+  {
+   "id": "B4074",
+   "from": "qualified",
+   "to": "unverifiable"
+  },
+  {
+   "id": "B4085",
+   "from": "qualified",
+   "to": "supported"
+  },
+  {
+   "id": "B4116",
+   "from": "qualified",
+   "to": "supported"
+  }
+ ],
+ "kept": [
+  "B4016",
+  "B4039",
+  "B4040",
+  "B4041",
+  "B4045",
+  "B4089",
+  "B4095",
+  "B4099",
+  "B4104"
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "G114",
+ "query": "INTACT-JEPA 用 1 轮训练就超过 LeWM 的 10 轮训练，训练效率高 10 倍（同条件对比）。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D013",
+   "url": "https://github.com/RoboParty/INTACT-JEPA",
+   "score": 60.176,
+   "excerpt": ", and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} Roboparty INTACT-JEPA Repository navigation Code Pull requests Actions Projects Security and quality Insights More items INTACT-JEPA Public forked from zju3dv / INTACT-JEPA Notifications You must be signed in to change notification settings Fork 10 ( 10 ) Star 19 ( 19 ) You must be signed in to star a repository Ab"
+  },
+  {
+   "doc_id": "D012",
+   "url": "http://zju3dv.github.io/INTACT-JEPA",
+   "score": 58.097,
+   "excerpt": "context. There is no pointwise loss forcing the local and goal endpoints to coincide. Shared-encoder INTACT. Four visual domains update one encoder, while task-specific head pairs preserve domain dynamics. Direct control emits an action chunk; world rollout is retained for recurrent replanning and optional verification. Why the name matters Isomorphic between calls. Intact across representation and control. Graph isomorphism Local and goal calls use the same parameter-labelled backbone-input graph. Family isomorphism Supported motion-intent families correspond through the action-law semantics induced by one predictor. Representation intactness Action-effective information survives the RGB-to-latent bottleneck without retaining every nuisance. Conversion intactness The relation between latent intent families and their action families survives direct readout. Results One epoch makes broad action search optional. Task-specific INTACT is trained end to end for one full-data epoch. Direct evaluates no candidate sequence and makes no terminal latent-cost call. Guarded A keeps the coherent Direct plan as its center and verifies only a small local neighborhood. Task Direct · 0 Guarded A · 384 Published LeWM PushT 87.44 ± 1.26 91.56 ± 0.69 96.0 ± 4.0 Cube 100.00 ± 0.00 99.67 ± 0.33 74.0 ± 3.0 Reacher 97.33 ± 0.00 97.56 ± 0.51 86.0 ± 5.0 TwoRoom 97.67 ± 1.20 97.56 ± 1.26 87.0 ± 2.5 Macro"
+  },
+  {
+   "doc_id": "D021",
+   "url": "https://www.alphaxiv.org/zh/abs/2611.35517",
+   "score": 39.239,
+   "excerpt": "律是基础模型训练的基石，但标准缩放定律在很大程度上仅限于评估终止检查点处的交叉熵损失，因而对一般可观测量的连续动态缺乏探索。在这项工作中，我们为大型语言模型（LLM）和多模态语言模型（MMLM）建立了通用缩放定律，能够准确刻画损失、评估指标和参数范数在任意时刻、任意规模下的变化轨迹。为建立这一统一框架，我们整合了三个关键支柱：传统的终点缩放定律、凸优化理论，以及改进的坍缩变换。我们在多种模型架构、优化器、训练超参数、计算量区间和模态上系统验证了这一框架，并提供了一套有理论依据的通用缩放方法。 查看论文 109 保存 codahale/usl4j 引用 AI 概述 复制 编辑 假设你即将启动一次规模庞大的训练，并想在训练结束很久之前就知道验证损失会如何变化。传统缩放定律无法告诉你：它只能预测终止检查点处的损失。 [p 1 ] 论文的做法是将预测拆成两部分。单独已知的终点定律提供损失的绝对尺度，而从较小规模训练中学到的归一化轨迹则给出训练过程中损失相对于终点的变化方式。 [p 1 ] 最引人注目的演示是对 MAI-Base-2（一个拥有 2.8 万亿参数的模型）进行回溯预测：利用一系列规模递增的较小训练，以及目标模型最初的三个检查点，最终加权验证损失与预测值的误差仅为 0.3%。 [p 10 ] 这项工作分析的是已发布的检查点，并非声称作者训练了 MAI-Base-2 或缩短了它的训练时间。 MAI-Base-2（L102，总参数量为 2.8T）的预测。左：虚线为预测值，与观测到的加权验证损失随计算量的变化对比。中：L18–L42 阶梯式训练运行的归一化损失与归一化步数，以及用于拟合的三个 L102 检查点（叉号）和留出的 L102 检查点（圆点）。右：终点定律由 Microsoft AI 提供，并非由作者拟合。 从终点到轨迹 核心方法是缩放坍缩：将训练进度和损失归一化后，不同模型规模和训练预算下的损失曲线会彼此对齐。坍缩现象本身并非本文首创。Shikai Qiu 等人（ Scaling Collapse Reveals Universal Dynamics in Compute-Optimally Trained Neural Networks ）在计算量最优训练的模型中展示了这一现象，主要是在规模较小的实验中；Shane Bergsma 等人（ Scaling with Collapse ）则将其拓展到实际的 LLM 系列，这些系列采用固定的每参数词元数（TPP），并将该方法用于提前停止和诊断。本文的新增之处在于将相对轨迹与绝对终点定律结合起来，使二者互为补充：在归一化进度的每一个固定位置，都适用相同的计算量指数，因此可以预测任意时刻、任意规模下的损失。 [p 5 ] 为使曲线更紧密地对齐，作者通过最小化归一化曲线之间的差异，拟合训练进度偏移量和损失偏移量。其动机来自凸优化分析：该分析表明，在初始预热期之后会出现类似凸优化的行为；但这一拟合并未证明预热期是对齐效果改善的唯一原因。 [p 4 ] 不同尺度下的坍缩也取决于超参数。对于符合条件的衰减学习率计划（不包括恒定学习率），将峰值学习率和权重衰减按训练时长的平方根倒数进行缩放，可以保持优化时间尺度。 [p 3 ] 形式化结果针对的是梯度和参数有界的凸随机优化，并非关于神经网络的证明；实验发现，这种缩"
+  }
+ ]
+}

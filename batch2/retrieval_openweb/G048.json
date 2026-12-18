@@ -1,0 +1,51 @@
+{
+ "id": "G048",
+ "query": "GitHub 上 1.3 万星。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T17:59:27+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GitHub 上狂揽 1.3 万 Star！港大开源的轻量版 Clawdbot。",
+   "url": "https://www.53ai.com/news/OpenSourceLLM/2026021162175.html",
+   "snippet": "# GitHub 上狂揽 1.3 万 Star！港大开源的轻量版 Clawdbot。"
+  },
+  {
+   "title": "Trending GitHub repositories today | Daily Launch",
+   "url": "https://dailylaunch.org/source/github",
+   "snippet": "**Beta:** real launches, updated every morning. Past rankings change only to fix a mistake, and every fix is logged."
+  },
+  {
+   "title": "github's GitHub stars and rank | git-star-ranking",
+   "url": "https://git-star-ranking.com/github",
+   "snippet": "* [Repositories](https://git-star-ranking.com/repositories)"
+  },
+  {
+   "title": "git-star-ranking",
+   "url": "https://git-star-ranking.com/",
+   "snippet": "# Top GitHub users, organizations and repositories"
+  },
+  {
+   "title": "GitHub stars · OSS Charts",
+   "url": "https://osscharts.com/github",
+   "snippet": "[Home](https://osscharts.com/) / GitHub"
+  },
+  {
+   "title": "GitHub Trending Today — Top 100 Repositories - Git Homed",
+   "url": "https://git-homed.org/trending",
+   "snippet": "Trending open-source projects · updated daily"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.53ai.com/news/OpenSourceLLM/2026021162175.html",
+   "status": 200,
+   "text": "GitHub 上狂揽 1.3 万 Star！港大开源的轻量版 Clawdbot。 - 53AI-AI知识库|企业AI知识库|大模型知识库|前线部署工程师|FDE|AIHub 免费POC， 零成本试错 首页 产品服务 热门场景 工作+AI 大模型提升全员工作效率 工作对话 内容创作 方案撰写 魔法菜单 业务+AI 大模型掌握企业知识与流程 微信分身 海外客服 官网客服 抖音客服 数字老师 数字督导 智能服务台 AIx业务 大模型驱动产品智能化改造 智能问数 智能审核 智能工单 企微跟进助手 智能报价 企微销售助手 应用智改 企微客服助手 落地咨询 Consulting AI生产力教练 了解更多 > 场景共创 Co-creation AI场景共创 了解更多 > 热门产品 53AI Brain 让知识在人与AI之间高效流动 53AI Studio 高准确率的企业级智能体开发平台 53AI Hub 开源 三分钟搭建出独立的企业AI门户 53AI Agents “AI专家”效率倍增的武器 客户案例 行业案例 政府央国企 政府央国企大模型落地应用案例 能源矿业 新能源与矿业大模型落地应用案例 电子科技 电子科技行业大模型落地应用案例 贸易流通 贸易流通大模型落地应用案例 制造行业 高端制造行业大模型落地应用案例 企科数服 企科数服行业大模型落地应用案例 生物医药 生物医药行业大模型落地应用案例 地产与消费品 地产与消费品行业大模型落地应用案例 场景案例 【智能问答】场景案例 让大模型掌握企业的知识和流程 【应用智改】场景案例 让大模型融入企业的产品和业务 【智能工单】场景案例 让大模型创建和受理业务工单 【智能问数】场景案例 与业务系统数据对话式互动 AI知识库 企业AI落地应用知识库 前沿技术 大模型技术 多模态技术 RAG技术 知识图谱 模型微调 Skill 提示词技巧 开源大模型 智能硬件 Palantir Agent框架 langchain llamaindex RAGFlow coze Dify Fastgpt Bisheng Qanything MaxKB Openclaw 行业应用 AI+汽车 AI+金融 AI+工业 AI+电商 AI+医疗 企业落地 个人提效 智能客服 数字员工 企业知识库 智能营销 AI百科 AI知识库 大模型技术 提示词工程 Agent框架 企业落地 办公提效 智能营销 产业智能化 民生应用 行业报告 研究报告 行业报告 技术分享 专题报告 课件讲义 关于我们 公司介绍 53AI Lab GitHub Star 4.3K+ 预约演示 首页 产品服务 客户案例 AI知识库 关于我们 热门场景 工作+AI 工作对话 内容创作 方案撰写 魔法菜单 业务+AI 微信分身 海外客服 官网客服 抖音客服 数字老师 数字督导 智能服务台 AIx业务 智能问数 智能审核 智能工单 企微跟进助手 智能报价 企微销售助手 应用智改 企微客服助手 落地咨询 场景共创 热门产品 53AI Brain 让知识在人与AI之间高效流动 53AI Studio 高准确率的企业级智能体开发平台 53AI Hub 开源 三分钟搭建出独立的企业AI门户 53AI Agents “AI专家”效率倍增的武器 行业案例 场景案例 前沿技术 Agent框架 行业应用 企业落地 公司介绍 53AI Lab AI知识库 学习大模型的前沿技术与行业落地应用 立即咨询 首页 AI知识库 前沿技术 开源大模型 收藏 GitHub 上狂揽 1.3 万 Star！港大开源的轻量版 Clawdbot。 发布日期：2026-02-11 15:20:00 浏览次数： 3283 作者：逛逛GitHub 微信搜一搜，关注“逛逛GitHub” 推荐语 港大开源轻量级AI助手nanobot，仅4000行代码实现Clawdbot核心功能，支持多平台和主流LLM，两分钟即可搭建个人AI助手。 核心内容： 1. nanobot项目特点：超轻量级、易读易扩展、支持多模型和聊天通道 2. 核心架构解析：Agent Loop、记忆管理、工具系统等模块设计 3. 快速上手指南：安装配置步骤与典型应用场景 杨芳贤 53AI创始人/腾讯云(TVP)最具价值专家 这个叫 nanobot 的 项目是香港大学数据科学实验室开源的项目。 既然 nano 开头，就说明这是 一个超轻量级个人 AI 助手 ，非常注重可读性、研究友好、启动快、易集成多模型和多聊天通道。 开源没多长时间，就 1.3 万的 Star 了。 它受 Clawdbot 启发， 整个项目也就 4000 行代码 ，原版 Clawdbot 大概有 43 万行代码，缩减了 99%。 所以说，你想研究研究 Clawbot 怎么搞出来的，可以先看看这个 nanobot，非常易读、修改和扩展。 01 项目简介 nanobot 也支持通过 Telegram、Discord、WhatsApp 以及 飞书与 AI 交互。特别是对飞书的支持，使其非常适合国内办公场景。 而且它 支持几乎所有主流 LLM 提供商 ，包括 OpenRouter、 Claude、OpenAI、DeepSeek、Google Gemini，以及通过 vLLM 运行的本地模型。 这是 nanobot 的 架构图 ： Agent Loop 负责根据当前任务、上下文和工具结果进行连续推理和行动。记忆、上下文管理模块来负责短期、长期记忆、上下文裁剪与重组。 Skills & Tools 系统是一组可调用工具，比如调用 GitHub、天气、tmux、shell 等。 除此之外还有 Chat 应用 ，负责接收、发送消息的多种通道适配层。 LLM 模块 来管理和自动识别不同 LLM 提供商和模型。 02 能干啥？ 你可以用 nanobot 搭建自己的个人 AI 助手，比如： 让 nanobot 做 全栈软件工程师 ， 能理解代码库、协助开发、部署、扩缩。 进行 全天候实时市场分析 ， 监控行情、发现趋势、生成洞见 ： 智能 日常事务管理器 ， 管理日程、自动执行重复任务、整理 TODO 啥的： 个人知识助手 ， 学习你的资料、进行长期记忆和推理啥的。 02 如何使用 你可以通过 uv 或 pip 快速安装 nanobot。 安装完之后， 你需要配置 API Key，比如 OpenRouter 或 OpenAI 的 Key，然后通过简单的命令行指令即可启动： ① 初始化 nanobot onboard ② 配置 对于 OpenRouter 的用户，在 ~/.nanobot/config.json 中配置一下 ： { \"providers\": { \"openrouter\": { \"apiKey\": \"sk-or-v1-xxx\" } }, \"agents\": { \"defaults\": { \"model\": \"anthropic/claude-opus-4-5\" } }} ③ 开整 nanobot agent -m \"二加二等于几？\" 就这样，你在两分钟内就拥有一个可以工作的 AI 助手了。 目前 nanobot 这个轻量的 AI 助手特别火，我感觉主要是因为 "
+  },
+  {
+   "url": "https://dailylaunch.org/source/github",
+   "status": 200,
+   "text": "Trending GitHub repositories today | Daily Launch Skip to content Beta : real launches, updated every morning. Past rankings change only to fix a mistake, and every fix is logged. Daily Launch Today Launches Top launches today 1 Wisdomtable A playground for life 2 opensky The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by… 3 Sheeran Looper Build a whole performance from your voice, your instrument and an iPhone or iPad. 4 freefall The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that… 5 DFAS myPay MyPay is the official account management system for military members, military retirees, annuitants and… See all 100 in today's ranking Browse Every daily ranking Still rising Just raised All categories All sources A new ranking every morning at about 07:30 UTC. Money never moves a rank. How we rank Categories Categories Dev tools 360 ranked 22 in today's top 100 AI 278 ranked 20 in today's top 100 Fun 226 ranked 19 in today's top 100 Design 82 ranked 4 in today's top 100 Productivity 80 ranked 9 in today's top 100 Security 51 ranked 5 in today's top 100 Finance 23 ranked 4 in today's top 100 Robotics 10 ranked None in today's ranking Hardware 8 ranked None in today's ranking Health 6 ranked 1 in today's top 100 Other 458 ranked 16 in today's top 100 All categories Sources Where launches come from HN Show HN 6 today Makers showing what they built GH GitHub 63 today New repos gaining stars fastest iOS App Store 16 today New apps in Apple's top charts HF Hugging Face 15 today Trending models and Spaces YC Launch HN Y Combinator companies launching Just raised SEC Form D filings, never in the score All sources and what we read Roundups Roundups This week 14-20 December 2026 This month December 2026 State of Launches 2026 The data report on this year's launches All weeks All months From the notes Agent Skills Became a New Kind of GitHub Launch Dec 15 Why App Store Apps Stay in the Top 10 and Show HN Posts Don't Dec 11 Why a Show HN Launch Can Be #1 on Daily Launch and Gone the Next Day Dec 8 All notes About How we rank Sources, Launch Score and every fix Badge for makers Show your rank on your site Notes What the data shows, in short reads About Daily Launch What the site is and how it works / Today Sources GitHub Source · updated 17 December Trending GitHub repositories today We collected 114 new GitHub repositories on 17 December 2026; 63 of them made the top 100 of the Daily Launch ranking. 890 launches from GitHub have ranked since 14 October 2026 , newest first. The ranking is rebuilt every morning by 09:00 UTC. Show HN GitHub App Store Hugging Face Launch HN What we read Public repositories through the GitHub REST API. What counts Stars gained since the previous morning; for a repo seen for the first time, its average stars per day since it was created. Terms we follow GitHub's API terms. We show the repo's own README image, never private data. In sh"
+  }
+ ]
+}

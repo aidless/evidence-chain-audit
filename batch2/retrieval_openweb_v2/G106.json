@@ -1,0 +1,46 @@
+{
+ "id": "G106",
+ "query": "它海内外十几个羊毛站一起扫（慢慢买、V2EX、LINUX DO 等）。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T18:04:10+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "数据源侦察报告 | 资源雷达",
+   "url": "https://zichuanlan.github.io/freebie-radar/data-sources.html",
+   "snippet": "# 数据源侦察报告 [​](#数据源侦察报告)"
+  },
+  {
+   "title": "freebie-radar/docs/data-sources.md at main · ZiChuanLan/freebie-radar · GitHub",
+   "url": "https://github.com/ZiChuanLan/freebie-radar/blob/main/docs/data-sources.md",
+   "snippet": "> 用户明确要求：**本机不允许开启 Clash 代理**。因此凡是被墙的源，一律通过 RN 出网。"
+  },
+  {
+   "title": "GitHub - ZiChuanLan/freebie-radar: 白嫖与资讯资源聚合雷达：100+个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送 · GitHub",
+   "url": "https://github.com/ZiChuanLan/freebie-radar",
+   "snippet": "**资源雷达** 是一款开箱即用的多兴趣信息聚合与精准推送工作台。它从开发者社区、游戏平台、软件限免站、GitHub、Reddit、Bluesky、Telegram 与自定义 RSS 采集内容，按 **「规则初筛与统一屏蔽 → AI 语义定级 → 分频道目录 → 多路由精准推送」** 送到该去的位置："
+  },
+  {
+   "title": "GitHub - Califormer/free-resource-space: 𝓕𝓻𝓮𝓮 𝓡𝓮𝓼𝓸𝓾𝓻𝓬𝓮 𝓢𝓹𝓪𝓬𝓮（𝓕𝓡𝓢）— GLOBAL DEAL HUNTER｜全球羊毛情报中心：免费额度雷达 · GitHub",
+   "url": "https://github.com/Califormer/free-resource-space",
+   "snippet": "羊毛空间 Yangmao Space"
+  },
+  {
+   "title": "薅羊毛的人缺的不是线报,是验真 · 市场动态",
+   "url": "https://stringers.io/news/github-ZiChuanLan_freebie-radar.html",
+   "snippet": "## 定位和独特性"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://zichuanlan.github.io/freebie-radar/data-sources.html",
+   "status": 200,
+   "text": "数据源侦察报告 | 资源雷达 Skip to content 资源雷达 Search K Main Navigation 部署指南 AI 部署 数据源 推送系统 在线演示 GitHub Appearance Menu Return to top Sidebar Navigation 总览 能力清单 上手与运维 部署与运维 交给 AI 一键部署 公网部署与安全边界 公开站：登录与个人隔离 发版与更新日志 分类与治理 分类设置与人工纠正 获取方式 obtain AI 语义审核 分类抽样核对 采集与推送 数据源与可达性 多路由推送系统 时效性与价格筛选 工具与采集 命令行工具 登录态站点采集 界面与架构 工作台结构与数据边界 操作流程与联动检查 早期 UI 改造记录 开发与维护 Android 图标与通知资源 怎么写一条能失败的检查 本页目录 数据源侦察报告 ​ 按源固定分类、RSS 表单过滤、误判诊断与人工移动见 分类管理指南 。 实测时间：2026-11-10 / 2026-11-11。所有结论都来自真实请求输出，原始数据见 docs/probe-results.json 、 docs/probe2-results.json 、 docs/fs-test.json 。 当前源总览（2026-11-23 核对） ​ 116 个内置源，默认启用 67 个 ：以 SEEDS 为准，实时状态用 pnpm tsx src/server/cli.ts sources 查看。 采集器分布 ：RSS 77、LINUX DO 5、V2EX 5、Telegram 5、GitHub readme 4、NGA 3、CCTV 3、登录态回环（知乎/小红书/小黑盒）3、GamerPower 2、Bluesky 2，OpenRouter / Epic / Steam / CheapShark / GOG / B站 / 微博各 1。 28 个分类 × 6 种形态 × 8 个频道 ，口径见 classification.md 。 下文第 1–9 节是逐批侦察记录（带实测日期与原始输出），保留为历史证据；源的增删与启停以 SEEDS 和数据库 sources 表为准。 0. 网络拓扑（决定了整个架构） ​ 位置 出口 能访问 不能访问 本机 Windows (H:/WorkSpace) 国内家宽 GitHub API、52pojie、什么值得买、知乎/小红书/小黑盒页面 linux.do、V2EX、Telegram、rsshub.app、github.com(raw) 全部连接超时 海外 VPS（美国 / 欧洲节点） 境外直连 linux.do RSS、V2EX、Telegram、GitHub、Reddit、RSS 部分国内站偶发 RST 国内机器 国内 国内站（知乎/小红书/小黑盒回环采集） 境外站需配置 HTTP_PROXY 本机实测（ node scripts/probe.mjs ）： linuxdo_latest_json -> ERR UND_ERR_CONNECT_TIMEOUT v2ex_api_free_node -> ERR UND_ERR_CONNECT_TIMEOUT gh_api_rate -> 200 (api.github.com) gh_commits_atom -> ERR UND_ERR_CONNECT_TIMEOUT (github.com 主站) rsshub_zhihu_hotlist -> ERR UND_ERR_CONNECT_TIMEOUT telegram_api -> ERR UND_ERR_CONNECT_TIMEOUT xhs_explore -> 200 -> 302 /login zhihu_home -> 200 -> 302 /signin 52pojie_rss -> 200 smzdm_rss -> 200 用户明确要求： 本机不允许开启 Clash 代理 。因此凡是被墙的源，一律通过 RN 出网。 关键能力：FlareSolverr ​ 当部分站点出现 Cloudflare「Just a moment」时，可通过可选的 FlareSolverr（ docker compose --profile cf up -d ）过盾；日常 linux.do 的 RSS 经 curl 直连即可拿到 HTTP 200： POST http://flaresolverr:8191/v1 {\"cmd\":\"request.get\",\"url\":\"https://linux.do/latest.json\"} -> {\"status\":\"ok\",\"message\":\"Challenge solved!\", \"solution\":{\"status\":200,...}} 注意： solution.response 对 JSON 接口会被包进 <html><body><pre>{...}</pre> ，取 <pre> 内容再 JSON.parse ；HTML 页面请求 60s 超时（ c/36.json 这类 JSON 接口稳定成功，页面渲染不稳定）。 1. 源矩阵 ​ # 源 入口 可达性（实测） 登录态 首版 价值 1 LINUX DO 福利羊毛 c/36 https://linux.do/c/36/l/latest.json?order=created （经 FlareSolverr） 200 / 85200B / 30 topics 否 ✅ 主力 ★★★★★ 2 LINUX DO 资源荟萃 c/14 https://linux.do/c/14/l/latest.json?order=created 同上机制 否 ✅ 主力 ★★★★ 3 V2EX 免费赠送 node=free https://www.v2ex.com/api/topics/show.json?node_name=free 200 / 22395B / JSON 数组 否 ✅ 主力 ★★★★★ 4 GitHub free-for-dev https://api.github.com/repos/ripienaar/free-for-dev/contents/README.md 200 / 383539B / base64 否 ✅ ★★★★ 5 GitHub 其它 awesome 仓库 https://api.github.com/search/repositories?q=... 200 否 ✅ ★★★ 6 福利吧 fuliba https://fuliba.net/feed 200 / 213938B / RSS 20+ 否 ✅ ★★★★ 7 Telegram 频道 https://t.me/s/<channel> 200 / 146819B（RN 直连） 否 ✅ ★★★★★ 8 吾爱破解 52pojie https://www.52pojie.cn/forum.php?mod=rss 200 / 9214B（ GBK 编码 ） 否 ⚠️ 可选 ★★ 9 什么值得买 https://www.smzdm.com/rss"
+  },
+  {
+   "url": "https://github.com/ZiChuanLan/freebie-radar/blob/main/docs/data-sources.md",
+   "status": 200,
+   "text": "freebie-radar/docs/data-sources.md at main · ZiChuanLan/freebie-radar · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} ZiChuanLan freebie-radar Repository navigation Code Issues 1 ( 1 ) Pull requests 6 ( 6 ) Actions Projects Security and quality Insights More items Files Expand file tree main Breadcrumbs freebie-radar / docs / data-sources.md Copy path Blame More file actions Blame More file actions Latest commit History History History 533 lines (371 loc) · 39.2 KB main Breadcrumbs freebie-radar / docs / data-sources.md Copy path Top File metadata and controls Preview Code Blame 533 lines (371 loc) · 39.2 KB Raw Copy raw file Download raw file Outline Edit and raw actions 数据源侦察报告 按源固定分类、RSS 表单过滤、误判诊断与人工移动见 分类管理指南 。 实测时间：2026-11-10 / 2026-11-11。所有结论都来自真实请求输出，原始数据见 docs/probe-results.json 、 docs/probe2-results.json 、 docs/fs-test.json 。 当前源总览（2026-11-23 核对） 116 个内置源，默认启用 67 个 ：以 SEEDS 为准，实时状态用 pnpm tsx src/server/cli.ts sources 查看。 采集器分布 ：RSS 77、LINUX DO 5、V2EX 5、Telegram 5、GitHub readme 4、NGA 3、CCTV 3、登录态回环（知乎/小红书/小黑盒）3、GamerPower 2、Bluesky 2，OpenRouter / Epic / Steam / CheapShark / GOG / B站 / 微博各 1。 28 个分类 × 6 种形态 × 8 个频道 ，口径见 classification.md 。 下文第 1–9 节是逐批侦察记录（带实测日期与原始输出），保留为历史证据；源的增删与启停以 SEEDS 和数据库 sources 表为准。 0. 网络拓扑（决定了整个架构） 位置 出口 能访问 不能访问 本机 W"
+  }
+ ]
+}

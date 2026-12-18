@@ -1,0 +1,51 @@
+{
+ "id": "B3013",
+ "query": "推文链接的是一个「Claude Code 被用 Rust 重写」的项目（Claude Code 的 Rust 版）。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:19:18+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GitHub - hefuyong/claude-code-rs · GitHub",
+   "url": "https://github.com/hefuyong/claude-code-rs",
+   "snippet": "# hefuyong/claude-code-rs"
+  },
+  {
+   "title": "🦀 Initial implementation: Claude Code in Rust by 0xinf0 · Pull Request #11666 · anthropics/claude-code · GitHub",
+   "url": "https://github.com/anthropics/claude-code/pull/11666",
+   "snippet": "# 🦀 Initial implementation: Claude Code in Rust"
+  },
+  {
+   "title": "Rewriting Claude Code in Rust, With Claude - Jake Goldsborough",
+   "url": "https://jakegoldsborough.com/blog/2026/rewriting-claude-code-in-rust-with-claude",
+   "snippet": "# Rewriting Claude Code in Rust, With Claude"
+  },
+  {
+   "title": "GitHub - clzzclzz/claude-rust: Claude Code Rust Version · GitHub",
+   "url": "https://github.com/clzzclzz/claude-rust",
+   "snippet": "# clzzclzz/claude-rust"
+  },
+  {
+   "title": "GitHub - DimensionPrism/claude-code: Claude Code in Rust & a Breakdown of How it Works · GitHub",
+   "url": "https://github.com/DimensionPrism/claude-code",
+   "snippet": "# DimensionPrism/claude-code"
+  },
+  {
+   "title": "GitHub - Belkins/claude-code-analysis: Deep analysis of the exposed Claude Code harness — architecture, secret features, and a cleanroom Rust rewrite. What's real vs vaporware. · GitHub",
+   "url": "https://github.com/Belkins/claude-code-analysis",
+   "snippet": "## README.md"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/hefuyong/claude-code-rs",
+   "status": 200,
+   "text": "GitHub - hefuyong/claude-code-rs · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} hefuyong claude-code-rs Repository navigation Code Issues Pull requests Actions Projects Security and quality Insights More items claude-code-rs Public Notifications You must be signed in to change notification settings Fork 1 ( 1 ) Star 2 ( 2 ) You must be signed in to star a repository About No description, website, or topics provided. Resources Readme Activity Stars 2 stars Watchers 0 watching Forks 1 fork Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 6 Commits 6 Commits Folders and files Name Name Last commit message Last commit date .cargo .cargo crates crates src src .gitignore .gitignore Cargo.toml Cargo.toml README.md README.md build.sh build.sh View all files Repository files navigation README More items claude-code-rs Claude Code, rewritten in Rust from scratch. A high-performance, single-binary AI coding assistant for the terminal, built as a Rust reimplementation of Anthropic's Claude Code . Features Single Binary — 6MB release build, no runtime dependencies (Node.js/Bun not required) 38 crates in Cargo workspace, 131 source files, 29,300 lines of Rust, 373 tests 38 Built-in Tools — Bash, File Read/Write/Edit"
+  },
+  {
+   "url": "https://github.com/anthropics/claude-code/pull/11666",
+   "status": 200,
+   "text": "🦀 Initial implementation: Claude Code in Rust by 0xinf0 · Pull Request #11666 · anthropics/claude-code · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} anthropics claude-code Repository navigation Code Issues 5k+ ( 5k+ ) Pull requests 619 ( 619 ) Only collaborators can create PRs Actions Security and quality 36 ( 36 ) Insights More items 🦀 Initial implementation: Claude Code in Rust - # 11666 # 11666 Closed 0xinf0 wants to merge 10 commits into anthropics:main anthropics/claude-code:main from 0xinf0:claude/sync-cli-help-output-014J5sNcBFDL1tAcmuy2KKDx 0xinf0/claude-code:claude/sync-cli-help-output-014J5sNcBFDL1tAcmuy2KKDx Copy head branch name Conversation Commits 10 ( 10 ) Checks Files changed Closed 🦀 Initial implementation: Claude Code in Rust # 11666 0xinf0 wants to merge 10 commits into anthropics:main anthropics/claude-code:main from 0xinf0:claude/sync-cli-help-output-014J5sNcBFDL1tAcmuy2KKDx 0xinf0/claude-code:claude/sync-cli-help-output-014J5sNcBFDL1tAcmuy2KKDx Copy head branch name Conversation 0xinf0 commented Nov 15, 2025 Copy link Copy Markdown This PR introduces the first-ever Rust implementation of Claude Code - a complete ground-up rewrite of the AI coding assistant that delivers massive performance improvements while maintaining full fe"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": "B4092",
+ "query": "这位工程师在台上花了半小时，展示了 Claude 团队如何创建能够“自我提示”的循环。",
+ "engine": "exa",
+ "retrieved_at": "2026-12-18T09:40:12+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Hux (@huxlab): \"Anthropic 的工程师说：我们内部已经不怎么写 prompt 了，写的是循环。",
+   "url": "https://nitter.gq/huxlab/status/2114710407822942529",
+   "snippet": "Hux (@huxlab): \"Anthropic 的工程师说：我们内部已经不怎么写 prompt 了，写的是循环。 她在台上花了半小时，展示了 Claude 团队如何创建能够自我提示的循环。 如果这堂课卖 700 刀，今年 Agent 课的榜单大概就是它。但它是免费的。 真正拉开代际差距的，不是谁的 Prompt 写得好，而是Agent系统架构彻底换了： 1. 记忆从一份 CLAUDE.md，进化成 Agent 自己读写的 memory/ 目录 2. 记忆待在对话里会烂掉：注意力被劈开，规律被埋住，旧笔记还在自信地用错 3. 白天各 Agent 把进展写进团队记忆 4. 夜里再跑一轮 dre"
+  },
+  {
+   "title": "Anthropic 的工程师说：我们内部已经不怎么写 prompt 了，写的是循环。 她在台上花了半小时，展示了 Claude 团队如何创建能够自我提示的循环。_1在线字幕下载-熊猫字幕",
+   "url": "https://www.pdsub.com/subtitle/2145415501",
+   "snippet": "Anthropic 的工程师说：我们内部已经不怎么写 prompt 了，写的是循环。 她在台上花了半小时，展示了 Claude 团队如何创建能够自我提示的循环。 # Anthropic 的工程师说：我们内部已经不怎么写 prompt 了，写的是循环。 她在台上花了半小时，展示了 Claude 团队如何创建能够自我提示的循环。_1 - 视频： Anthropic 的工程师说：我们内部已经不怎么写 prompt 了，写的是循环。 她在台上花了半小时，展示了 Claude 团队如何创建能够自我提示的循环。_1"
+  },
+  {
+   "title": "Anthropic engineer: \"You're not supposed to prompt Claude. | 24vids",
+   "url": "https://www.24vids.com/video/anthropic-engineeryoure-not-supposed-to-prompt-claude-youre-supposed-to-build-p-tw-2080286550005358977",
+   "snippet": "Anthropic engineer: \"You're not supposed to prompt Claude. | 24vids # Anthropic engineer: \"You're not supposed to prompt Claude. Anatoli Kopadze"
+  },
+  {
+   "title": "Anthropic 内部改让 Claude 自写记忆循环 · 晒 · AI圈子",
+   "url": "https://aiproducthub.cn/status/83478.html",
+   "snippet": "# Anthropic 内部改让 Claude 自写记忆循环  会飞的荧 @feitu  Anthropic 内部已经不怎么写 prompt 了，改写循环。工程师在台上讲了半小时，把 Claude 团队怎么搭自我提示的循环拆开给人看。这半小时按今年 Agent 课的行情怎么也值 700 刀，实际上白送。"
+  },
+  {
+   "title": "@huxlab：Anthropic 工程师说：我们现在内部几乎不再写提示词了；我们写的是循环。她在台上花了半小时……",
+   "url": "http://bittide.aicompass.dev/article/324e31ed-9d23-4bd0-8843-b3763c7a2f9a?locale=zh",
+   "snippet": "# @huxlab：Anthropic 工程师说：我们现在内部几乎不再写提示词了；我们写的是循环。她在台上花了半小时……  X AI KOLs Timeline 2026/10/02 14:22 新闻  摘要"
+  },
+  {
+   "title": "Anthropic 工程师：别再用老办法写提示词了，它正在拖累你的Claude-虎嗅网",
+   "url": "https://www.huxiu.com/article/4904338.html",
+   "snippet": "2026-11-10 10:00 速览 本文来自微信公众号： AGI 2050 ，作者：AGI 2050，原文标题：《Anthropic 工程师：别再用老办法写提示词了，它正在拖累你的 Claude》"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://nitter.gq/huxlab/status/2114710407822942529",
+   "status": 200,
+   "text": "Hux (@huxlab): \"Anthropic 的工程师说：我们内部已经不怎么写 prompt 了，写的是循环。 她在台上花了半小时，展示了 Claude 团队如何创建能够自我提示的循环。 如果这堂课卖 700 刀，今年 Agent 课的榜单大概就是它。但它是免费的。 真正拉开代际差距的，不是谁的 Prompt 写得好，而是Agent系统架构彻底换了： 1. 记忆从一份 CLAUDE.md，进化成 Agent 自己读写的 memory/ 目录 2. 记忆待在对话里会烂掉：注意力被劈开，规律被埋住，旧笔记还在自信地用错 3. 白天各 Agent 把进展写进团队记忆 4. 夜里再跑一轮 dreaming：核对、整理、补全。第二天开工的那个，自动比昨天聪明一点 数据结果也很直观：一次通过的错误少了 97%，验收快了 30%。人回去看产品，不再一直盯着提示词。 提示词是一次性的，而循环能够持续执行。 差的不是你会不会问。 是你的 Agent 睡一觉之后，还记不记得昨天学到的东西。\" | teapawt teapawt $ Hux @huxlab Oct 26 Anthropic 的工程师说：我们内部已经不怎么写 prompt 了，写的是循环。 她在台上花了半小时，展示了 Claude 团队如何创建能够自我提示的循环。 如果这堂课卖 700 刀，今年 Agent 课的榜单大概就是它。但它是免费的。 真正拉开代际差距的，不是谁的 Prompt 写得好，而是Agent系统架构彻底换了： 1. 记忆从一份 CLAUDE.md，进化成 Agent 自己读写的 memory/ 目录 2. 记忆待在对话里会烂掉：注意力被劈开，规律被埋住，旧笔记还在自信地用错 3. 白天各 Agent 把进展写进团队记忆 4. 夜里再跑一轮 dreaming：核对、整理、补全。第二天开工的那个，自动比昨天聪明一点 数据结果也很直观：一次通过的错误少了 97%，验收快了 30%。人回去看产品，不再一直盯着提示词。 提示词是一次性的，而循环能够持续执行。 差的不是你会不会问。 是你的 Agent 睡一觉之后，还记不记得昨天学到的东西。 Translate post Oct 26, 2026 · 1:27 PM UTC 81 201 13 1,637 2,378 280,314 Relevant Recent Likes Back to the original post: Hux Anthropic 的工程师说：我们内部已经不怎么写 prompt 了，写的是循环。 她在台上花了半小时，展示了 Claude 团队如何创建能够自我提示的循环。 如果这堂课卖 700 刀，今年 Agent 课的榜单大概就是它。但它是免费的。 真正拉开代际差距的，不是谁的 Prompt 写得好，而是Agent系统架构彻底换了： 1. 记忆从一份 CLAUDE.md，进化成 Agent 自己读写的 memory/ 目录 2. 记忆待在对话里会烂掉：注意力被劈开，规律被埋住，旧笔记还在自信地用错 3. 白天各 Agent 把进展写进团队记忆 4. 夜里再跑一轮 dreaming：核对、整理、补全。第二天开工的那个，自动比昨天聪明一点 数据结果也很直观：一次通过的错误少了 97%，验收快了 30%。人回去看产品，不再一直盯着提示词。 提示词是一次性的，而循环能够持续执行。 差的不是你会不会问。 是你的 Agent 睡一觉之后，还记不记得昨天学到的东西。 AI.阿烈叔 @zxlie_fehelper Oct 27 写循环这个说法很准。我现在也不怎么抠单条 prompt 了，改成把规矩沉淀成 skill：任务怎么拆、做到哪步算完、卡住了先停下来问。单条 prompt 再好也只管一次，循环加验收才管得住几小时的长任务。prompt 是话术，循环才是工作流。 Translate post 2 19 7 5,525 Hux @huxlab Oct 27 可以的，看得出来你用的很熟了。 Translate post 4,050 Taïga🐍 @freedoomluck Oct 27 вот тут то и нужны навыки каастомизации пайплайнов и верификации ответов. как бы вот и новая профессия Translate post 4 6 1 2,629 Hux @huxlab Oct 27 Это не новая профессия, а продвинутые навыки в области искусственного интеллекта. Translate post 1 1 2,098 Taïga🐍 @freedoomluck Oct 27 за это платят деньги, значит профессия ) Translate post 1 106 加密波导 | 路卡利欧 @0xCryptoLucario Oct 27 半小时讲透自我提示循环，prompt是话术，循环才是睡醒还记得昨天的打工人 Translate post 1 3 2,304 Hux @huxlab Oct 27 学会循环工程，真的挺重要的。 Translate post 1,982 Boris @Boris01315514 Oct 27 你这文案机油味有点冲啊 Translate post 1 2 695 Hux @huxlab Oct 27 还好吧。 Translate post 621 Z.He @daveylan2 Oct 27 prompt 只是燃料，循环才是引擎。把记忆从对话里搬出来独立存储，才是解决上下文腐烂的关键，这比多写几个技巧管用多了。 Translate post 1 2 2 1,699 Hux @huxlab Oct 27 你理解到了精髓 1,488 Kipher | AI Builder @LandTheIdeas Oct 27 “不写 prompt，写循环”这句话很值得拆开：prompt 是单次指令，循环是带反馈的系统，中间差了一个评估和一个止损。没有这两样，循环只会把错误越滚越大。你在自己的 Agent 里，循环的评估标准一般是谁来定，是模型自己，还是外部的测试和人工检查？ Translate post 2 2 337 Hux @huxlab Oct 27 把那个循环退出条件边界写清楚 Translate post 281 馒头不是程序员 @Mantou_Studio_ Oct 27 台上花半小时讲自我提示的循环，这个细节很说明问题，单条prompt写得再好也只是一次性答案，能自己检查、自己再提示的循环，才是把能力稳住的关键。 Translate post 1 2 894 Hux @huxlab Oct 27 是的，不停的单条prompt对话效率很低的。 Translate post 779 DeplunAI @DeplunAI Oct 28 memory 从一份 CLAUDE.md 变成 agent 自己读写的目录，本质是把上下文管理从人工维护变成系统职责。夜"
+  },
+  {
+   "url": "https://www.pdsub.com/subtitle/2145415501",
+   "status": 200,
+   "text": "Anthropic 的工程师说：我们内部已经不怎么写 prompt 了，写的是循环。 她在台上花了半小时，展示了 Claude 团队如何创建能够自我提示的循环。_1在线字幕下载-熊猫字幕 字幕下载 字幕解析 博客 Anthropic 的工程师说：我们内部已经不怎么写 prompt 了，写的是循环。 她在台上花了半小时，展示了 Claude 团队如何创建能够自我提示的循环。_1 视频： Anthropic 的工程师说：我们内部已经不怎么写 prompt 了，写的是循环。 她在台上花了半小时，展示了 Claude 团队如何创建能够自我提示的循环。_1 链接： Anthropic 的工程师说：我们内部已经不怎么写 prompt 了，写的是循环。 她在台上花了半小时，展示了 Claude 团队如何创建能够自我提示的循环。_1 语种： 中文 格式： SRT 发布： 2026-11-13T09:37:16 下载所有字幕 字幕文件： Anthropic 的工程师说：我们内部已经不怎么写 prompt 了，写的是循环。 她在台上花了半小时，展示了 Claude 团队如何创建能够自我提示的循环。_1（中文.srt）.srt 中文.srt 查看 下载 可能您也需要 【字幕】 B树(B-树) - 删除 【语种】 中文 【格式】SRT 【字幕】 B树(B-树) - 来由, 定义, 插入, 构建 【语种】 中文 【格式】SRT 【字幕】 平衡二叉树(AVL树) 【语种】 中文 【格式】SRT 【字幕】 数据结构合集 - 二叉搜索树(二叉排序树)(二叉查找树) 【语种】 中文 【格式】SRT 【字幕】 折半查找的判定树和平均查找长度(ASL) 【语种】 中文 【格式】SRT Copyright ©2024 熊猫字幕 | 联系我们"
+  }
+ ]
+}

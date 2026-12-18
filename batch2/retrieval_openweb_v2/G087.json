@@ -1,0 +1,51 @@
+{
+ "id": "G087",
+ "query": "它是 GitHub 今日 Python 热榜开源项目。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T18:03:25+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GitHub Trending Python Repositories: Daily List",
+   "url": "https://githubtrending.today/language/python/",
+   "snippet": "# Trending Python repositories"
+  },
+  {
+   "title": "GitHub 今日热门 Python 项目 | HotRepo",
+   "url": "https://hotrepo.ai/zh/trending/python",
+   "snippet": "# GitHub 今日热门 Python 项目"
+  },
+  {
+   "title": "Trending Python repos on GitHub (2026) | Git Podium",
+   "url": "https://gitpodium.com/language/python/",
+   "snippet": "3. / Python"
+  },
+  {
+   "title": "Trending Python Repositories on GitHub Today | Trendoday",
+   "url": "https://trendoday.com/github/language/python",
+   "snippet": "3. Python"
+  },
+  {
+   "title": "Trending Python Repositories on GitHub | GitTrend",
+   "url": "https://gittrend.io/languages/python",
+   "snippet": "Any language"
+  },
+  {
+   "title": "Python Movers & Shakers — Trending GitHub Repos",
+   "url": "https://pythonresources.com/trending/",
+   "snippet": "# Python Movers & Shakers"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://githubtrending.today/language/python/",
+   "status": 200,
+   "text": "GitHub Trending Python Repositories: Daily List Skip to content githubtrending .today Today This week This month Fastest growing Compare Archive Today This week This month Fastest growing Compare Archive Method Home Python Trending Python repositories Collected Dec 16, 2026, 07:35 UTC · 59 min ago Today This week This month All languages Python TypeScript JavaScript Rust Go Java C++ Top of the list today BI BitterSecurity/ Decepticon Autonomous Hacking Agent for Red Team +1,685 + 1,685 stars today ★ 16,763 stars in total Python day 6 on the daily list peak rank 1 on 15 Dec 2026 Open the repository page Stars on each day we read, last 30 days Stars, daily reading On GitHub’s daily list Today in numbers stars gained today +5,304 + 5,304 new on the list 0 0 languages 1 1 most days on the daily list 37 37 days NousResearch/hermes-agent Position 1 BI BitterSecurity/ Decepticon Autonomous Hacking Agent for Red Team Python ★ 16,763 day 6 on the daily list + 1,685 stars today Position 2 NO NousResearch/ hermes-agent The agent that grows with you Python ★ 273,220 day 37 on the daily list + 672 stars today Position 3 SH shiyu-coder/ Kronos Kronos: A Foundation Model for the Language of Financial Markets Python ★ 49,571 day 31 on the daily list + 76 stars today Position 4 MI microsoft/ markitdown Python tool for converting files and office documents to Markdown. Python ★ 202,185 + 274 stars today Position 5 AN Anjok07/ ultimatevocalremovergui GUI for a Vocal Remover that uses Deep Neural Networks. Python ★ 28,012 + 105 stars today Position 6 GO google-research/ harness2 Python ★ 29,058 + 246 stars today Position 7 DE debpalash/ VoiceStudio VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages. Python ★ 128,625 day 19 on the daily list + 726 stars today Position 8 AL Alishahryar1/ free-claude-code Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly) Python ★ 80,515 day 16 on the daily list + 651 stars today Position 9 ME MervinPraison/ PraisonAI Open-source Python framework for AI agent teams. Run them in Telegram, Discord, Slack or WhatsApp, on a schedule with spend caps, or fully offline on your own computer. Python ★ 10,506 day 2 on the daily list + 23 stars today Position 10 AN antoniaci/ blackbird An OSINT tool to search for accounts by username and email in social networks. Python ★ 11,263 day 1 on the daily list + 80 stars today Position 11 AN anthropics/ claude-plugins-official Official, Anthropic-managed directory of high quality Claude Code Plugins. Python ★ 49,973 day 23 on the daily list + 70 stars today Position 12 OP openai/ skills Skills Catalog for Codex Python ★ 30,300 day 14 on the daily list"
+  },
+  {
+   "url": "https://hotrepo.ai/zh/trending/python",
+   "status": 200,
+   "text": "GitHub 今日热门 Python 项目 | HotRepo esc 搜索你想找的开源项目 输入名称、用途或关键词，也可粘贴 GitHub 仓库链接；以 / 开头搜 Agent 技能，比如 /pdf HotRepo 搜索 热榜 分类 Skills 推荐 刊物 专题 月报 周刊 Star 历史 MCP EN / 中 登录 账户 GitHub 今日热门 Python 项目 发现热门开源项目，阅读 AI 中文解读，查看 Star 增长与历史上榜记录。 更新于 2026/12/17 09:00 今日 本周 本月 新项目 全部语言 Python TypeScript JavaScript Go Rust Java C++ C Swift 全部 12 安全 2 硬件与物联网 1 开发工具 2 效率工具 2 学习资源 1 机器学习 2 数据 1 运维与部署 1 此刻涨得最快 ↓ 1 BitterSecurity/ Decepticon +2,614 面向授权红队演练的自主攻击链 Agent，在 Kali 沙箱内完成从侦察到 C2 的任务。 Python 日榜最高第 1 名 Python 18.4k 3.2k 创建于 1 年前 #安全 2 ▲4 commaai/ openpilot +359 开源的机器人操作系统，为 325 款以上车型升级驾驶辅助功能。 Python 日榜最高第 9 名 Python 64.9k 11.6k 创建于 10 年前 #硬件与物联网 3 ▲6 wshobson/ agents +221 把同一套编程 Agent、技能和命令适配到 Claude Code、Codex、Cursor 等多个工具，省去重复维护提示词。 Python 日榜最高第 5 名 Python 43.9k 4.6k 创建于 1 年前 #开发工具 4 ▲6 anthropics/ knowledge-work-plugins +196 面向非工程岗位的 Claude Cowork 插件集，把技能、斜杠命令和工具连接预先打包进各职能角色。 Python 日榜最高第 7 名 Python 38.3k 4.3k 创建于 10 个月前 #效率工具 5 ▲6 jamwithai/ production-agentic-rag-course +173 一门七周的实战课程，带你从零构建面向 arXiv 论文的生产级 RAG 研究助手。 Python 日榜最高第 2 名 Python 11.1k 2.4k 创建于 1 年前 #学习资源 6 ▲11 beenuar/ AiSOC +54 可自托管的 SOC 流水线：检测、关联告警，AI 分诊调查，每一步均可审计并由人工批准。 Python 日榜最高第 4 名 Python 9.0k 1.0k 创建于 7 个月前 #安全 7 ▲9 google-research/ timesfm +50 面向时间序列预测的预训练基础模型，支持单变量与多变量，可在 PyTorch 或 Apple Silicon 的 MLX 后端运行。 Python 日榜最高第 8 名 Python 36.5k 3.6k 创建于 2 年前 #机器学习 8 ▲12 apache/ superset +35 自托管 BI 平台，连接任意 SQL 数据库做数据探索、写 SQL、搭仪表盘。 Python 日榜最高第 11 名 Python 76.0k 18.7k 创建于 11 年前 #数据 9 ▲12 Zie619/ n8n-workflows +25 可搜索的 n8n 工作流合集，收录 4,343 个 JSON，附网页检索、本地 FastAPI 服务和 Docker 运行方式。 Python 日榜最高第 10 名 Python 57.6k 7.7k 创建于 1 年前 #运维与部署 10 ▲13 odoo/ odoo +23 一套基于 Web 的开源业务应用，可按需组合成完整 ERP，适合需要可定制系统的企业与开发者。 Python 日榜最高第 12 名 Python 56.5k 34.6k 创建于 12 年前 #效率工具 11 ▲13 wagtail/ wagtail +9 基于 Django 的内容管理系统，适合需要灵活内容建模与友好编辑体验的网站项目。 Python 日榜最高第 6 名 Python 20.8k 4.8k 创建于 12 年前 #开发工具 12 ▲13 vllm-project/ vllm-ascend +6 在华为昇腾 NPU 上运行 vLLM 推理的硬件插件，支持大模型与多模态模型的部署服务。 Python 日榜最高第 3 名 Python 3.4k 3.1k 创建于 1 年前 #机器学习 最近离榜 过去 7 天上过这个榜，今天已不在榜上 最后上榜 12月16日 debpalash/ VoiceStudio 在自己设备上本地运行的语音工作台，覆盖声音克隆、配音、听写和有声书旁白。 Python 128,700 Python 日榜最高第 7 名 NousResearch/ hermes-agent 一个能在终端和消息平台运行、具备持久记忆与技能自改进能力的 AI 智能体。 Python 273,350 Python 日榜最高第 1 名 Alishahryar1/ free-claude-code 把已有的编程 Agent 和 IDE 接到统一模型源，支持免费额度和备用模型切换。 Python 80,559 Python 日榜最高第 2 名 openai/ skills 为 Codex 打包可复用任务能力的技能目录，现已弃用并迁移到 OpenAI Plugins。 Python 30,324 Python 日榜最高第 1 名 microsoft/ markitdown 把 PDF、Office 文档、HTML、音频等输入转换为 Markdown 的 Python 库和命令行工具，面向 LLM 与文本分析流程。 Python 202,222 Python 日榜最高第 4 名 google-research/ harness2 在固定模型权重的前提下，用任务级和优化级两层递归自动改进智能体的提示、工具、记忆与技能等组件。 Python 29,073 Python 日榜最高第 6 名 Anjok07/ ultimatevocalremovergui 用本地 AI 模型把歌曲分离成人声、伴奏、鼓和贝斯等音轨的桌面工具。 Python 28,015 Python 日榜最高第 5 名 antoniaci/ blackbird 用一条命令在 600 多个站点上按用户名或邮箱查找关联账号的 OSINT 命令行工具，支持 AI 画像和 PDF/CSV 导出。 Python 11,269 Python 日榜最高第 4 名 shiyu-coder/ Kronos 面向量化研究与交易场景，用预训练基础模型对 K 线序列做概率化价格与成交量预测。 Python 49,626 Python 日榜最高第 2 名 anthropics/ claude-plugins-official 为 Claude Code 用户提供经过整理的插件市"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "D02",
+ "query": "Claude 当时想的是「虽然 Matt 没让我研究这个，但我觉得挺有意思，我还是去看看吧」。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D020",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "score": 32.682,
+   "excerpt": "Introducing GPT‑6.3 Astra | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI GPT-6.3 Astra Expanding what you can build with AI. Try GPT‑6.3 Astra (opens in a new window) Software and hardware engineering Software and hardware engineering Visual and audio intelligence Professional work Persistent mode Safety and alignment Pricing and availability We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work. It’s smarter, faster, and a better collaborator. GPT‑6.3 Astra sets a new frontier across coding, visual design, and professional work. Together, these advances unlock the ability to build things end to end that no model could before. On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Benchmark GPT-6.3 Astra Claude Opus 5.5 Claude Fable 5.2 Gemini 4 Neon Vals Index v2.3 Professional work 71.7% $15.94 68.6% $24.93 70.4% $17.93 69.8% $7.36 AA Intelligence Index v5.0.2 General capabilities 64.0 $6.13 59.1 $10.04 64.8 $26.54 61.5 $6.44 Terminal-Bench 4.1 Agentic coding 67.3% $4.40 65.8% $14.30 65.8% $49.98 61.2% $5.82 FrontierCode-AA 2.0 Agentic codi"
+  },
+  {
+   "doc_id": "D038",
+   "url": "https://www.anthropic.com/podcast/what-could-ai-help-us-discover",
+   "score": 19.669,
+   "excerpt": "Inside Anthropic \\ Episode 2 \\ Anthropic Skip to main content Inside Anthropic Subscribe Episodes Episode 02 December 11, 2026 What could AI help us discover? Overview Could AI compress a century of scientific progress into a decade? Meet the scientists trying to make that happen, and hear the story behind one of their first findings. With Alex Albert, Stuart Ritchie, Eric Kauderer-Abrams, Nick Perry, Matt Durrant, Peter Yoon, and Emmanuel Ameisen Transcript 0:00 / 36:05 1 x 01 Transcript 01 Transcript 02 Show notes 03 Related research 04 Share an idea for Inside Anthropic Transcript [rocket launch sound] [music] Archival recording This is the story of how one of the mightiest weapons against disease was forged. It is the story of penicillin, the first of the modern wonder drugs known as antibiotics. [music] Alex Albert Hey, I’m Alex Albert, and you’re listening to Inside Anthropic. It’s a show about AI, what we’re learning about it, and the questions we’re grappling with as we build this crazy thing. And for today, we want to start off with a story of an unexpected but very consequential discovery. Stuart Ritchie So the story goes like this. It’s 1928. A Scottish scientist called Alexander Fleming was studying bacteria in his lab in London. Alex Albert This is my colleague Stuart Ritchie, author of the book Science Fictions. Stuart Ritchie And he left a bunch of petri dishes f"
+  },
+  {
+   "doc_id": "D069",
+   "url": "https://www.anthropic.com/",
+   "score": 17.5,
+   "excerpt": "Home \\ Anthropic Skip to main content News Research Policy Commitments Company Try Claude AI research and products that put safety at the frontier. AI will have a vast impact on the world. Anthropic is a public benefit corporation dedicated to securing its benefits and mitigating its risks. Inside Anthropic A podcast about making AI, and the questions that come with it. Learn more Announcements Nov 9, 2026 Introducing Fable 5.2 and Mythos 5.2 Our most capable models for daunting technical work. Claude Fable 5.2 sets a new bar in coding, finance, and the sciences. Model Details Fable Mythos System Card View Read announcement Announcements Sep 22, 2026 Introducing Claude Opus 5.5 Claude Opus 5.5 leads in agentic coding and knowledge work, and costs 40% less to run than Opus 5 on typical workloads. Model Details Opus System Card View Read announcement Announcements Sep 28, 2026 Introducing Claude Sonnet 5.5 Claude Sonnet 5.5 is a clear upgrade over Claude Sonnet 5, runs 30%+ faster, and costs up to 30% less for most work. Model Details Sonnet System Card View Read announcement Learn more Learn more Institute The Anthropic Institute Our effort to confront the most significant challenges that powerful AI will pose to our societies. Alignment Claude's Constitution A detailed description of our vision for Claude’s values and behavior. Responsible Scaling Policy Responsible scaling pol"
+  }
+ ]
+}

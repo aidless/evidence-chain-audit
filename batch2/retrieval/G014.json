@@ -1,0 +1,25 @@
+{
+ "id": "G014",
+ "query": "哪怕照片中不含 GPS、路牌或文字信息，geo-sleuth 也能凭山脊、桥墩、阴影、卫星地图等线索锁定拍摄位置。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D003",
+   "url": "https://github.com/Oldcircle/geo-sleuth",
+   "score": 54.753,
+   "excerpt": "amera position, the direction it was facing and a satellite evidence image. Prefer to copy the folder yourself? See Installation . Why geo-sleuth One photo, one sentence. Give your agent a photo and say find where this photo was taken . You get back the camera position, the direction it was facing, and a satellite evidence image. It works when there is nothing to read. No sign, no plate, no landmark: OpenStreetMap geometry, elevation data, satellite tiles and street view carry the search on their own. Geometry instead of guesswork. Pier spacing becomes a distance ruler, shadows become a bearing, a ridge line becomes a fingerprint that elevation data can be matched against. Every claim points at a file. A conclusion has to name the command that ran in the session and the file it produced. Population and fame are not evidence. Scripts rank, the model judges. Twenty single-purpose scripts search, score and sort; the model only picks among the top few. One skill, every agent. A standard Agent Skill — SKILL.md plus plain Python scripts — so the same folder runs in Claude Code, Codex, Cursor, Gemini CLI, OpenCode and GitHub Copilot. Answers carry an error radius. Coordinates ± radius, the camera heading, an evidence image and a graded confidence. Cases None of these photos had GPS data. Each case lists what the skill read from the photo, how it narrowed the search, and how far the re"
+  },
+  {
+   "doc_id": "D030",
+   "url": "https://juejin.cn/post/7715369397736538121",
+   "score": 6.806,
+   "excerpt": "t 教学作者，aihero.dev），MIT 协议；仓库创建于 2026 年 2 月 3 日，现有 590 次提交、10 个 Release。 先看数字：不到一年冲到 33.9 万星 这个仓库 2026 年 2 月 3 日才创建，到今天不到十个月，总 star 已经 339,576，fork 28,706，watcher 1,716。今天一天又涨了 694 star，登顶 GitHub Trending 日榜第一。 这个量级说明一件事：AI 编程助手已经进了大量开发者的日常工作流，但大家共同的痛点不是“AI 会不会写代码”，而是“AI 写出来的东西能不能用、好不好改”。这个项目火，正是因为它直面了这四个失败模式——作者在 README 里原话说，这些技能就是为了修他在 Claude Code、Codex 等 Agent 上反复看到的毛病。 它解决的四个真问题 第一，Agent 没理解你要什么。 软件开发最常见的失败就是需求错位，你以为对方懂了，做出来才发现完全不是那回事，AI 时代也一样。解法是开工前先“拷问”一轮： /grill-me 会就你的计划追问到底，直到设计树的每个分支都敲定； /grill-with-docs 在此基础上还会顺手帮你建领域模型、写进术语表和架构决策记录（ADR）。作者说，这是他最受欢迎的技能，每次改动前都值得用一次。 第二，Agent 话太多、术语对不上。 刚进项目的 Agent 不懂你们的行话，20 个词才能说清 1 个词的意思。解法是建立一套共享语言：项目里的 GLOSSARY.md 把啰嗦表述统一成术语。好处不只是读起来顺——变量、函数、文件命名随之统一，代码库更好导航，Agent 思考花的 token 也更少。 第三，代码跑不起来。 对齐了需求，写出的代码还是可能是坏的，根源是缺少反馈回路：没有静态类型、浏览器验证和自动化测试，Agent 就是在盲飞。解法是 /tdd 技能，把红-绿-重构循环钉死：先写一个失败的测试，再让测试通过，一次只做一个垂直切片；调试则有 /diagnosing-bugs ，按“复现—缩小范围—假设—插桩—修复—回归测试”的步骤分阶段推进。 第四，攒出一团乱麻。 Agent 写代码越快，软件熵增得越快，应用很快变得复杂难改。解法是把“关心设计”做到每一层： /to-spec 在动代码前先问清你要碰哪些模块、再出 spec； /improve-codebase-architecture 定期扫描代码库，找出值得加深的模块候选，以可视化报告呈现，再逐个过一遍。作者特别提醒，这是一个调查工具，不是救援工具——老代码库它能找到真问题，但不会替你把烂摊子收拾干净。 27 个技能，怎么分 README 把技能分成两组。工程组（Engineering）是每天写代码用的：用户主动调用的有 /grill-with-docs 、 /triage （按状态机流转 issue）、 /implement 、 /implement-spec 、 /wayfinder （把超大块工作拆成决策票据地图）、 /code-review 等 11 个；Agent 按需自动调用的有 /tdd 、 /diagnosing-bugs 、 /research 、 /domain-modeling 、 /code-review 等 9 个"
+  },
+  {
+   "doc_id": "D036",
+   "url": "https://github.com/gyf2026/zhao-yang-mao",
+   "score": 5.764,
+   "excerpt": "ck.py 执行，同输入必得同输出。 它扫的不是一个频道 很多人以为看「精选」就够了。实测不是： 精选只是全部好价的人工子集 。同一时刻对比，首页 65%、排行榜 78% 的条目在精选里根本找不到，商城页和海淘页更是 100% 不重合。 所以主力源是 faxian.smzdm.com （全部好价，默认最新、可翻页、可按品类筛），精选用来看值 / 不值票数做质量旁证，白菜、优惠券、海淘、商城页按需补。 盯着一个子集，等于漏掉三分之二。 定时巡检前，先满足这三个条件 开着定时任务却什么都没收到？九成是下面三条里断了一条。 任务不会报错，它会静默跳过。 1. 电脑不能关机、不能睡眠 一旦休眠，这一轮扫描就不会执行 ——睡眠时进程冻结、网络断开，浏览器和脚本都起不来，而且 不会醒来补跑 ，只是白白错过这一轮。不是\"晚点再扫\"，是这一轮直接没了。 系统 必做设置 macOS 插电源、别合盖（ 笔记本合盖默认必睡 ）；需要长时间守候可挂 caffeinate -dimsu Windows 电源计划「接通电源时进入睡眠」设为 从不 ；「关闭盖子时」设为 不采取任何操作 ；网卡电源管理里取消「允许计算机关闭此设备以节约电源」 2. 代理软件要保持运行 （Clash / v2rayN 等），否则 X、Slickdeals、DealMoon 全部拉不到；建议设开机自启。 3. 登录态会过期，但你的密码不经手 。登录是你在浏览器窗口里自己扫码/输验证码完成的；技能只在登录成功后导出 cookie 存在本机，下次用 cookie 免登。识别到登录墙会跳过本轮、不推半成品，并在下次成功运行时提醒你重新登录。 排班建议 ：每 2 小时一轮、只跑 08:00–23:00。好价通常几小时就被抢完，过密只增加风控风险；夜间没有新爆料。大促日可临时调到 1 小时。 但 不同源更新速度差很多，别用一个频率套所有站 ：什么值得买是分钟级、几小时抢光，2 小时合理；LINUX DO 是小时级，一天 2–3 次够；V2EX 优惠信息是 天级 （实测最新一条在 49 小时前），一天扫一次就行，拿 2 小时去轮纯属浪费，还白耗 API 限流额度。 连续 3 轮以上被跳过，说明是系统性问题（登录过期 / 代理挂了 / 浏览器被占），技能会主动提醒你，不会一直装死。 安装 不绑定任何客户端。 这个仓库就是一个「技能」目录： SKILL.md 是给 Agent 读的说明书， scripts/ 是能直接跑的 Python（只用标准库）。装到哪里由你所用客户端的规范决定，下面是常见位置，不是硬规定： 客户端 建议位置 说明 WorkBuddy ~/.workbuddy/skills/deal-hunter 用户级技能目录 Claude Code ~/.claude/skills/deal-hunter 个人技能；项目内用 <项目>/.claude/skills/deal-hunter Codex / Cursor / 其它 该客户端文档里的 skills 目录 结构一般也是 <配置目录>/skills/<技能名> 没有技能机制 任意目录 直接跑 scripts/*.py 、把 SKILL.md 当提示词喂给 Agent 也能用，只是不会自动触发 交给 Agent 自己判断 ：它知道自己是什么客户端，去看一眼"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "G002",
+ "query": "这 7 个 Skill 各管一件事（agent-cast、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer）。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D001",
+   "url": "https://github.com/KKKKhazix/khazix-skills",
+   "score": 204.637,
+   "excerpt": "e-plugin .claude-plugin .github/ workflows .github/ workflows agent-cast agent-cast aihot aihot hv-analysis hv-analysis khazix-writer khazix-writer leader leader neat-freak neat-freak scripts scripts storage-analyzer storage-analyzer tests tests .gitattributes .gitattributes .gitignore .gitignore AGENTS.md AGENTS.md LICENSE LICENSE README.en.md README.en.md README.md README.md STATES.md STATES.md View all files Repository files navigation README MIT license More items 中文 · English 🧰 Khazix Skills 我自己每天在用的一些 AI Skill，都开源在这里 都是在自己项目里跑通了一段时间，确实省事，才搬出来开源的。没什么花活，就是几个挺实用的东西。 这里的每个 Skill 都是 Agent 能直接加载的结构化指令集，遵循 Agent Skills 开放标准。Claude Code、Codex、Qoder、Kimi Code、iFlow、CodeBuddy、Cursor 等 40+ 支持该标准的 Agent 都能装。 📋 目录 名字 一句话 讲解 🎭 agent-cast（多模型协作） 让你正在用的 AI 助手，随时叫电脑上装的其他 AI 过来一起出方案、看方案、干活、审改动 详细说明 🧭 leader（领导） 帮你把一句模糊的想法定义成一个清晰的 目标 ，让 AI 拿着自己跑几个小时到完成 — 💽 storage-analyzer（清理垃圾） 一句话扫描 Mac / Windows / Linux 整机磁盘，三色分级给清理决策，网页上一键移废纸篓 公众号文章 🔥 aihot（AI HOT 资讯查询） 让 Agent 用一句话拿到 aihot.news 每天的 AI HOT 日报和全部 AI 动态，无需 API Key aihot.news 🧹 neat-freak（洁癖） 干完活跑一下 /neat ，自动对齐项目文档、CLAUDE.md、Agent 记忆，并审计规则有没有被执行 公众号文章 🔭 hv-analysis（横纵分析法） 想搞懂一个产品/公司/概念是怎么回事，丢给它，给你一份万字 PDF 研究报告 公众号文章 ✍️ khazix-writer（卡兹克写作） 装上之后，Agent 用我的口吻和节奏写公众号长文 公众号文章 📦 安装方式 在 Claude Code、Codex 等支持 Agent Skills 的工具里，直接说： 帮我安装这个 skill：https://github.com/KKKKhazix/khazix-skills/tree/main/<skill-name> 把 <skill-name> 换成你想装的那个，比如 agent-cast "
+  },
+  {
+   "doc_id": "D017",
+   "url": "https://gamedev-skills.github.io/awesome-gamedev-agent-skills",
+   "score": 10.669,
+   "excerpt": "Game Development Agent Skills for AI Coding Agents Skip to main content gamedev-skills Skills Engines Install Search skills / GitHub Skills Engines Install How it picks skills GitHub Game dev skills for your AI coding agent 82 skills · 12 engines · one install New in 3.0: Game Loop builds a playable game from a rough idea and playtests it. $ npx skills add gamedev-skills/ awesome-gamedev-agent-skills -y Copy 15.5k stars on GitHub 1.8M skill installs Works with and more Just ask. It picks the right skills. Your agent reads the request, spots your engine and loads only the skills that fit, out of all 82. Double jump in Godot Unity RPG inventory Roguelike dungeon Puzzle in Ebitengine Ship to itch.io Add a double jump to my Godot player Loading 2 skills for Godot Godot 2D movement Platformer run and jump, top-down 8-direction motion, slopes and one-way platforms with a headless landing test Genre Platformer Designs 2D platformer movement and levels The other 80 skills stay unloaded until a task needs them. Pick your engine Godot 4.8 16 skills Unity 6.7 LTS 9 skills Roblox 8 skills Unreal Engine 5.9 6 skills three.js r187 3 skills Phaser 4.3 2 skills Ebitengine 2.10.7 1 skill PixiJS 8.23 1 skill Bevy 0.20 1 skill pygame-ce 2.5.8 1 skill LÖVE 11.5 1 skill Defold 1.14.2 1 skill 16 skills Any engine AI, saves, shaders, camera, audio and game feel 9 skills Genres Platformers, roguelikes"
+  },
+  {
+   "doc_id": "D037",
+   "url": "https://github.com/OLDCIRCLE/GEO-SLEUTH",
+   "score": 10.405,
+   "excerpt": "GitHub - Oldcircle/geo-sleuth: An agent skill that finds where a photo was taken — OpenStreetMap geometry, elevation skylines, satellite imagery and street view — and shows its work. Works with Claude Code, Codex, Cursor, Gemini CLI, OpenCode and GitHub Copilot. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 su"
+  }
+ ]
+}

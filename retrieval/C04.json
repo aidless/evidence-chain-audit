@@ -1,0 +1,25 @@
+{
+ "id": "C04",
+ "query": "黑客搭高仿 FTK Imager 官网、替换 libbfio.dll，假官网没买广告却排在 Bing 搜索第 3 名，还被 Bing AI 搜引作「已验证替代下载镜像」。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D052",
+   "url": "https://glasser.ai/",
+   "score": 46.799,
+   "excerpt": "Glasser — Pay-as-you-go APIs for AI agents Data Sources By platform Google Search MCP Twitter API Amazon Product API YouTube MCP Bing Search API Google Finance API 8 more By task News API Rank Tracking API Jobs API Image Search API Web Search MCP Reviews API 3 more By Provider TikHub DataForSEO Ahrefs Apollo Crustdata BuiltWith 103 more providers View all data sources → Tools Sales & Contacts LinkedIn Email Finder Bulk Email Verification Find Business Owners Bulk Phone Number Validation B2B Data Enrichment AI Lead Generation Search & SEO Bulk Rank Checker Website Traffic Lookup Bulk Domain Authority Checker Bulk Backlink Checker AI SEO Audit Competitor Keyword Analysis Backlink Gap Analysis SEO Competitor Analysis SERP Analysis AI Visibility Tracker Local Business Google Maps Scraper Social & Reviews TikTok Transcript Generator TikTok Comments Exporter Instagram Comment Exporter YouTube Comments Export Amazon Reviews Scraper Instagram Reels Scraper Instagram Transcript Generator YouTube Comment Finder Amazon Review Analyzer Jobs & Careers Software Engineering Job Finder Product Research Amazon ASIN Lookup eBay Sold Listings Search View all tools → Learn Blog Tutorial Compare Alternative Use Cases Docs Competitor Intel EN Sign in Start free EN Sign in Start free Give One prompt gives your agent the real data it needs . 2,000+ API endpoints for SEO, people, company, social data, "
+  },
+  {
+   "doc_id": "D072",
+   "url": "https://github.com/ccch1mneyyy/dsh-Go",
+   "score": 14.904,
+   "excerpt": "ty policy Security policy Activity Stars 59.8k stars Watchers 127 watching Forks 2.3k forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 5,081 Commits 5,081 Commits Folders and files Name Name Last commit message Last commit date .agents/ skills .agents/ skills .github .github app app docs docs examples/ plugins examples/ plugins infra/ forum infra/ forum market market packages packages runtime runtime sdk sdk services/ share-worker services/ share-worker site site tooling tooling .gitattributes .gitattributes .gitignore .gitignore AGENTS.md AGENTS.md ASSETS.md ASSETS.md CLAUDE.md CLAUDE.md CONTRIBUTING.en.md CONTRIBUTING.en.md CONTRIBUTING.md CONTRIBUTING.md LICENSE LICENSE README.en.md README.en.md README.md README.md SECURITY.en.md SECURITY.en.md SECURITY.md SECURITY.md THIRD_PARTY_NOTICES.md THIRD_PARTY_NOTICES.md View all files Repository files navigation README Contributing AGPL-3.0 license Security More items 简体中文 · English DeepSeek Harness 的移动客户端，支持 Android · iOS · 鸿蒙（HarmonyOS） （ 使用指南 · 架构 ）。 Trendshift 全语言日榜 #1 · 2026-10-30 Deepy 和鲸娘，陪你干活 干活时敲代码，做完来个空翻，等你确认会举手。打开「App 外显示」，它们还会跟你到桌面。 互动动画： 淡定吃糖 下载 DSH Go Android、iOS、鸿蒙三端现已全部就绪！ 在 GitHub Releases 获取各平台安装包，Android 也可通过官网加速下载。 Android 提供 arm64 APK（支持应用内更新）；iOS（未签名 IPA）与鸿蒙（未签名 HAP）从 Releases 下载后自签安装。 第一次用请看 使用指南 （ 鸿蒙版 ），有问题欢迎来 论坛和 QQ 群 。 本机运行，也能遥控电脑 内置本机引擎，免 Root、免折腾。电脑上"
+  },
+  {
+   "doc_id": "D055",
+   "url": "https://www.hunantoday.cn/news/xhn/202608/33423500.html",
+   "score": 13.986,
+   "excerpt": "南日报全媒体见习记者 沈可心 通讯员 蒋倩宁 易佳琳 张耀丹 机器人登上春晚，DeepSeek点燃全民AI热情。携程数据显示，2026年暑假，AI研学订单较去年同期暴涨370%，一跃成为市场“顶流”。“3天造出AI应用”“培养少年马斯克”等广告密集刷屏，诱惑十足。 然而，盛名之下争议不断：有家长花12800元只换来一趟普通旅游，所谓“名校硕博带教”不过是套用模板生成PPT，199元的一日体验最终沦为逛展厅、拍合影、草草发证。这究竟是一场真正的科创启蒙，还是一桩披着科技外衣的焦虑生意？ 流量涌入与课程“注水”，一个鱼龙混杂的市场 在长沙某AI研学营的介绍视频里，十几个孩子围着一台机器狗听科普讲解，带队老师却举着手机不停拍照。课表上写着“AI科技入门”，实际内容是看机器人表演两个半小时、合影发证书五分钟，每个孩子真正动手操控机器人的时间不到一小时。记者搜索发现，类似经历不在少数，多数家长反馈孩子“兴奋劲集中在看表演和拍照上，对技术原理几乎没有收获”。 这样的课程设置在众多AI研学营里并不少见。一些宣称告别“上车睡觉、下车拍照”浅层模式的营队，细看日程，“土壤采集”“做竹蜻蜓”“制作太空植物杯”等与AI无关的内容塞得满满当当。一个5日体验营，真正与AI有关的课程竟只有一节30分钟的AI科普课。 师资问题同样令人担忧。记者以家长身份在线咨询多家机构，一家宣称教学团队“由人工智能企业技术精英、省内重点高校教授团队联合组成”的机构，客服起初热情高涨，当被追问具体情况时便不再回复。 对此，长沙文力德AI素养营负责人文老师一语点破：“很多机构课程停留在表层，根本原因是授课者教不出实质内容。有些机构让学美声、空乘的应聘者培训几天就上岗带科创课，这不是误人子弟吗？”记者注意到，该机构在宣传中直接公示授课老师学历及专业方向，师资均来自中南大学、湖南大学等高校相关专业硕博——这种透明，在当下市场反而成了少数。 AI研学走红，焦虑驱动下的“刚需” 记者梳理发现，市面上一日体验营多在199元至299元，3至7天的深度研学营收费则从2980元到12800元不等，部分“大厂”单日研学营收费高达599元，主流AI研学班费用多在1万到3万元之间。高价背后，是家长难以安放的焦虑。 多个AI研学咨询号的营销话术高度一致：“AI时代，别让孩子输在起跑线上”“AI科技塑造天才少年”。长沙家长陈先生向记者坦言，自己给孩子报名时其实“心里没底”：“身边十个家长有八个在晒孩子参加夏令营，AI又是大趋势，我也分不清哪个好，只能挑贵的报，总觉得贵一点总该靠谱些。” 有业内从业者透露，家长既怕孩子掉队，又难辨营地含金量，一个吸睛标题就能让他们下单。 也有家长摸索出筛选之道。一位带孩子参加三天科创营的家长细数每一项实操：参访科技项目、微观辨水实验、组装机械臂、脑机头环专注力测试、AI编程制作小程序游戏、世界机器人模拟挑战赛、无人机模拟体验、组装机器狗。“干货满满的课程、透明的师资、可验证的实操成果，才是我们买单的底气。孩子变得更爱科技了，还主动要求再去一次。” “慢慢来，别心急”，AI教育绝非一蹴而就 2026年4月，教育部等五部门印发的《“人工智能+教育”行动计划》，政策鼓励AI教育融入研学实践，同时强调“育人为本、素养为先”。截至2025年，湖南已有16所学校入选中小学人工智能教育基地。教育界普遍认为，"
+  }
+ ]
+}

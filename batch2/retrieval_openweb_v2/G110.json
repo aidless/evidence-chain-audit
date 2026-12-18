@@ -1,0 +1,51 @@
+{
+ "id": "G110",
+ "query": "tokenizers 1.0.0 的重写是完整的，可以直接替换 0.23 使用。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T21:11:40+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+   "url": "https://huggingface.co/blog/tokenizers-v1-release",
+   "snippet": "The title tokenizers v1.0.0 cut into its Llama 3 tokens, glitching between the text, the token ids and the token strings"
+  },
+  {
+   "title": "tokenizers/tokenizers/README.md at main · huggingface/tokenizers · GitHub",
+   "url": "https://github.com/huggingface/tokenizers/blob/main/tokenizers/README.md?plain=1",
+   "snippet": "The 🤗 Tokenizers library."
+  },
+  {
+   "title": "tokenizers v1: encode, decode and scaling, measured",
+   "url": "https://huggingface.co/blog/tokenizers-v1",
+   "snippet": "## [](#what-v1-is) What V1 Is"
+  },
+  {
+   "title": "GitHub - huggingface/tokenizers: 💥 Fast State-of-the-Art Tokenizers optimized for Research and Production · GitHub",
+   "url": "https://github.com/huggingface/tokenizers",
+   "snippet": "- tokenizers/"
+  },
+  {
+   "title": "Migrating to Tokenizers v1 (from 0.x)",
+   "url": "https://huggingface.co/docs/tokenizers/main/migration",
+   "snippet": "```python"
+  },
+  {
+   "title": "tokenizers 1.0.0 from Python: 31× to 69× faster on GPT-2 and Qwen3 in our run, but `pip install -U tokenizers` breaks transformers 5.27.1 — sysnote",
+   "url": "https://sysnote.net/news/tokenizers-1-0-0-from-python-31-to-69-faster-on-gpt-2-and-qwen3-in-our-run-but-p",
+   "snippet": "A per-thread cache of the last 65,536 pre-tokens lets a repeated word skip the merge loop. That may be why code, full of repeated identifiers, gained more than prose in our run; we didn't measure the cache's share separately. T5's Unigram and BERT's WordPiece get neither of those paths, and their sp"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://huggingface.co/blog/tokenizers-v1-release",
+   "status": 0,
+   "text": ""
+  },
+  {
+   "url": "https://github.com/huggingface/tokenizers/blob/main/tokenizers/README.md?plain=1",
+   "status": 0,
+   "text": ""
+  }
+ ]
+}

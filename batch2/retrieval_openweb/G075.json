@@ -1,0 +1,51 @@
+{
+ "id": "G075",
+ "query": "这本书从数学切入，把强化学习的理论逐层剖析。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T18:02:18+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Mathematical Foundations of Reinforcement Learning | Springer Nature Link",
+   "url": "https://link.springer.com/book/10.1007/978-981-97-3944-8",
+   "snippet": "## About this book"
+  },
+  {
+   "title": "Reinforcement Learning: Theory and Python Implementation | Springer Nature Link",
+   "url": "https://link.springer.com/book/10.1007/978-981-19-4933-3",
+   "snippet": "* Introduces not only algorithms and mathematical theory behind them, but also implementation details and usage examples"
+  },
+  {
+   "title": "清华大学出版社--图书详情",
+   "url": "http://www.tup.tsinghua.edu.cn/booksCenter/book_10986001.html",
+   "snippet": ""
+  },
+  {
+   "title": "深度强化学习",
+   "url": "https://32931414.s21i.faiusr.com/61/ABUIABA9GAAg8rGIuwYouJPN0wU.pdf",
+   "snippet": "## 我本人于 2017 年在北京大学开始讲授深度学习，次年又讲授强化学 习. 虽然这两门课都有非常经典的教材供参考，但是讲授难度还是比 较大——既需要兼顾数学原理和动手实践，又需要兼顾经典方法和前 沿成果. 特别地，深度学习更多是各种方法、技术和应用场景的荟 萃，缺乏一条清晰的脉络将知识点串联起来. 相对而言，强化学习的 数学脉络清晰且较为具体，因为它建立在马尔可夫决策过程基础上， 而贝尔曼方程定义了问题求解的最优性准则. 然而，强化学习在实践 上又不如深度学习有那么丰富的开源平台."
+  },
+  {
+   "title": "Reinforcement Learning: Theory and Python Implementation | rl-book",
+   "url": "https://zhiqingxiao.github.io/rl-book",
+   "snippet": "**Features**"
+  },
+  {
+   "title": "Mathematical Foundations of Reinforcement Learning",
+   "url": "https://ytx-readings.github.io/AI/books/mathematics/Mathematical%20Foundations%20of%20Reinforcement%20Learning.pdf",
+   "snippet": "# **Mathematical Foundations of Reinforcement Learning**"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://link.springer.com/book/10.1007/978-981-97-3944-8",
+   "status": 200,
+   "text": "Mathematical Foundations of Reinforcement Learning | Springer Nature Link Skip to main content Advertisement Log in Menu Find a journal Publish with us Track your research Search Saved research Cart Home Textbook Mathematical Foundations of Reinforcement Learning Textbook © 2025 Save textbook View saved research Accessibility information Overview Authors: Shiyu Zhao ORCID: https://orcid.org/0000-0003-3098-8059 0 Shiyu Zhao School of Engineering, Westlake University, Hangzhou, China View author publications Search author on: PubMed Google Scholar Offers a friendly mathematical intro to reinforcement learning for thorough and swift understanding Covers coherent and systematic content including fundamental concepts, basic problems, and classic algorithms Includes a wealth of examples to help illustrate the topics discussed 30k Accesses 43 Citations 3 Altmetric This is a preview of subscription content, log in via an institution to check access. Access this book Log in via an institution Subscribe and save Springer+ from €37.37 /Month Receive 10 units per month Download 1 article/chapter for 1 unit Get selected eBooks for 7 units Cancel anytime View plans Buy Now eBook EUR 71.68 Price includes VAT (China (P.R.)) Available as PDF Read on any device Instant download Own it forever Buy eBook Softcover Book EUR 59.99 Price excludes VAT (China (P.R.)) Compact, lightweight edition Free shipping worldwide - view details Buy Softcover Book Hardcover Book EUR 84.99 Price excludes VAT (China (P.R.)) Durable hardcover edition Free shipping worldwide - view details Buy Hardcover Book Tax calculation will be finalised at checkout Licence this eBook for your library Learn about institutional subscriptions Other ways to access Licence this eBook for your library Institutional subscriptions About this book This book provides a mathematical yet accessible introduction to the fundamental concepts, core challenges, and classic reinforcement learning algorithms. It aims to help readers understand the theoretical foundations of algorithms, providing insights into their design and functionality. Numerous illustrative examples are included throughout. The mathematical content is carefully structured to ensure readability and approachability. The book is divided into two parts. The first part is on the mathematical foundations of reinforcement learning, covering topics such as the Bellman equation, Bellman optimality equation, and stochastic approximation. The second part explicates reinforcement learning algorithms, including value iteration and policy iteration, Monte Carlo methods, temporal-difference methods, value function methods, policy gradient methods, and actor-critic methods. With its comprehensive scope, the book will appeal to undergraduate and graduate students, post-doctoral researchers, lecturers, industrial researchers, and anyone interested in reinforcement learning. Similar content being viewed by others Introduction to Reinforcement Learning Chapter © 20"
+  },
+  {
+   "url": "https://link.springer.com/book/10.1007/978-981-19-4933-3",
+   "status": 200,
+   "text": "Reinforcement Learning: Theory and Python Implementation | Springer Nature Link Skip to main content Advertisement Log in Menu Find a journal Publish with us Track your research Search Saved research Cart Home Book Reinforcement Learning Theory and Python Implementation Book © 2024 Save book View saved research Accessibility information Overview Authors: Zhiqing Xiao ORCID: https://orcid.org/0000-0001-5207-638X 0 Zhiqing Xiao Beijing, China View author publications Search author on: PubMed Google Scholar Introduces not only algorithms and mathematical theory behind them, but also implementation details and usage examples Covers both classical and modern RL algorithms, including algorithms for large models such as PPO, RLHF, PbRL, and IRL Provides coding examples in all chapters, and all deep RL implementations have both TensorFlow and PyTorch versions 43k Accesses 14 Citations 1 Altmetric This is a preview of subscription content, log in via an institution to check access. Access this book Log in via an institution Subscribe and save Springer+ from €37.37 /Month Receive 10 units per month Download 1 article/chapter for 1 unit Get selected eBooks for 7 units Cancel anytime View plans Buy Now eBook EUR 50.28 Price includes VAT (China (P.R.)) Available as PDF Read on any device Instant download Own it forever Buy eBook Softcover Book EUR 59.99 Price excludes VAT (China (P.R.)) Compact, lightweight edition Free shipping worldwide - view details Buy Softcover Book Hardcover Book EUR 79.99 Price excludes VAT (China (P.R.)) Durable hardcover edition Free shipping worldwide - view details Buy Hardcover Book Tax calculation will be finalised at checkout Licence this eBook for your library Learn about institutional subscriptions Other ways to access Licence this eBook for your library Institutional subscriptions About this book Reinforcement Learning: Theory and Python Implementation is a tutorial book on reinforcement learning, with explanations of both theory and applications. Starting from a uniform mathematical framework, this book derives the theory of modern reinforcement learning systematically and introduces all mainstream reinforcement learning algorithms such as PPO, SAC, and MuZero. It also covers key technologies of GPT training such as RLHF, IRL, and PbRL. Every chapter is accompanied by high-quality implementations, and all implementations of deep reinforcement learning algorithms are with both TensorFlow and PyTorch. Codes can be found on GitHub along with their results and are runnable on a conventional laptop with either Windows, macOS, or Linux. This book is intended for readers who want to learn reinforcement learning systematically and apply reinforcement learning to practical applications. It is also ideal to academical researchers who seek theoretical foundation or algorithm enhancement in their cutting-edge AI research. Similar content being viewed by others Introduction to Reinforcement Learning Chapter © 2021 Accelerating deep rein"
+  }
+ ]
+}

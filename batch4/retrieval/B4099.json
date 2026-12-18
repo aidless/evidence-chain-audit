@@ -1,0 +1,25 @@
+{
+ "id": "B4099",
+ "query": "只要一行推理代码（one-line inference hack），就能让任意冻结 AI 模型“思考两次”。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D003",
+   "url": "https://cryptowatchdesk.com/news/certik-hack3d-2026-record-9-62-billion-losses-850-incidents-binance-two-thirds-exploits-7-76-billion-wallet-compromises-981-million",
+   "score": 31.199,
+   "excerpt": "CertiK: record $9.62B crypto hack losses in 2026 Skip to content Markets BTC 45,231.78 ▲ 1.52% up ETH 1,449.38 ▲ 5.12% up SOL 56.37 ▲ 3.26% up XRP 0.7724 ▲ 4.91% up BNB 438.41 ▲ 1.34% up Friday, 18 December 2026 Independent crypto journalism Crypto Watch Desk Subscribe Crypto Watch Desk Front page Bitcoin Ethereum Altcoins DeFi Guides Authors About Subscribe Search news and guides Search Front page Bitcoin Ethereum Altcoins DeFi Guides Authors About Contact Newsletter Saved articles Bitcoin 15 December 2026 CertiK counts a record $9.62B in 2026 crypto hack losses Valid signatures on invalid requests. That is how CertiK describes the year's biggest thefts. Hyun-woo Baek 4 min read Listen Share Key findings CertiK counted $9,615,728,882 in gross losses across 850 incidents from 1 January to 14 December, up 149.3% from $3.86 billion across 799 incidents in 2025. The 29 October Binance incident was about two-thirds of the total. Without the largest incident in each year, losses rose 33.9%, from $2.41 billion to $3.23 billion. Exploits cost $7.76 billion across 521 incidents, or 80.7% of the total. Compromised wallets and private keys cost $981.8 million across 142 incidents, against 77 incidents and $598.0 million in 2025. More than $3.3 billion was frozen or returned, most of it after Binance. CertiK, a blockchain security firm, published the 2026 edition of its Hack3D report on T"
+  },
+  {
+   "doc_id": "D043",
+   "url": "https://arxiv.org/html/2211.17192",
+   "score": 27.012,
+   "excerpt": "Fast Inference from Transformers via Speculative Decoding Report GitHub Issue × Title: Content selection saved. Describe the issue below: Description: Submit without GitHub Submit in GitHub arXiv is now an independent nonprofit! Learn more × Back to arXiv Why HTML? Report Issue Back to Abstract Download PDF Abstract 1 Introduction 2 Speculative Decoding 2.1 Overview 2.2 Standardized Sampling 2.3 Speculative Sampling 3 Analysis 3.1 Number of Generated Tokens 3.2 Calculating α \\alpha 3.3 Walltime Improvement 3.4 Number of Arithmetic Operations 3.5 Choosing γ \\gamma 3.6 Approximation Models 4 Experiments 4.1 Empirical Walltime Improvement Setup Results 4.2 Empirical α \\alpha Values GPT-like (97M params) LaMDA (137B params) 5 Related work 6 Discussion References A Appendix A.1 Correctness of Speculative Sampling A.2 Speculative Sampling vs. Rejection Sampling A.3 Theoretical Predictions vs. Empirical Runtimes A.4 Application to Beam Search A.5 Lenience License: CC BY 4.0 arXiv:2211.17192v2 [cs.LG] 18 May 2023 Fast Inference from Transformers via Speculative Decoding Yaniv Leviathan Affiliation: Google Research, Mountain View, CA, USA Correspondence to: leviathan@google.com Matan Kalman Affiliation: Google Research, Mountain View, CA, USA Yossi Matias Affiliation: Google Research, Mountain View, CA, USA Abstract Inference from large autoregressive models like Transformers is slow - "
+  },
+  {
+   "doc_id": "D041",
+   "url": "https://arxiv.org/html/2602.14759",
+   "score": 22.569,
+   "excerpt": "INNER LOOP INFERENCE FOR PRETRAINED TRANSFORMERS: UNLOCKING LATENT CAPABILITIES WITHOUT TRAINING Report GitHub Issue × Title: Content selection saved. Describe the issue below: Description: Submit without GitHub Submit in GitHub arXiv is now an independent nonprofit! Learn more × Back to arXiv Why HTML? Report Issue Back to Abstract Download PDF Abstract I Introduction II Methodology II-A Naive Looping II-B Regularized Looping Naive looping (special case) Uniform Moving average Auto-alignment III Experimental setup III-A Model III-B Datasets IV Experimental Results IV-A Assessing the naive looping method IV-B Layer Selection (ablation) IV-C Main Results IV-D Latent Trajectories Visualization V Conclusion VI Acknowledgements References License: CC BY 4.0 arXiv:2602.14759v2 [cs.LG] 02 Mar 2026 INNER LOOP INFERENCE FOR PRETRAINED TRANSFORMERS: UNLOCKING LATENT CAPABILITIES WITHOUT TRAINING Jonathan Lys, Vincent Gripon, Bastien Pasdeloup, Axel Marmoret Affiliation: IMT Atlantique, Lab-STICC, UMR CNRS 6285, Brest, France name.surname@imt-atlantique.fr Lukas Mauch, Fabien Cardinaux, Ghouthi Boukli Hacene Affiliation: Sony Europe Ltd. Stuttgart Technology Center, EUREC, Germany Name.Surname@sony.com Abstract Deep Learning architectures, and in particular Transformers, are conventionally viewed as a composition of layers. These layers are actually often obtained as the sum of two contr"
+  }
+ ]
+}

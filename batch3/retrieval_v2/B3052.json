@@ -1,0 +1,25 @@
+{
+ "id": "B3052",
+ "query": "它是一个能连续自主做科研实验的 Research Agent。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D049",
+   "url": "https://github.com/HKUSTDial/Supervisor-Skills",
+   "score": 20.516,
+   "excerpt": "lls skills .gitignore .gitignore CHANGELOG.md CHANGELOG.md CONTRIBUTING.md CONTRIBUTING.md LICENSE LICENSE README.en.md README.en.md README.md README.md llms.txt llms.txt requirements-lint.txt requirements-lint.txt View all files Repository files navigation README Contributing License More items Supervisor-Skills: 将博导十年科研经验，炼化为你的 AI 副导师。 English · 中文 想让日常用的 Agent 带着 Supervisor-Skills 干活，还把每一步背后的科研判断讲给你？欢迎使用 Ducktor / DeepSeek-Ducktor 。 📰 News [2026-11-05] 🚀 Supervisor-Skills 的 Agent 原生完全体来了！ Ducktor （Claude Code / Codex）与 DeepSeek-Ducktor 正式发布！它以 Supervisor-Skills 为底座，从“手动调单个 Skill”升级为全程陪伴的原生插件：只需敲一次 /duck on ，Agent 不仅能带着博导的科研方法论替你干活，还会把每一步背后的科研判断讲给你听——既让 Agent 更好用，又让你不沦为“只点确认的工具人”。 [2026-09-21] 🤝 Supervisor-Skills 与 百度 达成合作，作为专家深度嵌入 库库AI 平台，以「 计算机科研专家 骆教授 」的形象呈现。 [2026-07-15] 🤝 团队与 豆包 达成合作，Supervisor-Skills 正式作为 豆包·办公模式 的核心科研技能完成部署，驱动「 科研评估 」与「 学术创作 」两大官方能力，将本项目沉淀的科研方法论带给亿级用户。 [2026-07-10] 🚀 v2.1 ：新增 paper-writer （证据门控的论文正文写作）、 paper-polish （忠于原意的语言润色）、 deep-research （综述级文献调研）三个技能； intro-drafter 升级为正文输出；评估与评审技能引入学科范式路由。详见 CHANGELOG 。 [2026-07-03] 🎤 受邀在 2026 中国智能体大会 Skill 会场进行分享。 [2026-07-03] 🧩 新增 drawio-reconstruction 技能：参考图一键重建为可编辑 Draw.io。 [2026-05-21] ⭐ GitHub Star 突破 1,000 （发布第 32 天）。 [2026-04-19] 🎉 项目发布：七个锚点技能覆盖论文全生命周期，配套 handbook 系统课程。 为什么做这个项目？ 大家好，我是 骆昱宇 ，香港科技大学（广州）的助理教授。从自己读博到指导学生，我反复看到一个场景：许多才华横溢的研究生，在踏入科研大门时，常常被相似的困境所困扰： 理论与实践脱节 ：读了再多\"科研指南\"，面对自己的课题时，依旧不知如何下笔。 指导资源稀缺"
+  },
+  {
+   "doc_id": "D024",
+   "url": "https://thatsneural.com/en/news/deep-agents-used-open-weight-models-to-design-protein-binders",
+   "score": 13.862,
+   "excerpt": "Deep Agents used open-weight models to design protein binders — That's Neural That's Neural AI news, explained Model catalog All topics Models Agents Tools Research Industry RSS That's Neural Agents Deep Agents used open-weight models to design protein binders Read in EN ES PT Agents Deep Agents used open-weight models to design protein binders LangChain reports 30 runs across five protein targets. The designs scored promisingly on simpler targets, but have not been tested in a lab. 15.12.2026 Published on That's Neural LangChain reports that its Deep Agents system, running the open-weight models Kimi K3 and GLM-5.3, produced promising computational scores for protein-binder designs across five targets. The designs have not been tested in a wet lab, and a high score does not establish that a binder will work. Protein minibinders are engineered to attach to target proteins, with potential uses including antibiotics, antivenoms, biomarker sensors and cancer treatments. Designing and testing them can take specialists months and cost hundreds of thousands of dollars, prompting research into agents that coordinate the process. The team selected TREM2 and BHRF1, two small single-subunit proteins; EGFR, a large protein; and the multimeric proteins VEGF-A and TNF-α. For each target, it ran both models three times. Each run had 24 hours to design 30 binders, making 30 runs in total. AWS"
+  },
+  {
+   "doc_id": "D037",
+   "url": "http://www.tup.tsinghua.edu.cn/booksCenter/book_11491001.html",
+   "score": 13.718,
+   "excerpt": "智慧教学平台 文泉智造 智能制造方向教学、科研、 人才培养的一站式综合服务平台 智能制造知识服务平台 为智能制造领域提供一站式服务的 专业知识库和智能体 Sciopen 科技期刊国际化数字出版平台 首 页 图 书 期 刊 数字出版 海外合作 关于我们 产品矩阵 EN 关于我们 董事长致辞 出版社简介 企业荣誉 人才招聘 联系我们 新闻资讯 党建风采 企业活动 服务支持 授权书查询 招标公告 + 教师申领样书 首页 > 图书 > 图书详情 --> --> AI智能体核心技术剖析与实践 本书系统剖析AI智能体构建原理，涵盖RAG、提示词、认知架构、微调等关键技术，助你打造真正能落地的智能Agent！ 作者：李国江 定价：99元 印次：1-1 ISBN：9787302725589 出版日期：2026.09.01 印刷日期：2026.08.20 图书责编：赵军 图书分类：零售 电子书 在线购买 京东 天猫 电子书 分享 内容简介 作者简介 前言序言 资源下载 查看详情 查看详情 查看详情 随着AI智能体技术的发展，人工智能正从被动响应的“知识生成者”，逐步向具备感知、规划、执行与反馈能力的“自主行动者”实现跨越式演进，深刻重塑各行业的生产力范式。《AI智能体核心技术剖析与实践》立足理论与实践双重维度，系统性拆解AI智能体核心技术体系，为读者提供从基础理论到产业落地的完整知识框架与可遵循的实战指南。 《AI智能体核心技术剖析与实践》以Transformer架构为起点，系统梳理以GPT系列为代表的大语言模型（LLM）的技术发展脉络，深入剖析AI智能体的核心构建模块，并分析Function Calling（函数调用）、MCP等关键技术在Agent能力实现中的作用。同时，《AI智能体核心技术剖析与实践》聚焦工程实践，重点讲解LangChain、LangGraph、AutoGen等主流Agent开发框架，并结合企业级知识问答等典型场景，引导读者掌握生产级智能体的完整构建方法；在此基础上，进一步探讨多智能体协作机制、通信协议以及大模型微调与对齐等关键技术，并展望AI智能体对SaaS生态及企业软件体系的重塑趋势。 《AI智能体核心技术剖析与实践》内容兼顾技术原理与实践价值，适合开发者、产品经理及技术负责人阅读。《AI智能体核心技术剖析与实践》清晰地梳理了智能体技术演进路线图与实战方案，助力读者把握行业趋势，抢占智能体技术发展的先机。 李国江，毕业于东北林业大学计算机科学与技术专业。先后任职于百度、猎豹移动、好未来、掌阅科技等互联网企业，历任资深研发工程师、开发主管等岗位。拥有十余年行业从业经验，对 Python、Java、Golang、大数据、AI、大模型、智能体、Vibe Coding、工作流等技术有着深入研究。撰写的大模型相关文章荣获 ITPUB?IT 新媒体影响力年度优秀文章奖，同时获评阿里云开发者社区专家博主。 前 言 为什么要写这本书 2025年被业界公认为“AI Agent爆发元年”。从GPT-3论文中展示的惊人少样本能力，到ChatGPT引爆全民对话热潮，再到AI Agent能够自主调用工具、规划行程、编写代码，甚至完成一个完整的商业闭环——一路演进之下，我意识到，一场深刻的技术变革已然到来。人工智能不再只是回答问题的“大脑”，而是正在生长出能够感知并改变世"
+  }
+ ]
+}

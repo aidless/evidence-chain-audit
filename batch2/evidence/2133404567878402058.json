@@ -1,0 +1,57 @@
+{
+ "tweet_id": "2133404567878402058",
+ "screen": "facaishijia",
+ "query": "40 多个 Agent 都能装的 7 个 AI Skill，值不值得抄作业？  可以看看中文博主“数字生命卡兹克”的答案。  他把自己每天在用的 7 个 Skill 整理开源了：KKKKhazix/khazix-skills，Python 周榜第 18，23,907 Star。  7 个 Skill 各管一件事：  agent-cast：让当前助手叫上电脑里其他 AI https://t.co/9nZ5DBkjgE",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T15:04:17+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GitHub - KKKKhazix/khazix-skills: 数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents · GitHub",
+   "url": "https://github.com/KKKKhazix/Khazix-Skills",
+   "snippet": "## 📋 目录"
+  },
+  {
+   "title": "GitHub - KKKKhazix/khazix-skills: 数字生命卡兹克开源的 AI Skills 合集 | Agent Skills: leader（帮你定义目标）, neat-freak 洁癖, hv-analysis, khazix-writer & more — Claude Code, Codex & 40+ agents · GitHub",
+   "url": "https://github.com/KKKKhazix/khazix-skills",
+   "snippet": "# KKKKhazix/khazix-skills"
+  },
+  {
+   "title": "GitHub - KKKKhazix/khazix-skills: 数字生命卡兹克开源的 AI Skills 合集 | Agent Skills: leader（帮你定义目标）, neat-freak 洁癖, hv-analysis, khazix-writer & more — Claude Code, Codex & 40+ agents · GitHub",
+   "url": "https://github.com/kkkkhazix/khazix-skills",
+   "snippet": "# kkkkhazix/khazix-skills"
+  },
+  {
+   "title": "数字生命卡兹克开源7个AI Skill：2.3万星背后，是每天真的在用的工具 | khazix-skills – GitHub 精选解读",
+   "url": "https://github.zuobiaodaohang.com/khazix-skills",
+   "snippet": "# 数字生命卡兹克开源7个AI Skill：2.3万星背后，是每天真的在用的工具 | khazix-skills"
+  },
+  {
+   "title": "KKKKhazix/khazix-skills/README.en.md",
+   "url": "https://github.com/KKKKhazix/khazix-skills/blob/main/README.en.md",
+   "snippet": "[中文](./README.md) · **English**"
+  },
+  {
+   "title": "Khazix Skills: 7 agent skills for Claude Code, Codex · Draftship",
+   "url": "https://draftship.dev/news/khazix-skills-7-open-agent-skills-for-claude-code-and",
+   "snippet": "# Khazix Skills: 7 open agent skills for Claude Code and Codex"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/KKKKhazix/Khazix-Skills",
+   "status": 200,
+   "text": "GitHub - KKKKhazix/khazix-skills: 数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} KKKKhazix khazix-skills Repository navigation Code Issues 9 ( 9 ) Pull requests 11 ( 11 ) Actions Security and quality Insights More items khazix-skills Public Notifications You must be signed in to change notification settings Fork 2.5k ( 2.5k ) Star 24k ( 24k ) You must be signed in to star a repository About 数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents Topics agent-skills ai-agents claude claude-code codex developer-tools llm skills vibe-coding Resources Readme MIT license Activity Stars 24.0k stars Watchers 119 watching Forks 2.5k forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 98 Commits 98 Commits Folders and files Name Name Last commit message Last commit date .claude-plugin .claude-plugin .github/ workflows .github/ workflows agent-cast agent-cast aihot aihot hv-analysis hv-analysis khazix-writer khazix-writer leader leader neat-freak neat-freak scripts scripts storag"
+  },
+  {
+   "url": "https://github.com/KKKKhazix/khazix-skills",
+   "status": 200,
+   "text": "GitHub - KKKKhazix/khazix-skills: 数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} KKKKhazix khazix-skills Repository navigation Code Issues 9 ( 9 ) Pull requests 11 ( 11 ) Actions Security and quality Insights More items khazix-skills Public Notifications You must be signed in to change notification settings Fork 2.5k ( 2.5k ) Star 24k ( 24k ) You must be signed in to star a repository About 数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents Topics agent-skills ai-agents claude claude-code codex developer-tools llm skills vibe-coding Resources Readme MIT license Activity Stars 24.0k stars Watchers 119 watching Forks 2.5k forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 98 Commits 98 Commits Folders and files Name Name Last commit message Last commit date .claude-plugin .claude-plugin .github/ workflows .github/ workflows agent-cast agent-cast aihot aihot hv-analysis hv-analysis khazix-writer khazix-writer leader leader neat-freak neat-freak scripts scripts storag"
+  },
+  {
+   "url": "https://github.com/kkkkhazix/khazix-skills",
+   "status": 200,
+   "text": "GitHub - KKKKhazix/khazix-skills: 数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} KKKKhazix khazix-skills Repository navigation Code Issues 9 ( 9 ) Pull requests 11 ( 11 ) Actions Security and quality Insights More items khazix-skills Public Notifications You must be signed in to change notification settings Fork 2.5k ( 2.5k ) Star 24k ( 24k ) You must be signed in to star a repository About 数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents Topics agent-skills ai-agents claude claude-code codex developer-tools llm skills vibe-coding Resources Readme MIT license Activity Stars 24.0k stars Watchers 119 watching Forks 2.5k forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 98 Commits 98 Commits Folders and files Name Name Last commit message Last commit date .claude-plugin .claude-plugin .github/ workflows .github/ workflows agent-cast agent-cast aihot aihot hv-analysis hv-analysis khazix-writer khazix-writer leader leader neat-freak neat-freak scripts scripts storag"
+  }
+ ]
+}

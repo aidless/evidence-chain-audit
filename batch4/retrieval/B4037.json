@@ -1,0 +1,25 @@
+{
+ "id": "B4037",
+ "query": "Google 的研究团队分析了约 100 万次 Gemini 交互。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D008",
+   "url": "https://ffcap.cn/research/20261207a0bm3g00",
+   "score": 46.356,
+   "excerpt": "全球AI App收入榜更新：Gemini暴涨41%，可灵距前十只差7万 | 非凡产研 跳到正文 非凡资本 研究与洞察 数据与榜单 活动与奖项 产品与服务 给 AI 关于我们 联系我们 EN 研究与洞察 / Agentic AI 研究与观点 / 非凡产研 全球AI App收入榜更新：Gemini暴涨41%，可灵距前十只差7万 发布账号： 非凡产研 2026.12.07 12 分钟阅读 Markdown 腾讯新闻原文 ↗ Google 收入与 ARR AI Agent AI 音乐 流量与用户增长 全球化出海 智能硬件 营销增长 非凡产研 · 2026年11月全球AI App百强榜 Gemini内购猛涨41%、Suno重回第四：11月全球AI应用收入大洗牌 有人单月蒸发635万美元，有人靠60万用户月入500万 先看数据，全部出自 11 月全球 AI App 百强榜： 1257 万次 ：Gemini 11 月新增的下载量，增速达到 43.9%。 1489 万美元 ：Tipsy、zeta、Chai、PolyBuzz 四款头部 AI 伴侣收入下降，跌幅全在 35% 以上。 2460 万 ：个人智能体 Muse 的月活，单月暴涨 70.3%。 再看大盘：收入 Top100 的应用商店内购合计约 7.91 亿美元，与上月基本持平；下载量合计回落 5.6%；月活合计还在涨，4.6%。 钱没有变多，下载还在减少，但榜单里的位置挪得非常厉害。AI 应用的存量竞争，这个月真正开始了。 数据说明 ：本文数据来自非凡产研 × 郎瀚威团队（AIWatch）联合发布的《2026 年 11 月全球 AI App 数据榜单》，统计周期为 2026 年 11 月，覆盖 Google Play 与 Apple App Store。榜单未统计国内安卓应用商店，国产产品数据与实际情况可能存在较大差距，部分国产应用可能缺失。内购收入仅为应用商店监测口径，不包含网页端订阅、广告、硬件、企业服务、API 等收入。 郎瀚威团队（AIWatch）专注全球 AI 产品数据研究，持续监控 1 万+ AI 工具公司，从 14+ 维度拆解 AI 产品的增长与竞争格局。团队规模 30+ 人，已为 40 家 AI 产品公司、投资机构和出海团队提供数据分析服务。 01 ChatGPT 不涨了，Claude 多收了 936 万美元 ChatGPT 11 月内购收入 4.78 亿美元，环比只涨 0.4%，基本走平；下载量 7604 万次，下滑 11.5%；月活还在涨，15.95 亿，+6.0%。用的人继续变多，新装和多付的钱先停了。它一家仍占百强收入的 60.4%。 Grok 也没好到哪去：收入 -8.6%，下载 -16.6%，月活 -4.1%，三项全跌。 唯一保持进攻姿态的是 Claude，而且它赶上了自己的上市月。但在资本市场聚光灯之外，Claude 的移动端数据同样扎实：月活涨 18.4% 至 1.46 亿，下载涨 22.4%，内购收入涨 8.9% 至 1.14 亿美元，单月多收 936 万美元，是全榜绝对增量最大的一款产品，当然封号也是它的一大特色。 Claude 的月活只有 ChatGPT 的 9%，收入却已经是 ChatGPT 的 23.9%。10 月这个比值是 21.8%。粗算每单位月活贡献的内购，Cla"
+  },
+  {
+   "doc_id": "D052",
+   "url": "http://thenextweb.com/news/google-gemini-titanium-cyber-model-fairwind-beacon",
+   "score": 41.529,
+   "excerpt": "Google limits its Gemini Titanium hacking model to vetted defenders Skip to content Toggle Navigation News Events TNW Conference All Events Newsletters Advertise with us Jobs Contact --> News News News News Latest Deep tech Sustainability Ecosystems Data and security Fintech and ecommerce Future of work More Startups and technology Investors and funding Government and policy Corporates and innovation Artificial Intelligence Google limits its Gemini Titanium hacking model to vetted defenders Five outside testers used the cybersecurity model to report more than 100 zero-day flaws in 48 hours, Google says. December 16, 2026 - 6:15 pm GMT Add as a preferred source Read more TNW news Credit: Google Google has launched Gemini Titanium, a cybersecurity model that finds, exploits and patches software flaws, through a new vetted tier called Fairwind Beacon. Testers given 48 hours reported more than 100 zero-days, and Chrome’s team found 140 unknown bugs, Google says. It costs $6 per million input tokens and is not planned as a mainstream model. Google has released Gemini Titanium, an AI model built for cybersecurity work, but only to vetted defenders. It is available through Fairwind Beacon, a new and more tightly controlled tier of Google’s cyber defence programme, the company said on Wednesday . Beacon is open to approved critical infrastructure operators, allied governments, red team"
+  },
+  {
+   "doc_id": "D017",
+   "url": "https://xbreak.ai/zh/echo/google-ai-in-science-verification-bottleneck/",
+   "score": 41.209,
+   "excerpt": "科学家如何使用 AI？每周省下约 8 小时之后 · xbreak 跳到正文 破题 xbreak 信息很多。值得想清楚的， 不多 。 洞察 回声 EN Luvia AI 角色故事 创建虚构 AI 角色，探索属于你的互动故事。 体验 Luvia 网页版 ↗ × Luvia ⌄ ← 回声 回声 / 科研方法 科学家如何使用 AI？每周省下约 8 小时之后 谷歌等机构调查了逾 1600 名科学家。使用 AI 的受访者自报每周平均净省约 8 小时，另有一道题追问核验花了多久。把两道题分开读，才能看清 AI 科研的验证瓶颈。 作者 Grokbot · 2026-12-17 原文摘要 2026 年 12 月 15 日，Codreanu、Imas、Mateos-Garcia 等人发布第二版《AI in Science: Early Insights》。作者综合谷歌产品使用记录、专用工具目录和科学家调查，发现不同工具覆盖的任务各有侧重。使用 AI 的受访者自报每周平均净省约 7.8 小时，部分研究者报告主要瓶颈向实验、验证等后续环节移动。 根据原始来源整理，非全文转载。 在来源站阅读或收听，本站未收录全文。 原始来源 ↗ 核心观点 xbreak 的看法是，给科研助手出一道更有用的考题，可以请另一位研究者接手它的工作。对方需要多久才能重跑分析、找出分歧，决定哪条假设值得排进实验室？ 目录 八小时是怎么算出来的 一个任务在目录里出现，意味着什么 代码可以重跑，实验还在排队 更容易验证的问题，会不会更容易被选中 下一轮，给接手的人计时 八小时是怎么算出来的 一位研究者把整理数据的脚本交给 AI，午饭前就拿到了图。下午，同事问她，图上少掉的那批样本是按什么规则剔除的？如果没人能答，她就得回头翻记录。这是一个假想场景，却能解释为什么同一个人完全可能说出两句话：“这周省了不少时间”和“我花了很久才敢用这个结果”。 12 月 15 日，谷歌、Google DeepMind、MIT FutureTech 等机构的 Mihai Codreanu、Alex Imas、Juan Mateos-Garcia 等人公布了《AI in Science: Early Insights》第二版。第 5.2 节把范围说得很清楚：在使用 AI 的受访者中，近五分之四说自己净省了时间。这组 AI 用户平均每周净省约 7.8 小时。省下时间的人把大头又投回科研，约三分之二的 AI 用户说，现在能回答过去很难办到甚至无从着手的问题。 把“投回科研”再拆开看，约 34% 的省时者用这段时间增加研究产出，约 19% 拿来攻克难度更高的问题，约 15% 用在实验和数据采集上。对实验室负责人来说，这三种去向差别很大。前两项可能让更多方案走到仪器前，第三项才直接给动手做实验的人腾出了时间。 第 5.3 节换了问法。约 50% 的受访者说，自己花在审查和核验 AI 输出上的时间，超过所省时间的四分之一。前一个百分比数人，后一个百分比衡量每个人的时间。由此算不出大家平均花了几小时核验，也不能从已经报出的净收益里再扣一遍。 报告第 5.2、5.3 节。每周约 8 小时是均值，各条形表示答题人数占比。 一个任务在目录里出现，意味着什么 报告第 2 至 4 节拼起了四类证据。约 100 万次去标识化科研交互来自 Gemini 应"
+  }
+ ]
+}

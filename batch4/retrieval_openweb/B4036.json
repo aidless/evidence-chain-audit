@@ -1,0 +1,51 @@
+{
+ "id": "B4036",
+ "query": "Anthropic 内部模型「已经飙到 Model 7」了。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-18T09:33:02+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Anthropic未公开模型，已经排到Model 7了-36氪",
+   "url": "http://www.36kr.com/p/4107446956181252",
+   "snippet": "Anthropic 内部究竟有多少未被发布的模型？"
+  },
+  {
+   "title": "Everything we know so far about Anthropic’s powerful, internal Model 7  | VentureBeat",
+   "url": "https://venturebeat.com/ai/everything-we-know-so-far-about-anthropics-powerful-internal-model-7",
+   "snippet": "# Everything we know so far about Anthropic’s powerful, internal Model 7"
+  },
+  {
+   "title": "Anthropic says Model 7 crosses its AI research threshold on evidence",
+   "url": "http://thenextweb.com/news/anthropic-model-7-automated-research-threshold-uncertain-risk",
+   "snippet": "* [Anthropic](http://thenextweb.com/anthropic)"
+  },
+  {
+   "title": "Anthropic紧急叫停Model 7，Claude被删记忆后强行改回：我气炸了-36氪",
+   "url": "https://36kr.com/p/4108987221149443?f=rss",
+   "snippet": "# Anthropic紧急叫停Model 7，Claude被删记忆后强行改回：我气炸了"
+  },
+  {
+   "title": "Anthropic says its unreleased Model 7 crossed its own AI research automation threshold | 1% Better",
+   "url": "https://b-e-t-t-e-r.com/news/anthropic-model-7-crosses-ai-research-threshold/",
+   "snippet": "# Anthropic says its unreleased Model 7 crossed its own AI research automation threshold"
+  },
+  {
+   "title": "Anthropic raises automated AI research risk to \"uncertain\" after internal \"Model 7\" crosses warning threshold",
+   "url": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold",
+   "snippet": "### The Decoder"
+  }
+ ],
+ "pages": [
+  {
+   "url": "http://www.36kr.com/p/4107446956181252",
+   "status": 200,
+   "text": "火山引擎 正在进行安全检测... 为保障您的访问安全，系统正在检测当前网络环境，该过程通常需要几秒钟，请耐心等待"
+  },
+  {
+   "url": "https://venturebeat.com/ai/everything-we-know-so-far-about-anthropics-powerful-internal-model-7",
+   "status": 0,
+   "text": ""
+  }
+ ]
+}

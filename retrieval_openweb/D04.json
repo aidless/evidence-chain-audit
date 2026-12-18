@@ -1,0 +1,51 @@
+{
+ "id": "D04",
+ "query": "这引发了 Anthropic 内部的争论：Claude 到底有没有真正意义上的好奇心？",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T14:22:17+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Sampling Is Not Curiosity: Why LLM Agents Should Investigate",
+   "url": "https://arxiv.org/html/2611.10501",
+   "snippet": "###### Abstract"
+  },
+  {
+   "title": "What Makes a Question Curious? Measuring Model Curiosity in Human-LLM Interactions",
+   "url": "https://arxiv.org/html/2610.33950",
+   "snippet": "Across four conversation datasets, we find that curiosity-oriented questions remain rare (17-28% of all questions), but are associated with more exploratory and epistemically rich subsequent user responses, with varying patterns across datasets. We further conduct a human study to evaluate the usefu"
+  },
+  {
+   "title": "Can Claude notice its own thoughts? The introspection study, explained",
+   "url": "https://newmindmuseum.com/interpretability/2026/11/claude-introspection-study-anthropic-explained",
+   "snippet": "Claude can sometimes notice what is happening inside it, but only sometimes. In a study published Oct. 29, 2025, Anthropic researchers planted concepts directly into Claude's internal activity and asked whether it noticed; Claude Opus 4.1, the best performer, detected the planted concept about 20% o"
+  },
+  {
+   "title": "Do LLMs Know Their Own Thoughts? Independent Researchers Contest Anthropic's Introspection Findings in Claude — The Machine Herald",
+   "url": "https://machineherald.io/article/2026-11/20-do-llms-know-their-own-thoughts-independent-researchers-contest-anthropics-introspection-findings-in-claude",
+   "snippet": "## Overview"
+  },
+  {
+   "title": "What Makes a Question Curious? Measuring Model Curiosity in Human-LLM Interactions",
+   "url": "https://arxiv.org/html/2610.33950v2",
+   "snippet": "Table [6](#A3.T6) shows model-wise variation of curiosity rates across datasets."
+  },
+  {
+   "title": "Claude can reason. Can it feel? | IBM",
+   "url": "https://www.ibm.com/think/news/claude-can-reason-can-it-feel",
+   "snippet": "# Claude can reason. Can it feel?"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://arxiv.org/html/2611.10501",
+   "status": 200,
+   "text": "Sampling Is Not Curiosity: Why LLM Agents Should Investigate Skip to main content Report GitHub Issue × Title: Content selection saved. Describe the issue below: Description: Submit without GitHub Submit in GitHub Why HTML? Report Issue Back to Abstract Download PDF Contents Reading mode Colour theme Abstract 1 Introduction 2 What Curiosity requires 2.1 Curiosity at the System Level 2.2 The Curiosity Tradition 2.3 Adapting the Framework to LLM Agents 3 The Curiosity Framework: Commitments for Curious LLM Agents ⧫ \\blacklozenge Curious Agents Example 4 Diagnosing Current Practice The wrong prediction target Memory mistaken for adaptation Externally-supplied inquiry direction What architectural engagement looks like 5 Alternative Views In-Context Learning (ICL) is Compression Progress Tool-using agents are interacting with the environment RL-finetuning encodes in weights 6 Research Directions 6.1 Open Problems Recognizing predictive components Within-episode measurement Combining with task reward Choosing what to predict 6.2 The path of the field forward 7 Conclusion References License: CC BY 4.0 arXiv:2611.10501v1 [cs.AI] 07 Nov 2026 Sampling Is Not Curiosity: Why LLM Agents Should Investigate Alfonso Amayuelas Affiliation: University of California, Santa Barbara Affiliation: Stanford University Piotr Piękos Affiliation: King Abdullah University of Science and Technology Correspondence: amayuelas@ucsb.edu Xin Eric Wang Affiliation: University of California, Santa Barbara William Yang Wang Affiliation: University of California, Santa Barbara Jürgen Schmidhuber Affiliation: King Abdullah University of Science and Technology Correspondence: amayuelas@ucsb.edu Alex Pentland Affiliation: Stanford University Abstract LLM agents are increasingly used for open-ended tasks, very common in research scenarios where they are required to explore, investigate, or act curiously. At inference time, an LLM is a fixed map from context to next-token distribution, the pretrained weights determine the function, and only its conditioning changes as context accumulates. Mechanisms like temperature, best-of-N, tree search, or RAG vary how the distribution is sampled or what it is conditioned on, but do not update the agent’s model of the environment. We argue that current LLM agents do not explore curiously; they explore stochastically. From how curiosity is understood in the RL literature, it requires a predictive structure over how the environment responds to the agent’s actions, which improves online from current interaction, drives action selection through its predicted improvement, and persists beyond the context window. Additionally, in its open-ended form, the agent should intrinsically originate what to investigate. Thus, we propose a framework defining curiosity in LLM agents, reserving the term for systems that satisfy it. In doing so, we identify the research directions its implementation opens up. Figure 1: Design of conceptual components for a curious agent "
+  },
+  {
+   "url": "https://arxiv.org/html/2610.33950",
+   "status": 200,
+   "text": "What Makes a Question Curious? Measuring Model Curiosity in Human-LLM Interactions Skip to main content Report GitHub Issue × Title: Content selection saved. Describe the issue below: Description: Submit without GitHub Submit in GitHub Why HTML? Report Issue Back to Abstract Download PDF Contents Reading mode Colour theme Abstract 1 Introduction 2 Related Work 3 Curiosity Data and Taxonomy 3.1 Data 3.2 Taxonomy Construction 4 How do LLMs Ask Questions in the Wild? 5 Downstream User Engagement and Curiosity 5.1 Causal-Motivated Robustness Analysis for Engagement 6 Towards Useful Model Curiosity 6.1 Human Study 6.2 Modeling Useful Curiosity 7 Lessons Learned and Actionable Takeaways 8 Conclusion References A Taxonomy A.1 Theoretical grounding A.2 Taxonomy Construction Extended A.3 Operationalization of Taxonomy and LLM Judge Details Human validation. A.4 Boundary Cases Between Curiosity Subtypes and/or Generic Questions Information-gap vs. task clarification. Exploratory-broadening vs. counterfactual-hypothetical. Information-gap vs. causal-explanatory. Exploratory-broadening vs. perspective-taking. Reflective-metacognitive vs. information-gap. Reflective-metacognitive vs. perspective-taking. B Dataset Details and Preprocessing C Q1 - Results C.1 Topic and Antecedent Analysis C.2 Model Analysis D Q2-Methods D.1 User-Side Curiosity and Engagement Proxies Rule-based engagement proxies. LLM-judged user curiosity. Interpretation. D.2 Modeling D.3 Matched Analysis Why matched observational analysis? D.4 Regression D.4.1 Regression Significance Testing D.5 LLM Judge Curiosity E Q2-Results E.1 Causal and Longitudinal Analyses- methodology and additional experiments E.2 Covariate Balance for Matched RQ2 Analysis E.3 Additional Causal Analysis Experiments and Results E.3.1 Curiosity Subtype. E.3.2 Multi-turn Persistence Longitudinal Analysis Multi-turn persistence and delayed human curiosity emergence analysis Subtype-specific trajectories E.3.3 Curiosity-Triggering Context E.3.4 Prior User Engagement and Epistemic Downstream Behavior E.3.5 Causal analysis results as empirical evidence for RQ3. F Q3 - Methods and Results F.1 Human Study F.1.1 Human Study Agreement F.1.2 Demographic Differences F.2 User Curiosity Modeling F.2.1 Regression Analysis F.3 Classifier stability F.4 Prompting Pilot for Curiosity-Oriented Questioning G Use of AI assistants H Reprodicibility License: CC BY 4.0 arXiv:2610.33950v2 [cs.CL] 05 Nov 2026 What Makes a Question Curious? Measuring Model Curiosity in Human-LLM Interactions Angana Borah Email: anganab@umich.edu Rachana Ramchandar Email: inair@umich.edu Inderjeet Nair Affiliation: University of Michigan - Ann Arbor, USA Email: mihalcea@umich.edu Rada Mihalcea Affiliation: University of Michigan - Ann Arbor, USA Email: rachramchandar10@gmail.com Affiliation: PES University, Bangalore, India Abstract Large language models increasingly act as partners in everyday communication. In these interactions, useful assistance may require n"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": "B3062",
+ "query": "它的自动发布能力可以直接把内容发到这六家平台。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:25:27+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GitHub - dreammis/social-auto-upload: 自动化上传视频到社交媒体：抖音、小红书、视频号、tiktok、youtube、bilibili · GitHub",
+   "url": "https://github.com/dreammis/social-auto-upload",
+   "snippet": "`social-auto-upload` 是一个面向内容创作者和运营者的多平台发布工具，提供统一 CLI 和供 Codex、OpenClaw、Claude Code 等 Agent 使用的 Skill。"
+  },
+  {
+   "title": "千面soso｜一键自动发布多个平台",
+   "url": "https://www.qianmian-so.com/",
+   "snippet": "# 一份素材，  "
+  },
+  {
+   "title": "多平台一键发布：抖音/小红书/B站/视频号/快手/百家号 - 智策矩阵",
+   "url": "https://zctd.tech/features/multi-platform-publish",
+   "snippet": "# 多平台一键发布"
+  },
+  {
+   "title": "发发蜂 - 自媒体多平台多账号一键发布管理工具 | 抖音 快手 小红书 视频号同步分发",
+   "url": "https://www.soeasyui.com/",
+   "snippet": "🐝 支持 38 个主流内容平台"
+  },
+  {
+   "title": "GitHub - gitcoffee-os/postbot: PostBot 内容同步助手 一款开源的多平台内容同步分发生产力工具。 支持将文章、笔记、动态、图片、视频、音频等内容，一键同步发布至主流媒体平台。覆盖微信/微博/今日头条/小红书/知乎/百家号/企鹅号/视频号/抖音/快手/哔哩哔哩（B站）等国内主流媒体平台，可轻松扩展兼容 X（Twitter）、Facebook、Instagram、T",
+   "url": "https://github.com/gitcoffee-os/postbot",
+   "snippet": "# gitcoffee-os/postbot"
+  },
+  {
+   "title": "社媒定时发布与排期工具 - SocialEcho",
+   "url": "https://www.socialecho.cn/product/publish",
+   "snippet": "智能发布"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/dreammis/social-auto-upload",
+   "status": 200,
+   "text": "GitHub - dreammis/social-auto-upload: 自动化上传视频到社交媒体：抖音、小红书、视频号、tiktok、youtube、bilibili · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} dreammis social-auto-upload Repository navigation Code Issues 56 ( 56 ) Pull requests 50 ( 50 ) Actions Projects Security and quality Insights More items social-auto-upload Public Sponsor Notifications You must be signed in to change notification settings Fork 3k ( 3k ) Star 17.6k ( 17.6k ) You must be signed in to star a repository About 自动化上传视频到社交媒体：抖音、小红书、视频号、tiktok、youtube、bilibili sap-doc.nasdaddy.com/ Topics agent-skills bilibili douyin tiktok xiaohongshu youtube Resources Readme MIT license Activity Stars 17.6k stars Watchers 96 watching Forks 3.0k forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 348 Commits 348 Commits Folders and files Name Name Last commit message Last commit date .github .github db db docs docs examples examples media media myUtils myUtils sau_backend sau_backend sau_commands sau_commands sau_frontend sau_frontend skills skills static static tests tests uploader uploader utils utils videos videos .dockerignore .dockerignore .gitignore .gitignore CHANGELOG.md CHANGELOG.md Dockerfile Dockerfile LICENSE LICENSE README.md README.md __init__.p"
+  },
+  {
+   "url": "https://www.qianmian-so.com/",
+   "status": 200,
+   "text": "千面soso｜自媒体一键多平台发布、矩阵发布与国内外素材采集 千面soso 首页 工作台 素材库 爆款采集 母版海报 发布图文 发布视频 媒体发布 国内外找素材， 多平台发内容。 图文、视频发往国内外平台，一篇长文可分发到多个媒体账号。 手机可采集和准备素材，电脑 Chrome 完成多平台发布。 支持浏览器多开矩阵发布 在独立 Chrome 环境中分别登录、发布，保留各自的登录状态。 查看多开教程 国内外素材采集 粘贴作品链接，预览视频或图集，保存后继续创作。 开始采集素材 国内素材 抖音 小红书 视频号 快手 B站 微博 美团 大众点评 海外素材 TikTok YouTube X Facebook Instagram 不同来源的内容类型与访问状态，以实际解析为准。请使用有权使用的素材。 一键发布到多个平台 图文、视频按国内和海外平台分批发布，海外文案可选中文或英文。 发布图文 发布视频 国内发布平台 抖音 小红书 视频号 快手 B站 微博 海外发布平台 TikTok X Facebook Instagram YouTube 媒体发布 备好标题、正文和封面，插件会把稿件填入所选媒体的编辑页。核对后，由你手动点击发布。 发布文章 媒体平台 百家号 头条号 搜狐号 网易号 知乎 企鹅号 查看全部媒体平台 收起平台列表 大鱼号 一点号 新浪财经头条 微博头条文章 B站专栏 简书 豆瓣日记 少数派 人人都是产品经理 CSDN博客 稀土掘金 博客园 51CTO博客 开源中国 阿里云开发者社区 腾讯云开发者社区 开始前，你可能想了解 可以采集哪些国内外素材？ 提供抖音、小红书、视频号、快手、B站、微博、美团、大众点评，以及 TikTok、YouTube、X、Facebook、Instagram 的图文与视频素材采集入口。 一键发布支持哪些平台？ 图文和视频支持抖音、小红书、视频号、快手、B站、微博及 TikTok、X、Facebook、Instagram、YouTube，发布台会按作品类型显示可选平台。长文章从「媒体发布」进入，在各平台核对后手动发布。 一个人怎么管理多个浏览器账号？ 一个人可根据账号和业务需要建立 A1 至 A100 共 100 个独立浏览器环境。为每个环境设置单独的本机数据目录，在其中登录对应账号，再按需切换环境发布。 平台账号和发布素材如何保护？ 直接在各目标平台的官方页面自主登录，平台账号密码无需提供给千面soso。每个浏览器环境使用独立数据目录，登录状态保存在用户自己的电脑上。使用本地直传时，用户自己的浏览器读取电脑上选中的图片或视频，并把用于发布的素材传给所选目标平台。 手机可以使用哪些功能？ 手机端提供素材采集、预览、处理和保存功能。电脑端提供多平台发布和浏览器矩阵管理。 服务协议 · 隐私政策 · 京ICP备2025141866号-4"
+  }
+ ]
+}

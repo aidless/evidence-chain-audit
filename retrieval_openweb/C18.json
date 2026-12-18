@@ -1,0 +1,51 @@
+{
+ "id": "C18",
+ "query": "中国密码学博士使用 Astra 6.3 发现三个破解离散对数问题的新算法。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T14:20:58+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GPT-6.3 Astra helps Chinese researcher devise theoretical attack on cryptography behind bitcoin",
+   "url": "https://stockanalysis.com/news/openai-model-theoretical-attack-bitcoin-cryptography/",
+   "snippet": "A researcher at China's Tsinghua University [says he used](https://kaiyizhang.com/articles/discrete-logarithms.html) the newest model from [OpenAI](https://stockanalysis.com/private/openai/) to find a new theoretical attack on the cryptography that protects bitcoin and much of the internet."
+  },
+  {
+   "title": "Chinese researcher uses OpenAI's GPT-6.3 Astra to build a cryptographic attack too slow to use",
+   "url": "https://cryptobriefing.com/researcher-gpt-6-3-astra-cryptographic-attack/",
+   "snippet": "Chinese researcher uses OpenAI’s GPT-6.3 Astra to build a cryptographic attack too slow to use"
+  },
+  {
+   "title": "Tsinghua Postdoc's ECDLP Algorithm Shakes… · AGI Hunt",
+   "url": "https://agihunt.info/en/story/1a27bad6a9d4f0f1220f137901c",
+   "snippet": "# Tsinghua Postdoc's ECDLP Algorithm Shakes Cryptography"
+  },
+  {
+   "title": "Researcher Claims GPT 6.3 Collaboration Yielded… · AGI Hunt",
+   "url": "https://agihunt.info/en/e/1a27e201e2a35d583a408e84064",
+   "snippet": "## Primary sources"
+  },
+  {
+   "title": "GPT 6.3 Astra helped find a faster elliptic-curve discrete log algorithm",
+   "url": "https://aibriefs.news/card/8bbf729c-3332-482c-9e44-af4ac3318f2a",
+   "snippet": "Analysis · [Policy](https://aibriefs.news/topic/safety-policy) · December 16, 2026"
+  },
+  {
+   "title": "นักวิจัยจีนใช้ GPT-6.3 Astra พัฒนาวิธีเจาะระบบ Bitcoin แบบใหม่เสร็จใน 10 ชั่วโมง โดยไม่ต้องใช้ควอนตัม - Siam Blockchain",
+   "url": "https://siamblockchain.com/2026/12/17/gpt-6-3-astra-ai-elliptic-curve-cryptography-bitcoin-attack/",
+   "snippet": "* นักคณิตศาสตร์ Kaiyi Zhang จากมหาวิทยาลัยชิงหวา ประเทศจีน เปิดเผยว่าใช้ GPT-6.3 Astra ของ OpenAI ช่วยพัฒนาวิธีโจมตีปัญหาทางคณิตศาสตร์เบื้องหลังระบบเข้ารหัส Elliptic Curve Cryptography (ECC) โดยใช้เวลาทำงานร่วมกับ AI ราว 10 ชั่วโมงจนได้แนวทางใหม่ในเชิงทฤษฎี"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://stockanalysis.com/news/openai-model-theoretical-attack-bitcoin-cryptography/",
+   "status": 200,
+   "text": "GPT-6.3 Astra helps Chinese researcher devise theoretical attack on cryptography behind bitcoin Skip to main content Help Log In Sign Up Home Watchlist Stocks Stock Screener Stock Exchanges By Country Comparison Tool Earnings Calendar Earnings Calls New By Industry Stock Lists Top Stocks Corporate Actions IPOs Recent IPOs IPO Calendar IPO Lockups IPO Statistics IPO News IPO Screener ETFs ETF Screener Comparison Tool New Launches ETF Providers Analysts News Trending Private Companies Technical Chart Fundamental Chart Market Movers Top Gainers Top Losers Most Active Premarket After Hours Market Heatmap Market Newsletter Stock Analysis Pro Tools Collapse Sign Up Log In Help Company News GPT-6.3 Astra helps Chinese researcher devise theoretical attack on cryptography behind bitcoin Editor: Kris Gunnars · Dec 16, 2026 2:04 PM ET Share Tsinghua University's main building in Beijing in June 2018. Photo by mpalis / depositphotos.com A researcher at China's Tsinghua University says he used the newest model from OpenAI to find a new theoretical attack on the cryptography that protects bitcoin and much of the internet. The method is too slow to threaten systems in use today. Kaiyi Zhang, a postdoctoral researcher, estimates that breaking a standard 256-bit key would take about 2¹⁵¹ steps. The best existing method needs about 2¹²⁸, or roughly 8 million times fewer. Zhang's paper, dated December 16, targets elliptic curve cryptography. Its security rests on a math problem that is meant to be too hard to solve: working out a private key from the public key that goes with it. Powerful quantum computers could one day solve that problem quickly. Zhang's method would run on ordinary computers, but it would beat the best existing method only on keys longer than 256 bits. The work has not been independently reviewed. Zhang set the goal, and OpenAI's Codex contributed much of the algorithm, the proofs and the writing. The paper's page says, \"As of this version, no part has been both checked and understood by a human.\" Software has checked a proof that an algorithm of this type exists. The specific speed Zhang claims has not been fully verified that way. Zhang ran Codex on GPT-6.3 Astra, which OpenAI released on December 11 . He says he had tried the same problems with several earlier GPT versions without substantial results. He also says his account was banned on December 15, and that he switched to another one to finish. He does not say why it was banned. Chris Peikert, a University of Michigan professor and member of the Cryptography Incident Review Group, told the Financial Times the result was \"not yet a practical attack\" but \"extremely strong\" in theory. He worries that AI could help refine such attacks until they work in practice. Philip Reiner, CEO of the Institute for Security and Technology, told the newspaper , \"Two papers in seven weeks now say there may be one, and AIs did much of the math.\" He was referring to a shortcut for breaking elliptic curve crypt"
+  },
+  {
+   "url": "https://cryptobriefing.com/researcher-gpt-6-3-astra-cryptographic-attack/",
+   "status": 200,
+   "text": "Chinese researcher uses OpenAI's GPT-6.3 Astra to build a cryptographic attack too slow to use Skip to content Crypto Bitcoin Ethereum Altcoins DeFi Stablecoins Regulation Security Stocks Prediction markets AI Tech Data API Newsletter System Light Dark Log in Create account Fear & Greed 8 Extreme Fear Crypto market $1.71T −0.1% 24h breadth 149 up 97 down Bitcoin $45,005 0% Ethereum $1,397 −0.8% Solana $56 −0.8% XRP $0.744 −0.4% BNB $434 −0.2% Top gainers SENT $0.027 +17% BTW $3.68 +12.9% FARTCOIN $0.068 +12.3% Top losers STRK $0.038 −14.3% OPG $0.140 −9.5% S $0.024 −6.6% Stocks NVDA $123 +3.4% TSLA $364 −0.7% AAPL $327 −0.3% MSFT $422 0% COIN $87 −4.1% Fear & Greed 8 Extreme Fear Crypto market $1.71T −0.1% 24h breadth 149 up 97 down Bitcoin $45,005 0% Ethereum $1,397 −0.8% Solana $56 −0.8% XRP $0.744 −0.4% BNB $434 −0.2% Top gainers SENT $0.027 +17% BTW $3.68 +12.9% FARTCOIN $0.068 +12.3% Top losers STRK $0.038 −14.3% OPG $0.140 −9.5% S $0.024 −6.6% Stocks NVDA $123 +3.4% TSLA $364 −0.7% AAPL $327 −0.3% MSFT $422 0% COIN $87 −4.1% Advertisement Crypto Briefing Pro Follow the news about what you own. Add your holdings to find related stories in Pro. Create a free account Menu Search Crypto Briefing Crypto Stocks Prediction markets AI Tech Data API Newsletter Crypto sections Bitcoin Ethereum Altcoins DeFi Stablecoins Regulation Security Create account Log in Appearance System System Light Dark Español Chinese researcher uses OpenAI’s GPT-6.3 Astra to build a cryptographic attack too slow to use FoxTPNL / Wikimedia Commons (CC BY 4.0) The AI-assisted algorithm targets the math behind elliptic curve cryptography but poses no immediate threat, according to the researcher. by John Chen Wed 16 Dec 2026 · 13:47 EST · 2 min read In Security Share this.removeAttribute('data-copied'), 2000);\" class=\"w-7 h-7 border border-foreground/30 text-foreground rounded-full flex items-center justify-center hover:bg-muted transition-colors\" aria-label=\"Copy link\" > Follow on Google A Chinese researcher used OpenAI ’s GPT-6.3 Astra to develop a new method for attacking internet cryptography. The method runs far too slowly to break anything in practice. The Financial Times reported the work, which comes from Kaiyi Zhang, a mathematician at Tsinghua University. What Zhang built The algorithm is a classical one, meaning it runs on ordinary computers. It targets the elliptic curve discrete logarithm problem, or ECDLP. Advertisement Crypto Briefing Pro Follow the news about what you own. Add your holdings to find related stories in Pro. Create a free account ECDLP is the hard math problem that keeps elliptic curve cryptography secure. Elliptic curve cryptography protects internet communications and is used in several blockchain implementations. Zhang said the algorithm was primarily AI-generated. He described roughly ten hours of back-and-forth with GPT-6.3 that produced what he called a completely new theoretical method. The news moving money, markets, and the world, before"
+  }
+ ]
+}

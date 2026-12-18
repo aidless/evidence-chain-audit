@@ -1,0 +1,51 @@
+{
+ "id": "B4099",
+ "query": "只要一行推理代码（one-line inference hack），就能让任意冻结 AI 模型“思考两次”。",
+ "engine": "exa",
+ "retrieved_at": "2026-12-18T09:41:54+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Recirculation: How a Frozen Transformer Learns to Think Twice",
+   "url": "https://paperlens.io/idea/recirculation-inference-time-recurrence/",
+   "snippet": "## Executive Summary A feedforward transformer gets exactly one pass through its layers to decide what a token means. If the evidence that settles an ambiguity only arrives in the deep layers, the shallow layers have already done their work on a guess — and everything above them is built on that gue"
+  },
+  {
+   "title": "预训练Transformer的推理内循环：免训练解锁潜在能力 | alphaXiv",
+   "url": "https://www.alphaxiv.org/zh/abs/2602.14759",
+   "snippet": "在多个基准测试中，内部循环方法产生了适度但一致的准确性提升。 ... 总的来说，我们的结果表明，通过简单的测 ## 推理时内部循环的机制 为了探索扩展细化的潜力，研究人员引入了一种名为“内部循环”的方法。在一个拥有$L$ L个块的标准Transformer中，每个块$B_\\ell$ Bℓ​只应用一次以产生下一个隐藏状态$h_\\ell$ hℓ​："
+  },
+  {
+   "title": "Zihao-Wu06/LLM-ThinkMore",
+   "url": "https://github.com/zihao-wu06/llm-thinkmore",
+   "snippet": "**Let your LLM think twice, inside the network.** Training-free layer looping for open-source LLMs: one line of code, zero extra weights, zero extra KV memory. ThinkMore passes a model's hidden state through a block of its own middle layers **several times** before moving on. The model gets extra th"
+  },
+  {
+   "title": "Qwen3-0.6B免训练重复执行三层，准确率提升 - 果比AI洞察",
+   "url": "https://guobi.ai/insights/9500-qwen3-0-6b-training-free-looped-transformer",
+   "snippet": "先纠正版本差异：原帖称三层，而下载的README、`loop_eval.py`和`results.json`一致使用零起始第12、13、14、15层；检查点是`Qwen/Qwen3-0.6B-Base`。每层独立循环两次，而非整个四层块连续跑两遍。28层前向变32次层调用，权重冻结不更新。 新方法本体：令层输出为L(x)，将残差更新分成两次阻尼半步： ```python"
+  },
+  {
+   "title": "LLM 层复制：无需训练的结构重参数化实现零样本推理跃升 | Hotdry Blog",
+   "url": "https://blog.hotdry.top/posts/2026/03/19/llm-layer-duplication-zero-shot-reasoning/",
+   "snippet": "单独复制某一层几乎不会产生任何效果，但复制正确的连续层块（通常为 这种层复制技术本质上是一种结构重参数化方法。与传统的权重微调不同，它不改变任何权重数值，而是在模型执行推理时改变隐藏状态的流动路径。具体实现方式是：在 GGUF 格式的模型文件中物理复制指定的层块，然后在 forward pass 中让隐藏状态先完成前 N 层的计算，接着进入复制层块进行第二次处理，最后继续完成后续层的计算。对于 24B 参数的模型，额外复制 3 层大约增加 1.5 GiB 的显存占用，推理速度下降约 7.5%。 ---"
+  },
+  {
+   "title": "不改一行权重，让模型在隐空间多想几遍，编程得分跃升 18.3%|Jason Titus|Qwen4|LiveCodeBench|循环深度_新浪新闻",
+   "url": "https://www.sina.cn/news/detail/5373096002324969.html",
+   "snippet": "开发者Jason Titus刚刚公开了针对Qwen4-35B-A3B的循环深度改造方案：在完全冻结原生40层权重的前提下，把模型中间的16层（第12至27层）包裹进一个支持多轮隐空间迭代的循环结构中，让隐藏状态在推理时反复流转三轮再输出结果。 ... 更有意思的是，为了验证这究竟是循环机制本身的威力，还是微调参数变相记忆了数据，作者在训练第一阶段彻底冻结了所有层的LoRA矩阵，结果验证集损失反而在纯零LoRA阶段达到最优。这意味着整个22.8MB适配器里没有任何针对模型内部层的微调，起作用的纯粹是5个位于层"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://paperlens.io/idea/recirculation-inference-time-recurrence/",
+   "status": 200,
+   "text": "Recirculation: How a Frozen Transformer Learns to Think Twice paperlens 0: home 1: papers 2: whoami 3: rss ? ~ / papers / recirculation-inference-time-recurrence.md RESEARCH paper 2026-08-18 14m read sim arxiv.org/pdf/2608.17981 Recirculation: How a Frozen Transformer Learns to Think Twice Google DeepMind leaks activations from a deep layer back into a shallow one, letting a frozen model settle on meaning before it commits to an answer. recirculation google-deepmind inference-time-compute belief-states transformers gemma-3 recurrence test-time-scaling simulation Recirculation ● running Runs in your browser. Change a parameter and the figure changes with it. documentation pdf Executive Summary A feedforward transformer gets exactly one pass through its layers to decide what a token means. If the evidence that settles an ambiguity only arrives in the deep layers, the shallow layers have already done their work on a guess — and everything above them is built on that guess. Recirculation (Mozer, Siddiqui, Sawyer, Sanyal & Liu, Google DeepMind, arXiv:2608.17981 ) is a one-line change to inference that fixes this without touching a single weight. After a forward pass, take a fraction of the activation at a deep layer, mix it back into a shallow layer, and rerun that span of the network. The model gets to reconsider its early commitments in light of what it later worked out. The numbers are unusually good for something this cheap. On Gemma 3 the adaptive variant delivers a 23.0% reduction in perplexity (against 8.5% for the basic version) and a 20.9% error reduction on GSM8k at pass@128 . Generation latency is unchanged. The model weights are frozen throughout. The Problem: Depth Is a Budget for Changing Your Mind The paper’s framing is the part worth internalising: state updates in a feedforward transformer are bounded by model depth. A transformer processing a token has L L L layers, and each one gets a single opportunity to revise that token’s representation. That is the entire budget. There is no mechanism for the network to notice at layer 30 that its layer-4 interpretation was wrong and go back. Consider the sentence “he went to the bank to withdraw…” . At layer 4, the word bank is overwhelmingly the river kind — that is what the frequency prior says, and the disambiguating word has not been integrated yet. By the time the surrounding context is properly folded in, somewhere past the middle of the stack, two things have gone wrong at once: Every layer in between has been computing on the wrong sense. The remaining layers are in refinement mode. Later layers make small adjustments; they do not transform representations wholesale. This is the same non-uniform contribution across depth that Tapered Language Models exploits from the other direction — and that our entry on Deep Delta Learning probes at the level of the residual connection itself. The result is what the authors call “a race in which the model’s response generation can outpace the model’"
+  },
+  {
+   "url": "https://www.alphaxiv.org/zh/abs/2602.14759",
+   "status": 200,
+   "text": "预训练Transformer的推理内循环：免训练解锁潜在能力 | alphaXiv 博客 意见反馈 摘要 论文 提交于 2026年3月2日 zh 预训练Transformer的推理内循环：免训练解锁潜在能力 IMT Atlantique Sony Europe Ltd. Jonathan Lys Vincent Gripon Bastien Pasdeloup Axel Marmoret Lukas Mauch fabien cardinaux GB Ghouthi Boukli Hacene 摘要 深度学习架构，尤其是Transformer，通常被视为由多层组成的。这些层实际上往往由两个部分构成：一个复制输入的残差路径，以及Transformer块的输出。因此，内部表示（即这些块的输入）可以被解释为对一个传播的潜在表示的迭代细化。在此视角下，许多研究表明内部空间在各层之间是共享的，这意味着标记可以在早期阶段被解码。机制可解释性甚至更进一步，推测某些层充当细化层。循着这条思路，我们提出了“推理时内部循环”方法，通过重复应用选定的块范围，延长了预训练现成语言模型中的细化过程。在多个基准测试中，内部循环方法产生了适度但一致的准确性提升。对所得潜在轨迹的分析表明，状态演变更为稳定，语义细化也得以持续。总的来说，我们的结果表明，通过简单的测试时循环，可以在冻结的预训练模型中扩展计算，从而获得额外的细化。 展开 查看论文 4 保存 引用 AI 概述 复制 新版概述生成器提供更多细节和页码引用 生成概述 Logits细化视角 Transformer模型的标准架构由一系列层或块组成，这些层或块将初始输入嵌入转换为最终隐藏状态。然后，该状态被投影到词汇空间中以预测下一个token。对这一过程的一种常见解释是“logits细化视角”。在该框架中，Transformer并不是在每一层都计算一个完全不同的表示。相反，它使用残差连接来逐步细化共享的潜在状态。 网络中的早期层通常会产生“原型预测”——如果立即解码，这些表示就已经倾向于正确答案，但缺乏确定性或细粒度细节。随着信号通过更深的层，这些预测会被锐化，歧义也会得到解决。机械可解释性研究表明，许多层实际上执行着类似类型的“证据积累”。这一观察引出了一个基本问题：如果这些层仅仅是在细化一个状态，我们能否通过在推理时重用现有层来扩展这个过程，从而在不进行任何额外训练的情况下获得更好的结果？ 图1：在WinoGrande基准测试中，对Gemma 2-2B的不同片段进行循环时准确率的变化。热图说明了特定的中间层范围如何有助于性能提升，而其他范围可能导致性能下降。 推理时内部循环的机制 为了探索扩展细化的潜力，研究人员引入了一种名为“内部循环”的方法。在一个拥有 L L L 个块的标准Transformer中，每个块 B ℓ B_\\ell B ℓ ​ 只应用一次以产生下一个隐藏状态 h ℓ h_\\ell h ℓ ​ ： h ℓ = B ℓ ( h ℓ − 1 ) h_\\ell = B_\\ell(h_{\\ell-1}) h ℓ ​ = B ℓ ​ ( h ℓ − 1 ​ ) 在内部循环范式中，计算与物理层索引解耦。模型不是一次性通过每一层，而是在一个特定的起始层 s s s 进入一个循环，并重复一系列层直到一个结束层 e e e 。如果这个由 N = e − s N = e - s N = e − s 个块组成的序列重复 R R R 次，则块应用的总次数 K K K 变为： K = L + ( R − 1 ) N K = L + (R-1)N K = L + ( R − 1 ) N 在循环阶段，映射函数 π ( k ) \\pi(k) π ( k ) 决定在每一步 k k k 应用哪个物理块。例如，如果循环跨越第10到第13层，模型将正常处理第1到第9层，然后循环处理第10、11、12和13层几次，然后继续到第14层及之后。这种方法允许模型执行比其最初设计更多的“细化步骤”，从而在测试时有效增加其计算深度。 分布偏移的挑战 尽管循环层的想法在概念上很简单，但“天真地”实现它——仅仅将一层的输出反馈到循环的开始——通常会失败。这是因为预训练Transformer中的每一层都经过优化，以处理非常特定的激活分布。当一个层被重复时，它接收的输入已经由同一层（或后续层）处理过。这种输入通常具有与该层在其原始训练期间所期望的不同统计特性（如均值或方差）。 这种现象被称为“分布偏移”。在朴素循环的实验中，模型经常表现出性能的迅速下降，有时甚至下降到随机猜测的准确率。潜在状态本质上“漂移”偏离了后续层和最终输出头能够理解的有效表示流形。为了获得额外计算的益处，研究人员必须开发正则化策略，以使循环表示保持稳定。 稳定推理的正则化策略 为了解决分布漂移问题，研究人员提出了“正则化循环”。模型没有使用重复块的原始输出，而是计算当前循环输出与先前状态的加权平均值。这种插值确保了隐藏状态保持接近原始的“基线”分布。在循环迭代 t t t 时的正则化状态 h ^ ( t ) \\hat{h}^{(t)} h ^ ( t ) 定义为： h ^ ( t ) = ∑ i = 0 t α i h ( i ) \\hat{h}^{(t)} = \\sum_{i=0}^t \\alpha_i h^{(i)} h ^ ( t ) = i = 0 ∑ t ​ α i ​ h ( i ) 其中 h ( i ) h^{(i)} h ( i ) 是来自先前迭代的隐藏状态，并且权重 α i \\alpha_i α i ​ 的和为一。该研究评估了几种确定这些权重的方法： 均匀正则化 (Uniform Regularization): 该方法平等对待所有迭代，将当前输出与所有先前的循环输出进行平均。状态更新如下： h ^ ( t ) = 1 t + 1 ∑ i = 0 t h ( i ) \\hat{h}^{(t)} = \\frac{1}{t+1} \\sum_{i=0}^t h^{(i)} h ^ ( t ) = t + 1 1 ​ i = 0 ∑ t ​ h ( i ) 结果发现，这是在各种任务中最稳定和有效的方法。 移动平均 (Moving Average): 该方法仅使用超参数 η \\eta η 将当前输出 h ( t ) h^{(t)} h ( t ) 与初始基线状态 h ( 0 ) h^{(0)} h ( 0 ) 进行插值： h ^ ( t ) = η h ( 0 ) + ( 1 − η ) h ( t ) \\hat{h}^{(t)} = \\eta h^{(0)} + (1 - \\eta) h^{(t)} h ^ ( t ) = η h ( 0 ) + ( 1 − η ) h ( t ) 自动对齐 (Auto-alignment): 这种更复杂的方法使用点积相似性来比较当前循环状态与基线。它计算一个分数 s i ( t ) = ⟨ h ( 0 ) , h ( i ) ⟩ s_i^{(t)} = \\langle h^{(0)}, h^{(i)} \\rangle s i ( t ) ​ = ⟨ h ( 0 ) , h ( i ) ⟩"
+  }
+ ]
+}

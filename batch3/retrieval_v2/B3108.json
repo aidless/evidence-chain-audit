@@ -1,0 +1,25 @@
+{
+ "id": "B3108",
+ "query": "OpenAI 把整套 AI 开发课程放在 OpenAI Academy 免费开放，而且可以全套自学（self-paced）。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D046",
+   "url": "https://help.openai.com/en/articles/20001270-openai-academy-courses",
+   "score": 92.209,
+   "excerpt": "OpenAI Academy courses | OpenAI Help Center OpenAI Support Language English Login All Collections ChatGPT OpenAI Academy courses OpenAI Academy courses Learn what OpenAI Academy courses are, who they are for, how to access them, and how assessments and OpenAI Academy badges work. Updated: 5 days ago Overview This article covers courses available through OpenAI Academy . For information about the OpenAI Certified app in ChatGPT, see: OpenAI Certified App . OpenAI Academy offers free, self-paced courses to help you build practical AI skills. Courses cover using AI at work, building with AI, leading AI adoption, and teaching and learning with AI. You can choose the courses that match your role and goals. Sign in with your ChatGPT account to enroll and save your progress. Courses are hosted on Gradual , which manages enrollment and progress tracking. Availability OpenAI Academy courses are available globally to anyone with a ChatGPT account. Courses are free and do not require a workspace membership. Learners can access courses as individuals or through an organization. Courses are designed for different levels of experience, including introductory learning and technical courses for developers. OpenAI Academy badges recognize that a learner completed a course and passed its respective assessment with a score of 80% or higher. Learners who complete every course and pass each assessm"
+  },
+  {
+   "doc_id": "D050",
+   "url": "https://stockanalysis.com/news/openai-model-theoretical-attack-bitcoin-cryptography/",
+   "score": 32.65,
+   "excerpt": "GPT-6.3 Astra helps Chinese researcher devise theoretical attack on cryptography behind bitcoin Skip to main content Help Log In Sign Up Home Watchlist Stocks Stock Screener Stock Exchanges By Country Comparison Tool Earnings Calendar Earnings Calls New By Industry Stock Lists Top Stocks Corporate Actions IPOs Recent IPOs IPO Calendar IPO Lockups IPO Statistics IPO News IPO Screener ETFs ETF Screener Comparison Tool New Launches ETF Providers Analysts News Trending Private Companies Technical Chart Fundamental Chart Market Movers Top Gainers Top Losers Most Active Premarket After Hours Market Heatmap Market Newsletter Stock Analysis Pro Tools Collapse Sign Up Log In Help Company News GPT-6.3 Astra helps Chinese researcher devise theoretical attack on cryptography behind bitcoin Editor: Kris Gunnars · Dec 16, 2026 2:04 PM ET Share Tsinghua University's main building in Beijing in June 2018. Photo by mpalis / depositphotos.com A researcher at China's Tsinghua University says he used the newest model from OpenAI to find a new theoretical attack on the cryptography that protects bitcoin and much of the internet. The method is too slow to threaten systems in use today. Kaiyi Zhang, a postdoctoral researcher, estimates that breaking a standard 256-bit key would take about 2¹⁵¹ steps. The best existing method needs about 2¹²⁸, or roughly 8 million times fewer. Zhang's paper, dated Dec"
+  },
+  {
+   "doc_id": "D019",
+   "url": "https://github.com/harry0703/MoneyPrinterTurbo",
+   "score": 28.264,
+   "excerpt": "aude.yml docker-compose.gpu.yml docker-compose.gpu.yml docker-compose.release.yml docker-compose.release.yml docker-compose.yml docker-compose.yml main.py main.py pyproject.toml pyproject.toml requirements-security.txt requirements-security.txt requirements.txt requirements.txt uv.lock uv.lock webui.bat webui.bat webui.sh webui.sh View all files Repository files navigation README MIT license Security More items MoneyPrinterTurbo 💸 一站式 AI 短视频生成工具 只需提供视频 主题 或 关键词 ，即可自动生成视频脚本、匹配素材、生成字幕和背景音乐，并合成高清短视频。 简体中文 | English | 日本語 | 版本发布 | 问题反馈 界面预览 🖥️ WebUI API 特别感谢 ❤️ 感谢 Kimi 赞助本项目！ Kimi K3.1 Pro 是 Moonshot AI 迄今能力最强的 3T 级开放权重模型，拥有原生视觉能力与 100 万 Token 上下文，在知识工作、推理和长周期任务中展现前沿性能。在 MoneyPrinterTurbo 中，K3.1 Pro 能直接驱动视频创作，不仅撰写视频文案，还会提炼素材搜索关键词、决定成片画面；对内容理解越准确，匹配到的素材就越贴题。 MoneyPrinterTurbo 用户专属优惠：新用户通过专属链接注册，首次成功充值可获充值金额 10% 的 API 额度。活动截至 2026 年 12 月 31 日。前往 Kimi 开放平台（ 中文站 ｜ Global ）体验 API。 火山引擎 感谢字节火山引擎赞助本项目！火山方舟 Agent/Coding Plan 国模套餐 首购 9.9 ，支持 GLM-5.3、Kimi-K3、DeepSeek、MiniMax、Doubao 等，注册免费领 2500w Token ，统一 API，适配编码与智能体开发。 立即前往 感谢 APIMart 赞助了本项目！APIMart 是专注 AI 图片/视频生成的低价 API 平台， GPT-Image-2 低至 $0.006/张，1 美元可出图 160+ 张 。 图片、视频一套异步 API 通吃，换模型不改代码 ；提交任务拿 ID，通过轮询或回调获取结果，支持万张级批量生成。按量付费、无月费，通过 此注册链接 注册即可开用。 秘塔科技 视频生成 API｜秘塔科技 【MiniMax H3】视频生成 1 分钱一秒 ，我们准备了 8,000 张 GPU 支撑服务： 768P 低至 0.01 元/秒，1080P 低至 0.016 元/秒。 支持直出 30 秒视频，API 兼容 OpenAI 协议，支持 ComfyUI，比本地部署还便宜。 【HappyWan】限时折扣：5.8 折！ 🎁 通过 MoneyPrinterTu"
+  }
+ ]
+}

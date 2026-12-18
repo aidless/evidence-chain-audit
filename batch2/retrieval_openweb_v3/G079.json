@@ -1,0 +1,51 @@
+{
+ "id": "G079",
+ "query": "该仓库目前 34.9 万 Star。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T18:02:30+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GitHub Star Count: Live Stars for Any Repository",
+   "url": "https://livecounts.nl/github-star-count/",
+   "snippet": "[Star count](https://livecounts.nl/github-star-count/) [Most starred](https://livecounts.nl/github-star-count/#repos) [Developers](https://livecounts.nl/github-star-count/#people)"
+  },
+  {
+   "title": "Most Starred GitHub Repos: Top 100, Updated Daily",
+   "url": "https://moststarred.com/",
+   "snippet": "# Most starred GitHub repos"
+  },
+  {
+   "title": "GitHub Star 排名（2026/5/19–2026/12/14）| Data Race",
+   "url": "https://data-races.com/zh/datasets/brand-github-stars",
+   "snippet": "# GitHub Star 排名"
+  },
+  {
+   "title": "GitHub statistics today: most-starred repos, fastest growing, top languages (Dec 16, 2026) | Repocharts",
+   "url": "https://repocharts.com/stats/",
+   "snippet": "GitHub statistics · December 16, 2026"
+  },
+  {
+   "title": "GitHub repository stats: stars by language and category",
+   "url": "https://bestgithubrepositories.com/stats",
+   "snippet": "The collection in numbers · updated 12 Dec 2026"
+  },
+  {
+   "title": "GitHub 开源大模型项目 Star 榜 · topcharts.is",
+   "url": "https://topcharts.is/ai-github-llm",
+   "snippet": "**数据榜** 开源项目 总榜 更新于 2026-12-14 20:30"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://livecounts.nl/github-star-count/",
+   "status": 200,
+   "text": "GitHub Star Count: Live Stars for Any Repository Skip to content Livecounts .nl Star count Most starred Developers Home / GitHub GitHub Star Count How many stars a GitHub repository has right now, and how many it gains per day. You can also look up how many followers a GitHub account has. Repositories People Find a repository by name or link Show count Most starred repository we track codecrafters-io/build-your-own-x Master programming by recreating your favorite technologies from scratch. 551,849 stars on GitHub, exact Updated every 5 minutes. Open the live counter Most starred repositories Well known repositories we track, checked every 6 hours 1 codecrafters-io/build-your-own-x Master programming by recreating your favorite technologies from scratch. 551,849 2 sindresorhus/awesome Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones] 515,480 3 public-apis/public-apis A collective list of free APIs. 486,504 4 freeCodeCamp/freeCodeCamp freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free. 456,840 5 EbookFoundation/free-programming-books Freely available programming books. 398,605 6 donnemartin/system-design-primer Learn how to design large-scale systems. Prep for the system design interview. Includes Anki flashcards. 373,368 7 nilbuild/developer-roadmap Interactive roadmaps, guides and other educational content to help developers grow in their careers. 369,021 8 jwasham/coding-interview-university A complete computer science study plan to become a software engineer. 362,450 9 vinta/awesome-python The definitive list that answers \"I want to do X in Python, which tool should I use?\" 325,560 10 practical-tutorials/project-based-learning Curated list of project-based tutorials. 286,021 11 torvalds/linux Linux kernel source tree. 251,287 12 react/react The library for web and native user interfaces. 250,911 13 TheAlgorithms/Python All Algorithms implemented in Python. 225,268 14 vuejs/vue This is the repo for Vue 2. For Vue 3, go to https://github.com/vuejs/core 212,819 15 n8n-io/n8n Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. 206,766 16 tensorflow/tensorflow An Open Source Machine Learning Framework for Everyone 200,717 17 trekhleb/javascript-algorithms Algorithms and data structures implemented in JavaScript with explanations and links to further readings 196,859 18 yt-dlp/yt-dlp A feature-rich command-line audio/video downloader 195,948 19 microsoft/vscode Visual Studio Code. 193,600 20 ohmyzsh/ohmyzsh A delightful community-driven (with 2,500+ contributors) framework for managing your zsh configuration. Includes 300+ optional plugins (rails, git, macOS, hub, docker, homebrew, node, php, pyth... 190,188 21 Significant-Gravitas/AutoGPT AutoGPT is the vision of accessible AI for everyone, "
+  },
+  {
+   "url": "https://moststarred.com/",
+   "status": 200,
+   "text": "Most Starred GitHub Repos: Top 100, Updated Daily Skip to content Trending Explore Reports Most starred GitHub repos The 100 GitHub repositories with the most stars, out of 68,149 with 1,000 or more. Today This week This month This year All time Top 100 by stars The 100 most starred GitHub repositories # Repository Language 12 weeks Forks Stars 1 codecrafters-io / build-your-own-x Master programming by recreating your favorite technologies from scratch. Markdown 53K 569,585 2 sindresorhus / awesome 😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones] — 39K 553,792 3 public-apis / public-apis A collective list of free APIs Python 57K 505,176 4 morluto / rea Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools TypeScript 120K 501,802 5 freeCodeCamp / freeCodeCamp freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free. TypeScript 47K 460,321 6 EbookFoundation / free-programming-books :books: Freely available programming books Python 67K 403,888 7 openclaw / openclaw The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 TypeScript 83K 396,322 8 donnemartin / system-design-primer Learn how to design large-scale systems. Prep for the system design interview. Includes Anki flashcards. Python 60K 380,617 9 nilbuild / developer-roadmap Interactive roadmaps, guides and other educational content to help developers grow in their careers. TypeScript 46K 373,950 10 jwasham / coding-interview-university A complete computer science study plan to become a software engineer. — 85K 365,811 11 mattpocock / skills Skills for Real Engineers. Straight from my .agents directory. Shell 30K 349,596 12 awesome-selfhosted / awesome-selfhosted A list of Free Software network services and web applications which can be hosted on your own servers — 16K 346,894 13 vinta / awesome-python The definitive list that answers \"I want to do X in Python, which tool should I use?\" Python 29K 340,521 14 obra / superpowers An agentic skills framework & software development methodology that works. Shell 30K 339,207 15 affaan-m / ECC The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. JavaScript 47K 323,952 16 deepseek-ai / deepseek-harness DeepSeek Harness: Everything is a Plugin. TypeScript 37K 296,110 17 practical-tutorials / project-based-learning Curated list of project-based tutorials Python 37K 291,718 18 996icu / 996.ICU Repo for counting stars and contributing. Press F to pay respect to glorious developers. — 21K 277,219 19 NousResearch / hermes-agent The agent that grows with you Python 62K 273,549 20 trimstray / the-book-of-secret-knowledge A collection of inspiring lists, manuals, cheatsheets, blogs,"
+  }
+ ]
+}

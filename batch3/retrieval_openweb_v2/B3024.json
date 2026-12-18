@@ -1,0 +1,41 @@
+{
+ "id": "B3024",
+ "query": "Codex 新出的 GPT-6.3 Astra（推文写作 GPT Astra 6.3）是 OpenAI 新发布的旗舰模型，已在 Codex 上线。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:20:44+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Release Notes OpenAI https://openai.com › products › release-notes",
+   "url": "https://openai.com/products/release-notes/",
+   "snippet": "# Release notes"
+  },
+  {
+   "title": "Introducing GPT‑6.3 Astra with Stronger coding, native audio and video understanding, and persistent mode",
+   "url": "https://community.openai.com/t/introducing-gpt-6-3-astra-with-stronger-coding-native-audio-and-video-understanding-and-persistent-mode/1429732",
+   "snippet": "</div>"
+  },
+  {
+   "title": "Using GPT-6.3",
+   "url": "https://developers.openai.com/api/docs/guides/latest-model/gpt-6.3-astra",
+   "snippet": "**GPT-6.3 Astra** is our flagship model for coding, visual design, and professional work. It’s designed to solve harder problems with less back-and-forth."
+  },
+  {
+   "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio | The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+   "snippet": "Meanwhile, its alignment performance is “comparable” to GPT-6.2 Astra, according to OpenAI technical staff member Thibault Sottiaux. In its press release, OpenAI says the new model was “more likely to continue past warnings or take actions beyond what the user had asked it to do” in some evaluations"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://openai.com/products/release-notes/",
+   "status": 200,
+   "text": "Release Notes | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI Release notes Copy RSS feed URL All ChatGPT Codex API Filter Sort Dec 15, 2026 ChatGPT GA Share Email your dot on ChatGPT Plus We’re rolling out email for dots on ChatGPT Plus. Once you have access, you can claim an email address for your dot and send it tasks from your inbox, forward a thread or attachment, or CC your dot on a conversation and tell it how to help. Your dot can email you back and send updates. You don’t need to connect your inbox to ChatGPT. For example, forward a contractor’s invoice and ask your dot how it compares against the quote, or CC your dot on a scheduling thread and ask it to find a time that works for everyone. On Plus, Pro, and Business, you can also ask your dot to email other people on your behalf. For example, ask your dot to email a few local venues to see which ones can host your team dinner. It can send the emails from its own address, read the replies, and compare prices and availability for you. Anyone you email through your dot can reply, but only you can give it instructions. If you’ve already approved what to send and who to send it to, your dot can send the email without asking again. Your dot keeps you in CC by default unless you ask it to leave you off. On Enterprise, your dot still receives email only from you. It can reply to people you include in To or Cc. Email is off by default during the preview. Admins can turn it on for their workspace in Workspace settings. View source (opens in a new window) Help center (opens in a new window) Dec 15, 2026 ChatGPT Sunset Share Updated Read Aloud voices and Legacy model retirement We’re rolling out improved voices in Read Aloud in ChatGPT. If you prefer the older voices, you can switch back to the older model for the next 21 days: Open ChatGPT on the web (this setting is unavailable on mobile apps.) Go to Settings → Voice → Read Aloud → Model. Select Legacy. This setting is only available on the web, but your choice applies across all your devices. You can switch back to Latest at any time during this period. On January 5, 2027, we’ll retire the Legacy model and remove the model selection setting. If you’re still using Legacy, you’ll automatically switch to the new model. View source (opens in a new window) Dec 14, 2026 ChatGPT GA Share Chat and Work are now in one place We're simplifying the ChatGPT experience so you no longer have to switch between Chat and Work tabs to get things done. From a quick question to your most ambitious project, you can now do it all in one conversation. As part of this update, we’re removing the separate Chat and Work tabs. For more complex tasks, ChatGPT can automatically switch from Instant to higher reasoning. With medium reasoning or "
+  },
+  {
+   "url": "https://community.openai.com/t/introducing-gpt-6-3-astra-with-stronger-coding-native-audio-and-video-understanding-and-persistent-mode/1429732",
+   "status": 200,
+   "text": "Introducing GPT‑6.3 Astra with Stronger coding, native audio and video understanding, and persistent mode - Announcements - OpenAI Developer Community = 40rem)\" rel=\"stylesheet\" data-target=\"chat_desktop\" /> = 40rem)\" rel=\"stylesheet\" data-target=\"discourse-ai_desktop\" /> = 40rem)\" rel=\"stylesheet\" data-target=\"discourse-gamification_desktop\" /> = 40rem)\" rel=\"stylesheet\" data-target=\"discourse-reactions_desktop\" /> = 40rem)\" rel=\"stylesheet\" data-target=\"poll_desktop\" />"
+  }
+ ]
+}

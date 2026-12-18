@@ -1,0 +1,57 @@
+{
+ "tweet_id": "2133386027167535141",
+ "screen": "CrazyShyyt",
+ "query": "Transformers are officially cooked 🤯  Google DeepMind proved a one-line inference hack lets any frozen AI model \"think twice”, without retraining a single weight.  Right now, every Transformer gets exactly one shot to un",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-18T09:21:49+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "INNER LOOP INFERENCE FOR PRETRAINED TRANSFORMERS: UNLOCKING LATENT CAPABILITIES WITHOUT TRAINING",
+   "url": "https://arxiv.org/html/2602.14759",
+   "snippet": "[](https://arxiv.org/IgnoreMe) [archive](https://arxiv.org/)"
+  },
+  {
+   "title": "Training-Free Looped Transformers",
+   "url": "https://arxiv.org/html/2605.23872",
+   "snippet": "arXiv:2605.23872v1 [cs.LG] 22 May 2026"
+  },
+  {
+   "title": "Fast Inference from Transformers via Speculative Decoding",
+   "url": "https://arxiv.org/html/2211.17192",
+   "snippet": "arXiv:2211.17192v2 [cs.LG] 18 May 2023"
+  },
+  {
+   "title": "Fast Inference from Transformers via Speculative Execution",
+   "url": "https://research.google/pubs/fast-inference-from-transformers-via-speculative-execution",
+   "snippet": "# Fast Inference from Transformers via Speculative Execution"
+  },
+  {
+   "title": "[2602.14759] Inner Loop Inference for Pretrained Transformers: Unlocking Latent Capabilities Without Training",
+   "url": "https://arxiv.org/abs/2602.14759",
+   "snippet": "# Computer Science > Machine Learning"
+  },
+  {
+   "title": "DeepMind's Recirculation adds recurrence to a frozen Gemma3, cutting GSM8k error up to 20.9% | AI Socratic",
+   "url": "https://aisocratic.org/news/deepminds-recirculation-adds-recurrence-to-a-frozen-gemma3-cutting-gsm8k-error-up-to-209",
+   "snippet": "[M Michael C. Mozer](https://aisocratic.org/authors/Michael%20C.%20Mozer) [S Shoaib Ahmed Siddiqui](https://aisocratic.org/authors/Shoaib%20Ahmed%20Siddiqui) [D Danny Sawyer](https://aisocratic.org/authors/Danny%20Sawyer) [S Sunny Sanyal](https://aisocratic.org/authors/Sunny%20Sanyal) [R Rosanne Liu"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://arxiv.org/html/2602.14759",
+   "status": 200,
+   "text": "INNER LOOP INFERENCE FOR PRETRAINED TRANSFORMERS: UNLOCKING LATENT CAPABILITIES WITHOUT TRAINING Skip to main content Report GitHub Issue × Title: Content selection saved. Describe the issue below: Description: Submit without GitHub Submit in GitHub Why HTML? Report Issue Back to Abstract Download PDF Contents Reading mode Colour theme Abstract I Introduction II Methodology II-A Naive Looping II-B Regularized Looping Naive looping (special case) Uniform Moving average Auto-alignment III Experimental setup III-A Model III-B Datasets IV Experimental Results IV-A Assessing the naive looping method IV-B Layer Selection (ablation) IV-C Main Results IV-D Latent Trajectories Visualization V Conclusion VI Acknowledgements References License: CC BY 4.0 arXiv:2602.14759v2 [cs.LG] 02 Mar 2026 INNER LOOP INFERENCE FOR PRETRAINED TRANSFORMERS: UNLOCKING LATENT CAPABILITIES WITHOUT TRAINING Jonathan Lys, Vincent Gripon, Bastien Pasdeloup, Axel Marmoret Affiliation: IMT Atlantique, Lab-STICC, UMR CNRS 6285, Brest, France name.surname@imt-atlantique.fr Lukas Mauch, Fabien Cardinaux, Ghouthi Boukli Hacene Affiliation: Sony Europe Ltd. Stuttgart Technology Center, EUREC, Germany Name.Surname@sony.com Abstract Deep Learning architectures, and in particular Transformers, are conventionally viewed as a composition of layers. These layers are actually often obtained as the sum of two contributions: a residual path that copies the input and the output of a Transformer block. As a consequence, the inner representations (i.e. the input of these blocks) can be interpreted as iterative refinement of a propagated latent representation. Under this lens, many works suggest that the inner space is shared across layers, meaning that tokens can be decoded at early stages. Mechanistic interpretability even goes further by conjecturing that some layers act as refinement layers. Following this path, we propose inference-time inner looping , which prolongs refinement in pretrained off-the-shelf language models by repeatedly re-applying a selected block range. Across multiple benchmarks, inner looping yields modest but consistent accuracy improvements. Analyses of the resulting latent trajectories suggest more stable state evolution and continued semantic refinement. Overall, our results suggest that additional refinement can be obtained through simple test-time looping, extending computation in frozen pretrained models. Index Terms: Large Language Models, Transformers, Mechanistic Interpretability, Latent Computation, Inner-Looping I Introduction Modern language models are built on Transformer architectures [ vaswani_attention_2017 ] that process complex context to generate text. Central to this design are residual connections, which propagate hidden states throughout the network’s entire depth. Some authors suggest that these connections allow each layer to incrementally refine the representation of the predicted token [ lad2024the ] . From this perspective, next-token prediction c"
+  },
+  {
+   "url": "https://arxiv.org/html/2605.23872",
+   "status": 200,
+   "text": "Training-Free Looped Transformers Skip to main content Report GitHub Issue × Title: Content selection saved. Describe the issue below: Description: Submit without GitHub Submit in GitHub Why HTML? Report Issue Back to Abstract Download PDF Contents Reading mode Colour theme Abstract 1 Introduction 2 Training-free looped transformers 2.1 Loop wrapper 2.2 Block-mode versus layer-mode iteration 2.3 Loop strategies 3 Experiments Main findings. Robustness. Comparisons and transfer. 3.1 Experimental setup 3.2 The depth fraction rule 3.3 Layer-mode for MoE 3.4 Results on knowledge-based MC tasks 3.5 Cross-architecture summary 3.6 Ablations 3.7 Comparison with other looped transformer methods 4 Related work Looped and recurrent-depth transformers. Inference-time compute and latent reasoning. Numerical analysis methods. 5 Conclusion References A Notation and glossary B Proofs B.1 Proof of ( ) B.2 Proof of ( ) C Decode loop algorithm C.1 Decode-time looped forward pass C.2 Snapshot/restore C.3 decode_mode variants D Per-cell configurations D.1 Patterns visible in the per-cell table E Strategy ablation tables E.1 Anderson, heavy-ball, Aitken, α \\alpha -schedules E.2 Norm stabilization and polynomial blending E.3 Layer-mode replicates the result F Compute and reproducibility F.1 Software stack F.2 Per-model resource footprint G Failed configurations log G.1 Catastrophic collapse on naive K = 4 K{=}4 looping G.2 cache=none is uniformly catastrophic on decode G.3 Wide loop windows blow up G.4 Higher-order ODE solvers all degrade G.5 Position-search overfits to the 16-task aggregate G.6 Layer-mode K = 3 K{=}3 is uniformly catastrophic G.7 Anderson at K = 8 K{=}8 G.8 Sub-1B knowledge MC H Concentration of benchmark gains I Wall-clock cost of training-free looping J Robustness checks J.1 Held-out validation discipline J.2 Per-config robustness on Qwen3-4B-Instruct J.3 Multiple winning windows on small models J.4 Language modeling perplexity is preserved J.5 Direction of effect is consistent across few-shot counts K Scaling to 30B: Qwen3-30B-A3B-Instruct broader sweep L Layer-mode wins beyond MoE backbones M Loss surface breadth across dense Qwen3 sizes N Cache strategy robustness on Qwen3-4B-Instruct N.1 KV cache handling O Per-architecture implementation notes DynamicCache compatibility shim (MLA backbones). Layer-mode entry point. KV cache writes are the only side effect. P Hyperparameter search protocol Search space. Two-stage validation. Stopping rule. Total work and confidence intervals. Q Depth fraction rule across nine architectures License: arXiv.org perpetual non-exclusive license arXiv:2605.23872v1 [cs.LG] 22 May 2026 Training-Free Looped Transformers Lizhang Chen † † thanks: Equal contribution Jonathan Li 1 1 footnotemark: 1 Chen Liang Ni Lao Qiang Liu Abstract We introduce training-free looped transformers , in which a lightweight inference-time wrapper loops a contiguous mid-stack block of layers of a frozen checkpoint without additional fine-tuning,"
+  },
+  {
+   "url": "https://arxiv.org/html/2211.17192",
+   "status": 200,
+   "text": "Fast Inference from Transformers via Speculative Decoding Skip to main content Report GitHub Issue × Title: Content selection saved. Describe the issue below: Description: Submit without GitHub Submit in GitHub Why HTML? Report Issue Back to Abstract Download PDF Contents Reading mode Colour theme Abstract 1 Introduction 2 Speculative Decoding 2.1 Overview 2.2 Standardized Sampling 2.3 Speculative Sampling 3 Analysis 3.1 Number of Generated Tokens 3.2 Calculating α \\alpha 3.3 Walltime Improvement 3.4 Number of Arithmetic Operations 3.5 Choosing γ \\gamma 3.6 Approximation Models 4 Experiments 4.1 Empirical Walltime Improvement Setup Results 4.2 Empirical α \\alpha Values GPT-like (97M params) LaMDA (137B params) 5 Related work 6 Discussion References A Appendix A.1 Correctness of Speculative Sampling A.2 Speculative Sampling vs. Rejection Sampling A.3 Theoretical Predictions vs. Empirical Runtimes A.4 Application to Beam Search A.5 Lenience License: CC BY 4.0 arXiv:2211.17192v2 [cs.LG] 18 May 2023 Fast Inference from Transformers via Speculative Decoding Yaniv Leviathan Affiliation: Google Research, Mountain View, CA, USA Correspondence to: leviathan@google.com Matan Kalman Affiliation: Google Research, Mountain View, CA, USA Yossi Matias Affiliation: Google Research, Mountain View, CA, USA Abstract Inference from large autoregressive models like Transformers is slow - decoding K K tokens takes K K serial runs of the model. In this work we introduce speculative decoding - an algorithm to sample from autoregressive models faster without any changes to the outputs , by computing several tokens in parallel. At the heart of our approach lie the observations that (1) hard language-modeling tasks often include easier subtasks that can be approximated well by more efficient models, and (2) using speculative execution and a novel sampling method, we can make exact decoding from the large models faster, by running them in parallel on the outputs of the approximation models, potentially generating several tokens concurrently, and without changing the distribution. Our method can accelerate existing off-the-shelf models without retraining or architecture changes. We demonstrate it on T5-XXL and show a 2X-3X acceleration compared to the standard T5X implementation, with identical outputs. Keywords: Machine Learning, Transformer, Inference, Decoding † † affiliationnotice: Equal contribution Figure 1: Our technique illustrated in the case of unconditional language modeling. Each line represents one iteration of the algorithm. The green tokens are the suggestions made by the approximation model (here, a GPT-like Transformer decoder with 6M parameters trained on lm1b with 8k tokens) that the target model (here, a GPT-like Transformer decoder with 97M parameters in the same setting) accepted, while the red and blue tokens are the rejected suggestions and their corrections, respectively. For example, in the first line the target model was run only once, and 5 tokens"
+  }
+ ]
+}

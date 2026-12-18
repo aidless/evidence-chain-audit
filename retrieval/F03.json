@@ -1,0 +1,25 @@
+{
+ "id": "F03",
+ "query": "Figure Designer 解决 Figure 1/方法框架/实验结果三类图：设计布局、规划逻辑、指导标注配色、选图表类型、审查现有图片、建议用 PPT/Figma/Matplotlib/TikZ。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D068",
+   "url": "https://doublechecks.ai/result/beb2a5a0-eb29-4075-ae8f-cbd7a63cfe36",
+   "score": 40.145,
+   "excerpt": " quote, though not tied to an official Anthropic blog post or verified company statement. a agihunt.info https://agihunt.info/en/p/1a17bf4d0b61e4d3f892ab896fe?campaign_id=daily-2026-10-28&content_id=1a17bf4d0b61e4d3f892ab896fe&content_type=post n news.promptengineering.org https://news.promptengineering.org/2026/10/26/ Perplexity Can’t verify The available official Anthropic materials describe Opus 5.5 as usable through Claude and the API, but do not contain this quoted guidance or identify an engineer making it. a anthropic.com https://www.anthropic.com/claude-opus-5-5 d docs.anthropic.com https://docs.anthropic.com/en/release-notes/api Self-prompting systems learn from mistakes and fix errors autonomously Needs context Self-prompting systems primarily manage context through structured files and prompts. They don't autonomously learn from mistakes or fix errors without human oversight. They're context management tools, not autonomous learning systems. Only one AI assessment covered this finding. 90% of engineers have built self-prompting systems that remember context, learn from mistakes, and fix errors autonomously. Can’t verify I could not find a reliable study, company disclosure, or primary-source evidence supporting the specific 90% figure or the broad claim about engineers generally having built such systems; the number appears in reposted social text without citation. n"
+  },
+  {
+   "doc_id": "D038",
+   "url": "https://www.anthropic.com/podcast/what-could-ai-help-us-discover",
+   "score": 39.337,
+   "excerpt": "aunch sound] [music] Archival recording This is the story of how one of the mightiest weapons against disease was forged. It is the story of penicillin, the first of the modern wonder drugs known as antibiotics. [music] Alex Albert Hey, I’m Alex Albert, and you’re listening to Inside Anthropic. It’s a show about AI, what we’re learning about it, and the questions we’re grappling with as we build this crazy thing. And for today, we want to start off with a story of an unexpected but very consequential discovery. Stuart Ritchie So the story goes like this. It’s 1928. A Scottish scientist called Alexander Fleming was studying bacteria in his lab in London. Alex Albert This is my colleague Stuart Ritchie, author of the book Science Fictions. Stuart Ritchie And he left a bunch of petri dishes full of bacteria out and then left for a holiday or maybe, as you would say, vacation. He comes back and— Archival recording In one of the glass dishes where he cultured germs for his experiments, Fleming noticed one day that some mold had begun to grow. Stuart Ritchie He sees that something weird is happening. Archival recording Might it be that this mold, like the human body, produced a substance capable of destroying germs? [music out] Stuart Ritchie So he tries to figure out what’s going on. He runs some experiments— Archival recording He made tests and found that even some of the most dang"
+  },
+  {
+   "doc_id": "D023",
+   "url": "https://www.leiphone.com/category/academic/BXjWOUI66AzwatGz.html",
+   "score": 19.149,
+   "excerpt": "进行 。 例如，用户可以让Skydive使用Photoshop制作海报。它能够根据指令操作软件，还可以通过屏幕绘图和标注，指出具体的功能位置。用户也可以在操作过程中随时补充新的要求。 性能方面，相较于原有ChatGPT Computer Use的Fast模式，Skydive在 Default模式下的响应速度提升17倍，在Fastest模式下提升26倍。 据OpenAI研究团队成员Hanson Wang介绍，Skydive在Fastest模式下 每分钟可完成约300次 点击。 在桌面操作基准OSWorld 2.1上，Skydive完成单项任务平均约需2分钟，原有方案约需11分钟，准确率保持在相近水平。 值得注意的是，两组测试使用的底层模型均为GPT-6.1 Terra。这次提速涉及模型推理、网络传输和客户端软件的整体优化。OpenAI还重新设计了安全检测系统，能够在高速交互过程中检查模型即将执行的动作。 目前，Skydive率先在ChatGPT macOS桌面端推出。 02 RUA让通用Agent操作机器人， 实时化仍待突破 从电脑延伸到机器人，具身智能领域有另一条相近路线，让通用大模型操作机器人。这类探索被称为 RUA（Robot Use Agent，机器人操作智能体） 。 RUA与CUA有着相近的工作逻辑。CUA通过屏幕获取信息，调用鼠标和键盘操作软件。RUA则 通过摄像头、传感器获取环境信息，调用机器人控制接口完成物理操作。 从实现方式看，目前RUA已经出现两类不同探索。 一类是 代码驱动 ，由Agent根据任务生成程序，调用机器人已有的感知、规划和控制工具。另一类是 动作驱动 ，由模型根据环境信息直接生成机器人动作。代码驱动依赖工具调用和程序编排，动作驱动让大模型直接参与动作决策与生成。 这条路线已有一些代表性工作。 今年9月，GPT-6 Astra展示了零样本机器人操作能力。不用针对具体任务做专项微调，模型就能根据视觉信息生成操作指令，并在执行过程中纠正部分错误。 10月1日发布的OpenRUA把Claude Code等编程智能体接入ROS 2（机器人操作系统），让Agent自主读取传感器信息、编写程序并调用机器人运动控制功能。 在零样本仿真评测中，使用Claude Opus 5（High推理强度）的Claude Code在CaP-Bench和LIBERO-PRO上的任务成功率分别达到99%和87%，执行过程中无需访问仿真器的特权状态，和任务成功判定条件。 RUA为机器人任务开发提供了另一种思路。 开发者可以利用通用大模型理解任务、组织机器人已有的控制功能，并根据执行反馈调整操作。这有机会减少部分新任务对专项数据采集、模型训练和人工编程的依赖。 不过，现有RUA方案仍面临 推理延迟较高、依赖高性能闭源模型 等问题。机器人需要持续和环境交互，频繁等待模型决策会影响操作效率。 近期研究已经开始探索解决方案。12月3日发布的Fast-RUA通过强化学习与三维操作工具，把单轮决策延迟缩短到1秒以内。12月10日发布的Unified-RUA尝试把多模态推理、工具调用与连续动作生成整合进同一个模型。 03 Agent接入机器人， 具身智能圈关注三个新问题 我们梳理了近两日X、小红书上的相关帖子，并与部分具身智能开发者进行了交流。讨论主要集中在三个方面： "
+  }
+ ]
+}

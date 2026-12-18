@@ -1,0 +1,51 @@
+{
+ "id": "C08",
+ "query": "黑客打包 ISO 时忘了快捷方式不支持相对路径，泄露本机绝对路径 C:/Users/Ornn/Desktop/Projects/PipeC2/...。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T14:20:11+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "木马内置自创编程语言实时编译，MalwareTech 称 15… · AGI Hunt",
+   "url": "https://agihunt.info/p/1a27eb5a5c539c45b7fd0c0271a",
+   "snippet": "**@Promptmethus**"
+  },
+  {
+   "title": "本地软件目录打包成自解压包，并创建相对路径快捷方式 - herry菌 - 博客园",
+   "url": "https://www.cnblogs.com/wuhairui/p/16807287.html",
+   "snippet": "# [本地软件目录打包成自解压包，并创建相对路径快捷方式](https://cnblogs.com/wuhairui/p/16807287.html)"
+  },
+  {
+   "title": "bat 创建相对路径快捷方式 · Issue #21 · baidut/windowsSystemHelper · GitHub",
+   "url": "https://github.com/baidut/windowsSystemHelper/issues/21",
+   "snippet": "win8.1开始，快捷方式可以自动更新。"
+  },
+  {
+   "title": "windows 相对路径快捷方式 | Marco Nie",
+   "url": "https://blog.niekun.net/archives/windows.html",
+   "snippet": "* [暂无评论](https://blog.niekun.net/archives/windows.html#comments)"
+  },
+  {
+   "title": "Windows 中如何创建一个指向某相对路径的快捷方式(即快捷方式的目标路径为某相对路径)_快捷方式相对路径怎么写-CSDN博客",
+   "url": "https://blog.csdn.net/kucece/article/details/50809670",
+   "snippet": "# Windows 中如何创建一个指向某相对路径的快捷方式(即快捷方式的目标路径为某相对路径)"
+  },
+  {
+   "title": "Windows下快捷方式 (*.lnk) 的使用技巧整理 - SHARP-EYE - 博客园",
+   "url": "https://www.cnblogs.com/sharpeye/p/14981244.html",
+   "snippet": "日常应用中，许多软件都会在安装过程最后一步添加多个命令，针对其应用创建快捷方式发送到桌面以及快速启动栏和开始菜单，供人们快速找到并打开。在我的使用习惯中也会将诸多常用的应用 `右键-发送到-桌面快捷方式` 来实现快速启动。但是偶然一次的使用中，应用和其对应的快捷方式都移植到了另一台机子上，发现打开快捷方式会有问题。这就引起了我的注意。对地址、路径敏感一点的同行都能想到肯定是传统的快捷方式使用了绝对的地址，而想要移植，那么相对路径是一个好对策。"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://agihunt.info/p/1a27eb5a5c539c45b7fd0c0271a",
+   "status": 0,
+   "text": ""
+  },
+  {
+   "url": "https://www.cnblogs.com/wuhairui/p/16807287.html",
+   "status": 200,
+   "text": "本地软件目录打包成自解压包，并创建相对路径快捷方式 - herry菌 - 博客园 会员 周边 新闻 博问 闪存 赞助商 Chat2DB 所有博客 当前博客 我的博客 我的园子 账号设置 会员中心 简洁模式 ... 退出登录 注册 登录 --> herry菌·博客 💗博客园 ★☆博主：herry菌💗 💗2023💗前端实战派小码农 K歌 音乐 B站 搜索 首页 新随笔 管理 本地软件目录打包成自解压包，并创建相对路径快捷方式 问题： 看网上创建自解压文件的教程都是绝对路径的，有个问题就是一旦改变了目标文件夹，那就会导致创建快捷方式失败。 这里我总结了创建相对路径的快捷方式的方法。 开始： 右键文件夹，添加到压缩文件，选自解压格式 选高级，自解压选项 高级里添加快捷方式 重要的一步：填写 要压缩的文件夹名/启动程序名 然后点确定压缩即可。 这样安装到任意文件夹都能创建相应的快捷方式到桌面了。 博客园作者： herry菌 朋友，看到这里，关注作者的公众号吧，不漏掉更新哦 posted @ 2022-10-19 18:13 herry菌 阅读( 1036 ) 评论( 0 ) 收藏 举报 刷新页面 返回顶部 公告 博客园 © 2004-2026 浙公网安备 33010602011771号 浙ICP备2021040463号-3"
+  }
+ ]
+}

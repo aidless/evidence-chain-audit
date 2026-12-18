@@ -1,0 +1,51 @@
+{
+ "id": "G010",
+ "query": "TotalSegmentator 可以从 MRI 图像里分割出不同的解剖结构。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T17:53:52+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GitHub - wasserth/TotalSegmentator: Tool for robust segmentation of >100 important anatomical structures in CT and MR images · GitHub",
+   "url": "https://github.com/wasserth/TotalSegmentator?tab%E2%80%AF=%E2%80%AFreadme-ov-file",
+   "snippet": "## README.md"
+  },
+  {
+   "title": "TotalSegmentator MRI: Robust Sequence-independent Segmentation of                     Multiple Anatomic Structures in MRI | Radiology",
+   "url": "https://pubs.rsna.org/doi/10.1148/radiol.241613",
+   "snippet": "## Abstract"
+  },
+  {
+   "title": "TotalSegmentator on MRI: 56 structures, no training required · AskMRI",
+   "url": "https://askmri.com/blog/totalsegmentator-mri-explained",
+   "snippet": "Methods May 19, 2026 · 5 min read"
+  },
+  {
+   "title": "Researchers Develop AI Model to Automatically Segment MRI Images | RSNA",
+   "url": "https://www.rsna.org/media/press/i/2568",
+   "snippet": "OAK BROOK, Ill. — Research scientists in Switzerland have developed and tested a robust AI model that automatically segments major anatomic structures in MRI images, independent of sequence, according to a new study published today in [_Radiology_](https://pubs.rsna.org/journal/radiology) , a journa"
+  },
+  {
+   "title": "TotalSegmentator MRI dataset: 1296 MRI images with segmentations for 50 anatomical regions | Zenodo",
+   "url": "https://zenodo.org/records/22688334",
+   "snippet": "Show affiliations"
+  },
+  {
+   "title": "AI Model Automatically Segments MRI Images | RSNA",
+   "url": "https://www.rsna.org/news/2025/february/ai-model-automatically-segments-mri-images",
+   "snippet": "# Researchers Develop AI Model to Automatically Segment MRI Images"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/wasserth/TotalSegmentator?tab%E2%80%AF=%E2%80%AFreadme-ov-file",
+   "status": 200,
+   "text": "GitHub - wasserth/TotalSegmentator: Tool for robust segmentation of >100 important anatomical structures in CT and MR images · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} wasserth TotalSegmentator Repository navigation Code Issues 78 ( 78 ) Pull requests 20 ( 20 ) Actions Projects Security and quality Insights More items TotalSegmentator Public Notifications You must be signed in to change notification settings Fork 528 ( 528 ) Star 3.3k ( 3.3k ) You must be signed in to star a repository About Tool for robust segmentation of >100 important anatomical structures in CT and MR images Resources Readme Apache-2.0 license Contributing Contributing Activity Stars 3.3k stars Watchers 39 watching Forks 528 forks Report repository master Branches Tags Go to file Code Open more actions menu Latest commit History 1,147 Commits 1,147 Commits Folders and files Name Name Last commit message Last commit date .github .github resources resources skills/ totalsegmentator skills/ totalsegmentator tests tests totalsegmentator totalsegmentator totalsegmentator_mcp totalsegmentator_mcp .dockerignore .dockerignore .gitignore .gitignore .pre-commit-config.yaml .pre-commit-config.yaml AGENTS.md AGENTS.md CHANGELOG.md CHANGELOG.md CONTRIBUTING.md CONTRIBUTING.md Dockerfile D"
+  },
+  {
+   "url": "https://pubs.rsna.org/doi/10.1148/radiol.241613",
+   "status": 0,
+   "text": ""
+  }
+ ]
+}

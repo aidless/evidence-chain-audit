@@ -1,0 +1,51 @@
+{
+ "id": "B3072",
+ "query": "一个本地看板把 A 股整套流程都包了：全 A 选股 + 实时盯盘 + 策略回测 + AI 复盘。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:26:37+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GitHub - matchpanel/matchpanel: MP 量化工作台  | LLM能力驱使策略定制+分析+复盘 · GitHub",
+   "url": "https://github.com/matchpanel/matchpanel",
+   "snippet": "## README.md"
+  },
+  {
+   "title": "GitHub - GmuMu/tick-stock-panel: TSP自托管、零运维的 A 股「选股 + 监控 + 回测」量化工作台  | LLM能力驱使策略定制+个股分析+复盘 | 自由接入第三方数据源与个性化扩展数据 | 个人开源 ,非第三方官方项目 · GitHub",
+   "url": "https://github.com/GmuMu/tick-stock-panel",
+   "snippet": "## README.md"
+  },
+  {
+   "title": "TSP — A股智能量化工作台 · 开放平台",
+   "url": "https://tsp.shy313.com/features",
+   "snippet": "* [AI 复盘](#review)"
+  },
+  {
+   "title": "GitHub - cncqw/stock-panel: TSP自托管、零运维的 A 股「选股 + 监控 + 回测」量化工作台  | LLM能力驱使策略定制+个股分析+复盘 | 自由接入第三方数据源与个性化扩展数据 | 个人开源 ,非第三方官方项目 · GitHub",
+   "url": "https://github.com/cncqw/stock-panel",
+   "snippet": "## README.md"
+  },
+  {
+   "title": "GitHub - jangviktor-web/NiuCap: 牛来选股面板 Niucap：本地自托管的 A 股量化看盘面板，覆盖选股、择时与复盘全流程，新手也能零门槛上手。内置小白选股、25+ 策略选股、条件选股、实时行情（约3分钟自动刷新）、连板梯队、情绪周期、题材雷达、龙虎榜后验、双源快讯情绪分析、策略回测（T+1 真实约束/夏普/最大回撤/卡玛/网格防过拟合）、虚拟盘模拟交易、60+ 技术",
+   "url": "https://github.com/jangviktor-web/NiuCap",
+   "snippet": "## README.md"
+  },
+  {
+   "title": "TSP — A股智能量化工作台 · 开放平台",
+   "url": "https://tsp.shy313.com/manual",
+   "snippet": "## 自选"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/matchpanel/matchpanel",
+   "status": 200,
+   "text": "GitHub - matchpanel/matchpanel: MP 量化工作台 | LLM能力驱使策略定制+分析+复盘 · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} matchpanel matchpanel Repository navigation Code Pull requests Actions Projects Security and quality Insights More items matchpanel Public forked from shy3130 / tick-stock-panel Notifications You must be signed in to change notification settings Fork 0 ( 0 ) Star 0 ( 0 ) You must be signed in to star a repository About MP 量化工作台 | LLM能力驱使策略定制+分析+复盘 Resources Readme License Contributing Contributing Activity Custom properties Stars 0 stars Watchers 0 watching Forks 0 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 817 Commits 817 Commits Folders and files Name Name Last commit message Last commit date .github/ workflows .github/ workflows assets/ support assets/ support backend backend docs docs frontend frontend gui-test-screenshots gui-test-screenshots packaging packaging screenshots screenshots scripts scripts .dockerignore .dockerignore .env.example .env.example .gitattributes .gitattributes .gitignore .gitignore AGENTS.md AGENTS.md CONTRIBUTING.md CONTRIBUTING.md Dockerfile Dockerfile LICENSE LICENSE README.md README.md VERSION VERSION community-qr-code.jpg community-qr-code.jpg dev.ps1"
+  },
+  {
+   "url": "https://github.com/GmuMu/tick-stock-panel",
+   "status": 200,
+   "text": "GitHub - GmuMu/tick-stock-panel: TSP自托管、零运维的 A 股「选股 + 监控 + 回测」量化工作台 | LLM能力驱使策略定制+个股分析+复盘 | 自由接入第三方数据源与个性化扩展数据 | 个人开源 ,非第三方官方项目 · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} GmuMu tick-stock-panel Repository navigation Code Pull requests Actions Projects Security and quality Insights More items tick-stock-panel Public Notifications You must be signed in to change notification settings Fork 1 ( 1 ) Star 3 ( 3 ) You must be signed in to star a repository About TSP自托管、零运维的 A 股「选股 + 监控 + 回测」量化工作台 | LLM能力驱使策略定制+个股分析+复盘 | 自由接入第三方数据源与个性化扩展数据 | 个人开源 ,非第三方官方项目 Resources Readme MIT license Contributing Contributing Activity Stars 3 stars Watchers 0 watching Forks 1 fork Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 662 Commits 662 Commits Folders and files Name Name Last commit message Last commit date .github/ workflows .github/ workflows assets/ support assets/ support backend backend docs docs frontend frontend gui-test-screenshots gui-test-screenshots packaging packaging screenshots screenshots scripts scripts .dockerignore .dockerignore .env.example .env.example .gitattributes .gitattributes .gitignore .gitignore AGENTS.md AGENTS.md CONTRIBUTING.md CONTRIBUTING.md Dockerfile Dockerfile LICENSE LICENSE R"
+  }
+ ]
+}

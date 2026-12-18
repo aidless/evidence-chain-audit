@@ -1,0 +1,51 @@
+{
+ "id": "A20",
+ "query": "研究者造了一个 109M 文本 JEPA，用 good views 配对同一场景的两次不同观测。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T14:19:39+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "[2610.39302] Proving and Improving the Platonic Representation Hypothesis with JEPAs",
+   "url": "https://arxiv.org/abs/2610.39302",
+   "snippet": "> Abstract: Whether models trained on different modalities converge to the same representation of the world is central to AI. The Platonic Representation Hypothesis (PRH) conjectures that they do as they scale, but without a proof it offers neither a guarantee nor a recipe. We turn the hypothesis in"
+  },
+  {
+   "title": "LeCun证明了：规模从未起作用，下一token路线效率低-36氪",
+   "url": "https://www.36kr.com/p/4052468000904327",
+   "snippet": "论文：《Proving and Improving the Platonic Representation Hypothesis with JEPAs》"
+  },
+  {
+   "title": "Platonic representation hypothesis and JEPAs explained | ClaudeGPT Si",
+   "url": "https://claudegpt.si/news/platonic-representation-hypothesis-jepa",
+   "snippet": "[Rs Research](https://claudegpt.si/category/research) Explainer"
+  },
+  {
+   "title": "LeCun and Balestriero Show How JEPAs Can Learn Shared Representations · SVGN.io SVGN Interactive",
+   "url": "https://svgn.io/p/news-20261102-01-jepa-shared-representations",
+   "snippet": "Can an AI trained on pictures and another trained on words independently develop compatible internal maps of the world? A new paper by Randall Balestriero and Yann LeCun offers a mathematical answer under specified conditions, along with experiments suggesting that choosing the right training pairs "
+  },
+  {
+   "title": "LeCun's lab proved AI models can share one picture of the world, and scale is not the only lever, Argo",
+   "url": "https://myargoquest.com/blog/platonic-representation-jepa",
+   "snippet": "The authors say nothing in the argument is specific to images and text: \"it holds for any modalities that observe one world, e.g., images, video, text, audio or actions, and for any number of them at once.\""
+  },
+  {
+   "title": "Authors: text JEPA beats larger language models on alignment · Tensor Journal",
+   "url": "http://tensorjournal.com/en/research/text-jepa-platonic-representation-hypothesis",
+   "snippet": "3. Text JEPA beats larger language models at aligning with image encoders, authors say"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://arxiv.org/abs/2610.39302",
+   "status": 200,
+   "text": "[2610.39302] Proving and Improving the Platonic Representation Hypothesis with JEPAs Skip to main content Search Submit Donate Log in Search arXiv Press Enter to search · Advanced search --> Computer Science > Artificial Intelligence arXiv:2610.39302 (cs) [Submitted on 29 Oct 2026] Title: Proving and Improving the Platonic Representation Hypothesis with JEPAs Authors: Randall Balestriero , Yann LeCun View a PDF of the paper titled Proving and Improving the Platonic Representation Hypothesis with JEPAs, by Randall Balestriero and 1 other authors View PDF HTML (experimental) Abstract: Whether models trained on different modalities converge to the same representation of the world is central to AI. The Platonic Representation Hypothesis (PRH) conjectures that they do as they scale, but without a proof it offers neither a guarantee nor a recipe. We turn the hypothesis into a theorem. First, we prove a \\emph{Platonic Representation Theorem}: Joint-Embedding Predictive Architectures (JEPAs) trained separately on any number of modalities learn the same representation up to one rotation whenever their positive pairs are two observations of one scene--\\emph{good views}--and their misalignment is bounded otherwise. Second, we show that next-token prediction is a JEPA with \\emph{bad views}, parts of a single document, which explains why language models align with vision only through scale. Third, we validate the theory from 145k captions to the texts of 940M web images, and uncover a scaling law of alignment that predicts unseen runs within seed noise. Good views need 42 times fewer training samples than next-token prediction on the same corpus to reach the same alignment, and a 109M-parameter text JEPA aligns with DINOv2 and CLIP's image encoders better than every language model we evaluated, up to 72B parameters, and than CLIP's text encoder: next-token prediction is a remarkably inefficient route to platonic representations. As a showcase, one rotation turns separately trained encoders into an image captioner (CIDEr .838 on COCO). Even that rotation needs no pair: on the latest pair-free benchmark, our text JEPA beats every zero-shot accuracy reported with language models up to 8B parameters, e.g., 64\\% against at most 56\\% top-5 on ImageNet-100. Positive views, and not scale alone, are thus the lever to build platonic representations. Subjects: Artificial Intelligence (cs.AI) ; Computer Vision and Pattern Recognition (cs.CV); Machine Learning (stat.ML) Cite as: arXiv:2610.39302 [cs.AI] (or arXiv:2610.39302v1 [cs.AI] for this version) https://doi.org/10.48550/arXiv.2610.39302 Focus to learn more arXiv-issued DOI via DataCite Submission history From: Randall Balestriero [ view email ] [v1] Thu, 29 Oct 2026 03:49:53 UTC (3,665 KB) Full-text links: Access Paper: View a PDF of the paper titled Proving and Improving the Platonic Representation Hypothesis with JEPAs, by Randall Balestriero and 1 other authors View PDF HTML (experimental) TeX Source view license"
+  },
+  {
+   "url": "https://www.36kr.com/p/4052468000904327",
+   "status": 200,
+   "text": "火山引擎 正在进行安全检测... 为保障您的访问安全，系统正在检测当前网络环境，该过程通常需要几秒钟，请耐心等待"
+  }
+ ]
+}

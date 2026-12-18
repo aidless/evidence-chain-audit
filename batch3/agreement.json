@@ -1,0 +1,86 @@
+{
+ "n": 36,
+ "accuracy": 0.8611,
+ "cohen_kappa": 0.8035,
+ "confusion": {
+  "supported->supported": 13,
+  "qualified->qualified": 8,
+  "unverifiable->qualified": 2,
+  "qualified->unsupported": 2,
+  "unverifiable->unverifiable": 8,
+  "unsupported->unsupported": 2,
+  "supported->qualified": 1
+ },
+ "per_gold_class": {
+  "supported": {
+   "n": 14,
+   "agree": 0.929
+  },
+  "qualified": {
+   "n": 10,
+   "agree": 0.8
+  },
+  "unsupported": {
+   "n": 2,
+   "agree": 1.0
+  },
+  "unverifiable": {
+   "n": 10,
+   "agree": 0.8
+  }
+ },
+ "condition_hits": "20/21",
+ "disagreements": [
+  {
+   "id": "B3016",
+   "tweet_no": 3,
+   "gold": "unverifiable",
+   "b": "qualified",
+   "claim": "Rust 版比 Claude Code 占用更少内存（Less RAM Usage）。",
+   "b_reason": "claurst 仓库只写自己内存高效、无遥测，没有相对 Claude Code 的对比数据；同批证据中 claude-jr 的对比属另一个 Rust 项目。",
+   "gold_note": "只有项目自述式形容词，没有对比数据/测法；搜索结果里的 claude-jr 是另一个项目，不能张冠李戴，故无法证实。"
+  },
+  {
+   "id": "B3020",
+   "tweet_no": 4,
+   "gold": "qualified",
+   "b": "unsupported",
+   "claim": "它可以复刻任何爆款视频（没有平台或来源限制）。",
+   "b_reason": "文档明确存在平台清单与访问/解析能力限制并给出具体降级，『复刻任何爆款视频、没有平台或来源限制』与证据相反。",
+   "gold_note": "'任何爆款视频' 是绝对化：仅限支持平台且受来源访问/解析能力限制，YouTube 链接只拿到封面与帖子信息、B站最高 720p；此外照片内印字/生成的人脸等细节不是可直接编辑的工程对象。"
+  },
+  {
+   "id": "B3069",
+   "tweet_no": 12,
+   "gold": "unverifiable",
+   "b": "qualified",
+   "claim": "这个开源项目能抓取 Reddit 的帖子和高赞评论。",
+   "b_reason": "博客实跑显示可抓 Reddit 帖子并拉高赞评论（4 帖 97 条），但依赖第三方接口且有速率与 URL 条件，且并非所称开源仓库的能力。",
+   "gold_note": "题中项目未指名；在已抓证据里找不到能抓 Reddit 的开源项目，含 Reddit 的只是第三方博客的 Monid 方案，故无法证实。"
+  },
+  {
+   "id": "B3114",
+   "tweet_no": 20,
+   "gold": "supported",
+   "b": "qualified",
+   "claim": "研究人员通过数学证明发现：无论增加多少训练数据、扩大多少模型参数，都无法彻底解决 AI 幻觉问题（任何语言模型都会在无限多个输入上产生幻觉）。",
+   "b_reason": "摘要确写任何 LM 都会在无限输入集上必然产生幻觉（不论数据/参数/架构），但这是引用前人证明，且论文核心是『不可避免但统计上可忽略』。",
+   "gold_note": "表述与论文摘要及 Theorem 8 对得上；限定是「无限多个输入」上的存在性、且是相对某个可接受输出映射 F0 的最坏情况，仍成立。本网页论文（2502.12187）自己指出这些「innate」结论在实践中可被做到统计上可忽略（见第 2 条），故不能说「无法减少幻觉」。"
+  },
+  {
+   "id": "B3115",
+   "tweet_no": 20,
+   "gold": "qualified",
+   "b": "unsupported",
+   "claim": "由此可以断定：AI 幻觉问题永远无法彻底解决（再多数据、再大参数也不济）。",
+   "b_reason": "论文结论与『再多数据、再大参数也不济』相反——它指出幻觉概率可被压到任意接近零。",
+   "gold_note": "「必然」成立只限无限输入集上的小概率事件；论文自己的正面结果给出概率可任意接近零，并把失败归因于算法/数据，故「无法彻底解决/绝望」的读法误导。"
+  }
+ ],
+ "blind_verdict_counts": {
+  "supported": 13,
+  "qualified": 11,
+  "unsupported": 4,
+  "unverifiable": 8
+ }
+}

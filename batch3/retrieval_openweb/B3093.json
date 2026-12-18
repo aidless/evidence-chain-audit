@@ -1,0 +1,51 @@
+{
+ "id": "B3093",
+ "query": "核心内容包含推理、规划与工具使用。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:29:27+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Modern Agent 01：LLM Agent 推理与规划综述 - Csurfing's Agent Lab",
+   "url": "https://csurfing.xyz/posts/modern-agent-01-reasoning-planning",
+   "snippet": "[MCTS](/archive/?tag=MCTS)"
+  },
+  {
+   "title": "从了解Agent到认知Agent架构体系！（小白也能看懂）-腾讯云开发者社区-腾讯云",
+   "url": "https://cloud.tencent.com/developer/article/2762436?policyId=1004",
+   "snippet": "## 1\\. Agent 是什么：定义与价值"
+  },
+  {
+   "title": "基于大语言模型的智能体：规划、记忆与工具调用 - Biscuitの赛博小窝",
+   "url": "https://biscuit0613.github.io/posts/nlp/12-04-agent",
+   "snippet": "8 分钟"
+  },
+  {
+   "title": "读懂AI Agent 构建逻辑：基础认知、技术栈、模块设计、实战示例与常见风险规避.149-阿里云开发者社区",
+   "url": "https://developer.aliyun.com/article/1742675",
+   "snippet": "**自主性不同：**"
+  },
+  {
+   "title": "AI Agent 综述：自主推理与工具调用的范式革命 – Tingde Liu – Person...",
+   "url": "https://tingdeliu.github.io/AI-Agent-Survey",
+   "snippet": "**图 1.1** 概括了本文将要展开的系统全貌：以 LLM 为推理核心，向外连接记忆、技能与工具，并由 Harness 在外层闭环治理——后续各章即沿着这张图逐块拆解。"
+  },
+  {
+   "title": "AI Agent 原理详解：目标规划、动态推理与工具调用-阿里云开发者社区",
+   "url": "http://developer.aliyun.com/article/1762510",
+   "snippet": "# AI Agent 原理详解：目标规划、动态推理与工具调用"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://csurfing.xyz/posts/modern-agent-01-reasoning-planning",
+   "status": 200,
+   "text": "Modern Agent 01：LLM Agent 推理与规划综述 - Csurfing's Agent Lab and some other elements idk why --> Csurfing's Lab 主页 归档 项目展示 Wiki 收藏 友链 关于 关于 日记 技能展示 时间线 留言板 相册 主页 归档 项目展示 Wiki 收藏 友链 关于 关于 日记 技能展示 时间线 留言板 相册 Csurfing's Agent Lab Csurfing 统计加载中... 公告 SZU 25 software-engineering student 标签 AgeMem Agent AgentExecutor Agentic Memory Architecture Astro Attention Auto Dream Blog C++ Clash Claude Code Codex Compaction CoT create_agent DDD Debias Deploy Disk-Cleanup Docker Engineering ext4 Extract Agent Fcitx5 Git GitHub GPU Harness Hermes HRM Kimi Kylin LangChain LangGraph LangSmith Linux LLM MCTS MemBook Memory MEMORY.md Mermaid Mizuki MoE Multi-Agent NAT OJ Ontology OpenClaw OS Agent OSTree Palantir PDDL PI Agent Planning PowerMem RAG ReAct React Reasoning RL RSI Skill Skills SSH System2 TCP TencentDB TLS tmux Tool Calling ToT Transformer TypeScript VHDX Vibe Coding VibeCoding VMnet8 VMware WebSocket WezTerm Windows Workflow WSL Yazi zoxide 中文输入法 事件抽取 二次曲面 五道口纳什 人生哲学 代理 偏导数 傅里叶级数 前端 向量代数 多人协作 多态 字符串 宇宙的琴弦 安培环路定理 导体 工程实践 布莱恩·格林 幂级数 张骏 恒定磁场 排障 推荐系统 搜狗输入法 效率工具 数据治理 时空哲学 时间 曲线积分 曲面积分 期末复习 本体论 机器学习 模板 洛伦兹力 源码分析 爱因斯坦 版本控制 物理 电介质 电势 电容 电磁感应 相对论 知识图谱 科学哲学 类 终端 继承 维护模式 编程学习 自感互感 虚拟机 计算机网络 记忆抽取 记忆系统 记忆组织 语义层 语义检索 运算符重载 重积分 银河麒麟 静电场 高数 高斯定理 麦克斯韦方程组 更多 Csurfing 统计加载中... 公告 SZU 25 software-engineering student 标签 AgeMem Agent AgentExecutor Agentic Memory Architecture Astro Attention Auto Dream Blog C++ Clash Claude Code Codex Compaction CoT create_agent DDD Debias Deploy Disk-Cleanup Docker Engineering ext4 Extract Agent Fcitx5 Git GitHub GPU Harness Hermes HRM Kimi Kylin LangChain LangGraph LangSmith Linux LLM MCTS MemBook Memory MEMORY.md Mermaid Mizuki MoE Multi-Agent NAT OJ Ontology OpenClaw OS Agent OSTree Palantir PDDL PI Agent Planning PowerMem RAG ReAct React Reasoning RL RSI Skill Skills SSH System2 TCP TencentDB TLS tmux Tool Calling ToT Transformer TypeScript VHDX Vibe Coding VibeCoding VMnet8 VMware WebSocket WezTerm Windows Workflow WSL Yazi zoxide 中文输入法 事件抽取 二次曲面 五道口纳什 人生哲学 代理 偏导数 傅里叶级数 前端 向量代数 多人协作 多态 字符串 宇宙的琴弦 安培环路定理 导体 工程实践 布莱恩·格林 幂级数 张骏 恒定磁场 排障 推荐系统 搜狗输入法 效率工具 数据治理 时空哲学 时间 曲线积分 曲面积分 期末复习 本体论 机器学习 模板 洛伦兹力 源码分析 爱因斯坦 版本控制 物理 电介质 电势 电容 电磁感应 相对论 知识图谱 科学哲学 类 终端 继承 维护模式 编程学习 自感互感 虚拟机 计算机网络 记忆抽取 记忆系统 记忆组织 语义层 语义检索 运算符重载 重积分 银河麒麟 静电场 高数 高斯定理 麦克斯韦方程组 更多 Csurfing 统计加载中... 公告 SZU 25 software-engineering student 标签 AgeMem Agent AgentExecutor Agentic Memory Architecture Astro Attention Auto Dream Blog C++ Clash Claude Code Codex Compaction CoT create_agent DDD Debias Deploy Disk-Cleanup Docker Engineering ext4 Extract Agent Fcitx5 Git GitHub GPU Harness Hermes HRM Kimi Kylin LangChain LangGraph LangSmith Linux LLM MCTS MemBook Memory MEMORY.md Mermaid Mizuki MoE Multi-Agent NAT OJ Ontology OpenClaw OS Agent OSTree Palantir PDDL PI Agent Planning PowerMem RAG ReAct React Reasoning RL RSI Skill Skills SSH System2 TCP TencentDB TLS tmux Tool Calling ToT Transformer TypeScript VHDX Vibe Coding VibeCoding VMnet8 VMware WebSocket WezTerm Windows Workflow WSL Yazi zoxide 中文"
+  },
+  {
+   "url": "https://cloud.tencent.com/developer/article/2762436?policyId=1004",
+   "status": 200,
+   "text": "从了解Agent到认知Agent架构体系！（小白也能看懂）-腾讯云开发者社区-腾讯云 Qingk 从了解Agent到认知Agent架构体系！（小白也能看懂） 原创 关注作者 腾讯云 开发者社区 文档 建议反馈 控制台 登录/注册 首页 学习 活动 专区 圈层 工具 MCP广场 文章/答案/技术大牛 搜索 搜索 关闭 发布 Qingk 社区首页 > 专栏 > 从了解Agent到认知Agent架构体系！（小白也能看懂） 从了解Agent到认知Agent架构体系！（小白也能看懂） Qingk 关注 发布 于 2026-10-16 11:35:33 发布 于 2026-10-16 11:35:33 813 0 举报 概述 面向大模型应用/Agent/后端AI，梳理2026年Agent工程化落地的核心。要点：Agent=LLM+规划+工具+记忆+行动，实现\"想→做→看→改\"闭环；重点掌握ReAct等推理范式、Function Calling与MCP协议、长短期记忆、多智能体协作、LangGraph等框架选型；强调提示注入等安全防护、过程与结果并重的评估方法。 原创声明：本文系作者授权腾讯云开发者社区发表，未经许可，不得转载。 如有侵权，请联系 cloudcommunity@tencent.com 删除。 Agent 记忆服务 agent 计算机 python 人工智能 目录 Agent 宝典（完整版） 目录 1. Agent 是什么：定义与价值 1.1 定义（必背） 1.2 大模型 vs Agent（对比） 1.3 为什么 Agent 现在才火 1.4 Agent 的局限（也要会答） 2. Agent 核心组成（必背） 3. 推理范式：ReAct / Plan-and-Execute / Reflexion 3.1 ReAct（Reasoning + Acting）——最高频 3.2 Plan-and-Execute（计划-执行） 3.3 Reflexion（反思） 3.4 其他范式（了解） 3.5 2025-2026 新形态（热点） 4. 工具调用与 Function Calling 4.1 什么是工具/工具调用 4.2 工具定义（JSON Schema） 4.3 工具调用的实现方式 4.4 工具选择与参数生成的质量问题（高频） 4.5 工具调用 vs MCP 5. 记忆机制 5.1 为什么需要记忆 5.2 记忆分类 5.3 记忆管理技术 5.4 上下文长度 vs 记忆 6. 多智能体协作 6.1 为什么用多智能体 6.2 协作模式 6.3 多智能体的坑 7. Agent 主流框架 7.1 LangGraph 为什么被推（进阶） 7.2 选择框架的考量 8. MCP 协议（进阶，重要） 8.1 什么是 MCP（Model Context Protocol） 8.2 MCP 核心概念 8.3 为什么要了解 MCP 8.4 MCP 的安全考虑 9. Prompt 与 Agent 行为控制 9.1 System Prompt 设计（Agent 核心） 9.2 常见技巧 9.3 防止 Agent 跑飞（重要） 10. Agent 评估 10.1 为什么评估难 10.2 评估维度 10.3 评估方法 11. Agent 安全与防护 11.1 提示注入（Prompt Injection）——必须会 11.2 防护手段 11.3 其他安全话题 12. 常见问题与排错 12.1 Agent 卡在循环/不终止 12.2 选错工具 12.3 参数幻觉/JSON 解析失败 12.4 工具执行报错 12.5 Agent 回答与事实不符 12.6 成本与延迟超标 13. 企业真实场景与真题 13.1 场景：做一个企业知识库 + 客服 Agent，怎么设计？ 13.2 高频追问 13.3 设计题：写一个\"数据分析 Agent\" 13.4 设计题：让 Agent 操作内部系统（如 OA 审批） 14. 代码骨架 14.1 ReAct 手写循环（伪代码，能写） 14.2 Function Calling 骨架 14.3 手写工具分发器（简单版） 14.4 记忆管理示意 15. 清单 相关产品与服务 Agent 记忆服务 Agent 记忆服务（TencentDB Agent Memory）由腾讯云数据库团队自研，是面向智能体的独立上下文管理基础设施，提供上下文压缩、四层记忆与团队记忆管理能力。通过识别任务关键信息、压缩冗余内容，减少 Token 消耗与模型调用成本；通过自动沉淀、按需召回与权限管控，让智能体跨会话延续用户与业务背景，跨任务、跨团队复用知识与经验，减少重复沟通、搜索与试错，提升任务执行与团队协作效率。 产品介绍 腾讯云年末采购季 社区 技术文章 技术问答 技术沙龙 技术视频 学习中心 技术百科 技术专区 活动 自媒体同步曝光计划 邀请作者入驻 自荐上首页 圈层 腾讯云最具价值专家 腾讯云架构师技术同盟 腾讯云创作之星 腾讯云TDP 关于 社区规范 免责声明 联系我们 友情链接 MCP广场开源版权声明 腾讯云开发者 扫码关注腾讯云开发者 领取腾讯云代金券 热门产品 域名注册 云服务器 区块链服务 消息队列 网络加速 云数据库 域名解析 云存储 视频直播 热门推荐 人脸识别 腾讯会议 企业云 CDN加速 视频通话 图像分析 MySQL 数据库 SSL 证书 语音识别 更多推荐 数据安全 负载均衡 短信 文字识别 云点播 大数据 小程序开发 网站监控 数据迁移 Copyright © 2013 - 2026 Tencent Cloud. All Rights Reserved. 腾讯云 版权所有 深圳市腾讯计算机系统有限公司 ICP备案/许可证号： 粤B2-20090059 粤公网安备44030502008569号 腾讯云计算（北京）有限责任公司 京ICP证150476号 | 京ICP备11018762号 问题归档 专栏文章 快讯文章归档 关键词归档"
+  }
+ ]
+}

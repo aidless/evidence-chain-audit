@@ -1,0 +1,51 @@
+{
+ "id": "B3066",
+ "query": "找到的这个开源项目，输入想做的领域，就能把 YouTube、TikTok、Reddit 上的爆款和高赞评论抓下来并直接生成选题。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:25:58+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "免费的 YouTube、TikTok、Reddit 数据接口？！我用 Claude 搭了套0元爆款选题雷达（附规则和提示词） - 极境",
+   "url": "https://jia.baoyu2023.top/archives/mian-fei-de-youtube-tiktok-reddit-shu-ju-jie-kou-wo-yong-claude-da-le-tao-0-yuan-bao-kuan-xuan-ti-lei-da-fu-gui-ze-he-ti-shi-ci",
+   "snippet": "2026年12月14日"
+  },
+  {
+   "title": "免费的 YouTube、TikTok、Reddit 数据接口？！我用 Claude 搭了套0元爆款选题雷达（附规则和提示词）",
+   "url": "https://xtracticle.com/servasyy_ai/status/2131223946481762569",
+   "snippet": "## 先看结果：Nano Banana 3 上线第三天，雷达帮我挑出了这个选题"
+  },
+  {
+   "title": "GitHub - bradautomates/content-ideas: Track competitors across X, Instagram, TikTok, and YouTube,  see what they post, what performs, and get content ideas backed by real engagement data. Cross-host p",
+   "url": "https://github.com/bradautomates/content-ideas",
+   "snippet": "# bradautomates/content-ideas"
+  },
+  {
+   "title": "Mine comment sections for content ideas with AI",
+   "url": "https://scrollhound.com/blog/mine-comment-sections-for-content-ideas",
+   "snippet": "# Mine comment sections for content ideas with AI"
+  },
+  {
+   "title": "GitHub - 3441293738/creatorhub: 本地优先的 11 平台 AI 创作与矩阵工作台：采集监控与增长预警 → AI 文案拆解 → 视频二创无限画布 → 矩阵群发（支持指纹浏览器与 MCP）。覆盖抖音/小红书/海外小红书(RedNote)/快手/视频号/哔哩哔哩/TikTok/YouTube/Instagram/X(Twitter)/Facebook | Local-fir",
+   "url": "https://github.com/3441293738/creatorhub",
+   "snippet": "## README.md"
+  },
+  {
+   "title": "GitHub - RafinEazdan/Content-Signal-Extraction-and-Recommendation-API · GitHub",
+   "url": "https://github.com/RafinEazdan/Content-Signal-Extraction-and-Recommendation-API",
+   "snippet": "## README.md"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://jia.baoyu2023.top/archives/mian-fei-de-youtube-tiktok-reddit-shu-ju-jie-kou-wo-yong-claude-da-le-tao-0-yuan-bao-kuan-xuan-ti-lei-da-fu-gui-ze-he-ti-shi-ci",
+   "status": 200,
+   "text": "免费的 YouTube、TikTok、Reddit 数据接口？！我用 Claude 搭了套0元爆款选题雷达（附规则和提示词） - 极境 极境 首页 about 2026年12月14日 14771 字 36 分钟 免费的 YouTube、TikTok、Reddit 数据接口？！我用 Claude 搭了套0元爆款选题雷达（附规则和提示词） 免费的 YouTube、TikTok、Reddit 数据接口？？？ 搜索、字幕、评论，一分钱不花？ 做内容的朋友们，找爆款选题这件事，终于能交给 AI 了！！！ 先看结果：Nano Banana 3 上线第三天，雷达帮我挑出了这个选题 12 月 10 日晚上，我拿 Google 刚上线第三天的 Nano Banana 3 实跑了一轮。用免费接口从 YouTube、TikTok、Reddit 抓回 39 条 内容，隔 2 小时复扫算增速，全程 40 次调用 花了 $0 。 29 条视频里先拦掉 4 条广告、1 条卖课引流和 1 条跑题讲 Midjourney 的水帖，过硬筛剩 23 条（Reddit 10 帖单拿出来扒评论痛点）。 TikTok 播放最高的是 Google Gemini 官号那条（28.2 万播放），但两小时增速只排第 6，每小时只涨 +732 播放、+6.5 赞，早就慢下来了。 冲上增速第 1 的是 @isa_marcial 发了 15.8 小时的一条局部编辑实测：总量第 3 → 增速第 1，每小时 +5,003 播放、+563 赞 ，播放增速约是官号的 6.8 倍。 把它和 Reddit 评论区一条 89 赞 痛点（吐槽 AI 出的像素画实际规格对不上预期）揉在一起，雷达定出选题： 《Nano Banana 3 说能只改一个东西、别的不动：我准备怎么验》 。不跟着官号复读通告，直接抓增速最猛的具体卖点，带着用户真担心当场核对。 下面我按新用户的顺序，一步一步带你把这套 能长期跑的爆款选题雷达 搭起来。整套结构就两样东西：一个负责判断和写稿的 AI 大脑（我用 Claude），再接一个能拉真实互动和发布时间的社媒数据底座。 文章里的模板、规则文件和每一步提示词，我都已经在本地从头真跑了一遍。建议先收藏，回头对着电脑 10 分钟就能搭完。 第 0 步：先选数据底座，再一句话接进 Claude 能给雷达供社媒数据的接口服务，市面上其实不少，比如 AIsa、Glasser、TikHub、ScrapeCreators，各有各的长处，按自己常盯的平台挑就行。 下面以 Monid （ monid.ai ）为例来演示。它是一个按次计费的聚合数据网关，一个 Key 挂了 4,400+ 接口，覆盖抖音、X、Instagram、Amazon 等；其中 YouTube、TikTok、Reddit 三个平台的常用搜索、字幕和评论是 $0 免费接口（每小时 50 次、每天 200 次），其他平台按次付费，不是全站免费。新手先拿免费的三个平台跑通，需要补抖音和 X 时再按次加。 装好 Claude（桌面端或 Claude Code 都可以）后，直接在对话框里发这一句： —— 提示词开始 —— set up https://monid.ai/SKILL.md —— 提示词结束 —— 它会自己读完接口说明。你按提示去官网建一个 API Key 配进本机，就能直接让 Claude 调数据了。 跑到什么样算成功 ：终端跑 monid whoami 显示你的账号名，跑 monid balance 能正常返回余额且无报错。 第 1 步：定雷达盯什么（建 topics.md ） 选题雷达和泛泛的信息流最大的区别，就是 不贪多 。在工作目录新建 topics.md ，只填你账号真要拍的 3 到 5 个话题： 我的选题雷达清单（ topics.md ） 盯哪些话题（先填 3–5 个） Nano Banana 3（主赛道：AI 生图工具） AI video generator（次赛道：AI 视频工具） AI agent workflow（自动化工作流） solo travel Japan（备选跨领域） espresso machine（备选跨领域） 盯哪些平台 免费底盘（$0）：YouTube（搜索+字幕）、TikTok（搜索）、Reddit（搜索+评论） 按需收费扩展：抖音、X 跑到什么样算成功 ：目录里存好 topics.md ，里面只有你未来两周真打算拍的 3 到 5 个方向，没有无关热词。 第 2 步：写死「选题筛子」（建 radar-rules.md ） 想长期跑，必须把判断标准存成一份固定的 radar-rules.md 放在同目录下，直接复制下面这份： 爆款选题雷达规则（ radar-rules.md ） 每次跑选题雷达，严格按下面 5 条执行： 时效硬红线：缺发布时间或超 48 小时的旧内容不进热点池；12 小时内的优先。 只认增速：首次扫描存 T0（ID、播、赞、评、藏、时间）；隔 2 小时复扫存 T1，按每小时新增播放（Δviews/h）和新增点赞重排，2 小时零增长或减速的标「已减速」。 看收藏率：浏览过万但收藏率低于 0.2% 的情绪水帖降权；收藏接近或超过点赞（藏赞比 ≥ 1）的教程帖加权。 硬拦推广和水帖：带卖课引流（link in bio / masterclass）、优惠码、中转站广告、纯搞笑段子或机器人评论直接拦截；开头带赞助声明的只拆开头结构，不当纯中立测评引用。 输出标准：每次给 3 个能拍的选题，附「增速排第几 vs 总量排第几」「一条 0–15 秒真实字幕开头原文」「一条 Reddit 高赞痛点原话」，最后按我选中的题写 3 版 50 字内开头和 3 分钟口播大纲。 前面实跑里拦掉的 4 条广告、1 条卖课引流和 1 条跑题水帖，靠的就是这份文件。 跑到什么样算成功 ：让 Claude 读完 radar-rules.md 后，它能逐条列出「拦掉了哪几条、各自为什么拦」，而不是把原始列表原样丢给你。 第 3 步：第一次扫描，建好 T0 基线 配置文件就位后，发下面这句提示词，让 Claude 先扫一遍免费三平台并存下 T0 基线： —— 提示词开始 —— 读一下当前目录的 topics.md 和 radar-rules.md 。先挑第 1 个话题「Nano Banana 3」，只调用 Monid 的 $0 免费接口，分别搜索 YouTube（前 10 条）、TikTok（近一周最新与高赞）和 Reddit（近一周热门帖）。把每个条目的 ID、发布时间、播放、点赞、评论和链接存成 T0 文件，不要自己编数字。 —— 提示词结束 —— 以 Nano Banana 3 为例，一轮免费拉回 39 条去重快照（YouTube 10 条、TikTok 19 条、Reddit 10 帖），花费 $0.00。这一步只是静止的总量快照，还不能直接定题。 跑到什么样算成功 ：本地落盘了带时间戳的 T0 文件，每条都有真实 ID、播放/点赞数和原链接，且本轮调用费用显示 $0.00。 第 4 步：隔 2 小时复扫算增速，捞出真起势 等 2 小时左右，把下面这句发给 Cl"
+  },
+  {
+   "url": "https://xtracticle.com/servasyy_ai/status/2131223946481762569",
+   "status": 0,
+   "text": ""
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "B3120",
+ "query": "这个 AI Skill 叫 Idea Evaluator，位于 GitHub 项目 HKUSTDial/Supervisor-Skills（skills/idea-evaluator/SKILL.md），按「更高、更快、更强、更省、更广」五维框架 + 能力匹配给科研 Idea 评",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D043",
+   "url": "https://github.com/HKUSTDial/Supervisor-Skills/blob/main/skills/idea-evaluator/SKILL.md",
+   "score": 233.788,
+   "excerpt": "Supervisor-Skills/skills/idea-evaluator/SKILL.md at main · HKUSTDial/Supervisor-Skills · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Stat"
+  },
+  {
+   "doc_id": "D044",
+   "url": "https://github.com/HKUSTDial/Supervisor-Skills",
+   "score": 225.653,
+   "excerpt": "── idea-evaluator/ # 构思与调研阶段技能 │ ├── deep-research/ │ ├── vibe-research-workflow/ │ ├── tech-paper-template/ # 写作阶段技能 │ ├── intro-drafter/ │ ├── paper-writer/ │ ├── benchmark-paper-template/ │ ├── paper-polish/ # 自查与润色技能 │ ├── pre-submission-reviewer/ │ └── figure-designer/ │ ├── others/ # 外部作者贡献、由作者维护的技能 │ ├── drawio-reconstruction/ # Draw.io 重建执行技能 │ └── rebuttal-guidance/ │ └── assets/ # 图片资源 📖 Handbook：科研与写作系统指南 📄 配套讲义 ： 博士生科研入门辅导.pdf — 本指南的配套 PDF 讲义，适合打印或在 iPad 上阅读，包含完整的科研入门思路框架。 这里保留了系统性的理论框架，供你深入阅读和系统学习。只有理解了\"道\"，才能更好地使用\"器\"。 章节 内容 链接 第一章：宏观认识 从审稿人视角看论文质量（Novel Problem, Novel Method, Nice Story, Nice Presentation） 1.1 如何评价一篇论文的质量 / 博士生科研入门辅导 第二章：Idea构思 Idea的生命周期、5维思考框架（更高更快更强更省更广）、颠覆式创新 2.1 Idea生命周期 / 2.2 更高更快更强 / 2.3 颠覆式创新 第三章：论文写作 科研论文全流程、Introduction思考模型、技术类/Benchmark类论文模板、写作Checklist 3.1 全流程 / 3.2 Intro模型 / 3.3 技术类模板 / 3.4 Benchmark模板 / 3.5 Checklist 第四章：科研作图 动机图、总览图、实验图的设计范式与绘图Checklist 4.1 动机图 / 4.2 总览图 / 4.3 实验图 / 4.4 Checklist 第五章：前沿实战 Vibe Research/Coding/Figure/Writing 入门与实战经验 5.1 入门指南 / 5.2 实战经验 第六章：顶会案例 Alpha-SQL (ICML'25)、AFlow (ICLR'25)、LEAD (VLDB'26) 写作思路剖析 6.1 Alpha-SQL / 6.2 AFlow / 6.3 LEAD 🛠️ Skills：提炼出的可执行 AI Skills 这里是本仓库的核心卖点！我们将上述理论经验蒸馏成了结构化的 Prompt/Skill 文件。你可以直接复制这些内容，导入到你的 AI 助手中（Claude、DeepSeek、Kimi 等均可）。 技能名称 功能描述 链接 Idea Evaluator 输入你的 Idea，AI 将根据\"更高更快更强\"5维框架和能力匹配表进行客观评估与打分 使用技能 Vibe Research Guide AI 辅助科研全流程指导：Vibe Coding / Vibe Figure / Vibe "
+  },
+  {
+   "doc_id": "D024",
+   "url": "https://github.com/bradautomates/content-ideas",
+   "score": 80.893,
+   "excerpt": " to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} bradautomates content-ideas Repository navigation Code Issues Pull requests 2 ( 2 ) Actions Projects Security and quality Insights More items content-ideas Public Notifications You must be signed in to change notification settings Fork 46 ( 46 ) Star 287 ( 287 ) You must be signed in to star a repository About Track competitors across X, Instagram, TikTok, and YouTube, see what they post, what performs, and get content ideas backed by real engagement data. Cross-host plugin for Claude Code & Codex. www.youtube.com/@bradbonanno Topics claude-code claude-code-plugin claude-skill codex codex-skill competitors content-ideas creators instagram social-media tiktok trends youtube Resources Readme MIT license Activity Stars 287 stars Watchers 1 watching Forks 46 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 4 Commits 4 Commits Folders and files Name Name Last commit message Last commit date .agents/ plugins .agents/ plugins .claude-plugin .claude-plugin .codex-plugin .codex-plugin .github/ workflows .github/ workflows commands commands hooks hooks scripts scripts skills/ content-ideas skills/ content-ideas tests tests .gitatt"
+  }
+ ]
+}

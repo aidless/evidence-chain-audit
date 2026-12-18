@@ -1,0 +1,51 @@
+{
+ "id": "B4030",
+ "query": "（被引用的上一条推文称）用不到 2TB 的移动硬盘（实测约 1.6TB）就能装下核心百科、私人医生、大学课程和十几个本地 AI 模型，完全脱离云端运行。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-18T09:32:21+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "LumenDrive - A Full Featured Offline AI & Information Archive Workspac — Avant-Garde Labs",
+   "url": "https://avantgardelabs.co/products/lumendrive-an-offline-ai-information-archive",
+   "snippet": "# LumenDrive - A Full Featured Offline AI & Information Archive Workspace"
+  },
+  {
+   "title": "Offline AI Models on a Hard Drive: Backup Your AI Setup",
+   "url": "https://www.fikrago.com/2026/10/offline-ai-models-on-hard-drive-backup.html",
+   "snippet": "> **Quick Answer:** You can download open-source AI models (like Llama, Mistral or Gemma) and keep them on an external hard drive, so you can still run AI on a laptop with no internet. A typical small model is about 4–5 GB and a large one can be 40 GB or more, so a 2TB portable drive like the [Seaga"
+  },
+  {
+   "title": "断网也能跑 AI：一个 128GB 移动硬盘装下全套离线工… · AGI Hunt",
+   "url": "https://agihunt.info/p/1a2743abdf1cfed40b823c42059",
+   "snippet": "# 断网也能跑 AI：一个 128GB 移动硬盘装下全套离线工作台"
+  },
+  {
+   "title": "Offline AI That Runs Without Internet - Project NOMAD",
+   "url": "https://www.projectnomad.us/offline-ai",
+   "snippet": "# Offline AI: a private assistant that runs without the internet"
+  },
+  {
+   "title": "Where to Store Local LLM Models and Datasets | ByrdByte",
+   "url": "https://byrdbyte.com/blog/case-x-for-ai-builders",
+   "snippet": "# Where to store local LLM models and datasets when they can’t go on AWS"
+  },
+  {
+   "title": "An offline LLM and Kiwix survival kit on one drive: built, unplugged and measured - Big Iron",
+   "url": "https://www.bigiron.cc/guides/an-offline-llm-and-kiwix-survival-kit-on-one-drive",
+   "snippet": "The pitch is attractive: a single drive in a drawer that holds all of Wikipedia, a medical encyclopedia, some practical reference, and a small language model that can answer questions from that library when the internet, the cloud and possibly the power grid are not cooperating. Plug it into whateve"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://avantgardelabs.co/products/lumendrive-an-offline-ai-information-archive",
+   "status": 0,
+   "text": ""
+  },
+  {
+   "url": "https://www.fikrago.com/2026/10/offline-ai-models-on-hard-drive-backup.html",
+   "status": 200,
+   "text": "Offline AI Models on a Hard Drive: Backup Your AI Setup Home _Explore __Digital Products __Product Reviews __Fikrago Smart Travel __Shop __Work With Me __ Fikrago Community Help _Support _About Home Offline AI Models on a Hard Drive: Backup Your AI Setup by ayoub ayoub zinani Published: October 24, 2026 Offline AI Models on a Hard Drive: Why I’d Keep My AI Setup in My Pocket By Ayoub Zinani · Published October 24, 2026 · Updated October 24, 2026 Disclosure: This article contains an Amazon affiliate link. If you buy through it, I may earn a small commission at no extra cost to you. I only recommend things that fit the point of the article. Quick Answer: You can download open-source AI models (like Llama, Mistral or Gemma) and keep them on an external hard drive, so you can still run AI on a laptop with no internet. A typical small model is about 4–5 GB and a large one can be 40 GB or more, so a 2TB portable drive like the Seagate 2TB Portable (STGX2000400) holds a whole library of them, plus offline guides and your own files. The drive stores the models; your computer still has to run them. Everyone talks about AI as if it will always be there. Open a tab, type a question, get an answer. But that answer doesn’t live on your laptop. It lives on a server in a building you’ll never see, and it reaches you through an internet connection, an account, a subscription and a company that can change its rules tomorrow. Take away any one of those and the “smart assistant” is just a blank page. That’s the thought I can’t shake. If war, a disaster, a long power cut, a regional shutdown, or just a blocked service cut you off from the internet, would you still have your AI? Or would you only have a screen asking you to reconnect? The part nobody tells you: AI can be something you own Most people don’t know that a lot of powerful AI models are open source. You can download them as files, the same way you’d download a movie, and run them on your own computer with free tools like Ollama, LM Studio or GPT4All. After the download, no connection is needed. Here’s the part that matters for storage. These files are big, but not impossible. A small, compressed model like an 8-billion-parameter Llama or a 7B Mistral is roughly 4 to 5 GB. A much larger 70B model can run around 40 GB. Exact sizes depend on the version and compression, so check each model’s page before you download. You can also keep a full offline copy of Wikipedia with a free tool called Kiwix, and that’s on the order of 100 GB with images. Add it up and a real “survival library” (a few models, offline Wikipedia, your documents, your passwords backup, your important photos) can easily pass what a phone or small laptop can hold. That’s where a 2TB external drive makes sense. The Seagate 2TB Portable is USB 3.0, plug-and-play, works on Windows and macOS, and comes with a 1-year warranty. That’s enough room that you stop choosing what to delete. The honest complications I’d rather tell you what this doesn’t d"
+  }
+ ]
+}

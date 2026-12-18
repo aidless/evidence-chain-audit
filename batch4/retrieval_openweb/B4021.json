@@ -1,0 +1,51 @@
+{
+ "id": "B4021",
+ "query": "该报告分析了 100 万次 Gemini 交互。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-18T09:32:29+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "谷歌联合MIT发布AI科研实证报告：百万级交互数据显示科学家每周省8小时 – 企服科学",
+   "url": "https://qifukexue.com/news/59573.html",
+   "snippet": "取消"
+  },
+  {
+   "title": "Google's ATLAS 2.0 report analyzes 60 million AI interactions | News | HDATF",
+   "url": "https://hdatf.com/news/20261215-google-atlas-2",
+   "snippet": "Future of work"
+  },
+  {
+   "title": "谷歌分析6000万次AI交互：年轻人使用率领先，AI应用覆盖全球九成以上职业 - 经济观察网 － 专业财经新闻网站",
+   "url": "http://www.eeo.com.cn/2026/1216/1127043.shtml",
+   "snippet": "# 谷歌分析6000万次AI交互：年轻人使用率领先，AI应用覆盖全球九成以上职业"
+  },
+  {
+   "title": "谷歌分析 6000 万次 AI 交互：年轻人引领全球 AI 普及，AI 已渗透多数职业 - IT之家",
+   "url": "https://www.ithome.com/1/042/513.htm",
+   "snippet": "# 谷歌分析 6000 万次 AI 交互：年轻人引领全球 AI 普及，AI 已渗透多数职业"
+  },
+  {
+   "title": "Google ATLAS 2.0: 60 Million AI Interactions, Reach Not Depth",
+   "url": "https://theterminal.space/ai/google-atlas-2-60-million-interactions-reach-not-depth",
+   "snippet": "A.I. Google's ATLAS 2.0 Says AI's Country Gap Is Reach, Not Depth: 26x in Users, 1.3x per User"
+  },
+  {
+   "title": "How people use AI: Google's 60 million chats study (Dec 2026)",
+   "url": "https://aitoolsthisweek.com/google-ai-atlas-how-people-use-ai",
+   "snippet": "# How people use AI: Google's 60 million chats study (Dec 2026)"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://qifukexue.com/news/59573.html",
+   "status": 200,
+   "text": "谷歌联合MIT发布AI科研实证报告：百万级交互数据显示科学家每周省8小时 – 企服科学 企服科学 成就企业服务 × 情报与研究 情报首页 LIVE 企服日报 日/周/月 关注度指数 行业报告 生态与百科 开源项目库 企服百科 2190 接入与服务 AI 订阅 增长与 GEO 服务 关于我们 沪ICP备2021012797号 上海 · 专注企业服务产业 · 企服 登录 取消 谷歌联合MIT发布AI科研实证报… 2026年12月18日 · 成就企业服务 / AI 订阅 登录 / 注册 ← 返回情报首页 所属赛道 AI IDE 与智能补全 正文目录 关键词标签 #AI Agent #AI大模型 #Gemini #案例 #深度 情报首页 / AI IDE 与智能补全 / 正文详情 AI IDE 与智能补全 深度综述 企服评分 86 谷歌联合MIT发布AI科研实证报告：百万级交互数据显示科学家每周省8小时 信源： Google DeepMind 新闻原文链接 ↗ 发布：2026-12-16 02:25 约 847 字 · 阅读需 2 分钟 核心结论 谷歌、DeepMind与MIT FutureTech联合分析超100万次Gemini科研交互、18.5万条Antigravity智能体工作流及2.2万个专业AI工具，并调研1600余名科学家。数据显示近八成用户每周省约8小时，三分之二得以探索此前不可行的问题，但36%的人瓶颈已转向实验验证与写作。 Google、Google DeepMind 与 MIT FutureTech 联合发布《AI in Science: Early Insights》实证研究，基于超 100 万次去标识化 Gemini 科研交互、18.5 万条 Google Antigravity 智能体科研工作流、2.2 万个专业科研 AI 工具及 1600 余名全球科学家的问卷，首次系统量化 AI 在科研工作流中的真实渗透与瓶颈迁移： 近五分之四使用 AI 的科学家报告节省时间，平均每周约 8 小时，且多数将省下的时间重新投入研究；三分之二表示 AI 让他们得以推进此前认为不切实际或不可能的问题，74% 获得跨学科洞察，69% 设定更宏大目标，66% 拓展了研究广度。 科学家并非依赖单一通用模型，而是组合使用聊天机器人、智能体与专业工具：前者承担假设生成、编码、分析与写作，后者处理蛋白质结构、天气预报等域内预测；Google Antigravity 的科研工作流中近 12% 已调用专业工具，包括 AlphaFold 2/3 与 AlphaGenome，显示通用“编排器”智能体调度专业工具的早期形态。 AI 已覆盖约 94% 的科研子领域和 54% 的科研任务，在发表论文最常用的任务上这一比例升至近 79%；但学科差异显著，计算机科学与数学等偏形式化、计算型领域在多达 8/10 的研究任务中使用 AI，而药理学、毒理学等实验室领域仅约 3/10。 全球采用仍不均衡，但中低收入国家科学家虽日均使用率较低，却报告节省更多时间、对未来影响更乐观，AI 在这些地区呈现更强的杠杆效应。 瓶颈正在向下游迁移：36% 的科学家表示主要卡点已转向物理实验、验证与写作；37% 面临未验证假设积压，50% 将超过四分之一的节省时间用于核验输出，49% 认为低质量论文在增加，38% 感到被推向更安全、更易基准化的问题（仅 28% 在 pursuing 更高风险工作）。 受访科学家最希望优先获得更好的基准与审计工具、动手式 AI 评估培训以及同行评审改革，其优先级高于开放数据集、额外算力与验证资助。 想看更完整的论证过程与原话细节，可直接点击下方原文链接。 参考信源： Google DeepMind · 查看原文 ↗ ← 上一篇 Eagle Eye 发布 AI 个性化推荐引擎 Personalized Picks，按客户相关性对每周零售促销排序 下一篇 → Supermetrics 推出 Gemini 插件与 AI 对话式广告活动管理功能 延伸阅读 · 同赛道情报 Lovable 上线原生 iOS/Android 应用构建，vibe-coding 战场转向应用商店 2026-12-18 Datadog复盘生产环境PHP崩溃：持续剖析器的可靠性工程 2026-12-18 OpenCode 弃用 Electron 转投 Rust：启动内存低至 40MB，宣称提速百倍 2026-12-18 编辑推荐理由 评分 86 百万级交互加1600人调研，首次量化AI对科研工作流的真实渗透率与瓶颈迁移，对AI产品定位与科研工具选型有直接参考。 涉及厂商档案 Go Google AgentOps 与 MCP 治理 98分 → 涉及产品词条 Antigravity Google · AI IDE 与智能补全 产品 → Gemini Google · 开源权重基座模型 产品 → 打开原文 ↗ 分享本文（微信 / 职场社交 / 工作群） 微信 微博 LinkedIn X 复制链接 情报首页 目录/标签 系统分享 清空 开始 A vs B 选型对比 企服百科词条认领 × 提交资料后，我们将审核企业信息并开通厂商自助后台、GEO 结构化信源包与行业案例库权限。 企业/品牌全称 需求类型 官方企业词条认领与年度认证会员 业务用词关联推荐厂商位（SEO + GEO） 行业案例库建档与选型维度共建 联系人与微信 / 邮箱 补充说明 取消 提交申请 企服科学账号 支持原站账号直接登录，认证会员直达厂商自助后台 × 账号登录 免费注册 用户名 / 邮箱 密码 登录企服科学 用户名 企业邮箱 注册成功后系统将发送密码设置链接至邮箱；厂商认证签约后可开通「厂商自助后台」。 免费注册 情报 指数 报告 百科 我的 成就企业服务 × 登录企服科学账号 免费阅读完整行业研究报告，认证厂商直达自助管理后台 账号登录 免费注册 频道与服务 企服日报 开源项目库 AI 订阅 增长与 GEO 关于我们 词条认领 沪ICP备2021012797号 · 企服科学 qifukexue.com"
+  },
+  {
+   "url": "https://hdatf.com/news/20261215-google-atlas-2",
+   "status": 200,
+   "text": "Google's ATLAS 2.0 report analyzes 60 million AI interactions | News | HDATF Skip to content HDATF Platform LabChin Technology Decision AI Benchmarks Research Monitoring AX case studies News Tech signals Git archive English English 한국어 日本語 简体中文 Start a conversation Menu Platform LabChin Technology Decision AI Benchmarks Research Monitoring AX case studies News Tech signals Git archive Home News Google's ATLAS 2.0 report analyzes 60 million AI interactions Future of work Google's ATLAS 2.0 report analyzes 60 million AI interactions Published 2026-12-15 Source Google blog Summary Google published its AI and economy report 'ATLAS 2.0' on December 15. It analyzes 60 million de-identified interactions from the Gemini app, AI Mode in Search, and the Gemini API across 151 countries, four times the scale of the first edition. Nearly 100 countries have passed the 'early majority' stage where at least 16% of adults use conversational AI, and people aged 18 to 34 adopt AI twice as fast as those aged 45 to 64. About three quarters of work-related AI conversations come from roughly 12% of all work tasks such as writing documents, creating materials, and analyzing data, while non-work chats make up nine in ten conversations. Why it matters for our work This is large-scale observational data on how work is actually changing, with the caveat that Google analyzed logs from its own services. Knowing which tasks absorb AI first helps organizations sequence adoption. Translated from the Korean original. Summaries may be translated and edited. Commentary reflects our perspective; forecasts remain the source’s views. Read original ( opens in a new tab ) Previous : Google shares data on how scientists actually use AI Next : Anthropic proposes principles for embedding evaluators in law Back to list HDATF Better ways to work. More knowledge to build on. Platform Platform overview ATF Works LabChin Core technology Overview Company Brain Harness Files & knowledge How work improves Benchmarks Korean decision model Research Monitoring Paper Archive AX case studies Company Company overview News Tech signals Git archive Contact hdatf@hdatf.com © 2026 HDATF. All rights reserved. Company 현대에이티에프 주식회사 Representative 정경훈 Business registration number 740-88-02948 Address 경기도 가평군 가평읍 보납로18번길 14, 2층"
+  }
+ ]
+}

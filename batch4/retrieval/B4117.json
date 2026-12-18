@@ -1,0 +1,25 @@
+{
+ "id": "B4117",
+ "query": "据 Google 披露，其 Chrome 安全团队用 Gemini Titanium 在 Chromium 代码库中发现 140 个此前未知的漏洞。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D052",
+   "url": "http://thenextweb.com/news/google-gemini-titanium-cyber-model-fairwind-beacon",
+   "score": 127.371,
+   "excerpt": "are flaws, through a new vetted tier called Fairwind Beacon. Testers given 48 hours reported more than 100 zero-days, and Chrome’s team found 140 unknown bugs, Google says. It costs $6 per million input tokens and is not planned as a mainstream model. Google has released Gemini Titanium, an AI model built for cybersecurity work, but only to vetted defenders. It is available through Fairwind Beacon, a new and more tightly controlled tier of Google’s cyber defence programme, the company said on Wednesday . Beacon is open to approved critical infrastructure operators, allied governments, red teams and security researchers. Google has no current plans to make Titanium a mainstream Gemini model, 9to5Google reported. API access costs $6 per million input tokens and $30 per million output tokens. Google says Titanium can find software flaws, test whether they can be exploited and write patches. It is also the first Gemini model trained to take apart malware, run security operations and attack other AI systems to test them, the company said. Five outside researchers and research groups given 48 hours with the model found and reported more than 100 zero-day flaws on critical systems across the internet, Google said. The findings are going through responsible disclosure. Chrome’s security team used Titanium to find 140 new bugs in Chromium, according to Google. Its fixes beat those of ot"
+  },
+  {
+   "doc_id": "D051",
+   "url": "https://aiinsiders.net/article/googles-gemini-titanium-finds-chrome-bugs-but-few-can-use-it",
+   "score": 124.132,
+   "excerpt": "on Research Guides The Wire ◐ ⌕ Subscribe → ≡ CLOSE × Models Agents Tools Funding Policy Opinion The Wire Research Guides About Search Home / Models / Google's Gemini Titanium finds Chrome bugs, but … MODELS Google's Gemini Titanium finds Chrome bugs, but few can use it Google says its new cybersecurity model beat rival models on Chrome's code and Wiz's pentesting, yet access is limited to vetted partners, and every result is Google's own. AI Insiders Staff EDITED BY ALESSANDRO BENIGNI PUBLISHED DEC 17, 2026 3 MIN READ Follow on Google 6 MIN AGO Google has released Gemini Titanium, a cybersecurity model it says leads on cyber defense, and it is handing the model only to vetted partners. Raluca Ada Popa, a Distinguished Research Scientist at Google DeepMind, announced it on the Google blog on 16 December 2026. Every number below comes from that post, and Google ran or helped run the tests. The headline claim concerns Chrome. Google’s Chrome security team pointed Titanium at the Chromium codebase using CodeMender, Google’s automated agent for finding and patching vulnerabilities. Google says Titanium found five times as many verified vulnerabilities as competing models in its class, including 140 previously unknown ones. It also says Titanium wrote better patches than other leading models in more than 97 percent of cases. The post does not name the rival models. Partners report s"
+  },
+  {
+   "doc_id": "D010",
+   "url": "https://aiinsiders.net/article/google-study-scientists-say-ai-saves-them-8-hours-a-week",
+   "score": 62.82,
+   "excerpt": "ng in judging AI output, and reform of peer review above open datasets, extra compute, and validation grants. Google is both the toolmaker and the analyst here. Its logs cover only its own products, so they say nothing about how scientists use rival assistants, and the paper’s authors are partly the vendor. Independent replication would settle how much of the eight hours survives scrutiny. For anyone selling AI into research labs, the survey’s message is that verification tooling and evaluation training are what buyers say they want next, ahead of raw compute. Reported by Google, in a post by Mihai Codreanu, on 15 December 2026. Share Originally reported by Google . Read the original → ▣ The Newsletter The morning brief for people inside the AI industry. One email a day, Tuesday through Saturday. We read 400 papers, 60 cap-tables, and every regulator's docket so you don't. The site you're on is the archive, the newsletter is the product. 14,224 Subscribers 21.1% Open rate Free Forever AI Insiders lives on LinkedIn. Open the newsletter and tap subscribe — new issues land in your LinkedIn feed and inbox. Subscribe on LinkedIn → Subscribe on Substack → Free, forever Unsubscribe in one click 14,224 already in Subscribe on LinkedIn, or get the same daily brief by email on Substack. More in Models All Models → Models / 6 min ago Google's Gemini Titanium finds Chrome bugs, but few can"
+  }
+ ]
+}

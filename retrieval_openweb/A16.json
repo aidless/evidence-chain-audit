@@ -1,0 +1,51 @@
+{
+ "id": "A16",
+ "query": "Yann LeCun published a paper that might end the LLM era（刚发论文可能终结 LLM 时代）。",
+ "engine": "exa",
+ "retrieved_at": "2026-12-17T14:14:55+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "109M 参数对上 70B：LeCun 的 JEPA 路线在给规模信仰算账 - Wink Pings",
+   "url": "https://wink.run/pings/content/246722",
+   "snippet": "> 一条推文把 LeCun 的 JEPA 研究说成 LLM 时代的终结者：109M 参数、42 倍更少训练数据，对齐视觉编码器的结果被拿来和 Llama-3-70B、Qwen2.5-72B 对比。先别急着站队，回复区已经盯上“好视图”由谁定义、任务是否太小这些硬问题。  一条推文称，Yann LeCun 发表了一篇论文，可能终结 LLM 时代。推文给出的数字很刺眼：一个 109M 参数的模型，用少 42 倍的训练数据，击败 72B 参数巨人。这个说法目前来自推文，论文细节需要单独核对，但信息量足够让人停下来。 JEPA 是 LeCun 长期押注的路线。它不在像素或词上逐项生成，重点在表示空间里"
+  },
+  {
+   "title": "Yann LeCun Challenges the LLM Scaling Paradigm With a 109-Million-Parameter AI Model",
+   "url": "https://www.rebellionresearch.com/yann-lecun-challenges-the-llm-scaling-paradigm-with-a-109-million-parameter-ai-model",
+   "snippet": "## Is This the Beginning of the End for Not necessarily. Large language models have demonstrated remarkable commercial utility. Furthermore, JEPA architectures and language models could ultimately complement one another rather than compete directly."
+  },
+  {
+   "title": "LeCun证明了：规模从未起作用，下一token路线效率低-36氪",
+   "url": "https://www.36kr.com/p/4052468000904327?f=rss",
+   "snippet": "机器之心· 2026年11月02日 20:09 「我训练了1亿参数模型，打败了720亿的LLM。」 人工智能先驱 Yann LeCun 一直主张「生成式 AI 是一条死胡同，世界模型才是真的未来」。"
+  },
+  {
+   "title": "LeCun's JEPA Paper: How a 109M Model Beat 72B LLMs · The AI Spotlight",
+   "url": "https://theaispotlight.com/a/lecun-jepa-small-model-beats-72b/",
+   "snippet": "By Sean Ideozu, Founder & Editor Published Nov 13, 2026 · Updated Nov 13, 2026 · 15 min read The new paper is titled \"Proving and Improving the Platonic Representation Hypothesis with JEPAs,\" by Balestriero (Brown University and AMI Labs) and LeCun (NYU and AMI Labs). ## Good views and bad views"
+  },
+  {
+   "title": "LeCun and Balestriero say JEPAs prove the 'Platonic' AI hypothesis. What the numbers show | TechMeasured",
+   "url": "https://techmeasured.com/ai/balestriero-lecun-jepa-platonic-representation-theorem-explained",
+   "snippet": "A new arXiv preprint claims a theorem showing that JEPA models trained on different modalities converge to the same representation. It reports that a 109M-parameter text model out-aligns 72B LLMs. The results are striking, but they are benchmark-specific and not yet peer-reviewed.  By TechMeasured S"
+  },
+  {
+   "title": "Yann LeCun's tiny 109M model aligns with vision better than 72B LLMs",
+   "url": "https://wpnews.pro/news/yann-lecun-s-tiny-109m-model-aligns-with-vision-better-than-72b-llms",
+   "snippet": "It's worth saying plainly that one paper is not a verdict. The empirical case currently rests on the authors' own choice of alignment metric and their own benchmark setup, and no independent group has replicated the 109M-versus-72B result yet. Qwen2.5-72B"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://wink.run/pings/content/246722",
+   "status": 200,
+   "text": "Wink Pings Pings 文章详情 109M 参数对上 70B：LeCun 的 JEPA 路线在给规模信仰算账 一条推文把 LeCun 的 JEPA 研究说成 LLM 时代的终结者：109M 参数、42 倍更少训练数据，对齐视觉编码器的结果被拿来和 Llama-3-70B、Qwen2.5-72B 对比。先别急着站队，回复区已经盯上“好视图”由谁定义、任务是否太小这些硬问题。 一条推文称，Yann LeCun 发表了一篇论文，可能终结 LLM 时代。推文给出的数字很刺眼：一个 109M 参数的模型，用少 42 倍的训练数据，击败 72B 参数巨人。这个说法目前来自推文，论文细节需要单独核对，但信息量足够让人停下来。 JEPA 是 LeCun 长期押注的路线。它不在像素或词上逐项生成，重点在表示空间里预测、对齐。Platonic Representation Hypothesis 的通俗版本是：不同模型最终会收敛到相似的世界内部地图。推文说，研究人员把这套假设转成了数学定理。 推文的锋利处在于把 next-token prediction 说成一种在糟糕数据视图上训练的 JEPA。LLM 只在单文档里猜下一个词，缺少同一场景的多视角约束，所以被迫用规模暴力理解世界。按这个说法，规模是训练目标收的税。 他们训练了一个 109M 参数的文本 JEPA，用好视图配对同一场景的两段不同观察。推文列出的结果：这个模型与 DINOv2、CLIP 这类视觉编码器的表示对齐程度，高于 Llama-3-70B 和 Qwen2.5-72B；它还超过 CLIP 自己的文本编码器。同任务达到同等理解水平，训练样本少 42 倍。参数量约小 650 倍。推文用了“让大厂难堪”这种说法。 回复区没有全是掌声。有人问为什么不把模型构造出来跑一跑；有人质疑任务太小，兼容的变换种类有限，适合 3D 和机器人，难推到通用智能；有人提醒 LLM 和 JEPA 可能互补，别打成零和；还有人追问谁来决定什么算好视图。这个问题很关键。好视图如果靠人工挑选或特定场景，JEPA 的数据效率优势可能只在有限任务成立。 同一天的外链报道又添了一层戏剧性。SCMP 报道，浙江大学研究学生 Sun Junhan 在社交平台声称“完全解决 JEPA”，并说多模态时代要来了。报道说这个说法引发全球兴奋和怀疑，也引来 LeCun 回应。报道没有给出可复核的完整证据，这条消息和上面的论文推文最好分开看。链接： SCMP 报道 。 更值得追问的是两件事：训练目标是否让模型在数据效率上长期交税；好视图的定义权落在谁手里。推文把规模信仰的账单翻出来，值得看。把它当成终局判决，还早。 发布时间: 2026-12-17 02:29"
+  },
+  {
+   "url": "https://www.rebellionresearch.com/yann-lecun-challenges-the-llm-scaling-paradigm-with-a-109-million-parameter-ai-model",
+   "status": 200,
+   "text": "[truncated to 20000 characters]"
+  }
+ ]
+}

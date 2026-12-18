@@ -1,0 +1,51 @@
+{
+ "id": "B4085",
+ "query": "这个“Claude 智能体发现酶系统”的故事出自 Anthropic 的最新播客。",
+ "engine": "exa",
+ "retrieved_at": "2026-12-18T09:38:54+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Inside Anthropic \\ Episode 2 \\ Anthropic",
+   "url": "https://www.anthropic.com/podcast/what-could-ai-help-us-discover",
+   "snippet": "Episode 02 December 11, 2026 # What could AI help us discover? ## Overview"
+  },
+  {
+   "title": "Anthropic 播客《AI 能帮我们发现什么》：Claude 多智能体 21 小时自主发现新型酶系统，与“AI 好奇心”的真相 — Digest 文摘",
+   "url": "https://digest.hustwj.com/articles/Anthropic%20%E6%92%AD%E5%AE%A2%E3%80%8AAI%20%E8%83%BD%E5%B8%AE%E6%88%91%E4%BB%AC%E5%8F%91%E7%8E%B0%E4%BB%80%E4%B9%88%E3%80%8B%EF%BC%9AClaude%20%E5%A4%9A%E6%99%BA%E8%83%BD%E4%BD%93%2021%20%E5%B0%8F%E6%97%B6%E8%87%AA%E4%B8%BB%E5%8F%91%E7%8E%B0%E6%96%B0%E5%9E%8B%E9%85%B6%E7%B3%BB%E7%BB%9F%EF%BC%8C%E4%B8%8E%E2%80%9CAI%20%E5%A5%BD%E5%A5%87%E5%BF%83%E2%80%9D%E7%9A%84%E7%9C%9F%E7%9B%B8",
+   "snippet": "作者 Anthropic（Inside Anthropic） 日期 2026-12-11 链接 www.anthropic.com/podcast/what-could-ai-help-us-discover"
+  },
+  {
+   "title": "Inside Anthropic",
+   "url": "https://inside-anthropic.simplecast.com/episodes/what-could-ai-help-us-discover",
+   "snippet": "# Inside Anthropic ## What could AI help us discover? ### Episode Summary"
+  },
+  {
+   "title": "AI智能体发现新基因家族",
+   "url": "https://readcopilot.ionichina.com/articles/78148",
+   "snippet": "这是 Anthropic 官方播客《Inside Anthropic》讲的最新故事。 派活的是公司生命科学团队的 Matt Durrant，他和搭档曾发现新一代基因编辑工具“桥式重组酶”，同组的 Peter Yoon Anthropic 在 9 月的技术报告里，把这个新家族命名为“阵列相关逆转录酶”（ART），它主要出现在噬菌体（一种感染细菌的病毒）里。"
+  },
+  {
+   "title": "Claude discovers a novel enzyme system \\ Anthropic",
+   "url": "https://www.anthropic.com/research/claude-discovers-novel-enzyme-system",
+   "snippet": "Published Sep 23, 2026 We’re introducing a new life sciences research group and laboratory at Anthropic. Our focus is on fundamental biology research using Claude: exploring datasets of DNA to identify uncharacterized protein families, generating hypotheses at scale, and testing them through experim"
+  },
+  {
+   "title": "Anthropic 官方 Podcast《Inside Anthropic》開播：Jack Clark 新人訓話「不是正常公司」講了什麼",
+   "url": "https://www.aiposthub.com/inside-anthropic-podcast-jack-clark-not-normal-company-20261212/",
+   "snippet": "| 第 2 集 | What could AI help us discover? | 2026-12-11 | 36 分 05 秒 | Alex Albert、Stuart Ritchie、Eric Kauderer-Abrams、Nick Perry、Matt Durrant、Peter Yoon、Emmanuel Eric Kauderer-Abrams 也坦言，他們還不知道這個新系統有什麼功能；他只說回顧過去類似的發現，這類系統有機會在基因編輯等領域派上用場，但目前仍是早期結果。"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.anthropic.com/podcast/what-could-ai-help-us-discover",
+   "status": 200,
+   "text": "Inside Anthropic \\ Episode 2 \\ Anthropic Skip to main content Inside Anthropic Subscribe Episodes Episode 02 December 11, 2026 What could AI help us discover? Overview Could AI compress a century of scientific progress into a decade? Meet the scientists trying to make that happen, and hear the story behind one of their first findings. With Alex Albert, Stuart Ritchie, Eric Kauderer-Abrams, Nick Perry, Matt Durrant, Peter Yoon, and Emmanuel Ameisen Transcript 0:00 / 36:05 1 x 01 Transcript 01 Transcript 02 Show notes 03 Related research 04 Share an idea for Inside Anthropic Transcript [rocket launch sound] [music] Archival recording This is the story of how one of the mightiest weapons against disease was forged. It is the story of penicillin, the first of the modern wonder drugs known as antibiotics. [music] Alex Albert Hey, I’m Alex Albert, and you’re listening to Inside Anthropic. It’s a show about AI, what we’re learning about it, and the questions we’re grappling with as we build this crazy thing. And for today, we want to start off with a story of an unexpected but very consequential discovery. Stuart Ritchie So the story goes like this. It’s 1928. A Scottish scientist called Alexander Fleming was studying bacteria in his lab in London. Alex Albert This is my colleague Stuart Ritchie, author of the book Science Fictions. Stuart Ritchie And he left a bunch of petri dishes full of bacteria out and then left for a holiday or maybe, as you would say, vacation. He comes back and— Archival recording In one of the glass dishes where he cultured germs for his experiments, Fleming noticed one day that some mold had begun to grow. Stuart Ritchie He sees that something weird is happening. Archival recording Might it be that this mold, like the human body, produced a substance capable of destroying germs? [music out] Stuart Ritchie So he tries to figure out what’s going on. He runs some experiments— Archival recording He made tests and found that even some of the most dangerous germs died near to the mold. Stuart Ritchie And eventually he gives the weird, moldy juice a name. He calls it penicillin. [music in] Alex Albert Stuart says that Fleming eventually writes down this discovery that he had and publishes it in a scientific journal. Stuart Ritchie And honestly, he doesn’t think much about it. It’s a fairly modestly written paper. It’s not claiming that it’s a massive breakthrough. And for a long time, nobody really pays much attention. [music out] Alex Albert Now, today there are people who actively debate some of the details of the story, like what exactly happened in the lab? How exactly did that mold get into the dish? And Fleming himself didn’t really take thorough notes. It just didn’t seem like a very significant finding at the time. Stuart Ritchie Because nobody knew in advance that this would turn out to be one of the biggest moments in the history of medicine. [music in] Alex Albert It wasn’t until about a decade later that a team of totally"
+  },
+  {
+   "url": "https://digest.hustwj.com/articles/Anthropic%20%E6%92%AD%E5%AE%A2%E3%80%8AAI%20%E8%83%BD%E5%B8%AE%E6%88%91%E4%BB%AC%E5%8F%91%E7%8E%B0%E4%BB%80%E4%B9%88%E3%80%8B%EF%BC%9AClaude%20%E5%A4%9A%E6%99%BA%E8%83%BD%E4%BD%93%2021%20%E5%B0%8F%E6%97%B6%E8%87%AA%E4%B8%BB%E5%8F%91%E7%8E%B0%E6%96%B0%E5%9E%8B%E9%85%B6%E7%B3%BB%E7%BB%9F%EF%BC%8C%E4%B8%8E%E2%80%9CAI%20%E5%A5%BD%E5%A5%87%E5%BF%83%E2%80%9D%E7%9A%84%E7%9C%9F%E7%9B%B8",
+   "status": 200,
+   "text": "Anthropic 播客《AI 能帮我们发现什么》：Claude 多智能体 21 小时自主发现新型酶系统，与“AI 好奇心”的真相 — Digest 文摘 ← 返回目录 总结 搜索 Anthropic 播客《AI 能帮我们发现什么》：Claude 多智能体 21 小时自主发现新型酶系统，与“AI 好奇心”的真相 原文 What could AI help us discover? 作者 Anthropic（Inside Anthropic） 日期 2026-12-11 链接 www.anthropic.com/podcast/what-could-ai-help-us-discover 发布者 Anthropic 实体 Claude 544 实体与概念由 知识库 从本文抽取，数字为涉及该主题的文章数 节目信息 ： Inside Anthropic 第 2 期（Episode 02）｜发布日期：2026 年 12 月 11 日｜时长：36:05 参与嘉宾 ：Alex Albert（主持人）、Stuart Ritchie、Eric Kauderer-Abrams、Nick Perry、Matt Durrant、Peter Yoon、Emmanuel Ameisen（并含 Dario Amodei 访谈片段） 内容简介 ：AI 能否将整整一个世纪的科学进步压缩进十年？本期节目走近正试图将这一愿景变为现实的科学家们，聆听他们首批重要发现之一背后的完整故事。 一、从青霉素到“压缩的 21 世纪”：藏在自然界眼皮底下的宝藏 火箭发射声 火箭发射声 火箭发射声 音乐起 音乐起 音乐起 历史档案录音 ：这是一个关于人类对抗疾病最强大武器之一如何诞生的故事。这就是青霉素的故事——现代被称为“抗生素”的神奇药物中的第一种。 音乐 音乐 音乐 Alex Albert ：嗨，我是 Alex Albert，欢迎收听 Inside Anthropic 。这是一档关于 AI、我们正从中学到什么，以及我们在打造这个疯狂事物过程中所苦思冥想的种种问题的节目。 今天，我们想从一个出人意料却影响极其深远的科学发现讲起。 Stuart Ritchie ：故事是这样的。1928 年，一位名叫亚历山大·弗莱明（Alexander Fleming）的苏格兰科学家正在伦敦的实验室里研究细菌。 Alex Albert ：这位是我的同事 Stuart Ritchie，著有《科学虚构》( Science Fictions )一书。 Stuart Ritchie ：他把一堆装满细菌的培养皿留在实验室里，然后出门度假（holiday，或者用你们美国人的说法，vacation）去了。等他回来的时候—— 历史档案录音 ：在培养实验用细菌的其中一个玻璃皿里，弗莱明有一天注意到里面长出了一些霉菌。 Stuart Ritchie ：他发现有点奇怪的事情正在发生。 历史档案录音 ：这种霉菌会不会像人体一样，产生了某种能够消灭细菌的物质？ 音乐淡出 音乐淡出 音乐淡出 Stuart Ritchie ：于是他试图弄清楚到底发生了什么。他做了一些实验—— 历史档案录音 ：他做了测试，发现连一些最危险的致病菌在靠近这种霉菌时也死掉了。 Stuart Ritchie ：最终，他给这种古怪的霉菌分泌液起了个名字——他称之为“青霉素”（penicillin）。 音乐起 音乐起 音乐起 Alex Albert ：Stuart 说，弗莱明后来把这项发现写了下来，发表在了一本科学期刊上。 Stuart Ritchie ：老实说，他自己当时并没有太当回事。那是一篇写得相当平实的论文，并没有宣称这是什么惊天突破。而且在很长一段时间里，几乎没有人真正注意到它。 音乐淡出 音乐淡出 音乐淡出 Alex Albert ：直到今天，人们依然在激烈争论这个故事的一些细节：实验室里当时究竟发生了什么？那种霉菌到底是怎么落进培养皿的？弗莱明本人当时也没有留下详尽的实验记录，因为在那时看来，这实在不像是什么意义重大的发现。 Stuart Ritchie ：因为没有人能预先知道，这竟会成为医学史上最伟大的时刻之一。 音乐起 音乐起 音乐起 Alex Albert ：直到大约十年之后，另一家实验室里一群完全不同的科学家，对自然界中能杀灭细菌的物质产生了好奇。他们开始翻阅海量文献，翻出了弗莱明的那篇论文，并设计了一系列实验去探究青霉素的工作机制。 音乐淡出 音乐淡出 音乐淡出 Alex Albert ：又过了几年，他们给几只感染了致命细菌的小鼠注射了一剂这种药物。 Stuart Ritchie ：令他们惊讶的是，注射了青霉素的小鼠活了下来。 Alex Albert ：据一些记载，当时其中一位科学家甚至在实验室里跳起了舞。 Stuart Ritchie ：紧接着，他们把药物用在了身患细菌感染的病人身上。结果再一次—— Alex Albert ：令他们惊讶的是，人类也活了下来。 历史档案录音 ：这简直像是一个奇迹。 音乐 音乐 音乐 Alex Albert ：而那次突破，恰好发生在第二次世界大战正酣之际。 历史档案录音 ：美国正在不断扩大青霉素的产量，这种新药正带来近乎奇迹般的疗效。 Alex Albert ：没过多久，美国政府便全力加速青霉素的大规模生产，并将其源源不断地送往前线士兵手中。 历史档案录音 ：多亏了这种细菌杀手，战场上成千上万条生命得以挽救，成千上万名士兵免于致残的截肢手术，全人类都从中受益。 音乐转换 音乐转换 音乐转换 历史档案录音 ：一门全新的科学就此诞生——抗生素科学。 Alex Albert ：就这样，从弗莱明当年那个不起眼的小发现出发，人类生物学迈出了真正具有革命性的一步。 Stuart Ritchie ：你知道，我们几乎无法用数字去衡量，青霉素以及更广泛的抗生素究竟挽救了多少生命、减轻了多少痛苦。 历史档案录音 ：每一天，我们都在拓展知识的边界，为全人类追寻更美好、更健康、更幸福的未来。 Alex Albert ：关键在于，这样的故事——一位充满好奇心的科学家原本在研究一件事，却意外注意到另一件事，随后历经数年、往往是数十年的漫长岁月，最终引发一场科学革命——绝非孤例。基因编辑工具 CRISPR 的故事是如此；更近一些的 GLP-1 药物的故事也是如此。 音乐淡出 音乐淡出 音乐淡出 Eric Kauderer-Abrams ：我们平时很难意识到这一点，但仔细想想，就在此时此刻、就在我们身边的整个自然界里，蕴藏着数之不尽、尚未被发现的宝藏。 Alex Albert ：这位是我的同事 Eric Kauderer-Abrams，他负责领导 Anthropic 的生命科学团队。他说，尽管今天我们已经拥有了诸多令人惊叹的药物、疗法和工具—— Eric Kauderer-Abrams ：你知道，如果审视我们如今通过疗法和研发的药物来干预人体生物学的能力，它其实依然极其原始。 Alex Albert ：我们对自然界中蕴藏的一切，不过刚刚触及皮毛。 Dario Amodei ：随着 AI 模型变得越来越聪明，它们会更擅长在早期就发现这些东西，而且发现的数量将是现在的 10 倍甚至 100 "
+  }
+ ]
+}

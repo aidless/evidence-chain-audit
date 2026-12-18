@@ -1,0 +1,51 @@
+{
+ "id": "G050",
+ "query": "SparkyFitness 是一个可以自己搭（self-hosted）的健康管理平台。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T17:59:31+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GitHub - CodeWithCJ/SparkyFitness: SparkyFitness: Built for Families. Powered by AI. Track food, fitness, water, and health — together. · GitHub",
+   "url": "https://github.com/CodeWithCJ/SparkyFitness",
+   "snippet": "# SparkyFitness"
+  },
+  {
+   "title": "Overview · SparkyFitness Docs",
+   "url": "https://codewithcj.github.io/SparkyFitness/",
+   "snippet": "# SparkyFitness Self-Hosted Fitness & Nutrition with AI Coaching"
+  },
+  {
+   "title": "Docker Compose [Recommended] | SparkyFitness",
+   "url": "https://codewithcj.github.io/SparkyFitness/install/docker-compose",
+   "snippet": "# Docker Compose [Recommended] [​](#docker-compose-recommended)"
+  },
+  {
+   "title": "GitHub - Brandan/SparkyFitness: SparkyFitness: Built for Families. Powered by AI. Track food, fitness, water, and health — together. · GitHub",
+   "url": "https://github.com/Brandan/SparkyFitness",
+   "snippet": "## Core Features"
+  },
+  {
+   "title": "Frequently Asked Questions (FAQ) · SparkyFitness Docs",
+   "url": "https://codewithcj.github.io/SparkyFitness/faq",
+   "snippet": "# Frequently Asked Questions (FAQ) [​](#frequently-asked-questions-faq)"
+  },
+  {
+   "title": "GitHub - CodeWithCJ/SparkyFitness: SparkyFitness: Built for Families. Powered by AI. Track food, fitness, water, and health — together. · GitHub",
+   "url": "https://github.com/codewithcj/sparkyfitness",
+   "snippet": "## Home Assistant"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/CodeWithCJ/SparkyFitness",
+   "status": 200,
+   "text": "GitHub - CodeWithCJ/SparkyFitness: SparkyFitness: Built for Families. Powered by AI. Track food, fitness, water, and health — together. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} CodeWithCJ SparkyFitness Repository navigation Code Issues 144 ( 144 ) Pull requests 20 ( 20 ) Discussions Actions Projects Wiki Security and quality 16 ( 16 ) Insights More items SparkyFitness Public Notifications You must be signed in to change notification settings Fork 543 ( 543 ) Star 7.4k ( 7.4k ) You must be signed in to star a repository About SparkyFitness: Built for Families. Powered by AI. Track food, fitness, water, and health — together. codewithcj.github.io/SparkyFitness/ Topics ai artificial-intelligence fitness fitness-app fitness-tracker health health-coaching healthcheck self-hosted selfhosted Resources Readme License Code of conduct Code of conduct Contributing Contributing Security policy Security policy Activity Stars 7.4k stars Watchers 19 watching Forks 543 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 10,325 Commits 10,325 Commits Folders and files Name Name Last commit message Last commit date .agents/ skills .agents/ skills .claude/ skills .claude/ skills .gemini .gemini .github .github ."
+  },
+  {
+   "url": "https://codewithcj.github.io/SparkyFitness/",
+   "status": 200,
+   "text": "SparkyFitness Skip to content SparkyFitness Search K Main Navigation Home Install Interactive .env Generator Docker Compose (Quickstart) Cloud (Managed Hosting) Portainer Synology NAS Proxmox Kubernetes / Helm Build from Source Environment Variables External Database Multiple Instances Postgres Upgrade NixOS Coolify TrueNAS Umbrel Features Feature Comparison Diary & Nutrition Reports Exercise Logging Food Database AI Nutrition Assistant AI Coaches Cycle Hub Family & Friends Sharing MCP Server Settings & Integrations Mobile App Developer Getting Started Architecture Database Schema & Reference Database Security Tiers API Reference Testing Guide Contributing MCP Developer Tools FAQ Appearance SparkyFitness Self-Hosted Fitness & Nutrition with AI Coaching Your fitness data, completely under your control. Track workouts, meals, body measurements, and menstrual cycles with AI nutrition assistance. ⚡ Interactive .env Generator 🚀 Quickstart Guide 📖 View Features 🍎 Nutrition & Diary Log meals, create custom foods, scan barcodes, and analyze macro & micro nutrient trends with zero cloud lock-in. Explore Nutrition Diary → 💪 Exercise & Workouts Complete exercise database manager, workout plans, and seamless sync with external fitness trackers. Explore Exercises → 🤖 AI Nutrition Assistant Multi-provider AI (OpenAI, Anthropic, Google Gemini, local models) with vision logging and intelligent coaching. Learn About AI Coach → 🌸 Cycle Hub Comprehensive menstrual cycle tracking, fertility, symptoms, and pregnancy mode. Explore Cycle Hub → 👥 Family & Friends Sharing Real-time diary sharing, permissions, and granular privacy controls between trusted users. View Sharing Features → 🔌 MCP Server (Model Context Protocol) First-class native MCP tools for Claude Desktop, AI agents, and custom automations. View MCP Tools → 📱 Mobile & Web Apps Cross-platform mobile app (iOS/Android) and React 19 web interface with instant synchronization. Mobile App Setup → ⚙️ Settings & Integrations Connect Garmin, Polar, Health Connect, Liftosaur, Intervals.icu, Oura, Fitbit, COROS, and custom providers. View Integrations → 📊 Feature Comparison See how SparkyFitness compares directly to MyFitnessPal, MacroFactor, Cronometer, and wger. Compare Features → Overview ​ Welcome to the comprehensive documentation for SparkyFitness , a self-hosted alternative to MyFitnessPal with AI-powered nutrition assistance. INFO Community & Discussions : If you have questions, need help setting up, or want to contribute, join our Discord community or post in our GitHub Discussions . Documentation Navigation ​ Installation & Deployment - Docker Compose, Coolify, Portainer, Synology NAS, TrueNAS, and Kubernetes guides. Interactive .env Generator - Generate production-ready configuration in seconds with client-side cryptography. Features Overview - Complete feature documentation, diary tracking, and comparison matrices. Mobile Application - iOS & Android mobile setup and network proxy configuration. Developer G"
+  }
+ ]
+}

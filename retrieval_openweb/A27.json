@@ -1,0 +1,51 @@
+{
+ "id": "A27",
+ "query": "JEPA 直接去猜「这件事大概长什么样」。",
+ "engine": "exa",
+ "retrieved_at": "2026-12-17T14:16:15+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "联合嵌入预测架构 (JEPA) | Ultralytics",
+   "url": "https://www.ultralytics.com/zh/glossary/joint-embedding-predictive-architecture-jepa",
+   "snippet": "# Joint Embedding Predictive Architecture (JEPA) 联合嵌入预测架构（JEPA）通过根据图像或视频的可见部分，预测隐藏部分的嵌入来进行学习。 联合嵌入预测架构（JEPA）是一种自监督学习设计，其中网络通过根据输入中可见部分预测隐藏部分的抽象表示来学习。给定一张部分区域被遮蔽的图像，JEPA 会预测这些区域的嵌入，而不是重建其像素，因此训练信号集中在物体形状和布局等可预测的语义内容上，并跳过叶片纹理或传感器噪声等不可预测的细节。Yann LeCun 在 2022 年的立场论文 A Path Towards Autonomous Machine Int"
+  },
+  {
+   "title": "V-JEPA: The next step toward advanced machine intelligence",
+   "url": "https://ai.meta.com/blog/v-jepa-yann-lecun-ai-model-video-joint-embedding-predictive-architecture/",
+   "snippet": "## Video JEPA in focus V-JEPA is a non-generative model that learns by predicting missing or masked parts of a video in an abstract representation space. This is similar to how our Image Joint Embedding Predictive Architecture (I-JEPA) compares abstract representations of images (rather than compari"
+  },
+  {
+   "title": "18.4 Masked Modeling 与 JEPA · Robotics for Beginners",
+   "url": "https://jiaming.im/zh/robotics101/part5/18-4-masked-modeling-jepa.html",
+   "snippet": "把输入遮掉一部分，让网络去猜被遮住的内容：这一个简单的任务不需要任何标签，却迫使网络学会数据的结构。BERT 用它学语言，MAE 用它学图像，JEPA 更进一步：不猜像素，而是猜被遮住部分的“表示”，从而不必为无法预测的细节付出代价，但也必须防止表示塌缩成常数。本节在浏览器里现场训练一个小 MAE 和一个小 JEPA，看清遮挡比例、预测空间和 EMA 目标编码器各起什么作用，最后把预训练好的编码器冻结，用来给机器人估计抓取角度。 18.3 节的对比学习是一种题目：“这两张图是不是同一个东西的两种增强？”本节讲另一类，也是今天大模型最常用的一类：遮住一部分，猜回来（masked modeling"
+  },
+  {
+   "title": "世界模型浅析：JEPA架构的基本思路 - Luning’s Page",
+   "url": "https://wln20.github.io/posts/2025/11/JEPA/",
+   "snippet": "无论是LLM还是Diffusion，这些生成模型本质上都是在基于统计概率来拟合世界中的每一个token/pixel，但它们可能只是在统计意义上进行“续写”，而不是真正理解了世界运行的物理规律，例如“杯子被摔了会碎”、“有人碰杯子会碰倒”等。LeCun认为真正的智能并不是能预测下一个token/pixel，而是能理解世界如何演化（“如果我这样做，世界会发生什么”）。其提出的JEPA架构通过预测“抽象后的未来状态”而不是预测token/pixel本身，来使得模型学习高层次的世界演化规律，相当于一个“脑内物理引擎”。 另外，现有的生成模型试图直接拟合原始的token/pixel，但由于现实世界的复杂"
+  },
+  {
+   "title": "选读前沿：JEPA 与 RWM | Learn World Models",
+   "url": "https://datawhalechina.github.io/learn-world-model/zh/lectures/lecture-03-architecture-patterns/02-architectures-jepa-rwm-wam",
+   "snippet": "## 架构四：JEPA（2023，非生成式） ​ 代表系统：I-JEPA (2023)、V-JEPA (2024)、V-JEPA 2 (2025)，由 Yann LeCun 主导提出（ LeCun, 2022） ### 核心机制 ​"
+  },
+  {
+   "title": "Self-Supervised Learning from Images with a Joint-Embedding Predictive Architecture",
+   "url": "https://arxiv.org/abs/2301.08243",
+   "snippet": "## Abstract This paper demonstrates an approach for learning highly semantic image representations without relying on hand-crafted data-augmentations. We introduce the Image-based Joint-Embedding Predictive Architecture (I-JEPA), a non-generative approach for self-supervised learning from images. Th"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.ultralytics.com/zh/glossary/joint-embedding-predictive-architecture-jepa",
+   "status": 200,
+   "text": "[truncated to 20000 characters]"
+  },
+  {
+   "url": "https://ai.meta.com/blog/v-jepa-yann-lecun-ai-model-video-joint-embedding-predictive-architecture/",
+   "status": 0,
+   "text": ""
+  }
+ ]
+}

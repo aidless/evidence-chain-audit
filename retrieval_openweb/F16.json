@@ -1,0 +1,51 @@
+{
+ "id": "F16",
+ "query": "现在 RSI 已经是 AI 主战场了。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T14:25:22+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "RSI mapping：全球爆金币？硅谷过度炒作？进化存在上下限？-36氪",
+   "url": "https://36kr.com/p/4072082389849987",
+   "snippet": "# RSI mapping：全球爆金币？硅谷过度炒作？进化存在上下限？"
+  },
+  {
+   "title": "OpenAI Quietly Renames Team As RSI Concerns Mount - Business Insider",
+   "url": "https://www.businessinsider.com/openai-changes-rsi-team-name-2026-12",
+   "snippet": "\"We are not pursuing full recursive self-improvement,\" OpenAI and Chen wrote in the Monday essay."
+  },
+  {
+   "title": "Introducing RSI Bench: Measuring Whether AI Agents Can Improve Themselves | Scale Labs",
+   "url": "https://labs.scale.com/blog/rsi-bench",
+   "snippet": "12/2/2026"
+  },
+  {
+   "title": "AI巨头集体踩“刹车”，但距离真正的RSI还很遥远-36氪",
+   "url": "https://www.36kr.com/p/3991071041977348",
+   "snippet": "# AI巨头集体踩“刹车”，但距离真正的RSI还很遥远"
+  },
+  {
+   "title": "超级 AI 研究者何时到来？把研发自动化与递归自我改进拆开检验 · DeepDive",
+   "url": "https://xiaopingfeng.com/deepdive/rsi-sar-timeline/",
+   "snippet": "[← DeepDive](https://xiaopingfeng.com/deepdive/) [智能体与模型](https://xiaopingfeng.com/deepdive/c/agents/) · 2026-12-09 v6 更新于 2026-12-14 ◐ 暗色"
+  },
+  {
+   "title": "How Close Is Recursive Self-Improvement? A Review of the Evidence – Forecasting Research Institute",
+   "url": "http://forecastingresearch.org/research/recursive-self-improvement",
+   "snippet": "## Summary"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://36kr.com/p/4072082389849987",
+   "status": 200,
+   "text": "火山引擎 正在进行安全检测... 为保障您的访问安全，系统正在检测当前网络环境，该过程通常需要几秒钟，请耐心等待"
+  },
+  {
+   "url": "https://www.businessinsider.com/openai-changes-rsi-team-name-2026-12",
+   "status": 200,
+   "text": "OpenAI Quietly Renames Team As RSI Concerns Mount - Business Insider Subscribe Newsletters Search Business Strategy Economy Finance Retail Advertising Careers Law Media Real Estate Small Business The Better Work Project Personal Finance Tech Science AI Enterprise Transportation Startups Innovation Markets News Stocks Indices Commodities Crypto Currencies ETFs Lifestyle Entertainment Culture Travel Food Health Education Parenting Military & Defense Politics Reviews Home Kitchen Style Streaming Pets Tech Deals Gifts Tickets Video Big Business So Expensive View From Above Small Business Authorized Account Risky Business Boot Camp Still Standing How Crime Works Life Lessons Live Events Tech Insider: Growth Mode The Long Play Stream Business Insider Level Up Community Job Scout Subscribe My account Log in Newsletters Saved Articles US edition Deutschland & Österreich España Japan Polska TW 全球中文版 Get the app Tech OpenAI quietly changed the name of one of its teams as RSI concerns mount By Ben Shimkus You're currently following this author! Click to unsubscribe from email alerts. Follow Mandel NGAN / AFP via Getty Images OpenAI is changing how it talks about AI building AI. Listen 3m 2026-12-15T17:56:02.069Z Save Saved Copy link Email Facebook LinkedIn Read in app This story is available exclusively to Business Insider subscribers. Become an Insider and start reading now. Have an account? Log in . There was an important tidbit of org chart news nestled in OpenAI's Monday evening essay. Buried at the bottom of the post in a footnote, OpenAI and its head of alignment, Kai Chen, announced that the AI lab is renaming its RSI team, short for recursive self-improvement, to Research Intelligence. The previous name \"created confusion about whether we intend for AI systems to build their successors without human direction or oversight,\" the footnote read. RSI is a process in which an AI model itself builds a better model — and could keep improving as it continues to molt through more generations. While some labs see it as an opportunity to develop AI faster, industry executives are increasingly sounding the alarm that it could accelerate AI development faster than human input and understanding. \"We are not pursuing full recursive self-improvement,\" OpenAI and Chen wrote in the Monday essay. The word full is notable here. OpenAI defines full RSI as an AI system that can \"design, train, and use successive generations of models, without humans assessing the research and deciding which results to adopt or scale.\" In the Monday post, the company said it wants AIs to run large experiments to suggest future model development — but wants researchers reviewing the evidence before those methods go into large-scale training. In a post on X, Dean Ball, OpenAI's head of strategic futures, called the stance on full RSI \"important\" and said the renaming was made to \"make it more in line with what the team intends to do.\" @tenignull We are naming the team to make it more in lin"
+  }
+ ]
+}

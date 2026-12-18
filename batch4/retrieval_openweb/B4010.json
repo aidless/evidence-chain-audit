@@ -1,0 +1,51 @@
+{
+ "id": "B4010",
+ "query": "作者在 NeurIPS 期间与多位 VC、基础模型公司和高校 AP 交流后才形成上述判断。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-18T09:31:24+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "The AI industry’s biggest week: Google’s rise, RL mania, and a party boat | The Verge",
+   "url": "https://www.theverge.com/column/841207/ai-neurips-2025",
+   "snippet": "* **Ronak Malde (stealth RL startup):** “Radical VC bringing Jeff Dean and Geoffrey Hinton into one room was the highlight of the week.”"
+  },
+  {
+   "title": "What an investor does at the world’s biggest AI research conference - The Logic",
+   "url": "https://thelogic.co/news/neurips-research-artificial-intelligence-investors/",
+   "snippet": "# What an investor does at the world’s biggest AI research conference"
+  },
+  {
+   "title": "how to party like an AI researcher  - by Jasmine Sun",
+   "url": "https://jasmi.news/p/neurips-2025",
+   "snippet": "Today, NeurIPS is over forty times larger, and looks less like a kooky pirate crew than a cornucopic symbol of the swelling field overtaking CS departments, the tech industry, and the US economy too. A record 26,382 people have registered for NeurIPS 2025, nearly all in San Diego, with two tiny sate"
+  },
+  {
+   "title": "Reflections from NeurIPS, The World’s Premier AI Conference",
+   "url": "https://www.chinatalk.media/p/reflections-from-neurips-the-worlds",
+   "snippet": "# Reflections from NeurIPS, The World’s Premier AI Conference"
+  },
+  {
+   "title": "Superyachts on the harbour, concentration worries in the halls: NeurIPS in Sydney captured AI research's split personality | Signal Desk",
+   "url": "https://deskofai.com/news/at-neurips-researchers-warn-of-winner-takes-all-ai-outcome",
+   "snippet": "NeurIPS made its first trip to the Asia-Pacific with 18,000 attendees and lavish sponsor parties, while The Information reports researchers warning of a winner-takes-all outcome. The two scenes are the same story."
+  },
+  {
+   "title": "Behind the yacht parties, NeurIPS becomes an AI talent hunting ground — Capital Brief",
+   "url": "https://www.capitalbrief.com/article/behind-the-yacht-parties-neurips-becomes-an-ai-talent-hunting-ground-5e5b7b74-1663-4893-a8f5-0ce84a4824d8/",
+   "snippet": "# Behind the yacht parties, NeurIPS becomes an AI talent hunting ground"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.theverge.com/column/841207/ai-neurips-2025",
+   "status": 200,
+   "text": "The AI industry’s biggest week: Google’s rise, RL mania, and a party boat | The Verge Skip to main content The homepage Tech Reviews Science Entertainment AI Policy The homepage Navigation Drawer Login / Sign Up close Search Light System Dark Tech Amazon Apple Facebook Google Microsoft Samsung Business See all tech Reviews Smart Home Reviews Phone Reviews Tablet Reviews Headphone Reviews See all reviews Science Space Energy Environment Health See all science Entertainment TV Shows Movies Audio See all entertainment AI OpenAI Anthropic See all AI Policy Antitrust Politics Law Security See all policy Gadgets Laptops Phones TVs Headphones Speakers Wearables See all gadgets Verge Shopping Buying Guides Deals Gift Guides See all shopping Gaming Xbox PlayStation Nintendo See all gaming Streaming Disney HBO Netflix YouTube Creators See all streaming Transportation Electric Cars Autonomous Cars Ride-sharing Scooters See all transportation Features Verge Video TikTok YouTube Instagram Podcasts Decoder The Vergecast Version History Newsletters Archives Store Verge Product Updates Subscribe The AI industry’s biggest week: Google’s rise, RL mania, and a party boat Comments Drawer Comments Loading comments Getting the conversation ready... Column Column Posts from this topic will be added to your daily email digest and your homepage feed. Follow See All Column AI AI Posts from this topic will be added to your daily email digest and your homepage feed. Follow See All AI Tech Tech Posts from this topic will be added to your daily email digest and your homepage feed. Follow See All Tech The AI industry’s biggest week: Google’s rise, RL mania, and a party boat I asked attendees for their takeaways from this year’s NeurIPS in San Diego. I asked attendees for their takeaways from this year’s NeurIPS in San Diego. by Alex Heath Alex Heath Sources author Last published Jan 23 Posts from this author will be added to your daily email digest and your homepage feed. Follow See All by Alex Heath Dec 10, 2025, 2:00 AM UTC Image: Google Alex Heath Alex Heath Posts from this author will be added to your daily email digest and your homepage feed. Follow See All by Alex Heath is a contributing writer and author of the Sources newsletter. This is an excerpt of Sources by Alex Heath , a newsletter about AI and the tech industry, syndicated just for The Verge subscribers once a week. Reinforcement learning (RL) is the next frontier, Google is surging, and the party scene has gotten completely out of hand. Those were the through lines from this year’s NeurIPS in San Diego. NeurIPS, or the “Conference on Neural Information Processing Systems,” started in 1987 as a purely academic affair. It has since ballooned alongside the hype around AI into a massive industry event where labs come to recruit and investors come to find the next wave of AI startups. I was regretfully unable to attend NeurIPS this year, but I still wanted to know what people were talking about on the ground in San "
+  },
+  {
+   "url": "https://thelogic.co/news/neurips-research-artificial-intelligence-investors/",
+   "status": 200,
+   "text": "What an investor does at the world’s biggest AI research conference - The Logic Skip to content Canada's Business and Tech Newsroom Professional Subscription Partnerships & Advertising Licensing & Syndication Log In Subscribe Welcome, My Account Log Out Business Tech National The Big Read Briefings Commentary Search Search Log In Subscribe Welcome, My Account Log Out Close Services Professional Subscription Partnerships & Advertising Licensing & Syndication Content Business Tech National The Big Read Briefings Commentary Masthead CEO & Editor-in-Chief: David Skok Chief Operating Officer: Jenna Zuschlag Misener Managing Editor: Jordan Timm 100% Human-crafted journalism, trusted by leaders News What an investor does at the world’s biggest AI research conference News What an investor does at the world’s biggest AI research conference From supporting portfolio firms to finding the next big thing, NeurIPS has become an essential gathering for venture capitalists looking to strike AI gold By Murad Hemmadi Attendees queue for a panel discussion hosted by Radical Ventures involving AI pioneer Geoffrey Hinton and Google DeepMind chief scientist Jeff Dean on the sidelines of NeurIPS in San Diego in December 2025. Photo: Radical Ventures/Handout Jan 6, 2026 A A A Small A Medium A Large --> Share Gift Share SAN DIEGO — Mixed among the computer scientists and engineers at NeurIPS, the world’s largest AI research conference, a growing number of investors are looking for the next big thing. “Everybody’s there,” said Daniel Mulet, a partner at Toronto-headquartered Radical Ventures. In December, the 39th edition of the conference welcomed more than 20,000 researchers, recruiters and venture capitalists. Mulet arrived with a busy calendar, but also plenty of time to meet the people, and find the ideas, that could rise to the top in a wildly competitive industry. Talking Points NeurIPS, the world’s largest academic AI conference, now attracts a lot of investors looking for the next big thing Radical Ventures partner Daniel Mulet spent the week in San Diego in December meeting researchers who might help on deals or launch their own startups, brushing up on the tech specs of world models and AI for scientific discovery and figuring out which trends might fizzle Papers presented at NeurIPS, formally the Conference on Neural Information Processing Systems, have led to some of AI’s biggest and most lucrative breakthroughs. Still, Mulet isn’t here to make deals, at least not immediately—venture capital is a waiting game of finding the right founder with the right technology at the right moment. Tuesday is for the portfolio Radical has backed a number of startups founded by star AI researchers, including hardware optimizer CentML , large language model (LLM) maker Cohere , material-design firm Periodic Labs , 3D space builder World Labs and search developer You.com . Related Articles Nobody is talking about a bubble at the world’s biggest AI research conference By Murad "
+  }
+ ]
+}

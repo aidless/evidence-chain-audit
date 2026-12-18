@@ -1,0 +1,25 @@
+{
+ "id": "B4103",
+ "query": "Atlassian 发布了基于工程效能平台 DX 数据的 AI SDLC 指数，最新更新为 2026 年 11 月 18 日。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D045",
+   "url": "https://www.atlassian.com/blog/company-news/introducing-the-atlassian-ai-sdlc-index",
+   "score": 97.764,
+   "excerpt": "g the Atlassian AI SDLC Index: What the data shows about AI and real work November 18, 2026 Published In Company News Written by: Mike Cannon-Brookes Atlassian CEO & Co-founder What is AI changing about how software teams work? That’s the question behind the new Atlassian AI SDLC Index, which brings together data from more than 340,000 engineers at over 500 engineering organizations to examine AI’s impact across the software development lifecycle. CEO and Co-Founder Mike Cannon-Brookes shares his thoughts. See the full Index AI has made code cheap, but building software is still hard. Every engineering leader seems to be wrestling with the same two questions: what is all this AI actually costing us, and is the code any good? For most of this year, the answer to those two questions was more , and not as good as we’d hoped, but October brought some better news. For the first time in six months, AI spend per unit of output fell, dropping nearly 28%. Code survivorship also rose by 9 percentage points. That’s how much AI-written code is still standing in later commits. It’s one month of data, so it’s too early to call it a trend, but it’s a welcome change. These are the kinds of shifts we’re tracking in the new Atlassian AI SDLC Index. Built on real-world data from DX , Atlassian’s engineering intelligence platform, the index brings together two things we don’t often look at side by"
+  },
+  {
+   "doc_id": "D044",
+   "url": "https://www.atlassian.com/blog/ai-sdlc-index",
+   "score": 86.229,
+   "excerpt": "s Subscribe to our newsletter Research and insights on how teams can deliver results with AI. Email Address Sign up Thank you for subscribing. Your time is valuable. We promise to send only what’s actually worth reading. Topics Back Topics Leadership Develop AI-empowered teams that deliver results Teamwork Proven methods and insights to help teams collaborate Innovation Put the future of work into practice Development Better ways to build and ship software How we build A look inside Atlassian’s approach to building apps and teams Context Get more value from AI with connected context Browse all Explore posts for all topics AI at Work AI Research Apps Back Apps Rovo AI-powered apps – driven by your team’s knowledge Jira Flexible project management Confluence Knowledge, all in one place Loom Quick, async video updates Trello Organized & visualized work Bitbucket Source code and CI/CD Jira Service Management Deliver service at high velocity Browse all apps Explore posts for all Atlassian apps News Subscribe Dismiss Subscribe to our newsletter Research and insights on how teams can deliver results with AI. Email Address Sign up Thank you for subscribing. Your time is valuable. We promise to send only what’s actually worth reading. Search The Atlassian AI SDLC Index Insights from DX data on how the AI software development lifecycle (SDLC) is evolving. Latest update 2026.11.18 The Atl"
+  },
+  {
+   "doc_id": "D046",
+   "url": "https://getdx.com/report/state-of-ai-impact-in-engineering-q3-report?1",
+   "score": 66.166,
+   "excerpt": "State of AI Impact in Engineering: Q3 2026 Report Introducing Agent Experience (AX): Diagnosing and improving agent context. Download the full paper . ✕ Skip to content Products Developer Experience Developer Experience Index (DXI) Industry Benchmarking Workflow Analysis Executive Reporting DevSat Targeted Studies Experience Sampling AI Recommendations Engineering Productivity SDLC Analytics DX Core 4 TrueThroughput™ Team Dashboards Custom Reporting Engineering Allocation Sprint Analytics R&D Capitalization AI Measurement Strategic Planning Vendor Evaluation Usage Analytics AI Code Insights Impact Analysis AI Workflow Optimization AI Enablement Systems Catalog Context Management AI Readiness Agent Ops Tools Scorecards Developer Self-service Internal Developer Portal DX Platform Overview Data Connectors DX AI Get a demo Research Research Overview Archive Core 4 Benchmarks Featured Agent Experience (AX) How to measure context friction in agentic software work AI Measurement Framework Measure utilization, impact, and ROI of AI-assisted engineering in your organization. Why DX Customers Resources Resources Reports & Guides Webinars Newsletter Podcast Research Blog Featured Engineering Enablement Podcast Listen now → Measuring AI code assistants and agents Read whitepaper → Sign in Get a demo Sign in Get a demo Products Research Why DX Customers Resources Back Developer Experience D"
+  }
+ ]
+}

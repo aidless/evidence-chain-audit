@@ -1,0 +1,57 @@
+{
+ "tweet_id": "2133357758934401113",
+ "screen": "haoge6699",
+ "query": "GitHub 上有个健康管理项目已经冲到 7.3 K Stars，把好几款付费健身 App 的能耐全塞进一个地方了！  项目名叫 SparkyFitness，是个可以自己搭的健康管理平台，饮食热量、运动、体重、睡眠、饮水、断食样样能记。  最猛的是能用 AI 拍照认食物、靠聊天记饮食，Apple Health、Garmin、Fitbit https://t.co/s6tVQbO5BX",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T15:07:22+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GitHub - Brandan/SparkyFitness: SparkyFitness: Built for Families. Powered by AI. Track food, fitness, water, and health — together. · GitHub",
+   "url": "https://github.com/Brandan/SparkyFitness",
+   "snippet": "# SparkyFitness"
+  },
+  {
+   "title": "CodeWithCJ/SparkyFitness/docs/src/faq.md",
+   "url": "https://github.com/CodeWithCJ/SparkyFitness/blob/main/docs/src/faq.md",
+   "snippet": "# Frequently Asked Questions (FAQ)"
+  },
+  {
+   "title": "Features Overview · SparkyFitness Docs - codewithcj.github.io",
+   "url": "https://codewithcj.github.io/SparkyFitness/features",
+   "snippet": "# Features Index [​](#features-index)"
+  },
+  {
+   "title": "How SparkyFitness Compares · SparkyFitness Docs",
+   "url": "https://codewithcj.github.io/SparkyFitness/features/comparison",
+   "snippet": "| |**SparkyFitness** |wger |OpenNutriTracker |Waistline |FoodYou |FitTrackee |"
+  },
+  {
+   "title": "SparkyFitness: Open Source MyFitnessPal Alternative | OpenAltFinder",
+   "url": "https://openaltfinder.com/tools/sparky-fitness",
+   "snippet": "SparkyFitness"
+  },
+  {
+   "title": "CodeWithCJ/SparkyFitness: SparkyFitness: Built for…",
+   "url": "https://bestgithubrepositories.com/CodeWithCJ/SparkyFitness",
+   "snippet": "# SparkyFitness: A self-hosted, privacy-first alternative to MyFitnessPal, Flo, Hevy, Shotsy & more"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/Brandan/SparkyFitness",
+   "status": 200,
+   "text": "GitHub - Brandan/SparkyFitness: SparkyFitness: Built for Families. Powered by AI. Track food, fitness, water, and health — together. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} Brandan SparkyFitness Repository navigation Code Pull requests 2 ( 2 ) Actions Projects Security and quality Insights More items SparkyFitness Public forked from CodeWithCJ / SparkyFitness Notifications You must be signed in to change notification settings Fork 0 ( 0 ) Star 0 ( 0 ) You must be signed in to star a repository About SparkyFitness: Built for Families. Powered by AI. Track food, fitness, water, and health — together. codewithcj.github.io/SparkyFitness/ Resources Readme License Code of conduct Code of conduct Contributing Contributing Security policy Security policy Activity Stars 0 stars Watchers 0 watching Forks 0 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 9,843 Commits 9,843 Commits Folders and files Name Name Last commit message Last commit date .agents/ skills .agents/ skills .claude/ skills .claude/ skills .gemini .gemini .github .github .husky .husky SparkyFitnessFrontend SparkyFitnessFrontend SparkyFitnessGarmin SparkyFitnessGarmin SparkyFitnessMobile SparkyFitnessMobile SparkyFitnessServer Spar"
+  },
+  {
+   "url": "https://github.com/CodeWithCJ/SparkyFitness/blob/main/docs/src/faq.md",
+   "status": 200,
+   "text": "SparkyFitness/docs/src/faq.md at main · CodeWithCJ/SparkyFitness · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} CodeWithCJ SparkyFitness Repository navigation Code Issues 142 ( 142 ) Pull requests 19 ( 19 ) Discussions Actions Projects Wiki Security and quality 16 ( 16 ) Insights More items Files Expand file tree main Breadcrumbs SparkyFitness / docs / src / faq.md Copy path Blame More file actions Blame More file actions Latest commit History History History 191 lines (136 loc) · 14.7 KB main Breadcrumbs SparkyFitness / docs / src / faq.md Copy path Top File metadata and controls Preview Code Blame 191 lines (136 loc) · 14.7 KB Raw Copy raw file Download raw file Outline Edit and raw actions Frequently Asked Questions (FAQ) This section provides answers to common questions about SparkyFitness. General & Project Questions What is SparkyFitness? SparkyFitness is a comprehensive fitness tracking and management application designed to help users monitor their nutrition, exercise, and body measurements. It provides tools for daily progress tracking, goal setting, and insightful reports to support a healthy lifestyle. Is SparkyFitness free? Why a custom license? SparkyFitness uses a custom license to retain commercial rights. Building and maintaining the "
+  },
+  {
+   "url": "https://codewithcj.github.io/SparkyFitness/features",
+   "status": 200,
+   "text": "Features Index | SparkyFitness Skip to content SparkyFitness Search K Main Navigation Home Install Interactive .env Generator Docker Compose (Quickstart) Cloud (Managed Hosting) Portainer Synology NAS Proxmox Kubernetes / Helm Build from Source Environment Variables External Database Multiple Instances Postgres Upgrade NixOS Coolify TrueNAS Umbrel Features Feature Comparison Diary & Nutrition Reports Exercise Logging Food Database AI Nutrition Assistant AI Coaches Cycle Hub Family & Friends Sharing MCP Server Settings & Integrations Mobile App Developer Getting Started Architecture Database Schema & Reference Database Security Tiers API Reference Testing Guide Contributing MCP Developer Tools FAQ Appearance Menu Return to top Sidebar Navigation Features Overview Feature Comparison Features Index Check-in Medications & Supplements NFC Tags Reports Glucose / CGM Goals Family & Friends Sharing Searching Importing your data Sharing User Settings AI Nutrition Assistant AI Coaches Measurements Lab Results Oral Care MCP Server Daily Diary Daily Calorie Goal Nutrition Summary Water Intake Estimated Blood Alcohol Meals & Logging Exercise Diary Food & Nutrition Food Database Manager Custom Food Form Food Search Exercises & Workouts Exercise Database Manager Exercise Search Interval & WOD Workouts Guided Workouts Offline Workouts GPS Activity Recording Treadmill Runs Sending Workouts to Health Apps Training Programs Running Trends Fitness Tests Zone 2 Base Program Zone 2 Research Notes Heart Rate Zones Shoe Inventory Plate Calculator Route Generation Following a Route on Apple Watch Progression & Per-Set Ramp Bodyweight Exercises Workout Effort Adaptive Coaching Training Consistency Warm-Up Sets Settings & Integrations Preferences Calculation Settings External Providers Canadian Nutrient File Swedish Food Agency CookTool NutrientGraph Food Info Liftosaur Intervals.icu ZeppBridge (Amazfit / Zepp) Nutrient Display Login Management Google Health Connect Polar COROS (MCP) Cycle Hub Overview Trying to Conceive Pregnancy Mode Insights Modes Comparison On this page Features Index ​ SparkyFitness tracks the parts of your life that move your body and your health: what you eat and drink, how you train, how you sleep, and how you feel. This page is a map of the features, organized by what you want to do. TIP New here? Start with Goals to set your daily targets, then log your day in the Daily Diary and Check-In . Log your day ​ Daily Diary : meals and food entries, with meal plans and meal presets Water Intake : hydration card with containers and quick-add drinks Estimated Blood Alcohol : a rough estimate curve from logged drinks (not for judging fitness to drive) NFC Tags : tap a tag on a bottle to log a drink Nutrition Summary : your daily totals against your goals, plus 14-day trends Daily Calorie Goal : the energy goal card: eaten, burned, and how you're tracking Exercise Diary : log workouts, cardio, and strength sets Check-In : measurements, fasting & mood, mindf"
+  }
+ ]
+}

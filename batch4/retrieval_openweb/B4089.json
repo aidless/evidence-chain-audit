@@ -1,0 +1,51 @@
+{
+ "id": "B4089",
+ "query": "Claude 挖出了一个“以前没人完整描述过的酶系统”，而且它长得跟 CRISPR 很像。",
+ "engine": "exa",
+ "retrieved_at": "2026-12-18T09:39:40+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Claude discovers a novel enzyme system \\ Anthropic",
+   "url": "https://www.anthropic.com/research/claude-discovers-novel-enzyme-system",
+   "snippet": "# Claude discovers a novel enzyme system with CRISPR-like repeats Published Sep 23, 2026"
+  },
+  {
+   "title": "近千智能体挖出新型酶系统 基因编辑股走低 Anthropic发现了什么？",
+   "url": "https://www.cls.cn/detail/2491750",
+   "snippet": "原创 环球市场情报 2026-09-24 06:56 星期四 财联社 史正丞 责编 林琦 财联社9月24日讯（编辑 史正丞）当地时间周三，Anthropic宣布，其人工智能模型Claude在海量DNA序列数据中识别出一种此前未被完整描述的酶系统，其中的重复序列排列方式与CRISPR相似。 这也是Anthropic新设生物实验室公布的首项研究成果。"
+  },
+  {
+   "title": "Anthropic Says Its A.I. Discovered a New Enzyme System That Resembles the Revolutionary Gene-Editing Tool CRISPR",
+   "url": "https://www.smithsonianmag.com/smart-news/anthropic-says-its-ai-discovered-a-new-enzyme-system-that-resembles-the-revolutionary-gene-editing-tool-crispr-180989578/",
+   "snippet": "## Experts at the company don’t know what the newfound system does, so its potential utility in biology—if any—remains unclear. But the work marks a major advancement because the A.I. made this discovery mostly on its own  Margherita Bassi | Daily Correspondent  September 29, 2026"
+  },
+  {
+   "title": "Anthropic says Claude AI discovered novel enzyme system",
+   "url": "https://qz.com/anthropic-claude-ai-enzyme-discovery-biology-lab-092426",
+   "snippet": "The finding is the first from a wet lab the company opened this spring, though outside experts say claims about its significance outpace the evidence A novel enzyme system in viruses has been identified with help from Anthropic's Claude AI model, the company announced Wednesday — a result that repre"
+  },
+  {
+   "title": "950个Claude翻20万种酶，发现了类似CRISPR的新酶 · AI Pulse",
+   "url": "https://ai-pulse-lab.com/signals/2026-09-24/950%E4%B8%AAclaude%E7%BF%BB20%E4%B8%87%E7%A7%8D%E9%85%B6-%E5%8F%91%E7%8E%B0%E4%BA%86%E7%B1%BB%E4%BC%BCcrispr%E7%9A%84%E6%96%B0%E9%85%B6",
+   "snippet": "结果其中一个突然发现，有个酶旁边居然跟着一长串重复的 DNA 序列，长得特别像当年发现 CRISPR 时那种标志性结构。而 科学家拿去实验室一验证，确认这是个以前，没被当成完整系统描述过的新东西，起名叫 ART。它主要存在于感染细菌的病毒里，由酶、旁边一个功能不明的搭档基因，再加上那串重复 DNA 组成。虽然现在还不知道它具体能干什么，也不确定能不能像 CRISPR 那样拿来改基因，但相当于 AI 帮人，从自然界海量数据里，快速挖出了人类之前没注意到的新线索。 ---"
+  },
+  {
+   "title": "Claude 发现一种带类 CRISPR 重复序列的新型酶系统 — Digest 文摘",
+   "url": "https://digest.hustwj.com/articles/Claude%E5%8F%91%E7%8E%B0%E4%B8%80%E7%A7%8D%E5%B8%A6%E7%B1%BBCRISPR%E9%87%8D%E5%A4%8D%E5%BA%8F%E5%88%97%E7%9A%84%E6%96%B0%E5%9E%8B%E9%85%B6%E7%B3%BB%E7%BB%9F",
+   "snippet": "Claude 找到的系统以一种逆转录酶（reverse 它找到的系统 ART 主要存在于噬菌体中，由三部分组成：RT、旁边的一个伴生基因，以及一长串间隔均匀的 DNA 重复序列。这种重复布局很像 CRISPR 阵列——CRISPR 阵列储存着一组各不相同的 RNA 序列，正是它们让 CRISPR-Cas 系统成为可编程的生物技术工具。我们的初步实验表明，ART 阵列同样会被表达成一组各不相同的短 RNA，提示这个系统中可能也有类似机制在起作用。"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.anthropic.com/research/claude-discovers-novel-enzyme-system",
+   "status": 200,
+   "text": "Claude discovers a novel enzyme system \\ Anthropic Skip to main content News Research Policy Commitments Company Try Claude 01 About our lab Claude discovers a novel enzyme system with CRISPR-like repeats 01 About our lab 02 How we work 03 Claude finds ART Published Sep 23, 2026 Topics Life sciences Discovery Agents Research programs See more... Related articles Science Nov 6, 2026 Teaching AI to build scientific models View more We’re introducing a new life sciences research group and laboratory at Anthropic. Our focus is on fundamental biology research using Claude: exploring datasets of DNA to identify uncharacterized protein families, generating hypotheses at scale, and testing them through experiments in the lab. This post introduces the team behind this work and shares early results in which Claude discovered a novel enzyme system with properties reminiscent of CRISPR, with only high-level direction from our scientists. Many discoveries that have revolutionized biology and medicine started with a scientist noticing something odd in the staggering diversity of molecular machines found in nature. Restriction enzymes , proteins that cut DNA at specific short sequences , were found in bacterial immune systems, where they destroy the DNA of invading viruses. Researchers realized they could use these enzymes to cut DNA at chosen places and splice genes from one organism into another, which launched the biotechnology industry. Taq polymerase, an enzyme that copies DNA at high temperatures, was identified in a bacterium in a Yellowstone hot spring. It became the basis for PCR, the DNA-copying method used in much of modern diagnostics. CRISPR was first noticed as an unusual repeat sequence in the DNA of certain bacteria, and is now the foundation of gene editing-based medicines. In the spring of 2026, we formed a research group to see whether general AI models can systematize and accelerate such discoveries . We believe that this acceleration will come from establishing a new way of doing biology research, in which agents collaborate with humans in every step of the process. Developing this new way of working required that we build our own lab and a single team working on everything from training Claude in biology to running experiments in the lab. Today, we’re sharing early results from one of our first research programs, in which Claude autonomously discovered a novel enzyme system that is associated with an array of DNA repeats, a pattern reminiscent of CRISPR. Although we don’t yet know its function, the system that Claude discovered has a set of characteristics that have only ever been found together in a handful of other systems, all of which are programmable and perform operations like cutting, copying, and pasting DNA. Beyond CRISPR, which has already transformed science and medicine, several other such systems are now in development as promising tools. The system that Claude found is based on a reverse transcriptase (RT), enzymes that copy "
+  },
+  {
+   "url": "https://www.cls.cn/detail/2491750",
+   "status": 200,
+   "text": "近千智能体挖出新型酶系统 基因编辑股走低 Anthropic发现了什么？ 关于我们 网站声明 联系方式 用户反馈 网站地图 帮助 首页 电报 话题 盯盘 VIP FM 投研 下载 近千智能体挖出新型酶系统 基因编辑股走低 Anthropic发现了什么？ 原创 环球市场情报 2026-09-24 06:56 星期四 财联社 史正丞 责编 林琦 ①Anthropic称，约950个Claude智能体经过21小时搜索，识别出带有类似CRISPR重复序列的新型酶系统，多家基因编辑公司当日股价走低； ②该系统的主要功能及应用价值仍待验证，研究团队随后重复运行10次搜索也未再次识别关键序列，显示AI自主发现的稳定性仍有待提升。 财联社9月24日讯（编辑 史正丞） 当地时间周三，Anthropic宣布，其人工智能模型Claude在海量DNA序列数据中识别出一种此前未被完整描述的酶系统，其中的重复序列排列方式与CRISPR相似。 这也是Anthropic新设生物实验室公布的首项研究成果。相关团队于今年春季组建，实验室位于旧金山湾区。 Anthropic公布消息后，基因编辑公司股价周三走低。CRISPR Therapeutics（CRSP）跌5.54%、Beam Therapeutics（BEAM）跌6.02%、Prime Medicine（PRME）跌11.58%。 Anthropic介绍称，在审阅这篇预印本论文后，CRISPR基因组编辑领域的先驱之一、麻省理工学院及博德研究所教授张锋表示：“ 这是一个令人振奋的例子，展示了AI智能体如何助力生物学发现。与逆转录酶相关联的RNA重复序列阵列的发现十分耐人寻味，值得进一步研究。我希望这项工作能鼓励更多科学家探索如何利用AI支持自己的研究。 ” 不过，这项发现尚处于早期阶段。Anthropic明确表示，研究人员仍不知道新系统的主要功能，目前也未证明它能够像成熟的基因编辑工具一样，对DNA进行定向修改。 近千个AI智能体搜索21小时，找到新线索 据Anthropic介绍，研究人员向Claude提出的任务，是从大型DNA数据库中寻找值得研究的逆转录酶系统。逆转录酶是一类能够以RNA为模板合成DNA的酶。 在持续约21小时的数据库搜索过程中，约950个Claude智能体共使用约2.1亿个token ，其中一个智能体注意到：某种逆转录酶基因旁边，存在一串排列规律的重复DNA序列。 随后，AI进一步检查这些序列的排列和间距，与已知系统进行比较，并检索相关文献，最终提交报告供人类研究人员审阅。研究团队随后开展了进一步分析和实验验证。 研究团队将这套组合命名为“阵列相关逆转录酶系统”（ART）。 它主要存在于噬菌体中。在基因组上，这套系统包含逆转录酶基因、相邻的伴随基因，以及一组重复DNA序列。 其中，逆转录酶本身此前已有研究， 新的发现是识别出它与周围非编码DNA序列、功能未知的伴随蛋白所构成的系统。 不过，这一发现过程仍具有偶然性。研究团队在同步公布的预印本论文中披露，为检验AI能否重复这一发现，又运行了10次相同搜索，几乎每次完成全面检索的任务都接触到了ART相关基因位点，其中两次还对这一谱系展开了后续研究。然而， 没有一次读取这些逆转录酶基因上游的DNA，因此所有重复运行都错过了该阵列 。 研究团队将其归因于搜索空间庞大，以及智能体系统行为的不确定性。 这意味着，AI已经能够提出有价值的研究线索，但能否稳定重复这一发现过程，仍是需要解决的问题。 跟CRISPR有什么关系？ 这项发现最吸引眼球的地方，是它与CRISPR存在相似特征。 通俗而言， 常见的CRISPR基因编辑工具能够利用RNA为酶提供目标信息，从而对特定DNA位置进行操作。 ART也拥有重复序列阵列，初步实验发现，这些序列能够产生多种不同的短RNA。 但重复序列相似、能够产生短RNA，并不等于已经具备可编程基因编辑能力。Anthropic公布的是一个值得继续研究的新系统，其具体作用仍待验证。 从自然界的特殊现象，到生物技术工具 研究人员重视这类发现，也有生物技术发展史上的先例。 例如， 能够在特定短序列处切断DNA的限制性内切酶 ，最初是在细菌的免疫系统中被发现的，其天然作用是破坏入侵病毒的DNA。研究人员随后利用这些酶切开DNA，并将一种生物的基因拼接到另一种生物中，由此推动现代生物技术产业兴起。 Taq聚合酶 则来自美国黄石公园温泉中的一种细菌。这种能够在高温下复制DNA的酶，后来成为PCR技术的重要基础，广泛应用于医学诊断等领域。 CRISPR同样如此： 它最初只是细菌DNA中一段引人注意的特殊重复序列，如今已成为基因编辑疗法的技术基础 。 这些先例解释了研究人员为何重视ART，但并不能保证它会沿着同样的路径走向应用。 Anthropic表示，团队利用Claude从大量基因序列中寻找研究线索、提出假设，经人工审阅后，再由科学家开展实验验证。面对AI生成的大量候选报告，团队也在研究如何区分值得实验检验的建议与应当搁置的建议，并将这些经验反馈到给Claude的指令中。 阅 70.77W 要闻 股市 查看更多 关联话题 环球市场情报 17.69W 人关注 美股动态 7.32W 人关注 人工智能 7.4W 人关注 关于我们 | 网站声明 | 联系方式 | 用户反馈 | 网站地图 | 友情链接 | 举报电话：021-54679377转617 举报邮箱：editor@cls.cn 财联社 ©2018-2026 上海界面财联社科技股份有限公司 版权所有 沪ICP备14040942号-9 沪公网安备31010402006047号 互联网新闻信息服务许可证：31120170007 沪金信备 [2021] 2号"
+  }
+ ]
+}

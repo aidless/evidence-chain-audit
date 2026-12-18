@@ -1,0 +1,51 @@
+{
+ "id": "G108",
+ "query": "这套工具可以直接用于临床影像的轮廓勾画，替代放射科医生手工勾画。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T21:11:21+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "RUI Contour M - 杭州智睿云康医疗科技有限公司",
+   "url": "https://www.ruicare.com/ruicontourm.html",
+   "snippet": "RUI Contour"
+  },
+  {
+   "title": "北京连心医疗科技有限公司",
+   "url": "https://www.linkingmed.com/aiContour.html",
+   "snippet": "放射治疗轮廓勾画软件"
+  },
+  {
+   "title": "放射治疗轮廓勾画软件-北京连心医疗科技有限公司",
+   "url": "https://m.linkingmed.com/link.html",
+   "snippet": "#### AiContour  "
+  },
+  {
+   "title": "AutoContour | Radformation's Deep Learning Automated AI Contouring Software",
+   "url": "http://radformation.com/autocontour/autocontour",
+   "snippet": "# AutoContour"
+  },
+  {
+   "title": "AI automation for radiation oncology contouring | Agency for Clinical Innovation",
+   "url": "https://aci.health.nsw.gov.au/ie/projects/automation-for-radiation-oncology-contouring",
+   "snippet": "NNSWLHD introduced AI-Rad Companion, an artificial intelligence auto-contouring tool, into its cancer treatment planning at Tweed Valley and Lismore Base hospitals. The tool integrates seamlessly with existing workflows to automatically outline organs at risk on CT scans. These contours are then rev"
+  },
+  {
+   "title": "AutoContour AI-driven, deep-learning contours » medisynt",
+   "url": "https://medisynt.com/en/radiation-oncology-and-radiology/autocontour",
+   "snippet": "AutoContour intelligent Automation"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.ruicare.com/ruicontourm.html",
+   "status": 200,
+   "text": "RUI Contour M - 杭州智睿云康医疗科技有限公司 首页 解决方案 RUI Contour 汇勾靶 RUI Contour M RUI Sharp 成功案例 关于我们 RUI Contour M 放射治疗轮廓勾画软件 本产品为放疗专科医师和物理师提供专业、易用的放疗轮廓勾画工具，使他们可高效完成覆盖全身各部位的放疗感兴趣区(ROI)勾画，节约工作时间、提高一致性。本产品为独立软件，属Ⅲ类医疗器械，医疗器械注册证编号：国械注准20233211336。 用户可将CT模拟定位图像通过U盘拷贝或局域网传输到本产品，并将勾画好的轮廓数据 (RS) 通过网络传输到治疗计划系统 (TPS)。产品包含登录功能、病例管理功能、轮廓勾画功能、用户管理功能、系统设置功能、个人信息维护功能、新手指引功能等，操作简便、功能丰富，用户短时间内即可熟练使用。 精准治疗从精准勾画开始 产品特点 ① 功能齐全 支持全身器官和靶区勾画 支持图像配准及影像融合功能 多模块组合满足用户不同需求 多种DICOM图像勾画和后处理工具 兼容主流TPS 如：Monaco、Eclipse、Pinnacle、RayStation等 ② 高效运行 提供秒级百兆文件上传和加载，操作丝滑流畅 勾画数据自动实时保存，不惧断电风险 支持多账号数据隔离，同步进行、用户间互不影响 支持数据跨盘备份 ③ 界面友好，易用性强， \"零\"学习成本 易学易用：提供新手指引与极简风格操作菜单，较少学习成本 可个性化设置，对病例、器官名称、患者信息、用户角色等进行编辑 用户进行删除、修改、发送等重要操作时，提供弹窗提醒，避免误操作 自动勾画功能 自动勾画功能基于深度学习技术，支持CT和MR影像的危及器官（OAR）和靶区的自动勾画，覆盖头颈部、胸部、腹盆部、全身照射及骨结构等全身多部位，可在30秒-1分钟内完成整个病例的高精度的轮廓勾画，大幅提升放疗计划制定效率，减少医生工作负担，提高勾画一致性。 您的浏览器不支持视频播放。 CT 可预测危及器官和靶区 部位 危及器官 OAR 靶区数量 头颈部 38 1 胸部 28 4 腹盆部 22 2 全身照射 TBI 1 30 其他（骨结构） 52 0 合计 141 37 MR 可预测危及器官和靶区 部位 危及器官 OAR 靶区 头颈部 3 0 胸部 4 0 腹盆部 14 0 全身照射 0 0 其他（骨） 11 0 合计 32 0 空间分割放疗功能 支持空间分割放疗（Spatially Fractionated Radiotherapy, SFRT）靶区勾画，可快速生成不同排版方式的空间分割治疗靶区，为大体积肿瘤的放射治疗提供精准的轮廓勾画支持，助力临床开展先进的SFRT治疗技术。 智能造影功能 智能造影 (RUI contrast) 基于人工智能技术实现，可根据平扫CT智能生成增强CT，用于增强目标器官或血管等对比度，以更好地判断人体各组织器官异常的形态结构。 多模态图像配准及影像融合功能 支持多模态图像配准及影像融合功能，可将CT、MRI、PET等不同模态的医学影像进行精准对齐与融合显示，帮助医生综合多种影像信息进行更准确的靶区勾画和危及器官识别。 智睿云康 远程放疗中心 浙江省杭州市西湖区西溪街道文三路90号71幢四层东410 0571-86733316 feedback@ruicare.com 客服微信 智慧云康 --> 杭州智睿云康医疗科技有限公司 地址：浙江省杭州市西湖区西溪街道文三路 90 号 71 幢四层东 410 Tel：0571-86733316 E-mail：feedback@ruicare.com 关于我们 公司简介 加入我们 智睿云康 Copyright © 2022 RuiCare. All Rights Reserved. 网站备案/许可证号：浙ICP备2020041638号-1"
+  },
+  {
+   "url": "https://www.linkingmed.com/aiContour.html",
+   "status": 200,
+   "text": "北京连心医疗科技有限公司 --> 首页 产品 放射治疗轮廓勾画软件 解决方案 放射治疗计划系统软件 AiQA智能质控系统 RAIC肿瘤信息系统 AiTeam智能远程放疗协作服务 AiImage独立影像评估SAAS方案 案例 关于我们 宏图 申请试用 社区 --> EN 放射治疗轮廓勾画软件 RT-Viewer-contour 国械注准 20193210606 注意事项详见说明书 放射治疗轮廓勾画软件 基于拥有完全自主知识产权的人工智能技术 连心医疗的全自动勾画系统已实现全身 200+器官的自动分割与识别 是目前全球成熟度较高的放疗自动勾画产品 --> --> 2项 NMPA认证 30多家 国家、省、市 科研合作单位 27项 软件著作权 62项 发明专利 26000例 累计识别病例 --> 获得国家药品监督管理局（NMPA）三类医疗器械注册证 注：该NMPA证非AI类医疗器械注册证 产品名称：放射治疗轮廓勾画软件 型号，规格：RT-Viewer-contour 适用范围：用于放射治疗计划制定之前的肿瘤及相关器官、组织的轮廓勾画。 --> 核心技术 基于CT和MR的器官 自动分割和影像分析技术 器官三维重建技术 基于Chrome在线ROI三维重建和展示、立体检验器官勾画结果 基于GPU加速，B/S架构 靶区勾画和危及器官勾画 全自动勾画的优势 自主产权 自主知识产权的专利技术 基于CT和MR影像的器官分割与分析技术 [详情] 简单高效 全自动连接CT扫描/定位机与TPS，无需手动操作 自动勾画帮助医生大幅提升工作效率 权威数据 经资深医师手工标注 积累26000例高质量、标准化数据 稳定兼容 无缝对接Pinnacle、Eclipse、 Monaco等主流TPS 全自动传输影像数据 无缝连接CT定位机与TPS 无需人工导入影像、选择勾画模板 勾画完成后无缝传送给TPS系统 应用场景 放射治疗轮廓勾画软件提高医生工作效率，基于医生使用反馈提高产品性能，放射治疗轮廓勾画软件的交互和功能已非常成熟。 立即体验 放射治疗轮廓勾画软件 使用我们的默认影像，体验放射治疗轮廓勾画软件 惊人的计算能力和工作效率，感受放疗计划过程从未有过的轻松 开始体验 --> 北京连心医疗科技有限公司 地址 北京：北京市海淀区中关村集成电路设计园2号楼c座 成都：成都市高新区天府新谷6号楼 上海：上海市浦东新区 商务合作 许经理 18513573995 邮箱 goodluckalita@gmail.com 京ICP备16029484号-1 京公网安备 11010802028423号 医疗器械生产许可证编号：京食药监械生产许20190035号 药品医疗器械网络信息服务备案：(京)网药械信息备字（2026）第 00010 号 关于我们 连心简介 创始人 发展宏图 连心历程 团队风采 加入我们 产品与服务 全自动勾画 全自动计划 智能质控系统 肿瘤协作平台 锐克肿瘤信息系统 产品登录 --> 合作伙伴 典型案例 应用成果 合作伙伴 连心医疗 放疗前沿 友情链接： 中国人民共和国国家卫生和计划委员会 华人肿瘤放疗协作组 国家肿瘤规范化诊治质控中心 中国生物医学工程学会精确放疗技术会 -->"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": "D03",
+ "query": "950 个 Agent、21 小时、2.1 亿 token，最终 3500 个候选系统、20 份报告。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T14:21:33+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "刚刚，Claude发现神秘DNA系统，狂烧21 亿Token挖出「上帝手术刀」-36氪",
+   "url": "https://36kr.com/p/3996646406590594",
+   "snippet": "# 刚刚，Claude发现神秘DNA系统，狂烧21 亿Token挖出「上帝手术刀」"
+  },
+  {
+   "title": "950 个 agent 干了 21 小时，发现疑似 CRISPR 表亲 - 字节笔记本",
+   "url": "https://www.bytenote.net/article/claude-art-enzyme-discovery-news",
+   "snippet": "950 个 agent 干了 21 小时，发现疑似 CRISPR 表亲"
+  },
+  {
+   "title": "950个Agent与21小时：科学发现中第一个被外包的环节出现了 | 赵岩的技术笔记",
+   "url": "https://zhaoyanblog.com/posts/ai-insight-deep-2026-09-24",
+   "snippet": "# 950个Agent与21小时：科学发现中第一个被外包的环节出现了"
+  },
+  {
+   "title": "950 个 Claude 干了 21 小时，在噬菌体 DNA 里找到人类漏掉的东西",
+   "url": "https://blog.ccino.org/p/claude-art-enzyme-discovery",
+   "snippet": "## [950 个 Claude 干了 21 小时，在噬菌体 DNA 里找到人类漏掉的东西](https://blog.ccino.org/p/claude-art-enzyme-discovery/)"
+  },
+  {
+   "title": "Claude 自主发现 ART：AI 从“写代码”走进“做科学发现”_财富号_东方财富网",
+   "url": "https://caifuhao.eastmoney.com/news/20260925080729507266320",
+   "snippet": "[财道藏锋](https://i.eastmoney.com/1170335845167426)"
+  },
+  {
+   "title": "950个Claude干了21小时，挖出一套人类漏掉的酶系统 - AI家园",
+   "url": "https://spark1.cn/articles/20260924-claude-art-enzyme-discovery",
+   "snippet": "↑ ↓ ✕"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://36kr.com/p/3996646406590594",
+   "status": 200,
+   "text": "火山引擎 正在进行安全检测... 为保障您的访问安全，系统正在检测当前网络环境，该过程通常需要几秒钟，请耐心等待"
+  },
+  {
+   "url": "https://www.bytenote.net/article/claude-art-enzyme-discovery-news",
+   "status": 200,
+   "text": "950 个 agent 干了 21 小时，发现疑似 CRISPR 表亲 - 字节笔记本 ByteNote 搜索文章... / 搜索 字 字节笔记本 2026年10月8日 · 约 3 分钟读完 950 个 agent 干了 21 小时，发现疑似 CRISPR 表亲 赞助 API中转 — 100刀 API 额度 · 全网低价 ¥ 120 限时特价 agent 能不能做出真正的科学发现？Anthropic 给出了迄今最硬的一例：只给一句高层提示，让约 950 个 Claude agent 去 DNA 序列数据库里找有意思的新逆转录酶，21 小时、2.1 亿 token 之后，一个 agent 注意到某段 DNA 旁的串联重复阵列，评价它壮观并意识到与 CRISPR 的相似性，随后数重复、量间距、比对已知系统、查文献，提交报告。顺着这条线索，Anthropic 宣告发现一个新酶系统：阵列关联逆转录酶（ART）。官宣发布于 9 月 23 日，本周经 Nature 与 CNN 等报道进入大众视野，本文按官方页面与报道整理。 发现了什么 ART 主要见于噬菌体（感染细菌的病毒），由三部分组成：一个逆转录酶、一个搭档基因、一段等间距排列的 DNA 重复长阵列，这个结构让人联想到 CRISPR 的重复阵列。初步实验显示阵列会表达成一段段独立的短 RNA，暗示可能有可编程性，但要强调：它的功能至今未知，像不等于是。搜索漏斗也值得看：agent 们收集了超过 20 万个逆转录酶，筛出 3500 个候选系统，最终浓缩成 20 份人类可读的报告，ART 是其中被实验验证跟进的那个。评审淘汰是常态，多数候选假说都死在了人审环节。 分工与边界 责任划分写得很清楚：agent 只负责找，全部实验由 Anthropic 湾区实验室（BSL-1 与 BSL-2 级）的人类科学家完成。CRISPR 先驱、MIT 与 Broad 研究所的张锋评价这是 AI agent 助力生物学发现的激动人心的例子，认为这些逆转录酶关联的 RNA 重复阵列值得进一步研究。诚实的部分也要照录：逆转录酶本身此前已在巨型噬菌体里有记载，Claude 的新意在发现重复阵列与搭档蛋白的组合；系统功能未定，可编程只是可能性。同场官宣的还有 Anthropic 新设的生命科学研究组与实验室，方向是用 AI 挖掘未表征蛋白家族再做实验验证。 把这件事与本站的 agent 科学系列连起来读：SciExam 证明了 agent 能在无标准答案的气候建模里超越已发表模型，ART 则是 agent 在真实生物学数据库里挖出可实验跟进的线索的第一例。方法论上两处共通：都只给高层目标不给路线，也都靠人类做最终验证。对做发现的团队，可抄的三件事：候选漏斗要宽进严出，让 agent 大量提出再让人审大量淘汰；报告必须人类可读，张锋们看得懂才接得住；发现权属写清楚，agent 找线索、人做实验的分工既是科学规范也是安全边界。技术报告已在 Anthropic 官网放出，功能验证的后续进展值得持续追踪。 上一篇 检索找不到的答案，得算出来：RECAST 给 RAG 换思路 下一篇 950 个 agent 干了 21 小时，发现疑似 CRISPR 表亲 相关文章 Berth：在 Apple 芯片 Mac 上，再停一台独立的 macOS Mac 工具 · 4 分钟 OpenAI 修了个计费 bug，你的额度就少了四成 5 分钟 Obsidian 给 agent 开了门，但开的是 skills 不是 MCP 7 分钟 agent 别再爬页面了：Cloudflare 让网站直接返回搜索结果 9 分钟 分享: 热门阅读 01 给 Codex 开台 DigitalOcean 云开发机 02 代码评审成了表演：2026 科技行业状态报告的硬数字 03 自己出题攒经验：DAEDALUS 给 agent 装上自举记忆 04 十来分钟开一台云主机：Codex 远程工作区搭建全流程 05 video-use：2.6 万星开源让 Claude Code 剪视频，LLM 不看画面只读字幕 Claude Code 订阅 国内直联 · 2w 用户 GAC Code - 一站式 Vibe Coding RackNerd 赞助 黑五大促 vCPU 3 核 内存 4 GB SSD 60 GB 流量 7 TB $ 59.99 /年 · 续费同价 Site About Privacy Terms Contact ByteNote © 2026 ByteNote . All rights reserved. Back to Top"
+  }
+ ]
+}

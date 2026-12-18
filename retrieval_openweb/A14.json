@@ -1,0 +1,51 @@
+{
+ "id": "A14",
+ "query": "号称治好表征坍塌的核心公式，算出来的参考基准差了整整 16 倍。",
+ "engine": "exa",
+ "retrieved_at": "2026-12-17T14:14:24+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "hhxpoint/solved-jepa",
+   "url": "https://github.com/hhxpoint/solved-jepa",
+   "snippet": "### 2.2 SADL：从供需几何直接约束编码器 > **SADL: On the Demand-Supply Geometry of Representation Collapse** > Junhan Sun, Yigui Feng, Mingzhe Liu, Haoyan Xu, Lei Ye, Ziqi Han, Hanru Bai, Yanzhao Zhang, Hao Zhao †, Guofeng Zhang † "
+  },
+  {
+   "title": "LeCun连续转发！新作VISReg攻克JEPA世界模型「表征坍塌」核心难题 - 智源社区",
+   "url": "https://hub.baai.ac.cn/view/56718",
+   "snippet": "SSL 无需人工标注即可从海量数据中学习通用表征，但普遍面临一个核心难题——表征坍塌（representation collapse）：模型倾向于把不同输入映射到相同或极少数几个向量上，看似完成了训练，实则未学到有判别力的表征。 为抑制坍塌，主流方法大多依赖一系列启发式技巧（EMA、教师-学生网络、停止梯度、冻结层等）。这些技巧使训练变得脆弱、难以调参，也削弱了方法的可解释性与可扩展性。 另一条路线是通过正则项直接约束表征分布。"
+  },
+  {
+   "title": "Music JEPA Regularizers | 时俗工巧，鸿爪雪泥",
+   "url": "https://wujipeng.com/zh/writeups/music_jepa_reg/",
+   "snippet": "2026年8月4日 本文接续 Music LeJEPA的实践，梳理VicReg、SigReg、VisReg三种正则项的数学原理、源码实现，以及实践中踩到的低秩局部最优陷阱，并基于“防止维度塌陷远比复活死维度简单”这一直觉，提出抗坍缩正则的λ调度策略。 ## 三种正则"
+  },
+  {
+   "title": "Yann LeCun连续转发并高度认可的VISReg，到底强在哪？",
+   "url": "https://www.aitntnews.com/newDetail.html?newId=27222",
+   "snippet": "- 论文标题：VISReg: Variance-Invariance-Sketching Regularization for JEPA training - 论文地址：https://arxiv.org/abs/2606.02572 #### 一、研究背景：表征坍塌与正则化的两难"
+  },
+  {
+   "title": "Understanding Dimensional Collapse in Contrastive Self-supervised Learning",
+   "url": "https://doi.org/10.48550/arxiv.2110.09348",
+   "snippet": "arXiv. Published: 2021-10-18. Preprint. 159 citations. ## Abstract Self-supervised visual representation learning aims to learn useful representations without relying on human annotations. Joint embedding approach bases on maximizing the agreement between embedding vectors from different views of th"
+  },
+  {
+   "title": "LeCun 两连推！LeJEPA 核心作者最新论文，改写 JEPA 表征坍塌困局|算法|尺度|梯度|复杂度|lecun_网易订阅",
+   "url": "https://www.163.com/dy/article/L0S30DSP0511DPVD.html?clickfrom=w_dy",
+   "snippet": "> 把尺度、形状完全解耦，保留VICReg的方差项来控制尺度（确保每个维度的标准差趋近于1），但用基于切片Wasserstein距离（SWD）的 Sketching Objective 这是最狠的一点：当模型表征已经\"塌\"了，VISReg的梯度信号反而更强，修正力度更大，能把模型拽回来。 为了证明这一点，论文还进行了模拟实验：让特征范数逐渐减小模拟坍缩，测各方法的梯度强度。VISReg在坍缩最严重时梯度最大，SIGReg梯度趋近零——一个\"越危险越使劲救\"，一个\"越危险越躺平\"。"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/hhxpoint/solved-jepa",
+   "status": 200,
+   "text": "GitHub - hhxpoint/solved-jepa: Tracking the 'solved JEPA' claim (Dec 2026): timeline, screenshots, INTACT/SADL results, paper figures, and the JEPA collapse frontier · GitHub Skip to content <react-partial parti [truncated to 20000 characters]"
+  },
+  {
+   "url": "https://hub.baai.ac.cn/view/56718",
+   "status": 200,
+   "text": "LeCun连续转发！新作VISReg攻克JEPA世界模型「表征坍塌」核心难题 - 智源社区 活动 论文 知识树 风云榜 专栏 项目 社交 登录/注册 LeCun连续转发！新作VISReg攻克JEPA世界模型「表征坍塌」核心难题 DDPM AI DL 新智元 2026-07-29 16:10 分享 以下文章来源于mp.weixin.qq.com 新智元报道 JEPA世界模型的底层是Yann LeCun自2017年起持续倡导的自监督学习（Self-Supervised Learning, SSL）。 SSL 无需人工标注即可从海量数据中学习通用表征，但普遍面临一个核心难题—— 表征坍塌 （representation collapse）：模型倾向于把不同输入映射到相同或极少数几个向量上，看似完成了训练，实则未学到有判别力的表征。 为抑制坍塌，主流方法大多依赖一系列 启发式技巧 （EMA、教师-学生网络、停止梯度、冻结层等）。这些技巧使训练变得脆弱、难以调参，也削弱了方法的可解释性与可扩展性。 另一条路线是通过正则项直接约束表征分布。 LeCun团队提出的 VICReg 将学习目标拆为方差、不变性、协方差三项，用协方差约束各维度之间的相关性；但协方差仅刻画 二阶统计量 ，无法区分「均值、方差相同，而分布形状迥异」的两种表征。 其后提出的 SIGReg 基于Cramér–Wold定理，用sketching技术将整个嵌入分布对齐到标准高斯，从而约束完整的分布形状。 然而SIGReg仍存在两个关键缺陷： 坍塌时梯度消失 ：当表征开始坍塌时，SIGReg的梯度随之衰减——坍塌越严重、修正信号越弱，模型难以自行恢复； 尺度与形状耦合 ：未将「幅度大小（尺度）」与「分布形态（形状）」两个独立属性分离，二者在优化中相互干扰，导致在长尾、低质量、低秩数据上适配性较差。 也就是说，在模型最需要梯度信号来逃离坍塌状态时，SIGReg的梯度恰恰趋近于消失。 这正是VISReg要解决的核心问题。 近日，自监督学习新工作VISReg（Variance-Invariance-Sketching Regularization）获图灵奖得主Yann LeCun连续转发并给予高度认可——他在转发时评价道「VICReg begat SIGReg which begat VISReg」（VICReg孕育了SIGReg，SIGReg又孕育了VISReg），一句话点明了这条正则化路线的技术传承。 <img loading=\"lazy\" data-src=\"https://simg.baai.ac.cn/hub-detail/143bedb1eb36aa9f0f2e34df875f84c91785312602061.webp\" class=\"rich_pages wxw-img\" data-ratio=\"0.3706070287539936\" data-type=\"png\" data-w=\"626\" [truncated to 20000 characters]"
+  }
+ ]
+}

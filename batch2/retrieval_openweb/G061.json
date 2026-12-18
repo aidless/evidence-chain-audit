@@ -1,0 +1,51 @@
+{
+ "id": "G061",
+ "query": "传统的 Scaling Law 主要预测模型训练结束时的 Loss。",
+ "engine": "tavily",
+ "retrieved_at": "2026-12-17T18:06:39+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Scaling Law with Learning Rate Annealing | alphaXiv",
+   "url": "https://www.alphaxiv.org/abs/2408.11029",
+   "snippet": "# Scaling Law with Learning Rate Annealing"
+  },
+  {
+   "title": "Universal scaling law | alphaXiv",
+   "url": "https://www.alphaxiv.org/audio/2611.35517",
+   "snippet": "# Universal scaling law"
+  },
+  {
+   "title": "Universal scaling law",
+   "url": "https://arxiv.org/html/2611.35517v1",
+   "snippet": "# Universal scaling law"
+  },
+  {
+   "title": "Universal scaling law | alphaXiv",
+   "url": "https://www.alphaxiv.org/abs/2611.35517v1",
+   "snippet": "Submitted 26 Nov 2026"
+  },
+  {
+   "title": "什么是大模型Scaling Law规模定律",
+   "url": "https://cloud.baidu.com/article/10056756",
+   "snippet": "简介：Scaling Law（规模定律）是大语言模型能力增长的底层经验规律。本文系统讲解它的定义、核心组成与工作原理，说明它为什么重要、适用于哪些开发决策场景，以及它与涌现能力、收益递减等易混概念的区别，帮助开发者和技术人员建立对大模型能力演进的清晰认知框架。"
+  },
+  {
+   "title": "Temporal Scaling Law for Large Language Models",
+   "url": "https://aclanthology.org/2025.emnlp-main.1244.pdf",
+   "snippet": "# Temporal Scaling Law for Large Language Models"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.alphaxiv.org/abs/2408.11029",
+   "status": 200,
+   "text": "Scaling Law with Learning Rate Annealing | alphaXiv Blog Send Feedback? Abstract Paper Submitted 24 Oct 2024 en Scaling Law with Learning Rate Annealing Poster at NeurIPS 2025 Tsinghua University HT Howe Tissue VW Venus Wang Lu Wang Abstract We find that the cross-entropy loss curves of neural language models empirically adhere to a scaling law with learning rate (LR) annealing over training steps [p 8 ] : L ( s ) = L 0 + A ⋅ S 1 − α − C ⋅ S 2 , L(s) = L_0 + A\\cdot S_1^{-\\alpha} - C\\cdot S_2, L ( s ) = L 0 ​ + A ⋅ S 1 − α ​ − C ⋅ S 2 ​ , where L ( s ) L(s) L ( s ) is the validation loss at step s s s , S 1 S_1 S 1 ​ is the area under the LR curve, S 2 S_2 S 2 ​ is the LR annealing area, and L 0 L_0 L 0 ​ , A A A , C C C , α \\alpha α are constant parameters. This formulation takes into account two factors: (1) power-law scaling over data size, and (2) the additional loss reduction during LR annealing. Therefore, this formulation can describe the full loss curve at each step, rather than the single loss point at the end of training. Applying the scaling law with LR annealing and fitting only one or two training curves, we can accurately predict the loss at any given step across any learning rate scheduler (LRS). This approach significantly reduces computational cost in formulating scaling laws [p 16 ] while providing more accuracy and expressiveness for training dynamics. Extensive experiments demonstrate that our findings hold across a range of hyper-parameters and model architectures, and our equation can extend to scaling effect of model sizes . [p 9 ] Moreover, our formulation provides accurate theoretical verification and explanation for empirical results observed in numerous previous studies, particularly those focusing on LR schedule and annealing. We believe that this work is promising to enhance the understanding of LLM training dynamics while greatly democratizing scaling laws, and it can guide researchers in refining training strategies (e.g. critical LRS) for further LLMs. Show more View Paper 94 Save 12 Cite AI Overview Copy Edit Training a large language model is expensive, and the usual scaling law only describes where a run ends up. If you want to know what happens partway through training, or under a different learning-rate schedule, you typically have to pay for more runs. [p 1 ] The authors instead model the entire validation-loss curve, using two summaries of the learning-rate schedule: how much learning rate has accumulated, and how much annealing (reduction of the learning rate) has happened and when. Fitted on short constant and cosine runs, the model predicts curves under schedules it never saw, including a warmup-stable-decay (WSD) schedule, which holds a high learning rate for most of training and anneals near the end. [p 4 ] The authors' comparison of predicted and observed validation-loss curves on schedules unseen during fitting. Each row pairs a schedule with full-curve and late-training views. Reported mean errors are"
+  },
+  {
+   "url": "https://www.alphaxiv.org/audio/2611.35517",
+   "status": 200,
+   "text": "Universal scaling law | alphaXiv Blog Send Feedback? Abstract Paper Submitted 26 Nov 2026 en Universal scaling law #11 in Computation and language · November Meta Superintelligence Labs ZB Zhiqi Bu Junlin Han Zeyuan Allen-Zhu AC Ashok Cutkosky Aaron Defazio Mike Lewis Lin Xiao Abstract Scaling laws are the bedrock for foundation model training, yet standard scaling laws are largely restricted to evaluating cross-entropy loss at terminal checkpoints -- leaving the continuous dynamics of general observables under-explored. In this work, we establish universal scaling laws across large language models (LLM) and multi-modal language models (MMLM) that accurately characterize the any-time-any-scale trajectories of losses, evaluation metrics, and parameter norms. To establish this unified framework, we integrate three key pillars: conventional end-point scaling laws, convex optimization theory, and an enhanced collapse transformation. We systematically validate this framework across diverse model architectures, optimizers, training hyperparameters, compute regimes, and modalities, providing a principled recipe for universal scaling. Show more Audio 0:00 --:-- Show full transcript View Paper 109 Save codahale/usl4j Cite AI Overview Copy Edit Suppose you are about to commit a very large training run and want to know, long before it finishes, what its validation loss will look like along the way. A conventional scaling law won't tell you: it predicts loss only at the terminal checkpoint. [p 1 ] The paper's move is to split the forecast into two parts. A separately known endpoint law supplies the absolute scale of the loss, and a normalized trajectory learned from smaller runs supplies how that loss changes relative to its endpoint during training. [p 1 ] The headline demonstration is a retrospective forecast for MAI-Base-2, a 2.8-trillion-parameter model, using a ladder of smaller runs plus only the first three checkpoints of the target; the final weighted validation loss lands within 0.3% of the forecast. [p 10 ] This is an analysis of released checkpoints, not a claim that the authors trained MAI-Base-2 or shortened its training. Forecasting MAI-Base-2 (L102, 2.8T total parameters). Left: the dashed forecast against observed weighted validation loss versus compute. Middle: normalized loss versus normalized step for the L18–L42 ladder runs, the three L102 checkpoints used in fitting (crosses), and held-out L102 checkpoints (dots). Right: the endpoint law, which was supplied by Microsoft AI rather than fitted by the authors. From endpoint to trajectory The ingredient is scaling collapse: loss curves from different model sizes and budgets align once training progress and loss are normalized. Collapse itself is not new here. Shikai Qiu et al. ( Scaling Collapse Reveals Universal Dynamics in Compute-Optimally Trained Neural Networks ) showed it for compute-optimally trained models, mostly in smaller experiments, and Shane Bergsma et al. ( Scaling with Collap"
+  }
+ ]
+}

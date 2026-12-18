@@ -1,0 +1,25 @@
+{
+ "id": "G055",
+ "query": "它支持 Apple Health、Garmin、Fitbit。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D018",
+   "url": "https://github.com/CodeWithCJ/SparkyFitness",
+   "score": 101.11,
+   "excerpt": "tory & custom date-range reports ✅ free 🟡 💰 💰 💰 💰 💰 ✅ 💰 Wearable & health-platform sync ✅ 8+ services ❌ ✅ ⭐ ✅ 🟡 🟡 🟡 ✅ Family sharing with granular permissions ⭐ 7 permissions ❌ ❌ 🟡 ❌ ❌ ❌ 🟡 🟡 CSV import & free data export ✅ 🟡 💰 ✅ ✅ 🟡 🟡 🟡 ❌ MCP server + bring your own LLM ⭐ 🟡 ❌ ❌ ❌ ❌ ❌ ❌ ❌ ⭐ standout • ✅ supported • 🟡 partial • 💰 paid tier only • ❌ not supported * Sleep stages, HRV and blood glucose are imported from your watch, phone or meter. SparkyFitness stores, analyses and charts them rather than measuring them itself. This table is written by the project being compared, so read it that way. Checked 14 Aug 2026 against official docs, repos and store listings; some of it is already out of date. If a cell is wrong or unfair to another project, open an issue — corrections that make SparkyFitness look worse are just as welcome. See the full comparison → — 17 apps across self-hosted, nutrition, specialist and device-ecosystem categories, plus where each of them beats us. Health, Device & Data Integrations SparkyFitness integrates with external platforms, wearables, and reference databases across health, nutrition, and fitness: Wearables & Health Platforms Apple Health (iOS) Google Health Connect (Android) Google Health API Garmin Connect Fitbit Polar Flow Oura Withings COROS Amazfit / Zepp (experimental, via ZeppBridge) Workouts & Activity Tracking Strava (partially tested) Hevy"
+  },
+  {
+   "doc_id": "D038",
+   "url": "https://github.com/CodeWithCJ/SparkyFitness/blob/main/docs/src/faq.md",
+   "score": 48.025,
+   "excerpt": " how to install SparkyFitness using various methods. What are the system requirements? If you deploy using Docker, the container package includes everything you need to run the application. However, if you are installing directly from source or utilizing other deployment methods, please refer to their respective installation guides for specific system and package dependencies. Can I use my own external PostgreSQL database? Yes, you can run SparkyFitness with an external database. Please refer to our External Database Guide for detailed configuration instructions. Why is the installation so complex? We are actively working on improving the installation experience. If you have suggestions or ideas to simplify the setup, please feel free to raise a Pull Request or open a discussion/issue on our GitHub repository. What should I set for SPARKY_FITNESS_FRONTEND_URL in my .env ? Set SPARKY_FITNESS_FRONTEND_URL to the exact URL you use to access the SparkyFitness frontend in your web browser (e.g., https://192.168.1.100:3004 or https://fitness.yourdomain.com ). Does the mobile app support HTTP? No. While the web interface can work over HTTP, the mobile app requires HTTPS to function (for camera access, barcodes, and other native features required by Apple and Google app store publishing guidelines). Because health data is highly sensitive, we do not support or recommend running your pu"
+  },
+  {
+   "doc_id": "D010",
+   "url": "https://github.com/findscripter/everything-skills/blob/main/01-documents/citation-management/SKILL.md",
+   "score": 4.977,
+   "excerpt": "iginal code MIT; original writing CC-BY-4.0; specific third-party notices take precedence; file metadata MIT License. Original adaptation revision unrecorded; this scope note is not an SPDX expression. 何时使用 在研究与写作全过程中系统化管理引文时使用，典型场景： 在 Google Scholar / PubMed 检索特定主题或高被引论文 把 DOI、PMID、arXiv ID 或 URL 转换为规范 BibTeX 提取完整元数据（作者、标题、期刊、年份、卷期页码、DOI 等） 校验既有引文的准确性与完整性、检测重复条目 清洗、排序、统一格式化 .bib 文件 为论文、学位论文构建可复现的参考文献库 不该用的边界： 仅做正文叙事写作、文章结构编排（属写作类技能，本技能只管引文层） 非学术文档的普通参考链接整理、网页书签管理 需要绕过出版商付费墙获取全文（本技能只处理元数据，不抓全文） 输入标识符（DOI/PMID 等）、API 权限或成功标准缺失时，应先停下确认而非臆造 步骤 引文管理遵循五阶段流程： 检索发现：用 Google Scholar（跨学科覆盖最广）或 PubMed（生物医学，3500 万+ 条目）按主题、作者、年份、刊物检索，导出 JSON/BibTeX。 元数据提取：把论文标识符转为完整准确元数据。优先用 DOI（最可靠），经 CrossRef / PubMed E-utilities / arXiv / DataCite 等 API 拉取。 BibTeX 格式化：生成干净、字段顺序统一、标题大小写用 {} 保护、页码用 -- 的条目。 引文校验：核验 DOI 可解析、必填字段齐全、数据一致（年份 4 位、卷期为数字、页码格式正确）、无重复、语法合规。 写作集成：合并、去重、排序、校验后导出最终 .bib，在 LaTeX 中 \\bibliography{final_references} 引用。 指令 原生检索、导出与核验 六个源项目脚本未在固定参考版本中分发，本条改用数据库原生导出、DOI协商及文献管理器；不会承诺不存在的批量自动修复器。 在 PubMed Advanced Search 输入明确查询与日期/文献类型过滤，记录查询、检索日、结果数；用界面的引用导出/Send to Citation manager导出所选条目。Scholar使用界面检索与Cite导出BibTeX；受限时停止，不绕过反爬，不假定能按引用量自动排序。 DOI优先通过出版商页面核对，再用 DOI内容协商 取BibTeX。例如： curl --fail --location --max-time 30 --header ' Accept: application/x-bibtex ' ' https://doi.org/10.1038/s41586-021-03819-2 ' --output citation.bib 先写独立新文件，确认响应是BibTeX而非HTML/错误页后再导入；DOI解析成功只证明标识符存在，不证明它支持正文论断。批量时保留每个标识"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "B3038",
+ "query": "这个工具完全免费。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D045",
+   "url": "https://www.faxianai.com/news/31152.html",
+   "score": 8.523,
+   "excerpt": "LeCun 新论文：小 660 倍的模型，比 720 亿参数的 AI 更懂世界 - 发现AI 在线工具 AI排行榜 程序员 PPT制作 office办公 新媒体 摸鱼导航 跨境卖家 APP应用 首页 免费AI图片生成 免费AI视频生成 免费Image2.5生成 免费AI工具 PixTV免费视频生成 MiniMax视频 Nano Banana生图 Seedance AI PixPix LibLib Libtv视频 Lovart生图 在线工具 免费图片工具 AI资讯 AI社区 热榜 排行 提示词 AI视频灵感及提示词 AI图片库及提示词 Claude 豆包指令 即梦AI指令 ChatGPT指令 DeepSeek指令 Nano Banana指令词 AI工坊 漫画风格工坊 电影语言工坊 故事工坊 绘画风格工坊 光影造物 文明美学工坊 品牌工坊 声音工坊 AI视频案例 模型对比 AI视频模型及对比 AI图片模型及对比 首页 免费AI图片生成 免费AI视频生成 免费Image2.5生成 免费AI工具 PixTV免费视频生成 MiniMax视频 Nano Banana生图 Seedance AI PixPix LibLib Libtv视频 Lovart生图 在线工具 免费图片工具 AI资讯 AI社区 热榜 排行 提示词 AI视频灵感及提示词 AI图片库及提示词 Claude 豆包指令 即梦AI指令 ChatGPT指令 DeepSeek指令 Nano Banana指令词 AI工坊 漫画风格工坊 电影语言工坊 故事工坊 绘画风格工坊 光影造物 文明美学工坊 品牌工坊 声音工坊 AI视频案例 模型对比 AI视频模型及对比 AI图片模型及对比 未登录 登录后即可体验更多功能 登录 注册 找回密码 首页 • AI资讯 • LeCun 新论文：小 660 倍的模型，比 720 亿参数的 AI 更懂世界 LeCun 新论文：小 660 倍的模型，比 720 亿参数的 AI 更懂世界 AI资讯 1个月前发布 Alderman 2.5K 0 杨立昆骂大语言模型不是一两天了。这次他带着证明来的。 10 月 29 日，他的 AMI Labs 与纽约大学、布朗大学合作，和 Randall Balestriero 一起发了篇论文，把“靠预测下一个词来学习”称为通向世界共享表征的“一条极其低效的路”。 背景是学界一个流传已久的猜想：用文本、图像、声音分别训练的模型，随着规模变大，内部形成的现实图景会趋于一致。之前这只是个猜测。这篇论文证明了它在什么条件下成立：模型必须从同一场景的两个视图学习，比如一张照片和它的说明文字。预测下一个词的做法，学习材料只是同一份文档的不同片段，不满足这个条件。 实验结果的差距很大。同样的文本，他们的方法用 2160 万个训练样本，就达到了下一词预测要 9 亿个样本才能达到的、与图像模型的接近程度，差了 40 多倍。一个 1.09 亿参数的文本模型，与图像 AI 的对齐程度比所有参测语言模型都好，最大的一个到 Qwen2.5-72B，体量相差 660 倍。 标题里的“更懂世界”要打个折扣。这里比的是表征和图像模型的对齐程度，一个很窄的指标。它不是说这个小模型能写代码、能回答问题，用通用能力去比，它大概什么都赢不了。 这篇论文真正动摇的是一个默认前提：只要堆够规模和"
+  },
+  {
+   "doc_id": "D042",
+   "url": "https://txtmix.com/posts/tech/dive-into-llms-sjtu-tutorial",
+   "score": 8.258,
+   "excerpt": "能判断自己该从哪条学习线入手、每章要花多少算力、哪些技术点值得上手复现，而不是只能转述「这是个 3 万 Star 的教程」。要做到这一步，下面先给课程地图和三条学习线，再逐章拆开 11 个主题的机制、代价与运行配置，用一个跨章节任务把链路串起来，最后落到国产化路线和分人群的起点建议。 1. 项目概览 教程完全免费，属公益项目，重实践。课程源自交大《自然语言处理前沿技术》（NIS8021）和《人工智能安全技术》（NIS3353），授课教师张倬胜。仓库持续更新——2025 年 6 月新增数学推理、GUI Agent、大模型对齐、隐写术等主题，并与华为昇腾社区联合推出国产化《大模型开发全流程》公益教程（含 PPT、实验手册和视频）。 作者团队由张倬胜主导，袁童鑫（Lordog）、马欣贝、何志威、杜巍、赵皓东、吴宗儒、吴铮、董凌众、张玉龙、费豪（新加坡国立大学）等贡献者参与。 2. 教程内容详解 完整课程地图 11 个主题各有一个入口 Notebook，脚本名即内容定位： # 主题 简介 脚本 1 微调与部署 预训练模型微调与部署 dive-tuning.ipynb 2 提示学习与思维链 API 调用与推理 dive-prompting.ipynb 3 知识编辑 操控模型对特定知识的记忆 dive_edit.ipynb 4 数学推理 蒸馏迷你 R1 模型 sft_math.ipynb 5 模型水印 文本水印嵌入与检测 watermark.ipynb 6 越狱攻击 理解并防范越狱攻击 dive-jailbreak.ipynb 7 大模型隐写 隐写术：隐藏信息传输 llm_stega.ipynb 8 多模态模型 MLLM 与 AGI 探索 mllms.ipynb 9 GUI 智能体 AI Agent 操作界面 GUIagent.ipynb 10 智能体安全 开放场景中的安全威胁 agent.ipynb 11 RLHF 安全对齐 PPO 训练与对齐实验 RLHF.ipynb 三条学习线 11 个主题不是必须按顺序啃完的线性教材，可以切成三条线，按目标选线： 核心实践线 （Ch1–Ch4）：微调、提示、知识编辑、数学推理，把「让模型干活」的基础能力走通。 安全与对齐线 （Ch5–Ch7、Ch11）：水印、越狱、隐写、RLHF，理解模型容易被怎样操纵、又该如何约束。 多模态与 Agent 线 （Ch8–Ch10）：MLLM、GUI Agent、智能体安全，看大模型如何感知真实世界并采取行动。 3. 主题一：微调与部署 微调（Fine-tuning）在预训练模型基础上，用特定任务数据进一步训练。为什么主流做法是微调而不是从头训练？因为预训练的成本集中在通用能力的底座上，而大部分业务只需要模型在某个具体任务上表现更好——在已有底座上做增量训练，比重新训练一遍便宜得多，也快得多。 教程用 Transformers 工具包，以「虚假新闻检测」（Kaggle 虚假推文数据集）为完整场景：用 run_classification.py 加载数据、微调 bert-base-uncased ，在开发集上验证、测试集上预测，最后用 Gradio Spaces 把模型部署成在线 Demo。 训练脚本的关键参数如下： python run_classification . py \\ -- "
+  },
+  {
+   "doc_id": "D033",
+   "url": "https://www.bilibili.com/video/BV1itWu6EEy9/",
+   "score": 7.382,
+   "excerpt": "ness 创作者模式：几分钟搭出 AI 工具 08:35 世界顶级工程师 Karpathy 到底怎么用 AI 05:24 OpenAI 和 Anthropic 的共识：循环之后是什么 22:55 Claude Office 全家桶：一个入口顶掉四个订阅 24:53 Grok Bot 的 Pages 功能 04:06 AI 编程代理常犯的 7 个错，其实是你惯出来的 13:56 学Claude Code别只会上手，20年老程序员教你审代码 21:56 用 Opus 5.5 做疯狂视频剪辑（Claude Motion） 15:22 这个 Claude Skill 我是真喜欢｜Taste Skill 10:00 Claude Opus 5.5：如何制作 Motion Graphics 17:59 一个 Skill 把 Claude 配置彻底清理 15:27 Claude 品牌设计 Skills｜5 款 Skill 拆解 06:38 Grok Bot 入门：从零搭你的 AI Agent 12:07 11 分钟用 Claude Code 搭你的首个 AI Agent 10:55 谷歌官方课：设计智能体系统的三种方式 09:05 2027 年 31 个改变生活的 Claude 用法 14:26 DeepSeek 接上 REA，逆向重建应用太猛了 06:50 AI建站教程｜5个关键模式，廉价感全消 11:19 Anthropic 给 Fable 5.2 的十条提示词新规 10:42 别再为 AI 付订阅了：5 个更强的开源替代 14:56 CapCut 插件进 ChatGPT：用提示词剪视频 08:22 重度用户如何让 Claude 额度撑过一周 10:10 Grok Bot 能做什么：30种用法盘点 14:03 Meta Muse 更新：Spaces 把聊天收成仪表盘 17:44 ChatGPT 在 Word 里怎么用？看完你就能知道 05:03 Anthropic 给 Claude 新加了 Whiteboard、Sheets 和 Data 09:49 这次 Claude 更新全变了（手机上的 Claude Code） 12:32 删掉 25 万行后 AI 跑得更顺 45:21 让你的 Claude Code 实时上网取数据 11:55 Anthropic 公布 Fable 5.2 的提示词写法 13:21 DeepSeek + REA：43 美分复刻 3D 网站 07:51 Grokbot：零代码做 App，还能替我砍价 48:34 Fable 5.2 做游戏实测：成本、提示词与画质技巧 16:17 Taste Skill 作者公开完整 AI 设计工作流 15:23 Matt Pocock 主仓库模式：让 Agent 跨所有仓库工作 08:56 AI 编程必会的 Git 入门课（超简单） 13:25 程序员必看 Skills：把PR从手动变成自动化 07:58 大家都在学的 Fable 5.2 设计工作流 16:22 DeepSeek + REA 用开源模型复刻 Claude Code 26:56 n8n Nod 教程：免费开源，搭一个 24 小时在线的常驻智能体 12:37 ChatGPT/Work/Codex/Dots 一次讲清该用哪个 09:22 Cha"
+  }
+ ]
+}

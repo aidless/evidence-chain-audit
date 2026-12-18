@@ -1,0 +1,51 @@
+{
+ "id": "G089",
+ "query": "压缩后工具调用和任务完成反而暴涨 11 分。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T18:03:39+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "agent-memory/starting/第06篇_有界召回篇/CompressionCost_2608.16370_全文详细翻译.md at main · AlexStocks/agent-memory · GitHub",
+   "url": "https://github.com/AlexStocks/agent-memory/blob/main/starting/%E7%AC%AC06%E7%AF%87_%E6%9C%89%E7%95%8C%E5%8F%AC%E5%9B%9E%E7%AF%87/CompressionCost_2608.16370_%E5%85%A8%E6%96%87%E8%AF%A6%E7%BB%86%E7%BF%BB%E8%AF%91.md",
+   "snippet": "## 摘要"
+  },
+  {
+   "title": "上下文压缩对智能体有何代价？任务完成指标未揭示的交互成本 | alphaXiv",
+   "url": "https://www.alphaxiv.org/zh/abs/2608.16370",
+   "snippet": "[摘要](https://alphaxiv.org/zh/abs/2608.16370) [论文](https://alphaxiv.org/zh/pdf/2608.16370)"
+  },
+  {
+   "title": "Agent 上下文压缩：决策等价测试框架 - KK Blog",
+   "url": "https://vibekk.com/archives/decision-equivalent-context-compression-for-ai-agents-cn",
+   "snippet": "Agent 上下文压缩最容易测的是少了多少 Token，生产系统真正需要确认的是压缩后还能否作出等价决策。目标、约束、审批、证据和未完成动作只要丢掉一项，短 Prompt 反而会换来重复劳动或错误副作用。本文给出一套可执行的回归测试方法，把压缩从成本优化变成可验收的状态迁移。"
+  },
+  {
+   "title": "压完还是爆：上下文压缩的收益上限不由占用率决定_架构_王中阳_InfoQ写作社区",
+   "url": "https://xie.infoq.cn/article/ccecc0e2c3a3f5fb629f21b94",
+   "snippet": "# 压完还是爆：上下文压缩的收益上限不由占用率决定"
+  },
+  {
+   "title": " 上下文压缩之后，AI 编程助手会\"变笨\"吗？ | Bowen Qin ",
+   "url": "https://eyuansu62.github.io/blog/2026/does-context-compaction-make-ai-dumber",
+   "snippet": "全模型检查后，真正稳健的”compact 后正确性退化”只剩 claude-opus-4-7 和 gpt-5.4；样本最大的 gpt-5.5 始终稳定。"
+  },
+  {
+   "title": "DeepSeek Harness 长会话压缩：内置 Compaction 与本地代理 | DeepSeek Agent",
+   "url": "https://deepseekagent.io/zh/guides/deepseek-harness-long-session-compaction",
+   "snippet": "DSH 长会话成本与自动压缩"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/AlexStocks/agent-memory/blob/main/starting/%E7%AC%AC06%E7%AF%87_%E6%9C%89%E7%95%8C%E5%8F%AC%E5%9B%9E%E7%AF%87/CompressionCost_2608.16370_%E5%85%A8%E6%96%87%E8%AF%A6%E7%BB%86%E7%BF%BB%E8%AF%91.md",
+   "status": 200,
+   "text": "agent-memory/starting/第06篇_有界召回篇/CompressionCost_2608.16370_全文详细翻译.md at main · AlexStocks/agent-memory · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} AlexStocks agent-memory Repository navigation Code Issues Pull requests Actions Projects Security and quality Insights More items Files Expand file tree main Breadcrumbs agent-memory / starting / 第06篇_有界召回篇 / CompressionCost_2608.16370_全文详细翻译.md Copy path More file actions More file actions Latest commit History History History 77.6 KB main Breadcrumbs agent-memory / starting / 第06篇_有界召回篇 / CompressionCost_2608.16370_全文详细翻译.md Copy path Top File metadata and controls Code Blame 77.6 KB Raw Copy raw file Download raw file Edit and raw actions View raw (Sorry about that, but we can’t show files that are this big right now.) Footer © 2026 GitHub, Inc. Footer navigation Terms Privacy Security Status Community Docs Contact Manage cookies Do not share my personal information You can’t perform that action at this time."
+  },
+  {
+   "url": "https://www.alphaxiv.org/zh/abs/2608.16370",
+   "status": 200,
+   "text": "上下文压缩对智能体有何代价？任务完成指标未揭示的交互成本 | alphaXiv 博客 意见反馈 摘要 论文 提交于 2026年8月17日 zh 上下文压缩对智能体有何代价？任务完成指标未揭示的交互成本 Chongqing University of Science and Technology SL Shuyu Liu 摘要 任务完成度是评估上下文压缩的标准指标，但它存在不足：上下文压缩可能通过迫使智能体重新获取被丢弃的状态来增加其交互成本，而任务完成度在统计上可能保持不变。 我们引入了一种受控的运行时测量协议，用于评估具有有限视野的使用工具智能体中的重新获取成本。该智能体在一个预设24步轮次上限的确定性规划环境中运行。我们改变压缩程度，比较了丢弃式操作器和事实保留式操作器，通过受控的预言机干预恢复了被丢弃的状态，并将工具调用分解为检索和执行。我们在两种任务场景下评估了三种模型。 在所有六个模型-任务场景对比中，检索调用次数均有所增加，且几乎占据了所有新增交互；其中六分之五在经过Holm校正后仍具有统计显著性。在预设的5倍压缩点，所有模型-任务场景组合的完成度变化均不显著。DeepSeek仅在10倍压缩时才表现出显著的完成度下降。GPT-5.5是一个最明显的案例：完成度从80%变为85%（p = 1.0），而检索调用次数从21.0增加到63.9次（p = .002）。 保留干预进一步区分了状态数量、状态类型和内容有效性的影响。随机选择与离线事后神谕的效果相当，而用语义无关内容替换保留的D状态会导致检索调用次数增加57%（p &lt; .001），同时完成度没有显著变化。在第二个环境ALFWorld中，滑动式压缩并未导致检索调用次数激增，这表明重新获取特征是环境依赖的，而非上下文缩短所固有的。 总而言之，当执行相关的状态缺失且必须重新获取时，上下文压缩可能会带来隐藏的交互成本，而任务完成度这单一指标可能无法揭示这些成本。 展开 查看论文 19 保存 引用 AI 概述 复制 新版概述生成器提供更多细节和页码引用 生成概述 上下文压缩的隐藏开销 现代大型语言模型（LLM）代理越来越多地被赋予长周期操作任务，这会累积大量交互轨迹，而这些轨迹往往会超出其上下文窗口的容量。为了管理这种情况，开发者经常使用压缩技术，例如滑动窗口、抽取式摘要或基于检索的过滤器来丢弃或精简旧信息。评估这些技术的标准方法是检查代理是否仍能成功完成任务。然而，本研究识别出这种以完成为中心的方法存在一个关键缺陷：它未能考虑代理必须重新获取因压缩而被移除的状态时所产生的“交互成本”。 图0：本研究的概念框架。上下文压缩可能导致检索工具调用激增，因为代理试图重新获取丢失的状态，即使最终的任务完成率保持稳定。 这项工作提出，仅根据任务完成情况来评估代理是其实际性能的“有损投影”。一个代理可能仍然完成任务，但只是通过消耗其交互预算的很大一部分——以工具调用、词元和轮次衡量——来恢复它曾经知道但由于上下文管理策略而“遗忘”的信息。通过将代理行动分解为检索和执行两部分，这项研究为这种隐藏的开销提供了一种诊断方法，而标准成功指标通常会掩盖这种开销。 交互成本的形式化 为了精确衡量这些影响，论文将上下文管理条件 m m m 的评估结果形式化为一个三元组： Y ( m ) = ( Q ( m ) , C R ( m ) , C E ( m ) ) Y(m) = (Q(m), C_R(m), C_E(m)) Y ( m ) = ( Q ( m ) , C R ​ ( m ) , C E ​ ( m )) 在这个表达式中， Q ( m ) Q(m) Q ( m ) 表示任务完成率， C R ( m ) C_R(m) C R ​ ( m ) 表示与状态再获取（检索工具调用）相关的交互成本， C E ( m ) C_E(m) C E ​ ( m ) 表示与实际任务工作（执行工具调用）相关的交互成本。总的工具级别交互成本定义为 C = C R + C E C = C_R + C_E C = C R ​ + C E ​ 。 标准评估通常侧重于投影 π Q ( Y ) = Q \\pi_Q(Y) = Q π Q ​ ( Y ) = Q ，它只报告成功率。作者认为这会导致“不可识别性”，即两种不同的上下文管理策略可能导致相同的完成率 Q Q Q ，但交互成本 C C C 却大相径庭。本研究旨在通过衡量代理在面对压缩历史时如何调整其行为来揭示这些隐藏的差异。 实验框架：IRBench环境 研究人员采用了一个名为 IRBench 的确定性项目规划环境来隔离这些成本。在这种设置中，代理必须管理一组具有隐藏执行约束的任务——例如特定的排序规则或资源需求——这些约束只有通过与环境交互才能揭示。 代理被提供了四种特定工具，分为两类： 检索工具 ： get task info （获取任务信息）、 check dependency （检查依赖项）和 query resource （查询资源）。这些工具用于获取当前环境状态和任务图。 执行工具 ： execute （执行）。此工具执行任务，并且关键在于，如果执行失败或遇到依赖项，它会揭示隐藏的约束。 通过分离这些工具，研究人员可以直接观察与具有完整上下文窗口的代理相比，压缩后的代理是否花费更多轮次重新查询任务图（检索）。该研究使用了两种主要的任务模式： 高IR （High-IR），其中约束仅在执行期间揭示，且丢失成本高昂；以及 低IR （Low-IR），其中任务图更复杂，但状态很大程度上可以从公开查询中重新推导出来。 成本与完成率的差异 该研究采用滑动窗口压缩策略，使用 DeepSeek 模型进行了严重性扫描，其中最旧的轮次被丢弃以满足令牌预算。结果表明，交互成本与任务完成率之间存在明显分歧。 图 1：不同压缩比下的任务完成率。在 High-IR 区域，完成率保持相对稳定，直到激进的 10 倍压缩。 图 2：工具调用总量随压缩单调增加，即使完成率（如图 1 所示）保持稳定。 图 3：工具调用分解显示，成本增加几乎完全由检索调用驱动，而执行工作保持不变或减少。 如图 1、2 和 3 所示，DeepSeek 在 High-IR 区域的任务完成率在适度压缩比下保持统计学稳定。然而，检索工具调用的数量早在 2.5 倍压缩比时就开始显著激增。当压缩达到 10 倍时，代理进行的额外检索调用比基线多出 40 多次，这实质上是花费其交互预算来“重新读取”它已丢失的环境状态。 这种模式不仅限于单一模型。研究人员在固定的 5 倍压缩比下评估了 Qwen 和 GPT-5.5，发现所有模型和区域的检索成本都有所增加。值得注意的是，GPT-5.5 在 High-IR 区域显示出统计学上不变的完成率（实际上从 80% 略微增加到 85%），而其检索调用几乎增加了两倍。这证实了重新获取成本是上下文压缩的一个可靠特征，而完成度指标未能检测到这一点。 图 4：显示完成率变化与检索调用变化关系的散点图。大多数模型聚集在一个区域，其中检索成本显著增加，而完成率基本不受影响。 图 5：DeepSeek、Qwen 和 GPT-5.5 的工具调用分解。在几乎所有情况下，5 "
+  }
+ ]
+}

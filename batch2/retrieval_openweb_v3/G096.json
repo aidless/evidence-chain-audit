@@ -1,0 +1,51 @@
+{
+ "id": "G096",
+ "query": "ProductFlo 做了一个面向机械、电子和硬件工程师的 AI 工具导航站。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T18:02:39+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Engineering Tools for Hardware Teams: AI agents, MCP servers and plugins, ranked | ProductFlo",
+   "url": "https://productflo.io/ai-tools?group=benchmarks&tab=chip",
+   "snippet": "Directory · Engineering tools"
+  },
+  {
+   "title": "Engineering Tools for Hardware Teams: AI agents, MCP servers and plugins, ranked | ProductFlo",
+   "url": "https://productflo.io/ai-tools?group=adjacent&tab=electronics",
+   "snippet": "Directory · Engineering tools"
+  },
+  {
+   "title": "Engineering Tools for Hardware Teams: AI agents, MCP servers and plugins, ranked | ProductFlo",
+   "url": "http://productflo.io/ai-tools?tab=PLM",
+   "snippet": "Directory · Engineering tools"
+  },
+  {
+   "title": "ProductFlo | Agent-native CI/CD for mission-critical hardware engineering",
+   "url": "http://productflo.io/",
+   "snippet": "NEW Every firmware PR that touches a pin is cross-checked against the schematic"
+  },
+  {
+   "title": "Engineering Tools for Hardware Teams: AI agents, MCP servers and plugins, ranked | ProductFlo",
+   "url": "http://productflo.io/ai-tools",
+   "snippet": "Directory · Engineering tools"
+  },
+  {
+   "title": "Engineering Tools for Hardware Teams: AI agents, MCP servers and plugins, ranked | ProductFlo",
+   "url": "https://productflo.io/ai-tools?group=platforms&job=kernel",
+   "snippet": "Directory · Engineering tools"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://productflo.io/ai-tools?group=benchmarks&tab=chip",
+   "status": 200,
+   "text": "Engineering Tools for Hardware Teams: AI agents, MCP servers and plugins, ranked | ProductFlo Product Flo .io Product Agents Plugins Compliance ROI Pricing Tools Engineering Tools AI agents, MCP servers, plugins and toolchains for hardware engineering, ranked by evidence Error Index Recurring CAD, ECAD, firmware and PLM failures, ranked by impact Manufacturers Vetted PCB, machining, molding and harness vendors Engineering Review AI review of your design files for engineering issues Procurement Spec Draft engineering procurement specifications from product links CAD Studio Inspect 3D CAD and replay design and assembly steps Electronics Studio Open KiCad schematics and boards, and inspect Gerber layers Book a demo → Directory · Engineering tools Engineering tools for hardware teams Find tools by the job your team needs done, in the CAD, EDA and PLM software you already run. Each tool is ranked against tools of its own kind by public evidence you can check: adoption, maintenance, field reports and a verified profile. Suggest or update a listing Engineering tools 697 Vendor products 101 Verified profiles 699 Updated Dec 16, 2026 Engineering tools · 697 Benchmarks & evals · 107 Host platforms · 39 Adjacent industries · 11 All domains 697 Electronics & PCB 289 Mechanical 347 Embedded & firmware 58 Chip & FPGA 30 Manufacturing 98 PLM & requirements 36 What do you need to do? Generate designs 287 Place & route 36 Review & checks 111 Simulate & analyze 56 Agent access to CAD/EDA 270 Parts, libraries & BOM 35 File conversion 29 Firmware & bring-up 41 Manufacturing prep 44 Requirements & change 30 Engineering knowledge 33 CAD kernels & code-CAD 27 Benchmarks & evals 5 Host platforms 1 Open or private? Open source 509 Source-available 90 Commercial 98 Cost to start Free 506 Free to start, paid plans 25 Paid 9 Price on request 2 Price not stated 155 Setup Ready to use 77 Inside your CAD or EDA 47 Developer setup 573 Works with any software Allen-Bradley ControlLogix Altium Designer Ansys Arduino Arena PLM AutoCAD Autodesk EAGLE Autodesk Fusion Autodesk Inventor Autodesk PowerShape Bambu Lab Blender BricsCAD CATIA CST Studio Suite CadQuery Cadence Cadence Allegro Cadence OrCAD Cadence Virtuoso Claude Code Codex Cursor ENOVIA EPLAN ERPNext ESP-IDF ESP32 ESPHome EasyEDA Frappe FreeCAD FreeRTOS Freerouting GibbsCAM Grasshopper HyperLynx InvenTree Jama Connect Jira JupyterCAD KLayout KOMPAS-3D Keil KiCad LTspice LabVIEW Manifold3D Mastercam MoI3D NI TestStand Onshape OpenCAD OpenFOAM OpenLane OpenSCAD Oracle Fusion Cloud PLM PADS PTC Creo Plasticity PlatformIO Propel PLM Proteus PrusaSlicer QCAD ROS 2 RP2040 Raspberry Pi Pico Revit Rhino STM32 STM32Cube Salesforce Shapr3D Siemens NX Siemens Xpedition SimScale SketchUp Solid Edge SolidCAM SolidCraft SolidWorks SprutCAM X SpyGlass TIA Portal Teamcenter Tessent VS Code VTK Verilator Vitis HLS Vivado Windchill Yosys ZWCAD Zephyr Zoo Design Studio Zuken build123d jlcpcb ngspice palace tscircuit Any offering Vendor prod"
+  },
+  {
+   "url": "https://productflo.io/ai-tools?group=adjacent&tab=electronics",
+   "status": 200,
+   "text": "Engineering Tools for Hardware Teams: AI agents, MCP servers and plugins, ranked | ProductFlo Product Flo .io Product Agents Plugins Compliance ROI Pricing Tools Engineering Tools AI agents, MCP servers, plugins and toolchains for hardware engineering, ranked by evidence Error Index Recurring CAD, ECAD, firmware and PLM failures, ranked by impact Manufacturers Vetted PCB, machining, molding and harness vendors Engineering Review AI review of your design files for engineering issues Procurement Spec Draft engineering procurement specifications from product links CAD Studio Inspect 3D CAD and replay design and assembly steps Electronics Studio Open KiCad schematics and boards, and inspect Gerber layers Book a demo → Directory · Engineering tools Engineering tools for hardware teams Find tools by the job your team needs done, in the CAD, EDA and PLM software you already run. Each tool is ranked against tools of its own kind by public evidence you can check: adoption, maintenance, field reports and a verified profile. Suggest or update a listing Engineering tools 697 Vendor products 101 Verified profiles 699 Updated Dec 16, 2026 Engineering tools · 697 Benchmarks & evals · 107 Host platforms · 39 Adjacent industries · 11 All domains 697 Electronics & PCB 289 Mechanical 347 Embedded & firmware 58 Chip & FPGA 30 Manufacturing 98 PLM & requirements 36 What do you need to do? Generate designs 287 Place & route 36 Review & checks 111 Simulate & analyze 56 Agent access to CAD/EDA 270 Parts, libraries & BOM 35 File conversion 29 Firmware & bring-up 41 Manufacturing prep 44 Requirements & change 30 Engineering knowledge 33 CAD kernels & code-CAD 27 Benchmarks & evals 5 Host platforms 1 Open or private? Open source 509 Source-available 90 Commercial 98 Cost to start Free 506 Free to start, paid plans 25 Paid 9 Price on request 2 Price not stated 155 Setup Ready to use 77 Inside your CAD or EDA 47 Developer setup 573 Works with any software Allen-Bradley ControlLogix Altium Designer Ansys Arduino Arena PLM AutoCAD Autodesk EAGLE Autodesk Fusion Autodesk Inventor Autodesk PowerShape Bambu Lab Blender BricsCAD CATIA CST Studio Suite CadQuery Cadence Cadence Allegro Cadence OrCAD Cadence Virtuoso Claude Code Codex Cursor ENOVIA EPLAN ERPNext ESP-IDF ESP32 ESPHome EasyEDA Frappe FreeCAD FreeRTOS Freerouting GibbsCAM Grasshopper HyperLynx InvenTree Jama Connect Jira JupyterCAD KLayout KOMPAS-3D Keil KiCad LTspice LabVIEW Manifold3D Mastercam MoI3D NI TestStand Onshape OpenCAD OpenFOAM OpenLane OpenSCAD Oracle Fusion Cloud PLM PADS PTC Creo Plasticity PlatformIO Propel PLM Proteus PrusaSlicer QCAD ROS 2 RP2040 Raspberry Pi Pico Revit Rhino STM32 STM32Cube Salesforce Shapr3D Siemens NX Siemens Xpedition SimScale SketchUp Solid Edge SolidCAM SolidCraft SolidWorks SprutCAM X SpyGlass TIA Portal Teamcenter Tessent VS Code VTK Verilator Vitis HLS Vivado Windchill Yosys ZWCAD Zephyr Zoo Design Studio Zuken build123d jlcpcb ngspice palace tscircuit Any offering Vendor prod"
+  }
+ ]
+}

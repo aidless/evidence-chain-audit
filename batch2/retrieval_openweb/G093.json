@@ -1,0 +1,51 @@
+{
+ "id": "G093",
+ "query": "NVIDIA 开源了 AutoFA 这个工具。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T18:03:50+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GitHub - NVIDIA/AutoFA: Research preview: Diagnose known failure modes and uncover emerging ones in agent traces, building a reusable knowledge bank. · GitHub",
+   "url": "https://github.com/NVIDIA/AutoFA",
+   "snippet": "# NVIDIA/AutoFA"
+  },
+  {
+   "title": "Releases · NVIDIA/AutoFA · GitHub",
+   "url": "https://github.com/NVIDIA/AutoFA/releases",
+   "snippet": "# Releases"
+  },
+  {
+   "title": "autofa · PyPI",
+   "url": "https://pypi.org/project/autofa",
+   "snippet": "# autofa 0.1.0"
+  },
+  {
+   "title": "AutoFA: Towards Targeted AI Improvement",
+   "url": "https://huggingface.co/blog/nvidia/autofa",
+   "snippet": "In this short blog post, we show how we are approaching this challenge at NVIDIA with [AutoFA: a new open-source toolkit for failure analysis](https://github.com/NVIDIA/AutoFA) , designed to move beyond aggregate scores and static taxonomies toward a more systematic understanding of how and why mode"
+  },
+  {
+   "title": "NVIDIA releases AutoFA preview for AI evaluation failures — Data Phoenix",
+   "url": "https://dataphoenix.info/news/nvidia-autofa-research-preview",
+   "snippet": "News"
+  },
+  {
+   "title": "AIエージェントの失敗原因を見つけて改善するツール「AutoFA」をNVIDIAが公開 - GIGAZINE",
+   "url": "https://gigazine.net/news/20261217-nvidia-autofa/",
+   "snippet": "2026年12月17日 13時37分 [AI](https://gigazine.net/news/C48/)"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/NVIDIA/AutoFA",
+   "status": 200,
+   "text": "GitHub - NVIDIA/AutoFA: Research preview: Diagnose known failure modes and uncover emerging ones in agent traces, building a reusable knowledge bank. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} NVIDIA AutoFA Repository navigation Code Issues 11 ( 11 ) Pull requests 9 ( 9 ) Actions Security and quality Insights More items AutoFA Public Notifications You must be signed in to change notification settings Fork 42 ( 42 ) Star 446 ( 446 ) You must be signed in to star a repository About Research preview: Diagnose known failure modes and uncover emerging ones in agent traces, building a reusable knowledge bank. Topics agent-traces ai-agents evaluation failure-analysis llm-evaluation python Resources Readme License Code of conduct Code of conduct Contributing Contributing Security policy Security policy Activity Custom properties Stars 446 stars Watchers 3 watching Forks 42 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 139 Commits 139 Commits Folders and files Name Name Last commit message Last commit date .github .github agent-skills/ autofa-driver agent-skills/ autofa-driver docs docs eval_data eval_data examples/ run-configs examples/ run-configs img img skills/ harness skills/ harness src src t"
+  },
+  {
+   "url": "https://github.com/NVIDIA/AutoFA/releases",
+   "status": 200,
+   "text": "Releases · NVIDIA/AutoFA · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} NVIDIA AutoFA Repository navigation Code Issues 11 ( 11 ) Pull requests 9 ( 9 ) Actions Security and quality Insights More items Releases Tags On this page AutoFA 0.1.0 Collapse sidebar Releases --> Releases · NVIDIA/AutoFA AutoFA 0.1.0 AutoFA 0.1.0 Latest Latest Compare Choose a tag to compare Sorry, something went wrong. Filter Loading Sorry, something went wrong. Uh oh! There was an error while loading. Please reload this page . No results found View all tags teelinsan released this 26 Nov 07:53 v0.1.0 b562282 This commit was created on GitHub.com and signed with GitHub’s verified signature . GPG key ID: B5690EEEBB952194 Verified Learn about vigilant mode . First release of AutoFA, automated failure analysis for models and agent harnesses (research preview). Install from PyPI: pip install autofa See the README to get started. The attached wheel and source distribution are the files published on PyPI; their SHA-256 checksums are in SHA256SUMS . Assets 5 Loading Uh oh! There was an error while loading. Please reload this page . --> All reactions Footer © 2026 GitHub, Inc. Footer navigation Terms Privacy Security Status Community Docs Contact Manage cookies Do not share my person"
+  }
+ ]
+}

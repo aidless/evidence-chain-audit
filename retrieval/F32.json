@@ -1,0 +1,25 @@
+{
+ "id": "F32",
+ "query": "C 老师做的 dsh-go 真的很无敌，是最好的手机 harness 之一，各大厂模厂都抛来了橄榄枝。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D072",
+   "url": "https://github.com/ccch1mneyyy/dsh-Go",
+   "score": 69.482,
+   "excerpt": "GitHub - ccch1mneyyy/dsh-Go: dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company"
+  },
+  {
+   "doc_id": "D065",
+   "url": "https://github.com/Prism-Shadow/awesome-rsi",
+   "score": 20.607,
+   "excerpt": "stomer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} Prism-Shadow awesome-rsi Repository navigation Code Issues Pull requests 3 ( 3 ) Actions Projects Security and quality Insights More items awesome-rsi Public Notifications You must be signed in to change notification settings Fork 55 ( 55 ) Star 725 ( 725 ) You must be signed in to star a repository About An Open Index of RSI Papers prism-shadow.github.io/awesome-rsi/ Topics ai autoresearch claude-code codex deepseek-harness gpt llm paper research rsi Resources Readme Activity Custom properties Stars 725 stars Watchers 7 watching Forks 55 forks Report re"
+  },
+  {
+   "doc_id": "D064",
+   "url": "https://github.com/codecrafters-io/build-your-own-x",
+   "score": 15.267,
+   "excerpt": "ockchain / Cryptocurrency Bot Command-Line Tool Database Distributed Systems Docker Emulator / Virtual Machine Front-end Framework / Library Game Git Memory Allocator Network Stack Neural Network Operating System Physics Engine Processor Programming Language Regex Engine Search Engine Shell Template Engine Text Editor Visual Recognition System Voxel Engine Web Browser Web Server Uncategorized Tutorials Build your own 3D Renderer C++ : Introduction to Ray Tracing: a Simple Method for Creating 3D Images C++ : How OpenGL works: software rendering in 500 lines of code C++ : Raycasting engine of Wolfenstein 3D C++ : Physically Based Rendering:From Theory To Implementation C++ : Ray Tracing in One Weekend C++ : Rasterization: a Practical Implementation C++ : Code-It-Yourself! 3D Graphics Engine Part #1 - Triangles & Projection [video] C# / TypeScript / JavaScript : Learning how to write a 3D soft engine from scratch in C#, TypeScript or JavaScript Java / JavaScript : Build your own 3D renderer Java : How to create your own simple 3D render engine in pure Java JavaScript / Pseudocode : Computer Graphics from scratch Python : A 3D Modeller Build your own AI Model Python : A Large Language Model (LLM) Python : A Reasoning Model (LLM with inference-time scaling, GRPO and distillation) Python : Diffusion Models for Image Generation Python : An LLM Evaluation Harness (test cases, runner, r"
+  }
+ ]
+}

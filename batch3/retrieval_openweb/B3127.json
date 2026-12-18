@@ -1,0 +1,51 @@
+{
+ "id": "B3127",
+ "query": "他「仅约 10 小时」就开发出该算法。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:33:26+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "A Faster Shortest Path Algorithm | Vals AI",
+   "url": "https://www.vals.ai/research/faster-shortest-path-algorithm",
+   "snippet": "[Math & Science](https://vals.ai/research/science)"
+  },
+  {
+   "title": "A Faster Shortest Path Algorithm | Vals AI",
+   "url": "https://vals-ai.com/research/faster-shortest-path-algorithm",
+   "snippet": "In the version I considered, the graph was directed, I required exact answers and was given non-negative real weights for the edges."
+  },
+  {
+   "title": "Vals AI's Claude Opus 5.5 Agents Proved a Faster Shortest-Path Algorithm | AlphaSignal",
+   "url": "https://alphasignal.ai/news/vals-ai-s-claude-opus-5-5-agents-proved-a-faster-shortest-path-algorithm",
+   "snippet": "# Vals AI's Claude Opus 5\\.5 Agents Proved a Faster Shortest-Path Algorithm"
+  },
+  {
+   "title": "Ten Claude Agents Proved a Faster Shortest Path in Lean | CellCog",
+   "url": "https://cellcog.ai/blog/claude-agents-shortest-path-c-hd/",
+   "snippet": "# Ten Claude Agents Proved a Faster Shortest Path in Lean"
+  },
+  {
+   "title": "Opus 5.5 Achieves First-Ever Breakthrough in the Shortest Path Problem of the Dijkstra Algorithm",
+   "url": "https://eu.36kr.com/en/p/4002538697412487",
+   "snippet": "# Opus 5.5 has for the first time made a breakthrough in the shortest path problem of the Dijkstra algorithm."
+  },
+  {
+   "title": "Vals AI's 10 Claude Sonnet 5.5 Agents Crack a 17,895-Line Math Proof",
+   "url": "https://alphasignal.ai/news/vals-ai-s-10-claude-sonnet-5-5-agents-crack-a-17-895-line-math-proof",
+   "snippet": "## Takeaways"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.vals.ai/research/faster-shortest-path-algorithm",
+   "status": 200,
+   "text": "A Faster Shortest Path Algorithm | Vals AI Benchmarks Models Research Policy Company Vals Smith Indexes Vals Index GDP-weighted benchmark Vals RSI Index Models doing LLM research Vals Web Search Index Native vs. independent search tools Vals Finance Index GDP-weighted finance benchmark Vals Legal Index Legal work weighted by revenue Vals Science Index Agentic science benchmark Vals Router Index Model routers vs. single models Vals Inference Provider Index Same model across inference providers Latest Benchmarks Harness Benchmark Dec 10, 26 Coding agents across five benchmarks Terminal-Bench 4.1 Dec 10, 26 Frontier terminal tasks, 4.1 verifiers Legal Research Bench v2 Dec 9, 26 Agentic US legal research CUA-bench Work Dec 4, 26 Computer-use agents doing professional work Vals Swarm Speed Nov 24, 26 Speed of agent teams RollerCoasterTycoonBench Nov 19, 26 Running a theme park Autoform-Hard Nov 18, 26 Formalizing math in Lean Financial Coaching Bench Nov 13, 26 Financial coaching for everyday households Community Benchmarks SalesBench Finance Audio Deepfake Detection Voice Collaborative Intelligence Benchmark Academic View All Benchmarks View All Community Benchmarks Top Models (Vals Index) 1 GPT-6.3 Astra 2 Claude Fable 5.2 3 Gemini 4 Neon 4 Claude Sonnet 5.5 5 Gemini 4 Carbon Latest Evaluations Nemotron 3.5 Decision 8B Dec 16, 26 Perplexity Hydra 1 Flash Dec 16, 26 DeepSeek V4.1 Flash 1214 Dec 14, 26 Drex Max v2 Dec 14, 26 Clef 2 Dec 11, 26 View All Models Compare Models Areas Math & Science What AI can discover Evaluation Reports Recent findings from running our benchmarks Social Mobility AI and access to essential services Society & Economics AI's effects on people, work and the planet Engineering Designing systems around models Safety & Alignment Frontier Risk & Alignment How frontier models handle safety risks Mental Health & Health AI in mental health and healthcare Incidents Documented cases of AI misalignment View All Research Policy Vals for Government Evaluations for the public sector Policy Posts Frontier models have few guardrails around autonomous weapons Vals AI Announces Participation in Reconvened NIST Artificial Intelligence Consortium How pro-China are Chinese models? View All Policy Posts Company About Methodology Careers Security News Updates New benchmarks, results and releases Press Coverage of Vals and our research Announcements Company news, partnerships and events Benchmarks Vals Index Vals RSI Index Vals Web Search Index Vals Finance Index Vals Legal Index Vals Science Index Vals Router Index Vals Inference Provider Index All benchmarks Community benchmarks Models All models Compare models Research Math & Science Evaluation Reports Social Mobility Society & Economics Engineering Frontier Risk & Alignment Mental Health & Health Incidents All research Policy Vals for Government All policy posts Company About Methodology Careers Security Updates Press Announcements Vals Smith Math & Science 09/20/2026 A Faster Shortest Path Al"
+  },
+  {
+   "url": "https://vals-ai.com/research/faster-shortest-path-algorithm",
+   "status": 200,
+   "text": "A Faster Shortest Path Algorithm | Vals AI Benchmarks Models Research Policy Company Vals Smith Indexes Vals Index GDP-weighted benchmark Vals RSI Index Models doing LLM research Vals Web Search Index Native vs. independent search tools Vals Finance Index GDP-weighted finance benchmark Vals Legal Index Legal work weighted by revenue Vals Science Index Agentic science benchmark Vals Router Index Model routers vs. single models Vals Inference Provider Index Same model across inference providers Latest Benchmarks Harness Benchmark Dec 10, 26 Coding agents across five benchmarks Terminal-Bench 4.1 Dec 10, 26 Frontier terminal tasks, 4.1 verifiers Legal Research Bench v2 Dec 9, 26 Agentic US legal research CUA-bench Work Dec 4, 26 Computer-use agents doing professional work Vals Swarm Speed Nov 24, 26 Speed of agent teams RollerCoasterTycoonBench Nov 19, 26 Running a theme park Autoform-Hard Nov 18, 26 Formalizing math in Lean Financial Coaching Bench Nov 13, 26 Financial coaching for everyday households Community Benchmarks SalesBench Finance Audio Deepfake Detection Voice Collaborative Intelligence Benchmark Academic View All Benchmarks View All Community Benchmarks Top Models (Vals Index) 1 GPT-6.3 Astra 2 Claude Fable 5.2 3 Gemini 4 Neon 4 Claude Sonnet 5.5 5 Gemini 4 Carbon Latest Evaluations Nemotron 3.5 Decision 8B Dec 16, 26 Perplexity Hydra 1 Flash Dec 16, 26 DeepSeek V4.1 Flash 1214 Dec 14, 26 Drex Max v2 Dec 14, 26 Clef 2 Dec 11, 26 View All Models Compare Models Areas Math & Science What AI can discover Evaluation Reports Recent findings from running our benchmarks Social Mobility AI and access to essential services Society & Economics AI's effects on people, work and the planet Engineering Designing systems around models Safety & Alignment Frontier Risk & Alignment How frontier models handle safety risks Mental Health & Health AI in mental health and healthcare Incidents Documented cases of AI misalignment View All Research Policy Vals for Government Evaluations for the public sector Policy Posts Frontier models have few guardrails around autonomous weapons Vals AI Announces Participation in Reconvened NIST Artificial Intelligence Consortium How pro-China are Chinese models? View All Policy Posts Company About Methodology Careers Security News Updates New benchmarks, results and releases Press Coverage of Vals and our research Announcements Company news, partnerships and events Benchmarks Vals Index Vals RSI Index Vals Web Search Index Vals Finance Index Vals Legal Index Vals Science Index Vals Router Index Vals Inference Provider Index All benchmarks Community benchmarks Models All models Compare models Research Math & Science Evaluation Reports Social Mobility Society & Economics Engineering Frontier Risk & Alignment Mental Health & Health Incidents All research Policy Vals for Government All policy posts Company About Methodology Careers Security Updates Press Announcements Vals Smith Math & Science 09/20/2026 A Faster Shortest Path Al"
+  }
+ ]
+}

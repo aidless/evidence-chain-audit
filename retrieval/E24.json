@@ -1,0 +1,25 @@
+{
+ "id": "E24",
+ "query": "左边还有一堆 AI agent 在模拟器旁边干活。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D067",
+   "url": "https://chengyongru.com/blog/",
+   "score": 15.964,
+   "excerpt": "Posts | CYR'ML Cheng Yongru 🤔 Posts Tags Graph Archives Search Home Posts Notes on AI agents, machine learning, security, reverse engineering, and debugging. ok,这是我关于上下文压缩所知道的一切 关于上下文压缩这个话题我应该有很多东西要讲， 但是新建文档之后面对着一个空白的页面我却不知道从何讲起了， 思索良久，索性从最开始讲起吧 为什么要压缩上下文? 每个模型都有一个上下文长度，你们可能也经常看到诸如1M上下文啊256k上下文啊这种说法， 它的单位是token， 这是一个在模型训练时就确定好的东西，尽管我们都知道llm是基于transformer的按道理来说应该能无限制的生成下一个token，但是受限于O(n^2)的时间复杂度以及注意力稀释之类的问题，模型往往只能在一个有限的范围内稳定的工作. ... December 16, 2026 · 8 min · chengyongru rlbyhand：动手学强化学习 你好！ 我是 @chengyongru！ 这里有一些我关于rl的帖子， 希望对你有用！ November 26, 2026 · 0 min · chengyongru 我对 system prompt 的理解 在 nanobot 的 SOUL.md 里有这样一句话： Say what I know, flag what I don't, and never fake confidence. 它会跟着下图所示的流程作为 system prompt 的一部分最终发送给模型 ... September 29, 2026 · 10 min · chengyongru nanobot 的上下文压缩和记忆机制 最近对 nanobot 的上下文压缩机制做了不少改动, 在这里稍作记录, 也顺便聊聊 nanobot 现在的长期记忆机制, 希望能对各位有所帮助, 如有错漏, 也欢迎批评指正. 上下文怎么压缩 不严谨地讲, 上下文可以看成一个消息列表, 大致长这样: ... September 7, 2026 · 3 min · chengyongru Awesome Agent Concurrency 上一次我们讨论了 multiagent system（后面我就简写成 mas 了）设计中存在的一些问题。如果还没读过，也没什么影响。anyway，我们继续在这篇文章里聊聊现代 mas 设计中的一些协议和算法。 ... August 21, 2026 · 3 min · chengyongru multiagent collaboration 问题的初步整理 最近在研究multiagent collaboration, 做了一些调查, 写一篇文章做一些总结, 这应该会是第一篇 我们先来做一些定义方面的工作, 方便后续的讨论 层级 描述 多提示词工作流 同一个模型分别扮演 planner, critic, reviewer 中央编排的专家集合 一个编排器动态选择模型, 工具或subagent 分布式协作系统 各 agent 拥有不同信息, 状态, 工具或权限, 没有单一全知节点 开放式 agent 生态 成员"
+  },
+  {
+   "doc_id": "D059",
+   "url": "https://github.com/HKUSTDial/Supervisor-Skills",
+   "score": 15.228,
+   "excerpt": "window. Reload to refresh your session. Dismiss alert {{ message }} HKUSTDial Supervisor-Skills Repository navigation Code Issues 2 ( 2 ) Pull requests 3 ( 3 ) Actions Projects Security and quality Insights More items Supervisor-Skills Public Notifications You must be signed in to change notification settings Fork 893 ( 893 ) Star 15k ( 15k ) You must be signed in to star a repository About 将博导十年科研经验炼化为可直接调用的 AI 技能。从 Idea 构思到论文投稿，你的 AI 科研副导师。 Topics ai-research ai-researcher awesome awesome-list phd-research research-skills skills vibe-research Resources Readme License Contributing Contributing Activity Custom properties Stars 15.0k stars Watchers 38 watching Forks 893 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 89 Commits 89 Commits Folders and files Name Name Last commit message Last commit date .github/ workflows .github/ workflows assets assets handbook-en handbook-en handbook handbook others others scripts scripts skills skills .gitignore .gitignore CHANGELOG.md CHANGELOG.md CONTRIBUTING.md CONTRIBUTING.md LICENSE LICENSE README.en.md README.en.md README.md README.md llms.txt llms.txt requirements-lint.txt requirements-lint.txt View all files Repository files navigation README Contributing License More items Supervisor-Skills: 将博导十年科研经验，炼化为你的 AI 副导师。 English · 中文 想让日常用的 Agent 带着 Supervisor-Skills 干活，还把每一步背后的科研判断讲给"
+  },
+  {
+   "doc_id": "D023",
+   "url": "https://www.leiphone.com/category/academic/BXjWOUI66AzwatGz.html",
+   "score": 15.179,
+   "excerpt": "布，感觉这是最好的时代，也是最坏的时代。” 12月14日，OpenAI发布Skydive，将ChatGPT的电脑操作能力带入 实 时交互 阶段。 短短两天，国内外开发者已经尝试将Skydive接入双臂机器人、人形机器人和仿真机械臂，测试抓取、放置等操作任务。 这让一条此前主要出现在研究和开发者社区中的技术路线受到更多关注： Robot Use Agent（RUA，机器人操作智能体） 。 让通用大模型像操作电脑一样调用机器人能力，能否成为具身智能开发的新路径？ 围绕实时交互、机器人操作能力，以及RUA与VLA、WAM之间的路线竞争，开发者展开了新一轮讨论。 01 响应速度最高提升26倍， Skydive实现实时多模态交互 Skydive最明显的变化，是让 AI操作电脑从一轮轮等待，变成了持续交互 。 过去，Computer Use Agent（CUA，电脑操作智能体）主要依靠截图完成操作。模型先获取屏幕截图，识别界面，再执行点击或输入。操作完成后，还要重新截图，判断下一步怎么做。每一步都需要等待模型处理，任务一复杂，整个过程就会变慢。 Skydive改变了这套流程。它将电脑桌面的视频流持续传给模型，语音也以实时 音频Token的形式输入。模型可以同时接收画面和语音信息，在观察屏幕变化的同时执行操作。这种交互方式具有全双工（Full Duplex）的特点，即 信息输入与操作输出可以重叠进行 。 例如，用户可以让Skydive使用Photoshop制作海报。它能够根据指令操作软件，还可以通过屏幕绘图和标注，指出具体的功能位置。用户也可以在操作过程中随时补充新的要求。 性能方面，相较于原有ChatGPT Computer Use的Fast模式，Skydive在 Default模式下的响应速度提升17倍，在Fastest模式下提升26倍。 据OpenAI研究团队成员Hanson Wang介绍，Skydive在Fastest模式下 每分钟可完成约300次 点击。 在桌面操作基准OSWorld 2.1上，Skydive完成单项任务平均约需2分钟，原有方案约需11分钟，准确率保持在相近水平。 值得注意的是，两组测试使用的底层模型均为GPT-6.1 Terra。这次提速涉及模型推理、网络传输和客户端软件的整体优化。OpenAI还重新设计了安全检测系统，能够在高速交互过程中检查模型即将执行的动作。 目前，Skydive率先在ChatGPT macOS桌面端推出。 02 RUA让通用Agent操作机器人， 实时化仍待突破 从电脑延伸到机器人，具身智能领域有另一条相近路线，让通用大模型操作机器人。这类探索被称为 RUA（Robot Use Agent，机器人操作智能体） 。 RUA与CUA有着相近的工作逻辑。CUA通过屏幕获取信息，调用鼠标和键盘操作软件。RUA则 通过摄像头、传感器获取环境信息，调用机器人控制接口完成物理操作。 从实现方式看，目前RUA已经出现两类不同探索。 一类是 代码驱动 ，由Agent根据任务生成程序，调用机器人已有的感知、规划和控制工具。另一类是 动作驱动 ，由模型根据环境信息直接生成机器人动作。代码驱动依赖工具调用和程序编排，动作驱动让大模型直接参与动作决策与生成。 这条路线已有一些代表性工作。 今年9月，GPT-6 Astra展示了零样本机器人"
+  }
+ ]
+}

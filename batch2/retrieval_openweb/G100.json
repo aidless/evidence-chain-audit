@@ -1,0 +1,51 @@
+{
+ "id": "G100",
+ "query": "SolidWorks MCP、AI 自动布板、工程审查 Skill 之类的工具，在这里都能找到同类项目。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T18:02:50+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GitHub - WilliamDee-Huang/solidworks-agentic-workflow: Reusable, recoverable SolidWorks CAD agent workflow with YAML contracts, process guards, assembly gates, and evidence · GitHub",
+   "url": "https://github.com/WilliamDee-Huang/solidworks-agentic-workflow",
+   "snippet": "## README.md"
+  },
+  {
+   "title": "GitHub - chrisncm17/solidworks-mcp: MCP server for SOLIDWORKS Student/Education (parts, assemblies, drawings - no Simulation/PDM). Lets Claude, Codex or any MCP agent build parts from recipes, whole a",
+   "url": "https://github.com/chrisncm17/solidworks-mcp",
+   "snippet": "## README.md"
+  },
+  {
+   "title": "GitHub - geekx/solidworks-automation-skill: AI Skill + MCP toolkit for agent-driven SOLIDWORKS automation, plus Point & Prompt canvas interaction. · GitHub",
+   "url": "https://github.com/geekx/solidworks-automation-skill",
+   "snippet": "## README.md"
+  },
+  {
+   "title": "GitHub - NejcDvorsek/jig · GitHub",
+   "url": "https://github.com/NejcDvorsek/jig",
+   "snippet": "# NejcDvorsek/jig"
+  },
+  {
+   "title": "GitHub - wudahua/Solidworks_AssetMate_MechDog: SolidWorks MCP 服务（Windows + pywin32 COM）：一条命令出工程图，并如实回答「这张图缺什么、能不能交」。73 个工具覆盖出图、标注、自检与原生 BOM 明细栏。 · GitHub",
+   "url": "https://github.com/wudahua/Solidworks_AssetMate_MechDog",
+   "snippet": "[MCP](https://camo.githubusercontent.com/e8c51d115a626904ebe832abfb7f322f52059492caea07abbfbf5c9edd2bbad0/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4d43502d737464696f2d707572706c65)"
+  },
+  {
+   "title": "GitHub - rockandsalt/solidworks_mcp: MCP server for SOLIDWORKS: sketches, features, assemblies, drawings and GD&T. Native add-in with a one-click installer for Claude Desktop and Codex. · GitHub",
+   "url": "https://github.com/rockandsalt/solidworks_mcp",
+   "snippet": "# rockandsalt/solidworks_mcp"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/WilliamDee-Huang/solidworks-agentic-workflow",
+   "status": 200,
+   "text": "GitHub - WilliamDee-Huang/solidworks-agentic-workflow: Reusable, recoverable SolidWorks CAD agent workflow with YAML contracts, process guards, assembly gates, and evidence · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} WilliamDee-Huang solidworks-agentic-workflow Repository navigation Code Pull requests Actions Projects Security and quality Insights More items solidworks-agentic-workflow Public forked from wzyn20051216 / solidworks-automation-skill Notifications You must be signed in to change notification settings Fork 1 ( 1 ) Star 3 ( 3 ) You must be signed in to star a repository About Reusable, recoverable SolidWorks CAD agent workflow with YAML contracts, process guards, assembly gates, and evidence github.com/WilliamDee-Huang/solidworks-agentic-workflow#solidworks-agentic-workflow Topics ai-agent ai-agents automation cad cad-automation com engineering mcp python solidworks Resources Readme License Contributing Contributing Activity Stars 3 stars Watchers 0 watching Forks 1 fork Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 40 Commits 40 Commits Folders and files Name Name Last commit message Last commit date .github .github agents agents assets assets docs docs examples examples mcp-server mc"
+  },
+  {
+   "url": "https://github.com/chrisncm17/solidworks-mcp",
+   "status": 200,
+   "text": "GitHub - chrisncm17/solidworks-mcp: MCP server for SOLIDWORKS Student/Education (parts, assemblies, drawings - no Simulation/PDM). Lets Claude, Codex or any MCP agent build parts from recipes, whole assemblies in one call, exact mass & CM, mates, interference, drawings with BOM/balloons/sections, sheet metal, STEP/IGES import, PDF/DXF reading. 106 tools, verified rollback. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} chrisncm17 solidworks-mcp Repository navigation Code Issues Pull requests Actions Projects Security and quality Insights More items solidworks-mcp Public Notifications You must be signed in to change notification settings Fork 0 ( 0 ) Star 7 ( 7 ) You must be signed in to star a repository About MCP server for SOLIDWORKS Student/Education (parts, assemblies, drawings - no Simulation/PDM). Lets Claude, Codex or any MCP agent build parts from recipes, whole assemblies in one call, exact mass & CM, mates, interference, drawings with BOM/balloons/sections, sheet metal, STEP/IGES import, PDF/DXF reading. 106 tools, verified rollback. Topics ai-agents cad claude-code codex mcp mcp-server mechanical-engineering model-context-protocol solidworks students Resources Readme MIT license Contributing Contributing Activity Stars 7 stars Watchers 1 w"
+  }
+ ]
+}

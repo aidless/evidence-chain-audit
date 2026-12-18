@@ -1,0 +1,51 @@
+{
+ "id": "A23",
+ "query": "把 predictor 当世界模型，用 CEM 搜动作（V-JEPA 2-AC）。",
+ "engine": "exa",
+ "retrieved_at": "2026-12-17T14:15:14+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "notebooks/utils/world_model_wrapper.py",
+   "url": "https://github.com/facebookresearch/vjepa2/blob/main/notebooks/utils/world_model_wrapper.py",
+   "snippet": "# notebooks/utils/world_model_wrapper.py - Branch: main - Repository: facebookresearch/vjepa2"
+  },
+  {
+   "title": "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning",
+   "url": "https://arxiv.org/pdf/2506.09985",
+   "snippet": "## 3 V-JEPA 2-AC: Learning an Action-Conditioned World Model After pre-training, the V-JEPA 2 model can make predictions about missing part in videos. However, these predictions do not directly take into account the causal effect of actions that an agent might take. In the next stage of training, de"
+  },
+  {
+   "title": "facebookresearch/vjepa2",
+   "url": "https://github.com/facebookresearch/vjepa2",
+   "snippet": "### V-JEPA 2-AC Our action-conditioned checkpoint was trained from the ViT-g encoder. Training Config"
+  },
+  {
+   "title": "V-JEPA 2 · 理解、预测与规划",
+   "url": "https://www.siyuanluoembodied.xin/papers/vjepa2.html",
+   "snippet": "$$E(\\hat a_{1:T};z_k,s_k,z_g)=\\left\\|P(\\hat a_{1:T};s_k,z_k)-z_g\\right\\|_1$$ Eq. 5 · Goal-conditioned energy · p.10 逐项拆解 $z_k$"
+  },
+  {
+   "title": "docs/jepa.md",
+   "url": "https://github.com/GVCLab/Video-Generation-101/blob/main/docs/jepa.md",
+   "snippet": "## 7. 动作条件规划 V-JEPA 2-AC 冻结 V-JEPA 2 ViT-g frame encoder，在少于 62 小时 DROID 轨迹上训练 block-causal predictor。输入含视觉 feature、7D 末端执行器动作与 proprioceptive state；训练包含 teacher-forced 单步预测和两步 rollout loss。部署时，视觉目标编码成 `z_g`，CEM 在固定候选预算内最小化终点 latent 与目标的 L1 energy，只执行首个动作，再用新观测重规划。[6] ```mermaid"
+  },
+  {
+   "title": "V-JEPA 2 - 深度学习笔记 Deep Learning Notes",
+   "url": "https://caojiahao2.github.io/deep-learning-notes/embodied-ai/papers/v-jepa-2/",
+   "snippet": "V-JEPA 2-AC 加入动作条件： \\[ \\hat{z}_{t+1} = P_\\phi(z_t, a_t), \\] 冻结 \\(z_t=\\phi(o_t)\\)，训练 predictor \\(P_\\phi\\)。"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/facebookresearch/vjepa2/blob/main/notebooks/utils/world_model_wrapper.py",
+   "status": 200,
+   "text": "vjepa2/notebooks/utils/world_model_wrapper.py at main · facebookresearch/vjepa2 · GitHub Skip to content </div [truncated to 20000 characters]"
+  },
+  {
+   "url": "https://arxiv.org/pdf/2506.09985",
+   "status": 0,
+   "text": ""
+  }
+ ]
+}

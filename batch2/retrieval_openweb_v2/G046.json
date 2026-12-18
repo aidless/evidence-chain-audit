@@ -1,0 +1,51 @@
+{
+ "id": "G046",
+ "query": "它支持 Godot、Unity、Unreal 等引擎。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T17:59:10+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "AI Game Development Software",
+   "url": "http://engineforge.ai/",
+   "snippet": "[**New** Start a game with Managed Godot →](http://engineforge.ai/changelog)"
+  },
+  {
+   "title": "GitHub - openaigames/OpenAIGamesDesigner: Skills, asset pipelines, and runtime tools for AI-assisted game development with Godot, Unity, Unreal Engine, Three.js, and Phaser. · GitHub",
+   "url": "https://github.com/openaigames/OpenAIGamesDesigner",
+   "snippet": "# openaigames/OpenAIGamesDesigner"
+  },
+  {
+   "title": "Free AI Game Developer | Unity MCP",
+   "url": "https://ai-game.dev/",
+   "snippet": "[Desktop app Windows · macOS · Linux](https://ai-game.dev/download)"
+  },
+  {
+   "title": "Rider for Game Development | JetBrains",
+   "url": "https://jetbrains.com/rider-gamedev",
+   "snippet": "Free for non-commercial use"
+  },
+  {
+   "title": "AI Game Maker: Make a Game with AI in Unity, Unreal or Godot",
+   "url": "https://ai-game.dev/ai-game-maker",
+   "snippet": "# AI Game Maker: Make a Game with AI in Unity, Unreal or Godot"
+  },
+  {
+   "title": "Projects and engines",
+   "url": "https://ai-game.dev/docs/wiki/app/projects-and-engines",
+   "snippet": "# Projects and engines"
+  }
+ ],
+ "pages": [
+  {
+   "url": "http://engineforge.ai/",
+   "status": 200,
+   "text": "AI Game Development Software EngineForge Product Pricing Docs Blog Sign In Download New Start a game with Managed Godot → The AI platform built for game development. for Unity and Godot. that works inside the engine. Describe what you want and a Crew of AI specialists builds it inside the engine, one reviewable change at a time: scenes, nodes and components , not just source files. Start fresh with Godot set up for you, or open your Unity or Godot project. Download EngineForge Quick Start macOS Windows Unity + Godot EngineForge is AI game development software for macOS and Windows: start a new Godot game with the engine set up for you, or open an existing Unity or Godot project. Two engines, natively Unity and Godot, each through the structures that engine actually uses. Five agents Maestro leads every session and brings in Builder, Juicer, Systems Smith or Playtester as the work needs. Godot, managed Start a new game and EngineForge downloads, installs and runs Godot for you. Playtests on your call Try a change yourself, send the Playtester, or turn on Auto Playtest. Get started Two ways to start. Start from an idea with no engine to install, or bring the project you are already working on. Both open in the same Cockpit with the same Crew. Recommended if you are new Start a new game No engine setup needed. EngineForge downloads, installs and runs Godot for you, creates the project, and opens it in the Cockpit with a Scene view, Play and Stop. 1 Choose Start a new game and name it 2 EngineForge sets up Godot 4.6.1 for you 3 Describe your idea; the Crew builds it in the Scene view Managed Godot → Unity or Godot Open an existing project Bring a Unity or Godot project you already have. You keep running your own editor; EngineForge connects to it and works inside the project. Nothing is converted. 1 Choose the folder with your Unity or Godot project 2 Open the same project in your own editor 3 EngineForge connects and the Crew works inside it Projects & Engines → Get started: start a new game or use an existing project. A new game, built by the Crew in Godot that EngineForge set up and runs. Managed Godot runs on macOS and Windows. Managed games use GDScript and Godot's Compatibility renderer; see the limitations . The product A real session, replayed. Pick a scenario and watch one task travel from request to a result you can read and review. Maestro leads every session and brings in the specialist the work needs. Switch to Classic to follow the same work from the full editor surface. Add a dash ability Fix enemy pathfinding Juice the hit feedback Agent Store Graph Cockpit Classic Godot project connected Sessions + New Add a dash ability Fix enemy pathfinding Juice the hit feedback Projects Neon Drift active Skybound 7 Earlier in this session Set up the player scene with a basic move script M Maestro · lead Created player.tscn with a CharacterBody2D root and wired move_and_slide() into the physics step. Code checkpoint player.tscn · player_controller"
+  },
+  {
+   "url": "https://github.com/openaigames/OpenAIGamesDesigner",
+   "status": 200,
+   "text": "GitHub - openaigames/OpenAIGamesDesigner: Skills, asset pipelines, and runtime tools for AI-assisted game development with Godot, Unity, Unreal Engine, Three.js, and Phaser. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} openaigames OpenAIGamesDesigner Repository navigation Code Issues Pull requests Actions Projects Security and quality Insights More items OpenAIGamesDesigner Public Notifications You must be signed in to change notification settings Fork 7 ( 7 ) Star 30 ( 30 ) You must be signed in to star a repository About Skills, asset pipelines, and runtime tools for AI-assisted game development with Godot, Unity, Unreal Engine, Three.js, and Phaser. Topics agent-skills ai-agents ai-game ai-game-development asset-generation asset-management blender game-design game-development gamedev generative-ai godot phaser threejs unity unreal-engine Resources Readme MIT license Contributing Contributing Activity Custom properties Stars 30 stars Watchers 0 watching Forks 7 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 44 Commits 44 Commits Folders and files Name Name Last commit message Last commit date .github .github adapters adapters docs docs licenses licenses schemas schemas skills skills templat"
+  }
+ ]
+}

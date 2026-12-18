@@ -1,0 +1,25 @@
+{
+ "id": "B3086",
+ "query": "Antigravity 本身不跨会话记忆，要靠规则/skill/MCP 等方式补足。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D036",
+   "url": "https://cobrain.space/blog/antigravity-long-term-memory",
+   "score": 53.239,
+   "excerpt": "How to give Google Antigravity long-term memory — Cobrain cobrain Shared memory Guides Pricing Blog What's new About Dark Light Create your brain Go to your brain Open the menu Shared memory Guides Pricing Blog What's new About Contact Dark Light Create your brain, free Go to your brain Free. We do not ask for a card, and it does not expire. Blog · 25 November 2026 · 6 min How to give Google Antigravity long-term memory What Google Antigravity remembers between sessions, where rules, skills and /learn stop, and how to give it long-term memory over MCP that other AIs can read. In this article What Antigravity keeps between sessions Where it stops MCP: the way in for a real memory How Cobrain fits Quick answers Start a new conversation in Google Antigravity and the agent knows your code, because it can read it. It doesn't know what you settled yesterday: that the staging database is off limits, that the client wants dates written the European way, that the obvious fix was tried last week and broke the build. Google's own documentation says it plainly: \"Agents don't remember conversations.\" This article covers what Antigravity does keep between sessions, where that stops, and how to give it a long-term memory over MCP that you can read and correct. Everything about Antigravity here was checked against its official documentation on 25 November 2026. What Antigravity keeps between s"
+  },
+  {
+   "doc_id": "D033",
+   "url": "https://www.bilibili.com/video/BV1itWu6EEy9/",
+   "score": 39.186,
+   "excerpt": "，值得抄作业 09:35 Anthropic 刚揭示如何将 Claude 的记忆提升 10 倍 15:50 把 Claude Code 搭成自己的 AI 工作台 13:12 Google 新 Skill：让 AI 少写旧代码 14:15 Claude 和 GPT 发布后为什么越用越笨 10:06 Claude Code 的 Code Mode，哪些任务值得开？ 08:01 Claude Code 写完代码，还能做 PPT？ 19:42 用 Grok Bot 打造一人媒体机器 19:25 Google ADK 图谱实战：工作流图和知识图谱怎么选 10:24 8 个品味习惯，让 Claude Code 设计更好看 11:51 本周开源榜：10 个仓库，36分钟一次看完 36:34 Anthropic 刚发 Claude 2.0，14 分钟吃透 9 个隐藏用法 14:07 一周涨 8,700 星：正在爆火的 GitHub 仓库盘点 13:41 Google 回来了：Gemini 4 Neon 实测 09:14 9 个离谱的 GitHub 仓库：让 Claude Code 强 10 倍 30:50 Claude 一口气发七个新功能，15 分钟全掌握 15:24 15 个改变工作流的 Claude 技巧 22:33 Anthropic 工程师亲授：别再撞 Claude 的 token 上限 12:09 10 分钟让 Claude Code 聪明 100 倍 09:58 Claude 自己给自己打分，靠谱吗？ 15:06 9Router 接 60 家免费模型：Claude Code 额度用完自动换 11:20 AI 写代码，谁来验收：Verification 循环，25 分钟讲透新 Code Review 25:24 Anthropic 的工程师不再构建 AI 智能体了 16:34 我把 Claude 动画推到了极限（照抄我的提示词） 05:53 我如何用 Claude Code 做爆款短视频（免费 Skill） 15:07 30 个像开了挂的 Grok Bot 用法 05:53 Claude Code + /Design 技能：把网页设计做到飞起 06:40 Anthropic 刚刚公布了 Claude Code 的新规则（11 分钟精通） 11:50 Claude Code 刚刚发布 /Ship（5 分钟掌握） 05:19 新版 Google AI Studio 啥都能搭（完整教程） 13:26 Claude Code 刚刚悄悄发布了一个更便宜的模式 07:05 17 分钟学会 95% 的 Google Antigravity（配 Gemini 4 Neon） 17:17 Claude Code 刚刚发布 Code Mode（我的天） 06:29 我只用 Claude Code 做了爆款纪录片视频（零成本插件） 12:38 Antigravity 知识工作流全套设置：Gemini 4 Neon 跑日常，仪表盘自动更新 19:42 MCP 2.0 四大升级一次讲清：Skills 进服务器，删库要先过检查 08:16 9 种零成本跑 Claude Code 的方法实测：其中 3 种真的值得用 11:56 Grok Bot 团队内部用法曝光：8 条规则照抄 14:"
+  },
+  {
+   "doc_id": "D035",
+   "url": "https://qiita.com/WiseYaroslav28/items/c0e8ebf7df78a58d574b",
+   "score": 34.959,
+   "excerpt": "Google AntiGravity 2.0でエージェントが過去の記憶を掘り起こすたびに自動コンパクションが走っていた件（と、38msのローカル検索でそれを解決した話） #MCP - Qiita Go to Qiita Advent Calendar Top search search Search Login Signup search Trend Advent Calendar Stock List Question Official Event Qiita Zine open_in_new Organization Qiita Careers open_in_new AI x Dev x Team open_in_new 0 Go to list of users who liked 0 Share on X(Twitter) Share on Facebook Add to Hatena Bookmark more_horiz Delete article close Deleted articles cannot be recovered. Draft of this article would be also deleted. Are you sure you want to delete this article? Cancel Delete delete @ WiseYaroslav28 Google AntiGravity 2.0でエージェントが過去の記憶を掘り起こすたびに自動コンパクションが走っていた件（と、38msのローカル検索でそれを解決した話） MCP SQLite ONNX OpenSource Antigravity 0 Last updated at 2026-12-06 Posted at 2026-12-05 ある深夜、Google AntiGravity 2.0を使ったプロジェクトの2週目に、私はエージェントにごく普通の質問を投げかけました。「先週対応したクロスボーダーの税務エッジケース、どう処理したか覚えてる？同じ修正をここにも適用して」。 その直後に起きたことは、まるでスペアキーを1本見つけるために、誰かが3つの書類棚の引き出しをまるごと床にぶちまける光景を見ているようでした。 エージェントは迷わず、生データの transcript.jsonl を直接読み込み、800行ずつデータを漁り始めました。1〜800行目：該当なし（+11kトークン）。801〜1600行目：まだ見つからない（+12kトークン）。さらに広範な grep が過去のツールログやシステムラッパーまで引っ張り込んできます。わずか2分で約48,000トークンを焼き尽くし、コンテキストバーは89%に達し、自動コンパクションが発動。結果としてエージェントは、今まさに取り組んでいた実際のタスクの半分を綺麗さっぱり忘れてしまいました。 ちょうどその頃、もう一つの小さなフラストレーションも積み重なっていました。実際の開発におけるエージェントのワークフローでは、決定事項の半分はクリエイティブな文章作成でもコーディングでもありません。それは単なるバイナリの判定やルーティングの分岐です。「このdiffにAPIキーが漏洩していないか？」「このチケットはPostgre"
+  }
+ ]
+}

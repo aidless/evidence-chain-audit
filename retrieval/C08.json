@@ -1,0 +1,25 @@
+{
+ "id": "C08",
+ "query": "黑客打包 ISO 时忘了快捷方式不支持相对路径，泄露本机绝对路径 C:/Users/Ornn/Desktop/Projects/PipeC2/...。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D019",
+   "url": "https://openai.com/index/meet-skydive",
+   "score": 46.959,
+   "excerpt": " actions. Just tell it what you want, by speaking or typing, and watch it happen in real-time at speeds over 10× faster ⁠ than ChatGPT’s existing computer use capabilities . You can access Skydive through the ChatGPT desktop app for macOS. With Skydive, you can see what’s on your screen and click, type, and navigate through your apps on your desktop. You can watch what it’s doing, give feedback, and change direction as you go. When using Skydive with your voice, you can perform any task on your computer just by talking to it. Skydive’s speed lets you work at the pace of your ideas. You make the creative decisions while Skydive handles the execution. As you watch your idea take shape, you can jump in at any moment to guide, refine, or take it in an entirely new direction. Skydive can also overlay graphics on top of your screen to tell you what it’s doing, draw simple visuals, or annotate apps while you work together. This is made possible by recent advancements in computer use speed, accuracy, and alignment from the GPT‑6 model family . These breakthroughs allow Skydive to complete complex tasks in a fraction of the time it would take a human. We’re rolling out Skydive today in the ChatGPT desktop app for macOS to all Pro users outside of the European Economic Area, United Kingdom, and Switzerland, and all Business Premium users globally. We’re working to bring it to Pro users i"
+  },
+  {
+   "doc_id": "D027",
+   "url": "https://www.apideck.com/blog/computer-use-agent-vs-api",
+   "score": 37.545,
+   "excerpt": "Computer use agent vs API after OpenAI's 5x faster Skydive Products Solutions Resources Pricing Login Get started for free Toggle theme Home / Blog / Computer use agent vs API after OpenAI's 5x faster Skydive Accounting Industry insights Computer use agent vs API after OpenAI's 5x faster Skydive OpenAI Skydive made its computer use agent 5x faster. Where a computer use agent beats an API, where it fails, and what product features should build on. GJ GJ · Co-founder , Apideck Published Dec 16, 2026 · 10 min read · View as .md On this page The speed numbers measure different things Skydive runs on one person's Mac The vendors' own guidance for developers Ledger screens break agents in ordinary ways Computer use agent vs API, side by side The right jobs for computer use Giving an agent the ledger through an API Ready to get started? Not sure how Apideck can help you scale your business? Get started for free Talk to an expert Discuss with AI Read with Claude Read with ChatGPT On this page The speed numbers measure different things Skydive runs on one person's Mac The vendors' own guidance for developers Ledger screens break agents in ordinary ways Computer use agent vs API, side by side The right jobs for computer use Giving an agent the ledger through an API OpenAI released Skydive on 14 December 2026. It is a computer use agent in the ChatGPT desktop app for macOS that watches a "
+  },
+  {
+   "doc_id": "D062",
+   "url": "https://see.stanford.edu/Course/CS229",
+   "score": 21.235,
+   "excerpt": "otes2.pdf Generative Learning algorithms cs229-notes3.pdf Support Vector Machines cs229-notes4.pdf Learning Theory cs229-notes5.pdf Regularization and model selection cs229-notes6.pdf The perceptron and large margin classifiers cs229-notes7a.pdf The k-means clustering algorithm cs229-notes7b.pdf Mixtures of Gaussians and the EM algorithm cs229-notes8.pdf The EM algorithm cs229-notes9.pdf Factor analysis cs229-notes10.pdf Principal components analysis cs229-notes11.pdf Independent Components Analysis cs229-notes12.pdf Reinforcement Learning and Control Review Notes Linear Algebra Review and Reference cs229-linalg.pdf Probability Theory Review cs229-prob.pdf Matlab Review logistic_grad_ascent.txt sigmoid.txt matlab_session.txt Convex Optimization Overview, Part I cs229-cvxopt.pdf Convex Optimization Overview, Part II cs229-cvxopt2.pdf Hidden Markov Models cs229-hmm.pdf Gaussian Processes cs229-gp.pdf compute_kernel_matrix.txt gp_demo.txt sample_gp_prior.txt Resources Advice on applying machine learning: Slides from Andrew's lecture on getting machine learning algorithms to work in practice can be found here . Previous projects: A list of last year's final projects can be found here . Matlab Resources Here are a couple of Matlab tutorials that you might find helpful: Matlab Tutorial and A Practical Introduction to Matlab . For emacs users only: If you plan to run Matlab in emacs, "
+  }
+ ]
+}

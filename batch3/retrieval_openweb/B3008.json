@@ -1,0 +1,51 @@
+{
+ "id": "B3008",
+ "query": "这是一个 Antigravity 插件：装好后在 AGY 侧栏即可操作 Google Flow 生图、生视频，成品自动落回本地工程。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:18:17+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Craft Flow 是什么？在 Antigravity 侧边栏用 Google Flow 生成图片与视频的开源插件（2026年12月） | CloudNavi",
+   "url": "https://cldnavi.com/zh/blog/craft-flow-antigravity-google-flow-2026/",
+   "snippet": "# Craft Flow 是什么？在 Antigravity 侧边栏用 Google Flow 生成图片与视频的开源插件（2026年12月）"
+  },
+  {
+   "title": "craft-flow/docs/FLOW_QUICKSTART.md at main · ZSeven-W/craft-flow · GitHub",
+   "url": "https://github.com/ZSeven-W/craft-flow/blob/main/docs/FLOW_QUICKSTART.md",
+   "snippet": "~/.gemini/config/plugins/craft-flow/plugin.json"
+  },
+  {
+   "title": "Craft Flowとは？AntigravityのサイドバーからGoogle Flowで画像・動画を作るオープンソースプラグイン【2026年12月】 | クラウドナビ",
+   "url": "https://cldnavi.com/blog/craft-flow-antigravity-google-flow-2026/",
+   "snippet": "# Craft Flowとは？AntigravityのサイドバーからGoogle Flowで画像・動画を作るオープンソースプラグイン【2026年12月】"
+  },
+  {
+   "title": "GitHub - WeZZard/antigravity-flow: Antigravity plugin for Google Flow powered by Antigravity's built-in browser · GitHub",
+   "url": "https://github.com/wezzard/antigravity-flow",
+   "snippet": "# wezzard/antigravity-flow"
+  },
+  {
+   "title": "GitHub - ZSeven-W/craft-flow: AI-native creative studio for Google Antigravity. Use your Google Flow credits to generate images and videos without an API key or Chrome extension. Edit layers, SVG text",
+   "url": "https://github.com/ZSeven-W/craft-flow",
+   "snippet": "- plugin.json"
+  },
+  {
+   "title": "成品自动落回本地工程，已支持Lyria 4！ 只用自己的Google ...",
+   "url": "https://x.com/FiniYang/status/2133064339477385659",
+   "snippet": "成品自动落回本地工程，已支持Lyria 4！ 只用自己的Google ..."
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://cldnavi.com/zh/blog/craft-flow-antigravity-google-flow-2026/",
+   "status": 200,
+   "text": "Craft Flow 是什么？在 Antigravity 侧边栏用 Google Flow 生成图片与视频的开源插件（2026年12月） | CloudNavi C CloudNavi LAB AI 智能体 AI 工具 本地 AI 对比库 安全 搜索 ⌘K JP EN 中文 中文 1 / 21 先给结论：Craft Flow 改变了什么 0 % 先给结论：Craft Flow 改变了什么 Craft Flow 是什么？新在哪里 动态图示：用 Craft Flow 制作的流程 4 个核心功能 费用：什么消耗积分，什么不消耗 安装步骤（Mac 与 Windows） 适合谁，不适合谁 注意事项与客观限制 总结：优点与缺点 常见问题（FAQ） 来源 首页 / 评测文章 / AI 工具 实测已验证 LAB META 分类 AI 工具 发布日期 2026年12月16日 阅读时长 4 分钟 目录 1 / 21 · 0 % 先给结论：Craft Flow 改变了什么 Craft Flow 是什么？新在哪里 动态图示：用 Craft Flow 制作的流程 4 个核心功能 1. 先看积分报价，再生成图片或视频 2. 切换 Gmail 账号也不串稿 3. 导入后的编辑在本地完成 4. 音乐可在预览版里试用 Lyria 4 费用：什么消耗积分，什么不消耗 安装步骤（Mac 与 Windows） Mac 与 Windows 的区别 适合谁，不适合谁 注意事项与客观限制 总结：优点与缺点 常见问题（FAQ） Q1. 可以免费使用吗？ Q2. 需要 API Key 吗？ Q3. Windows 能用吗？ Q4. 是 Google 官方工具吗？ Q5. 能做什么内容？ 来源 复制链接 实测已验证 AI 工具 2026年12月16日 · 4 分钟阅读 # Craft Flow # Google Flow # Antigravity # 开源 # 视频生成 # AI 智能体 3 行速览・核心要点 TL;DR “ 先说结论：Craft Flow 是一个开源插件，把 Google Flow 的图片与视频生成放进 Google Antigravity 的侧边栏。 生成前会先显示积分报价，确认后成品直接进入本地项目。 不需要专门的 API Key，只要有一个能使用 Google Flow 的 Google 账号和普通版 Chrome 即可开始。 文章目录 ( 21 ) 先给结论：Craft Flow 改变了什么 Craft Flow 是什么？新在哪里 动态图示：用 Craft Flow 制作的流程 4 个核心功能 1. 先看积分报价，再生成图片或视频 2. 切换 Gmail 账号也不串稿 3. 导入后的编辑在本地完成 4. 音乐可在预览版里试用 Lyria 4 费用：什么消耗积分，什么不消耗 安装步骤（Mac 与 Windows） Mac 与 Windows 的区别 适合谁，不适合谁 注意事项与客观限制 总结：优点与缺点 常见问题（FAQ） Q1. 可以免费使用吗？ Q2. 需要 API Key 吗？ Q3. Windows 能用吗？ Q4. 是 Google 官方工具吗？ Q5. 能做什么内容？ 来源 Craft Flow 是什么？在 Antigravity 侧边栏用 Google Flow 生成图片与视频的开源插件（2026年12月） “ 先说结论：Craft Flow 是一个开源插件，把 Google Flow 的图片与视频生成放进 Google Antigravity 的侧边栏。生成前会先显示积分报价，确认后成品直接进入本地项目。不需要专门的 API Key，只要有一个能使用 Google Flow 的 Google 账号和普通版 Chrome 即可开始。 ” 2026 年 12 月 16 日，X 用户 Fini.Yang（@FiniYang）公开了 Craft Flow。同一天它以 MIT 许可证的 GitHub 仓库形式发布，对应的是 Google Antigravity 的新插件形式。 Google Flow 可以生成图片、视频和音乐，但此前这些操作都要在浏览器里手动完成。Craft Flow 想做的事，是让人和智能体编辑同一个项目，只在真正确认生成时才消耗 Flow 积分。 本文根据仓库 README 和发布信息，依次说明 Craft Flow 能做什么、装好后哪些环节变轻松，以及需要注意的限制。 先给结论：Craft Flow 改变了什么 FIG. 01 Craft Flow 的主要特点 MCP 工具 26 可供 AI 智能体调用的工具数；加上仅界面用的桥接后约 50 个 制作模块 12 图层拆分、SVG 编辑、时间线、音乐等按用途划分的界面 Flow Packs 8 开箱即用的工作流集，也可从 GitHub 或本地添加 许可证 MIT 免费使用并可修改。与 Google 无关的独立插件 Craft Flow 是什么？新在哪里 过去的 Flow 流程是：在浏览器生成，下载文件，再到另一个工具里编辑。人和 AI 被分散在不同画面里，每下一条指令都要切换。 Craft Flow 用 Antigravity 的侧边栏把这一环接起来。在聊天里说「这张图显示两秒，然后播放视频」，同一个项目的时间线就会反映出来。 它还会在生成前显示积分报价。点下去并不会立刻计费，多人共用账号时也能降低误操作的风险。 FIG. 02 SIDE-BY-SIDE COMPARISON 直接用 Google Flow 与中间加入 Craft Flow 区别在于工作是否集中在一个项目里 VS 在浏览器里手动操作 Google Flow 画面来回切换多 生成 打开 Flow，输入提示词，等待后下载结果 编辑 图片处理或导出要换别的工具，文件手动搬运 账号 查多个账号的余额要重新登录 智能体衔接 聊天指令很难直接接到生成或编辑操作 Antigravity × Craft Flow 确认、生成、导入在同一画面 生成 在侧边栏确认模型和比例，看过积分报价后再确定 编辑 图片作为图层、视频作为时间线片段进入同一项目 账号 切换最近 10 个账号，提示词草稿按账号隔离 智能体衔接 聊天可通过 MCP 工具调用操作 KEY 消耗 Flow 积分的操作与本地操作是分开的。调整已有片段顺序或编辑 SVG 文字不消耗积分。 动态图示：用 Craft Flow 制作的流程 FIG. 03 ARCHITECTURE / FLOW 用 Craft Flow 生成并导入图片、视频的 4 个步骤 只有确认生成时才会消耗积分 01 STEP 1 02 STEP 2 03 STEP 3 04 STEP 4 01 连接项目 STEP 1 在 Chrome 打开 Google Flow 的项目，保持标签页选中，点击 Connect current project。首次使用时选择 Sign in to Flow with Google，并在 Chrome 里自己登录。 ↳ 登录凭据不会交给 Craft Flow 02 查看积分报价 STEP 2 确认邮箱和项目，选择 Image 或 Vid"
+  },
+  {
+   "url": "https://github.com/ZSeven-W/craft-flow/blob/main/docs/FLOW_QUICKSTART.md",
+   "status": 200,
+   "text": "craft-flow/docs/FLOW_QUICKSTART.md at main · ZSeven-W/craft-flow · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} ZSeven-W craft-flow Repository navigation Code Issues 4 ( 4 ) Pull requests 2 ( 2 ) Actions Projects Security and quality Insights More items Files Expand file tree main Breadcrumbs craft-flow / docs / FLOW_QUICKSTART.md Copy path Blame More file actions Blame More file actions Latest commit History History History 293 lines (174 loc) · 35.1 KB main Breadcrumbs craft-flow / docs / FLOW_QUICKSTART.md Copy path Top File metadata and controls Preview Code Blame 293 lines (174 loc) · 35.1 KB Raw Copy raw file Download raw file Outline Edit and raw actions Craft Flow · Mac 版快速上手 0.5.3 正式版 第一次使用时，在常用 Chrome 里亲自选账号、处理官网提示，打开项目的「所有媒体」。提交前请核对 Chrome 设置 → 下载内容 → 位置 和插件接收位置，请区分同名的本机和外置卷文件夹。插件只检查目录能否访问，无法自动判断 Chrome 保存在哪个目录。 Chrome 159 和繁体中文界面 查价前请留空输入框。切换模式失败时，可在官网的「指令」列表中手动选择生图或生视频，再回插件查价。不要发送聊天消息。Flow Music 支持官网带 ?t=true 的对话链接。若对话改变，请先回原对话检查作品，切勿重复发送。 本机检查与任务 首次打开面板时，插件会检查 Chrome、访问权限、接收目录、视频导入能力及 FFmpeg / FFprobe。可在设置里点「重新检测」。目录可访问不代表它与 Chrome 下载位置相同。切换账号后，先核对邮箱、积分和项目再查价。 点顶栏「任务」可查看图片、视频和音乐的待取回记录，以及最近 30 条本机导入和异常记录。刷新只读本机数据。点「接管检查」会回到原工程并接手后台检查。 官网提示出错时 提交前看到「重试」和错误提示，插件会先停止发送。图片或视频已提交后，即使官网暂时提示出错，插件仍会在原来的 30 分钟内查收，不会点击重试或重新生成。请保持原项目打开，期间不要在同一项目里另发"
+  }
+ ]
+}

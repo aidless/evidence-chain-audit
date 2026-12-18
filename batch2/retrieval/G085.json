@@ -1,0 +1,25 @@
+{
+ "id": "G085",
+ "query": "它专为 Claude Cowork 打造，且原生兼容 Claude Code。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D031",
+   "url": "https://github.com/anthropics/knowledge-work-plugins",
+   "score": 46.672,
+   "excerpt": "GitHub - anthropics/knowledge-work-plugins: Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories In"
+  },
+  {
+   "doc_id": "D008",
+   "url": "https://cs193t.stanford.edu/",
+   "score": 39.233,
+   "excerpt": "Toggle navigation CS193T Thinking with AI Course (expand submenu) Syllabus Common Questions Course Placement Getting Help Honor Code Resources (expand submenu) Ethical AI Tools Optional Extra Readings Ed Discussion Forum Lectures (expand submenu) Lecture 1: Introduction to AI Lecture 2: Core Prompting Lecture 3: Managing Sources Lecture 4: Guest Panel Speakers Lecture 5: AI Taking Action Lecture 6: Control Your AI Lecture 7: Count the Cost Lecture 8: Staying Sharp Lecture 9: Standing on Shoulders Assignments (expand submenu) About Assignments Assignment 1: AI Foundations Assignment 2: Models + Prompting Assignment 3: Managing Sources + Context Assignment 4A: Deep Research Assignment 4B: Claude Science Assignment 5A: ChatGPT Work / Claude Cowork Assignment 5B: ChatGPT in Chrome / Claude in Chrome Assignment 6: Claude Code and Codex Assignment 7: Evals: Grading the Graders Assignment 8: APIs and API Keys Assignment 9: Your Voice, Your Skills, and Your Project Final Project (expand submenu) Important Dates Early Advice Rubric Poster Resources Tutorials (expand submenu) About Tutorial 🗓Schedule CS193T Thinking with AI Autumn 2026 Lectures in NVIDIA Aud (Huang Building), Tuesdays 1:30-2:50 Teaching Team Cynthia Bailey Instructor 🕙 Office hours: Mon/Wed 1:30-3:00pm CoDa E116 cbl@stanford.edu Piper Fleming Head TA 🕙 Office hours: During tutorial! Drop into any block and find a floater"
+  },
+  {
+   "doc_id": "D009",
+   "url": "https://oakedu.sg/en/articles/stanford-thinking-with-ai-course",
+   "score": 31.98,
+   "excerpt": " CS193T Thinking with AI, course home page and Syllabus, Stanford University, Autumn 2026, web.stanford.edu/class/cs193t; CS193T Lecture 8 recording, Stanford Online, YouTube The course is built differently from a normal lecture course. There is one 80-minute lecture each Tuesday. From week 2 there is also a weekly 80-minute tutorial: 20 minutes on that week's tool, then a full hour building with it while TAs circulate. Each student stays in the same time slot, with the same TA and the same table group, all term. Each week the TA spends 10 minutes one-on-one with each student on the previous week's assignment, based on that student's own major and real use. Most assignments ask students to use AI on work they have to do anyway, with reflection added: what differs when several models do the same task, how to use fewer tokens and less energy, and how to check the result is right. The final project is an AI system that helps the student's own study or work, presented in 3 to 5 minutes at a poster showcase on December 8. It is scored on three things: use of tools, ethical reflection, and how clearly the problem and purpose are explained. Source: CS193T Syllabus, About Tutorial, Assignment 8 and Final Project Rubric pages The tools span the three big vendors: Anthropic's Claude (chat, Cowork, Claude Code), Google's Gemini and NotebookLM, OpenAI's ChatGPT and Codex, plus open-source "
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": "B4094",
+ "query": "“如果这堂课卖 700 美元，今年 Agent 课的榜单大概就是它。”",
+ "engine": "exa",
+ "retrieved_at": "2026-12-18T09:40:40+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Hux (@huxlab): \"Anthropic 的工程师说：我们内部已经不怎么写 prompt 了，写的是循环。",
+   "url": "https://nitter.gq/huxlab/status/2114710407822942529",
+   "snippet": "Hux (@huxlab): \"Anthropic 的工程师说：我们内部已经不怎么写 prompt 了，写的是循环。 她在台上花了半小时，展示了 Claude 团队如何创建能够自我提示的循环。 如果这堂课卖 700 刀，今年 Agent 课的榜单大概就是它。但它是免费的。 真正拉开代际差距的，不是谁的 Prompt 写得好，而是Agent系统架构彻底换了： 1. 记忆从一份 CLAUDE.md，进化成 Agent 自己读写的 memory/ 目录 2. 记忆待在对话里会烂掉：注意力被劈开，规律被埋住，旧笔记还在自信地用错 3. 白天各 Agent 把进展写进团队记忆 4. 夜里再跑一轮 dre"
+  },
+  {
+   "title": "传播表现 · XTI",
+   "url": "https://aidukey.uk/post/2133364107047031029",
+   "snippet": "H @huxlab（Hux）·粉丝 2.9万· 发布于 2026/12/17 08:50（新加坡时间）成熟帖 Anthropic 的工程师说：我们内部已经不怎么写 prompt 了，写的是循环。 她在台上花了半小时，展示了 Claude 团队如何创建能够自我提示的循环。 如果这堂课卖 700 刀，今年 Agent 课的榜单大概就是它。但它是免费的。 真正拉开代际差距的，不是谁的 Prompt 写得好，而是Agent系统架构彻底换了： 1. 记忆从一份 CLAUDE.md，进化成 Agent 自己读写的 memory/ 目录 2. 记忆待在对话里会烂掉：注意力被劈开，规律被埋住，旧笔记还在自信地"
+  },
+  {
+   "title": "Hux (@huxlab) | nitter",
+   "url": "https://nitter.rdrama.net/huxlab/media",
+   "snippet": "@huxlab Hux @huxlab"
+  },
+  {
+   "title": "风清扬 (@FQYWZX) | teapawt",
+   "url": "https://xitter.cf/FQYWZX",
+   "snippet": "Hux @huxlab Oct 29 认识一个在 Anthropic 做研发的朋友，年薪 150 万刀。 我问她是怎么把 Claude 调教到极致的 她直接甩给我一段 30 分钟的内部录屏，原本不对外公开。 毫不夸张，这绝对是全网含金量最高的 Claude 实操资料之一。 昨晚看到一半，我后背发凉： 过去两年我写提示词的方式，从底层逻辑上就全错了。 看完后，我提炼出 5 条Anthropic 内部正在用的核心法则： 1. 用 XML 严格隔离语义块：如果你肉眼都分不清数据、业务政策与角色边界，模型只会更混乱，严禁把所有规则揉成一坨大段文本。 2. 定期清理旧模型的“防御性补丁”：新模型遵循能力"
+  },
+  {
+   "title": "Join Agentic AI For Founders & Senior Operators on Maven",
+   "url": "https://maven.com/akhil-raj-gupta/agents-for-superproductivity/3/join?editSeats=true&seats=2",
+   "snippet": "Join Agentic AI For Founders & Senior Operators on Maven # Agentic AI For Founders & Senior Operators with Akhil Raj Gupta"
+  },
+  {
+   "title": "Hux (@huxlab) | teapawt",
+   "url": "https://nitter.gq/huxlab",
+   "snippet": "Hux @huxlab 11h Anthropic 的工程师说：我们内部已经不怎么写 prompt 了，写的是循环。 她在台上花了半小时，展示了 Claude 团队如何创建能够自我提示的循环。 如果这堂课卖 700 刀，今年 Agent 课的榜单大概就是它。但它是免费的。 真正拉开代际差距的，不是谁的 Prompt 写得好，而是Agent系统架构彻底换了： 1. 记忆从一份 CLAUDE.md，进化成 Agent 自己读写的 memory/ 目录 2. 记忆待在对话里会烂掉：注意力被劈开，规律被埋住，旧笔记还在自信地用错 3. 白天各 Agent 把进展写进团队记忆 4. 夜里再跑一轮 dre"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://nitter.gq/huxlab/status/2114710407822942529",
+   "status": 200,
+   "text": "Hux (@huxlab): \"Anthropic 的工程师说：我们内部已经不怎么写 prompt 了，写的是循环。 她在台上花了半小时，展示了 Claude 团队如何创建能够自我提示的循环。 如果这堂课卖 700 刀，今年 Agent 课的榜单大概就是它。但它是免费的。 真正拉开代际差距的，不是谁的 Prompt 写得好，而是Agent系统架构彻底换了： 1. 记忆从一份 CLAUDE.md，进化成 Agent 自己读写的 memory/ 目录 2. 记忆待在对话里会烂掉：注意力被劈开，规律被埋住，旧笔记还在自信地用错 3. 白天各 Agent 把进展写进团队记忆 4. 夜里再跑一轮 dreaming：核对、整理、补全。第二天开工的那个，自动比昨天聪明一点 数据结果也很直观：一次通过的错误少了 97%，验收快了 30%。人回去看产品，不再一直盯着提示词。 提示词是一次性的，而循环能够持续执行。 差的不是你会不会问。 是你的 Agent 睡一觉之后，还记不记得昨天学到的东西。\" | teapawt teapawt $ Hux @huxlab Oct 26 Anthropic 的工程师说：我们内部已经不怎么写 prompt 了，写的是循环。 她在台上花了半小时，展示了 Claude 团队如何创建能够自我提示的循环。 如果这堂课卖 700 刀，今年 Agent 课的榜单大概就是它。但它是免费的。 真正拉开代际差距的，不是谁的 Prompt 写得好，而是Agent系统架构彻底换了： 1. 记忆从一份 CLAUDE.md，进化成 Agent 自己读写的 memory/ 目录 2. 记忆待在对话里会烂掉：注意力被劈开，规律被埋住，旧笔记还在自信地用错 3. 白天各 Agent 把进展写进团队记忆 4. 夜里再跑一轮 dreaming：核对、整理、补全。第二天开工的那个，自动比昨天聪明一点 数据结果也很直观：一次通过的错误少了 97%，验收快了 30%。人回去看产品，不再一直盯着提示词。 提示词是一次性的，而循环能够持续执行。 差的不是你会不会问。 是你的 Agent 睡一觉之后，还记不记得昨天学到的东西。 Translate post Oct 26, 2026 · 1:27 PM UTC 81 201 13 1,637 2,378 280,314 Relevant Recent Likes Back to the original post: Hux Anthropic 的工程师说：我们内部已经不怎么写 prompt 了，写的是循环。 她在台上花了半小时，展示了 Claude 团队如何创建能够自我提示的循环。 如果这堂课卖 700 刀，今年 Agent 课的榜单大概就是它。但它是免费的。 真正拉开代际差距的，不是谁的 Prompt 写得好，而是Agent系统架构彻底换了： 1. 记忆从一份 CLAUDE.md，进化成 Agent 自己读写的 memory/ 目录 2. 记忆待在对话里会烂掉：注意力被劈开，规律被埋住，旧笔记还在自信地用错 3. 白天各 Agent 把进展写进团队记忆 4. 夜里再跑一轮 dreaming：核对、整理、补全。第二天开工的那个，自动比昨天聪明一点 数据结果也很直观：一次通过的错误少了 97%，验收快了 30%。人回去看产品，不再一直盯着提示词。 提示词是一次性的，而循环能够持续执行。 差的不是你会不会问。 是你的 Agent 睡一觉之后，还记不记得昨天学到的东西。 AI.阿烈叔 @zxlie_fehelper Oct 27 写循环这个说法很准。我现在也不怎么抠单条 prompt 了，改成把规矩沉淀成 skill：任务怎么拆、做到哪步算完、卡住了先停下来问。单条 prompt 再好也只管一次，循环加验收才管得住几小时的长任务。prompt 是话术，循环才是工作流。 Translate post 2 19 7 5,525 Hux @huxlab Oct 27 可以的，看得出来你用的很熟了。 Translate post 4,050 Taïga🐍 @freedoomluck Oct 27 вот тут то и нужны навыки каастомизации пайплайнов и верификации ответов. как бы вот и новая профессия Translate post 4 6 1 2,629 Hux @huxlab Oct 27 Это не новая профессия, а продвинутые навыки в области искусственного интеллекта. Translate post 1 1 2,098 Taïga🐍 @freedoomluck Oct 27 за это платят деньги, значит профессия ) Translate post 1 106 加密波导 | 路卡利欧 @0xCryptoLucario Oct 27 半小时讲透自我提示循环，prompt是话术，循环才是睡醒还记得昨天的打工人 Translate post 1 3 2,304 Hux @huxlab Oct 27 学会循环工程，真的挺重要的。 Translate post 1,982 Boris @Boris01315514 Oct 27 你这文案机油味有点冲啊 Translate post 1 2 695 Hux @huxlab Oct 27 还好吧。 Translate post 621 Z.He @daveylan2 Oct 27 prompt 只是燃料，循环才是引擎。把记忆从对话里搬出来独立存储，才是解决上下文腐烂的关键，这比多写几个技巧管用多了。 Translate post 1 2 2 1,699 Hux @huxlab Oct 27 你理解到了精髓 1,488 Kipher | AI Builder @LandTheIdeas Oct 27 “不写 prompt，写循环”这句话很值得拆开：prompt 是单次指令，循环是带反馈的系统，中间差了一个评估和一个止损。没有这两样，循环只会把错误越滚越大。你在自己的 Agent 里，循环的评估标准一般是谁来定，是模型自己，还是外部的测试和人工检查？ Translate post 2 2 337 Hux @huxlab Oct 27 把那个循环退出条件边界写清楚 Translate post 281 馒头不是程序员 @Mantou_Studio_ Oct 27 台上花半小时讲自我提示的循环，这个细节很说明问题，单条prompt写得再好也只是一次性答案，能自己检查、自己再提示的循环，才是把能力稳住的关键。 Translate post 1 2 894 Hux @huxlab Oct 27 是的，不停的单条prompt对话效率很低的。 Translate post 779 DeplunAI @DeplunAI Oct 28 memory 从一份 CLAUDE.md 变成 agent 自己读写的目录，本质是把上下文管理从人工维护变成系统职责。夜"
+  },
+  {
+   "url": "https://aidukey.uk/post/2133364107047031029",
+   "status": 200,
+   "text": "传播表现 · XTI 跳到主要内容 XTI 情报 · 集市 EN 登录 菜单 导航菜单 × 情报工作台 财经日历 X 热榜 热门视频 我的研究 ⚡ 商品中心 运营与发布 ⌄ 运营与发布 粉丝管理 · 插件下载 X 原文同步 发布账号 发布记录 搜索 ⌘K EN 解锁 VIP 创作台 普通用户与 VIP 权益 选择适合你的创作方式 × 功能 普通用户 VIP 资讯阅读与收藏 可用 可用 X 原文同步到币安 可用 可用 AI 二创与金融创作台 — 可用 金融自动发帖与内容偏好 — 可用 AI 功能受使用额度及服务可用性限制。X 原文同步也向普通用户开放。 查看 VIP 会员与套餐 → 登录 / 注册 正在准备最新内容… XTI · 捕捉全网高价值信号，即刻解锁全球数字好物。 使用指南 · 联系与反馈 · 隐私说明 · 使用约定 返回 X 热榜 在 X 查看 ↗ 引用到 X 去 X 回复 传播表现 查看原帖、曝光变化和互动表现，理解这条内容为什么受到关注。 H @ huxlab （ Hux ） · 粉丝 2.9万 · 发布于 2026/12/17 08:50 （新加坡时间） 成熟帖 Anthropic 的工程师说：我们内部已经不怎么写 prompt 了，写的是循环。 她在台上花了半小时，展示了 Claude 团队如何创建能够自我提示的循环。 如果这堂课卖 700 刀，今年 Agent 课的榜单大概就是它。但它是免费的。 真正拉开代际差距的，不是谁的 Prompt 写得好，而是Agent系统架构彻底换了： 1. 记忆从一份 CLAUDE.md，进化成 Agent 自己读写的 memory/ 目录 2. 记忆待在对话里会烂掉：注意力被劈开，规律被埋住，旧笔记还在自信地用错 3. 白天各 Agent 把进展写进团队记忆 4. 夜里再跑一轮 dreaming：核对、整理、补全。第二天开工的那个，自动比昨天聪明一点 数据结果也很直观：一次通过的错误少了 97%，验收快了 30%。人回去看产品，不再一直盯着提示词。 提示词是一次性的，而循环能够持续执行。 差的不是你会不会问。 是你的 Agent 睡一觉之后，还记不记得昨天学到的东西。 复制正文 原文 原帖媒体 31:27 打开原始视频 ↗ 下载视频 曝光曲线 按采集时间记录曝光变化。 首采 1.9万 最新 8.8万 区间净增 + 6.9万 3 个实测快照 12.0万 9.0万 6.0万 3.0万 0 12/17 16:23 12/17 22:53 12/18 05:22 传播概览 当前曝光 8.8万 24H曝光潜力 10.1万 每小时增速 4,199 互动率 2.10% 加速度 -1,476/h² 传播效率 — 讨论量 114 采集快照 3 互动明细 点赞率 0.91% 转发率 0.15% 引用率 0.00% 回复率 0.03% 收藏率 1.02% 总互动率 2.10%"
+  }
+ ]
+}

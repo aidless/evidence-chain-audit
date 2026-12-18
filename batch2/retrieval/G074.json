@@ -1,0 +1,25 @@
+{
+ "id": "G074",
+ "query": "整本书的主线落在最经典的网格世界（grid world）之上。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D027",
+   "url": "https://github.com/CHENHUNGCHUN/book-mathematical-foundation-of-reinforcement-learning",
+   "score": 35.69,
+   "excerpt": "mmunity Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} CHENHUNGCHUN book-mathematical-foundation-of-reinforcement-learning Repository navigation Code Pull requests Actions Projects Security and quality Insights More items book-mathematical-foundation-of-reinforcement-learning Public forked from MathFoundationRL / Book-Mathematical-Foundation-of-Reinforcement-Learning Notifications You must be signed in to change notification settings Fork 0 ( 0 ) Star 0 ( 0 ) You must be signed in to star a repository About This is the homepage of a new book entitled \"Mathematical Foundations of Reinforcement Learning.\" Resources Readme Activity Stars 0 stars Watchers 0 watching Forks 0 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 313 Commits 313 Commits Folders and files Name Name Last commit message Last commit date Code for grid world Code for g"
+  },
+  {
+   "doc_id": "D013",
+   "url": "https://github.com/RoboParty/INTACT-JEPA",
+   "score": 25.614,
+   "excerpt": "GitHub - Roboparty/INTACT-JEPA: INTACT: Isomorphic Intent-to-Action Learning for Search-Free World Models. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support "
+  },
+  {
+   "doc_id": "D012",
+   "url": "http://zju3dv.github.io/INTACT-JEPA",
+   "score": 23.647,
+   "excerpt": "INTACT | Intent-to-Action Learning Skip to content INTACT Idea Method Geometry Results Evidence Community GitHub ↗ World models · latent intent · direct control Isomorphic Intent-to-Action Learning for Search-Free World Models World models already learn what actions do. INTACT teaches the same representation which action realizes a requested latent change. Junhan Sun 1,4 , Hao Zhao 2,4,† , Guofeng Zhang 1,3,† 1 State Key Laboratory of CAD&CG, Zhejiang University 2 AIR, Tsinghua University 3 InSpatio 4 RoboParty Lab Paper ↗ Code ↗ Reproducibility Watch the project film ↓ ▶ INTACT in one loop. Synchronized failures and recoveries lead into the intent-to-action interface, E1–E5 correspondence, controlled shared-encoder results, and the paper's headline operating point. Demo identities and quantitative frames come from audited artifacts. 2K 4K Interactive evidence Unified-task JEPA representation geometry, from initialization to outcome. Follow the same fixed observations from PushT, Cube, Reacher, and TwoRoom through 7,075 measured training states. Compare complete collapse, partial collapse, and a well-formed outcome in independently fitted 2D and 3D t-SNE. Effective rank – Mean cosine – Measured frame – 2D 3D 2D + 3D 2D t-SNE 3D t-SNE Preparing measured checkpoints… Training state E 0.00 step 0 ▶ E0 E1 E2 E3 E4 E5 ↺ Well-formed geometry Loading trajectory metadata. Complete E0–E"
+  }
+ ]
+}

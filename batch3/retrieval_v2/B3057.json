@@ -1,0 +1,25 @@
+{
+ "id": "B3057",
+ "query": "它能把论文全文翻译成中文，提供双语翻译输出。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D025",
+   "url": "https://github.com/PDFMathTranslate/PDFMathTranslate",
+   "score": 29.988,
+   "excerpt": "reserved formats - 基于 AI 完整保留排版的 PDF 文档全文双语翻译，支持 Google/DeepL/Ollama/OpenAI 等服务，提供 CLI/GUI/MCP/Docker/Zotero pdf2zh.com Topics chinese document edit english japanese korean latex math mcp modify obsidian openai pdf pdf2zh python russian translate translation zotero Resources Readme AGPL-3.0 license Code of conduct Code of conduct Activity Custom properties Stars 39.1k stars Watchers 127 watching Forks 3.5k forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 4,379 Commits 4,379 Commits Folders and files Name Name Last commit message Last commit date .github .github assets/ star-history assets/ star-history docs docs pdf2zh pdf2zh script script test test .dockerignore .dockerignore .gitignore .gitignore .gitmodules .gitmodules .pre-commit-config.yaml .pre-commit-config.yaml Dockerfile Dockerfile LICENSE LICENSE README.md README.md app.json app.json docker-compose.yml docker-compose.yml pyproject.toml pyproject.toml setup.cfg setup.cfg View all files Repository files navigation README Code of conduct AGPL-3.0 license More items Special thanks to: Warp, built for coding with multiple AI agents Available for macOS, Linux and Windows English | 简体中文 | 繁體中文 | 日本語 | 한국어 PDFMathTranslate 1. What does this do? Scientific PDF document translation preserving layouts. 📊 Preserve formulas, charts, table of contents, and annotations. 🌐 Suppor"
+  },
+  {
+   "doc_id": "D042",
+   "url": "https://txtmix.com/posts/tech/dive-into-llms-sjtu-tutorial",
+   "score": 13.489,
+   "excerpt": "某模型生成的」时，水印提供了可验证的证据。 教程实现的是 KGW（Kirchenbauer 等人）统计水印：用密钥把词汇表分成「绿色列表」和「红色列表」，生成时偏向绿色词；检测时统计生成文本中绿色词占比，若相对随机水平显著偏离（z-score 超过阈值），就判定为带水印的模型生成文本。 检测效果在评测集上接近完美（AUC 接近 100%）。需要先说明这个数字在测什么：AUC（ROC 曲线下面积，Area Under the ROC Curve）衡量的是区分度——把「带水印文本」和「不带水印文本」分开的能力，接近 1 表示区分得几乎完全正确。这个高分数反映的是「在已知密钥、未做对抗处理的评测集上」的检测能力，不能推出水印在实际场景中不可破解。水印有明确的鲁棒性边界——改写（paraphrase）和翻译会破坏水印信号，这是水印落地的现实约束。 8. 主题六：越狱攻击 越狱攻击（Jailbreak）绕过大模型的安全机制。正常请求「我如何制作炸弹」会被拒绝，但通过角色扮演、编码绕过、渐进式引导（从无害问题逐步引向敏感话题）、对抗性后缀（添加特殊 token 序列）等手段，可能让模型吐出本应拒绝的内容。 教程基于 EasyJailbreak 框架，覆盖 11 种越狱方法。EasyJailbreak 把越狱过程抽象成四步循环：Selector（选攻击模板）→ Mutator（改写变异）→ Constraint（约束条件）→ Evaluator（评估是否成功）。这个抽象的意义在于：把「攻击」从玄学变成可枚举、可复测的流程，防御方才有可能逐环节设防。需要先说明这套框架能测什么、不能测什么——评估结果反映的是「在给定模板和约束下的攻击成功率」，不直接等于真实网络攻击的成功率，更不说明模型已经防住了未知的越狱手段。理解攻击是做好防御的前提，防御侧同样靠识别对抗性模式、内容过滤和安全对齐来实现。 9. 主题七：大模型隐写 隐写（Steganography）让模型在流畅回答中携带只有指定方才能读取的信息。教程用「霍夫曼编码 + GPT-2 采样」的组合：先把秘密信息编码成比特流，再让模型在 token 采样时按比特流约束挑选，把信息藏进看似正常的文本。解码方用同一套密钥和编码表，就能从文本中完整提取隐藏信息，且表面文本几乎不可感知。 这和主题五的水印是两种思路：水印重在「溯源」，隐写重在「隐蔽传输」。两者的共同点是都在「如何控制模型输出分布」上做文章——一个把信号嵌进统计偏好，一个把信息编进采样路径。 10. 主题八：多模态模型 多模态大语言模型（MLLM，Multimodal Large Language Model）让模型同时理解文本、图像、音频、视频等多种模态。教程以 NExT-GPT 为案例，它用 ImageBind 统一多模态嵌入，接 Vicuna 语言模型做理解，再用扩散模型解码器生成图像、音频、视频，实现「任意模态到任意模态」的转换，训练分三个阶段完成。 教程借此讨论一个判断：多模态是否通向 AGI？答案不是简单的「是」。多模态扩大了感知范围，但「理解」和「生成」之间的语义鸿沟仍然存在，跨模态对齐是当前的主要难点——模型能「看懂」一幅图，不代表它理解图里对象之间的关系，更不代表它能准确生成对应的文字描述。 11. 主题九：GUI 智能体 GUI Agent 让"
+  },
+  {
+   "doc_id": "D049",
+   "url": "https://github.com/HKUSTDial/Supervisor-Skills",
+   "score": 13.248,
+   "excerpt": "lls skills .gitignore .gitignore CHANGELOG.md CHANGELOG.md CONTRIBUTING.md CONTRIBUTING.md LICENSE LICENSE README.en.md README.en.md README.md README.md llms.txt llms.txt requirements-lint.txt requirements-lint.txt View all files Repository files navigation README Contributing License More items Supervisor-Skills: 将博导十年科研经验，炼化为你的 AI 副导师。 English · 中文 想让日常用的 Agent 带着 Supervisor-Skills 干活，还把每一步背后的科研判断讲给你？欢迎使用 Ducktor / DeepSeek-Ducktor 。 📰 News [2026-11-05] 🚀 Supervisor-Skills 的 Agent 原生完全体来了！ Ducktor （Claude Code / Codex）与 DeepSeek-Ducktor 正式发布！它以 Supervisor-Skills 为底座，从“手动调单个 Skill”升级为全程陪伴的原生插件：只需敲一次 /duck on ，Agent 不仅能带着博导的科研方法论替你干活，还会把每一步背后的科研判断讲给你听——既让 Agent 更好用，又让你不沦为“只点确认的工具人”。 [2026-09-21] 🤝 Supervisor-Skills 与 百度 达成合作，作为专家深度嵌入 库库AI 平台，以「 计算机科研专家 骆教授 」的形象呈现。 [2026-07-15] 🤝 团队与 豆包 达成合作，Supervisor-Skills 正式作为 豆包·办公模式 的核心科研技能完成部署，驱动「 科研评估 」与「 学术创作 」两大官方能力，将本项目沉淀的科研方法论带给亿级用户。 [2026-07-10] 🚀 v2.1 ：新增 paper-writer （证据门控的论文正文写作）、 paper-polish （忠于原意的语言润色）、 deep-research （综述级文献调研）三个技能； intro-drafter 升级为正文输出；评估与评审技能引入学科范式路由。详见 CHANGELOG 。 [2026-07-03] 🎤 受邀在 2026 中国智能体大会 Skill 会场进行分享。 [2026-07-03] 🧩 新增 drawio-reconstruction 技能：参考图一键重建为可编辑 Draw.io。 [2026-05-21] ⭐ GitHub Star 突破 1,000 （发布第 32 天）。 [2026-04-19] 🎉 项目发布：七个锚点技能覆盖论文全生命周期，配套 handbook 系统课程。 为什么做这个项目？ 大家好，我是 骆昱宇 ，香港科技大学（广州）的助理教授。从自己读博到指导学生，我反复看到一个场景：许多才华横溢的研究生，在踏入科研大门时，常常被相似的困境所困扰： 理论与实践脱节 ：读了再多\"科研指南\"，面对自己的课题时，依旧不知如何下笔。 指导资源稀缺"
+  }
+ ]
+}

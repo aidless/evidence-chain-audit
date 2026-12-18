@@ -1,0 +1,51 @@
+{
+ "id": "G080",
+ "query": "该仓库是 MIT 许可。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T18:01:43+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "License - getsentry/sentry-javascript",
+   "url": "https://github.com/getsentry/sentry-javascript/blob/develop/LICENSE",
+   "snippet": "MIT License"
+  },
+  {
+   "title": "hermes-agent/LICENSE at main · NousResearch/hermes-agent",
+   "url": "https://github.com/NousResearch/hermes-agent/blob/main/LICENSE",
+   "snippet": "MIT License"
+  },
+  {
+   "title": "three.js/LICENSE at dev · mrdoob/three.js · GitHub",
+   "url": "https://github.com/mrdoob/three.js/blob/dev/LICENSE",
+   "snippet": "# mrdoob/three.js — LICENSE"
+  },
+  {
+   "title": "medusa/LICENSE at develop · medusajs/medusa · GitHub",
+   "url": "https://github.com/medusajs/medusa/blob/develop/LICENSE",
+   "snippet": "Except for the Enterprise Edition materials identified in"
+  },
+  {
+   "title": "opencode/LICENSE at dev · anomalyco/opencode · GitHub",
+   "url": "https://github.com/anomalyco/opencode/blob/dev/LICENSE",
+   "snippet": "# anomalyco/opencode — LICENSE"
+  },
+  {
+   "title": "whisper/LICENSE at main · openai/whisper · GitHub",
+   "url": "https://github.com/openai/whisper/blob/main/LICENSE",
+   "snippet": "# openai/whisper — LICENSE"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/getsentry/sentry-javascript/blob/develop/LICENSE",
+   "status": 200,
+   "text": "sentry-javascript/LICENSE at develop · getsentry/sentry-javascript · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} getsentry sentry-javascript Repository navigation Code Issues 356 ( 356 ) Pull requests 71 ( 71 ) Discussions Actions Security and quality 7 ( 7 ) Insights More items Files Expand file tree develop Breadcrumbs sentry-javascript / LICENSE Copy path Blame More file actions Blame More file actions Latest commit History History History 31 lines (25 loc) · 1.57 KB develop Breadcrumbs sentry-javascript / LICENSE Copy path Top File metadata and controls Code Blame 31 lines (25 loc) · 1.57 KB Raw Copy raw file Download raw file Open symbols panel Edit and raw actions 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 MIT License Copyright (c) 2012 Functional Software, Inc. dba Sentry Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The a"
+  },
+  {
+   "url": "https://github.com/NousResearch/hermes-agent/blob/main/LICENSE",
+   "status": 200,
+   "text": "hermes-agent/LICENSE at main · NousResearch/hermes-agent · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} NousResearch hermes-agent Repository navigation Code Issues 5k+ ( 5k+ ) Pull requests 5k+ ( 5k+ ) Actions Projects Security and quality 4 ( 4 ) Insights More items Files Expand file tree main Breadcrumbs hermes-agent / LICENSE Copy path Blame More file actions Blame More file actions Latest commit History History History 32 lines (25 loc) · 1.5 KB main Breadcrumbs hermes-agent / LICENSE Copy path Top File metadata and controls Code Blame 32 lines (25 loc) · 1.5 KB Raw Copy raw file Download raw file Open symbols panel Edit and raw actions 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 MIT License Copyright (c) 2025 Nous Research Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice sh"
+  }
+ ]
+}

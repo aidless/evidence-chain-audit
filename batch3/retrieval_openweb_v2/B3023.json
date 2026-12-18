@@ -1,0 +1,51 @@
+{
+ "id": "B3023",
+ "query": "支持平台包括 Instagram（ins）、TikTok、YouTube、X、Threads、LinkedIn、Reddit、Lemon8、小红书、抖音、微信、微博、B站、快手等。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:20:27+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "AgentEarth 新工具上线：覆盖抖音、TikTok、小红书、微信、微博等 19 个平台 - AgentEarth",
+   "url": "https://agentearth.ai/announcements/13",
+   "snippet": "# AgentEarth 新工具上线：覆盖抖音、TikTok、小红书、微信、微博等 19 个平台"
+  },
+  {
+   "title": "社交媒体 API 列表 | XTikAPI",
+   "url": "https://xtikapi.com/zh/apis",
+   "snippet": "257 个接口 · 21 个平台"
+  },
+  {
+   "title": "Supported platforms - Telem AI",
+   "url": "https://docs.telem.ai/resources/supported-platforms",
+   "snippet": "## Platforms"
+  },
+  {
+   "title": "支持的平台 - 亨亨猫官网",
+   "url": "https://hhm.show/article/supported-websites",
+   "snippet": "我们的 [全网视频/图集提取工具](https://hhm.show/) 支持用户粘贴任意公开分享链接，系统将自动识别并提取其中的视频、音频、图片等内容。目前已支持 超过 1000 个平台，覆盖社交媒体、短视频、电商、音乐、新闻资讯、直播等多个场景。以下是主要支持平台的分类列表："
+  },
+  {
+   "title": "Supported platforms - SocialAPI",
+   "url": "https://docs.social-api.ai/platforms/overview",
+   "snippet": "# Supported platforms"
+  },
+  {
+   "title": "Supported Platforms",
+   "url": "https://adaptlypost.com/docs/platforms",
+   "snippet": "---"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://agentearth.ai/announcements/13",
+   "status": 200,
+   "text": "AgentEarth 新工具上线：覆盖抖音、TikTok、小红书、微信、微博等 19 个平台 - AgentEarth AgentEarth 首页 工具 定价 企业方案 实战指南 文档 公告 更多 文档 公告 首页 工具 定价 企业方案 实战指南 文档 公告 更多 中文 登录 中文 登录 菜单 首页 工具 定价 企业方案 实战指南 文档 公告 AgentEarth公告 › 公告详情 返回列表 AgentEarth 新工具上线：覆盖抖音、TikTok、小红书、微信、微博等 19 个平台 平台更新 2026-11-04 20:01 亲爱的 AgentEarth 用户： AgentEarth 现已完成 AE 社媒新工具接入，新增覆盖 Bilibili、抖音、Instagram、快手、Lemon8、LinkedIn、皮皮虾、Reddit、Threads、TikTok、今日头条、跨平台解析、微信、微博、X/Twitter、小红书、西瓜视频、YouTube、知乎等平台，共 710 个新工具。本次接入进一步扩展 AgentEarth 的企业级社媒数据能力，为您提供 更全面、可验证的跨平台内容、账号、评论、热点、搜索、直播、电商与商业分析数据服务 。即日起，您可在 AgentEarth 工具市场搜索 ae_ 前缀工具，按平台或能力筛选使用，本公告正文不逐条展示具体工具名。 本次接入能力覆盖内容发现与搜索、账号与达人研究、内容详情与媒体解析、评论与互动舆情、热点趋势与榜单、直播监测、电商与商品分析、品牌与商业分析及受众画像、数据适配与跨平台解析等环节，可支持从线索发现、内容分析到商业尽调的连续业务需求。 分平台能力概览如下： 平台 本次接入能力概览 Bilibili 视频标识转换、收藏夹、综合热门、动态、综合/热门/分类搜索、直播间与直播流、用户资料与关系统计、UP 主统计、视频详情/分P/播放信息/播放地址/字幕/弹幕、番剧影视推荐、评论回复、主页与热门推荐等。 抖音 热点榜与多类榜单、创作者中心、DOU+、ID/短链/二维码、批量用户与视频统计、高画质播放地址、热搜与直播热搜、弹幕参数、音乐、短剧、用户直播、用户作品与资料、视频评论/详情/统计、指数与品牌/内容趋势、达人对比与画像、关键词与报告、品牌热榜、分类推荐、粉丝关注、视频合集、多类型搜索、星图达人/受众/商业/报价/榜单/MCN 等。 Instagram 评论翻译、短码解析、探索页、综合搜索、话题标签帖子、精选故事、地点与音乐帖子、帖子详情与点赞、Reels 推荐、用户/标签/地点/音乐/Reels 搜索、相似用户、用户简介/资料/粉丝/关注/精选/故事/被标记帖子、城市地点列表、评论与点赞列表、用户帖子/Reels/转发、ID 转换和坐标搜索等。 快手 分享链接与短链、用户数据、链接作品、一级/二级评论、热门作品、用户 ID/信息/直播、作品评论与详情、批量视频、品牌榜单、热榜分类/详情/热榜/热搜人物/直播榜/音乐榜/精选/购物榜、用户视频、综合/图片/直播/音乐/话题/用户/视频搜索等。 Lemon8 发现页 Banner 与 Editor’s Picks、热搜关键词、作品 ID、帖子详情、搜索、话题信息、用户 ID/资料、评论列表、话题作品、粉丝与关注列表等。 LinkedIn 公司帖子与主页、职位详情、帖子评论与详情、用户帖子与主页、职位搜索等。 皮皮虾 话题详情、热搜词、作品详情与统计、搜索、短链、用户信息、话题作品、首页与短剧推荐、热搜榜单详情/列表、评论、粉丝关注和用户作品等。 Reddit 评论回复、社区亮点、帖子评论/详情/批量、版块信息/频道/设置/样式、热门搜索、用户资料与奖杯、动态搜索、游戏/首页/资讯/流行/版块 Feed、用户活跃社区/评论/帖子、搜索自动补全等。 Threads 帖子评论与详情、用户信息与 ID、用户帖子/回复/转发、帖子搜索和用户档案搜索等。 TikTok 广告互动/关键帧/百分位/详情/地区/推荐广告/热门广告/标签趋势/广告搜索；虚假流量检测、评论关键词、创作者信息与里程碑、视频指标；直播在线检测与批量检测、ID/内容翻译、创作者搜索洞察、探索作品、礼物名称、话题、直播间、音乐、分享链接、作品 AI 长文、用户 ID/资料/粉丝/关注/点赞/合辑/播放列表/作品/转发、评论与回复、视频详情/批量、Webcast 用户、综合/话题/直播/地点/音乐/用户/视频搜索、TikTok Shop 商品/店铺/评论/热卖/分类/商家商品/搜索词建议等。 今日头条 文章信息、评论、用户 ID、用户信息和视频信息等。 跨平台解析 混合解析单一视频，用于跨平台视频内容的统一解析与业务衔接。 微信 视频号账号信息、ID 转换、直播详情、主页资料与统计、作品评论/详情/分享链接、合集与直播回放、用户作品、号内搜索；公众号资料/服务/文章广告/评论/详情/互动数据/H5 版本/二级回复/关联文章/文章列表；微信搜一搜与视频号视频搜索等。 微博 带图评论检查、高级搜索、AI 相关/智能/智搜、城市映射、热搜/简报/词条、图片搜索、评论/子评论/详情、实时搜索、状态评论与详情、话题搜索、用户相册/基本信息/详细信息/原创/文章/搜索/时间线/视频收藏夹/全部视频、视频详情与搜索、文娱/生活/社会榜单、分组、首页推荐、热门时间轴、热搜榜单/分类/完整榜单、相似搜索、点赞/转发列表、用户文章/粉丝/关注/主页动态/推荐时间轴/超话/视频收藏夹/视频列表、短视频精选、综合搜索和搜索用户微博等。 X/Twitter 关注与转推校验、社区成员与社区帖子、最新评论、列表关注者、评论、趋势、用户档案/直播状态/媒体/推文回复、社区搜索等。 小红书 创作者灵感、商品详情/推荐/评论总览/评论、话题详情、收藏笔记、首页推荐与分类、蒲公英博主筛选项/关键词逐日/关联词/概览/直播博主/笔记评论/笔记组件、群聊与图片搜索等。 西瓜视频 单个作品播放链接、用户信息、视频详情、用户作品列表、视频评论列表和视频搜索等。 YouTube 频道帖子/描述/信息/视频、综合搜索、帖子评论与回复/详情、Shorts 搜索、签名视频流 URL、视频字幕与异步结果、视频二级评论/评论/详情/流、频道短视频、相关视频、频道 ID 与 URL 解析、频道搜索、搜索推荐词和视频搜索等。 知乎 AI 搜索流、回答详情、文章/专栏/电子书/盐选/论文/话题/视频/用户搜索、专栏文章详情/评论配置/互动关系/文章列表/相似推荐、评论与子评论、想法评论/详情、预设搜索、问题详情/回答列表、用户关注收藏/专栏/问题/话题、用户信息/搜索、首页热榜/推荐、推荐关注、用户回答/文章/收藏夹/关注/粉丝/被收录文章/想法/划线、搜索发现与预测词等。 这些工具主要面向社媒运营、品牌营销、电商选品、商务拓展、市场调研、咨询与金融机构、直播运营及公关舆情团队，支持热点跟踪、达人筛选、商品与店铺研究、竞品分析、商机发现、尽职调查和舆情监测等场景。 AgentEarth 将持续扩展企业级社媒数据能力，为您的选品、达人研究、竞品分析、市场调研、舆情监测和商业决策提供更完整的数据支撑。 您现"
+  },
+  {
+   "url": "https://xtikapi.com/zh/apis",
+   "status": 200,
+   "text": "社交媒体 API 列表 | XTikAPI XTikAPI 数据 API 指南 MCP 热榜 问题解答 定价 文档 EN 切换深浅色 登录 免费开始 257 个接口 · 21 个平台 社交媒体 API 列表 下面每个接口都是按次计价的调用。点开任意一行，可以看到参数、请求示例和返回字段。 平台 抖音接口 34 个接口 小红书接口 16 个接口 TikTok 接口 24 个接口 快手接口 9 个接口 B站接口 10 个接口 微博接口 12 个接口 知乎接口 16 个接口 微信公众号接口 7 个接口 视频号接口 12 个接口 YouTube 接口 12 个接口 Instagram 接口 9 个接口 X（推特）接口 22 个接口 Reddit 接口 11 个接口 Threads 接口 5 个接口 抖音星图接口 14 个接口 小红书蒲公英接口 15 个接口 微信搜一搜接口 1 个接口 Telegram 接口 5 个接口 LinkedIn 接口 8 个接口 今日头条接口 4 个接口 Lemon8 接口 11 个接口 全部 抖音 小红书 TikTok 快手 B站 微博 知乎 微信公众号 视频号 YouTube Instagram X（推特） Reddit Threads 抖音星图 小红书蒲公英 微信搜一搜 Telegram LinkedIn 今日头条 Lemon8 显示 257 个 抖音视频搜索接口 POST /v1/douyin/videos/search $0.02 抖音视频详情接口 GET /v1/douyin/videos/detail $0.002 抖音视频评论接口 GET /v1/douyin/comments/list $0.002 抖音用户资料接口 GET /v1/douyin/accounts/detail $0.002 抖音用户作品列表接口 GET /v1/douyin/videos/list $0.002 抖音热搜榜接口 GET /v1/douyin/trends/hot $0.002 小红书笔记搜索接口 GET /v1/xiaohongshu/notes/search $0.02 小红书笔记详情接口 GET /v1/xiaohongshu/notes/detail $0.02 小红书笔记评论接口 GET /v1/xiaohongshu/comments/list $0.02 小红书用户资料接口 GET /v1/xiaohongshu/accounts/detail $0.02 小红书用户笔记列表接口 GET /v1/xiaohongshu/notes/list $0.02 小红书创作灵感热点接口 GET /v1/xiaohongshu/trends/hot $0.02 TikTok 视频搜索接口 GET /v1/tiktok/videos/search $0.002 TikTok 视频详情接口 GET /v1/tiktok/videos/detail $0.002 TikTok 视频评论接口 GET /v1/tiktok/comments/list $0.002 TikTok 用户资料接口 GET /v1/tiktok/accounts/detail $0.002 TikTok 用户作品列表接口 GET /v1/tiktok/videos/list $0.002 TikTok 每日热搜词接口 GET /v1/tiktok/trends/hot $0.002 快手视频搜索接口 GET /v1/kuaishou/videos/search $0.02 快手视频详情接口 GET /v1/kuaishou/videos/detail $0.004 快手用户资料接口 GET /v1/kuaishou/accounts/detail $0.02 B站视频搜索接口 GET /v1/bilibili/videos/search $0.002 B站视频详情接口 GET /v1/bilibili/videos/detail $0.002 B站视频评论接口 GET /v1/bilibili/comments/list $0.002 B站用户资料接口 GET /v1/bilibili/accounts/detail $0.002 微博综合搜索接口 GET /v1/weibo/posts/search $0.002 微博详情接口 GET /v1/weibo/posts/detail $0.002 微博评论接口 GET /v1/weibo/comments/list $0.002 微博用户资料接口 GET /v1/weibo/accounts/detail $0.002 知乎搜索接口 GET /v1/zhihu/posts/search $0.002 知乎回答详情接口 GET /v1/zhihu/posts/detail $0.002 知乎用户资料接口 GET /v1/zhihu/accounts/detail $0.002 微信公众号文章详情接口 POST /v1/wechat_mp/posts/detail $0.02 微信公众号文章留言接口 POST /v1/wechat_mp/comments/list $0.02 公众号资料接口 POST /v1/wechat_mp/accounts/detail $0.02 微信公众号文章列表接口 POST /v1/wechat_mp/posts/list $0.02 视频号视频搜索接口 POST /v1/wechat_channels/videos/search $0.02 视频号视频详情接口 POST /v1/wechat_channels/videos/detail $0.02 视频号视频评论接口 POST /v1/wechat_channels/comments/list $0.02 视频号账号资料接口 POST /v1/wechat_channels/accounts/detail $0.02 YouTube 视频搜索接口 GET /v1/youtube/videos/search $0.002 YouTube 视频详情接口 GET /v1/youtube/videos/detail $0.002 YouTube 频道资料接口 GET /v1/youtube/accounts/detail $0.002 Instagram 用户搜索接口 GET /v1/instagram/accounts/search $0.004 Instagram 帖子详情接口 GET /v1/instagram/posts/detail $0.004 Instagram 用户资料接口 GET /v1/instagram/accounts/detail $0.004 X（推特）推文搜索接口 GET /v1/x/posts/search $0.002 X（推特）推文详情接口 GET /v1/x/posts/detail $0.002 X（推特）推文回复接口 GET /v1/x/comments/list $0.002 X（推特）用户资料接口 GET /v1/x/accounts"
+  }
+ ]
+}

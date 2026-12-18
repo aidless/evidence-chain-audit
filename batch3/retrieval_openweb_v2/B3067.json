@@ -1,0 +1,51 @@
+{
+ "id": "B3067",
+ "query": "该工具能够抓取 YouTube 上表现突出的视频及其互动数据/评论。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:26:30+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "YouTube Scraper – Videos, Stats & Comments – $1.50/1k (henrycrawl/youtube-data-llm) Actor",
+   "url": "https://apify.com/henrycrawl/youtube-data-llm",
+   "snippet": "Get YouTube search results, channel videos, playlists, single videos and public comments as strictly typed JSON an LLM or AI agent can use directly. No API key, no login, no YouTube quota."
+  },
+  {
+   "title": "YouTube Video Details & Comments Scraper (simpleapi/youtube-video-details-scraper) Actor",
+   "url": "https://apify.com/simpleapi/youtube-video-details-scraper",
+   "snippet": "# README"
+  },
+  {
+   "title": "YouTube Comments Scraper: Comments, Replies & Likes (fguiraud/youtube-comments-scraper) Actor",
+   "url": "https://apify.com/fguiraud/youtube-comments-scraper",
+   "snippet": "# README"
+  },
+  {
+   "title": "YouTube Channel Scraper for Comments & Transcripts (runtime/youtube-channel-scraper) Actor",
+   "url": "https://apify.com/runtime/youtube-channel-scraper",
+   "snippet": "### Useful input fields"
+  },
+  {
+   "title": "YouTube Comments & Video Scraper (dataji/youtube-comments-scraper) Actor",
+   "url": "https://apify.com/dataji/youtube-comments-scraper",
+   "snippet": "# README"
+  },
+  {
+   "title": "YouTube Comments Scraper: Comment Replies, Likes, Shorts (themineworks/youtube-comments-scraper) Actor",
+   "url": "https://apify.com/themineworks/youtube-comments-scraper?fpr=ymnoit",
+   "snippet": "### Key features"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://apify.com/henrycrawl/youtube-data-llm",
+   "status": 200,
+   "text": "YouTube Data Scraper for LLMs: Videos, Stats, Comments · Apify Skip to content Start for free Log in Solutions Back MCP server configuration Pick the Actors and tools you want, then use them in Claude, ChatGPT, or any other MCP client. Start building Apify for Enterprise Startups Universities Nonprofits Use cases Data for generative AI Data for AI agents Lead generation Market research View more → Consulting Professional services Apify Partners Product Back Start here! Ready-to-run tools for your AI agents and apps. Just pick one and go. Browse 166,007 Actors Apify platform Apify Store Actors for any job on the web Actors Build and run tools for AI agents and automation Integrations Connect with apps and services Claude & ChatGPT (MCP) Give your AI access to Actors Anti-blocking Anti-blocking Scrape without getting blocked Proxy Rotate scraper IP addresses Open source Crawlee Web scraping and crawling library Developers Back Documentation Full reference for the Apify platform Get started Actor templates Python, JavaScript, and TypeScript Web scraping academy Courses for beginners and experts Monetize your code Publish your Actors and get paid Learn API reference CLI SDK MCP Crawlee Earn from your code $1.9M paid out last month. Many developers earn over $3k. Start earning now Resources Back Help and support Advice and answers about Apify Actor ideas Get inspired to build Actors Changelog See what’s new on Apify Customer stories Find out how others use Apify Company About Apify Contact us Blog Live events Doing Good Jobs We're hiring! Join our Discord Talk to other builders Pricing Contact sales YouTube Scraper – Videos, Stats & Comments – $1.50/1k Pricing from $1.50 / 1,000 videos (full details) Try for free All Actors / Collect & distribute content / Build AI training data / YouTube Scraper – Videos, Stats & Comments – $1.50/1k YouTube Scraper – Videos, Stats & Comments – $1.50/1k henrycrawl/youtube-data-llm Try for free Copy setup for AI Copied YouTube search, video details and comments to JSON: views, likes, duration, publish date, channel and comment text. From $0.40 per 1,000 rows. Works with AI agents via Apify MCP. Pricing from $1.50 / 1,000 videos (full details) Rating 0.0 ( 0 ) Developer Henry Crawl Maintained by Community Actor stats 0 Bookmarked 2 Total users 1 Monthly active users 24 days ago Last modified Category Build AI training data Actor type AI tools Features Limited permissions Share README Input Output Pricing API Issues YouTube Scraper for AI Agents: videos, stats and comments as clean JSON Get YouTube search results, channel videos, playlists, single videos and public comments as strictly typed JSON an LLM or AI agent can use directly. No API key, no login, no YouTube quota. What it does Search YouTube by keyword, sorted by relevance, date, views or rating, filtered to the last hour, day, week, month or year. Read channels and playlists ( @handle , channel URL, playlist URL) and single videos or Shorts, mixed in one run. Ex"
+  },
+  {
+   "url": "https://apify.com/simpleapi/youtube-video-details-scraper",
+   "status": 0,
+   "text": ""
+  }
+ ]
+}

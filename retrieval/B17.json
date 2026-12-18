@@ -1,0 +1,25 @@
+{
+ "id": "B17",
+ "query": "未来更强 Computer Use 会一脚踢死一大半 MCP。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D026",
+   "url": "https://developers.openai.com/api/docs/guides/tools-computer-use",
+   "score": 48.417,
+   "excerpt": " understanding Compaction Counting tokens SDKs and CLI OpenAI SDK OpenAI CLI Cloud providers Amazon Bedrock Google Cloud Resources Changelog Tokenizer Deprecations Supported countries OpenAI Crawlers Terms and policies Legacy APIs Migrate from Agent Builder Migrate from Evals Assistants API Migration guide Model catalog Choose a model Pricing Model selection Text and code Text generation Code generation Structured output Prompting Overview Prompt engineering Citation formatting Migration guide Prompt generation Frontend prompting Reasoning Reasoning models Reasoning best practices Images Images and vision Image input cost calculator Image generation Overview Image prompting Realtime and audio Audio and speech Getting started Voice agents Specialized models Embeddings Moderation CSAM classifier Overview Agents API Overview Quickstart Architecture Configuring Agents Sessions Run and continue sessions Events and items Memory and history Manage sessions Scheduled automations Automatic review Webhooks Environments and sandboxes OpenAI-hosted sandboxes Self-hosted sandboxes Sandbox lifecycle Pre-warm sandboxes Sandbox security Files and artifacts Tools and integrations Web search Computer use Functions MCP connections Plugins Vaults Multi-agent Observability and usage Tracing Errors and recovery API reference Bedrock Managed Agents Agents SDK Overview Quickstart Agent definitions Mod"
+  },
+  {
+   "doc_id": "D028",
+   "url": "https://blog.modelcontextprotocol.io/posts/mcp-turns-two/",
+   "score": 34.853,
+   "excerpt": "ke long for the community to start helping us extend and evolve MCP into a far better protocol than we ever could have built on our own. So in July 2025, we formalized our governance to make it straightforward for anyone to propose changes and have a say in where the project goes next. By the time we celebrated the first birthday , we had full support for remote servers, industry-standard authorization capabilities, and a registry reference implementation that other companies were adopting for both internal and external projects. Just a couple of weeks later, we got to celebrate again when MCP joined the Agentic AI Foundation under the Linux Foundation. That gave maintainers and the community the independence to keep steering the protocol together for years to come, with the same vendor-neutral stewardship as projects like Kubernetes, PyTorch, and Node.js. Whether an agent is querying a database to fix a bug, or helping a researcher access the data they need, MCP servers have become part of the fabric of the agentic internet. None of this would be possible without the individual builders who saw something missing, and shipped a server that everyone could benefit from. When builders get a stake in shaping the technology they use, everyone wins. Angie Jones VP of Developer Experience, Agentic AI Foundation The year of the builder # While our first year was very much about establi"
+  },
+  {
+   "doc_id": "D029",
+   "url": "https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation",
+   "score": 33.109,
+   "excerpt": "Donating MCP to the Agentic AI Foundation \\ Anthropic Skip to main content News Research Policy Commitments Company Try Claude 01 Model Context Protocol Donating the Model Context Protocol and establishing the Agentic AI Foundation 01 Model Context Protocol 02 The Linux Foundation and the Agentic AI Foundation 03 Donating the Model Context Protocol 04 The future of MCP Published Dec 9, 2025 Category Announcements Topics Model Context Protocol Open source Partnerships Agents Tool use See more... Related articles Product Oct 22, 2026 Donating Agent Skills to the Agentic AI Foundation View more Today, we’re donating the Model Context Protocol (MCP) to the Agentic AI Foundation (AAIF), a directed fund under the Linux Foundation , co-founded by Anthropic, Block and OpenAI, with support from Google, Microsoft, Amazon Web Services (AWS), Cloudflare, and Bloomberg. Model Context Protocol One year ago, we introduced MCP as a universal, open standard for connecting AI applications to external systems. Since then, MCP has achieved incredible adoption: Across the ecosystem: There are now more than 10,000 active public MCP servers, covering everything from developer tools to Fortune 500 deployments; Across platforms: MCP has been adopted by ChatGPT, Cursor, Gemini, Microsoft Copilot, Visual Studio Code, and other popular AI products; Across infrastructure: Enterprise-grade infrastructure no"
+  }
+ ]
+}

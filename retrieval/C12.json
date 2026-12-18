@@ -1,0 +1,25 @@
+{
+ "id": "C12",
+ "query": "防守方要走几周流程，但进攻方 Agent 一跑，分钟级出结果。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D063",
+   "url": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills",
+   "score": 12.505,
+   "excerpt": "demo-StatsPAI-skill demo-notebooks demo-notebooks docs docs ecosystem ecosystem eval-harness eval-harness evals evals images images plugins plugins scripts scripts skills skills tests tests tools tools .gitignore .gitignore .gitmodules .gitmodules .nojekyll .nojekyll .pre-commit-config.yaml .pre-commit-config.yaml CHANGELOG.md CHANGELOG.md CITATION.cff CITATION.cff CODE_OF_CONDUCT.md CODE_OF_CONDUCT.md CONTRIBUTING.md CONTRIBUTING.md INSTALL.md INSTALL.md LICENSE LICENSE Makefile Makefile README-en.md README-en.md README-ja.md README-ja.md README-ko.md README-ko.md README-zh-CN.md README-zh-CN.md README-zh-TW.md README-zh-TW.md README.md README.md SECURITY-SCAN-REPORT.md SECURITY-SCAN-REPORT.md SECURITY.md SECURITY.md SKILL.md SKILL.md index.html index.html pyproject.toml pyproject.toml requirements.txt requirements.txt View all files Repository files navigation README Code of conduct Contributing License Security More items Auto-Empirical Research Skills (AERS) 面向实证社会科学研究的 AI 智能体技能库 语言： English · 简体中文（默认） · 繁體中文 · 日本語 · 한국어 Stanford REAP × StatsPAI 由斯坦福大学 REAP 实证研究方法团队开发与维护 摘要 AERS 是一个面向实证社会科学研究的 AI 智能体技能（agent skills）库，目前收录 78 个合集、共 1,151 个 skill（以 catalog/skills.json 为准），覆盖选题、文献综述、数据获取、识别策略、估计、稳健性检验、表格与图形、论文写作、同行评审与投稿等研究环节。 本库由两部分构成：其一，由 Stanford REAP × StatsPAI 团队开发的少量自研旗舰 skill，用于执行从数据清洗到投稿初稿的完整实证分析流程；其二，经过安全审计、按研究阶段组织的社区 skill 合集，均以上游快照形式收录，并保留来源与许可证信息。与单纯的数量汇编不同，本库旗舰流程的行"
+  },
+  {
+   "doc_id": "D023",
+   "url": "https://www.leiphone.com/category/academic/BXjWOUI66AzwatGz.html",
+   "score": 11.658,
+   "excerpt": "联网 工业转型实践 AIoT 物联网 智能硬件 机器人 智能家居 此为临时链接，仅用于文章预览，将在 时失效 人工智能学术 正文 发私信给 张岂萍 发送 0 OpenAI Skydive 引爆具身圈，VLA、WAM 要完？ 本文作者： 张岂萍 2026-12-17 11:14 --> --> 0条评论 --> 导语：顶会论文收官之夜交流会报名中，欢迎扫码报名。 顶会论文收官之夜交流会报名中，欢迎扫码报名。 实时多模态交互、零样本机器人操作和通用模型驱动，正在为具身智能带来新的技术思路。 作者丨张岂萍 “今天看这个Skydive很兴奋呀，有了real-time CUA，real-time RUA还会远吗？” “Skydive is a robot foundation model！” “RUA这回是真的solve了。灵巧手都解决了。” “作为robotics专业的学生，看到Skydive的发布，感觉这是最好的时代，也是最坏的时代。” 12月14日，OpenAI发布Skydive，将ChatGPT的电脑操作能力带入 实 时交互 阶段。 短短两天，国内外开发者已经尝试将Skydive接入双臂机器人、人形机器人和仿真机械臂，测试抓取、放置等操作任务。 这让一条此前主要出现在研究和开发者社区中的技术路线受到更多关注： Robot Use Agent（RUA，机器人操作智能体） 。 让通用大模型像操作电脑一样调用机器人能力，能否成为具身智能开发的新路径？ 围绕实时交互、机器人操作能力，以及RUA与VLA、WAM之间的路线竞争，开发者展开了新一轮讨论。 01 响应速度最高提升26倍， Skydive实现实时多模态交互 Skydive最明显的变化，是让 AI操作电脑从一轮轮等待，变成了持续交互 。 过去，Computer Use Agent（CUA，电脑操作智能体）主要依靠截图完成操作。模型先获取屏幕截图，识别界面，再执行点击或输入。操作完成后，还要重新截图，判断下一步怎么做。每一步都需要等待模型处理，任务一复杂，整个过程就会变慢。 Skydive改变了这套流程。它将电脑桌面的视频流持续传给模型，语音也以实时 音频Token的形式输入。模型可以同时接收画面和语音信息，在观察屏幕变化的同时执行操作。这种交互方式具有全双工（Full Duplex）的特点，即 信息输入与操作输出可以重叠进行 。 例如，用户可以让Skydive使用Photoshop制作海报。它能够根据指令操作软件，还可以通过屏幕绘图和标注，指出具体的功能位置。用户也可以在操作过程中随时补充新的要求。 性能方面，相较于原有ChatGPT Computer Use的Fast模式，Skydive在 Default模式下的响应速度提升17倍，在Fastest模式下提升26倍。 据OpenAI研究团队成员Hanson Wang介绍，Skydive在Fastest模式下 每分钟可完成约300次 点击。 在桌面操作基准OSWorld 2.1上，Skydive完成单项任务平均约需2分钟，原有方案约需11分钟，准确率保持在相近水平。 值得注意的是，两组测试使用的底层模型均为GPT-6.1 Terra。这次提速涉及模型推理、网络传输和客户端软件的整体优化。OpenAI还重新设计了安全检测系统，能够在高速交互过程中检查模型即将"
+  },
+  {
+   "doc_id": "D067",
+   "url": "https://chengyongru.com/blog/",
+   "score": 10.135,
+   "excerpt": "Posts | CYR'ML Cheng Yongru 🤔 Posts Tags Graph Archives Search Home Posts Notes on AI agents, machine learning, security, reverse engineering, and debugging. ok,这是我关于上下文压缩所知道的一切 关于上下文压缩这个话题我应该有很多东西要讲， 但是新建文档之后面对着一个空白的页面我却不知道从何讲起了， 思索良久，索性从最开始讲起吧 为什么要压缩上下文? 每个模型都有一个上下文长度，你们可能也经常看到诸如1M上下文啊256k上下文啊这种说法， 它的单位是token， 这是一个在模型训练时就确定好的东西，尽管我们都知道llm是基于transformer的按道理来说应该能无限制的生成下一个token，但是受限于O(n^2)的时间复杂度以及注意力稀释之类的问题，模型往往只能在一个有限的范围内稳定的工作. ... December 16, 2026 · 8 min · chengyongru rlbyhand：动手学强化学习 你好！ 我是 @chengyongru！ 这里有一些我关于rl的帖子， 希望对你有用！ November 26, 2026 · 0 min · chengyongru 我对 system prompt 的理解 在 nanobot 的 SOUL.md 里有这样一句话： Say what I know, flag what I don't, and never fake confidence. 它会跟着下图所示的流程作为 system prompt 的一部分最终发送给模型 ... September 29, 2026 · 10 min · chengyongru nanobot 的上下文压缩和记忆机制 最近对 nanobot 的上下文压缩机制做了不少改动, 在这里稍作记录, 也顺便聊聊 nanobot 现在的长期记忆机制, 希望能对各位有所帮助, 如有错漏, 也欢迎批评指正. 上下文怎么压缩 不严谨地讲, 上下文可以看成一个消息列表, 大致长这样: ... September 7, 2026 · 3 min · chengyongru Awesome Agent Concurrency 上一次我们讨论了 multiagent system（后面我就简写成 mas 了）设计中存在的一些问题。如果还没读过，也没什么影响。anyway，我们继续在这篇文章里聊聊现代 mas 设计中的一些协议和算法。 ... August 21, 2026 · 3 min · chengyongru multiagent collaboration 问题的初步整理 最近在研究multiagent collaboration, 做了一些调查, 写一篇文章做一些总结, 这应该会是第一篇 我们先来做一些定义方面的工作, 方便后续的讨论 层级 描述 多提示词工作流 同一个模型分别扮演 planner, critic, reviewer 中央编排的专家集合 一个编排器动态选择模型, 工具或subagent 分布式协作系统 各 agent 拥有不同信息, 状态, 工具或权限, 没有单一全知节点 开放式 agent 生态 成员"
+  }
+ ]
+}

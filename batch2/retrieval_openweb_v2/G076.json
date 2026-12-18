@@ -1,0 +1,51 @@
+{
+ "id": "G076",
+ "query": "每个算法背后的推导都不打马虎眼（完整不跳步）。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T18:01:30+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GitHub - weixr18/MLAN: A Note for Machine Learning Algorithms · GitHub",
+   "url": "https://github.com/weixr18/MLAN",
+   "snippet": "# MLAN - Machine Learning Algorithm Note"
+  },
+  {
+   "title": "Draft-then-verify - LLM Infra Atlas",
+   "url": "https://llm-infra-atlas.github.io/speculative_decoding/01_draft_verify",
+   "snippet": "**Algorithm 1（Leviathan，一轮）** ——与论文伪代码同构："
+  },
+  {
+   "title": "《算法面试（全二册）》第 20 章：分支限界法和 A* 算法 | Jingze's Garden",
+   "url": "https://jingzechen.github.io/posts/algorithm-interview-ch20",
+   "snippet": "# 《算法面试（全二册）》第 20 章：分支限界法和 A\\* 算法"
+  },
+  {
+   "title": "知其所以然之永不遗忘的算法",
+   "url": "https://selfboot.cn/2015/11/03/howto_find_algorithm",
+   "snippet": "# [](#背算法与设计算法) 背算法与设计算法"
+  },
+  {
+   "title": "Proving by induction the validity of an algorithm - Nathan O'Connor",
+   "url": "https://nathanoc.github.io/Proving-by-induction-the-validity-of-an-algorithm",
+   "snippet": "This method uses induction to prove that an algorithm always produces the correct answer, if it terminates. Proofs that the algorithm terminates are usually handled separately."
+  },
+  {
+   "title": "高级数据结构与算法设计 02：从递推式到上下界 | 守株阁",
+   "url": "https://magicliang.github.io/2026/09/19/%E9%AB%98%E7%BA%A7%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E4%B8%8E%E7%AE%97%E6%B3%95%E8%AE%BE%E8%AE%A1-02-%E4%BB%8E%E9%80%92%E6%8E%A8%E5%BC%8F%E5%88%B0%E4%B8%8A%E4%B8%8B%E7%95%8C",
+   "snippet": "# 高级数据结构与算法设计 02：从递推式到上下界"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/weixr18/MLAN",
+   "status": 200,
+   "text": "GitHub - weixr18/MLAN: A Note for Machine Learning Algorithms · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} weixr18 MLAN Repository navigation Code Issues Pull requests Actions Projects Security and quality Insights More items MLAN Public Notifications You must be signed in to change notification settings Fork 10 ( 10 ) Star 119 ( 119 ) You must be signed in to star a repository About A Note for Machine Learning Algorithms Resources Readme GPL-3.0 license Activity Stars 119 stars Watchers 1 watching Forks 10 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 14 Commits 14 Commits Folders and files Name Name Last commit message Last commit date References References LICENSE LICENSE Machine-Learning-Mindmap-v1.0.png Machine-Learning-Mindmap-v1.0.png Machine_Learning_Algorithm_Note-V2.0.pdf Machine_Learning_Algorithm_Note-V2.0.pdf Online-References.txt Online-References.txt README.md README.md View all files Repository files navigation README GPL-3.0 license More items MLAN - Machine Learning Algorithm Note 机器学习算法笔记 pdf链接 @DylanWaken 对这份笔记做了一些补充和扩展，也用代码实现了其中的一些算法，可以看他的仓库 DL_Memory_Palace 总览 这份笔记收录了39个机器学习模型的66个算法. 非概率方法 部分囊括了分类/回归/聚类/降维四大任务，既包括经典的线性回归、SVM、PCA等，也包括偏冷门但理论上非常漂亮的LE、谱聚类等。 概率方法 部分既系统地介绍了概率"
+  },
+  {
+   "url": "https://llm-infra-atlas.github.io/speculative_decoding/01_draft_verify",
+   "status": 200,
+   "text": "Draft-then-verify - LLM Infra Atlas 跳转至 LLM Infra Atlas Draft-then-verify 正在初始化搜索引擎 llm-infra-atlas/llm-infra-atlas.github.io LLM Infra Atlas llm-infra-atlas/llm-infra-atlas.github.io 首页 模型与算子 模型与算子 前沿开源模型架构速览 Attention Attention 基础：Q/K/V、softmax 与 KV cache Attention 机制 Attention 机制 基础：MHA / MQA / GQA / MLA 位置编码与数值稳定 sparse 路线（一）：静态稀疏与推理期动态稀疏 sparse 路线（二）：可训练稀疏 sparse 路线（三）：DSA / CSA / HCA linear 路线（一）：三种计算形式 linear 路线（二）：衰减机制 linear 路线（三）：delta rule / DPLR linear 路线（四）：KDA 与 Kimi Linear gated attention hybrid：层比例与 NoPE YOCO 与跨层 KV FlashAttention FlashAttention IO-awareness 与 online softmax FA2：并行度与 work partitioning FA3：Hopper 上的异步化与 overlap FA4（CuTeDSL）与工程接口 Flash sparse attention Flash linear attention MoE MoE MoE 基础与关键组件 细粒度 MoE LatentMoE 训练中的负载均衡调控 Grouped GEMM DeepEP MegaMoE 多模态 多模态 术语定义 对比预训练 Encoder 经典 VLM 融合与 connector 生成器 异构与 stage 解耦 变长输入与负载均衡 冗余、显存与缓存 Residual Residual Identity skip 与 Norm 放置 Hyper-Connections / mHC Attention residuals Speculative Decoding Speculative Decoding Decode 瓶颈 Draft-then-verify Draft-then-verify 目录 1. 一轮 speculative decoding 的流程 2. 接受规则与分布不变性 2.1 单步 rejection sampling 2.2 接受率与分布重叠度 2.3 多步接受的前缀结构 3. α、γ 与期望加速 4. 实现要点 5. 算法骨架与后续分叉 Tree attention 早期 draft 方法 Multi-token prediction EAGLE DFlash / DSpark Speculative serving 训推系统 训推系统 并行策略 并行策略 DP DP Megatron DDP ZeRO 1 / 2 / 3 FSDP1 / FSDP2 TP / SP TP / SP Linear layers Transformer block Sequence parallel Overlap / tuning PP PP GPipe / 1F1B Zero bubble / DualPipe PP memory / overlap CP CP Ring attention Ulysses A2A 长文负载均衡 Megatron-LM 实现 Sparse attention CP Linear attention CP / KCP EP EP Router / preprocess Dispatch Combine / backward 系统侧负载均衡优化 训练系统 训练系统 Training overview Training loop Optimizer Checkpoint Dataloader Grad / param buffer Activation saving Memory model Other components 推理服务 推理服务 Inference / metrics Batching / chunked prefill PagedAttention / KV cache Prefix / hierarchical cache PD 分离 / KV transfer Scheduling / overlap Multimodal serving Benchmark / production DeepInfer 推理策略 后训练 后训练 Algorithm Algorithm CPT / SFT / preference PPO GRPO family On-policy distillation (OPD) System System Framework mapping Rollout-train flow Async / partial rollout Consistency / determinism Weight conversion Agentic RL 低精度 低精度 Formats / scaling DeepSeek FP8 Blackwell FP4/FP8 Agent Agent Definitions Loop / tools Classic works DeepSeek Harness Sandbox / AgentENV 底层技术 底层技术 HPC · 集群与网络 HPC · 集群与网络 GPU hardware Roofline model Scale-up / 超节点 Scale-out topology RDMA / IB verbs Collectives Reliability PyTorch PyTorch Tensor / memory layout Compute ops Autograd Distributed CUDA streams / AMP Caching allocator CUDA Graph Compile / profiler Profiling Profiling Timeline tracing Memory profiling Nsight Compute CUDA & DSL CUDA & DSL 通算融合基础 目录 1. 一轮 speculative decoding 的流程 2. 接受规则与分布不变性 2.1 单步 rejection sampling 2.2 接受率与分布重叠度 2.3 多步接受的前缀结构 3. α、γ 与期望加速 4. 实现要点 5. 算法骨架与后续分叉 01 · Draft-then-verify：无损算法核心 ¶ 本篇给出 speculative decoding 的算法不变量。后面的 Medusa / EAGLE / MTP / DFlash / DSpark 改变的是「谁"
+  }
+ ]
+}

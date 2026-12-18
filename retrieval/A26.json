@@ -1,0 +1,25 @@
+{
+ "id": "A26",
+ "query": "这张图解讲清了 JEPA 从 0% 到 100% 的全过程（i've completely explained JEPA）。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D016",
+   "url": "https://x.com/paradite_/status/2133188431689789472",
+   "score": 148.482,
+   "excerpt": "Zhu Liang on X: \"i've completely explained JEPA. how JEPA works from 0% to 100%: - basically you train an encoder (backbone) that maps inputs to embeddings, and a predictor that predicts a hidden part's embedding (I-JEPA, V-JEPA). - JEPA output is embeddings, not tokens or classes. so you add a… / X Post Log in Sign up Post Log in Sign up Zhu Liang on X: \"i've completely explained JEPA. how JEPA works from 0% to 100%: - basically you train an encoder (backbone) that maps inputs to embeddings, and a predictor that predicts a hidden part's embedding (I-JEPA, V-JEPA). - JEPA output is embeddings, not tokens or classes. so you add a head on the frozen encoder (a linear probe), or use the predictor as a world model and search actions with CEM (V-JEPA 2-AC). - to apply JEPA to llms, add a JEPA auxiliary loss during training (LLM-JEPA), or predict the answer's embedding and decode text separately (VL-JEPA).\" Conversation Log in or sign up for X See what’s happening and join the conversation Continue with phone Continue with Apple Continue with Google or Log in with username or email Relevant people Zhu Liang @ paradite_ Follow building now: frontierlog.ai built in the past: @ai_simulator @16xPrompt @16xEval What’s happening Show more Terms · Privacy · Cookies · Accessibility · Ads Info · More © 2026 X Corp. Zhu Liang @paradite_ i've completely explained JEPA. how JEPA works from 0% to"
+  },
+  {
+   "doc_id": "D000",
+   "url": "https://jepasolved.com/",
+   "score": 93.72,
+   "excerpt": "Is JEPA Solved? Junhan Sun's Claim & Open-Source Status Skip to content Is JEPA Solved ? Status The claim Open source? JEPA vs LLM JEPA models Is JEPA Solved? Not yet, as far as the public record shows. On December 13, 2026, Zhejiang University PhD student Junhan Sun posted on X : “I’ve completely solved JEPA. A new era—the multimodal era—is coming. I will open-source it.” Since then, we have found no paper, code, model weights or independent reproduction tied to the claim. This page records the evidence, links every source and shows when we last checked. We don’t judge the claim. Not yet, as far as the public record shows. On Dec 13, 2026, Junhan Sun claimed he had “completely solved JEPA”; since then, no paper, code or independent replication tied to it has appeared. Last checked 1 hr ago Last updated 2026-12-16 Current status On December 13, 2026, Junhan Sun, a PhD student at Zhejiang University, posted on X that he had “completely solved JEPA” and would open-source it. Since then, the “solved JEPA” claim, also searched as “JEPA solved”, has drawn wide attention, and the open_solved_jepa repository on GitHub appeared the next day. As of our latest check (checked 1 hr ago ), we found no paper, code or model weights tied to the claim, and no independent reproduction of it. This site is an independent tracker: it records what is public and does not judge the claim. Advertisemen"
+  },
+  {
+   "doc_id": "D001",
+   "url": "https://github.com/vanwayplus/open_solved_jepa",
+   "score": 60.971,
+   "excerpt": "sion. Dismiss alert {{ message }} vanwayplus open_solved_jepa Repository navigation Code Issues 3 ( 3 ) Pull requests Actions Projects Security and quality Insights More items open_solved_jepa Public Notifications You must be signed in to change notification settings Fork 138 ( 138 ) Star 696 ( 696 ) You must be signed in to star a repository About Open 'Solved JEPA' Resources Readme MIT license Activity Stars 696 stars Watchers 2 watching Forks 138 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 9 Commits 9 Commits Folders and files Name Name Last commit message Last commit date assets assets benchmarks benchmarks docs docs results results scripts scripts src src .gitignore .gitignore .nojekyll .nojekyll LICENSE LICENSE README.md README.md index.html index.html requirements.txt requirements.txt View all files Repository files navigation README MIT license More items open_solved_jepa Unofficial Reproduction & Empirical Audit of \"I Have Solved JEPA / Platonic INTACT\" (Zero-Template Centered CKA + Δz ) Important Unofficial Reproduction Disclaimer (非官方复现声明) : EN : This repository is NOT the original author's official code release and is unaffiliated with Junhan Sun ( @DavidSunok47 on X ). Following the viral Dec 13, 2026 X post ( \"I have completely solved JEPA. A new era—the multimodal era—is coming. I will open-source it.\" —"
+  }
+ ]
+}

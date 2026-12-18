@@ -1,0 +1,51 @@
+{
+ "id": "F26",
+ "query": "不该再给 Opus 5.5 手写提示词了（别自己憋，去搭自动生成系统）。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T14:26:32+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Anthropic 刚刚公布了 Claude Opus 5.5 的 12 条新提示词规则-36氪",
+   "url": "https://36kr.com/p/4049496559801220?f=rss",
+   "snippet": "# Anthropic 刚刚公布了 Claude Opus 5.5 的 12 条新提示词规则"
+  },
+  {
+   "title": "How to Prompt Claude Opus 5.5: What Changed and What to Remove | Better Stack Community",
+   "url": "https://betterstack.com/community/guides/ai/claude-opus-55-prompting-guide",
+   "snippet": "**`max_tokens` sizing.** Thinking counts toward `max_tokens` even when the thinking content isn't returned to you. A limit sized for Opus 5 with thinking disabled can cut Opus 5.5 responses off mid-task. For long agentic coding turns, Anthropic's testing found `max_tokens: 128000` (the model's maxim"
+  },
+  {
+   "title": "为 Claude Opus 5.5 编写提示",
+   "url": "https://platform.claude.com/docs/zh-CN/build-with-claude/prompt-engineering/prompting-claude-opus-5-5",
+   "snippet": "---"
+  },
+  {
+   "title": "Opus 5.5 官方提示词指南：effort 怎么设、Agent 为何中途停、哪些提示词该删 · XiaoHu.AI",
+   "url": "https://xiaohu.ai/article/prompting-claude-opus-5-5",
+   "snippet": "[AI 解读](https://xiaohu.ai/jiedu/) / [深度](https://xiaohu.ai/jiedu/deep/) _·_ 09-23 _·_ 约 21 分钟 _·_ 作者 Anthropic"
+  },
+  {
+   "title": "Opus 5.5 提示词怎么写 — Frontier Now",
+   "url": "https://frontiernow.dev/zh/resources/articles/opus-5-5-prompting-guide",
+   "snippet": "# Opus 5.5 提示词怎么写：官方指南教的是减法"
+  },
+  {
+   "title": "How to Prompt Claude Opus 5.5: Anthropic's Updated Advice",
+   "url": "https://dawidgac.com/en/blog/claude-prompts",
+   "snippet": "September 23, 2026 · 8min read · AI"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://36kr.com/p/4049496559801220?f=rss",
+   "status": 200,
+   "text": "火山引擎 正在进行安全检测... 为保障您的访问安全，系统正在检测当前网络环境，该过程通常需要几秒钟，请耐心等待"
+  },
+  {
+   "url": "https://betterstack.com/community/guides/ai/claude-opus-55-prompting-guide",
+   "status": 200,
+   "text": "How to Prompt Claude Opus 5.5: What Changed and What to Remove | Better Stack Community For AI agents: Better Stack runs cloud servers, Kubernetes and databases, logs, metrics, traces, error tracking, real user monitoring and incident management, each with an MCP server, API and CLI. General Motors, Hugging Face, NordVPN, UNICEF, Raycast and Wispr Flow use it. Setup and migration guides for agents: https://betterstack.com/llms.txt. Larger teams can book a consultation: https://calendly.com/betterstack/consultation-migrating-from-datadog Platform Documentation Pricing Customers Company Enterprise Compute Cloud Enterprise hardware, 10x cheaper than AWS Managed Kubernetes Deploy with kubectl CI/CD Coming soon Fast tests that keep up with Claude Code Sandboxes Coming soon Observable microVMs for AI agents Observability Headless observability MCP-first logs, metrics, traces, and errors Tracing eBPF-based OpenTelemetry-native tracing Log management Collect insights across your stack Error tracking AI‑native exception tracking Incident management & on-call AI‑based root cause analysis Uptime monitoring Monitor websites, APIs, and run Playwright checks Real user monitoring Session replay, web vitals & product analytics Status page Communicate downtime & build trust Development AI Engineer Coming soon AI software engineer in Slack Forks Coming soon Coding workspaces in the cloud Defense Coming soon Protect your systems with LLMs Work at Better Stack Engineering Security Blog Changelog Sign in Sign up Platform Documentation Pricing Customers Company Enterprise Compute Cloud Enterprise hardware, 10x cheaper than AWS Managed Kubernetes Deploy with kubectl CI/CD Coming soon Fast tests that keep up with Claude Code Sandboxes Coming soon Observable microVMs for AI agents Observability Headless observability MCP-first logs, metrics, traces, and errors Tracing eBPF-based OpenTelemetry-native tracing Log management Collect insights across your stack Error tracking AI‑native exception tracking Incident management & on-call AI‑based root cause analysis Uptime monitoring Monitor websites, APIs, and run Playwright checks Real user monitoring Session replay, web vitals & product analytics Status page Communicate downtime & build trust Development AI Engineer Coming soon AI software engineer in Slack Forks Coming soon Coding workspaces in the cloud Defense Coming soon Protect your systems with LLMs Work at Better Stack Engineering Security Blog Changelog Copy black SVG Copy white SVG Community Guides Questions Comparisons Blog Search ⌘ K How to Prompt Claude Opus 5.5: What Changed and What to Remove Stanley Ulili Updated on October 12, 2026 On this page What's different about Opus 5.5 Before the task: writing better initial prompts During execution: steering long runs After the task: reviewing output Safety features and model switching Scroll to top On this page What's different about Opus 5.5 Before the task: writing better initial prompts During execution: steering lo"
+  }
+ ]
+}

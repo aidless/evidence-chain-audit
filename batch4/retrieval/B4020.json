@@ -1,0 +1,25 @@
+{
+ "id": "B4020",
+ "query": "Google DeepMind 最新发布了一份 AI 科研报告。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D036",
+   "url": "https://www.liaocaoxuezhe.com/wiki/inside-anthropic",
+   "score": 37.792,
+   "excerpt": "的地方，在于它把一次 AI 科研发现的过程摊开了：任务怎么拆，智能体怎么分工，Claude 在思考记录里怎么一步步排除，人怎么去复核，不同代模型的复现率差多少。 只看「Claude 发现新酶」这一个标题，很容易以为 AI 已经能独立做科学发现。看完文字稿会发现，人的角色一直在：科学家派任务、做最终判断、人工核对文献、建实验室验证。 所以我更愿意把第 2 集看成一份「AI 参与科研」的过程记录。先听第 2 集，再决定要不要花 9 分钟听 Anthropic 怎么讲自己。 来源 Anthropic 官网播客页：Inside Anthropic · 2026-12-13 第 1 集「Welcome to Anthropic」官方文字稿 · 2026-12-13 第 2 集「What could AI help us discover?」官方文字稿 · 2026-12-13 Anthropic 研究文章：Claude discovers a novel enzyme system（2026-09-23 发布） · 2026-12-13 TNW 报道：那个酶本身并不新，Claude 似乎是第一个注意到相关重复序列的 · 2026-12-13 Spotify 节目页：Inside Anthropic（两集时长） · 2026-12-13 @AnthropicAI 宣布开播的 X 帖 · 2026-12-13 更新记录 2026-12-13 首次发布，12 种语言同时上线。 相关条目 MedGemma 2 的 26B 和 E4B 怎么选？ CellGemma 模型下载与单卡显存要求 Gemini Transcribe 1 转写和说话人分离时长限制 相关文章 2026 AI 年终盘点：哪家最值得订阅？附避坑攻略 最新词条 ChatGPT Skydive 开源替代：Freefall 实测比官方慢 2026-12-16 Lyria 4 怎么用：哪里能试、多少钱，和 Suno 比 2026-12-16 ChatGPT Skydive 谁能用：一周额度只够 5 小时 2026-12-15 DeepSeek-V4.1-Flash-1214：TB 4.1 从 39.2 到 61.1 2026-12-15 Kling 4.5 Preview 多少钱：官方和平台价差几倍 2026-12-15 CANOS-PST 和 CANOS-Switch 如何缓解电网拥堵？ 2026-12-13 推荐阅读 MedGemma 2 的 26B 和 E4B 怎么选？ MedGemma 2 是 Google 2026-12-03 发布的医疗开放模型，基于 Gemma 4。26B MoE 每 token 只激活约 4B，另有 E4B。下载要同意 HAI-DEF 条款，官方明确不用于直接临床决策。 CellGemma 模型下载与单卡显存要求 CellGemma 是 Google DeepMind 在 2026-12-01 开源的细胞扰动预测模型，不是聊天机器人。权重在 google/cellgemma-e4b，Apache-2.0，官方文档写 bf16 大约 18GB 显存。 Gemini Transcribe 1 转写和说话人分离时长限制 Google 2026-12-10 发布 Gemini Trans"
+  },
+  {
+   "doc_id": "D009",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026",
+   "score": 36.97,
+   "excerpt": "New research shows how scientists are using Google AI to advance discovery Skip to main content How scientists really use AI, according to new data Innovation & AI Products & platforms Company news Feed Newsletter Back Innovation & AI See all in Innovation & AI Models & Research Google DeepMind Google Research Google Labs Gemini models Quantum computing See all Products Developer tools Gemini app Gemini Notebook See all Infrastructure & cloud Global network Google Cloud See all Technology Safety & Security Health See all Learn more: Google DeepMind blog Google Research blog Google Developers blog Google Cloud blog Back Products & platforms See all in Products & platforms Products Search Maps Chrome Google Photos Google Workspace Learning & Education Shopping See all Platforms Android Google Play Wear OS See all Devices Pixel Google Nest Fitbit Chromebook Googlebook See all Learn more: Google Ads & Commerce blog Waze blog YouTube blog Back Company news See all in Company news Outreach & initiatives Creating opportunity Safety & security Google.org Public policy Sustainability Health See all Leadership Sundar Pichai, CEO More authors See all Inside Google Around the globe Life at Google See all Learn more: Google Security blog Innovation & AI Innovation & AI See all in Innovation & AI Models & Research Google DeepMind Google Research Google Labs Gemini models Quantum computing Se"
+  },
+  {
+   "doc_id": "D006",
+   "url": "https://www.theverge.com/column/841207/ai-neurips-2025",
+   "score": 33.106,
+   "excerpt": "eath Dec 10, 2025, 2:00 AM UTC Image: Google Alex Heath Alex Heath Posts from this author will be added to your daily email digest and your homepage feed. Follow See All by Alex Heath is a contributing writer and author of the Sources newsletter. This is an excerpt of Sources by Alex Heath , a newsletter about AI and the tech industry, syndicated just for The Verge subscribers once a week. Reinforcement learning (RL) is the next frontier, Google is surging, and the party scene has gotten completely out of hand. Those were the through lines from this year’s NeurIPS in San Diego. NeurIPS, or the “Conference on Neural Information Processing Systems,” started in 1987 as a purely academic affair. It has since ballooned alongside the hype around AI into a massive industry event where labs come to recruit and investors come to find the next wave of AI startups. I was regretfully unable to attend NeurIPS this year, but I still wanted to know what people were talking about on the ground in San Diego over the past week. So I asked engineers, researchers, and founders for their takeaways. The list below of responses includes Andy Konwinski, cofounder of Databricks and founder of the Laude Institute; Thomas Wolf, cofounder of Hugging Face; OpenAI’s Roon; and attendees from Meta, Waymo, Google DeepMind, Amazon, and a handful of other places. I asked everyone the same three questions: What’s"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "D07",
+ "query": "使用全球 45 家交易所、超过 120 亿条 K 线数据进行预训练。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D022",
+   "url": "https://robrief.com/en/articles/gpt-6-3-astra-96-aa-robotics-1-7-percent-six-easy-tasks",
+   "score": 26.073,
+   "excerpt": "GPT-6.3 Astra scores 96 on one robot-arm test and 1.7% on another · Robrief Skip to content Latest Topics Companies Funding Glossary About English English en 简体中文 zh 日本語 ja 한국어 ko Español es Français fr Deutsch de Português pt Latest Topics Companies Funding Glossary About Home / Embodied AI & Foundation Models / GPT-6.3 Astra scores 96 on one robot-arm test and 1.7% on another Embodied AI & Foundation Models GPT-6.3 Astra scores 96 on one robot-arm test and 1.7% on another OpenAI's Dec. 11 model set a record on Artificial Analysis's AA-Robotics and became the first to pass any trial of Robocurve's Six Easy Tasks: 2 of 120, both capping a bottle. The tests disagree because one grades simple moves with partial credit and the other grades contact-heavy chores pass or fail in six minutes. Robrief Newsroom Dec 11, 2026 · 2 min read · Sources verified Share OpenAI's GPT-6.3 Astra, released on Dec. 11, posted two robot scores within a day. On Artificial Analysis's AA-Robotics v0.1 it scored 96 , the highest the test has recorded and 17 points above GPT-6.2 Astra. On Robocurve's Six Easy Tasks it passed 2 of 120 trials, or 1.7% , Robocurve said on Dec. 12. That is the first score above zero any model has posted there; GPT-6.2 Astra and Claude Fable 5.2 had each failed all 36 of their trials. The two numbers don't contradict each other. They measure different things. AA-Robotics has a "
+  },
+  {
+   "doc_id": "D049",
+   "url": "https://developers.weixin.qq.com/minigame/introduction/commercialization/guide/ad-monetization.html",
+   "score": 24.267,
+   "excerpt": "台推出了“小游戏畅玩玩家权益”能力，长期留存的用户可以选择畅玩权益，免去广告流程，用户体验更友好。对应激励规则将对齐广告流水，享受现金+广告金的激励分成。能力详情可点击： 微信小游戏-畅玩权益能力 。\u0005 自2026年8月20日开始，开发者可享受以下激励模式： 继续鼓励优质内容，长线激励模式延长到180天 ：根据自身产品的特点，选择注册用户“30天激励40%”或“180天激励35%”的方案； 更稳定的激励收益 ：激励的用户时长要求由“当天在游戏内活跃时长>5min”修改为“历史累计在游戏内活跃时长>3min”。 【买量场景激励】 1. 主要收入为IAA的游戏 游戏定义： 内购流水/（内购+广告流水）＜30% 的游戏 每日判断该游戏过去7天数据条件。如果出现此前内购比例高，后7天内购比例又降低，游戏定义会随之更新。例： 买量场景定义： 腾讯广告&外部应用，排除CPS场景 买量场景-注册激励： 通过买量场景注册，且累计活跃时长＞3min的用户。提供两种激励方案，开发者可根据自身游戏生命周期、运营特点，选择更契合自己的方案： 【选项一 轻中度激励】：激励1-30天广告流水的40% 【选项二 长线激励】：激励1-180天广告流水的35% 买量场景-回流激励： 通过买量场景回流的>45日的流失用户，且历史累计活跃时长＞3min的用户，享受等同于注册激励的权益 如游戏选择【选项一轻中度激励】方案，当召回>45日回流用户时，激励该回流用户1-30天广告流水40%的激励金 2. 混合变现游戏 游戏定义： 内购流水/（内购+广告流水）≥30% 的游戏 买量场景定义： 腾讯广告，排除CPS场景 买量场景-注册激励： 通过买量场景注册，且活跃时长＞5min的用户，激励1-30天广告流水的40% 买量场景-回流激励： 通过买量场景回流的>45日的流失用户，且活跃时长＞5min的用户，享受等同于注册激励的权益，激励1-30天广告流水的40% 【加热与CPS场景激励】 场景定义： 视频号加热场景、CPS视频号小任务场景、CPS视频号直播推游戏场景 注册激励： 通过以上场景注册，且累计活跃时长＞3min的用户，对齐买量场景提供两种激励方案，开发者可根据自身游戏生命周期、运营特点，选择更契合自己的方案： 【选项一 轻中度激励】：激励1-30天广告流水的40% 【选项二 长线激励】：激励1-180天广告流水的35% 【广告金通用规则】 适用范围：激励广告金支持转给流量主注册主体下的所有小游戏广告主账户（对应小游戏需开通流量主功能），转入后可用于除合约广告外的其他广告投放。 发放时间：激励广告金 T+2 结算发放。 使用时效：每个结算周期发放的广告金，在 365 天内使用，期限内未使用的广告金将失效。 当有多个条件命中同一位用户时，遵循最新的染色判定： 如：用户在9.1日注册，享受1-180天35%注册激励，后续超过45天不活跃，并于11.1日回流，此时注册激励已过61天，还剩119天。但因重新染色为回流用户，则从第1天开始计，享受1-180天35%回流激励 其他说明：以上流量主广告金激励，对遵守法律规定、遵守平台\"公平\"、\"共赢\"原则的所有小游戏生效，如出现以下情形，平台有权收回： 存在侵权、涉赌、色情、欺诈等违规表现，平台有合理理由认为涉嫌违反法律法规的情形。 不遵守 一、原则及相关"
+  },
+  {
+   "doc_id": "D027",
+   "url": "https://www.apideck.com/blog/computer-use-agent-vs-api",
+   "score": 19.183,
+   "excerpt": "o that of the same model\" in the old feature. It publishes no success rate, and all three speed numbers come from OpenAI's own tests. The benchmark itself shows how much is left to solve. OSWorld 2.0 , of which 2.1 is a bug-fix release, has 108 long workflows that annotators estimate take a person a median of about 1.6 hours each. Kaggle's OSWorld 2.1 leaderboard showed the best model fully completing 44.8% of tasks in December 2026, with a margin of roughly 9 points either way. The OSWorld 2.0 paper explains the misses with failures that a faster click loop does not touch: agents \"lose track of constraints\" and \"guess rather than ask the user.\" Skydive runs on one person's Mac Skydive needs macOS 26 or later and two macOS permissions, Screen Recording and Accessibility, before it can see the screen and click. At launch it is available to ChatGPT Pro users outside the EEA, the UK and Switzerland, and to Business Premium seats everywhere. The time is capped: a Pro 100 plan buys 5 hours a week if you spend the whole allowance on Skydive, and Pro 500 buys 25 hours at Default speed or 2.7 hours at Fastest. After that, the Help Center says Skydive charges 50 credits per minute at Default. OpenAI's student offer values 2,500 credits at $100, which puts a paid hour near $120 at Default, and OpenAI says credit prices vary by plan and region. The control model is built for a person sitt"
+  }
+ ]
+}

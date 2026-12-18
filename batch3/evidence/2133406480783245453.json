@@ -1,0 +1,57 @@
+{
+ "tweet_id": "2133406480783245453",
+ "screen": "CommunismHaruh1",
+ "query": "读研最恐怖的事情，莫过于辛辛苦苦做了半年实验，导师来了一句：  “那你这个东西的创新点在哪里？”  香港科技大学（广州）骆昱宇老师团队，直接把科研选题评估做成了一个 AI Skill。  叫 Idea Evaluator，所在项目 GitHub 已有 15K ⭐。  把你脑子里还没成型的科研 Idea 丢给它，它可以帮你：  • https://t.co/tv7pC12VvE",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T22:56:42+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GitHub - HKUSTDial/Supervisor-Skills: 将博导十年科研经验炼化为可直接调用的 AI 技能。从 Idea 构思到论文投稿，你的 AI 科研副导师。 · GitHub",
+   "url": "https://github.com/HKUSTDial/Supervisor-Skills",
+   "snippet": "## 为什么做这个项目？"
+  },
+  {
+   "title": "GitHub - BrucejiY/supervisor-skills: 将博导十年科研经验炼化为可直接调用的 AI 技能。从 Idea 构思到论文投稿，你的 AI 科研副导师。 · GitHub",
+   "url": "https://github.com/BrucejiY/supervisor-skills",
+   "snippet": "## 📰 News"
+  },
+  {
+   "title": "HKUSTDial/Supervisor-Skills/skills/idea-evaluator/SKILL.md",
+   "url": "https://github.com/HKUSTDial/Supervisor-Skills/blob/main/skills/idea-evaluator/SKILL.md",
+   "snippet": "# Idea Evaluator"
+  },
+  {
+   "title": "分享一个蒸馏了顶级博导经验的科研skill，学术孤儿有救了 - 知乎",
+   "url": "https://zhuanlan.zhihu.com/p/2086080241240373152",
+   "snippet": "分享一个蒸馏了顶级博导经验的科研skill，学术孤儿有救了"
+  },
+  {
+   "title": "GitHub - laohu-aiskills/HKUSTDial-Supervisor-Skills: 将博导十年科研经验炼化为可直接调用的 AI 技能。从 Idea 构思到论文投稿，你的 AI 科研副导师。 · GitHub",
+   "url": "https://github.com/laohu-aiskills/HKUSTDial-Supervisor-Skills",
+   "snippet": "# Supervisor-Skills: 将博导十年科研经验，炼化为你的 AI 副导师。"
+  },
+  {
+   "title": "蒸馏博导科研经验！港科大骆昱宇老师开源Supervisor-Skills，NeurIPS投稿前一键评审",
+   "url": "https://aiorang.com/article/kOmOhQB.html",
+   "snippet": "2026-04-28 09:56:00"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/HKUSTDial/Supervisor-Skills",
+   "status": 200,
+   "text": "GitHub - HKUSTDial/Supervisor-Skills: 将博导十年科研经验炼化为可直接调用的 AI 技能。从 Idea 构思到论文投稿，你的 AI 科研副导师。 · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} HKUSTDial Supervisor-Skills Repository navigation Code Issues 2 ( 2 ) Pull requests 3 ( 3 ) Actions Projects Security and quality Insights More items Supervisor-Skills Public Notifications You must be signed in to change notification settings Fork 898 ( 898 ) Star 15.1k ( 15.1k ) You must be signed in to star a repository About 将博导十年科研经验炼化为可直接调用的 AI 技能。从 Idea 构思到论文投稿，你的 AI 科研副导师。 Topics ai-research ai-researcher awesome awesome-list phd-research research-skills skills vibe-research Resources Readme License Contributing Contributing Activity Custom properties Stars 15.1k stars Watchers 38 watching Forks 898 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 89 Commits 89 Commits Folders and files Name Name Last commit message Last commit date .github/ workflows .github/ workflows assets assets handbook-en handbook-en handbook handbook others others scripts scripts skills skills .gitignore .gitignore CHANGELOG.md CHANGELOG.md CONTRIBUTING.md CONTRIBUTING.md LICENSE LICENSE README.en.md README.en.md README.md README.md llms.txt llms.txt requirements-lint.txt require"
+  },
+  {
+   "url": "https://github.com/BrucejiY/supervisor-skills",
+   "status": 200,
+   "text": "GitHub - BrucejiY/supervisor-skills: 将博导十年科研经验炼化为可直接调用的 AI 技能。从 Idea 构思到论文投稿，你的 AI 科研副导师。 · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} BrucejiY supervisor-skills Repository navigation Code Pull requests Actions Projects Security and quality Insights More items supervisor-skills Public forked from HKUSTDial / Supervisor-Skills Notifications You must be signed in to change notification settings Fork 0 ( 0 ) Star 1 ( 1 ) You must be signed in to star a repository About 将博导十年科研经验炼化为可直接调用的 AI 技能。从 Idea 构思到论文投稿，你的 AI 科研副导师。 Resources Readme License Contributing Contributing Activity Stars 1 star Watchers 0 watching Forks 0 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 61 Commits 61 Commits Folders and files Name Name Last commit message Last commit date .github/ workflows .github/ workflows assets assets handbook-en handbook-en handbook handbook scripts scripts skills skills .gitignore .gitignore CHANGELOG.md CHANGELOG.md CONTRIBUTING.md CONTRIBUTING.md LICENSE LICENSE README.en.md README.en.md README.md README.md llms.txt llms.txt requirements-lint.txt requirements-lint.txt View all files Repository files navigation README Contributing License More items Supervisor-Skills: 将博导十年科研经验，炼化为你的 AI 副导师。"
+  },
+  {
+   "url": "https://github.com/HKUSTDial/Supervisor-Skills/blob/main/skills/idea-evaluator/SKILL.md",
+   "status": 200,
+   "text": "Supervisor-Skills/skills/idea-evaluator/SKILL.md at main · HKUSTDial/Supervisor-Skills · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} HKUSTDial Supervisor-Skills Repository navigation Code Issues 2 ( 2 ) Pull requests 3 ( 3 ) Actions Projects Security and quality Insights More items Files Expand file tree main Breadcrumbs Supervisor-Skills / skills / idea-evaluator / SKILL.md Copy path Blame More file actions Blame More file actions Latest commit History History History 338 lines (272 loc) · 13.8 KB main Breadcrumbs Supervisor-Skills / skills / idea-evaluator / SKILL.md Copy path Top File metadata and controls Preview Code Blame 338 lines (272 loc) · 13.8 KB Raw Copy raw file Download raw file Outline Edit and raw actions name idea-evaluator description Evaluates a preliminary research idea against a five-dimension framework (Higher, Faster, Stronger, Cheaper, Broader) plus idea-lifecycle and student-capability matching, paradigm-shift probing, and a fatal-flaws audit. Returns a reviewer-style verdict; non-STEM ideas route to substitute frameworks. Use when the user has a draft research idea and asks whether it is worth pursuing, asks to 'evaluate this idea', 'score this idea', 'assess feasibility', 'novelty check', 'is this a good research direction"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "G050",
+ "query": "SparkyFitness 是一个可以自己搭（self-hosted）的健康管理平台。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D018",
+   "url": "https://github.com/CodeWithCJ/SparkyFitness",
+   "score": 70.856,
+   "excerpt": "ess Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} CodeWithCJ SparkyFitness Repository navigation Code Issues 144 ( 144 ) Pull requests 20 ( 20 ) Discussions Actions Projects Wiki Security and quality 16 ( 16 ) Insights More items SparkyFitness Public Notifications You must be signed in to change notification settings Fork 543 ( 543 ) Star 7.4k ( 7.4k ) You must be signed in to star a repository About SparkyFitness: Built for Families. Powered by AI. Track food, fitness, water, and health — together. codewithcj.github.io/SparkyFitness/ Topics ai artificial-intelligence fitness fitness-app fitness-tracker health health-coaching healthcheck self-hosted selfhosted Resources Readme License Code of conduct Code of conduct Contributin"
+  },
+  {
+   "doc_id": "D001",
+   "url": "https://github.com/KKKKhazix/khazix-skills",
+   "score": 15.603,
+   "excerpt": "样的。 想直接下压缩包或看历史版本，去 Releases 。有些第三方市场同步慢，或者会漏掉里面的脚本和资料，完整版都以这个仓库和 Release 为准。 顺带说一句，以前老教程里提过的 skill-manage ／自演进管理器三件套不在这里分发，现在维护的就是下面这七个。 ✨ Skills 🎭 agent-cast（多模型协作） \"别让一个模型自己写、自己审、自己拍板。需要时叫另一个模型过来配合，最终决定权还在你正在用的主助手手里。\" 让你正在用的 AI 编程助手，随时调用电脑上装的其他 AI 工具过来配合：一起独立出方案、帮忙挑毛病、接一块活在独立目录里写，或者改完代码审一遍。你只管开口，找谁、怎么交代、回来怎么核实，主助手自己会办妥。 平时怎么用 “这个方案也让 Gemini 独立出一份”：各出各的思路，主助手核对完合出一份给你 “让 GPT 看看我的方案”：帮忙查查漏洞和风险，说说换它会怎么做 “这块交给 Codex 来做”：给它一个干净的独立副本干活，不碰当前文件，验收没问题再合进来 “让 GPT 审一下刚才的改动”：自动带上未提交改动和新建文件，按轻重列出问题，主助手回代码核实后再处理 “问问 Gemini 怎么看”：卡壳或拿不准时听听另一个模型的意见；点两个模型就会并行独立看、互不干扰 开箱即用，随时扩展 只需 Python 3.9+，零外部依赖。首次自动扫描本机已安装的命令行工具，用到谁直接叫就行，无需提前折腾。 内置 15 个工具的自动识别：Codex、Claude Code、Antigravity、智谱 ZCode、OpenClaw，以及通过 ACP 协议接入的 Gemini CLI、Grok Build（原 Cursor）、OpenCode、Hermes Agent、pi、DeepSeek Harness、CodeBuddy、Qwen Code、Kimi Code、MiniMax Code。 默认设置随时能调（换模型、改思考深度、换优先顺序），也支持自定义自己的场景，或者把你自己的 Agent 接进来做二次开发。 几点说明 macOS / Linux / Windows 都能用（需要 Python 3.9+）：15 个工具都在 macOS 上实机跑通过，Windows 和 Linux 已做跨平台适配并过了三端测试；注意要叫来配合的工具必须先装好命令行版并登录，光有网页版不行。 只读场景靠提示约束加事后比对目录，不是系统级的硬隔离， 别拿它去审来历不明的外部代码或陌生仓库 。 配置存在 ~/.config/agent-cast/ ，多个助手共用一份，里面不存任何密钥。 → SKILL.md · 详细说明 · 自定义与二次开发 🧭 leader（领导） \"你说让测试变绿，最省力的办法不是修代码，是把测试删了。\" 它只解决一件事：帮你定义目标。 把你脑子里那句模模糊糊、自己都还没想清楚的需求，变成一份目标任务书——粘进目标模式（Claude Code 和 Codex 都是 /goal ）就能让 AI 独立跑几个小时到完成。你全程只做一次复制粘贴。 为什么是「目标」 人和 AI 的协作单位一直在变大：过去是一轮对话，后来是一个任务，2026 年的今天是一个目标——你给它一个目标，它自己拆任务、自己调工具、自己验证、失败自己重试，跑一整夜"
+  },
+  {
+   "doc_id": "D036",
+   "url": "https://github.com/gyf2026/zhao-yang-mao",
+   "score": 11.536,
+   "excerpt": "我找 XX 的好价 / 看看 XX 现在买划不划算\" 多站搜索 + 历史价核对 + 券后到手价，给带链接的结论 关注清单巡查 说\"扫一轮\" 读 watchlist.md ，逐品类搜，命中即报 定时巡检 挂个定时任务 走完整流程，只输出推送正文；没货就一个字不发 门槛是硬的 ，判的不是\"便不便宜\"，而是**\"这一单对这个商品而言，是不是此刻的最优解\"**： 关注清单命中且价格到位 ：到你的目标价，或不高于历史最低价 历史最优 ：明确标注\"历史低价 / 绝对值 / 新低\"且省得够（省 ≥50% 或单件 ≥100 元），或核对过历史价格曲线确认是最低 大幅让利 ：券后比常卖价省 ≥50%，且不靠凑单、拉人、开会员才成立 错价 / bug 价 ：标价与商品明显不符——罕见，但遇到必抓 凑单才省几十块的、纸巾零食小额捡漏的、券后 1–10 元的、票数 <20 的新爆料—— 一律不推 。 \"最佳\"要经得起追问 ：报的时候得说清比什么价最优（历史最低？全网最低？比常卖价低多少）、凭什么这么说（页面标注 / 历史价格曲线 / 台账里记的价）。 说不出比较基准的\"便宜\"，不算好价。 即使有好几条都过了门槛，也不是全推： 一轮最多 3 条、单品类最多 2 条 ，按「关注清单 > 确证最低价 > 错价 > 省额 > 新低标注 > 值率」排序，发布超过 12 小时的不进候选。这部分由 scripts/pick.py 执行，同输入必得同输出。 它扫的不是一个频道 很多人以为看「精选」就够了。实测不是： 精选只是全部好价的人工子集 。同一时刻对比，首页 65%、排行榜 78% 的条目在精选里根本找不到，商城页和海淘页更是 100% 不重合。 所以主力源是 faxian.smzdm.com （全部好价，默认最新、可翻页、可按品类筛），精选用来看值 / 不值票数做质量旁证，白菜、优惠券、海淘、商城页按需补。 盯着一个子集，等于漏掉三分之二。 定时巡检前，先满足这三个条件 开着定时任务却什么都没收到？九成是下面三条里断了一条。 任务不会报错，它会静默跳过。 1. 电脑不能关机、不能睡眠 一旦休眠，这一轮扫描就不会执行 ——睡眠时进程冻结、网络断开，浏览器和脚本都起不来，而且 不会醒来补跑 ，只是白白错过这一轮。不是\"晚点再扫\"，是这一轮直接没了。 系统 必做设置 macOS 插电源、别合盖（ 笔记本合盖默认必睡 ）；需要长时间守候可挂 caffeinate -dimsu Windows 电源计划「接通电源时进入睡眠」设为 从不 ；「关闭盖子时」设为 不采取任何操作 ；网卡电源管理里取消「允许计算机关闭此设备以节约电源」 2. 代理软件要保持运行 （Clash / v2rayN 等），否则 X、Slickdeals、DealMoon 全部拉不到；建议设开机自启。 3. 登录态会过期，但你的密码不经手 。登录是你在浏览器窗口里自己扫码/输验证码完成的；技能只在登录成功后导出 cookie 存在本机，下次用 cookie 免登。识别到登录墙会跳过本轮、不推半成品，并在下次成功运行时提醒你重新登录。 排班建议 ：每 2 小时一轮、只跑 08:00–23:00。好价通常几小时就被抢完，过密只增加风控风险；夜间没有新爆料。大促日可临时调到 1 小时。 但 不同源更新速度差很多，别用一个频率套所有"
+  }
+ ]
+}

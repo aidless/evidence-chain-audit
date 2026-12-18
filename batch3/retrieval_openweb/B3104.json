@@ -1,0 +1,51 @@
+{
+ "id": "B3104",
+ "query": "论文的核心结论是：现在大模型用的「预测下一个词（Next-token）」，在数学上本质就是用「劣质视角」（单篇文档切片）来训练。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:30:05+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "The Pitfalls of Next-Token Prediction",
+   "url": "https://proceedings.mlr.press/v235/bachmann24a.html",
+   "snippet": "# The Pitfalls of Next-Token Prediction"
+  },
+  {
+   "title": "Are LLMs Just Next Token Predictors? - by Derek Shiller",
+   "url": "https://transitionalforms.substack.com/p/are-llms-just-next-token-predictors",
+   "snippet": "## **The Gradient Flow Story**"
+  },
+  {
+   "title": "Topic 2A: What Next-Token Prediction Learns 1 Next-Token Prediction and Document Likelihood",
+   "url": "https://www.surbhigoel.com/assets/files/cis6200/topic2A.pdf",
+   "snippet": "In previous lectures, we studied what a learner can generate from valid examples and why a model that tries to reproduce their frequencies may still hallucinate. Here we study the objec- tive used to fit those frequencies. _What does learning to predict the next token tell us about the probabilities"
+  },
+  {
+   "title": "Tracing LLM Behavior to the Training Data with Empirical Next-Token Distributions",
+   "url": "https://arxiv.org/html/2607.14306v2",
+   "snippet": "arXiv:2607.14306v2 [cs.AI] 01 Aug 2026"
+  },
+  {
+   "title": "The pitfalls of next-token prediction | Proceedings of the 41st International Conference on Machine Learning",
+   "url": "https://dl.acm.org/doi/10.5555/3692070.3692161",
+   "snippet": "## Abstract"
+  },
+  {
+   "title": "Provable Long-Range Benefits of Next-Token Prediction",
+   "url": "https://arxiv.org/html/2512.07818",
+   "snippet": "arXiv:2512.07818v1 [cs.LG] 08 Dec 2025"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://proceedings.mlr.press/v235/bachmann24a.html",
+   "status": 200,
+   "text": "The Pitfalls of Next-Token Prediction Proceedings of Machine Learning Research Volume 235 JMLR DMLR TMLR MLOSS FAQ Submission Format [ edit ] The Pitfalls of Next-Token Prediction Gregor Bachmann, Vaishnavh Nagarajan Proceedings of the 41st International Conference on Machine Learning , PMLR 235:2296-2318, 2024. Abstract Can a mere next-token predictor faithfully model human thinking? Our work is aimed at crystallizing this intuitive concern, which is currently fragmented in the literature. First, we emphasize isolating the two phases of next-token prediction that are often conflated: autoregression during inference vs. teacher-forcing during training. We argue that the previously-identified problem of \"exponential error accumulation\" is a symptom of autoregressive inference. But more concerningly, we identify that teacher-forcing can let the model fit the training data by cheating, causing total in-distribution failure. We design a minimal planning task where empirically both the Transformer and the Mamba architecture fail in this manner - remarkably, despite the task being easy to learn. Overall, our work consolidates these and other essential arguments surrounding next-token prediction. We hope this effort can ground future discussions and inspire explorations beyond the next-token prediction paradigm. Cite this Paper BibTeX @InProceedings{pmlr-v235-bachmann24a, title = {The Pitfalls of Next-Token Prediction}, author = {Bachmann, Gregor and Nagarajan, Vaishnavh}, booktitle = {Proceedings of the 41st International Conference on Machine Learning}, pages = {2296--2318}, year = {2024}, editor = {Salakhutdinov, Ruslan and Kolter, Zico and Heller, Katherine and Weller, Adrian and Oliver, Nuria and Scarlett, Jonathan and Berkenkamp, Felix}, volume = {235}, series = {Proceedings of Machine Learning Research}, month = {21--27 Jul}, publisher = {PMLR}, pdf = {https://raw.githubusercontent.com/mlresearch/v235/main/assets/bachmann24a/bachmann24a.pdf}, url = {https://proceedings.mlr.press/v235/bachmann24a.html}, abstract = {Can a mere next-token predictor faithfully model human thinking? Our work is aimed at crystallizing this intuitive concern, which is currently fragmented in the literature. First, we emphasize isolating the two phases of next-token prediction that are often conflated: autoregression during inference vs. teacher-forcing during training. We argue that the previously-identified problem of \"exponential error accumulation\" is a symptom of autoregressive inference. But more concerningly, we identify that teacher-forcing can let the model fit the training data by cheating, causing total in-distribution failure. We design a minimal planning task where empirically both the Transformer and the Mamba architecture fail in this manner - remarkably, despite the task being easy to learn. Overall, our work consolidates these and other essential arguments surrounding next-token prediction. We hope this effort can ground future discussions and inspire ex"
+  },
+  {
+   "url": "https://transitionalforms.substack.com/p/are-llms-just-next-token-predictors",
+   "status": 200,
+   "text": "Are LLMs Just Next Token Predictors? - by Derek Shiller Derek’s Substack Subscribe Sign in Are LLMs Just Next Token Predictors? Derek Shiller Oct 28, 2025 3 Share It is a common refrain that large language models are trained to “predict the next token.” I take this to mean that LLMs are built to be short-sighted: they’re focused only on the next token, and insofar as they consider the possible directions of future text, it is just to be better at predicting the very next token. Moreover, all of their internal mechanisms are constructed in pursuit of this goal. This idea is often challenged when it is applied to RL post-trained models. Reinforcement learning training gives them more of a clear signal from the long-term course of text. A whole chain of text can be evaluated at once, depending on how well it turns out. But I’ve never heard the next-token-prediction framing challenged for base pre-trained models. A superficial look at the training process may make this seem obvious that base LLMs can only be next token predictors, but the full story seems to me to be more complicated. The Gradient Flow Story LLM models are unquestionably trained, at least in part, to be better at producing outputs that are similar to input text. This is a form of prediction. During the first stage of training, their parameters are set through a random initialization of values and run through a long process of continual adjustment so that their outputs serve as good predictions. The pretraining phase contains training on existing (ideally human-written) text documents. When trained on a document, the document text is converted into numerical tokens, and the model is run on every token in that document at once. It produces as outputs probability distributions for each token at each point. The loss of a model’s output token probability distributions is computed by comparing the output of the model after each token against the actual next token in the document. We can see how parameters contribute to the final prediction, and how they would have contributed had they been a bit different. That signal loss is then used to change parameter values in whatever direction would have helped make the outputs a better prediction. Training on a document. Each token is fed into the model at once, and text continuation predictions are generated. The loss from each prediction is treated as a signal for how the model should have worked at each token. LLMs are hierarchical. Loss is projected backward through the parameters, such that every parameter that contributed to the output stands open to be modified. When you backpropagate through a transformer, the gradient from that final token prediction flows both down layers and backward through attention mechanisms to the computations performed on previous tokens. Attention creates a dense graph of connections: every token attends to many previous tokens, so gradients flow from each position back to everything it paid attention to, and pote"
+  }
+ ]
+}

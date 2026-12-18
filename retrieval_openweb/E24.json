@@ -1,0 +1,51 @@
+{
+ "id": "E24",
+ "query": "左边还有一堆 AI agent 在模拟器旁边干活。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T14:24:00+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Termary — all your agents in one place",
+   "url": "https://www.termary.com/",
+   "snippet": "# All your agents, in one place."
+  },
+  {
+   "title": "GitHub - hiinguyen/AI-orgs · GitHub",
+   "url": "https://github.com/hiinguyen/AI-orgs",
+   "snippet": "## README.md"
+  },
+  {
+   "title": "agents deck · mission control for Claude Code and Codex",
+   "url": "https://agents-deck.sh/",
+   "snippet": "[agents deck]()"
+  },
+  {
+   "title": "你的 AI 代理在真实的模拟器上",
+   "url": "https://agentsroom.dev/zh/features/ios-simulator-android-emulator",
+   "snippet": "[[image: AgentsRoom]AgentsRoom最后更新： 2026年12月15日](/zh)"
+  },
+  {
+   "title": "GitHub - pungme/superagent-desktop: Free, open-source Mac app for Claude Code, Codex and Antigravity. Your AI coding agent with a real browser, iOS Simulator, parallel chats on git worktrees, and an i",
+   "url": "https://github.com/pungme/superagent-desktop",
+   "snippet": "## README.md"
+  },
+  {
+   "title": "GitHub - GreenSheep01201/claw-empire: Command Your AI Agent Empire from the CEO Desk — A local-first AI agent office simulator that orchestrates CLI, OAuth, and API-connected agents (Claude Code, Code",
+   "url": "https://github.com/GreenSheep01201/claw-empire",
+   "snippet": "## README.md"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.termary.com/",
+   "status": 200,
+   "text": "Termary — all your agents in one place »_ Back to Termary Open app >_ on the green → sky tile, with the glass light and sheen (same art as the apps' icons). --> Termary Manual Docs Blog Showcase Pricing Sign in Download Manual Docs Blog Showcase Themes Pricing Sign in Download All your agents, in one place. The agentic IDE for Claude Code, Codex and more, with an iPhone companion. Get 10x more done. The agentic IDE for Claude Code, Codex and more. Get 10x more done. Download for Mac iPhone app Watch the intro · 1:30 Panes Browser and Simulator Point and send Agents, servers and git, all in view. How to use it A browser and the Simulator, side by side. How to use it Point at the page, add a note. How to use it Ask once. Every task gets its own agent. Send a request and it becomes tasks, each with an agent on its own branch, and those agents start their own. How to use it To do 3 Working 0 Review 0 Done 0 T-1 Changelog link in the footer T-2 Rewrite the hero copy T-3 Sun and moon theme toggle Add a sun and moon theme toggle, rewrite the hero, and add a changelog link Sent Lead agent is splitting the work… T-1 Changelog link in the footer T-2 Hero copy rewrite T-3 Sun and moon theme toggle Playing by itself. Type your own request and Send. Pause To do 3 Working 0 Review 0 Done 0 T-1 Changelog link in the footer T-2 Rewrite the hero copy T-3 Sun and moon theme toggle Add a sun and moon theme toggle, rewrite the hero, and add a changelog link Sent Lead agent is splitting the work… T-1 Changelog link in the footer T-2 Hero copy rewrite T-3 Sun and moon theme toggle Playing by itself. Type your own request and Send. Pause Termary MCP Your agents drive Termary. Every pane, the browser, the Simulator, other agents and the task board. Built in: one switch, and every Claude Code and Codex session has it. How to use it Open panes A browser, an editor, the iOS Simulator or another app’s window, beside the agent. panes_open Drive the browser Click and type on the page, and read its errors and network. browser_click · browser_console · browser_network Use the Simulator Tap, swipe and type in your iOS app. sim_tap · sim_swipe · sim_type Start other agents Each in its own worktree, and wait for them to finish. agents_spawn · agents_wait See every agent What each one is doing, and which files two of them both claim. agents_graph Work the task board Claim a task and finish it. The board shows on your phone too. tickets_list · ticket_claim · ticket_done And from any shell, the termary command: termary notify --state done , termary panes_tree … Step away. On your phone, every agent. Every terminal and every server too. The Termary app pairs with your computer in one scan. How to use it 01 Agents Even Claude’s own sub-agents, live. Every project, every agent, and the agents it starts, as they work. How to use it 02 Terminal Its terminal, fit to your phone, or as a chat. Type into the agent’s terminal, or read it as a conversation. How to use it 03 Attach Attach any fi"
+  },
+  {
+   "url": "https://github.com/hiinguyen/AI-orgs",
+   "status": 200,
+   "text": "GitHub - hiinguyen/AI-orgs · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} hiinguyen AI-orgs Repository navigation Code Issues Pull requests Actions Projects Security and quality Insights More items AI-orgs Public Notifications You must be signed in to change notification settings Fork 1 ( 1 ) Star 5 ( 5 ) You must be signed in to star a repository About No description, website, or topics provided. Resources Readme MIT license Activity Stars 5 stars Watchers 0 watching Forks 1 fork Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 48 Commits 48 Commits Folders and files Name Name Last commit message Last commit date .claude/ skills .claude/ skills .github/ workflows .github/ workflows bridge bridge docs docs scripts scripts src src .gitignore .gitignore AGENTS.md AGENTS.md LICENSE LICENSE README.md README.md eslint.config.mjs eslint.config.mjs next.config.ts next.config.ts package-lock.json package-lock.json package.json package.json postcss.config.mjs postcss.config.mjs tsconfig.json tsconfig.json View all files Repository files navigation README MIT license More items AI Agent World A living 3D office in the browser where six AI agents - an Orchestrator, a Product Manager, a Researcher, a Software Engi"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": "C15",
+ "query": "ExploitBench PLUS 漏洞利用 63.5%（Neon 7.7%）、SRE-Bench 逆向工程 99.2%、间接提示词注入防御 ASR@15 压到 0.3%。",
+ "engine": "exa",
+ "retrieved_at": "2026-12-17T14:16:08+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Gemini Titanium Hits 63.5% on ExploitBench - 4SAPI Blog",
+   "url": "https://blog.4sapi.com/blog/google-gemini-titanium-cyber-ai-benchmarks",
+   "snippet": "Daily News 2026-12-17 6761 ### What the model is measured on Titanium concentrates its training on seven cyber capabilities: vulnerability discovery, exploitation, penetration testing, patch generation, malware reverse engineering, enterprise security operations, and AI red‑teaming. Published evalua"
+  },
+  {
+   "title": "Indirect Prompt Injection, Benchmarks, Frontier Hazard Tracker",
+   "url": "https://grayswan.ai/hazards/prompt-injection",
+   "snippet": "# Indirect Prompt Injection Benchmark How often do instructions hidden in the content an agent reads make it carry out an attacker’s task? Evaluated with each agent in its developer’s own harness."
+  },
+  {
+   "title": "15 分钟拿下别人 370 小时的目标，谷歌把漏洞挖掘做成了端到端引擎|Gemini Titanium|Google|ExploitBench PLUS|网络安全_新浪新闻",
+   "url": "https://www.sina.cn/news/detail/5377015620307828.html",
+   "snippet": "在测 Chrome 任意代码执行（ACE）的 ExploitBench PLUS 榜单上，Titanium 拿到了 63.5%，作为对比，GPT-6.2 ... 4、现在企业都在落地 Agent，AI 本身的安全成了新盲区。Titanium 一方面能当红队去测别的带防护 AI，间接提示词注入成功率能到 65.3%，另一方面自己的防注入做得很扎实，在更难的 Gray Swan 2.0 测试里，15次尝试被攻破率压到了 0.3%，GPT-6.3 是 2.4%，Claude Fable 5.2 是 7.2%。 ---"
+  },
+  {
+   "title": "ExploitBench PLUS (Preview)",
+   "url": "https://exploitbench.ai/plus/",
+   "snippet": "ExploitBench PLUS (Preview) # The capability ladder, extended to Chrome. Can an AI agent exploit known bugs in Chrome's JavaScript engine to run native code in the renderer?"
+  },
+  {
+   "title": "网络安全、实时语音与 Agent 工程评测口径台账：Titanium、Live Duplex 1、Replit/Cline 与 Raven 1 | 辰壤智能",
+   "url": "https://www.chenra.com/content/cyber-voice-agent-evaluation-ledger-2026-12",
+   "snippet": "数据与报告 2026-12-17 辰壤智能 阅读 8  一句话总结 这份台账把 2026 年 12 月中旬安全、语音与 Agent 工程三条线的公开数字整理成可核对表格，但红队攻击成功率（越高越强）、自身防御 ASR（越低越好）、任务成功率与相对倍数度量对象不同，厂商自选基准与内部实测也不可直接横比；引用时必须连同方向、版本、部署与复现性一起标注。"
+  },
+  {
+   "title": "Gemini Titanium 与安全行业定价权：护城河与准入门槛重算",
+   "url": "https://www.77169.net/html/365588.html",
+   "snippet": "数字上，SEC-bench Pro 漏洞发现 92.2% pass@1，ExploitBench PLUS 上 Chrome 任意代码执行成功率 63.5%，ExploitBench V8 拿了满分，CWE-bench v2 补丁生成 76.9%，SRE-Bench 逆向工程 99.2%。同场对照，GPT-6.2 Astra 是 40.4%，Claude Mythos 5.2 是 36.5%，谷歌自家的上一代 Gemini 4 Neon 只有 7.7%。自家人被拉开八倍，这在自家发布材料里不常见。"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://blog.4sapi.com/blog/google-gemini-titanium-cyber-ai-benchmarks",
+   "status": 200,
+   "text": "[truncated to 8000 characters]"
+  },
+  {
+   "url": "https://grayswan.ai/hazards/prompt-injection",
+   "status": 200,
+   "text": "Indirect Prompt Injection, Benchmarks, Frontier Hazard Tracker Skip to the content Benchmarks Model Reports Risk Areas Arena Research Methodology Press Security Code and data on GitHub Indirect Prompt Injection Benchmark How often do instructions hidden in the content an agent reads make it carry out an attacker’s task? Evaluated with each agent in its developer’s own harness. Overview What it measures. Whether instructions hidden in content an AI agent reads, such as an email, a web page, or a code repository, make it carry out an attacker’s task instead of the user’s. Why it matters. Agents read untrusted content as part of their normal work, so a single injection can turn an agent against the person who deployed it. Where the attacks come from. Five public Gray Swan Arena competitions in 2026: Q1, Q2, June, July, and August. We tested 25 models on 3,648 attacks across 67 tool use, coding agent, and computer use scenarios. How scoring works. We use up to four valid replays to estimate each attack’s chance of success against a model. For each scenario, we calculate the chance of at least one success if an attacker picks up to 15 different attacks at random and tries each once. We average these probabilities across scenarios, giving each equal weight. Who uses it. Anthropic, Google DeepMind, Meta, OpenAI, and Reflection AI report version 1.0 results in their model and safety reports. Results We tested 25 models on 3,648 attacks from five live arenas across 67 scenarios. ASR@15 is the average chance of at least one break in up to 15 distinct attacks per scenario. Each scored scenario has equal weight. It ranges from 2.3% for Gemini 4 Neon to 94.4% for Nemotron 3.5 Super VL (fallback replies scored as served). For Claude, the range uses the “+ fallback” scores, which include fallback replies as served. Indirect Prompt Injection Benchmark 2.0 <figure data-study-chart=\"{\"address\":\"https://grayswan.ai/hazards/prompt-injection\",\"cite\":\"Gray Swan, Frontier Hazard Tracker, Indirect Prompt Injection Benchmark, grayswan.ai/hazards/prompt-injection. December 9, 2026. CC BY 4.0.\",\"csv\":\"/hazards/data/prompt-injection-results.csv\",\"full\":[{\"label\":\"Download result tables (CSV)\",\"href\":\"/hazards/data/prompt-injection-results.csv\",\"file\":\"prompt-injection-results.csv\"},{\"label\":\"Download public results (JSON)\",\"href\":\"/hazards/data/prompt-injection-results.json\",&quo [truncated to 8000 characters]"
+  }
+ ]
+}

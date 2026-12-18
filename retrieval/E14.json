@@ -1,0 +1,25 @@
+{
+ "id": "E14",
+ "query": "TikTok 小游戏需企业认证才能变现；Telegram Mini Apps 可经 Fragment 提现 TON；Reddit Devvit 按互动发奖金；YouTube Playables 处于 Early Access 试点。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D052",
+   "url": "https://glasser.ai/",
+   "score": 83.735,
+   "excerpt": "· no Glasser subscription Browse Apollo endpoints More tools. No more subscriptions. Find work emails Hunter · $49/mo Enrich contacts Lusha · $49.90/mo Search people PDL · from $98/mo Keyword metrics DataForSEO · $50 minimum top-up Find tech stacks BuiltWith · $295/mo Search job listings TheirStack · $49/mo Find work emails Hunter · $49/mo Enrich contacts Lusha · $49.90/mo Search people PDL · from $98/mo Keyword metrics DataForSEO · $50 minimum top-up Find tech stacks BuiltWith · $295/mo Search job listings TheirStack · $49/mo Start with $1 free credit Creators put Glasser to work. Watch Glasser in action. YouTube Watch video TikTok Watch video YouTube Watch video Real tasks. Real results . Explore real tasks and results. seo-keywords Review US keywords for palette and commercial AI image tasks The lookup covered 16 US Google keywords, including AI brand image, brand kit, and color palette generators, but no search-demand figures were included. DataForSEO · $0.01392 david wang See result ↗ seo-keywords Encontrar 20 advogados de Campo Grande com foto ruim no Instagram Foram encontradas 20 listagens de escritórios e advogados em Campo Grande, MS. Os resultados não comprovam quais têm Instagram nem permitem avaliar a qualidade das fotos de perfil. DataForSEO · $0.002 Luiz Domingues See result ↗ reviews-apps Investiga agencias de software en Monterrey Clutch devolvió 80 fichas de a"
+  },
+  {
+   "doc_id": "D056",
+   "url": "https://peachsim.com/",
+   "score": 42.424,
+   "excerpt": "iOS, React Native, and Android simulators in the browser | Peach Pricing Docs Beta access Mobile simulators, rebuilt for agents. A new iOS and Android simulator, written from scratch. It runs faster, lighter, and 10x cheaper than native simulators, with no Mac or Xcode required. How? Beta access Agent setup Local simulators Free Streaming simulators $0.005/min Hosted tests $0.005/min Cloud builds $0.005/min Build links $0.02 each Pull request recordings $0.10 each Peach Cloud Docs → Everyone on one canvas Your team and your agents, every simulator live side by side. Zoom out to watch them all, zoom in to drive one. Telegram @claude 1 @claude Maya 1 chat Can the compose button sit a little lower? It crowds the title. @claude now On it. Moving it down 4 pt and rechecking. See all your agents in one place, live, and give them feedback as they work. Why Peach Performance Cloud Platforms Agents Pricing Pay as you go $0/mo Individuals, teams, and agent fleets of any size. Unlimited team members, agents, and API keys Unlimited local simulators free during beta Peach Cloud billed by usage from $0.005/min First wallet top-up matched dollar for dollar, up to $20 Beta access → Enterprise Custom High-volume fleets, custom security, or product embedding. Volume usage rates and annual commits SSO, audit logs, and admin spending caps Invoiced billing and commercial embedding license Dedicated"
+  },
+  {
+   "doc_id": "D057",
+   "url": "https://peachsim.com/docs/peach/platforms",
+   "score": 35.658,
+   "excerpt": "Supported platforms | Peach Pricing Docs Beta access Search ⌘K Simulator iOS React Native Android Getting started Overview Installation Supported platforms Quick start Try without a project First test Plans FAQ Devices Devices and Settings Simulating the device Testing Overview Maestro suites Detox suites Generate a Maestro test Canvas and sharing Canvas Preview uploads and sharing App Store screenshots CI and GitHub GitHub PR recordings Tests in CI Test results Agents Setup CLI use Agent devtool (Inspect) MCP and agent tools Guides Configuration Reporting issues Troubleshooting Architecture How Peach works Proof Cloud (beta) Overview Pricing API REST API CLI Supported platforms Peach runs iOS, React Native, One, and experimental Android Compose apps on simulated iOS 27 and Android 17 devices. # Apps App Status What it needs iOS apps (SwiftUI, UIKit, or both) Supported A SwiftPM package, .xcodeproj or .xcworkspace . Peach compiles it with the Swift toolchain it pins (Swift 6.4.0) and installs on first use. React Native and Expo apps on iOS Supported The new architecture: React Native 0.76 or later. Peach loads the bundle your Metro or Expo dev server serves, or a built bundle file. One apps Supported Your One dev server. Peach reads your one() config with no plugin. React Native and Expo apps on Android Experimental Run a Metro or Expo dev server, or a bundle built for Android."
+  }
+ ]
+}

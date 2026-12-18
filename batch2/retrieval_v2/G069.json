@@ -1,0 +1,25 @@
+{
+ "id": "G069",
+ "query": "GitHub 上的项目 gamge 是一份黄油游戏资源站合集。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D025",
+   "url": "https://github.com/yisubox/gamge",
+   "score": 58.755,
+   "excerpt": "ub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} yisubox gamge Repository navigation Code Issues 1 ( 1 ) Pull requests Actions Projects Security and quality Insights More items gamge Public Notifications You must be signed in to change notification settings Fork 173 ( 173 ) Star 2.9k ( 2.9k ) You must be signed in to star a repository About 黄油网址整理 Resources Readme Activity Stars 2.9k stars Watchers 6 watching Forks 173 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 3 Commits 3 Commits Folders and files Name Name Last commit message Last commit date README.md README.md View all files Repository files navigation README More items 黄油免费网址分享 名称 网站 简介 91绅士资源 https://91xiazai.xyz/ 免费 南+ 免空资源区 https://snow-plus.net/thread.php?fid-6.html 论坛性质 ACGCBK - ACGBUSTER https://www.acgcbk.com/https://www.acgcbk11.vip/ 积分下载 ACG嘤嘤怪 https://acgyyg.ru 免费 失落小站 - galgame资源站 https://www.shinnku.com 免费 量子ACG https://lzacg.org 免费 我的Galgame资源发布站 - 忧郁的loli_忧郁的弟弟 https://www.ttloli.com 免费 ACG资源网 - 带"
+  },
+  {
+   "doc_id": "D026",
+   "url": "https://gittrend.io/repo/yisubox/gamge",
+   "score": 40.915,
+   "excerpt": "yisubox/gamge — GitHub Star History & Stats | GitTrend Built something? Get a paid video reel about it on Instagram, YouTube and more. Promote your project → GitTrend Explore News Developers Topics Languages Best Rising Hidden Gems Insights ⌘K Promote your project Home / Curated List / yisubox/gamge Sponsored by Domain Tracker LinkPls - Instagram DM Automation yisubox / gamge 黄油网址整理 Curated List View on GitHub 2.9k Stars 171 Forks 1 Issues #22,512 Global rank 112 Days trending Overview Badges Star History Image Embed Share Stars on GitHub Momentum +1.0k stars · last 30 days 34 per day +188 best day · Dec 3 #22,512 across all languages Daily stars · last 30 days Nov 18 Dec 2 Dec 17 7 days + 445 64 a day · + 21 forks 30 days + 1.0k 34 a day · + 62 forks 90 days + 2.0k 23 a day · + 123 forks gamge gained 1.0k stars in the last 30 days, about 34 a day , and now has 2.9k . It is about 2 years old and has averaged roughly 1.6k stars a year. It ranks # 22,512 by stars across all repositories on GitTrend. It crossed 1.0k stars on Oct 12, 2026 and crossed 2.5k stars on Dec 13, 2026 . GitTrend daily lists Trending Record Trending today 112 days on trending #77 best · Dec 3, 2026 Jun 6, 2026 first appearance Today on the list today gamge has appeared on GitTrend's daily trending lists on 112 days since Jun 6, 2026, peaking at #77 on Dec 3, 2026. It is on the list today (exploding). Last 3"
+  },
+  {
+   "doc_id": "D001",
+   "url": "https://github.com/KKKKhazix/khazix-skills",
+   "score": 15.96,
+   "excerpt": "n Code Issues 10 ( 10 ) Pull requests 12 ( 12 ) Actions Security and quality Insights More items khazix-skills Public Notifications You must be signed in to change notification settings Fork 2.5k ( 2.5k ) Star 24.1k ( 24.1k ) You must be signed in to star a repository About 数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents Topics agent-skills ai-agents claude claude-code codex developer-tools llm skills vibe-coding Resources Readme MIT license Activity Stars 24.1k stars Watchers 118 watching Forks 2.5k forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 98 Commits 98 Commits Folders and files Name Name Last commit message Last commit date .claude-plugin .claude-plugin .github/ workflows .github/ workflows agent-cast agent-cast aihot aihot hv-analysis hv-analysis khazix-writer khazix-writer leader leader neat-freak neat-freak scripts scripts storage-analyzer storage-analyzer tests tests .gitattributes .gitattributes .gitignore .gitignore AGENTS.md AGENTS.md LICENSE LICENSE README.en.md README.en.md README.md README.md STATES.md STATES.md View all files Repository files navigation README MIT license More items 中文 · English 🧰 Khazix Skills 我自己每天在用的一些 AI Skill，都开源在这里 都是在自己项目里跑通了一段时间，确实省事，才搬出来开源的。没什么花活，就是几个挺实用的东西。 这里的每个 Skill 都是 Agent 能直接"
+  }
+ ]
+}

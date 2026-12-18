@@ -1,0 +1,46 @@
+{
+ "id": "B3108",
+ "query": "OpenAI 把整套 AI 开发课程放在 OpenAI Academy 免费开放，而且可以全套自学（self-paced）。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:30:40+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "OpenAI Academy courses | OpenAI Help Center",
+   "url": "https://help.openai.com/en/articles/20001270-openai-academy-courses",
+   "snippet": "# OpenAI Academy courses"
+  },
+  {
+   "title": "Expanding OpenAI Academy with new learning paths | OpenAI",
+   "url": "https://openai.com/index/expanding-openai-academy-with-new-learning-paths?external_id=7befc459-9ea6-468c-995e-4198decfb47d&fbp=fb.1.1793838848618.7041516647&ip=84.37.37.197&sck=7befc459-9ea6-468c-995e-4198decfb47d",
+   "snippet": "Using AI safely and effectively takes practice. People need to learn how to apply it to the work in front of them, whether they’re improving a daily workflow, building a product, leading a team, or teaching a class."
+  },
+  {
+   "title": "Agents and Workflows | OpenAI Academy",
+   "url": "https://academy.openai.com/public/courses/agents-and-workflows-bieml",
+   "snippet": "Agents and Workflows"
+  },
+  {
+   "title": "OpenAI Academy 课程 | OpenAI Help Center",
+   "url": "https://help.openai.com/zh-hans-cn/articles/20001270-openai-academy-courses",
+   "snippet": "# OpenAI Academy 课程"
+  },
+  {
+   "title": "OpenAI Academy https://academy.openai.com Get Started with Codex",
+   "url": "https://academy.openai.com/public/courses/get-started-with-codex-jkhsq",
+   "snippet": "Get Started with Codex"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://help.openai.com/en/articles/20001270-openai-academy-courses",
+   "status": 200,
+   "text": "OpenAI Academy courses | OpenAI Help Center OpenAI Support Language English Login All Collections ChatGPT OpenAI Academy courses OpenAI Academy courses Learn what OpenAI Academy courses are, who they are for, how to access them, and how assessments and OpenAI Academy badges work. Updated: 5 days ago Overview This article covers courses available through OpenAI Academy . For information about the OpenAI Certified app in ChatGPT, see: OpenAI Certified App . OpenAI Academy offers free, self-paced courses to help you build practical AI skills. Courses cover using AI at work, building with AI, leading AI adoption, and teaching and learning with AI. You can choose the courses that match your role and goals. Sign in with your ChatGPT account to enroll and save your progress. Courses are hosted on Gradual , which manages enrollment and progress tracking. Availability OpenAI Academy courses are available globally to anyone with a ChatGPT account. Courses are free and do not require a workspace membership. Learners can access courses as individuals or through an organization. Courses are designed for different levels of experience, including introductory learning and technical courses for developers. OpenAI Academy badges recognize that a learner completed a course and passed its respective assessment with a score of 80% or higher. Learners who complete every course and pass each assessment in an eligible pathway can also earn a certificate of completion. These badges and certificates of completion are not certifications and do not guarantee eligibility for a future certification. Courses Category Course Estimated time What you’ll learn OpenAI product focus Apply AI at work AI Foundations 60–75 min Learn AI basics, write clearer prompts, add useful context, review outputs, and use AI responsibly. ChatGPT Apply AI at work Applied AI Foundations 75–90 min Break work into steps, choose capabilities, define inputs and outputs, and build repeatable workflows with review points. ChatGPT Apply AI at work Agents and Workflows 75–90 min Delegate structured tasks to agents, define context, boundaries, and checkpoints, and review and improve results with human oversight. ChatGPT Work Build with AI Scope AI Solutions 30 min Identify valuable AI opportunities and turn a selected use case into a solution plan. OpenAI API Build with AI Evaluate AI Applications 70 min Build representative evaluations, diagnose failures, and prevent quality regressions. OpenAI API Build with AI Design and Build Agentic Systems 110 min Design reliable agents with clear roles, controlled tools, and safe handoffs. OpenAI API Build with AI Build with Retrieval-Augmented Generation 100 min Build retrieval pipelines and evaluate the quality of generated answers. OpenAI API Build with AI Optimize AI Application Performance 30 min Use production evidence to balance quality, latency, throughput, reliability, and cost. OpenAI API Build with AI Get Started with Codex 80 min Scope coding tasks in a re"
+  },
+  {
+   "url": "https://openai.com/index/expanding-openai-academy-with-new-learning-paths?external_id=7befc459-9ea6-468c-995e-4198decfb47d&fbp=fb.1.1793838848618.7041516647&ip=84.37.37.197&sck=7befc459-9ea6-468c-995e-4198decfb47d",
+   "status": 200,
+   "text": "Expanding OpenAI Academy with new learning paths | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI September 21, 2026 Company Expanding OpenAI Academy with new learning paths Role-based learning helps employees, developers, leaders, educators, and students build practical AI skills and demonstrate what they’ve learned. Explore OpenAI Academy (opens in a new window) Share Choose a learning path for the work you do Choose a learning path for the work you do Knowledge workers: Apply AI at Work Developers: Build with AI Leaders: Lead AI Adoption Educators and students: Teach and Learn with AI Bring OpenAI Academy courses to your organization Using AI safely and effectively takes practice. People need to learn how to apply it to the work in front of them, whether they’re improving a daily workflow, building a product, leading a team, or teaching a class. At OpenAI, we treat learning as part of deployment. Today, we’re expanding OpenAI Academy with new courses for developers, leaders, educators, and college students. These join Apply AI at Work, which helps people build foundational skills, create repeatable workflows, and direct work with agents. Together, the pathways help organizations build shared habits for working with AI and develop the skills different roles require. Course assessments give learners a way to demonstrate what they’ve learned. Learners earn an OpenAI Academy course badge by passing the course assessment. Choose a learning path for the work you do OpenAI Academy ⁠ (opens in a new window) courses are built around a simple idea: you should use AI to learn AI. Learners practice on real tasks, giving instructions, adding context, and reviewing results as they go. Organizations can combine Apply AI at Work with focused learning for developers, leaders, educators, and students, choosing the courses that support their teams’ work. Knowledge workers : Apply AI at Work The Apply AI at Work ⁠ (opens in a new window) pathway helps people use AI more effectively in their everyday work. Learners start with the basics, practicing how to give clear instructions, add relevant context, and review responses against the task at hand. They then turn successful approaches into workflows they can reuse. As learners progress, they practice directing larger pieces of work with agents, deciding what to delegate and where to add checkpoints and human review. The pathway helps employees take on more complex tasks with AI while retaining responsibility for the final result. Developers: Build with AI The Build with AI ⁠ (opens in a new window) pathway is designed for developers and technical teams using Codex or building products with the OpenAI API. For developers, the courses cover how to plan and implement changes across the s"
+  }
+ ]
+}

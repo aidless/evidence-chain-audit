@@ -1,0 +1,51 @@
+{
+ "id": "B4063",
+ "query": "Transformer 的精确检索能力集中在极少数 Attention Heads 上。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-18T09:35:36+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "R H MECHANISTICALLY EXPLAINS L -C FACTUALITY RETRIEVAL",
+   "url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/9b77f07301b1ef1fe810aae96c12cb7b-Paper-Conference.pdf",
+   "snippet": "Published as a conference paper at ICLR 2025"
+  },
+  {
+   "title": "Retrieval Head Mechanistically Explains Long-Context Factuality",
+   "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/9b77f07301b1ef1fe810aae96c12cb7b-Abstract-Conference.html",
+   "snippet": "# Retrieval Head Mechanistically Explains Long-Context Factuality"
+  },
+  {
+   "title": "Retrieval-Aware Distillation for Transformer-SSM Hybrids",
+   "url": "https://arxiv.org/html/2602.11374",
+   "snippet": "arXiv:2602.11374v1 [cs.LG] 11 Feb 2026"
+  },
+  {
+   "title": "The Story of Heads",
+   "url": "http://lena-voita.github.io/posts/acl19_heads.html",
+   "snippet": "# The Story of Heads"
+  },
+  {
+   "title": "Quality over Quantity in Attention Layers: When Adding More Heads Hurts",
+   "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/9c537882044c8b5352c363e840872ddb-Abstract-Conference.html",
+   "snippet": "## Abstract"
+  },
+  {
+   "title": "Head Dimension Matters in Language Models for Long-Context Retrieval",
+   "url": "https://arxiv.org/html/2610.32213",
+   "snippet": "arXiv:2610.32213v1 [cs.LG] 23 Oct 2026"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/9b77f07301b1ef1fe810aae96c12cb7b-Paper-Conference.pdf",
+   "status": 200,
+   "text": "%PDF-1.5 % 530 0 obj > endobj 531 0 obj > /W [ 1 3 1 ] /Index [ 530 238 ] /Info 338 0 R /Root 532 0 R /Size 768 /Prev 1296997 /ID [ ] >> stream xcbd`g`b``8 \"9NHF0\u000f&@$+Tb\u0004l L\u001aD|\u0003\u0001w$,\u0010\u0015d\u0003\u0017A$ \u0003\u0013E\u0019`\u001b\u0019\u0018GQRqa $めw\u0003\u0004\u0000r\u000e endstream endobj 532 0 obj > endobj 533 0 obj > stream xc```b`Td``X \u0000\u0005`6+\u001020r3Xpڱ2032h\u0019pְ#U6ۻ{O?ǝ\u0006\u0006Sa (\u0011c =\u0001: Ag\u0003-pp. =oH:pQܷR\u000f?J 3 \u00061ߙ\u0018\u0018 : f\u0006\u0006O\u0000rZ endstream endobj 534 0 obj > endobj 535 0 obj > stream xZYsF\u0012~ׯV*\u0011\u00003\u0003y8 ;q \\lmAHD\u0019\u0004\u0018 _=\bk_D`>>`s 6^}}s䥐&S F\u0004&Vב7x۲h\u000ff݅*';Ә*7~N\u0015 ~==A_W\u0002H\b6o DM~f\u000f\u0013m\u0002?J̓]vDrտ\u0002?X!b?\u0014JZF oei+\u0015nn{$7E~ rS/bvw\u0003C8\u0001im x4AW)\u0004dhzfj gMB_>v{3\u0019y>YE\u0015#\\/Ւ-\u000fԂnG-ӽJaLYEQ\u0002{'8\u0011Ϸ\u0017D!,\u0017nn\u0003y~pQv cݥ%p[R?^gB?vD'N*N ;\u0010.\u0002=E) V+T&u z ˍ\u0018\b\u0001&B\u0018|-4m-n %@\u00071 PW\u000e3[4A-Gn\u0011I8 N\u0004 \u0018h~+'w0\u0000Q/Q3O\u0002Q\u0002\"\u001b^(\u0000\u000e3j]\u0012?Q\u001a4.\u0018 >C7mk{5ye6BF5Jl\u0003? v7R0:F\u000e 4=\u0010 g,\u0000$.O( h10\u0012\u000eИTpNM}\u00004ST[\u0002 ]SǣW}vϧ )k9 >1Ǭ4S-؄fCV`1͠ \u0011\u0014$yɪn&n֦:陈 dfq\u0001~\u0007Mf$%A\u0011h݁Sd%u瓡a\u0002\"Xu`D2 [ixi\u0011FL\u0003 \u0013h- -\u0005p3dJ`6 \"g2;'`ILRț\"x\u0006*0`\u0016V >m\u0005@ SdC\u0003 \u00015P\u0007 & + XgٷJO ũu\u0006\u0018\u0007N\u0007\u0017@#\u0011$ \u000e@ \u0002&\u0015\u00055\"`\u0012t+\u0004\u00042D \u001bt\u000fʎE\u000evX]1Bx> 1 )3\u0000ѐ05\u0006\u0007%fSiiD\u0003Ԁ cFC\u0010Gr+\u0004(\b4g7ΰG\u0001|\u001aW_4E\u0002\u0006Y\u0005^[x\u000en Mt8}k-y\u0010\"M9rp{v \u0004\u0006.n wXB; \u00184C\u0004ļ #r'V+ 1ż\u0017.S\u0016C/\\,{E\u0012\u000e !m+K \u0007+\u0016`s$\u0014GȣQ) \u0000F\u0015\u0017a')cн%zzCOCV/j \u0019ǖ \u0012vCCT4EƼ$b e2\u0001\u0019\u0012I1cQh?\u0006 R+lV M+v֕dM\u0007\u001a~Iq\u00062!05x[fm렏Mz9}=p\u0015O3\u000eOc\u0001H;%\u001bjn-qcvV g\u0001:`F vuƋ `ea\u0016\u0015yE}\u0004*r :ۡ\u00159m@UjO\u0005g \u0019`e19x뚒\u001859g1\u00171 Y1!Sy564 ˶]@\u0007L&\u000f\u0014\u0007\u0016JeiAT \u0007\u0014H|\u0001|0\u0016\u001bڄj\u0003\u0006d ״\u0010\bX.[D#Elq^ϭp\u0017G~.in*\u0016 `2`b4XM*.;/\u0006j1(;FX1\u0017 ` & \u0016I@G#\"n,d}@H8=T\u00190^\u0004Aholޟ}EW%PF\u0010ĕQ5/n lL endstream endobj 536 0 obj > stream xtg4ntA\u00101zo%n\u0006\u0019\"\u0012Q]N6j\u0012\u0012>;kuz~ݯz 6f]\u0003 \u0018j UqE\u0002|\u0000\u0007$ /\u000f翳\u0005\bؔ\\ \u000fa\u001b\u0017\u0017> 襣 \u001b\u00003\u0011D ] tVD_P BHC@Q e\u0011\u0010EW \u001a=\b*P=|A3pF۶! \u0018\u00062B=J\b9@Q\u0000a~~a!A~\u0000 \u0000s\u0004ib\u0006S\u000fl\u0001m\\ g\u000e \u0010WõmP\u0000艮\u0006v+(\u0000\u0000\b?@@PH\u0018 .,\bJ6N \b{W_\u00031\u0012#b\u0002w-mW\u0014N#r\u0010Stq\u0007 Z\\|1Od ԇ:x [ e\u0002\u0003# \\\b\u0002Bta(;ǿ\u0017n@.0\u0004T\u0003\u0015\u0005\u0000\u0005u}0;g\u0004\u0003 \b;W\b \u0000\u0010\u0014\u0011\u0005 6\u0004w\u0007D\u0000~\u0002;UC}Q\u0000\u000fኺK\u0001y>&H?\u0013\u0004l\u0001 \u0017\u001b-?0\u0001A\u0000 \b\u0000\u0001s\u0015_#y\"w?\u0004q7l{ )P\u000fԎ`nN*ԩ*\u0002L \u0018\u0016\u0014~s }t] \u0017(D(/f\u00166\u0019s|Wgg\u0013*~g\u00171Ts58k/Fev=x nj~bf-8P >u?ژVf/(u \u0012j\\o?P=-8I$nr4 Ξ2$ު S|.\u0013\u0004b\u0007c\\ \u0007N9\u0001\u000f*?:w\u0004f]/6z_uFGJ/ ec./ & /7 đ\u0017RQC -F[Ns(ok{o$nu\u0004M n\u000e\u00064y XiI\u0003Q5cr2 [lY?[uj \u0015M^-mv+~=\u0005\u0012\u0000>T?پ\\\u000evt' ۦXpou;+7&ጔ\u0001Pxgy\u0006'̡,-~N\u001a% \u0005^󺘫𖗍\u0006;k\u0005w ~~\u000e\u0013ALF7o4)dv*+],-\u0015 P@\u0000\u0017\u0003}?͟*-/ncE\u0016c℧srx \b\u0005\u0002\u0019mr_\u0016Si|q\u0016i}9aBd[rL\\Lann0C攅$RˢE %J;{X\u0007x8@T&6!M \u0018TxbΣ#6GVo=: d4(s9D\u0017O[[~@ M 3?9 \u0006FR}:P\u0015\u0019% nEw\u00155o7I\u0018.\u0007\u0006\u0018a}NUW(̈́pSz\"=pNb)d\"\\ g\u0005h\\ 1QqREnL-\u0005p~|\u0003\u0002/m㓟nL*\u0007)\u0006\u0002ɘ[SSkE\u0007~+;] 䶓03 M\u0017x/D\u001af_ȥm\u0010݇H\u00008E_ D)-g߷I/*0nHc\u0014 \u0017S]GZ &\u0006/\u0004Zԃ7@\u0001nm' 31MȺp\u001b~պ7\u0013\u0011\u0019+Tt\u001b=6\u0011D %=\u0014\"\u000ex]qYGf#\u0001\bv\u0019\u0011W\u0017\u0017\u0014|M?M\u0005eRV\\Z'y۱ \u0014 - \u0016;\u0014\u0019o~s{M4[ }'{@F5E~Ӧ 2Zqq\u0019* zЪMbG j.ZWаjP@9Fj\u000e Zd8C#z\u0004\u0003i#\u0011Y0~_+ \u000fV>+O2+@/&F\u0015y\u00069\u0007l\u0011nTŸv/ãa/ɏ\u001b\"s>ᆠo9iiI{1 kh@\u0004E 9:{\u0007?\u001bS 0> 9t_ϔx1g~KC*JP%TASxx|lδ ]@ \u0010Nt92ᓬwio aK1-Й΍\u000f!A4ܯhkq\u000fCF\u0006 -洌 ,߸E8ff_5Wl\u0015\u0014SPI\u0016\u0007bzzoύcƍ G\u0004}\u00159#Eavo2V2$͠1M@L6R \bU`\u0010.p'~`jFz\u000eM= ŋ\u0000M`l /\u0017jUD=Vܩ }:̴W\u0012M\\ \\IƐ\u0013n\u0005}\u0019b\u0014!N`YQTb\u0017x{>t0BF9w!/$RiK\u000f\u0011{; 4\u0001H\u0018W\\'-#A v)}r.\u0016gW{+QU\u0010\u0003Rʧt\u000fv . v\u001aZC]F \u0007Z\u001403 jI F*1Q\u0014]] 1o\u0014eFF^q 7,\u0015\\\\ ׆\u00051b\u001b) \u0000aԔ5W|j6\\㢥qgS\u0002\u0010Us*7j\u0012-C\u00132VU^1VHc\u000f#/r|$݅Q͟\u0005W}bX!$$s\u0018#tA[X\u0017\u0019\u001a5 \u0011\u00138\"\u000fK\u0002k\"\u0014.?ԛ_veڤl/Xw#~\u0007VPc\u0006\bbo? {\u0016\u0015M GRj\u0012ĉ\u00043PL\u0001!->U*!A^T~\u000e%XXgc\u0017 \u00177# t\u0016ݬ6hh7GjI1J\u0010Yqk̘~NVSJ \u0003MeT2R7ٷ72a\u00062LuG\u0007\u001aR49lHzـVZ[O\u001bGbBUYJ]eNOX.̪.b-)l/\"\u0002RC\bR VcOR{tv6T' \u00069\u0000ֶ&ŗٻ5t\u0017 v6\u0013ψp6\u0019\u0000zaB\u0017;fEi:?T#Ss3I\u0012II dH\u0001 7Y>$h8V\u0016O|e l\u0001#.\u0006۽ƺԬQYnK L>\u0011k3\u0010Rís3cvnZ,r\u0003 4(3\u000fK& Od\u0003h)H6Ywrh#$\u0017ւ pI \u000f("
+  },
+  {
+   "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/9b77f07301b1ef1fe810aae96c12cb7b-Abstract-Conference.html",
+   "status": 200,
+   "text": "Retrieval Head Mechanistically Explains Long-Context Factuality ICLR Proceedings Search Retrieval Head Mechanistically Explains Long-Context Factuality Wenhao Wu, Yizhong Wang, Guangxuan Xiao, Hao Peng, Yao Fu International Conference on Learning Representations 2025 (ICLR 2025) Conference Bibtex Paper Supplemental Abstract Despite the recent progress in long-context language models, it remains elusive how transformer-based models exhibit the capability to retrieve relevant information from arbitrary locations within the long context. This paper aims to address this question. Our systematic investigation across a wide spectrum of models reveals that a special type of attention heads are largely responsible for retrieving information, which we dub retrieval heads. We identify intriguing properties of retrieval heads:(1) universal: all the explored models with long-context capability have a set of retrieval heads; (2) sparse: only a small portion (less than 5\\%) of the attention heads are retrieval. (3) intrinsic: retrieval heads already exist in models pretrained with short context. When extending the context length by continual pretraining, it is still the same set of heads that perform information retrieval. (4) dynamically activated: take Llama-2 7B for example, 12 retrieval heads always attend to the required information no matter how the context is changed. The rest of the retrieval heads are activated in different contexts. (5) causal: completely pruning retrieval heads leads to failure in retrieving relevant information and results in hallucination, while pruning random non-retrieval heads does not affect the model's retrieval ability. We further show that retrieval heads strongly influence chain-of-thought (CoT) reasoning, where the model needs to frequently refer back the question and previously-generated context. Conversely, tasks where the model directly generates the answer using its intrinsic knowledge are less impacted by masking out retrieval heads. These observations collectively explain which internal part of the model seeks information from the input tokens. We believe our insights will foster future research on reducing hallucination, improving reasoning, and compressing the KV cache. Name Change Policy × Requests for name changes in the electronic proceedings will be accepted with no questions asked. However name changes may cause bibliographic tracking issues. Authors are asked to consider this carefully and discuss it with their co-authors prior to requesting a name change in the electronic proceedings. Use the \"Report an Issue\" link to request a name change. Report an Issue | Name Change Policy Do not remove: This comment is monitored to verify that the site is working properly"
+  }
+ ]
+}

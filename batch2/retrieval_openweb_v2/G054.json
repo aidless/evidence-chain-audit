@@ -1,0 +1,51 @@
+{
+ "id": "G054",
+ "query": "它能靠聊天记饮食。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T17:59:49+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GitHub - KazeLiu/food-journal-app: 用户只需发送“今天中午吃了一碗牛肉面”，APP 就能理解已发生的饮食、估算热量、保存记录，并给出简短回执。偶尔记录体重也用同样轻松的方式完成。 · GitHub",
+   "url": "https://github.com/KazeLiu/food-journal-app",
+   "snippet": "# KazeLiu/food-journal-app"
+  },
+  {
+   "title": "AI Calorie Tracker: Log Meals by Chat Message | Genspark",
+   "url": "https://www.genspark.ai/tools/ai-calorie-tracker",
+   "snippet": "GenTeam by Genspark"
+  },
+  {
+   "title": "EatingAI: AI Calorie & Nutrition Tracker You Just Talk To",
+   "url": "https://eatingai.com/",
+   "snippet": "# Count calories. Just talk."
+  },
+  {
+   "title": "AI Calorie Tracker: Log Meals by Chat Message | Genspark",
+   "url": "https://genspark.space/tools/ai-calorie-tracker",
+   "snippet": "> You're my calorie tracker from today. My daily target is 1,800 kcal. When I tell you what I ate, log it briefly and tell me what's left for today."
+  },
+  {
+   "title": "foodoo：拍照记录的 AI 卡路里计算器和饮食日记",
+   "url": "https://foodoo.fit/zh",
+   "snippet": "[新功能：会自己办事的 AI 宠物](https://foodoo.fit/zh/pet)"
+  },
+  {
+   "title": "AI 餐食记录器：5 种记录饮食的方式 · Wellness Project",
+   "url": "https://wellnessproject.ai/zh-cn/log-meals",
+   "snippet": "Google Apple"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/KazeLiu/food-journal-app",
+   "status": 200,
+   "text": "GitHub - KazeLiu/food-journal-app: 用户只需发送“今天中午吃了一碗牛肉面”，APP 就能理解已发生的饮食、估算热量、保存记录，并给出简短回执。偶尔记录体重也用同样轻松的方式完成。 · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} KazeLiu food-journal-app Repository navigation Code Issues Pull requests Actions Projects Security and quality Insights More items food-journal-app Public Notifications You must be signed in to change notification settings Fork 0 ( 0 ) Star 15 ( 15 ) You must be signed in to star a repository About 用户只需发送“今天中午吃了一碗牛肉面”，APP 就能理解已发生的饮食、估算热量、保存记录，并给出简短回执。偶尔记录体重也用同样轻松的方式完成。 Resources Readme Activity Stars 15 stars Watchers 0 watching Forks 0 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 19 Commits 19 Commits Folders and files Name Name Last commit message Last commit date app app docs docs references references README.md README.md View all files Repository files navigation README More items 食记 随手说说吃了什么、做了什么运动，留下自己的日常记录。 Android · Flutter · 本地保存 · 自选 AI 接口 界面一览 · 下载正式版 · 开始使用 · 构建工程 · 开发文档 用文字或照片描述饮食，也能在同一条消息里说说运动。饮食、运动与体重分别保存，可离线手动记录；没有热量目标、剩余额度或打卡压力，详细信息在需要时展开。 界面一览 AI 伙伴 每日记录 运动记录 自然回复与更新后的记录卡并存 按日期回看饮食、运动和体重 主动估算消耗，与饮食分别汇总 截图来自 MuMu 实际界面，上排浅色、下排深色；首页已更新为 0.1.21 紧凑布局，记录页沿用 0.1.20。10 月 16 日为混合饮食与运动的联调示例，游泳已按范围取中值估算。点击图片可查看原图。 可以做什么 文字与照片记录 ：单条最多3"
+  },
+  {
+   "url": "https://www.genspark.ai/tools/ai-calorie-tracker",
+   "status": 200,
+   "text": "AI Calorie Tracker: Log Meals by Chat Message | Genspark English Try Free Home › Tools › AI Calorie Tracker GenTeam by Genspark An AI calorie tracker you just text. Tell an AI agent what you ate, in your own words. It estimates the calories item by item, tells you what is left of your daily target, and turns the day into a chart when you ask. Try it in GenTeam No food database to search and no portion picker. The record is whatever you tell it. A real GenTeam conversation, recorded December 3, 2026. Only the member's name and photo are cropped out. One day, five messages After setting a 1,800 kcal target, the person sent each meal the way they would text a friend. Every reply came back in 15 to 25 seconds with the calories per item and what was left. A real GenTeam conversation, recorded December 3, 2026. Only the member's name and photo are cropped out. The day's total after each reply Breakfast: eggs, toast, coffee +320 kcal 320 kcal / 1,800 kcal Lunch: chicken Caesar salad +550 kcal 870 kcal / 1,800 kcal Asked about Greek yogurt Not logged 870 kcal / 1,800 kcal Snack: banana and almonds +210 kcal 1,080 kcal / 1,800 kcal Correction: two slices of toast +80 kcal 1,160 kcal / 1,800 kcal Two replies worth trusting it for Asking is not eating Sent How many calories in a cup of plain Greek yogurt? Haven't eaten it yet. Calorie Buddy A cup (about 225 g) of plain Greek yogurt is roughly 130 kcal nonfat, 165 low-fat (2%), or 220 full-fat. I haven't logged it — you still have about 930 kcal left today. You can look something up before you decide, and the day's total stays where it was. A correction changes the meal, not the list Sent Correction: it was 2 slices of toast, not one. Calorie Buddy Fixed: breakfast is now ~400 kcal with 2 slices of toast (+80). Today so far ~1,160, so about 640 kcal left. If you buttered both slices more than a teaspoon total, tell me and I'll add ~35. Breakfast was updated in place and the total was worked out again. No second breakfast entry. The chart as the agent made it. The three meals add up to the 1,160 kcal in the chat. Ask for a chart you can read on your phone This is the image the agent sent back 28 seconds later, at full size: each meal stacked against the target line, with the corrected breakfast and the calories left. Make a chart of today's meals against my target, something I can read on my phone. The message that produced it The chart carries its own date and total, so a saved copy still says which day it describes. What it is, and what it is not A good fit People who stopped using a calorie app because searching a food database for every meal took too long. Anyone who wants a rough daily number and what is left, not a gram-by-gram diary. Checking a food before you eat it without it ending up in your log. Not what it does The numbers are estimates from typical portions. A nutrition label is more exact, so give the label's number when you have one. It is a language model reading messages, so check each reply"
+  }
+ ]
+}

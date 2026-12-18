@@ -1,0 +1,51 @@
+{
+ "id": "A24",
+ "query": "接到 LLM 的一条路是训练时加 JEPA 辅助损失（LLM-JEPA）。",
+ "engine": "exa",
+ "retrieved_at": "2026-12-17T14:15:41+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "LLM-JEPA: Large Language Models Meet Joint Embedding Predictive Architectures",
+   "url": "https://arxiv.org/html/2509.14252v2",
+   "snippet": "arXiv:2509.14252v2 [cs.CL] 07 Oct 2025 ###### Abstract Large Language Model (LLM) pretraining, finetuning, and evaluation rely on input-space reconstruction and generative capabilities. Yet, it has been observed in vision that embedding-space training objectives, e.g., with Joint Embedding Predictiv"
+  },
+  {
+   "title": "galilai-group/llm-jepa",
+   "url": "https://github.com/galilai-group/LLM-jepa",
+   "snippet": "## LLM-JEPA Fine-tuning The fine-tuning script is in `finetune.py`. A convenient driver script, `run.sh`, provides `run_regular()` for standard fine-tuning, and `run_jepa()` for LLM-JEPA fine-tuning. For all experiments, we fix number of epochs to 4. The `last_token` setting depends on the model fam"
+  },
+  {
+   "title": "LLM-JEPA — World Modeling",
+   "url": "https://jepa.si5.pl/methods/llm-jepa.html",
+   "snippet": "The total loss combines the standard cross-entropy token loss with the latent prediction term: $$\\mathcal{L} = \\mathcal{L}_{\\text{CE}} + \\lambda\\,\\big\\lVert\\, g_\\phi(z_{\\text{ctx}}) - \\operatorname{sg}(z_{\\text{tgt}})\\,\\big\\rVert_2^2$$ where"
+  },
+  {
+   "title": "LLM-JEPA:",
+   "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/ac818ec2da1c976b267de32f59709c69-Paper-Conference.pdf",
+   "snippet": "ABSTRACT Large Language Model (LLM) pretraining, finetuning, and evaluation rely on input-space reconstruction and generative capabilities. Yet, it has been observed in vision that embedding-space training objectives, e.g., with Joint Embedding Predictive Architectures (JEPAs), are far superior to t"
+  },
+  {
+   "title": "finetune.py",
+   "url": "https://github.com/rbalestr-lab/llm-jepa/blob/dd619663/finetune.py",
+   "snippet": "def compute_loss(self, model, inputs, return_outputs=False, num_items_in_batch=None):  \"\"\" # Get all forward pass results"
+  },
+  {
+   "title": "[论文解读] LLM-JEPA: Large Language Models Meet Joint Embedding Predictive Architectures",
+   "url": "https://papernotes.org/ICLR2026/llm_pretraining/llm-jepa_large_language_models_meet_joint_embedding_predictive_architectures/",
+   "snippet": "\\[ \\mathcal{L}_{\\text{LLM-JEPA}} = \\sum_{\\ell=2}^{L}\\mathcal{L}_{\\text{LLM}}(\\text{Text}_{1:\\ell-1},\\text{Text}_{\\ell}) + \\lambda \\cdot d\\big(\\text{Pred}(\\text{Enc}(\\text{Text})),\\ \\text{Enc}(\\text{Code})\\big) \\] 其中 \\(\\lambda\\ge 0\\) 平衡两项，\\(d\\)"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://arxiv.org/html/2509.14252v2",
+   "status": 200,
+   "text": "LLM-JEPA: Large Language Models Meet Joint Embedding Predictive Architectures Skip to main content Report GitHub Issue × Title: Content selection saved. Describe the issue below: Description: Submit without GitHub Submit in GitHub Why HTML? Report Issue Back to Abstract Download PDF Contents Reading mode <button type=\"button\" class=\"color-tog\" onclick=\"toggleColorScheme();\" title=\"Toggle dark/light [truncated to 8000 characters]"
+  },
+  {
+   "url": "https://github.com/galilai-group/LLM-jepa",
+   "status": 200,
+   "text": "<link crossorigin=\"anonymous\" rel=\"modulepreload\" href [truncated to 8000 characters]"
+  }
+ ]
+}

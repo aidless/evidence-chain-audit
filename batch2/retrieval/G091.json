@@ -1,0 +1,25 @@
+{
+ "id": "G091",
+ "query": "数据全程本地。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D036",
+   "url": "https://github.com/gyf2026/zhao-yang-mao",
+   "score": 6.961,
+   "excerpt": "GitHub - gyf2026/zhao-yang-mao: 找羊毛 · 通用 Agent 技能（WorkBuddy / Claude Code / 任意支持 skills 的客户端）：帮你把想要的东西买到最佳优惠，全网比价、核对历史低价、算清券后到手价，顺带捞银行立减金、话费红包、免费试用、AI 免费额度。全程只读不下单，同款只推一次。 · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Commun"
+  },
+  {
+   "doc_id": "D019",
+   "url": "https://github.com/Azhi-ss/academic-figure-skills",
+   "score": 5.322,
+   "excerpt": "v:2608.00316) Fig 1 / SWE-agent (ICML 2024) Fig 2 核心特征： 纯白高留白画布、柔杏数学代理卡片、柔雾冰蓝 Agent 中枢、深灰高对比评估锚点、虚线作用域容器与叠层演进上下文 📄 查看实测 FigureSpec 与提示词 对比消融实验风 (Purple-Green Contrast & Ablation) 对标论文： KAN (arXiv:2404.19756) Fig 1 / SimPO (arXiv:2405.14734) Fig 1 核心特征： 左右高对比分栏、Baseline 固定权重 vs Ours 边上可学习 B-样条非线性曲线 $\\phi(x)$ 与节点纯求和 $\\sum$ 📄 查看实测 FigureSpec 与提示词 有色语义分区图示风 (Paired Semantic Zones) 对标论文： DASH (arXiv:2608.00641) Fig 1 / Agentic-MatriBO Fig 1 核心特征： 蜜桃/薄荷/薰衣草 Paired Tokens、2px 同色暗边框、清晰色区语义绑定与闭环数据流 📄 查看实测 FigureSpec 与提示词 双保真度引导闭环风 (Dual-Fidelity Loop & Bayesian Optimization) 对标论文： LABO (arXiv:2605.22054) Fig 1 Prior-Guided Initialization & Optimization Loop 核心特征： 上下双宏观容器、双保真度色彩配对（珊瑚红真机实验/残差 vs 板岩蓝大模型代理）、门禁判定菱形 $p_\\Delta(x^*) &lt; \\tau?$ 、3D 高斯过程响应曲面与极值搜索闭环 📄 查看实测 FigureSpec 与提示词 旧版真实仓库基准覆盖 stable-diffusion / nanoGPT / ESM / AlphaFold / GraphCast / transformers / CycleGAN / NeRF / DETR / Whisper + sparse fixture 。它是结构与关键词 smoke test，只检查分析文档的基本形状； 不代表语义正确率，也不是图像质量、风格还原或 RenderAudit 的证据 。 技能列表 技能 功能 触发词示例 fig-draw 风格、配色与 prompt 构造/诊断/修订，FigureSpec、原生生图、审图与定向修图；仓库、论文、草稿或参考图先交给 fig-analyze 设计论文配图、构造画图提示词、完整论文配图工作流、使用 Codex 生图 fig-analyze 分析仓库、论文草稿与参考图，产出 SemanticArchitecture@1、FigurePlan@1、ReferenceAnalysis@1；不写 prompt、不生图 分析代码仓库、分析草稿配图、提取论文架构图 fig-pptx 接受示意图后，用本地 OCR + 确定性背景抹字、整张无字底图和原生文本框做成可编辑 PPTX 与混合矢量 SVG/PDF；不切图再拼接；不改源 PNG 把 AI 图做成可编辑 PPTX、把论文图转成可编辑 SVG、fig-pptx fig-pptx 单独安装就能跑，参考和脚本都"
+  },
+  {
+   "doc_id": "D010",
+   "url": "https://github.com/findscripter/everything-skills/blob/main/01-documents/citation-management/SKILL.md",
+   "score": 4.523,
+   "excerpt": "emium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} findscripter everything-skills Repository navigation Code Issues Pull requests Actions Projects Security and quality Insights More items Files Expand file tree main Breadcrumbs everything-skills / 01-documents / citation-management / SKILL.md Copy path Blame More file actions Blame More file actions Latest commit History History History 108 lines (84 loc) · 7.9 KB main Breadcrumbs everything-skills / 01-documents / citation-management / SKILL.md Copy path Top File metadata and controls Preview Code Blame 108 lines (84 loc) · 7.9 KB Raw Copy raw file Download raw file Outline Edit and raw actions name citation-management title 研究写作引文系统化管理 description 当撰写论文/学位论文需要系统管理参考文献时使用；做学术检索、元数据提取、引文校验并产出规范 BibTeX 与校验报告；不适用于正"
+  }
+ ]
+}

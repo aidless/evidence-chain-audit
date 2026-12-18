@@ -1,0 +1,25 @@
+{
+ "id": "B4063",
+ "query": "Transformer 的精确检索能力集中在极少数 Attention Heads 上。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D027",
+   "url": "https://goombalab.github.io/blog/2026/ark-part1",
+   "score": 64.398,
+   "excerpt": "y grow with the context, while compressing all of them into a fixed-size state blurs the details it may later need to recall. Attention Routing Kernels (Ark) take the ark’s approach. Ark is a new attention layer that decides, token by token, what to retain exactly in a KV cache and what to compress into a recurrent state. Across 400M–2B parameters it is competitive with Transformers and hybrid models while storing a fraction of their memory, and it decodes 3.8× faster than FlashAttention-4 from a 64K-token prompt (2B models, batch 8, 256 generated tokens, one H100). How Much Attention Do We Need? Recurrent models fold each token into a fixed-size state, so they run in linear time with constant memory, yet they still trail Transformers on recall. The go-to fix today is the hybrid: interleave a few softmax attention layers among many recurrent ones. Recent large-scale releases such as Kimi K3 , Qwen3.8-Flash-Next and NVIDIA Nemotron 3 are all built this way. Why does a little attention go so far? Recurrent models fall furthest behind on tasks that hinge on retrieval , finding and reusing something given earlier in the prompt. Looking inside the models showed why: both Transformers and recurrent models implement retrieval with the same two-step circuit, termed gather-and-aggregate (G&A). It lives in only a few heads , and recurrent models run it less sharply; swapping even one of "
+  },
+  {
+   "doc_id": "D028",
+   "url": "https://www.zhongzhuzhou.org/blog/2026-12-13-ark-technical-review-en/",
+   "score": 61.958,
+   "excerpt": "Ark: Choosing Which Tokens Deserve Softmax — Technical Review | Zhongzhu (Charlie) Zhou Zhongzhu (Charlie) Zhou Home Research Publication Experience Recent News Blog CV ↗ ☰ Outline On this page Zhongzhu (Charlie) Zhou Keep Follow me on X ↗ 478 Posts 27 Tags Main Tags © 2019 - 2026 Zhongzhu Zhou December 13, 2026 EN #Attention & MLA #KV Cache #Transformer Ark: Choosing Which Tokens Deserve Softmax — Technical Review Review date: 2026-12-13 Author: Zhongzhu Zhou Paper reviewed: Not Every Token Deserves Softmax Paper authors: Aviv Bick, Arshia Afzal, Roger Waleffe, Aakash Lahoti, Mostofa Patwary, Mohammad Shoeybi, Bryan Catanzaro, Eric P. Xing, Albert Gu arXiv: 2612.06276v1 Version and date: v1, 2026-12-03 1. What I take from this paper I read Ark as an attempt to learn the unit of explicit memory . A conventional Transformer keeps a key and value for every token in every attention layer. A recurrent model merges history into a bounded state. A layerwise hybrid chooses between these mechanisms at a coarse architectural level. Ark makes that choice separately for one token, in one KV group, in one layer. A token can therefore remain explicit in one part of the network while entering a recurrent summary elsewhere. The important distinction is between writing and reading. The router decides the destination when the key is created, before future queries arrive. Every later query reads"
+  },
+  {
+   "doc_id": "D026",
+   "url": "https://arxiv.org/html/2612.06276v1",
+   "score": 55.445,
+   "excerpt": "t 90% and 25–53% less memory, respectively. Ark’s smaller memory thus speeds up long-context decoding: at 64K, the 2B model is 1.8 × 1.8\\times faster than a GLA hybrid and 3.8 × 3.8\\times faster than FlashAttention-4. Code is available at https://github.com/goombalab/ark . 1 Introduction Autoregressive language models differ in how the current token reads past context, and that choice is set by the similarity kernel. Transformers ( Vaswani et al., 2023 ) compare each query to every past key through an exponential (softmax) kernel; because this kernel does not factorize, they must cache the entire history and pay quadratic training cost. Linear-attention and state-space models (SSMs) ( Katharopoulos et al., 2020 ; Gu and Dao, 2024 ) use interactions that factorize, so the past folds into a fixed-size recurrent state that is cheap to carry but cannot recover any single token exactly. Hybrids ( Kimi Team et al., 2025 ; Blakeman et al., 2025 ) interleave the two, but the split is coarse: each layer is fixed in advance as attention or recurrent, and every attention layer still caches every token, so memory still grows with sequence length. This coarseness is at odds with how Transformers actually retrieve. Bick et al. (2025c) show that although retrieval depends on exact attention, it runs through only a handful of heads, and within those heads only a few tokens are recalled. The ca"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "B4065",
+ "query": "该工作可以让 Transformer「忘掉」约 90% 的 KV 缓存。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D026",
+   "url": "https://arxiv.org/html/2612.06276v1",
+   "score": 45.378,
+   "excerpt": "A. Abstract Softmax and linear attention sit at opposite ends of a memory tradeoff because they compare tokens with different kernels. The former uses an exponential kernel and caches every token, growing memory linearly with length; the latter uses a linear kernel, which factorizes so that the past compresses into a fixed-size recurrent state, at the cost of limited recall. In both cases the kernel is fixed, so neither adapts computation or memory to the input. We introduce Attention Routing Kernels (Ark) , an architecture that chooses the kernel separately for each token, in every layer and KV group. A learned router sends each token to exactly one of two memories: tokens that need the exponential kernel stay in a KV cache, and the rest are folded into a fixed-size recurrent state. Every query reads both memories. The routing split governs cost: training combines a linear-time recurrent pass with pairwise attention over retained keys, while inference carries a fixed-size recurrent state plus the retained entries in the KV cache. Across 400M–2B parameters, Ark is competitive with Transformers and with hybrids that interleave softmax- and linear-attention layers, while storing about 90% and 25–53% less memory, respectively. Ark’s smaller memory thus speeds up long-context decoding: at 64K, the 2B model is 1.8 × 1.8\\times faster than a GLA hybrid and 3.8 × 3.8\\times faster than "
+  },
+  {
+   "doc_id": "D028",
+   "url": "https://www.zhongzhuzhou.org/blog/2026-12-13-ark-technical-review-en/",
+   "score": 44.395,
+   "excerpt": "Ark: Choosing Which Tokens Deserve Softmax — Technical Review | Zhongzhu (Charlie) Zhou Zhongzhu (Charlie) Zhou Home Research Publication Experience Recent News Blog CV ↗ ☰ Outline On this page Zhongzhu (Charlie) Zhou Keep Follow me on X ↗ 478 Posts 27 Tags Main Tags © 2019 - 2026 Zhongzhu Zhou December 13, 2026 EN #Attention & MLA #KV Cache #Transformer Ark: Choosing Which Tokens Deserve Softmax — Technical Review Review date: 2026-12-13 Author: Zhongzhu Zhou Paper reviewed: Not Every Token Deserves Softmax Paper authors: Aviv Bick, Arshia Afzal, Roger Waleffe, Aakash Lahoti, Mostofa Patwary, Mohammad Shoeybi, Bryan Catanzaro, Eric P. Xing, Albert Gu arXiv: 2612.06276v1 Version and date: v1, 2026-12-03 1. What I take from this paper I read Ark as an attempt to learn the unit of explicit memory . A conventional Transformer keeps a key and value for every token in every attention layer. A recurrent model merges history into a bounded state. A layerwise hybrid chooses between these mechanisms at a coarse architectural level. Ark makes that choice separately for one token, in one KV group, in one layer. A token can therefore remain explicit in one part of the network while entering a recurrent summary elsewhere. The important distinction is between writing and reading. The router decides the destination when the key is created, before future queries arrive. Every later query reads"
+  },
+  {
+   "doc_id": "D042",
+   "url": "https://arxiv.org/html/2605.23872",
+   "score": 43.67,
+   "excerpt": "on naive K = 4 K{=}4 looping G.2 cache=none is uniformly catastrophic on decode G.3 Wide loop windows blow up G.4 Higher-order ODE solvers all degrade G.5 Position-search overfits to the 16-task aggregate G.6 Layer-mode K = 3 K{=}3 is uniformly catastrophic G.7 Anderson at K = 8 K{=}8 G.8 Sub-1B knowledge MC H Concentration of benchmark gains I Wall-clock cost of training-free looping J Robustness checks J.1 Held-out validation discipline J.2 Per-config robustness on Qwen3-4B-Instruct J.3 Multiple winning windows on small models J.4 Language modeling perplexity is preserved J.5 Direction of effect is consistent across few-shot counts K Scaling to 30B: Qwen3-30B-A3B-Instruct broader sweep L Layer-mode wins beyond MoE backbones M Loss surface breadth across dense Qwen3 sizes N Cache strategy robustness on Qwen3-4B-Instruct N.1 KV cache handling O Per-architecture implementation notes DynamicCache compatibility shim (MLA backbones). Layer-mode entry point. KV cache writes are the only side effect. P Hyperparameter search protocol Search space. Two-stage validation. Stopping rule. Total work and confidence intervals. Q Depth fraction rule across nine architectures License: arXiv.org perpetual non-exclusive license arXiv:2605.23872v1 [cs.LG] 22 May 2026 Training-Free Looped Transformers Lizhang Chen † † thanks: Equal contribution Jonathan Li 1 1 footnotemark: 1 Chen Liang Ni Lao Qia"
+  }
+ ]
+}

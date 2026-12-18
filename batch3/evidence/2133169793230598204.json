@@ -1,0 +1,57 @@
+{
+ "tweet_id": "2133169793230598204",
+ "screen": "manateelazycat",
+ "query": "妈呀， DeepSeek 1214 太猛了， 配合 REA ，不到一个小时已经把 Google 手写识别库给完全逆向了  太牛逼了，这才是离线模型最好的用法，在线模型再强，根本就不会干这种事情 https://t.co/mTsIiru19J",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T22:55:23+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "DeepSeek 接上 REA，逆向重建应用太猛了_哔哩哔哩_bilibili",
+   "url": "https://www.bilibili.com/video/BV1itWu6EEy9/",
+   "snippet": "# DeepSeek 接上 REA，逆向重建应用太猛了"
+  },
+  {
+   "title": "DeepSeek 接上 REA，逆向重建应用太猛了_哔哩哔哩_bilibili",
+   "url": "http://www.bilibili.com/video/BV1itWu6EEy9?spm_id_from=333.788.recommend_more_video.1",
+   "snippet": "# DeepSeek 接上 REA，逆向重建应用太猛了"
+  },
+  {
+   "title": "DeepSeek 接上 REA，逆向重建应用太猛了_哔哩哔哩_bilibili",
+   "url": "http://www.bilibili.com/video/BV1itWu6EEy9?spm_id_from=333.788.recommend_more_video.11",
+   "snippet": "# DeepSeek 接上 REA，逆向重建应用太猛了"
+  },
+  {
+   "title": "DeepSeek 接上 REA，逆向重建应用太猛了_哔哩哔哩_bilibili",
+   "url": "http://www.bilibili.com/video/BV1itWu6EEy9?spm_id_from=333.788.recommend_more_video.3",
+   "snippet": "# DeepSeek 接上 REA，逆向重建应用太猛了"
+  },
+  {
+   "title": "This is the best way to Reverse Engineer any Web App w/ Deepseek V4.1 Flash! Transcript, Summary & Key Takeaways — transcribe",
+   "url": "https://www.usetranscribe.io/yt/4lEpphMrmz8/reverse-engineer-web-apps",
+   "snippet": "## Transcript"
+  },
+  {
+   "title": "实测DeepSeek 1214，一款控制欲强的模型 - 与非网",
+   "url": "https://www.eefocus.com/article/2136827.html",
+   "snippet": "# 实测DeepSeek 1214，一款控制欲强的模型"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.bilibili.com/video/BV1itWu6EEy9/",
+   "status": 200,
+   "text": "DeepSeek 接上 REA，逆向重建应用太猛了_哔哩哔哩_bilibili 首页 番剧 直播 游戏中心 会员购 漫画 赛事 投稿 DeepSeek 接上 REA，逆向重建应用太猛了 977 0 2026-11-11 12:00:00 含AI生成内容 14 投币 48 6 课程总结 收起全部章节 关闭课程总结 暂无课程总结 Julian Goldie SEO 这期把 REA（Reverse Engineer Anything）接进 DeepSeek Harness，用 DeepSeek v4.1 Flash 把三款应用拆开取证，再重建成智能体控制台、线索流和他自己的网站。 1️⃣ DeepSeek+REA重建应用：REA 接入 Harness，对准 Mac 上三款应用先取证再重建。 2️⃣ REA是什么：本地开源逆向工具，答案带证据，也写清读不到的部分。 3️⃣ DeepSeek Harness：DeepSeek 开源智能体壳，插件式接入 REA。 4️⃣ 三步安装：setup、Node 24、doctor，重启后选文件夹和模型。 5️⃣ OpenRouter与Boardroom：额度不够就切 OpenRouter；配置与提示词在 Boardroom。 6️⃣ 实战：Agent控制台：逆向 AionUi，重建六智能体控制台，检查 548 个源文件。 7️⃣ 实战：线索流转：逆向 Eigent 任务拆分，重建从线索到预约的反应堆。 8️⃣ 实战：重建网站：真实浏览器抓站结构，重做高级版官网。 9️⃣ 我学到了什么：证据优先、设计写细、同一对话里改到满意。 ✅ 总结：DeepSeek + REA 不是空口复述界面，而是带证据的逆向，再按原思路重建可用产品。 💬 你更想先拆桌面应用，还是先拆自己的网站？ DeepSeekHarness 开源工具 REA 智能体 逆向工程 DeepSeek 马丁没有早晨zZ 发消息 AI Coding 提效玩家｜React / Next.js 工程师，Agent 自动化工作流。 关注 589 AI Coding 视频精选 （83/234） 10.8万播放 简介 订阅合集 19 分钟看完 10 个 GitHub 仓库｜Claude 接 Adobe 设计套件 20:07 用 Opus 5.5 做 Claude Motion 高级动效秘籍 12:24 又五个 Claude Code Mods，九分钟拉开差距 08:54 Opus 5.5 + Higgsfield 做出离谱动态图形（Claude Motion） 12:08 Claude Code 用 JS 做动态图形 10:29 Claude 刚发布 Motion（11 分钟超过 95% 的人） 11:18 Claude Code 让普通 Claude 显得很笨 27:35 AI 视频剪辑，我总算跑通了｜Claude Code 六个岗位全自动 09:44 Claude 用户必装的 8 款工具 14:39 Claude Code 的云端多 agent 编排 18:50 Claude Code 3.0 疯狂更新｜一次开十个会话 07:13 Matt Pocock：AI 时代最值钱的技能 44:51 别再手写 skill，让 Claude 自己反推 09:16 3 个 Claude Opus 5.5 skill 自动剪完整条片 10:05 Claude 彻底变了：15 个新变化 19:15 AI 原生 SDLC：一个人跑完 17:05 Claude Code 账单为什么这么高｜如何省额度 14:33 Claude Duet 来了？7 分钟讲清它和 Grok Bot、Muse 差在哪 07:39 别再手搓 Power BI 看板，一张截图 Claude 直接复刻 16:58 Claude Duet 比 Grok Bot 强吗？产品人一次讲清 17:25 ChatGPT vs Claude：Motion Graphics 动态图形实测 05:02 爆火的 Opus 5.5 动效视频，靠的不是一句话提示词 08:01 27 次实测 Claude：Graphify 真能省 token 吗? 08:42 Claude 看板直连 Power BI 语义模型 18:39 Claude Code 别想太小：Anthropic 工程负责人的 4 维野心框架 23:05 Claude Code / Codex 额度烧太快？先查 prompt cache 07:25 别开多个 Agent：一套 Skills 让一个 Claude 干完 07:28 Claude Mods 玩上瘾了，12 个 mod 自己装 14:32 Claude Motion 还是 Claude Code？动效三轮实测讲清 10:32 Claude Code 桌面端怎么用：Projects 侧聊分屏一次讲清 13:35 Claude 也能做片了：Video 2.0 免费 Skill 13 分钟上手 13:01 怎么用 Claude Code 做任意 Mac 原生 App 08:12 Claude Code 教程：普通人也能自己做 App 15:37 Claude Skills 教程：把 Subagent 收进 Skills 10:05 谷歌官方课程：AI Harness 速成指南 09:24 Claude 2.0 新功能怎么用：11 个更新一次讲清 16:40 Claude Code 安全审计教程：一个 Skill 找出 21 个真 bug 06:38 Grok Bot 怎么做：新手 5 分钟搭一个 AI 助手 08:19 Claude Code 做 3D 短视频怎么做：两个 Skill 全自动出片 07:44 Claude 做解说动画：九步收成 Skill 23:20 Claude Code 做数据工程：Skills 装上复用 29:06 每月 70 亿 token，不花钱跑 Claude Code 14:51 Meta Muse 语音和打电话实测 11:52 Claude Code 新手教程：14 个功能怎么做，从聊天到并行 31:54 Claude Code 搭 Agent 教程：20 分钟做出第一个 AI Agent 19:49 GPT-6.1 Terra 对比 Opus：同任务实测谁更便宜好用 13:06 Agent IDE：三个 AI 挤一屏 08:57 DeepSeek 装 29 个 Skill：把 V4.1 Flash 用成 Opus 15:19 ChatGPT 直接在 CapCut 里剪片实测 04:54 Grok Bot 当经理，Claude Code 当码农 16:04 12GB 显卡怎么跑 763B 大模型：DeepSeek V4.1 Flash 实测 12:25 GitHub仓库实测：9个爆火开源工具让Claude更强 17:39 我努力找 GrokBot 做不到的事（四个场景） 26:05 用 Claude Code 全自动搭业务应用（vibe coding 指南） 08:52 Claude 看板教程：5 步做全自动更新的 Dashboard 11"
+  },
+  {
+   "url": "http://www.bilibili.com/video/BV1itWu6EEy9?spm_id_from=333.788.recommend_more_video.1",
+   "status": 200,
+   "text": "DeepSeek 接上 REA，逆向重建应用太猛了_哔哩哔哩_bilibili 首页 番剧 直播 游戏中心 会员购 漫画 赛事 投稿 DeepSeek 接上 REA，逆向重建应用太猛了 977 0 2026-11-11 12:00:00 含AI生成内容 14 投币 48 6 课程总结 收起全部章节 关闭课程总结 暂无课程总结 Julian Goldie SEO 这期把 REA（Reverse Engineer Anything）接进 DeepSeek Harness，用 DeepSeek v4.1 Flash 把三款应用拆开取证，再重建成智能体控制台、线索流和他自己的网站。 1️⃣ DeepSeek+REA重建应用：REA 接入 Harness，对准 Mac 上三款应用先取证再重建。 2️⃣ REA是什么：本地开源逆向工具，答案带证据，也写清读不到的部分。 3️⃣ DeepSeek Harness：DeepSeek 开源智能体壳，插件式接入 REA。 4️⃣ 三步安装：setup、Node 24、doctor，重启后选文件夹和模型。 5️⃣ OpenRouter与Boardroom：额度不够就切 OpenRouter；配置与提示词在 Boardroom。 6️⃣ 实战：Agent控制台：逆向 AionUi，重建六智能体控制台，检查 548 个源文件。 7️⃣ 实战：线索流转：逆向 Eigent 任务拆分，重建从线索到预约的反应堆。 8️⃣ 实战：重建网站：真实浏览器抓站结构，重做高级版官网。 9️⃣ 我学到了什么：证据优先、设计写细、同一对话里改到满意。 ✅ 总结：DeepSeek + REA 不是空口复述界面，而是带证据的逆向，再按原思路重建可用产品。 💬 你更想先拆桌面应用，还是先拆自己的网站？ DeepSeekHarness 开源工具 REA 智能体 逆向工程 DeepSeek 马丁没有早晨zZ 发消息 AI Coding 提效玩家｜React / Next.js 工程师，Agent 自动化工作流。 关注 589 AI Coding 视频精选 （83/234） 10.8万播放 简介 订阅合集 19 分钟看完 10 个 GitHub 仓库｜Claude 接 Adobe 设计套件 20:07 用 Opus 5.5 做 Claude Motion 高级动效秘籍 12:24 又五个 Claude Code Mods，九分钟拉开差距 08:54 Opus 5.5 + Higgsfield 做出离谱动态图形（Claude Motion） 12:08 Claude Code 用 JS 做动态图形 10:29 Claude 刚发布 Motion（11 分钟超过 95% 的人） 11:18 Claude Code 让普通 Claude 显得很笨 27:35 AI 视频剪辑，我总算跑通了｜Claude Code 六个岗位全自动 09:44 Claude 用户必装的 8 款工具 14:39 Claude Code 的云端多 agent 编排 18:50 Claude Code 3.0 疯狂更新｜一次开十个会话 07:13 Matt Pocock：AI 时代最值钱的技能 44:51 别再手写 skill，让 Claude 自己反推 09:16 3 个 Claude Opus 5.5 skill 自动剪完整条片 10:05 Claude 彻底变了：15 个新变化 19:15 AI 原生 SDLC：一个人跑完 17:05 Claude Code 账单为什么这么高｜如何省额度 14:33 Claude Duet 来了？7 分钟讲清它和 Grok Bot、Muse 差在哪 07:39 别再手搓 Power BI 看板，一张截图 Claude 直接复刻 16:58 Claude Duet 比 Grok Bot 强吗？产品人一次讲清 17:25 ChatGPT vs Claude：Motion Graphics 动态图形实测 05:02 爆火的 Opus 5.5 动效视频，靠的不是一句话提示词 08:01 27 次实测 Claude：Graphify 真能省 token 吗? 08:42 Claude 看板直连 Power BI 语义模型 18:39 Claude Code 别想太小：Anthropic 工程负责人的 4 维野心框架 23:05 Claude Code / Codex 额度烧太快？先查 prompt cache 07:25 别开多个 Agent：一套 Skills 让一个 Claude 干完 07:28 Claude Mods 玩上瘾了，12 个 mod 自己装 14:32 Claude Motion 还是 Claude Code？动效三轮实测讲清 10:32 Claude Code 桌面端怎么用：Projects 侧聊分屏一次讲清 13:35 Claude 也能做片了：Video 2.0 免费 Skill 13 分钟上手 13:01 怎么用 Claude Code 做任意 Mac 原生 App 08:12 Claude Code 教程：普通人也能自己做 App 15:37 Claude Skills 教程：把 Subagent 收进 Skills 10:05 谷歌官方课程：AI Harness 速成指南 09:24 Claude 2.0 新功能怎么用：11 个更新一次讲清 16:40 Claude Code 安全审计教程：一个 Skill 找出 21 个真 bug 06:38 Grok Bot 怎么做：新手 5 分钟搭一个 AI 助手 08:19 Claude Code 做 3D 短视频怎么做：两个 Skill 全自动出片 07:44 Claude 做解说动画：九步收成 Skill 23:20 Claude Code 做数据工程：Skills 装上复用 29:06 每月 70 亿 token，不花钱跑 Claude Code 14:51 Meta Muse 语音和打电话实测 11:52 Claude Code 新手教程：14 个功能怎么做，从聊天到并行 31:54 Claude Code 搭 Agent 教程：20 分钟做出第一个 AI Agent 19:49 GPT-6.1 Terra 对比 Opus：同任务实测谁更便宜好用 13:06 Agent IDE：三个 AI 挤一屏 08:57 DeepSeek 装 29 个 Skill：把 V4.1 Flash 用成 Opus 15:19 ChatGPT 直接在 CapCut 里剪片实测 04:54 Grok Bot 当经理，Claude Code 当码农 16:04 12GB 显卡怎么跑 763B 大模型：DeepSeek V4.1 Flash 实测 12:25 GitHub仓库实测：9个爆火开源工具让Claude更强 17:39 我努力找 GrokBot 做不到的事（四个场景） 26:05 用 Claude Code 全自动搭业务应用（vibe coding 指南） 08:52 Claude 看板教程：5 步做全自动更新的 Dashboard 11"
+  },
+  {
+   "url": "http://www.bilibili.com/video/BV1itWu6EEy9?spm_id_from=333.788.recommend_more_video.11",
+   "status": 200,
+   "text": "DeepSeek 接上 REA，逆向重建应用太猛了_哔哩哔哩_bilibili 首页 番剧 直播 游戏中心 会员购 漫画 赛事 投稿 DeepSeek 接上 REA，逆向重建应用太猛了 977 0 2026-11-11 12:00:00 含AI生成内容 14 投币 48 6 课程总结 收起全部章节 关闭课程总结 暂无课程总结 Julian Goldie SEO 这期把 REA（Reverse Engineer Anything）接进 DeepSeek Harness，用 DeepSeek v4.1 Flash 把三款应用拆开取证，再重建成智能体控制台、线索流和他自己的网站。 1️⃣ DeepSeek+REA重建应用：REA 接入 Harness，对准 Mac 上三款应用先取证再重建。 2️⃣ REA是什么：本地开源逆向工具，答案带证据，也写清读不到的部分。 3️⃣ DeepSeek Harness：DeepSeek 开源智能体壳，插件式接入 REA。 4️⃣ 三步安装：setup、Node 24、doctor，重启后选文件夹和模型。 5️⃣ OpenRouter与Boardroom：额度不够就切 OpenRouter；配置与提示词在 Boardroom。 6️⃣ 实战：Agent控制台：逆向 AionUi，重建六智能体控制台，检查 548 个源文件。 7️⃣ 实战：线索流转：逆向 Eigent 任务拆分，重建从线索到预约的反应堆。 8️⃣ 实战：重建网站：真实浏览器抓站结构，重做高级版官网。 9️⃣ 我学到了什么：证据优先、设计写细、同一对话里改到满意。 ✅ 总结：DeepSeek + REA 不是空口复述界面，而是带证据的逆向，再按原思路重建可用产品。 💬 你更想先拆桌面应用，还是先拆自己的网站？ DeepSeekHarness 开源工具 智能体 REA 逆向工程 DeepSeek 马丁没有早晨zZ 发消息 AI Coding 提效玩家｜React / Next.js 工程师，Agent 自动化工作流。 关注 589 AI Coding 视频精选 （83/234） 10.8万播放 简介 订阅合集 19 分钟看完 10 个 GitHub 仓库｜Claude 接 Adobe 设计套件 20:07 用 Opus 5.5 做 Claude Motion 高级动效秘籍 12:24 又五个 Claude Code Mods，九分钟拉开差距 08:54 Opus 5.5 + Higgsfield 做出离谱动态图形（Claude Motion） 12:08 Claude Code 用 JS 做动态图形 10:29 Claude 刚发布 Motion（11 分钟超过 95% 的人） 11:18 Claude Code 让普通 Claude 显得很笨 27:35 AI 视频剪辑，我总算跑通了｜Claude Code 六个岗位全自动 09:44 Claude 用户必装的 8 款工具 14:39 Claude Code 的云端多 agent 编排 18:50 Claude Code 3.0 疯狂更新｜一次开十个会话 07:13 Matt Pocock：AI 时代最值钱的技能 44:51 别再手写 skill，让 Claude 自己反推 09:16 3 个 Claude Opus 5.5 skill 自动剪完整条片 10:05 Claude 彻底变了：15 个新变化 19:15 AI 原生 SDLC：一个人跑完 17:05 Claude Code 账单为什么这么高｜如何省额度 14:33 Claude Duet 来了？7 分钟讲清它和 Grok Bot、Muse 差在哪 07:39 别再手搓 Power BI 看板，一张截图 Claude 直接复刻 16:58 Claude Duet 比 Grok Bot 强吗？产品人一次讲清 17:25 ChatGPT vs Claude：Motion Graphics 动态图形实测 05:02 爆火的 Opus 5.5 动效视频，靠的不是一句话提示词 08:01 27 次实测 Claude：Graphify 真能省 token 吗? 08:42 Claude 看板直连 Power BI 语义模型 18:39 Claude Code 别想太小：Anthropic 工程负责人的 4 维野心框架 23:05 Claude Code / Codex 额度烧太快？先查 prompt cache 07:25 别开多个 Agent：一套 Skills 让一个 Claude 干完 07:28 Claude Mods 玩上瘾了，12 个 mod 自己装 14:32 Claude Motion 还是 Claude Code？动效三轮实测讲清 10:32 Claude Code 桌面端怎么用：Projects 侧聊分屏一次讲清 13:35 Claude 也能做片了：Video 2.0 免费 Skill 13 分钟上手 13:01 怎么用 Claude Code 做任意 Mac 原生 App 08:12 Claude Code 教程：普通人也能自己做 App 15:37 Claude Skills 教程：把 Subagent 收进 Skills 10:05 谷歌官方课程：AI Harness 速成指南 09:24 Claude 2.0 新功能怎么用：11 个更新一次讲清 16:40 Claude Code 安全审计教程：一个 Skill 找出 21 个真 bug 06:38 Grok Bot 怎么做：新手 5 分钟搭一个 AI 助手 08:19 Claude Code 做 3D 短视频怎么做：两个 Skill 全自动出片 07:44 Claude 做解说动画：九步收成 Skill 23:20 Claude Code 做数据工程：Skills 装上复用 29:06 每月 70 亿 token，不花钱跑 Claude Code 14:51 Meta Muse 语音和打电话实测 11:52 Claude Code 新手教程：14 个功能怎么做，从聊天到并行 31:54 Claude Code 搭 Agent 教程：20 分钟做出第一个 AI Agent 19:49 GPT-6.1 Terra 对比 Opus：同任务实测谁更便宜好用 13:06 Agent IDE：三个 AI 挤一屏 08:57 DeepSeek 装 29 个 Skill：把 V4.1 Flash 用成 Opus 15:19 ChatGPT 直接在 CapCut 里剪片实测 04:54 Grok Bot 当经理，Claude Code 当码农 16:04 12GB 显卡怎么跑 763B 大模型：DeepSeek V4.1 Flash 实测 12:25 GitHub仓库实测：9个爆火开源工具让Claude更强 17:39 我努力找 GrokBot 做不到的事（四个场景） 26:05 用 Claude Code 全自动搭业务应用（vibe coding 指南） 08:52 Claude 看板教程：5 步做全自动更新的 Dashboard 11"
+  }
+ ]
+}

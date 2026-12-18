@@ -1,0 +1,51 @@
+{
+ "id": "B3060",
+ "query": "这是一套开源系统，所有功能、整个流程都已开源。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:25:24+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GitHub - heidsoft/itsm: 开源 AI-Native ITSM 平台（Apache-2.0）：覆盖 ITIL 事件/问题/变更/CMDB/SLA，支持 BPMN 工作流与多租户，Go + Next.js 构建，可私有化部署。社区驱动 · 欢迎 Star 与贡献。 · GitHub",
+   "url": "https://github.com/heidsoft/itsm",
+   "snippet": "# heidsoft/itsm"
+  },
+  {
+   "title": "开源｜基于 openTCS 从零搭一套能跑起来的 AGV 调度系统（附在线 Demo）-阿里云开发者社区",
+   "url": "http://developer.aliyun.com:443/article/1797152",
+   "snippet": "# 开源｜基于 openTCS 从零搭一套能跑起来的 AGV 调度系统（附在线 Demo）"
+  },
+  {
+   "title": "GitHub - jianchen08/Agent-os-open: A highly configurable, self-evolving AI Agent operating system with plugin pipeline, multi-layer memory, hot‑reload, and MCP support. Built on FastAPI & React.高度可配置、",
+   "url": "https://github.com/jianchen08/Agent-os-open",
+   "snippet": "# jianchen08/Agent-os-open"
+  },
+  {
+   "title": "GitHub - jeecgboot/JeecgBoot: 一款免费开源的 AI 低代码平台，也是 AI 时代构建复杂业务系统的开源基座！权限、多租户、工作流、报表、大屏、AI 知识库等通用能力开箱即用，AI 只需生成业务差异部分。AI Skills 一句话生成完整系统——建表、前后端代码、菜单权限、BPM 流程、表单、报表、大屏全自动。内置 AI 应用平台（聊天、知识库、流程编排、MCP），兼容",
+   "url": "https://github.com/jeecgboot/JeecgBoot",
+   "snippet": "# jeecgboot/JeecgBoot"
+  },
+  {
+   "title": "GitHub - BarneyD66/open-warehouse-system: Chinese-first open-source WMS starter for cross-border warehouse, fulfillment, inventory, billing, returns, and 3PL operations. · GitHub",
+   "url": "https://github.com/BarneyD66/open-warehouse-system",
+   "snippet": "# BarneyD66/open-warehouse-system"
+  },
+  {
+   "title": "不用再盯着AI干活！我开源了一套能自动派活、执行和审批的Agent系统 - 优设网 - 学AI设计上优设",
+   "url": "https://www.uisdc.com/autoloop-open-source",
+   "snippet": "花了两天时间重写后，终于到了我觉得可以开源的地步了，所以，也非常开心的来跟大家分享一下我这个优化后的小项目。"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/heidsoft/itsm",
+   "status": 200,
+   "text": "GitHub - heidsoft/itsm: 开源 AI-Native ITSM 平台（Apache-2.0）：覆盖 ITIL 事件/问题/变更/CMDB/SLA，支持 BPMN 工作流与多租户，Go + Next.js 构建，可私有化部署。社区驱动 · 欢迎 Star 与贡献。 · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} heidsoft itsm Repository navigation Code Issues Pull requests 3 ( 3 ) Discussions Actions Projects Security and quality Insights More items itsm Public Notifications You must be signed in to change notification settings Fork 29 ( 29 ) Star 100 ( 100 ) You must be signed in to star a repository About 开源 AI-Native ITSM 平台（Apache-2.0）：覆盖 ITIL 事件/问题/变更/CMDB/SLA，支持 BPMN 工作流与多租户，Go + Next.js 构建，可私有化部署。社区驱动 · 欢迎 Star 与贡献。 cloudmesh.top Topics agent ai bpmn cmdb devops docker enterprise go incident-management itil itsm nextjs open-source postgresql react self-hosted sla typescript workflow Resources Readme Apache-2.0 license Code of conduct Code of conduct Contributing Contributing Security policy Security policy Activity Stars 100 stars Watchers 1 watching Forks 29 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 2,612 Commits 2,612 Commits Folders and files Name Name Last commit message Last commit date .claude .claude .github .github .orchestration/ production-readiness .orchestration/ production-readiness .specify "
+  },
+  {
+   "url": "http://developer.aliyun.com:443/article/1797152",
+   "status": 200,
+   "text": "开源｜基于 openTCS 从零搭一套能跑起来的 AGV 调度系统（附在线 Demo）-阿里云开发者社区 大模型 产品 解决方案 权益 定价 AI 应用市场 伙伴 服务 了解阿里云 查看 \"\" 全部搜索结果 AI 助理 文档 备案 控制台 开发者社区 首页 物联网安全 行业解决方案 免费试用 探索云世界 热门 百炼大模型 Modelscope模型即服务 弹性计算 通义灵码 云原生 数据库 云效DevOps 龙蜥操作系统 云计算 弹性计算 无影 存储 网络 倚天 云原生 容器 serverless 中间件 微服务 可观测 消息队列 数据库 关系型数据库 NoSQL数据库 数据仓库 数据管理工具 PolarDB开源 向量数据库 大数据 大数据计算 实时数仓Hologres 实时计算Flink E-MapReduce DataWorks Elasticsearch 机器学习平台PAI 智能搜索推荐 数据可视化DataV 人工智能 机器学习平台PAI 视觉智能开放平台 智能语音交互 自然语言处理 多模态模型 pythonsdk 通用模型 开发与运维 云效DevOps 钉钉宜搭 镜像站 开发者社区 物联网 文章 正文 开源｜基于 openTCS 从零搭一套能跑起来的 AGV 调度系统（附在线 Demo） 2026-12-10 171 版权 版权声明： 本文内容由阿里云实名注册用户自发贡献，版权归原作者所有，阿里云开发者社区不拥有其著作权，亦不承担相应法律责任。具体规则请查看《 阿里云开发者社区用户服务协议 》和 《 阿里云开发者社区知识产权保护指引 》。如果您发现本社区中有涉嫌抄袭的内容，填写 侵权投诉表单 进行举报，一经查实，本社区将立刻删除涉嫌侵权内容。 简介： 这是一个基于 openTCS 的**生产级 AGV 调度系统开源实现**：支持实时监控、地图编辑、多站任务派发、订单审计与多现场聚合。采用 FastAPI + Vue3 + PostgreSQL 架构，严格解决内核不记账、改图高危、权限/审计缺失等落地难题。演示环境开放体验（admin/admin123），每日自动重置，源码遵循 AGPL-3.0 协议。 在线体验 ： http://43.143.117.176 账号 admin / admin123 ，数据每天 04:00 自动重置 源码 ： https://github.com/alohaaaaaaaaaaaaaa/RCS-Web （AGPL-3.0） 技术栈 ：openTCS（调度内核）+ FastAPI（BFF）+ Vue 3 + PostgreSQL + MinIO + Mosquitto/MQTT + VDA5050 先说结论：这是一个 能登进去点、能派单、能改地图、能看审计 的完整系统，不是几张截图加一个文档的\"概念项目\"。演示环境用的是仿真车，数据每天 04:00 恢复基线，所以你可以放心乱点。 一、先看东西 实时监控页。车辆位置、状态、订单进度、异常，全在同一张地图上，常用操作也在地图上完成： 选库位、选车、 先看路线再派单 ——注意路线是内核算的，前端只负责画： 下单之后车真的会动。多站任务按\"取货 → 送货 → 卸货\"的顺序执行，地图上实时显示走到哪一步： 订单运营页。左边是账本（业务事实），右边是内核状态，两者对不上的时候会明确标出来： 二、为什么\"能跑的 AGV 调度系统\"不太好做 openTCS 是一个很好的调度内核——路径规划、交通管制、设备驱动、VDA5050 接入它都有。但它是 内核 ，不是 产品 。真正落地时会撞上三堵墙，我在实现里撞了个遍： 第一堵：内核只给你 API，不给你工作台。 所以你得自己补：地图怎么编辑、订单怎么下发、异常怎么处理、谁有权限点这个按钮。这些占了一个调度系统 70% 的工作量。 第二堵：改一张地图，是一次现场停线风险。 我实测过一件事—— 在 openTCS 运行中直接 PUT /plantModel ，它会静默抹掉在途订单，并把车辆位置重置 。没有任何报错，没有回滚，订单凭空消失。所以\"改地图\"这个看起来最普通的操作，必须有发布事务、静默窗口、校验和回滚，否则就是一次生产事故。 第三堵：订单这种\"业务事实\"，内核根本不持久化。 openTCS 的订单是内存态，内核一重启就没了。但现场要的是\"这个单谁下的、什么时候下的、为什么失败、能不能追溯\"。所以真相不能放在内核里，得自己记账。 这三堵墙，就是这个项目主要解决的问题。 三、整体架构 组成 职责 Web / nginx 静态资源与反向代理 BFF / FastAPI 接口、权限、审计、协议适配 openTCS 路径规划与调度执行 PostgreSQL 地图版本、订单账本、用户权限、审计 MinIO 底图资产存储 MQTT 车辆消息通道 Center 多现场状态聚合 几个关键设计决策，理由都很朴素： 设计 为什么这么做 效果 浏览器 不直连 内核 权限、审计、错误处理必须统一入口 现场操作可控可追溯 地图发布 事务化 编辑不能直接影响运行现场 变更安全，失败可回滚 订单 独立账本 内核状态描述不了业务事实 重启、断连后可追溯 SSE 实时推送 车辆和订单状态要连续更新 界面状态实时一致 BFF 做 协议适配 前端不该依赖内核 API 细节 界面简单，接口稳定 BFF 还有一个 MODE 开关： site 模式对现场内核， center 模式只做多现场聚合。 center 模式下现场的调度路由根本不会挂载 ，不是靠前端藏按钮。 四、五个我认为最值钱的实现细节 1. 把\"改地图\"做成一次可回滚的发布事务 发布不是一步 PUT ，而是一个有状态机的事务： QUEUED → QUIESCING → PUBLISHING → VERIFYING → ACTIVE 任意中间态 → FAILED → ROLLING_BACK → ROLLED_BACK 新版本生效后，旧 ACTIVE → SUPERSEDED 每一步都在解决一个具体问题： QUIESCING ：先等在途订单清空（超时 120s 就判失败，绝不硬上），然后把 发布前的内核模型快照 存下来，记下每台车的集成等级，把车全部暂停。 PUBLISHING ： PUT /plantModel + 触发拓扑更新。 VERIFYING ：把模型 读回来 ，逐个集合比对名字集（不能整模比，内核会补计算字段）。对不上就走回滚。 ACTIVE ：把旧版本置为 SUPERSEDED，恢复车辆、恢复集成等级。 为什么要存\"发布前的快照\"？因为 第一次发布时没有上一版本可回滚 。PUT 成功了但校验失败，现场就悬空了——快照是唯一的退路。 还有一个更隐蔽的点： PUT /plantModel 会把车辆的集成等级重置（ TO_BE_UTILIZED 会掉），车就\"下线\"了。所以发布前记录、发布后逐个恢复，单台失败只告警不阻断事务。 发布不是一个按钮，而是一个 弹窗里把风险摊开给你看 的流程——静态预检、路线可达性、当前车辆能不能就位，全都提前算完： 发完之后你还能看到每个版本和现场的对应关系，谁 ACTIVE、谁被 SUPERSEDED、哪个回滚了： "
+  }
+ ]
+}

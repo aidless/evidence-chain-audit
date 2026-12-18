@@ -1,0 +1,57 @@
+{
+ "tweet_id": "2133208073552691315",
+ "screen": "TiagerBao",
+ "query": "终于蹲到了，1 轮训练、95.61% 平均任务成功率、最低 3.9ms 规划延迟，浙大联合清华等团队开源机器人世界模型 INTACT-JEPA。  与传统 LeWM 方案对比：  任务成功率： 85.75% → 95.61%。 训练轮数： 10 Epoch → 1 Epoch。 动作搜索： 9,000 条候选序列 → 0 条（Direct 模式）。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T15:05:31+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "INTACT | Intent-to-Action Learning",
+   "url": "http://zju3dv.github.io/INTACT-JEPA",
+   "snippet": "**1** full-data epoch"
+  },
+  {
+   "title": "INTACT-JEPA/README_CN.md at main · zju3dv/INTACT-JEPA · GitHub",
+   "url": "https://github.com/zju3dv/INTACT-JEPA/blob/main/README_CN.md",
+   "snippet": "## 最新动态"
+  },
+  {
+   "title": "GitHub - Roboparty/INTACT-JEPA: INTACT: Isomorphic Intent-to-Action Learning for Search-Free World Models. · GitHub",
+   "url": "https://github.com/RoboParty/INTACT-JEPA",
+   "snippet": "## TL;DR"
+  },
+  {
+   "title": "GitHub - zju3dv/INTACT-JEPA: INTACT: Isomorphic Intent-to-Action Learning for Search-Free World Models. · GitHub",
+   "url": "https://github.com/zju3dv/INTACT-JEPA",
+   "snippet": "## TL;DR"
+  },
+  {
+   "title": "Did anyone solve JEPA? What changed for robot planning and compute · LLMNews",
+   "url": "https://ai-v5.github.io/LLMNews/en/2026/12/15/jepa-breakthrough-world-model-compute/",
+   "snippet": "Explainers World models"
+  },
+  {
+   "title": "JEPA 真被攻克了吗？世界模型进展与算力账 · LLMNews",
+   "url": "https://ai-v5.github.io/LLMNews/2026/12/15/jepa-breakthrough-world-model-compute/",
+   "snippet": "解读专题 世界模型"
+  }
+ ],
+ "pages": [
+  {
+   "url": "http://zju3dv.github.io/INTACT-JEPA",
+   "status": 200,
+   "text": "INTACT | Intent-to-Action Learning Skip to content INTACT Idea Method Geometry Results Evidence Community GitHub ↗ World models · latent intent · direct control Isomorphic Intent-to-Action Learning for Search-Free World Models World models already learn what actions do. INTACT teaches the same representation which action realizes a requested latent change. Junhan Sun 1,4 , Hao Zhao 2,4,† , Guofeng Zhang 1,3,† 1 State Key Laboratory of CAD&CG, Zhejiang University 2 AIR, Tsinghua University 3 InSpatio 4 RoboParty Lab Paper ↗ Code ↗ Reproducibility Watch the project film ↓ ▶ INTACT in one loop. Synchronized failures and recoveries lead into the intent-to-action interface, E1–E5 correspondence, controlled shared-encoder results, and the paper's headline operating point. Demo identities and quantitative frames come from audited artifacts. 2K 4K Interactive evidence Unified-task JEPA representation geometry, from initialization to outcome. Follow the same fixed observations from PushT, Cube, Reacher, and TwoRoom through 7,075 measured training states. Compare complete collapse, partial collapse, and a well-formed outcome in independently fitted 2D and 3D t-SNE. Effective rank – Mean cosine – Measured frame – 2D 3D 2D + 3D 2D t-SNE 3D t-SNE Preparing measured checkpoints… Training state E 0.00 step 0 ▶ E0 E1 E2 E3 E4 E5 ↺ Well-formed geometry Loading trajectory metadata. Complete E0–E5 trajectory Fixed observations · real snapshots · no latent interpolation Measurement note. Every colored point tracks the same fixed observation through training. Each projected frame is robustly normalized to expose morphology, so absolute projected radius is not compared. t-SNE is qualitative evidence about local neighborhoods; effective rank and mean pairwise cosine are computed in the original high-dimensional latent space. The idea A world model should not need broad search to express control knowledge it already learned. Forward latent models learn the conditional “given this action, what changes?” Goal-conditioned control then numerically inverts that knowledge with thousands of candidate sequences. This creates a representation-control asymmetry: action shapes the latent during training, but deployment begins again from generic proposals. Every action-labelled transition already contains the missing supervision. It identifies a state-conditioned motion intent and the action that realizes it. INTACT exposes that relation as a first-class interface, trained end to end with the forward JEPA. TL;DR One shared predictor interprets observed physical change and deployable goal intent. Asymmetric gradients preserve physical grounding without pretending that a future goal is the next frame. The conditional mean becomes a zero-search controller; sampling remains available for diversity or local verification. INTACT turns action-aligned latent intent into search-free control. The matched Cube audit, one-epoch macro result, latency study, and representation correlations are d"
+  },
+  {
+   "url": "https://github.com/zju3dv/INTACT-JEPA/blob/main/README_CN.md",
+   "status": 200,
+   "text": "INTACT-JEPA/README_CN.md at main · zju3dv/INTACT-JEPA · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} zju3dv INTACT-JEPA Repository navigation Code Issues Pull requests Actions Security and quality Insights More items Files Expand file tree main Breadcrumbs INTACT-JEPA / README_CN.md Copy path Blame More file actions Blame More file actions Latest commit History History History 177 lines (143 loc) · 9.23 KB main Breadcrumbs INTACT-JEPA / README_CN.md Copy path Top File metadata and controls Preview Code Blame 177 lines (143 loc) · 9.23 KB Raw Copy raw file Download raw file Outline Edit and raw actions 面向无搜索世界模型的同构意图到动作学习 让世界模型在训练时就学会回答部署时真正收到的控制查询。 Junhan Sun 1,4 · Hao Zhao 2,4,† · Guofeng Zhang 1,3,† 1 浙江大学 CAD&CG 国家重点实验室 2 清华大学智能产业研究院（AIR） 3 InSpatio · 4 RoboParty Lab † 通讯作者 论文 · 项目主页 · 方法说明 · 代码与复现 · 主要结果 · 复现说明 · World Model Community / 世界模型交流群 · English 最新动态 [2026-12-01] 使用 SADL 训练 INTACT。 如果希望 INTACT 在训练早期就取得更高的控制成功率，同时降低表征坍塌风险，可以按 SADL 快速入门 训练模型或评测已发布的权重。在 使用 SIGReg 的四任务联合训练对照实验 中，加入 SADL 后，训练一个 epoch 的 Direct 平均成功率从 28.2% 提升到 95.6% （三个训练种子）。 [2026-09-14] 评测与模型更新： 修复带 Actor 评测中 previous-action 被重复写入历史缓冲的问题。在修正后的因果历史协议下，单任务 E1 INTACT 的 Official Direct Macro SR 为 95.61 +/- 0.59% ，可选 Guarded A 达到 96.58 +/- 0.44% 。同时将 无历史 INTACT checkpoint 与结果 作为独"
+  },
+  {
+   "url": "https://github.com/RoboParty/INTACT-JEPA",
+   "status": 200,
+   "text": "GitHub - Roboparty/INTACT-JEPA: INTACT: Isomorphic Intent-to-Action Learning for Search-Free World Models. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} Roboparty INTACT-JEPA Repository navigation Code Pull requests Actions Projects Security and quality Insights More items INTACT-JEPA Public forked from zju3dv / INTACT-JEPA Notifications You must be signed in to change notification settings Fork 10 ( 10 ) Star 19 ( 19 ) You must be signed in to star a repository About INTACT: Isomorphic Intent-to-Action Learning for Search-Free World Models. zju3dv.github.io/INTACT/ Resources Readme License Contributing Contributing Cite this repository Activity Custom properties Stars 19 stars Watchers 0 watching Forks 10 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 33 Commits 33 Commits Folders and files Name Name Last commit message Last commit date .github .github assets assets docs docs tools tools .gitattributes .gitattributes .gitignore .gitignore CITATION.cff CITATION.cff CONTRIBUTING.md CONTRIBUTING.md LICENSE LICENSE NOTICE.md NOTICE.md README.md README.md README_CN.md README_CN.md View all files Repository files navigation README Contributing License More items INTACT: Isomorphic Intent-to-Action "
+  }
+ ]
+}

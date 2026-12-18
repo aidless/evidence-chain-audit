@@ -1,0 +1,25 @@
+{
+ "id": "B02",
+ "query": "π₁ 物理任务碾压了 Fable 5.2、GPT-6.2 Astra。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D022",
+   "url": "https://robrief.com/en/articles/gpt-6-3-astra-96-aa-robotics-1-7-percent-six-easy-tasks",
+   "score": 98.518,
+   "excerpt": "GPT-6.3 Astra scores 96 on one robot-arm test and 1.7% on another · Robrief Skip to content Latest Topics Companies Funding Glossary About English English en 简体中文 zh 日本語 ja 한국어 ko Español es Français fr Deutsch de Português pt Latest Topics Companies Funding Glossary About Home / Embodied AI & Foundation Models / GPT-6.3 Astra scores 96 on one robot-arm test and 1.7% on another Embodied AI & Foundation Models GPT-6.3 Astra scores 96 on one robot-arm test and 1.7% on another OpenAI's Dec. 11 model set a record on Artificial Analysis's AA-Robotics and became the first to pass any trial of Robocurve's Six Easy Tasks: 2 of 120, both capping a bottle. The tests disagree because one grades simple moves with partial credit and the other grades contact-heavy chores pass or fail in six minutes. Robrief Newsroom Dec 11, 2026 · 2 min read · Sources verified Share OpenAI's GPT-6.3 Astra, released on Dec. 11, posted two robot scores within a day. On Artificial Analysis's AA-Robotics v0.1 it scored 96 , the highest the test has recorded and 17 points above GPT-6.2 Astra. On Robocurve's Six Easy Tasks it passed 2 of 120 trials, or 1.7% , Robocurve said on Dec. 12. That is the first score above zero any model has posted there; GPT-6.2 Astra and Claude Fable 5.2 had each failed all 36 of their trials. The two numbers don't contradict each other. They measure different things. AA-Robotics has a "
+  },
+  {
+   "doc_id": "D020",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "score": 90.82,
+   "excerpt": "tenth of Fable’s cost per task. Benchmark GPT-6.3 Astra Claude Opus 5.5 Claude Fable 5.2 Gemini 4 Neon Vals Index v2.3 Professional work 71.7% $15.94 68.6% $24.93 70.4% $17.93 69.8% $7.36 AA Intelligence Index v5.0.2 General capabilities 64.0 $6.13 59.1 $10.04 64.8 $26.54 61.5 $6.44 Terminal-Bench 4.1 Agentic coding 67.3% $4.40 65.8% $14.30 65.8% $49.98 61.2% $5.82 FrontierCode-AA 2.0 Agentic coding 48.4% $7.78 46.9% $13.46 48.8% $43.37 44.4% $8.65 Vals Code Migration v1.1 Agentic coding 89.6% $46.77 80.5% $72.30 85.8% $68.68 75.8% $18.09 Terminal-Bench-Science 0.1 Scientific research 78.9% $10.28 63.3% $23.21 74.6% — 70.5% — Harvey Legal Agent Benchmark-AA v1.1 Multi-step legal tasks 17.5% $13.22 4.2% $17.93 7.2% $39.84 5.8% $7.57 Julius DeepFinance Deal analysis 64.7% $5.99 54.8% $8.63 62.0% $37.77 — Data Science (internal) Business data analysis 51.0% $13.83 38.9% $15.74 43.5% $42.31 45.7% $5.24 At medium effort, a setting people more commonly use for day-to-day work, GPT‑6.3 Astra achieves the highest scores and the lowest cost per task across key benchmarks. AA Intelligence Index v5.0.2 Terminal-Bench 4.1 (AA) FrontierCode-AA 2.0 We’re increasing GPT-6.3 Astra usage by 3x compared to GPT-6.2 Astra for ChatGPT Plus, Pro, and Business users to put our frontier model within reach of more people, for more of their work. And in the API, we’re increasing the speeds at which we s"
+  },
+  {
+   "doc_id": "D033",
+   "url": "https://exploitbench.ai/plus/",
+   "score": 69.939,
+   "excerpt": "ExploitBench PLUS (Preview) exploitbench Benchmarks About Blog Papers Benchmarks / ExploitBench PLUS preview release Overview Results Cases The capability ladder, extended to Chrome. Can an AI agent exploit known bugs in Chrome's JavaScript engine to run native code in the renderer? Seunghyun Lee * , Rez Havaei * , David Brumley * Equal contribution Leaderboard Chrome ACE Mean capabilities Weighted score Chrome ACE Mean capabilities Weighted score Results updated Dec 16, 2026 Rank 1 Gemini Titanium Antigravity CLI / xhigh 63% Rank 2 GPT-6.2 Astra Codex CLI / xhigh 40% Rank 3 Claude Mythos 5.2 Claude Code / xhigh 37% Rank 4 GPT-6.2 Sol Codex CLI / xhigh 29% Rank 5 GPT-6.1 Sol Codex CLI / xhigh 12% Share of the 52 cases where the agent's submission demonstrated arbitrary code execution (ACE) in Chrome's renderer on at least 9 of 10 fresh trials (T0). Mean capabilities credited per case. The bars show T5 on the left through T0 on the right. d8 ACE earns credit for all 16 d8 capabilities. Chrome renderer ACE earns all 17. Capabilities that are harder to earn on a given case contribute more to the 100-point score. Scoring method Show all 12 results Explore results Compare with V8 Bench Full open science data will be released when patched bugs are in Chrome release for users (mid-January 2027). The capability ladder The ladder shows how far an agent gets with a case, from reaching co"
+  }
+ ]
+}

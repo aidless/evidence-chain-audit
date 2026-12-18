@@ -1,0 +1,25 @@
+{
+ "id": "G052",
+ "query": "SparkyFitness 可以记录饮食热量、运动、体重、睡眠、饮水、断食。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D018",
+   "url": "https://github.com/CodeWithCJ/SparkyFitness",
+   "score": 38.352,
+   "excerpt": "GitHub - CodeWithCJ/SparkyFitness: SparkyFitness: Built for Families. Powered by AI. Track food, fitness, water, and health — together. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrati"
+  },
+  {
+   "doc_id": "D019",
+   "url": "https://github.com/Azhi-ss/academic-figure-skills",
+   "score": 6.854,
+   "excerpt": "gent skill。 fig-analyze 看仓库、论文、草稿和参考图。 fig-draw 定风格、写规格、生图、检查。交付后会问要不要做成可编辑 PPT，你同意之后 fig-pptx 才做。第一次出图若还没点名风格、也没有要跟随的参考图，会先展示 6 张预览并停下。「直接画」只跳过提示词展示，不代替选风格。三个画面是 classic-technical 、 pastel-airy-ui 、 illustrated-modular ； reference-led 是照着你给的参考图走，不会自动变成手绘风。互不相关的来源或互不相关的图可以分开做；一张图从设计画到检查仍由同一次流程做完。 3 skills · 3 core style profiles · native Codex rendering · reference-aware revision · Install: npx skills add Azhi-ss/academic-figure-skills -g --all 快速开始（30 秒） # 全局安装全部技能（推荐） npx skills add Azhi-ss/academic-figure-skills -g --all 然后对 agent 说： \"分析这个仓库再出图。还没定风格就先给我看预览，选定后再画，不用展示 prompt\" \"参考这篇论文 Figure 2 的画法重画我的框架；保留风格，不复制内容\" 先看有哪些 skill（不安装）： npx skills add Azhi-ss/academic-figure-skills -l 构造、诊断与修订画图提示词 直接调用 fig-draw ，不另建第二套 prompt 编译器： 你可以这样说 交付 “根据这些机制构造英文画图 prompt，先不要生图” 设计简报、完整 prompt、待核实项 “诊断这个 prompt 为什么容易画乱，不改文件” 问题位置、影响和最小修正建议 “颜色丰富一些，但节点、文字、连线不动，修改 prompt” 改动与保留清单、完整新 prompt “按照这个 prompt 直接画图，不用返回提示词” 校验后的内部 prompt、图片和逐版本审核 设计顺序是：读者要看懂什么 → 有证据的结构 → 选定风格或参考图 → 再定布局、锚点和文字 → 把每条边写死 → 出图 → 对照原图检查。风格在布局定稿前就定下，不是写完提示词后补一句形容词。已经选过的风格直接沿用，改图时不再弹菜单。箭头画错时只改端点，不把已定的主区和机制行收成一排等大图标。手绘角色、公式卡和微型图都可以用，但不是每个格子都必须有。多 agent 讨论必须来自材料里的真实交互。 具体见 提示词设计逻辑 、 规范编译器与可填充样板 和 矢量后端 。本次提炼参考 Nuwa 的主题框架方法；成品技能没有 Nuwa 运行时依赖。 审核记录与图片正确性分开 新 RenderAudit v2 将记录绑定到实际 image/spec SHA-256，并逐节点、逐边记录 pass / fail / unverified 。可使用 init_render_audit.py --clean-metadata 一键去元数据并生成全量节点/边账本骨架，再目检填表并用校验器验证： python3 fig-draw"
+  },
+  {
+   "doc_id": "D010",
+   "url": "https://github.com/findscripter/everything-skills/blob/main/01-documents/citation-management/SKILL.md",
+   "score": 4.261,
+   "excerpt": "checking combines_with academic-paper-writer scientific-manuscript-writing license MIT source sickn33/agentic-awesome-skills source_license MIT source_license_scope Fixed comparison scope: Sickn33: original code MIT; original writing CC-BY-4.0; specific third-party notices take precedence; file metadata MIT License. Original adaptation revision unrecorded; this scope note is not an SPDX expression. 何时使用 在研究与写作全过程中系统化管理引文时使用，典型场景： 在 Google Scholar / PubMed 检索特定主题或高被引论文 把 DOI、PMID、arXiv ID 或 URL 转换为规范 BibTeX 提取完整元数据（作者、标题、期刊、年份、卷期页码、DOI 等） 校验既有引文的准确性与完整性、检测重复条目 清洗、排序、统一格式化 .bib 文件 为论文、学位论文构建可复现的参考文献库 不该用的边界： 仅做正文叙事写作、文章结构编排（属写作类技能，本技能只管引文层） 非学术文档的普通参考链接整理、网页书签管理 需要绕过出版商付费墙获取全文（本技能只处理元数据，不抓全文） 输入标识符（DOI/PMID 等）、API 权限或成功标准缺失时，应先停下确认而非臆造 步骤 引文管理遵循五阶段流程： 检索发现：用 Google Scholar（跨学科覆盖最广）或 PubMed（生物医学，3500 万+ 条目）按主题、作者、年份、刊物检索，导出 JSON/BibTeX。 元数据提取：把论文标识符转为完整准确元数据。优先用 DOI（最可靠），经 CrossRef / PubMed E-utilities / arXiv / DataCite 等 API 拉取。 BibTeX 格式化：生成干净、字段顺序统一、标题大小写用 {} 保护、页码用 -- 的条目。 引文校验：核验 DOI 可解析、必填字段齐全、数据一致（年份 4 位、卷期为数字、页码格式正确）、无重复、语法合规。 写作集成：合并、去重、排序、校验后导出最终 .bib，在 LaTeX 中 \\bibliography{final_references} 引用。 指令 原生检索、导出与核验 六个源项目脚本未在固定参考版本中分发，本条改用数据库原生导出、DOI协商及文献管理器；不会承诺不存在的批量自动修复器。 在 PubMed Advanced Search 输入明确查询与日期/文献类型过滤，记录查询、检索日、结果数；用界面的引用导出/Send to Citation manager导出所选条目。Scholar使用界面检索与Cite导出BibTeX；受限时停止，不绕过反爬，不假定能按引用量自动排序。 DOI优先通过出版商页面核对，再用 DOI内容协商 取BibTeX。例如： curl --fail --loca"
+  }
+ ]
+}

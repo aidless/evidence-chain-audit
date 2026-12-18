@@ -1,0 +1,57 @@
+{
+ "tweet_id": "2133064339477385659",
+ "screen": "FiniYang",
+ "query": "🔥 开源！所有做视频的人都给我马上、立刻、现在去安装这个 Antigravity 插件 Craft Flow !!!  直接在 AGY 侧栏就能丝滑操作 Google Flow 生图、 生视频，成品自动落回本地工程，已支持 Lyria 4！  只用自己的 Google Flow 会员积分创作 支持多账号切换与草稿隔离，每次先看积分报价再确认提交； https://t.co/dA1ijPkvLc",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T22:51:37+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GitHub - ZSeven-W/craft-flow: AI-native creative studio for Google Antigravity. Use your Google Flow credits to generate images and videos without an API key or Chrome extension. Edit layers, SVG text",
+   "url": "https://github.com/ZSeven-W/craft-flow",
+   "snippet": "# Craft Flow"
+  },
+  {
+   "title": "craft-flow/docs/FLOW_QUICKSTART.md at main · ZSeven-W/craft-flow · GitHub",
+   "url": "https://github.com/ZSeven-W/craft-flow/blob/main/docs/FLOW_QUICKSTART.md",
+   "snippet": "# ZSeven-W/craft-flow — docs/FLOW_QUICKSTART.md"
+  },
+  {
+   "title": "craft-flow/docs/README.zh-CN.md at main · ZSeven-W/craft-flow · GitHub",
+   "url": "https://github.com/ZSeven-W/craft-flow/blob/main/docs/README.zh-CN.md",
+   "snippet": "# ZSeven-W/craft-flow — docs/README.zh-CN.md"
+  },
+  {
+   "title": "Craft Flowとは？AntigravityのサイドバーからGoogle Flowで画像・動画を作るオープンソースプラグイン【2026年12月】 | クラウドナビ",
+   "url": "https://cldnavi.com/blog/craft-flow-antigravity-google-flow-2026/",
+   "snippet": "# Craft Flowとは？AntigravityのサイドバーからGoogle Flowで画像・動画を作るオープンソースプラグイン【2026年12月】"
+  },
+  {
+   "title": "Craft Flow: An Open-Source Antigravity Plugin That Runs Google Flow Image and Video Generation from the Sidebar (December 2026) | CloudNavi",
+   "url": "https://cldnavi.com/en/blog/craft-flow-antigravity-google-flow-2026/",
+   "snippet": "This article walks through what Craft Flow does, what gets easier, and its limits, based on the repository README and release notes."
+  },
+  {
+   "title": "GitHub - WeZZard/antigravity-flow: Antigravity plugin for Google Flow powered by Antigravity's built-in browser · GitHub",
+   "url": "https://github.com/wezzard/antigravity-flow",
+   "snippet": "# wezzard/antigravity-flow"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/ZSeven-W/craft-flow",
+   "status": 0,
+   "text": ""
+  },
+  {
+   "url": "https://github.com/ZSeven-W/craft-flow/blob/main/docs/FLOW_QUICKSTART.md",
+   "status": 200,
+   "text": "craft-flow/docs/FLOW_QUICKSTART.md at main · ZSeven-W/craft-flow · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} ZSeven-W craft-flow Repository navigation Code Issues 4 ( 4 ) Pull requests 2 ( 2 ) Actions Projects Security and quality Insights More items Files Expand file tree main Breadcrumbs craft-flow / docs / FLOW_QUICKSTART.md Copy path Blame More file actions Blame More file actions Latest commit History History History 293 lines (174 loc) · 35.1 KB main Breadcrumbs craft-flow / docs / FLOW_QUICKSTART.md Copy path Top File metadata and controls Preview Code Blame 293 lines (174 loc) · 35.1 KB Raw Copy raw file Download raw file Outline Edit and raw actions Craft Flow · Mac 版快速上手 0.5.3 正式版 第一次使用时，在常用 Chrome 里亲自选账号、处理官网提示，打开项目的「所有媒体」。提交前请核对 Chrome 设置 → 下载内容 → 位置 和插件接收位置，请区分同名的本机和外置卷文件夹。插件只检查目录能否访问，无法自动判断 Chrome 保存在哪个目录。 Chrome 159 和繁体中文界面 查价前请留空输入框。切换模式失败时，可在官网的「指令」列表中手动选择生图或生视频，再回插件查价。不要发送聊天消息。Flow Music 支持官网带 ?t=true 的对话链接。若对话改变，请先回原对话检查作品，切勿重复发送。 本机检查与任务 首次打开面板时，插件会检查 Chrome、访问权限、接收目录、视频导入能力及 FFmpeg / FFprobe。可在设置里点「重新检测」。目录可访问不代表它与 Chrome 下载位置相同。切换账号后，先核对邮箱、积分和项目再查价。 点顶栏「任务」可查看图片、视频和音乐的待取回记录，以及最近 30 条本机导入和异常记录。刷新只读本机数据。点「接管检查」会回到原工程并接手后台检查。 官网提示出错时 提交前看到「重试」和错误提示，插件会先停止发送。图片或视频已提交后，即使官网暂时提示出错，插件仍会在原来的 30 分钟内查收，不会点击重试或重新生成。请保持原项目打开，期间不要在同一项目里另发"
+  },
+  {
+   "url": "https://github.com/ZSeven-W/craft-flow/blob/main/docs/README.zh-CN.md",
+   "status": 0,
+   "text": ""
+  }
+ ]
+}

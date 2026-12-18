@@ -1,0 +1,51 @@
+{
+ "id": "G098",
+ "query": "其中 500 多个开源。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T18:02:45+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "深度GIT开源 - 用一句话检索 GitHub 开源项目（507 个精选）",
+   "url": "https://git.sd.cn/",
+   "snippet": "深度GIT开源 · AI 项目检索"
+  },
+  {
+   "title": "全部 GitHub 开源项目列表（507 个）| 深度GIT开源",
+   "url": "https://git.sd.cn/all.html",
+   "snippet": "2. 全部开源项目"
+  },
+  {
+   "title": "GitHub 爆火！500 个智能体开源项目合集，一站式灵感超市-腾讯云开发者社区-腾讯云",
+   "url": "https://cloud.tencent.com/developer/article/2564049",
+   "snippet": "# GitHub 爆火！500 个智能体开源项目合集，一站式灵感超市"
+  },
+  {
+   "title": "想摆脱付费软件？一定要看这份500+ 款开源替代品清单 - FYIPC",
+   "url": "https://www.fyipc.com/2026/08/open-source-alternatives.html",
+   "snippet": "如果你也有这种经历——用着某个 SaaS 工具，功能挺好，就是每个月扣钱扣得肉疼，偶尔还担心它哪天涨价或者跑路——那这个 GitHub 仓库可能正好对你胃口。它叫 open-source-alternatives，作者是 Piotr Kulpinski，目前 6.5K 星，300 多个 Fork，说白了就是一份超级庞大的”开源替代品清单”：你平时花钱用的那些商业软件，几乎都能在这里找到一个免费、开源、甚至可以自己搭在服务器上的版本。"
+  },
+  {
+   "title": "GitHub 爆火！500 个智能体开源项目合集，一站式灵感超市-腾讯云开发者社区-腾讯云",
+   "url": "https://cloud.tencent.com.cn/developer/article/2564049",
+   "snippet": "# GitHub 爆火！500 个智能体开源项目合集，一站式灵感超市"
+  },
+  {
+   "title": "GitHub - noahelhadedy/600-open-source-projects: A curated list of 600+ open source projects · GitHub",
+   "url": "https://github.com/noahelhadedy/600-open-source-projects",
+   "snippet": "# noahelhadedy/600-open-source-projects"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://git.sd.cn/",
+   "status": 200,
+   "text": "深度GIT开源 - 用一句话检索 GitHub 开源项目（507 个精选） 跳到主要内容 深度 GIT 开源 / AI 检索 全部项目 Skills 专区 代码之城 推荐榜 技术标签 选型指南 关于 提交项目 GitHub AI 与大模型 55 学习资源 52 Web 前端 49 后端与框架 45 数据库与存储 50 DevOps 与运维 56 开发工具 52 自托管与效率 57 数据科学 51 安全与隐私 40 深度GIT开源 · AI 项目检索 说清你要做什么，找到能用的 GitHub 开源项目 不用想关键词。写下「想在自己电脑上跑大模型」「团队要一个能私有部署的看板」这类话， 系统在 507 个精选项目里做语义召回，再由大模型重排，给出能直接上手的项目与理由。 覆盖 AI 大模型、前端、后端、数据库、DevOps、自托管与学习资源，每个项目都附官方仓库地址。 描述你要做什么 检索项目 试试 本地跑大模型 自建网盘与相册 文档转 Markdown Go 后端框架 只做项目检索，不做对话。结果逐条可核对，星标、许可证与更新时间都取自 GitHub 官方 API。 精选项目 507 累计星标 3564 万 技术分类 10 编程语言 32 本期数据 · 截至 2026-12-13 按技术方向浏览 01 AI 与大模型 模型推理、Agent 框架、RAG 与生成式应用 55 个项目 02 学习资源 路线图、教程、算法与面试题库 52 个项目 03 Web 前端 框架、构建工具、UI 与可视化 49 个项目 04 后端与框架 语言运行时、Web 框架、BaaS 45 个项目 05 数据库与存储 关系型、向量、时序、图与缓存 50 个项目 06 DevOps 与运维 容器、CI/CD、监控与网关 56 个项目 07 开发工具 编辑器、终端、命令行与效率工具 52 个项目 08 自托管与效率 可私有部署的日常应用与协作工具 57 个项目 09 数据科学 深度学习框架、数据分析与 BI 51 个项目 10 安全与隐私 渗透测试、密钥管理与安全审计 40 个项目 编辑精选 最值得先上手的 12 个项目。它们在各自方向上既有活跃维护，也有足够完整的文档，适合作为切入点。 codecrafters-io /build-your-own-x 精选 亲手复刻 Docker、Git、数据库、编译器、操作系统……通过造一遍来真正理解原理。 awesome-list free programming Markdown 569k 53k 24 天前 学习资源 sindresorhus /awesome 精选 各类 awesome 清单的总入口，按领域索引整个开源世界的优质资源。 awesome awesome-list lists 552k 39k 3 个月前 学习资源 freeCodeCamp /freeCodeCamp 精选 免费学编程的交互式课程平台，从 HTML 到机器学习都有可认证的项目。 careers certification community TypeScript 460k 47k 昨天 学习资源 donnemartin /system-design-primer 精选 系统设计入门，从需求拆解到架构取舍，附 Anki 卡片与面试题。 design design-patterns design-system Python 380k 60k 2 个月前 学习资源 awesome-selfhosted /awesome-selfhosted 精选 可自托管服务的总清单，按用途分类，找商业软件替代品从这里开始。 awesome awesome-list cloud 346k 16k 2 天前 自托管与效率 react /react 精选 用于构建用户界面的 JavaScript 库，组件化与声明式渲染的开创者。 declarative frontend javascript JavaScript 253k 52k 昨天 Web 前端 n8n-io /n8n 精选 节点式自动化工作流，Zapier / IFTTT 的开源替代，可自托管且支持代码节点。 ai apis automation TypeScript 214k 62k 昨天 自托管与效率 vuejs /vue 精选 久未更新 渐进式 JavaScript 框架，上手成本低，模板语法与响应式系统都很直观。 framework frontend javascript TypeScript 212k 34k 2 年前 Web 前端 tensorflow /tensorflow 精选 Google 的深度学习框架，静态图起家，如今也支持动态图与全平台部署。 deep-learning deep-neural-networks distributed C++ 201k 77k 昨天 数据科学 microsoft /vscode 精选 最流行的代码编辑器，插件生态庞大，内置终端与调试器。 editor electron microsoft TypeScript 196k 45k 昨天 开发工具 ohmyzsh /ohmyzsh 精选 Zsh 配置管理框架，上千个插件与主题，终端体验的起点。 cli cli-app oh-my-zsh Shell 191k 27k 3 天前 开发工具 ollama /ollama 精选 一条命令在本机跑起 Llama、Qwen、DeepSeek 等开源大模型，自带模型管理、量化与兼容 OpenAI 的 API。 deepseek gemma glm Go 190k 20k 昨天 AI 与大模型 全部开源项目 查看完整列表（507 个）→ 只看精选 全部语言 推荐排序 星标最多 最近更新 按名称 全部项目 507 个项目（已显示 24） codecrafters-io /build-your-own-x 精选 亲手复刻 Docker、Git、数据库、编译器、操作系统……通过造一遍来真正理解原理。 awesome-list free programming Markdown 569k 53k 24 天前 学习资源 sindresorhus /awesome 精选 各类 awesome 清单的总入口，按领域索引整个开源世界的优质资源。 awesome awesome-list lists 552k 39k 3 个月前 学习资源 public-apis /public-apis 免费公开 API 大全，按领域与鉴权方式分类，做练手项目的素材库。 api apis dataset Python 505k 57k 2 天前 学习资源 freeCodeCamp /freeCodeCamp 精选 免费学编程的交互式课程平台，从 HTML 到机器学习都有可认证的项目。 careers certification community TypeScript 460k 47k 昨天 学习资源 EbookFoundation /free-programming-books 免费编程书籍清单，覆盖数十种语言与中文译本。 books education h"
+  },
+  {
+   "url": "https://git.sd.cn/all.html",
+   "status": 200,
+   "text": "全部 GitHub 开源项目列表（507 个）| 深度GIT开源 跳到主要内容 深度 GIT 开源 / AI 检索 全部项目 Skills 专区 代码之城 推荐榜 技术标签 选型指南 关于 提交项目 GitHub AI 与大模型 55 学习资源 52 Web 前端 49 后端与框架 45 数据库与存储 50 DevOps 与运维 56 开发工具 52 自托管与效率 57 数据科学 51 安全与隐私 40 首页 全部开源项目 全部 GitHub 开源项目（507 个） 按技术方向分组的完整清单。每个项目都可以点进详情页查看星标、许可证、技术标签与同分类的替代方案，也可以直接跳转 GitHub 仓库。 AI 与大模型 55 学习资源 52 Web 前端 49 后端与框架 45 数据库与存储 50 DevOps 与运维 56 开发工具 52 自托管与效率 57 数据科学 51 安全与隐私 40 AI 与大模型 55 个 模型推理、Agent 框架、RAG 与生成式应用 firecrawl /firecrawl 把任意网页抓取并转成干净的 Markdown 或结构化数据，专为 LLM 与 RAG 设计。 TypeScript 220k 12k GitHub microsoft /markitdown 把 PDF、Word、Excel、图片等转成 Markdown，喂给大模型之前先清洗一遍。 Python 201k 15k GitHub ollama /ollama 精选 一条命令在本机跑起 Llama、Qwen、DeepSeek 等开源大模型，自带模型管理、量化与兼容 OpenAI 的 API。 Go 190k 20k GitHub Significant-Gravitas /AutoGPT 精选 让模型自己拆任务、调工具、循环执行的先行者，Agent 生态的起点项目。 Python 188k 46k GitHub f /prompts.chat 最大的提示词合集，按角色与场景分类，可以直接抄来用。 MDX 180k 23k GitHub huggingface /transformers 最主流的预训练模型库，覆盖文本、视觉、语音、多模态，几乎是一切模型权重的事实标准入口。 Python 170k 35k GitHub AUTOMATIC1111 /stable-diffusion-webui Stable Diffusion 最流行的 Web 操作界面，插件与模型生态极其丰富。 Python 165k 31k GitHub langgenius /dify 精选 开源 LLM 应用开发平台，可视化编排 Agent、工作流、RAG 知识库，带完整的前后端与运营能力。 Python 163k 26k GitHub open-webui /open-webui 精选 可自托管的 AI 对话界面，对接 Ollama 与任意 OpenAI 兼容接口，支持知识库、多用户与权限。 Svelte 161k 23k GitHub anthropics /claude-code 跑在终端里的编码 Agent，能读代码库、改文件、跑命令并提交变更。 TypeScript 159k 25k GitHub langflow-ai /langflow 拖拽式编排 LLM 工作流，可视化搭 RAG、Agent 与多步推理，导出即 API。 Python 157k 11k GitHub Comfy-Org /ComfyUI 精选 节点式扩散模型工作流，图生图、视频生成、ControlNet 全部可视化连线编排。 Python 151k 18k GitHub langchain-ai /langchain 构建 LLM 应用的框架，把模型、提示词、工具、记忆与检索串成可组合的链。 Python 151k 25k GitHub harry0703 /MoneyPrinterTurbo 给一个主题，自动写稿、配音、配素材并合成竖版短视频。 Python 149k 24k GitHub Shubhamsaboo /awesome-llm-apps 上百个能直接跑的 LLM 应用范例，Agent、RAG、工具调用都有。 Python 148k 22k GitHub ggml-org /llama.cpp 纯 C/C++ 的大模型推理实现，CPU、Apple Silicon 与各类 GPU 都能跑，量化生态的源头项目。 C++ 139k 27k GitHub openai /codex OpenAI 的终端编码 Agent，本地执行任务并直接产出代码改动。 Rust 138k 22k GitHub TauricResearch /TradingAgents 多智能体金融交易框架，把研究、辩论、决策拆给不同角色协作完成。 TypeScript 126k 24k GitHub browser-use /browser-use 让 AI 直接操作浏览器，完成点击、填表、抓取等网页任务。 Python 123k 14k GitHub openai /whisper OpenAI 开源的语音识别模型，多语言转录与翻译，准确率接近商用水平，本地可跑。 Python 115k 14k GitHub google-gemini /gemini-cli 精选 Google 官方的终端 AI Agent，读代码、改文件、跑命令都在命令行里完成，可换模型。 TypeScript 110k 15k GitHub D4Vinci /Scrapling 抗反爬的 Python 抓取框架，页面改版后选择器能自适应，省掉大量维护。 Python 109k 12k GitHub punkpeye /awesome-mcp-servers MCP 服务器清单，数据库、浏览器、文件系统的现成适配器都在这。 99k 22k GitHub vllm-project /vllm 高吞吐、低延迟的 LLM 推理与服务引擎，PagedAttention 的提出者，生产环境部署的首选之一。 Python 99k 26k GitHub infiniflow /ragflow 精选 面向 RAG 的检索增强引擎，深度解析 PDF 与表格，把杂乱文档变成可问答的知识库。 Go 95k 12k GitHub OpenHands /OpenHands 开源版 Devin，能读写代码、跑测试、开浏览器的软件工程 Agent，支持本地与云端。 TypeScript 95k 13k GitHub PaddlePaddle /PaddleOCR 中文 OCR 的默认选择，表格、版面、公式都能识别，支持上百种语言。 Python 94k 12k GitHub ChatGPTNextWeb /NextChat 轻量级跨平台 AI 客户端，配置一个密钥就能用，支持本地模型与插件。 TypeScript 89k 58k GitHub lobehub /lobehub 精选 可自托管的 AI 对话应用，插件市场、多模型切换、知识库与多用户管理一应俱全。 TypeScript 87k 16k GitHub uns"
+  }
+ ]
+}

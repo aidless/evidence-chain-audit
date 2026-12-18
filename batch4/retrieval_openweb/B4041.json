@@ -1,0 +1,51 @@
+{
+ "id": "B4041",
+ "query": "调查显示，更多科学家倾向于选择风险更低的课题。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-18T09:33:39+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Why do researchers often prefer safe over risky projects? Explaining risk aversion in science | EurekAlert!",
+   "url": "https://www.eurekalert.org/news-releases/1053781",
+   "snippet": "News Release 15-Aug-2024"
+  },
+  {
+   "title": "Rationalizing risk aversion in science: Why incentives to work hard clash with incentives to take risks | PLOS Biology",
+   "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3002750",
+   "snippet": "## Abstract"
+  },
+  {
+   "title": "Does Peer Review Penalize Scientific Risk Taking? ...",
+   "url": "https://mitsloan.mit.edu/shared/ods/documents?PublicationDocumentID=10562",
+   "snippet": "We use four distinct proxies to measure risk taking: extreme tail outcomes, disruptiveness, pivoting from an investigator’s prior work, and standing out from the crowd in one’s field. After carefully controlling for investigator, grant, and institution characteristics, we measure the association bet"
+  },
+  {
+   "title": "Rationalizing risk aversion in science: Why incentives to work hard clash with incentives to take risks | PLOS Biology",
+   "url": "https://journals.plos.org/plosbiology/article?id=10.1371%2Fjournal.pbio.3002750",
+   "snippet": "Yet, formal and anecdotal evidence alike suggest that investigators shy away from taking the big risks that may generate the most productive science [ [4](#pbio.3002750.ref004) , [5](#pbio.3002750.ref005) ]. Even efforts to solicit risky research proposals have met with middling success [ [5](#pbio."
+  },
+  {
+   "title": "Peer review: Risk and risk tolerance | PLOS One",
+   "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0273813",
+   "snippet": "## Abstract"
+  },
+  {
+   "title": "Choosing experiments to accelerate collective discovery | PNAS",
+   "url": "https://www.pnas.org/doi/10.1073/pnas.1509757112",
+   "snippet": "## Significance"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.eurekalert.org/news-releases/1053781",
+   "status": 200,
+   "text": "Why do researchers often prefer safe over risky projects? Explaining risk aversion in science | EurekAlert! --> Advanced Search Home News Releases Multimedia Meetings Login Register News Release 15-Aug-2024 Why do researchers often prefer safe over risky projects? Explaining risk aversion in science Reward schemes that motivate effort inherently discourage scientific risk-taking Peer-Reviewed Publication PLOS A mathematical framework that builds on the economic theory of hidden-action models provides insight into how the unobservable nature of effort and risk shapes investigators’ research strategies and the incentive structures within which they work, according to a study published August 15 th in the open-access journal PLOS Biology by Kevin Gross from North Carolina State University, U.S., and Carl Bergstrom from the University of Washington, U.S. Scientific research requires taking risks, as the most cautious approaches are unlikely to lead to the most rapid progress. Yet much funded scientific research plays it safe and funding agencies bemoan the difficulty of attracting high-risk, high-return research projects. Gross and Bergstrom adapted an economic contracting model to explore how the unobservability of risk and effort discourages risky research. The model considers a hidden-action problem, in which the scientific community must reward discoveries in a way that encourages effort and risk-taking while simultaneously protecting researchers’ livelihoods against the unpredictability of scientific outcomes. Its challenge when doing so is that incentives to motivate effort clash with incentives to motivate risk-taking, because a failed project may be evidence of a risky undertaking but could also be the result of simple sloth. As a result, the incentives that are needed to encourage effort do actively discourage risk-taking. Scientists respond by working on safe projects that generate evidence of effort but that don’t move science forward as rapidly as riskier projects would. A social planner who prizes scientific productivity above researchers’ well-being could remedy the problem by rewarding major discoveries richly enough to induce high-risk research, but in doing so would expose scientists to a degree of livelihood risk that ultimately leaves them worse off. Because the scientific community is approximately self-governing and constructs its own reward schedule, the incentives that researchers are willing to impose on themselves are inadequate to motivate the scientific risks that would best expedite scientific progress. In deciding how to reward discoveries, the scientific community must contend with the fact that reward schemes that motivate effort inherently discourage scientific risk-taking, and vice versa. Because the community must motivate both effort and scientific risk-taking, and because effort is costly to investigators, the community inevitably establishes a tradition that encourages more conservative science than would be optim"
+  },
+  {
+   "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3002750",
+   "status": 200,
+   "text": "Rationalizing risk aversion in science: Why incentives to work hard clash with incentives to take risks | PLOS Biology Skip to main content Advertisement PLOS Biology Browse Current Issue Journal Archive Collections Find and Read Articles Publish Submissions Submission Guidelines Figures Tables Supporting Information LaTeX What We Publish Preprints Revising Your Manuscript Submit Now Policies Best Practices in Research Reporting Human Subjects Research Animal Research Competing Interests Disclosure of Funding Sources Licenses and Copyright Data Availability Complementary Research Materials, Software and Code Sharing Ethical Publishing Practice Authorship Corrections, Expressions of Concern, and Retractions Manuscript Review and Publication Editorial and Peer Review Process Guidelines for Reviewers Accepted Manuscripts Comments Submit Your Manuscript PLOS Biology provides an Open Access platform to showcase your best research and commentary across all areas of biological science. Submit Now About Why Publish with PLOS Biology Journal Information Staff Editors Editorial Board Publishing Information Publication Fees Press and Media Contact Search Search advanced search Loading metrics Open Access Peer-reviewed Meta-Research Article Meta-Research Articles feature data-driven examinations of the methods, reporting, verification, and evaluation of scientific research. See Journal Information » Rationalizing risk aversion in science: Why incentives to work hard clash with incentives to take risks Kevin Gross , Roles Conceptualization, Formal analysis, Funding acquisition, Writing – original draft, Writing – review & editing * E-mail: krgross@ncsu.edu (KG); cbergst@uw.edu (CTB) Affiliation Dept. of Statistics, North Carolina State University, Raleigh, North Carolina, United States of America https://orcid.org/0000-0001-5612-7519 ⨯ Carl T. Bergstrom Roles Conceptualization, Formal analysis, Funding acquisition, Writing – original draft, Writing – review & editing * E-mail: krgross@ncsu.edu (KG); cbergst@uw.edu (CTB) Affiliation Dept. of Biology, University of Washington, Seattle, Washington, United States of America https://orcid.org/0000-0002-2070-385X ⨯ Rationalizing risk aversion in science: Why incentives to work hard clash with incentives to take risks Kevin Gross, Carl T. Bergstrom x Published: August 15, 2024 https://doi.org/10.1371/journal.pbio.3002750 Article Authors Metrics Comments Media Coverage Reader Comments Figures Figures Abstract Scientific research requires taking risks, as the most cautious approaches are unlikely to lead to the most rapid progress. Yet, much funded scientific research plays it safe and funding agencies bemoan the difficulty of attracting high-risk, high-return research projects. Why don’t the incentives for scientific discovery adequately impel researchers toward such projects? Here, we adapt an economic contracting model to explore how the unobservability of risk and effort discourages risky research. The model consi"
+  }
+ ]
+}

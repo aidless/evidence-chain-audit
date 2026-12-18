@@ -1,0 +1,51 @@
+{
+ "id": "G029",
+ "query": "课程的练习资源（作业材料）免费向公众开放。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T17:57:43+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GitHub - KarryRen/SCU-CS-Class-Materials: 四川大学计算机学院本科课程资料（更新中 🔥）如果您觉得有帮助，还请点亮一下 Star 🌟 哦~ 万分感谢！ · GitHub",
+   "url": "https://github.com/KarryRen/SCU-CS-Class-Materials",
+   "snippet": "## 📚 资料简介"
+  },
+  {
+   "title": "OER.AI — Free Open Educational Resources, Worked Keys & 1-Click Remix",
+   "url": "https://www.oer.ai/",
+   "snippet": "2388 free OER · CC BY, CC BY-SA, CC BY-NC-SA & Public Domain"
+  },
+  {
+   "title": "Courseware | University of Waterloo - CEMC",
+   "url": "https://cemc.uwaterloo.ca/resources/courseware",
+   "snippet": "# Courseware"
+  },
+  {
+   "title": "GitHub - TapXWorld/ChinaTextbook: 所有小初高、大学PDF教材。 · GitHub",
+   "url": "https://github.com/TapXWorld/ChinaTextbook",
+   "snippet": "# TapXWorld/ChinaTextbook"
+  },
+  {
+   "title": "Primary 6 Chinese - Free Chinese Materials",
+   "url": "https://freechinesematerials.com/?page_id=1857",
+   "snippet": "# [Free Chinese Materials](https://freechinesematerials.com/)"
+  },
+  {
+   "title": "散发材料一：首批中国大学资源共享课上线 - 中华人民共和国教育部政府门户网站",
+   "url": "http://www.moe.gov.cn/jyb_xwfb/xw_fbh/moe_2069/s7135/s7430/s7432/201306/t20130626_153524.html",
+   "snippet": "## 散发材料一"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/KarryRen/SCU-CS-Class-Materials",
+   "status": 200,
+   "text": "GitHub - KarryRen/SCU-CS-Class-Materials: 四川大学计算机学院本科课程资料（更新中 🔥）如果您觉得有帮助，还请点亮一下 Star 🌟 哦~ 万分感谢！ · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} KarryRen SCU-CS-Class-Materials Repository navigation Code Issues 5 ( 5 ) Pull requests 1 ( 1 ) Actions Projects Security and quality Insights More items SCU-CS-Class-Materials Public Notifications You must be signed in to change notification settings Fork 110 ( 110 ) Star 965 ( 965 ) You must be signed in to star a repository About 四川大学计算机学院本科课程资料（更新中 🔥）如果您觉得有帮助，还请点亮一下 Star 🌟 哦~ 万分感谢！ Topics computer-science finance notes scu Resources Readme License Activity Stars 965 stars Watchers 5 watching Forks 110 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 711 Commits 711 Commits Folders and files Name Name Last commit message Last commit date .github/ ISSUE_TEMPLATE .github/ ISSUE_TEMPLATE Grade1 Grade1 Grade2 Grade2 Grade3 Grade3 Grade4 Grade4 assets assets .gitignore .gitignore LICENSE LICENSE README.md README.md View all files Repository files navigation README License More items 四川大学计算机学院本科课程资料（更新中） 📚 资料简介 \"信息\"是大学中十分重要的资源，打破“信息差”对于系统理解课程知识，高效梳理知识框架，精准把握核心要点有着重要意义。本科是“ 打基础、宽视野 ”的关键阶段，扎实的基础知识不仅能让我们对相关学科有正确的常识性认知，还能让我们熟练掌握日后科研、工作所需的基础工具。 对于本科课程学习而言， 上课听讲、课后"
+  },
+  {
+   "url": "https://www.oer.ai/",
+   "status": 200,
+   "text": "OER.AI — Free Open Educational Resources, Worked Keys & 1-Click Remix Skip to main content OER .ai Resources AI Tools Games Sign in Create account Sign in Create account Resources All lessons AI Tools 1-Click Remix Games Vocabulary Sign in Teacher account Create account Free 2388 free OER · CC BY, CC BY-SA, CC BY-NC-SA & Public Domain Open educational resources, remixed, revived and ready to use. Vetted OpenSciEd, Illustrative Mathematics, NASA, NOAA, OpenStax, and Public Domain classics — complete with 45-minute pacing, clean printable worksheets, worked answer keys, and 6 free AI teacher tools. Search catalog Science NGSS ( 546 ) · Math CCSS ( 386 ) · Figurative Language Guides · 6 Free AI Tools 7th Grade · Middle School Science · MS-LS1-6 Photosynthesis & Matter Cycling (Grade 7) Free 45-minute 7th grade photosynthesis lesson plan (NGSS MS-LS1-6) with clean-ink student worksheet, worked CER answer key, and 1-click remix. CC BY 4.0 OpenSciEd. Open lesson & worked key All ( 2388 ) Science ( 546 ) Math ( 386 ) ELA ( 339 ) Social Studies ( 315 ) CS ( 123 ) Languages ( 129 ) Health ( 90 ) Finance ( 158 ) Music ( 73 ) Art ( 82 ) PE ( 83 ) CS & Tech ( 64 ) All levels K–5 Gr 6 Gr 7 Gr 8 9–12 7th Grade · Science · NGSS MS-LS1-6 · 45 min Photosynthesis & Matter Cycling (Grade 7) Free 45-minute 7th grade photosynthesis lesson plan (NGSS MS-LS1-6) with clean-ink student worksheet, worked CER answer key, and 1-click remix. CC BY 4.0 OpenSciEd. OpenSciEd & PhET · CC BY 4.0 Open 7th Grade · Science · NGSS MS-LS1-7 · 45 min Cellular Respiration & Food Energy (Grade 7) Printable 7th grade cellular respiration worksheet with worked answer key (NGSS MS-LS1-7), 45-min OpenSciEd pacing guide, and reading-level remix. OpenSciEd · CC BY 4.0 Open 6th Grade · Science · NGSS MS-ESS2-2 · 45 min Plate Tectonics & Earth Changes (Grade 6) Free 6th grade plate tectonics worksheet and worked answer key (NGSS MS-ESS2-2). Covers convergent, divergent, and transform boundaries from OpenSciEd CC BY 4.0. OpenSciEd · CC BY 4.0 Open 6th Grade · Science · NGSS MS-PS3-4 · 45 min Thermal Energy Transfer & Cup Design (Grade 6) Free 6th grade thermal energy worksheet & worked answer key (NGSS MS-PS3-4). Particle motion, conduction/convection/radiation, and OpenSciEd Cup Design lab. OpenSciEd & PhET · CC BY 4.0 Open 8th Grade · Science · NGSS MS-PS4-1 · 45 min Sound Waves: Amplitude & Frequency (Grade 8) Free 8th grade sound waves worksheet & worked answer key (NGSS MS-PS4-1). Covers amplitude, frequency, wavelength, energy = amplitude squared, and PhET/OpenSciEd. OpenSciEd & PhET · CC BY 4.0 Open 6th Grade · Math · CCSS 6.RP.A.1, 6.RP.A.3 · 45 min Ratios & Double Number Lines (Grade 6) Free 6th grade ratios lesson plan & worked answer key (CCSS 6.RP.A.1, 6.RP.A.3). Double number lines, ratio tables, and word problems based on IM 6–8 CC BY 4.0. Illustrative Math 6–8 · CC BY 4.0 Open 6th Grade · Math · CCSS 6.G.A.2, 6.G.A.4 · 45 min Surface Area vs. Volume (Grade 6) Printable 6th grade su"
+  }
+ ]
+}

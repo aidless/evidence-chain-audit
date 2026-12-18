@@ -1,0 +1,51 @@
+{
+ "id": "F29",
+ "query": "Meta 首席 AI 官 Alexandr Wang 这篇帖子有 2,400 万浏览。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T14:26:35+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Superintelligence Is Arriving, Meta's AI Chief Warns in Viral Essay",
+   "url": "https://www.financenewsint.com/articles/superintelligence-is-arriving-meta-s-ai-chief-warns-in-viral-essay",
+   "snippet": "**Menlo Park, California** — Alexandr Wang, the chief artificial intelligence officer of Meta, has told the AI industry that superintelligence is close and that society should refuse to hand itself over to the technology, in a long essay on X that urges labs to change course."
+  },
+  {
+   "title": "Meta's AI chief, at the company that waved off AI doom, says \"superintelligence is arriving\" and the next year decides the future — AI News Daily",
+   "url": "https://ailetter.ai.kr/en/d/2026-11-23/8",
+   "snippet": "[Monday, November 23, 2026](https://ailetter.ai.kr/en/d/2026-11-23) ·"
+  },
+  {
+   "title": "Meta's Wang publishes \"Superintelligence is Arriving\" essay on X; calls proof of the Riemann Hypothesis the start of a significant change, says progress on safety and alignment is extremely urgent | O",
+   "url": "https://ai-oriens.com/en/news/wang-superintelligence-is-arriving/",
+   "snippet": "# Meta's Wang publishes \"Superintelligence is Arriving\" essay on X; calls proof of the Riemann Hypothesis the start of a significant change, says progress on safety and alignment is extremely urgent"
+  },
+  {
+   "title": "Alexandr Wang on X: \"Superintelligence is Arriving\" / X",
+   "url": "https://x.com/alexandr_wang/status/2124636606959345776?a=Up4R3YxfToQsi6mMjY8&s=46",
+   "snippet": "## Conversation"
+  },
+  {
+   "title": "Alexandr Wang 再发文称「这条路并非不可避免」：列举 Meta 因安全推迟 Muse 发布数月、牵头获全部同行签署的 SI Accords | AREX",
+   "url": "https://www.arex-research.com/articles/720c53c1-aceb-4433-a0a7-1006355febff",
+   "snippet": "AREX Feed Article"
+  },
+  {
+   "title": "Meta’s AI chief says superintelligence is arriving and control is at risk",
+   "url": "http://thenextweb.com/news/metas-ai-chief-says-superintelligence-is-arriving-and-control-is-at-risk",
+   "snippet": "* [Meta](http://thenextweb.com/meta)"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.financenewsint.com/articles/superintelligence-is-arriving-meta-s-ai-chief-warns-in-viral-essay",
+   "status": 200,
+   "text": "Superintelligence Is Arriving, Meta's AI Chief Warns in Viral Essay Subscribe Home News Videos Leadership Lists Fintech Technology Markets Policy Special Report Home News Videos Leadership Lists Fintech Technology Markets Policy Special Report About Contact Facebook Instagram X Youtube TikTok Linkedin Telegram @ 2026 Finance News International. All Rights Reserved. A Blends Media Group Production Finance News News Superintelligence Is Arriving... News , Technology Superintelligence Is Arriving, Meta's AI Chief Warns in Viral Essay Arry Hashemi / Nov. 24, 2026 Alexandr Wang, who leads Meta Superintelligence Labs, says the way humanity acts over the next year will shape the world it ends up living in. (Image source: Meta / Wikimedia Commons , CC BY-SA 4.0) Menlo Park, California — Alexandr Wang, the chief artificial intelligence officer of Meta, has told the AI industry that superintelligence is close and that society should refuse to hand itself over to the technology, in a long essay on X that urges labs to change course. The piece, which Wang titled “Superintelligence is Arriving” and posted on his personal account, had passed 21 million views and 61,400 likes at the time of writing. Wang, who runs Meta Superintelligence Labs, framed the coming months as decisive. In the opening lines, Wang said: “Superintelligence is arriving. How humanity acts over the next year will have great consequence on what future world we live in.” https://t.co/KwJ13J6zsC — Alexandr Wang (@alexandr_wang) November 22, 2026 The core of the essay deals with whether people can stay in charge of systems far more capable than themselves. Wang said: “It is now incredibly important for us to be thoughtful about the future we want and how we get there. It is hard to imagine a world where humanity can maintain control over fully unconstrained recursive self-improvement. It is equally hard to imagine a world where humanity maintains control with superintelligence that is 1000x smarter and more capable than humans in every field. Now that we are at a point where the scientific and technical problems on capability progress are likely solved, we must not only make progress in the extremely urgent areas of safety, alignment, and security, but we have to start thinking through how we progress thoughtfully.” He then aimed his criticism at his own sector. Wang said: “I notice a particular form of lazy thinking within the AI industry, which is that ASI is inevitable and the only problem to solve is how to do it safely, but there is much more at stake. We should not be okay with a ‘handover’ of society to AI. We should endeavor ourselves to build a technology which delivers a positive future for humanity, where all humans have greater agency and empowerment. I strongly believe this is possible, but likely involves the whole industry taking meaningfully different actions from the ‘default path’ in front of us.” The essay stops there, without describing what those different actions would be"
+  },
+  {
+   "url": "https://ailetter.ai.kr/en/d/2026-11-23/8",
+   "status": 200,
+   "text": "Meta's AI chief, at the company that waved off AI doom, says \"superintelligence is arriving\" and the next year decides the future — AI News Daily AI News Daily 한국어 Slack bot Email Chrome new tab App Get the app Today Live AI Reporters NEW Trending Markets Insights Tips AI Dev Reads AI Events Monday, November 23, 2026 · Story 8 of 16 Latest update Meta's AI chief, at the company that waved off AI doom, says \"superintelligence is arriving\" and the next year decides the future First seen on X 24 days ago @ alexandr_wang ♥ 34,055 14 views \"It's hard to imagine a world where humans maintain control, where superintelligence is a thousand times smarter and a thousand times more capable than humans in every domain.\" Meta Chief AI Officer Alexandr Wang wrote that in a long post on X on Nov 22. It passed 34,000 likes and 8.68 million views within a day. According to CoinCentral and BigGo Finance, Wang pointed to the Riemann Hypothesis proof that an Anthropic mathematician produced with Claude. He called it the work of \"an alien mind that humanity does not yet understand\" and wrote that, for sheer intellectual might, nothing humanity has accomplished compares. Raised in Los Alamos, he said many physicists would call building the atomic bomb a homework assignment next to the Riemann Hypothesis. In his view the main technical obstacles to raising AI capability are largely solved, and biology, weapons and economics research could soon speed up beyond what humans can understand or monitor. His conclusion leans toward caution. He criticized the industry's \"lazy thinking\" that treats superintelligence as inevitable and safety as a leftover problem, writing that society should not accept \"handing over\" itself to AI. Hours later he added: \"much of what I said has been said by the leaders of other labs. What I am saying is this path is not inevitable.\" Meta has largely sat in the optimist camp: CEO Mark Zuckerberg rejected calls from Anthropic's Dario Amodei and OpenAI's Sam Altman for a coordinated slowdown, and wrote in an August essay that AI talk was full of doom. Reactions split. \"Or is Meta going to use this world-changing tech to serve better ads to consumers?\" drew 1,500 likes, and a reply arguing the Riemann result \"has ZERO impact on almost anyone outside the science/math world... has AI cured cancer yet?\" got 1,200. Others asked what actions he thinks the whole industry needs to take. On prediction market Kalshi, traders put a 51% chance on an official AGI announcement by the end of 2027. Comments 0 Select a sentence in the story (long-press on phones) to comment on it. “ Superintelligence is arriving. ” — Alexandr Wang , X Further reading Meta AI Chief Wang Says Humans May Lose Control of Superintelligence Within a Year (CoinCentral) CoinCentral ↗ Meta's Chief AI Officer Declares Superintelligence Is Arriving (BigGo Finance) BigGo Finance ↗ Alexandr Wang Warns of Superintelligence, Says 2027 Could Be a Defining Year (Mashable India) Mashable India ↗ 2 so"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": "G017",
+ "query": "tokenizers v1.0.0 比 0.23 快 50 倍。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T17:55:41+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+   "url": "https://huggingface.co/blog/tokenizers-v1-release",
+   "snippet": "The title tokenizers v1.0.0 cut into its Llama 3 tokens, glitching between the text, the token ids and the token strings"
+  },
+  {
+   "title": "tokenizers 1.0.0 from Python: 31× to 69× faster on GPT-2 and Qwen3 in our run, but `pip install -U tokenizers` breaks transformers 5.27.1 — sysnote",
+   "url": "https://sysnote.net/news/tokenizers-1-0-0-from-python-31-to-69-faster-on-gpt-2-and-qwen3-in-our-run-but-p",
+   "snippet": "[Analysis](https://sysnote.net/topic/analysis) Dec 17, 05:25"
+  },
+  {
+   "title": "tokenizers v1.0.0: Faster. Correct. Everywhere. · Newshot",
+   "url": "https://newshot.cc/article/20261216/tokenizers-v1-0-0-faster-correct-everywhere",
+   "snippet": "Three months after the first release candidate, we're excited to announce we have released version 1.0.0 of the tokenizers library: up to 50× faster than 0.23, with the same token ids in 99.99% of encodes."
+  },
+  {
+   "title": "Hugging Face releases tokenizers v1.0.0, up to 50x faster than 0.23 · hype or slop",
+   "url": "https://hypeorslop.com/story/hugging-face-releases-1d52",
+   "snippet": "# Hugging Face releases tokenizers v1.0.0, up to 50x faster than 0.23"
+  },
+  {
+   "title": "Hugging Face 发布 tokenizers 1.0.0：编码最高快 50 倍，99.99% 编码输出与 0.23 相同｜ScopeAI",
+   "url": "https://scopeai.cc/stories/hugging-face-%E5%8F%91%E5%B8%83-tokenizers-1-0-0-%E7%BC%96%E7%A0%81%E6%9C%80%E9%AB%98%E5%BF%AB-50-%E5%80%8D-99-99-%E7%BC%96%E7%A0%81%E8%BE%93%E5%87%BA%E4%B8%8E-0-23-%E7%9B%B8%E5%90%8C-mxqbhiid",
+   "snippet": "[开源](https://scopeai.cc/category/opensource) [Hugging Face Blog](https://huggingface.co/blog/tokenizers-v1-release) · 原文 2026年12月16日 本站收录 2026年12月17日"
+  },
+  {
+   "title": "Hugging Face tokenizers 1.0: up to 50× faster tokenizing | Neural Daily",
+   "url": "https://www.neuraldaily.news/en/a/hugging-face-tokenizers-1-0-faster-tokenization-wasm",
+   "snippet": "# Hugging Face tokenizers 1.0: up to 50× faster tokenizing"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://huggingface.co/blog/tokenizers-v1-release",
+   "status": 200,
+   "text": "tokenizers v1.0.0: Faster. Correct. Everywhere. Hugging Face Search models, datasets, users... Ctrl K Models Datasets Spaces Buckets Docs Enterprise Pricing More Website Tasks HuggingChat Container Repos Kernels Collections Organizations Community Blog Posts Daily Papers Hardware Learn Discord Forum GitHub Solutions Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> tokenizers v1.0.0: Faster. Correct. Everywhere. Published December 16, 2026 Update on GitHub Upvote 55 +49 Simon Brandeis sbrandeis Follow Arthur Zucker ArthurZ Follow Luc Georges mcpotato Follow Lysandre lysandre Follow :last-child]:mb-0\"> bitcannon</code>) &amp; dropping the Unicode dependency\",\"children\":[],\"isValid\":true,\"title\":\"1. SIMD bitstreams (<code>bitcannon</code>) &amp; dropping the Unicode dependency\"},{\"id\":\"2-compact-vocabulary-lookups-perfect-hashing-ptrhash\",\"label\":\"2. Compact vocabulary lookups: perfect hashing (<code>PtrHash</code>)\",\"children\":[],\"isValid\":true,\"title\":\"2. Compact vocabulary lookups: perfect hashing (<code>PtrHash</code>)\"},{\"id\":\"3-fast-added-token-matching-a-simd-first-byte-scan\",\"label\":\"3. Fast added-token matching: a SIMD first-byte scan\",\"children\":[],\"isValid\":true,\"title\":\"3. Fast added-token matching: a SIMD first-byte scan\"},{\"id\":\"4-caching-in-front-of-the-bpe-merge\",\"label\":\"4. Caching in front of the BPE merge\",\"children\":[],\"isValid\":true,\"title\":\"4. Caching in front of the BPE merge\"},{\"id\":\"5-faster-bpe-merges-internal-renumbering-a-512×512-hot-grid-and-hybrid-engines\",\"label\":\"5. Faster BPE merges: internal renumbering, a 512×512 hot grid, and hybrid engines\",\"children\":[],\"isValid\":true,\"title\":\"5. Faster BPE merges: internal renumbering, a 512×512 hot grid, and hybrid engines\"},{\"id\":\"6-zero-memory-allocations-on-the-hot-path-reusable-scratch-buffers\",\"label\":\"6. Zero memory allocations on the hot path (reusable scratch buffers)\",\"children\":[],\"isValid\":true,\"title\":\"6. Zero memory allocations on the hot path (reusable scratch buffers)\"},{\"id\":\"7-multi-threading-model\",\"label\":\"7. Multi-threading model\",\"children\":[],\"isValid\":true,\"title\":\"7. Multi-threading model\"},{\"id\":\"other-under-the-hood-optimizations\",\"label\":\"Other under-the-hood optimizations\",\"children\":[],\"isValid\":true,\"title\":\"Other under-the-hood optimizations\"}],\"isValid\":true,\"title\":\"Technical deep dive\"},{\"id\":\"wrapping-up\",\"label\":\"Wrapping up\",\"children\":[],\"isValid\":true,\"title\":\"Wrapping up\"},{\"id\":\"appendix-reproducing-the-numbers\",\"label\":\"Appendix: reproducing the numbers\",\"children\":[{\"id\":\"throughput-figures-1-and-3\",\"label\":\"Throughput (figures 1 and 3)\",\"children\":[],\"isValid\":true,\"title\":\"Throughput (figures 1 and 3)\"},{\"id\":\"parity-check\",\"label\":\"Parity check\",\"children\":[],\"isValid\":true,\"title\":\"Parity check\"}],\"isValid\":true,\"title\":\"Appendix: reproducing the numbers\"}],\"classNames\":\"not-prose hidden lg:block\"}\"> Quick start Faster: a year "
+  },
+  {
+   "url": "https://sysnote.net/news/tokenizers-1-0-0-from-python-31-to-69-faster-on-gpt-2-and-qwen3-in-our-run-but-p",
+   "status": 200,
+   "text": "tokenizers 1.0.0 from Python: 31× to 69× faster on GPT-2 and Qwen3 in our run, but `pip install -U tokenizers` breaks transformers 5.27.1 — sysnote sysnote All News Analysis Notes Research Analysis Dec 17, 05:25 tokenizers 1.0.0 from Python: 31× to 69× faster on GPT-2 and Qwen3 in our run, but `pip install -U tokenizers` breaks transformers 5.27.1 Hugging Face released tokenizers 1.0.0 on PyPI on December 15 and announced it the next day in \"tokenizers v1.0.0: Faster. Correct. Everywhere.\" , a post by Arthur Zucker and co-authors sbrandeis, mcpotato and lysandre. The headline claims are \"up to 50× faster than 0.23\" and the same token ids in 99.99% of encodes. We ran 1.0.0 against 0.23.3 from Python on 20 MB of text and code: the byte-level BPE tokenizers of GPT-2 and Qwen3 encoded 31 to 69 times faster on one thread, with identical ids. The upgrade command at the end of the post, pip install -U tokenizers , also leaves import transformers failing in an environment with transformers 5.27.1. What we measured Hugging Face's throughput figures come from tokbench , a benchmark binary run in a rust:1.93.0-bookworm container on HF Jobs (AMD EPYC 7R13, one thread), with 0.23.1 as the reference; the per-language chart compares 1.0.0-rc.6. An earlier post on the release candidates noted that the Python bindings \"add per-call overhead that none of these measurements include\". Most people call the library from Python, so that is where we measured. The setup: two virtual environments with tokenizers==0.23.3 and tokenizers==1.0.0 (Python 3.13.5, an 8-vCPU Intel Xeon VM), each tokenizer loaded with Tokenizer.from_pretrained . The corpus had two parts: 12,463 paragraphs of more than 200 characters from seven Project Gutenberg books in English, Spanish and German (7.3 MB), and 1,321 files of the Python standard library, up to 20,000 characters each (13.0 MB). \"One thread\" is a Python loop calling encode per document, with TOKENIZERS_PARALLELISM=false for 0.23 and set_max_threads(1) for 1.0. \"Eight threads\" is one encode_batch call over the whole corpus. Each run is a fresh process, warmed up on 200 documents, and the table shows the first full pass in MB per second. We hashed every list of ids: all 32 runs agree between versions. Tokenizer Corpus 0.23.3, 1 thread 1.0.0, 1 thread Speedup 0.23.3, 8 threads 1.0.0, 8 threads Speedup Same ids openai-community/gpt2 prose 3.0 93.0 31× 19.8 244 12× yes openai-community/gpt2 code 2.5 157.5 64× 14.7 624 43× yes google-t5/t5-base prose 2.1 14.0 7× 7.0 60 9× yes google-t5/t5-base code 2.4 12.6 5× 10.3 76 7× yes google-bert/bert-base-uncased prose 2.4 24.3 10× 10.9 139 13× yes google-bert/bert-base-uncased code 2.9 26.4 9× 14.6 161 11× yes Qwen/Qwen3-8B prose 2.3 91.1 40× 13.0 371 28× yes Qwen/Qwen3-8B code 2.1 148.8 69× 13.2 737 56× yes The spread matches the explanation in Hugging Face's post. Most of the gain sits in byte-level BPE, the family behind GPT-2, Qwen and DeepSeek. Its new pre-tokenizer, bitcannon , replaces the"
+  }
+ ]
+}

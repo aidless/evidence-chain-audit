@@ -1,0 +1,51 @@
+{
+ "id": "G073",
+ "query": "《强化学习的数学基础》这本书现已开源。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T18:02:14+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Teaching - Shiyu Zhao's Lab",
+   "url": "https://shiyuzhao.westlake.edu.cn/Teaching.htm",
+   "snippet": "## Teaching"
+  },
+  {
+   "title": "GitHub - MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning: This is the homepage of a new book entitled \"Mathematical Foundations of Reinforcement Learning.\" · GitHub",
+   "url": "https://github.com/MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning",
+   "snippet": "# MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning"
+  },
+  {
+   "title": "GitHub - Mrjiuer/Foundation-of-Reinforcement-Learning: This is the homepage of a new book entitled \"Mathematical Foundations of Reinforcement Learning.\" · GitHub",
+   "url": "https://github.com/Mrjiuer/Foundation-of-Reinforcement-Learning",
+   "snippet": "# Mrjiuer/Foundation-of-Reinforcement-Learning"
+  },
+  {
+   "title": "GitHub - CHENHUNGCHUN/book-mathematical-foundation-of-reinforcement-learning: This is the homepage of a new book entitled \"Mathematical Foundations of Reinforcement Learning.\" · GitHub",
+   "url": "https://github.com/CHENHUNGCHUN/book-mathematical-foundation-of-reinforcement-learning",
+   "snippet": "# CHENHUNGCHUN/book-mathematical-foundation-of-reinforcement-learning"
+  },
+  {
+   "title": "Mathematical Foundations of Reinforcement Learning - GitHub",
+   "url": "https://raw.githubusercontent.com/MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning/refs/heads/main/Book-all-in-one.pdf",
+   "snippet": "# **Mathematical Foundations of Reinforcement Learning**"
+  },
+  {
+   "title": "《强化学习的数学原理》中文版出版+英文版重印+英文版出海-Shiyu Zhao's Lab",
+   "url": "https://shiyuzhao.westlake.edu.cn/info/1042/1852.htm",
+   "snippet": "### 《强化学习的数学原理》中文版出版+英文版重印+英文版出海"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://shiyuzhao.westlake.edu.cn/Teaching.htm",
+   "status": 200,
+   "text": "﻿ Teaching-Shiyu Zhao's Lab Home Shiyu Zhao Research Publication Teaching News and Events Teaching News (May 2024): Both the Chinese and English versions of my textbook has been published!! You are welcome to check out! The English version of the textbook has been published in China by Tsinghua University Press in August 2024. The English version of the textbook has been published overseas by Springer Nature Press in January 2025. The Chinese version of the textbook has been published in China by Tsinghua University Press in April 2025. I developed a textbook and an online open course \" Mathematical Foundations of Reinforcement Learning \" ( 强化学习的数学原理 ) Textbook: PDF download: GitHub homepage Highlight: The book has received 12,000+ stars on GitHub! The aim of this courseis to provide a mathematical but friendly introduction to the fundamental concepts, basic problems, and classical algorithms in reinforcement learning. An overview of the book can be found at the Zhihu page Chinese lecture videos: Links: Bilibili homepage and Youtube homepage Highlight: The videos have received more than 2,000,000 views on the Internet! It is also the first RL course in China University MOOC English leccture videos ( new! ): The English lecture videos are also online. You are welcome to check: YouTube link This website was last updated in Aug 2026 ©2019 Intelligent Unmanned Systems Laboratory 浙ICP备18025489号"
+  },
+  {
+   "url": "https://github.com/MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning",
+   "status": 200,
+   "text": "GitHub - MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning: This is the homepage of a new book entitled \"Mathematical Foundations of Reinforcement Learning.\" · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} MathFoundationRL Book-Mathematical-Foundation-of-Reinforcement-Learning Repository navigation Code Pull requests 1 ( 1 ) Discussions Actions Security and quality Insights More items Book-Mathematical-Foundation-of-Reinforcement-Learning Public Notifications You must be signed in to change notification settings Fork 1.8k ( 1.8k ) Star 18.8k ( 18.8k ) You must be signed in to star a repository About This is the homepage of a new book entitled \"Mathematical Foundations of Reinforcement Learning.\" Topics artificial-intelligence book courses reinforcement-learning tutorials Resources Readme Activity Stars 18.8k stars Watchers 100 watching Forks 1.8k forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 399 Commits 399 Commits Folders and files Name Name Last commit message Last commit date Code for grid world Code for grid world Lecture slides Lecture slides Readme_Images Readme_Images 1 - Table of contents.pdf 1 - Table of contents.pdf 2 - Overview of this book.pdf 2 - Overview of t"
+  }
+ ]
+}

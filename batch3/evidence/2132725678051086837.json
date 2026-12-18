@@ -1,0 +1,57 @@
+{
+ "tweet_id": "2132725678051086837",
+ "screen": "liyue_ai",
+ "query": "又一个爆款复刻工具：Popost。  直接给它粘贴社媒链接，就可以复刻任何爆款视频  支持全球 10+ 主流社媒，包括 Instagram（ins）、TikTok、YouTube、X、Threads、LinkedIn、Reddit、Lemon8、小红书、抖音、微信、微博、B站、快手等平台  别再说没有好用的工具了，这个目前已经开源到Github了。 https://t.co/QpCPFEV1FF",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T22:52:29+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "社媒爆款视频与图文复刻教程及 Agent 接入指南 · Popost",
+   "url": "https://popost.ai/zh/docs",
+   "snippet": "* [Popost：社媒视频与图文工作流](https://popost.ai/zh/docs/open-source-release)"
+  },
+  {
+   "title": "Popost · GitHub",
+   "url": "https://github.com/PopostAI",
+   "snippet": "# Organization: Popost (@PopostAI)"
+  },
+  {
+   "title": "Popost Turns Any TikTok Link Into an Editable AI Video Project",
+   "url": "https://alphasignal.ai/repo/popost-turns-any-tiktok-link-into-an-editable-ai-video-project",
+   "snippet": "## Takeaways"
+  },
+  {
+   "title": "开源 Popost 实测解读：让 Claude Code、Codex 粘贴链接一键复刻爆款视频与图文-腾讯云开发者社区-腾讯云",
+   "url": "https://cloud.tencent.com/developer/article/2809754",
+   "snippet": "# 开源 Popost 实测解读：让 Claude Code、Codex 粘贴链接一键复刻爆款视频与图文"
+  },
+  {
+   "title": "Popost — 开源 Agent Skill + CLI：把社媒爆款视频与图文链接复刻成可二次编辑的工程 | KGABC",
+   "url": "https://www.kgabc.com/tools/popost",
+   "snippet": "P"
+  },
+  {
+   "title": "agent - 开源 Popost 实测解读：让 Claude Code、Codex 粘贴链接一键复刻爆款视频与图文 - 个人文章 - SegmentFault 思否",
+   "url": "https://segmentfault.com/a/1190000048460723?sort=votes",
+   "snippet": "# [开源 Popost 实测解读：让 Claude Code、Codex 粘贴链接一键复刻爆款视频与图文](https://segmentfault.com/a/1190000048460723)"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://popost.ai/zh/docs",
+   "status": 200,
+   "text": "社媒爆款视频与图文复刻教程及 Agent 接入指南 · Popost 跳到正文 Agent 插件 功能 复刻社媒视频 复刻社媒图文 编辑视频 编辑图文 模板社区 解决方案 TikTok 视频复刻 YouTube 视频复刻 Instagram 视频复刻 X 视频复刻 小红书 视频复刻 抖音 视频复刻 Threads 视频复刻 LinkedIn 视频复刻 Reddit 视频复刻 B站 视频复刻 Lemon8 视频复刻 快手 视频复刻 微信视频号 视频复刻 微博 视频复刻 TikTok 带货图文 Instagram 图文复刻 小红书 图文复刻 X 图文复刻 抖音 图文复刻 Threads 图文复刻 LinkedIn 图文复刻 Reddit 图文复刻 B站 图文复刻 Lemon8 图文复刻 快手 图文复刻 微信公众号 图文复刻 微博 图文复刻 教程与案例 产品对比 全部教程 博客 资源目录 模板社区 价格 中文 网页端 登录 目录 首页 开始使用 认识 Popost 做第一篇图文 做第一个视频 Agent 接入 Agent 接入指南 授权 Agent 连接账户 网页工作台 找到网页工作台的入口 写一条能开工的指令 设置页数、比例和语言 准备参考与发起创作 支持哪些社媒链接和本地参考 没有参考时，原创一组图文 视频复刻与编辑 复刻视频的钩子、结构和节奏 在 Video Studio 继续改视频 导出 MP4 或剪映草稿 图文编辑与导出 打开图文画布并编辑 只修改图文中的一页 对照参考检查整组图文 导出图文并检查下载 模板与创作方法 用模板社区找创作起点 复用个人创作方法 素材、角色与灵感 准备商品图、品牌素材和参考 收藏帖子，之后接着做 准备角色与声音 工程与账户 保存可编辑工程 登录并找到自己的内容 了解哪些操作消耗算力 查看扣费、退款与任务记录 常见问题与版本 查阅输入、编辑和导出格式 解决导入、生成、编辑或导出问题 版本与更新 Popost：社媒视频与图文工作流 认识 Popost 让参考成为自己的社媒内容 从参考或自己的想法开始，制作社媒视频、单图与多页图文。保留可编辑工程，继续调整文字、素材、布局或时间。 两个使用入口 直接使用网页工作台 登录后制作图文、选择社区模板、管理资产与收藏灵感。当前视频标签会引导到已安装 Skill 的 Agent 中制作。 打开网页工作台 在已有 AI Agent 中使用 在 Codex、Claude Code 等支持的 Agent 中安装 Skill，复刻或创作视频与图文，并继续修改交付的工程。 安装 Skill 安装一次，下次从参考开始 将下面的命令与需求发给 Agent。第二行是给 Agent 的自然语言要求，不是终端命令。 npm install -g popost && popost install 帮我安装 popost.ai 并复刻爆款内容。 选择需要的工作流 选择需要的工作流 任务 从哪里开始 保留哪些结果 社媒视频 在 Agent 中使用已安装 Skill MP4、可编辑视频工程与 Studio 入口 单图与多页图文 网页工作台或已安装 Skill 成图、可编辑 HTML 画布与工程 收藏参考 我的灵感或已连接的 Skill 账户中实际可取得的来源媒体、文案与链接 独立文字、图层、字幕和开放的时间线属性可以继续编辑。已融入图片或视频像素的细节，需要修改素材或重新生成。 从参考到可继续修改的工程 提供来源、说明改编要求，再检查制作计划。Agent 选择适合的制作步骤，发布前由你核对完整结果。 做第一个视频 做第一篇图文 编辑视频 编辑图文 章节 开始使用 选择使用入口，做完第一篇图文或第一个视频。 Agent 接入 安装 Popost Skill，完成账户授权。 网页工作台 找到创作入口，设置输出规格，写好第一条需求。 准备参考与发起创作 查询支持平台，找到图文和视频的创作起点。 视频复刻与编辑 复刻镜头和节奏，在 Video Studio 编辑并导出。 图文编辑与导出 修改标题和图层、对照参考并导出。 模板与创作方法 用模板开工，复用自己的排版和写作方式。 素材、角色与灵感 准备商品与角色素材，收藏帖子留待下次使用。 工程与账户 保留可编辑源文件，查找账号内容和算力记录。 常见问题与版本 查阅格式、排查问题、查看更新。 开始前可能想了解 可以使用哪些参考？ 可使用自己的需求、本地图片、截图或视频。平台链接工作流支持 TikTok、抖音、小红书、Instagram、X、YouTube、Threads、LinkedIn、Reddit、哔哩哔哩、Lemon8、快手、微信公众号、微信视频号和微博，但受来源访问与解析能力影响。YouTube 链接可保存可用的封面与帖子信息；哔哩哔哩视频最高保存 720p。 哪些操作免费，哪些会消耗算力？ 安装 Skill、本地排版、支持的编辑和标准本地导出属于免费软件操作。平台解析、转写和生成服务可能按用量收费；Agent 或自带模型服务还可能另外计费。 成品中的所有细节都能直接编辑吗？ 工程开放的对象可以继续编辑；照片内印字、生成的人脸或场景是像素，修改时可能需要编辑素材或重新生成。请在导出成品之外保留源工程。 查看开源项目与许可 爆款社媒创作 Agent 功能 功能 复刻社媒视频 复刻社媒图文 编辑视频 编辑图文 模板社区 精选模板 精选模板 包袋容量实装 一件单品多套穿搭 厨房好物步骤演示 杂志风旅游攻略 极简数据排行 极简案例成果 全部模板 视频复刻 视频复刻 TikTok 视频复刻 YouTube 视频复刻 Instagram 视频复刻 X 视频复刻 小红书 视频复刻 抖音 视频复刻 Threads 视频复刻 LinkedIn 视频复刻 Reddit 视频复刻 B站 视频复刻 Lemon8 视频复刻 快手 视频复刻 微信视频号 视频复刻 微博 视频复刻 图文复刻 图文复刻 TikTok 带货图文 Instagram 图文复刻 小红书 图文复刻 X 图文复刻 抖音 图文复刻 Threads 图文复刻 LinkedIn 图文复刻 Reddit 图文复刻 B站 图文复刻 Lemon8 图文复刻 快手 图文复刻 微信公众号 图文复刻 微博 图文复刻 产品对比 产品对比 Popost vs Higgsfield Popost vs Hypit Popost vs Canva Popost vs 美图设计室 全部产品对比 教程与案例 教程与案例 复刻第一条视频 复刻第一篇图文 安装 Skill 到 Agent 全部教程 博客 产品与支持 产品与支持 GitHub 联系我们 资源目录 Twelve Tools opensourcealternatives AI工具宝箱 合作资源 合作资源 AI Agents Directory Clipcat Startup Fame AIHubs Turbo0 345tool © 2026 Popost 隐私政策 服务条款 Cookie 政策 退款政策 简体中文 popost"
+  },
+  {
+   "url": "https://github.com/PopostAI",
+   "status": 200,
+   "text": "Popost · GitHub Skip to content Navigation Menu Sign in PopostAI Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} Popost Recreate viral social image posts with AI. Open-source Agent Skill and HTML canvas editor. 12 followers https://popost.ai @Popostai popost@popost.ai Overview Repositories Projects Packages People More Overview Repositories Projects Packages People Popular repositories Loading popost popost Public Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents includ… HTML 3.4k 324 Repositories --> Loading Type Select type All Public Sources Forks Archived Mirrors Templates Language Select language All HTML Sort Select order Last updated Name Stars Showing 1 of 1 repositories popost Public Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally. Uh oh! There was an error while loading. Please reload this page . PopostAI/popost's past year of commit activity HTML 3,412 324 0 1 Updated Dec 17, 2026 People This organization has no public members. You must be a member to see wh"
+  },
+  {
+   "url": "https://alphasignal.ai/repo/popost-turns-any-tiktok-link-into-an-editable-ai-video-project",
+   "status": 200,
+   "text": "Popost Remakes Viral Videos in Codex and Claude Code Skip to main content Feed Topics Companies Editorial Newsletter Search ⌘K Sign in Sign up Back Menu Popost Turns Any TikTok Link Into an Editable AI Video Project Popost is an open-source Skill that lets AI agents like Codex and Claude Code reverse-engineer viral videos and carousels from a link, delivering editable projects. AlphaSignal · Dec 15, 2026 Upvote 182 · Details By AlphaSignal newsroom Author By AlphaSignal newsroom Type Repo Topics Video Agents Subtopics Video generation Agent frameworks Tool use Set AI source Copy page Repo , Full Access Takeaways Popost is an open-source Skill that lets AI agents remake viral videos and carousels from a link. Works with 20+ agents including Codex, Claude Code, DSH, and WorkBuddy via a one-line npm install. Supports links from TikTok, Instagram, YouTube, X, Xiaohongshu, and Douyin, plus local files. Delivers editable projects, not baked MP4s: canvas editor for carousels, Studio for videos. Ships 200+ viral templates and exports to MP4, PNG, HTML, or CapCut/Jianying . Free to run locally; you pay only for image and video model usage through your provider. Popost is a new open-source project that packages social-content production as a Skill for coding agents. After installing it in Codex, Claude Code, DSH, WorkBuddy, or another compatible host, users can paste a TikTok or Instagram link and request a variation. The workflow returns an editable video or carousel project that can be revised through prompts or a visual canvas. A Skill is a bundle of instructions and files that extends an agent’s capabilities. Popost uses the agent conversation as its primary control surface, while its canvas and Studio provide visual editing when a prompt lacks the necessary precision. The repository advertises more than 200 templates, over 20 specialized AI agents, and support for more than 10 platforms. Listed sources include Instagram, YouTube, TikTok, X, Xiaohongshu, Douyin, and local files. One link becomes a working project A typical Popost request moves through four steps: Paste a supported social link or provide a local media file. Describe the product, subject, copy, or visual changes. Let the agent analyze the reference’s hook, visual style, shot order, transitions, captions, pacing, and voice. For carousels, it examines the cover, slide sequence, and layout. Review the generated project in the canvas or Studio, then continue editing with prompts or direct controls. This story is free to read Sign in or create a free account to keep reading. Email Continue with email or Continue with Google Continue with GitHub Continue with X Subscribe to the AlphaSignal newsletter By continuing, you agree to our Terms and Privacy Policy . Back to home Pause AI moves faster than any field in history. AlphaSignal tracks every paper, repo, model and release in real time: organized, searchable, and tuned to your work. Newsletter Email Subscribe Product Feed Topics Companies Res"
+  }
+ ]
+}

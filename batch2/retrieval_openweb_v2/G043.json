@@ -1,0 +1,51 @@
+{
+ "id": "G043",
+ "query": "这个 Skill 专门为了解决「一看就会、一做就废」的学习问题。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T18:00:09+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "答错不给答案，答了对还追问，这个 AI 老师有点狠|socratic-tutor|简街资本|苏格拉底教学法_新浪新闻",
+   "url": "https://sina.cn/news/detail/5377070947372245.html",
+   "snippet": "26-12-17 11:11 微博认证：前微软Asp.Net最有价值专家 2025微博年度新知博主 科技博主"
+  },
+  {
+   "title": "GitHub - read2017/learn-anything-with-AI: A reusable AI learning skill for mastering almost any subject through project-driven learning, mastery checks, and authoritative sources. · GitHub",
+   "url": "https://github.com/read2017/learn-anything-with-ai",
+   "snippet": "## README.md"
+  },
+  {
+   "title": "GitHub - Nar101/learn-anything: Learn Anything by Nar — an adaptive learning Skill for Agent environments that helps you truly learn, practice, transfer, and retain. · GitHub",
+   "url": "https://github.com/Nar101/learn-anything",
+   "snippet": "## README.md"
+  },
+  {
+   "title": "GitHub - Guangke/learn-anything: AI辅助快速学习任何主题，从门外汉到资深水平。Claude Code skill for mastering any topic with AI. · GitHub",
+   "url": "https://github.com/Guangke/learn-anything",
+   "snippet": "# Guangke/learn-anything"
+  },
+  {
+   "title": "GitHub - michael-uplive021/learning-practice-coevolution: An agent skill that turns reading into active recall, critique, and real-task practice—so you can use what you learn. · GitHub",
+   "url": "https://github.com/michael-uplive021/learning-practice-coevolution",
+   "snippet": "## 它和普通总结器有什么不同？"
+  },
+  {
+   "title": "GitHub - dull-bird/teach-me-skill: Agent Skill that turns development work into durable Obsidian learning notes · GitHub",
+   "url": "https://github.com/dull-bird/teach-me-skill",
+   "snippet": "## README.md"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://sina.cn/news/detail/5377070947372245.html",
+   "status": 200,
+   "text": "答错不给答案，答了对还追问，这个 AI 老师有点狠|socratic-tutor|简街资本|苏格拉底教学法_新浪新闻 新浪网· 汽车 本地生活 旅游 数码 娱乐 影视 宝玉xp 26-12-17 11:11 微博认证：前微软Asp.Net最有价值专家 2025微博年度新知博主 科技博主 平时学习的时候，尤其是看视频教学，经常会“一看就会、一做就废”，华尔街量化机构简街资本（Jane Street）最近开源了一个叫 socratic-tutor 的 AI 技能插件，专门为了解决这个问题。 这个 Skill 背后是“苏格拉底教学法”，就是不停的追问，让你在思考问题的过程中学会概念。 那么这个 Skill 和苏格拉底教学提示词有什么区别呢？ 主要差别在于这个 Skill 方便重用，你不用每次输入一堆提示词，另一方面它可以避免模型在聊天的时候被你带偏，忘记了教学任务。 其实 Skill 不长，把教学节奏分成了三步： 1. 先摸底画进度条 开课前先把主题拆成 4 到 10 个子技能，出 3 到 5 道题摸底，测完前先不教。摸底后会在屏幕上画出 0 到 5 级的进度条，哪块刚听说、哪块能独立上手一目了然。 2. 每次只问一句，答对还会反问 它问完一个问题立刻停止，也不给提示。如果你答错了，它就换个更具体的小问题让你自己发现其中的逻辑矛盾，如果连续两三次答错才告诉你答案，并换角度重测。 就算答对了，它也不哄着你，说“你真棒”之类，偶尔还会故意唱反调追问“你确定吗？那某某情况怎么算？”。 3. 突击抽查防死记硬背 还设计了一个升级机制，要你两次以上独立测试里答出来才加分，中间还穿插无预告的突击回访，答错会掉级重学。等所有子技能达标，再通过一轮跨知识点的综合大考才算毕业。 Skill 地址：http://t.cn/AXYjrqqb 发布于 美国 宝玉xp： 平时学习的时候，尤其是看视频教学，经常会“一看就会、一做就废”，华尔街量化机构简街资本（Jane Street）最近开源了一个叫 socratic-tutor 的 AI 技能插件，专门为了解决这个问题。 这个 Skill 背后是“苏格拉底教学法”，就是不停的追问，让你在思考问题的过程中学会概念。 那么这个 Skill 和苏 ​ 2026-12-17 11:11:18 转发(193) 评论(18) 爱可可-爱生活： 「把答案收回去，先把人教会」Jane Street 把自家的 AI tutor skill 开源到了 GitHub，仓库名就叫 agent_skills，MIT 许可，目前放出的核心内容是 socratic-tutor。它不是那种直接把结论塞给你的“陪聊老师”，而是按苏格拉底式教学来带你学：先判断你已经懂多少，再给出一张 0 到 5 级的能力地图，然 ​ 2026-11-10 08:43:19 转发(64) 评论(4) 小A聊AI： 本周 GitHub Skills 前十。Skills 收藏了一堆，真正开工还是不知道选谁？先看任务卡在哪里，再找对应项目，这套六图帮你快速对照。 想学会新知识，可以了解 Jane Street 的辅导技能；想处理文档或参考官方写法，可以看 Anthropic 技能集；想研究一段视频怎么做，rea-video 会按镜头整理画面、字幕、 ​ 2026-11-27 08:43:39 转发(2) 评论(1) 爱可可-爱生活： 「别让大模型直接给答案：Jane Street 开源苏格拉底式导师 Skill，把 AI 变成逼你思考的私教」用大模型学习最怕它变成一张“交互式小抄”——你问一句它答一串，看似懂了，合上窗口什么都没留下。最近，量化机构 Jane Street 在 GitHub 开源了名为 socratic-tutor 的 Agent Skill，并在海外开发者社区 ​ 2026-12-06 08:26:30 转发(56) 评论(6) 爱可可-爱生活： 【苏格拉底式提问学习法skill】这不是普通问答模板，而是一套面向“持续教学”的 tutor 规则。它强调少讲授、多追问，让学习者通过预测、解释、找错、迁移和辩护来真正掌握概念；如果用户只是一次性问“X 是什么”，就不该误开教学模式。整个流程包括意图确认、分解子技能、初始诊断、技能地图追踪、间 ​ 2026-11-13 08:44:13 转发(33) 评论(0) 首页 导航 反馈 登录 Sina.cn(京ICP0000007)"
+  },
+  {
+   "url": "https://github.com/read2017/learn-anything-with-ai",
+   "status": 200,
+   "text": "GitHub - read2017/learn-anything-with-AI: A reusable AI learning skill for mastering almost any subject through project-driven learning, mastery checks, and authoritative sources. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} read2017 learn-anything-with-AI Repository navigation Code Issues 1 ( 1 ) Pull requests Actions Projects Security and quality Insights More items learn-anything-with-AI Public Notifications You must be signed in to change notification settings Fork 18 ( 18 ) Star 215 ( 215 ) You must be signed in to star a repository About A reusable AI learning skill for mastering almost any subject through project-driven learning, mastery checks, and authoritative sources. xhslink.cn/o/5pRBmwGVkJe Topics agent-skills ai-learning claude-code codex education learning-assistant llm mastery-learning opencode project-based-learning prompt-engineering study-planner Resources Readme MIT license Activity Stars 215 stars Watchers 0 watching Forks 18 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 15 Commits 15 Commits Folders and files Name Name Last commit message Last commit date assets assets docs docs scripts scripts skills/ learn-anything-skill skills/ learn-anything-skill .gitignore .gitign"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "B4127",
+ "query": "CVE-2026-131524 是影响 Cisco Secure Firewall ASA 和 FTD 软件 VPN Web 服务器的远程代码执行漏洞。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D055",
+   "url": "https://www.helpnetsecurity.com/2026/12/17/cve-2026-131524-cisco-firewalls-dos",
+   "score": 238.863,
+   "excerpt": "Maximum-severity RCE flaw in Cisco firewalls under active attack (CVE-2026-131524) - Help Net Security Help Net Security newsletters : Daily and weekly news, cybersecurity jobs, open source projects, breaking news – subscribe here! News Features CISO AI Videos Product showcase Industry news Reviews Whitepapers Events Newsletters Please turn on your JavaScript for this page to function normally. Sinisa Markovic , Managing Editor, Help Net Security December 17, 2026 Share Maximum-severity RCE flaw in Cisco firewalls under active attack (CVE-2026-131524) Attackers are exploiting CVE-2026-131524, a remote code execution vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) and Secure Firewall Threat Defense (FTD) software, Cisco warned on Wednesday. “This vulnerability is due to improper handling of an internal buffer. An attacker could exploit this vulnerability by sending crafted HTTP requests to an affected device. A successful exploit could allow the attacker to trigger a crash, resulting in a denial of service (DoS) condition, or to execute arbitrary code as root, possibly resulting in the complete compromise of the affected device,” the security advisory reads. The flaw, tracked as CVE-2026-131524, has a CVSS score of 10.0 and can be exploited without authentication. The software releases that fix it came out in September as part of a "
+  },
+  {
+   "doc_id": "D054",
+   "url": "https://www.rapid7.com/blog/post/etr-cve-2026-131524-critical-rce-vulnerability-in-cisco-asa-and-ftd/",
+   "score": 236.894,
+   "excerpt": "s Customer Support Customer Support Rapid7 Forum Partners Partner With Rapid7 Partnerships Overview PACT Partner Program Expand & enrich customer experience PACT for Service Providers Unlock SOC efficiencies For Customers Technology Partners Strengthen your security stack AWS Partnership Secure AWS resource types Partner portal Partner Login Become a Partner Develop & win business Grow your business Security where your customers need it Become a partner Company Company About Us Leadership Team Our Customers Careers Contact Us Media Newsroom Awards and Recognition Investors In the community Social Good Culture Boston Bruins Partnership Contact Get demo Rapid7 Intelligence CVE-2026-131524, Critical RCE Vulnerability in Cisco ASA and FTD Rapid7 Dec 16, 2026 | Last updated on Dec 17, 2026 | 3 min read CVE-2026-131524, Critical RCE Vulnerability in Cisco ASA and FTD Table of contents Overview Mitigation guidance Rapid7 customers Updates CVE-2026-131524, Critical RCE Vulnerability in Cisco ASA and FTD Table of contents Overview Mitigation guidance Rapid7 customers Updates Table of contents Overview Mitigation guidance Rapid7 customers Updates Overview On December 16, 2026, Cisco confirmed active exploitation of CVE-2026-131524 , a critical remote code execution (RCE) vulnerability in the VPN web server shared by Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cis"
+  },
+  {
+   "doc_id": "D007",
+   "url": "https://ffcap.cn/research/20261215a0d0s800",
+   "score": 29.989,
+   "excerpt": "。Web 端相对稳健，访问量合计增长 2.2%，月活合计增长 5.4%。 上个月发完 4.0 的 Kling AI，这个月接住了留存和变现：App 下载量只涨了 1.1%，App 月活涨了 8.2%，Web 月活涨了 5.5%，订阅收入增长 24.7%，达到 584.2 万美元。 11 月 17 日，它又上线了 Kling Image 4.0，支持原生 8K、单图最多 2000 字符、一次出最多 10 张风格一致的系列图，直指广告、电商和影视的成套出图场景。 单靠月度榜单，分不清这波收入里新功能、促销和老用户续费各占多少，但钱确实收上来了。HeyGen 走得更稳，订阅收入增长 15.0%，Web 月活增长 20.8%，App 月活增长 12.5%。 其他产品就没这么轻松。上个月突然冲进下载榜前排、被我们记下来的 Nexus，这个月直接退潮：App 下载量跌了 79.9%，App 月活跌了 60.3%。Hailuo AI 和 Vidu 的 Web 访问量与月活也都出现两位数下滑。视频生成眼下拼的，已经是谁能把人留下来并持续收钱。 3D 建模还在继续放量。 5 款 3D 建模产品进入 Web 月活榜，合计月活 2336.7 万，环比增长 15.9%，占 Web 月活 Top 100 合计量的 13.1%。Rodin、Tripo 和 Meshy 三款同时排进 Web 月活前十。 内部位次继续拉开：Meshy 的 Web 访问量下降 8.5%、月活下降 11.5%；Rodin 月活增长 36.8%、访问量增长 44.7%；Tripo 月活增长 27.5%、访问量增长 30.0%。 Tripo 的 App 端也有所起色，下载增长 91.7%、月活增长 46.0%，但体量也就从 10 月的 15 万涨到 22.0 万，生意依然在网页上。 产品动作继续往专业工作流里钻。Tripo 11 月 17 日在 Formnext 展会上预热了 H3.5 和 3D 打印 Agent Polipop（H3.5 当时尚未正式开放）；Rodin 更早在 9 月底就把 Agentic Mode、Hyper3D CLI 和 ZBrush 插件接了进来。 传统图像工具压力更重。7 款图片编辑产品的 Web 访问量和 Web 月活全部下滑，合计分别下降 16.1% 和 17.1%；图片生成产品的 App 下载量合计下降 69.7%，App 月活合计下降 33.6%。 同期 OpenArt 和 Dreamina 的 Web 月活仍分别增长 19.8% 和 20.0%，流量还在，只是往少数产品集中。 交易与硬件冒头，教育开始分化 大类之外，还有三个垂类样本冒出了新动向。 金融交易 Agent Minara 的 Web 访问量约 12.0 万，环比增长 104.7%；Web 月活 6.52 万，增长 210.6%。它把市场研究、策略和交易执行串在同一套流程里，覆盖多链现货和 Hyperliquid 永续合约。离交易越近，托管、风控和用户信任的门槛就越高。 穿戴式个人 AI Looki L1 围绕生活记录、记忆检索和个性化洞察展开，Web 访问量增长 83.7%，目前 10.92 万。它和 PLAUD 走的是同一条路：先借硬件进场景，再看软件服务能不能跑出持续收入。 教育工具则从上个月的齐头并进变"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": "F06",
+ "query": "让你的 AI 去斯坦福上个学，学习效率可能比你自己学高 100 倍。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T14:24:26+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "What happens to learning when AI does the thinking for us? | Stanford Report",
+   "url": "https://news.stanford.edu/stories/2026/11/cognitive-offloading-thinking-ai",
+   "snippet": "November 4th, 2026 | 1 min read [Education](https://news.stanford.edu/research-and-scholarship/topic/education)"
+  },
+  {
+   "title": "What happens to learning when AI does the thinking for us? | Stanford Graduate School of Education",
+   "url": "https://ed.stanford.edu/news/what-happens-learning-when-ai-does-thinking-us",
+   "snippet": "# What happens to learning when AI does the thinking for us?"
+  },
+  {
+   "title": "New tools for understanding AI and learning outcomes | OpenAI",
+   "url": "https://openai.com/index/understanding-ai-and-learning-outcomes?trk=article-ssr-frontend-pulse_little-text-block",
+   "snippet": "To test whether this kind of pedagogically aligned AI interaction style translates into better learning outcomes, we ran a randomized study with over 300 college students preparing for neuroscience and microeconomics exams. While analysis is still underway, early results give us confidence that a pe"
+  },
+  {
+   "title": "Tinker Tidbits: Studying with AI - AI Tinkery - Stanford University",
+   "url": "https://ai-tinkery.stanford.edu/news/tinker-tidbits-studying-ai",
+   "snippet": "Through trial and error, and with no prior AI knowledge, I gradually began to understand the technology behind the \"magic.\" However, my approach remained relatively lightweight, and I didn't venture far into exploring other AI tools."
+  },
+  {
+   "title": "Project: Artificial Intelligence",
+   "url": "https://openlab.bmcc.cuny.edu/groups/artificialintelligence/docs/what-52-studies-say-about-ai-and-learning-stanfords-november-2026-evidence-review/",
+   "snippet": "On November 10, 2026, the AI Hub for Education at Stanford’s SCALE Initiative published an updated review of the causal evidence on generative AI in education. The review roughly doubles the evidence base from the group’s March 2026 edition, and its message for college classrooms is nuanced: what ma"
+  },
+  {
+   "title": "AI helps learning more when it is used to understand than when it does the task | Educational AI Daily",
+   "url": "https://diarioiaeducativa.github.io/en/2026-11-21/ia-aprender-entender-o-entregar.html",
+   "snippet": "[The Sunday feature](https://diarioiaeducativa.github.io/en/reportajes.html) One column Columns 22 November"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://news.stanford.edu/stories/2026/11/cognitive-offloading-thinking-ai",
+   "status": 0,
+   "text": ""
+  },
+  {
+   "url": "https://ed.stanford.edu/news/what-happens-learning-when-ai-does-thinking-us",
+   "status": 200,
+   "text": "What happens to learning when AI does the thinking for us? | Stanford Graduate School of Education Skip to main content Programs & Degrees Admissions & Aid Faculty & Research About Future Students Current Students Faculty/Staff Alumni Employers Apply News Directory Events Give Search Programs & Degrees Admissions & Aid Faculty & Research About News & Media News & Media Home Research Stories School’s In GSE News In the Media Research Stories Teaching | Technology What happens to learning when AI does the thinking for us? Delegating mental work to AI can give students more room to explore ideas – or let them skip the struggle that helps them learn. Stanford researchers explain the trade-offs of cognitive offloading. November 5, 2026 By Alonso Daboub SHARE: Share on Facebook Share on X Share on LinkedIn The advent of easily accessible AI tools carries with it potentially big shifts for many established systems, especially in learning environments. As students, educators, and anyone trying to gain knowledge grapple with how to use these new tools, Stanford researchers weigh in on a critical question: How should AI be implemented in pedagogical settings, and what will its effects be on learning? Chief among the concerns is the issue of cognitive offloading: the act of reducing the mental processing requirements of a task through using different tools. A classic example of cognitive offloading is the use of calculators, which reduce mental effort by solving mathematical equations for us. Even counting with your fingers is an instance of cognitive offloading. This process, researchers say, isn’t inherently problematic. For some tedious tasks, cognitive offloading enables people to work more efficiently and focus on more important aspects of an endeavor. The difference with AI, researchers say, is that it has the ability to offload an entire job. “If I can completely delegate a task to AI and I never spend time thinking about it, then there’s no learning,” said Guilherme Lichand , an assistant professor at Stanford Graduate School of Education . Even if we aren’t delegating to that extreme, the researchers warn that we have to carefully consider which mental processes and skills are being offloaded. Offloading deeply cognitive processes to AI, things like creative problem solving and active learning, can reduce a person’s ability to complete tasks when they lose access to those AI tools. Research also shows that a student’s self-perceptions of creative ability and learning resilience can be reduced by offloading learning tasks. “We’re still learning about how AI impacts students and educators,” said Lily Fesler , a senior research associate at the AI Hub for Education within Stanford’s SCALE Initiative . “What we’ve learned so far is that it has the potential to both improve and harm learning outcomes. The difference likely comes down to the type of tool that’s being used.” Stanford education scholars (l-r) Lily Fesler, Guilherme Lichand, and Hariharan S"
+  }
+ ]
+}

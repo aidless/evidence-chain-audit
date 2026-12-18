@@ -1,0 +1,13 @@
+{
+ "id": "G088",
+ "query": "53.8GB 的满血 Qwen3.8-27B 被压进 6.16GB。",
+ "n_hits": 1,
+ "hits": [
+  {
+   "doc_id": "D033",
+   "url": "https://promptednews.com/en/news/loyal-6gb-open-ai-model-qwen-3-8-6-gb-laptop",
+   "score": 24.159,
+   "excerpt": "Loyal 6GB makes Qwen 3.8 almost nine times smaller | Prompted News Prompted News News Tutorials Comparisons Regulation Knowledge Base Glossary Top Models Search... NL EN Home / News / Open AI model Loyal 6GB shrinks Qwen 3.8 to 6 GB, but it won't just start on your laptop yet News 4 min read · Verified: December 16, 2026 Open AI model Loyal 6GB shrinks Qwen 3.8 to 6 GB, but it won't just start on your laptop yet Loyal AI, the US maker of the private assistant Underdog, has released the open AI model Loyal 6GB. It shrinks Alibaba's Qwen 3.8 from 53.8 GB to 6.16 GB, because almost every building block now has just three settings: -1, 0 or +1. On six of its own assistant tests, the maker says it even beats the original. The model page, however, lists caveats the announcement leaves out. PN Prompted News Desk Daily AI news & source verification Published December 16, 2026 Photo by Faraaz Zuberi on Unsplash AI policy Explained in 30 seconds Loyal AI, from US startup Conway Research, shrinks Alibaba's open AI model Qwen3.8-27B from 53.8 GB to a single 6.16 GB file, free under the Apache 2.0 license. Loyal 6GB beats the original on six assistant tests, but those are the maker's own numbers; scores for coding, math and non-English languages are missing. You have to patch and build llama.cpp yourself, the model can't look at images and is still being trained; on an 8 GB laptop, memory f"
+  }
+ ]
+}

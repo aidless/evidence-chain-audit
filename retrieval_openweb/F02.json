@@ -1,0 +1,51 @@
+{
+ "id": "F02",
+ "query": "GitHub 已经拿下 15000 Stars。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T14:24:07+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "OpenObserve Reaches 15000 GitHub Stars: A Journey to ...",
+   "url": "https://openobserve.ai/blog/openobserve-reaches-15000-github-stars/",
+   "snippet": "December 17, 2026 ."
+  },
+  {
+   "title": "GitHub Stars Ranking (5/19/2026–12/16/2026) | Data Race",
+   "url": "https://data-races.com/en/datasets/brand-github-stars/",
+   "snippet": "3. > GitHub Stars Ranking"
+  },
+  {
+   "title": "GitHub statistics today: most-starred repos, fastest growing, top languages (Dec 16, 2026) | Repocharts",
+   "url": "https://repocharts.com/stats/",
+   "snippet": "GitHub statistics · December 16, 2026"
+  },
+  {
+   "title": "Most Starred GitHub Repositories (December 2026) | GitArena",
+   "url": "https://gitarena.dev/most-starred-github-repositories",
+   "snippet": "[Leaderboard](https://gitarena.dev/leaderboard) [Badges](https://gitarena.dev/badges) [Most Followed](https://gitarena.dev/most-followed-github-users) [Most Starred](https://gitarena.dev/most-starred-github-repositories) [Tools](https://gitarena.dev/tools) [Blog](https://gitarena.dev/blog)"
+  },
+  {
+   "title": "GitHub stars · OSS Charts",
+   "url": "https://osscharts.com/github",
+   "snippet": "Top 1,000 repositories"
+  },
+  {
+   "title": "GitHub stars for AI and developer tools | CurveIndex",
+   "url": "https://www.curveindex.com/data/github-stars/",
+   "snippet": "[AI & Dev](https://curveindex.com/) · [Data](https://curveindex.com/data/)"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://openobserve.ai/blog/openobserve-reaches-15000-github-stars/",
+   "status": 200,
+   "text": ". A Content-Language response header would be the preferred form, but the site is served from S3/CloudFront, so the meta tag is what the repo controls. --> OpenObserve Hits 15,000 GitHub Stars Skip to main content Upcoming Webinar: Getting Started with OpenObserve . December 17, 2026 . 11:00 AM ET . Register Platform Solutions Resources Pricing Docs ⌘K 23.4k Download Get Demo Log In Get Demo 23.4k Blog OpenObserve Reaches 15000 Github Stars OpenObserve . OpenObserve Reaches 15,000 GitHub Stars: A Journey to Provide Simple, Efficient, and Performant Observability for All Prabhat Sharma . Published April 28, 2025 . Last updated: December 16, 2026 . 15 min read . Don't forget to share! Ready to get started? Try OpenObserve Cloud today for more efficient and performant observability. Get Started For Free Table of Contents OpenObserve has just surpassed 15,000 stars on GitHub , a milestone that fills me with both pride and gratitude. When we started this project three years ago, the goal was simple yet ambitious: to build an open-source observability platform that is easier, faster, and dramatically more cost-effective than anything out there. Today, as we celebrate this achievement, I want to reflect on the journey from building a humble log management solution to a full-stack observability platform and thank the amazing community of developers, SREs, DevOps, CTOs, and architects who made it possible. Global Adoption from Raspberry Pi to Fortune 100 What truly humbles me is the breadth of OpenObserve’s adoption. We now have over 3,600 active deployments worldwide , in use everywhere from hobbyist home labs to massive enterprise data centers. OpenObserve is being used by startups, scale-ups, and even Fortune 100 companies , proving its reliability at every scale. Some folks run OpenObserve on a $35 Raspberry Pi for their home projects​, while others deploy it across hundreds of nodes to handle petabytes of data in production clusters. It’s mind-blowing to see the same binary delivering value on such extremes of scale. Equally inspiring is what OpenObserve is replacing. Every day we hear stories of teams ripping out legacy observability stacks and switching to OpenObserve. There are now thousands of installations globally, and many organizations have replaced products like Splunk, Elasticsearch, OpenSearch, Grafana +Loki, Graylog, Datadog , New Relic , and more with OpenObserve . The fact that one open-source platform can step in for all these specialized tools and do so with less complexity validates our core mission. We set out to eliminate the need for stitching together multiple systems for logs, metrics, traces, and dashboards, and the community’s embrace of OpenObserve, confirms we’re on the right track. Another cornerstone of our community is our vibrant Slack workspace , now over 1,800+ members strong. This Slack community has been a constant source of feedback, support, and enthusiasm. Users help each other with setup and queries, share tips, "
+  },
+  {
+   "url": "https://data-races.com/en/datasets/brand-github-stars/",
+   "status": 200,
+   "text": "GitHub Stars Ranking (5/19/2026–12/16/2026) | Data Race !(function(w,p,f,c){if(!window.crossOriginIsolated && !navigator.serviceWorker) return;c=w[p]=Object.assign(w[p]||{},{\"lib\":\"/~partytown/\",\"debug\":false});c[f]=(c[f]||[]).concat([\"dataLayer.push\",\"gtag\"])})(window,'partytown','forward');/* Partytown 1.0.6 - MIT QwikDev */ !function(){const t=(t,e,r)=>{var n;if(void 0===(r=globalThis)._pttt){r._pttt=null;try{r._pttt=(null===(n=r.trustedTypes)||void 0===n?void 0:n.createPolicy(\"partytown\",{createHTML:t=>t,createScript:t=>t,createScriptURL:t=>t}))||null}catch(t){}}return r._pttt?r._pttt[t](e):e},e={preserveBehavior:!1},r=t=>{if(\"string\"==typeof t)return[t,e];const[r,n=e]=t;return[r,{...e,...n}]},n=Object.freeze((()=>{const t=new Set;let e=[];do{Object.getOwnPropertyNames(e).forEach(r=>{\"function\"==typeof e[r]&&t.add(r)})}while((e=Object.getPrototypeOf(e))!==Object.prototype);return Array.from(t)})());!function(e,o,i,a,c,s,p,l,d,u,y=e,f){function h(){f||(f=1,\"/\"==(p=(s.lib||\"/~partytown/\")+(s.debug?\"debug/\":\"\"))[0]&&(d=o.querySelectorAll('script[type=\"text/partytown\"]'),a!=e&&function(){try{return"
+  }
+ ]
+}

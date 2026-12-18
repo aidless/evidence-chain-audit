@@ -1,0 +1,51 @@
+{
+ "id": "B3123",
+ "query": "把你脑子里还没成型的科研 Idea 丢给它，它就能帮你做选题评估。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:32:52+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GitHub - cpt13-g/clarify-research-idea: Turn vague research directions into falsifiable, evidence-grounded Research Idea Briefs with a six-stage Codex workflow. · GitHub",
+   "url": "https://github.com/cpt13-g/clarify-research-idea",
+   "snippet": "# cpt13-g/clarify-research-idea"
+  },
+  {
+   "title": "GitHub - lzh-phd/topic-feasibility-screener: 有大致的想法不知道怎么选题？只要给这个skills扔点数据，他能自动帮你延伸出多个idea，检索文献，并帮你跑初步回归验证实证可行性和理论可行性，最后打分排名，让你的科研第一步不再难堪！ · GitHub",
+   "url": "https://github.com/lzh-phd/topic-feasibility-screener",
+   "snippet": "## README.md"
+  },
+  {
+   "title": "自动生成科研灵感：系统化产生、评估与管理研究想法 - 夜雨飘零",
+   "url": "https://blog.yeyupiaoling.cn/article/1792550959306",
+   "snippet": "# 自动生成科研灵感：系统化产生、评估与管理研究想法"
+  },
+  {
+   "title": "GitHub - Odyphus/research-decision-skill: 帮助理工科研究者作出并理解有证据支持的科研决策。 · GitHub",
+   "url": "https://github.com/Odyphus/research-decision-skill",
+   "snippet": "## README.md"
+  },
+  {
+   "title": "ahang1598/doubao-workbuddy-qwenwork-skills/doubao/skills/doubao-academic-evaluator/sub-skills/idea-evaluate/SKILL.md",
+   "url": "https://github.com/ahang1598/doubao-workbuddy-qwenwork-skills/blob/main/doubao/skills/doubao-academic-evaluator/sub-skills/idea-evaluate/SKILL.md",
+   "snippet": "### 判断研究范式"
+  },
+  {
+   "title": "GitHub - Clark-smith/clarify-research-idea: Turn vague research directions into falsifiable, evidence-grounded Research Idea Briefs with a six-stage Codex workflow. · GitHub",
+   "url": "https://github.com/Clark-smith/clarify-research-idea",
+   "snippet": "# Clark-smith/clarify-research-idea"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/cpt13-g/clarify-research-idea",
+   "status": 200,
+   "text": "GitHub - cpt13-g/clarify-research-idea: Turn vague research directions into falsifiable, evidence-grounded Research Idea Briefs with a six-stage Codex workflow. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} cpt13-g clarify-research-idea Repository navigation Code Issues Pull requests Actions Projects Security and quality Insights More items Footer © 2026 GitHub, Inc. Footer navigation Terms Privacy Security Status Community Docs Contact Manage cookies Do not share my personal information You can’t perform that action at this time."
+  },
+  {
+   "url": "https://github.com/lzh-phd/topic-feasibility-screener",
+   "status": 200,
+   "text": "GitHub - lzh-phd/topic-feasibility-screener: 有大致的想法不知道怎么选题？只要给这个skills扔点数据，他能自动帮你延伸出多个idea，检索文献，并帮你跑初步回归验证实证可行性和理论可行性，最后打分排名，让你的科研第一步不再难堪！ · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} lzh-phd topic-feasibility-screener Repository navigation Code Issues 4 ( 4 ) Pull requests Actions Projects Security and quality Insights More items topic-feasibility-screener Public Notifications You must be signed in to change notification settings Fork 2 ( 2 ) Star 306 ( 306 ) You must be signed in to star a repository About 有大致的想法不知道怎么选题？只要给这个skills扔点数据，他能自动帮你延伸出多个idea，检索文献，并帮你跑初步回归验证实证可行性和理论可行性，最后打分排名，让你的科研第一步不再难堪！ Resources Readme MIT license Activity Stars 306 stars Watchers 0 watching Forks 2 forks Report repository master Branches Tags Go to file Code Open more actions menu Latest commit History 5 Commits 5 Commits Folders and files Name Name Last commit message Last commit date agents agents references references scripts scripts LICENSE LICENSE README.md README.md SKILL.md SKILL.md View all files Repository files navigation README MIT license More items Topic Feasibility Screener First updated version / 第一次更新版 topic-feasibility-screener is a Codex skill for screening empirical research topics from existing .csv or Stata .dta datasets. It combines dataset pro"
+  }
+ ]
+}

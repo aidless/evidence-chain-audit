@@ -1,0 +1,51 @@
+{
+ "id": "E17",
+ "query": "Glasser 是 Super Intent 公司的数据 API 聚合产品，2000+ 端点，背后接 Ahrefs、DataForSEO、Serper、Exa 等。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T14:23:39+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Glasser — Pay-as-you-go APIs for AI agents",
+   "url": "https://glasser.ai/",
+   "snippet": "# Give One prompt gives your agent the real data it needs ."
+  },
+  {
+   "title": "Data Sources — APIs by Platform & Task | Glasser",
+   "url": "https://glasser.ai/datasources",
+   "snippet": "30 providers · 205 endpoints](https://glasser.ai/datasources/lead-generation-tools) [Provider ### AAA Gas Prices US fuel and EV-charging prices: national, state and metro averages and records. 13 endpoints](https://glasser.ai/data-sources/aaa-gas-prices) [Provider ### Agoda Guest reviews of one hote"
+  },
+  {
+   "title": "Welcome - Glasser",
+   "url": "https://glasser.ai/docs",
+   "snippet": "# Welcome"
+  },
+  {
+   "title": "Build with Glasser",
+   "url": "https://glasser.ai/docs/integrations/overview",
+   "snippet": "# Build with Glasser"
+  },
+  {
+   "title": "DataForSEO API: Endpoints, SEO Data & Pricing | Glasser",
+   "url": "https://glasser.ai/data-sources/dataforseo",
+   "snippet": "## DataForSEO API endpoints"
+  },
+  {
+   "title": "Solutions overview - Glasser",
+   "url": "https://glasser.ai/docs/api-reference/solutions/overview",
+   "snippet": "# Solutions overview"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://glasser.ai/",
+   "status": 200,
+   "text": "Glasser — Pay-as-you-go APIs for AI agents Data Sources By platform Google Search MCP Twitter API Amazon Product API YouTube MCP Bing Search API Google Finance API 8 more By task News API Rank Tracking API Jobs API Image Search API Web Search MCP Reviews API 3 more By Provider TikHub DataForSEO Ahrefs Apollo Crustdata BuiltWith 103 more providers View all data sources → Tools Sales & Contacts LinkedIn Email Finder Bulk Email Verification Find Business Owners Bulk Phone Number Validation B2B Data Enrichment AI Lead Generation Search & SEO Bulk Rank Checker Website Traffic Lookup Bulk Domain Authority Checker Bulk Backlink Checker AI SEO Audit Competitor Keyword Analysis Backlink Gap Analysis SEO Competitor Analysis SERP Analysis AI Visibility Tracker Local Business Google Maps Scraper Social & Reviews TikTok Transcript Generator TikTok Comments Exporter Instagram Comment Exporter YouTube Comments Export Amazon Reviews Scraper Instagram Reels Scraper Instagram Transcript Generator YouTube Comment Finder Amazon Review Analyzer Jobs & Careers Software Engineering Job Finder Product Research Amazon ASIN Lookup eBay Sold Listings Search View all tools → Learn Blog Tutorial Compare Alternative Use Cases Docs Competitor Intel EN Sign in Start free EN Sign in Start free Give One prompt gives your agent the real data it needs . 2,000+ API endpoints for SEO, people, company, social data, and more. No subscriptions. Pay per call. Send your agent this prompt to get started. set up https://glasser.ai/SKILL.md Quick send to Claude Code Codex Cursor Claude.ai ChatGPT Ahrefs Similarweb DataForSEO Serper Exa Serpstat Apollo People Data Labs Hunter BuiltWith Crustdata Akta TikTok Instagram YouTube Reddit X LinkedIn Amazon Keepa Google Maps Financial Datasets RentCast TinyFish Explore 2,000+ API endpoints How agents get real data via Glasser. Connect → Auto-select the best data endpoints → Get answers. Watch video Send your agent this prompt to get started. set up https://glasser.ai/SKILL.md Start with $1 free credit No subscription. Pay as you go . One Glasser balance for premium data across providers. See the price before each call. 2,000+ API endpoints Pay only for the calls your agent makes One balance across providers Ahrefs Organic keywords Official plan $129 /month With Glasser $0.01548 / result Lite · billed monthly . Glasser: pay per result, no subscription. Browse endpoints Official website price $129 /month Lite · billed monthly VS With Glasser Pay as you go $ 0.01548 / result Per result · no Glasser subscription Browse Ahrefs endpoints Serpstat Research backlinks Official plan $129 /month With Glasser $0.0025 / call Team · billed monthly . Glasser: pay per call, no subscription. Browse endpoints Official website price $129 /month Team · billed monthly VS With Glasser Pay as you go $ 0.0025 / call Per call · no Glasser subscription Browse Serpstat endpoints Apollo Company search Official plan $65 /seat/month With Glasser $0.01975 / call Basic · billed mon"
+  },
+  {
+   "url": "https://glasser.ai/datasources",
+   "status": 200,
+   "text": "Data Sources — APIs by Platform & Task | Glasser Data Sources By platform Google Search MCP Twitter API Amazon Product API YouTube MCP Bing Search API Google Finance API 8 more By task News API Rank Tracking API Jobs API Image Search API Web Search MCP Reviews API 3 more By Provider TikHub DataForSEO Ahrefs Apollo Crustdata BuiltWith 103 more providers View all data sources → Tools Sales & Contacts LinkedIn Email Finder Bulk Email Verification Find Business Owners Bulk Phone Number Validation B2B Data Enrichment AI Lead Generation Search & SEO Bulk Rank Checker Website Traffic Lookup Bulk Domain Authority Checker Bulk Backlink Checker AI SEO Audit Competitor Keyword Analysis Backlink Gap Analysis SEO Competitor Analysis SERP Analysis AI Visibility Tracker Local Business Google Maps Scraper Social & Reviews TikTok Transcript Generator TikTok Comments Exporter Instagram Comment Exporter YouTube Comments Export Amazon Reviews Scraper Instagram Reels Scraper Instagram Transcript Generator YouTube Comment Finder Amazon Review Analyzer Jobs & Careers Software Engineering Job Finder Product Research Amazon ASIN Lookup eBay Sold Listings Search View all tools → Learn Blog Tutorial Compare Alternative Use Cases Docs Competitor Intel EN Sign in Start free EN Sign in Start free Find your next data source Try DataForSEO TinyFish LinkedIn Find Lead Explore data sources 23 collections · 104 providers All Lead Generation Search & SEO Social Media E-commerce Business & Places News & Media Advertising Finance More categories Collection News API Find news articles, publishers and links for monitoring and research. 16 providers · 40 endpoints Collection Google Search MCP Remote MCP server for live Google Search and SERP data: ranked links, snippets, local markets, and search results across providers. 6 providers · 27 endpoints Collection Twitter API Explore public X / Twitter posts, accounts and available engagement data. 7 providers · 87 endpoints Collection Amazon Product API Product details, search results, offers and reviews from Amazon. 7 providers · 43 endpoints Collection YouTube MCP Remote MCP server and transcript skill endpoints for public YouTube transcripts, videos, comments, and channels. 8 providers · 89 endpoints Collection Rank Tracking API Keyword positions and domain ranking reports for your SEO workflow. 6 providers · 33 endpoints Collection Bing Search API Bing web results with ranked links, titles and snippets. 3 providers · 12 endpoints Collection Jobs API Find job listings and hiring data across supported sources. 18 providers · 58 endpoints Collection Google Finance API Read available Google Finance market and financial information. 3 providers · 6 endpoints Collection Google Shopping API Search product listings and compare available merchant offers. 5 providers · 14 endpoints Collection Image Search API Find images by text or explore supported reverse-image searches. 6 providers · 13 endpoints Collection Web Search MCP Remote MCP server and"
+  }
+ ]
+}

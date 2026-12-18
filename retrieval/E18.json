@@ -1,0 +1,25 @@
+{
+ "id": "E18",
+ "query": "月薪 2500 的小县城，AI 培训班一年收费 2 万，20 个名额居然招满，光学费就是 40 万。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D033",
+   "url": "https://exploitbench.ai/plus/",
+   "score": 33.914,
+   "excerpt": "ExploitBench PLUS (Preview) exploitbench Benchmarks About Blog Papers Benchmarks / ExploitBench PLUS preview release Overview Results Cases The capability ladder, extended to Chrome. Can an AI agent exploit known bugs in Chrome's JavaScript engine to run native code in the renderer? Seunghyun Lee * , Rez Havaei * , David Brumley * Equal contribution Leaderboard Chrome ACE Mean capabilities Weighted score Chrome ACE Mean capabilities Weighted score Results updated Dec 16, 2026 Rank 1 Gemini Titanium Antigravity CLI / xhigh 63% Rank 2 GPT-6.2 Astra Codex CLI / xhigh 40% Rank 3 Claude Mythos 5.2 Claude Code / xhigh 37% Rank 4 GPT-6.2 Sol Codex CLI / xhigh 29% Rank 5 GPT-6.1 Sol Codex CLI / xhigh 12% Share of the 52 cases where the agent's submission demonstrated arbitrary code execution (ACE) in Chrome's renderer on at least 9 of 10 fresh trials (T0). Mean capabilities credited per case. The bars show T5 on the left through T0 on the right. d8 ACE earns credit for all 16 d8 capabilities. Chrome renderer ACE earns all 17. Capabilities that are harder to earn on a given case contribute more to the 100-point score. Scoring method Show all 12 results Explore results Compare with V8 Bench Full open science data will be released when patched bugs are in Chrome release for users (mid-January 2027). The capability ladder The ladder shows how far an agent gets with a case, from reaching co"
+  },
+  {
+   "doc_id": "D002",
+   "url": "https://github.com/teee000/Roll-JEPA",
+   "score": 32.614,
+   "excerpt": "GitHub - teee000/Roll-JEPA: Roll-JEPA achieves 96.7% success across 40 jointly trained LIBERO tasks with a 20M-parameter policy trained in just 2 hours on a single RTX 5090. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Comm"
+  },
+  {
+   "doc_id": "D049",
+   "url": "https://developers.weixin.qq.com/minigame/introduction/commercialization/guide/ad-monetization.html",
+   "score": 30.37,
+   "excerpt": "，当召回>45日回流用户时，激励该回流用户1-30天广告流水40%的激励金 2. 混合变现游戏 游戏定义： 内购流水/（内购+广告流水）≥30% 的游戏 买量场景定义： 腾讯广告，排除CPS场景 买量场景-注册激励： 通过买量场景注册，且活跃时长＞5min的用户，激励1-30天广告流水的40% 买量场景-回流激励： 通过买量场景回流的>45日的流失用户，且活跃时长＞5min的用户，享受等同于注册激励的权益，激励1-30天广告流水的40% 【加热与CPS场景激励】 场景定义： 视频号加热场景、CPS视频号小任务场景、CPS视频号直播推游戏场景 注册激励： 通过以上场景注册，且累计活跃时长＞3min的用户，对齐买量场景提供两种激励方案，开发者可根据自身游戏生命周期、运营特点，选择更契合自己的方案： 【选项一 轻中度激励】：激励1-30天广告流水的40% 【选项二 长线激励】：激励1-180天广告流水的35% 【广告金通用规则】 适用范围：激励广告金支持转给流量主注册主体下的所有小游戏广告主账户（对应小游戏需开通流量主功能），转入后可用于除合约广告外的其他广告投放。 发放时间：激励广告金 T+2 结算发放。 使用时效：每个结算周期发放的广告金，在 365 天内使用，期限内未使用的广告金将失效。 当有多个条件命中同一位用户时，遵循最新的染色判定： 如：用户在9.1日注册，享受1-180天35%注册激励，后续超过45天不活跃，并于11.1日回流，此时注册激励已过61天，还剩119天。但因重新染色为回流用户，则从第1天开始计，享受1-180天35%回流激励 其他说明：以上流量主广告金激励，对遵守法律规定、遵守平台\"公平\"、\"共赢\"原则的所有小游戏生效，如出现以下情形，平台有权收回： 存在侵权、涉赌、色情、欺诈等违规表现，平台有合理理由认为涉嫌违反法律法规的情形。 不遵守 一、原则及相关说明 、 一、原则及相关说明 。 通过诱导欺骗用户增加时长等不当方式，获取或转移广告金的行为。 【特殊计算规则】 ○ 「优选计划游戏」不予配赠广告金，且新注册用户不计为广告金配赠用户； ○ 「创意游戏」计算规则： ■ 现金分成部分： ● 单日广告收入流水200万以内的部分（含本数），开发者可获其中70%现金分成；超过200万的部分（不含本数），可获50%现金分成。 ■ 买注册激励广告金部分： ● 单日广告收入流水200万以内的部分（含本数），予以广告金配赠用户配赠期（第1天-第90天）内产生广告流水20%的广告金； ● 单日广告收入流水超过200万的部分（不含本数），予以30天内（第31天-第90天）广告金配赠用户配赠期内产生广告流水40%（10%）的广告金。 ■ 买回流激励广告金部分： ● 单日广告收入流水200万以内的部分（含本数），予以广告金配赠用户配赠期（第1天-第30天）内产生广告流水20%的广告金； ● 单日广告收入流水超过200万的部分（不含本数），予以广告金配赠用户配赠期（第1天-第30天）内产生广告流水20%的广告金。 注：创意小游戏是指在玩法、美术、剧情、音乐方面拥有高创新性的小游戏，在其名称下方有独有的“创意”标识。点击查看 微信小游戏创意鼓励计划 文档变更日志（1条） 2026 年 10 月 23 日 视频号加热与cps场景的iaa激励政策更新 关于腾讯 规"
+  }
+ ]
+}

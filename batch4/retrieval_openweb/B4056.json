@@ -1,0 +1,51 @@
+{
+ "id": "B4056",
+ "query": "截至 2026 年 12 月 15 日，该学生 12 月 13 日「彻底解决 JEPA」宣称所对应的新论文、代码和权重尚未公开。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-18T09:34:00+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Is JEPA Solved? Junhan Sun's Claim & Open-Source Status",
+   "url": "https://jepasolved.com/",
+   "snippet": "# Is JEPA Solved?"
+  },
+  {
+   "title": "“彻底解决了 JEPA”：一条爆红推文，和它背后四年没解完的题 | Surfing",
+   "url": "https://surfing.salty.vip/zh/posts/20261215-jepa-2026-12-15",
+   "snippet": "December 16, 2026 16 min read"
+  },
+  {
+   "title": "GitHub - hhxpoint/solved-jepa: Tracking the 'solved JEPA' claim (Dec 2026): timeline, screenshots, INTACT/SADL results, paper figures, and the JEPA collapse frontier · GitHub",
+   "url": "https://github.com/hhxpoint/solved-jepa",
+   "snippet": "[Status](https://camo.githubusercontent.com/5d346b0d139e8bcc61501eb47159d6970ae2285f30eb81d86673707383696220/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f7374617475732d747261636b696e672d326561343…) [Updated](https://camo.githubusercontent.com/c065664e5be2ee724a4f4a1b94d1c6058ae87af99d7c"
+  },
+  {
+   "title": "浙大博士生称\"彻底解决 JEPA\":48 小时过去,无论文、无代码…",
+   "url": "https://www.aimodeling.com/news/slug/sun-junhan-jepa-solved-claim-fact-check",
+   "snippet": "# 浙大博士生称\"彻底解决 JEPA\":48 小时过去,无论文、无代码、无复现"
+  },
+  {
+   "title": "Chinese PHD student claims he has solved Yann LeCun’s JEPA AI framework, says he will open-source it - India Today",
+   "url": "https://www.indiatoday.in/technology/story/jepa-ai-breakthrough-claim-junhan-sun-open-source-release-3061848-2026-12-15",
+   "snippet": "Last Updated Dec 15, 2026 17:56 IST"
+  },
+  {
+   "title": "JEPA \"solved\"? What the PhD student has actually published",
+   "url": "https://www.debugbar.com/phd-student-solved-jepa-yann-lecun-what-he-published/",
+   "snippet": "**Key points**"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://jepasolved.com/",
+   "status": 200,
+   "text": "Is JEPA Solved? Junhan Sun's Claim & Open-Source Status Skip to content Is JEPA Solved ? Status The claim Open source? JEPA vs LLM JEPA models Is JEPA Solved? Not yet, as far as the public record shows. On December 13, 2026, Zhejiang University PhD student Junhan Sun posted on X : “I’ve completely solved JEPA. A new era—the multimodal era—is coming. I will open-source it.” Since then, we have found no paper, code, model weights or independent reproduction tied to the claim. This page records the evidence, links every source and shows when we last checked. We don’t judge the claim. Not yet, as far as the public record shows. On Dec 13, 2026, Junhan Sun claimed he had “completely solved JEPA”; since then, no paper, code or independent replication tied to it has appeared. Last checked 12 min ago Last updated 2026-12-17 Current status On December 13, 2026, Junhan Sun, a PhD student at Zhejiang University, posted on X that he had “completely solved JEPA” and would open-source it. Since then, the “solved JEPA” claim, also searched as “JEPA solved”, has drawn wide attention, and the open_solved_jepa repository on GitHub appeared the next day. As of our latest check (checked 12 min ago ), we found no paper, code or model weights tied to the claim, and no independent reproduction of it. This site is an independent tracker: it records what is public and does not judge the claim. Advertisement JEPA solved status board A claim has been made. No paper, code or weights tied to it have been published yet. Claim Made On Dec 13, 2026 ( 4 days ago ) @DavidSunok47 (Junhan Sun) posted: “I’ve completely solved JEPA. A new era—the multimodal era—is coming. I will open-source it.” The post does not link a paper, repo or demo. Original post on X LeCun's reply (👀) checked 12 min ago Paper Not yet No new arXiv or OpenReview paper tied to the claim found. Sun's latest first-author preprints, SADL (Nov 16, 2026) and INTACT (v1 Jul 28, revised Dec 3, 2026), predate the post and are separate works. SADL on arXiv INTACT on arXiv arXiv author search: Junhan Sun checked 12 min ago Code Not yet No new repository or commit tied to the claim found on Sun's GitHub or the ZJU3DV lab account. Latest relevant commits: SADL (Nov 23, 2026) and INTACT-JEPA (Dec 1, 2026). github.com/DavidSunok github.com/zju3dv/SADL github.com/zju3dv/INTACT-JEPA checked 12 min ago Weights Not yet No model checkpoints tied to the claim found on Hugging Face or GitHub releases. His only Hugging Face model, DavidSunok/SADL, was created Nov 19, 2026. huggingface.co/DavidSunok DavidSunok/SADL model page checked 12 min ago Independent reproduction Not yet No third party has published a reproduction or independent evaluation of the claim that we could find. There is nothing public to reproduce yet. AInvest: “The JEPA ‘Breakthrough’ Has No Code” (Dec 14, 2026) checked 12 min ago Status reflects only what we could verify from public primary sources at the last check. 'Not yet' means we looked and found nothing, not"
+  },
+  {
+   "url": "https://surfing.salty.vip/zh/posts/20261215-jepa-2026-12-15",
+   "status": 200,
+   "text": "“彻底解决了 JEPA”：一条爆红推文，和它背后四年没解完的题 | Surfing ) --> Searching... No results found 首页 文章 项目展示 速查表 文档 关于 🇨🇳 🇺🇸 English 🇨🇳 中文 🇯🇵 日本語 Loading... Loading... 登出 Signing you in... Robin Min December 15, 2026 “彻底解决了 JEPA”：一条爆红推文，和它背后四年没解完的题 一条“I've completely solved JEPA”的爆红推文，讲清 JEPA 是什么、四年卡在表征坍缩、今天能核验什么。 jepa lecun 2026 年 12 月 13 日 14:39 UTC，浙江大学计算机学院一年级博士生孙俊涵（X 账号 @DavidSunok47 ）发帖：“I’ve completely solved JEPA. A new era—the multimodal era—is coming. I will open-source it.” 截至 12 月 15 日 18:40 UTC，这三行英文的互动数据是：1050 万浏览、3.15 万赞、3383 条回复、2099 条引用、15201 次书签，另有约 5100 次转发。发帖当天，图灵奖得主 Yann LeCun 在原帖评论区回了一个 👀，这条回复自己拿到 7556 个赞、62.9 万浏览。LeCun 已经和作者有过两次互动：7 月给作者的 INTACT 点过赞，11 月给 SADL 回过 “Nice”。到发稿为止，他没有对 “solved JEPA” 做任何技术性回应。 增长速度可以量化：12 月 14 日，英文科技媒体 ToolAI 记录的数据还是 “341K views and 4.2K likes”，一天之后涨到 1050 万。媒体跟进同样快：Digg 在发帖当天收录，新浪财经 12 月 14 日的标题是《浙大博一学生称彻底攻克 JEPA！Yann LeCun 回应》，凤凰网同日问“世界模型迎来突破？”，India Today 在 12 月 15 日发了英文报道。 据今日头条号“赛博山人”转述，发帖约 40 分钟后，作者在评论区补了一句“真正的 AI 革命要来了，大语言模型确实走错了路”；这句补充在原帖线程页未能直接核到，引用需带转述来源。 作者本人有可查的履历：本科毕业于浙江大学竺可桢学院，导师是浙大章国锋与清华赵昊，曾在微软亚洲研究院和腾讯优图实习。他的个人主页仍写着 first-year PhD at ZJU，列出的公开成果是 INTACT、SADL、CLEAR-LeWM 三项。 12 月 14 日，中文 AI 博主 Roland.W（ @rwayne ）的引用转推（12.6 万浏览）把解读推到顶点：“彻底解决 JEPA，意味着人工智能将跨越’语言符号概率拟合’的阶段，获得类似生物的物理直觉、因果推演与自主规划能力。“这条热帖本身拿到 1919 个赞、1544 次书签，列出 5 条”恐怖之处“，从“打破文本数据墙”到“克服自回归模型的误差累积”，结尾是“如果这是真的，AGI 或许才能说真的来了”。它是社区观点，不能当技术依据用。评论区有人回 “我也完成了 JIBA”，新浪财经的报道标题把这件事比作 “AI 圈的室温超导”。室温超导那次反复出现的问题是热度先于验证，这件事眼下正处在同一个阶段。 本文回答三个问题：JEPA 是什么，它卡在哪，今天能核验什么。 JEPA 是什么 你在客厅玩皮球。球滚到沙发后面，看不见了。你心里会想：它会撞到沙发腿，然后弹回来。你不用在脑子里画出球每一秒的样子，不用画地毯的毛、窗外的光，只猜一件事：接下来会发生什么。 JEPA 就是一台只猜要点、不画细节的机器。 翻译器（编码器）：把看到的东西写成一张小纸条，只写要点，比如“红球，在往右滚”。 猜的人（预测器）：看了现在的小纸条，写下下一步的小纸条。 对答案：把猜的纸条和真实下一步的纸条比一比，差得越少越好。 小纸条就是论文里的表征（representation）。JEPA 不在像素上对答案，只在纸条上对答案。 JEPA 出自 LeCun 2022 年 6 月 27 日的论文《 A Path Towards Autonomous Machine Intelligence 》。原文定义只有一句： “The JEPA is non-generative in that it does not actually predict y, but predicts the representation of y, sy from that of x, sx.” 它不预测 y 本身，只预测 y 的表征。同一篇论文还有一句更直白的补充：“It merely capture the dependencies between x and y without explicitly generating predictions of y.” 结构上是两个编码器加一个预测器。两个编码器可以属于不同模态，比如一个看视频、一个听音频，论文明确不要求它们共享参数。预测器从 s_x 出发预测 s_y，可以带一个潜变量 z，用来吸收 x 里存在、但无法从 x 推出的因素： flowchart TB x[\"x：看到的东西\"] --> Ex[\"编码器 Enc_x\"] Ex --> sx[\"s_x：现在的小纸条\"] y[\"y：接下来真实发生的事\"] --> Ey[\"编码器 Enc_y\"] Ey --> sy[\"s_y：真实的小纸条\"] sx --> P[\"预测器 Pred(s_x, z)\"] P --> shy[\"ŝ_y：猜的小纸条\"] shy --> E[\"E = D(s_y, ŝ_y)\"] sy --> E 图 1：JEPA 的结构。编码器把输入变成小纸条，预测器从现在的小纸条猜下一步的小纸条，损失是两张小纸条的距离。 用一个例子落地：给模型看一段视频的前半段，自回归模型要逐帧生成后半段的每个像素，JEPA 只要求后半段的表征落在预测器给出的位置附近，一株草被风吹动的具体形状不进损失函数。 训练能量就是表征空间里的预测误差 E = D(s_y, Pred(s_x, z))。与生成式模型的差别在损失函数：扩散模型和自回归模型要重建输入的每个细节，包括草叶怎么摆动这类不可预测的部分；JEPA 只在抽象表征里做预测，把不可预测的细节留在损失之外。代价同样明确：它没有解码器，无法直接采样出一张画面，产出是表征、能量评估和隐空间里的规划。 在 LeCun 的完整设计里，自主智能体由 perception、world model、cost（含不可训练的 intrinsic cost 和可训练的 critic）、actor 和 short-term memory 组成。JEPA 承担 world model 的候选实现，在表征空间预测未来；Mode-1 对应感知直接出动作的快速反应，Mode-2 对应借 world model 和 cost 做规划的慢推理。2022 年论文标题里的 autonomous mach"
+  }
+ ]
+}

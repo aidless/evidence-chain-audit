@@ -1,0 +1,51 @@
+{
+ "id": "B4049",
+ "query": "有人扫描了 100 多亿个签名，算出了约 41 万个私钥。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-18T09:33:53+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Weak signature nonces exposed 410,566 keys, $6.6M",
+   "url": "https://cryptowatchdesk.com/news/researchers-recover-410566-private-keys-weak-signature-nonces-10-billion-signatures-678-bitcoin-taproot-keys-6-6-million-ndss-2027",
+   "snippet": "News 15 December 2026"
+  },
+  {
+   "title": "比特币(BTC)私钥:德国团队恢复410,566个 - COINOTAG",
+   "url": "https://cn.coinotag.com/german-researchers-recover-410566-bitcoin-private-keys-5",
+   "snippet": "3. 德国研究团队恢复410,566个比特币(BTC)私钥"
+  },
+  {
+   "title": "Researchers recover 410,566 private keys from flawed signatures, including 678 Bitcoin Taproot keys that held about 103 BTC | SeedCrypt Blog",
+   "url": "https://seedcrypt.app/blog/weak-nonce-study-410566-private-keys-103-btc-taproot-cardano-solana",
+   "snippet": "# Researchers recover 410,566 private keys from flawed signatures, including 678 Bitcoin Taproot keys that held about 103 BTC"
+  },
+  {
+   "title": "Researchers Recover 410,566 Private Keys Worth $6.6 Million From 10 Billion Signatures, 98% in Bitcoin ($BTC) Taproot Wallets | MABOnChain",
+   "url": "https://mabonchain.com/news/weak-nonce-study-recovers-410566-private-keys-6-6-million-bitcoin-taproot/",
+   "snippet": "_Published December 15, 2026, 11:30 AM PKT. Based on the research paper \"Harvesting Private Keys at Internet Scale\" posted to arXiv on December 11, 2026, and reporting by BlockBeats on December 15, 2026._"
+  },
+  {
+   "title": "Bitcoin (BTC) Private Keys: German Team Recovers 410,566 - COINOTAG",
+   "url": "https://en.coinotag.com/german-researchers-recover-410566-bitcoin-private-keys",
+   "snippet": "Thursday, December 17, 2026"
+  },
+  {
+   "title": "研究人员从超 100 亿条数字签名中恢复 41 万个私钥，涉及 660 万美元加密资产",
+   "url": "https://www.techflowpost.com/newsletter/149800/researchers-recover-410000-private-keys-from-10b-signatures-6-6m-crypto",
+   "snippet": "---"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://cryptowatchdesk.com/news/researchers-recover-410566-private-keys-weak-signature-nonces-10-billion-signatures-678-bitcoin-taproot-keys-6-6-million-ndss-2027",
+   "status": 200,
+   "text": "Weak signature nonces exposed 410,566 keys, $6.6M Skip to content Markets BTC 45,306.85 ▲ 1.57% up ETH 1,451.28 ▲ 5.16% up SOL 56.38 ▲ 3.35% up XRP 0.7731 ▲ 5.04% up BNB 439.10 ▲ 1.50% up Friday, 18 December 2026 Independent crypto journalism Crypto Watch Desk Subscribe Crypto Watch Desk Front page Bitcoin Ethereum Altcoins DeFi Guides Authors About Subscribe Search news and guides Search Front page Bitcoin Ethereum Altcoins DeFi Guides Authors About Contact Newsletter Saved articles News 15 December 2026 Study recovers 410,566 private keys from weak signature nonces A paper accepted at NDSS 2027 analysed more than 10 billion ECDSA, Schnorr and EdDSA signatures and recovered 410,566 private keys, holding about $6.6 million at the researchers' cut-off dates. Almost all of the value sat in 678 Bitcoin Taproot keys. The authors say two reports about wallets linked to a major exchange were closed as duplicates and the funds stayed in the vulnerable wallets. Dalia Haddadin 3 min read Listen Share SECURITY A signature proves you hold a key. Some of them also give the key away. Researchers who analysed more than 10 billion digital signatures say they recovered 410,566 private keys because the signatures used weak or reused “nonces”, the one-time secret numbers each signature needs. The keys held about $6.6 million at the researchers’ cut-off dates, according to their paper on arXiv , accepted at the NDSS 2027 security conference. What the paper found A nonce must be unpredictable and never reused. If it is not, anyone can work back from the signature to the private key. The team checked ECDSA, Schnorr and EdDSA signatures from blockchains and internet security protocols. It recovered 4,880 ECDSA keys, 678 Schnorr keys and 405,008 EdDSA keys. The recovered blockchain keys controlled $6,581,570 in total, the authors say. Almost all of that sat in one place. Bitcoin’s Taproot signatures, which use Schnorr, yielded 678 recoverable keys, about 98% of the funds. Their wallets held about 102.8 BTC at the paper’s cut-off. Each key had a nonce whose last six bits were zero, and each could be recovered from about 52 signatures. The biased signatures date back to 2022. Bitcoin’s Taproot standard specifies how to generate these nonces safely, and the authors say it should have prevented a bias like this. Where the keys were Most of the 410,566 keys were not valuable. The largest share came from nonce reuse across keys in a single transaction, on Cardano and Solana. On Cardano the authors recovered 394,567 keys across at least 779 wallets, and say those keys control only negligible funds as of 19 August. On Solana they recovered 2,876 keys. There they found signs the weakness was exploited: in a sample, 96.5% of recoverable keys made their last transaction in June 2026, against 0.5% of keys that could not yet be recovered. Bitcoin, Ethereum and network protocols such as DNSSEC, which signs internet domain records, also gave up keys. What the researchers said about d"
+  },
+  {
+   "url": "https://cn.coinotag.com/german-researchers-recover-410566-bitcoin-private-keys-5",
+   "status": 200,
+   "text": "比特币(BTC)私钥:德国团队恢复410,566个 - COINOTAG 新闻 新闻 影响价格的加密货币与TradFi新闻、快讯和专题页面。 全部新闻 资讯流 最新新闻 最新新闻与深度解读 快讯 简短的突发消息 TradFi 新闻 股票、大宗商品与宏观动态 新闻稿 企业与项目公告 News Trading 新 面向交易者的 WebSocket 实时新闻流 专题 比特币 以太坊 山寨币 XRP 索拉纳 TradFi 监管 ETF 稳定币 所有主题 关注 RSS 订阅 在阅读器中获取全部新闻 Telegram COINOTAG Telegram 频道 X COINOTAG X 账号 市场 市场 加密货币与TradFi价格、期货及期权数据。 加密货币 加密货币 爆仓数据 新 被强制平仓的多空仓位 Hyperliquid 巨鲸追踪 新 盈利最高的交易员及其持仓 pump.fun 盈利钱包排行榜 新 盈利最高的迷因币钱包 加密货币ETF资金流向 新 比特币现货ETF的资金净流入与净流出 稳定币供应量 新 主要稳定币的流通供应量与铸造和销毁 财经日历 新 影响比特币的宏观数据公布时间 加密货币 按市值排序的价格列表 比特币期货 期货价格与资金费率 Data API & MCP 新 面向应用与 AI 智能体的新闻及支撑/阻力数据（API + MCP） 现货价格 BTC ETH SOL XRP BNB TradFi TradFi 股票、大宗商品与指数，全天候 热门 NVDA TSLA 黄金 SPY COIN 期权 新 加密货币期权数据 最大痛点、看跌/看涨比率、未平仓合约、到期日历 比特币期权数据 到期、最大痛点与期权墙 各币种期权 BTC ETH SOL XRP DOGE BNB 分析 分析 支撑与阻力位、指标与综合信号：加密货币、TradFi与期权。 技术分析 技术分析 加密货币技术分析 币种列表的综合信号 TradFi 技术分析 股票、大宗商品与指数价位 币种分析 比特币技术分析 价位、指标与情景 以太坊技术分析 支撑阻力与指标摘要 其他币种 SOL XRP BNB DOGE 期权关键价位 新 比特币期权关键价位 看跌与看涨期权墙、最大痛点 以太坊期权关键价位 看跌与看涨期权墙、最大痛点 全部加密货币期权数据 学习 学习 关于选择交易所、交易手续费和加密术语的指南与词汇表。 所有指南 指南 最佳加密货币交易所 手续费、安全性与产品对比 交易所手续费计算器 计算您的交易手续费 词汇表 词汇表 加密与市场术语大全 加密货币期权是什么？ 期权基础知识与示例 期权术语 新 最大痛点 看跌/看涨比率 未平仓合约 期权到期 隐含波动率 最新期权数据 公司 关于我们 编辑团队 编辑政策 学术引用 联系我们 News Trading 新 Data API & MCP 新 Advertise 手续费优惠服务台 CN CN 中文 EN English TR Türkçe JP 日本語 AR العربية KR 한국어 加密货币行情 24小时 BTC ETH BNB SOL XRP TradFi行情 24小时 NVD NVDA TSL TSLA XAU SPY SPY COI COIN 首页 德国研究团队恢复410,566个比特币(BTC)私钥 德国研究团队恢复410,566个比特币(BTC)私钥 2026-12-17 COINOTAG 德国弗劳恩霍夫信息安全技术研究所(SIT)与波鸿鲁尔大学的6名研究人员,通过分析公开的数字签名,还原了410,566把比特币及其他数字资产的私钥,整个过程没有动用量子计算机,这意味着缺陷存在于日常使用的签名软件中,而不是某个遥不可及的攻击场景。研究团队于12月11日把论文发布到arXiv预印本平台,这项针对易受攻击随机数的研究覆盖了10,696,664,061笔签名,结论建立在海量样本之上,并非个案。这项工作并没有破解保护比特币的椭圆曲线密码学,被利用的是签名软件生成一次性数值随机数的方式。随机数在每一次签名时都必须不可预测;一旦重复使用同一个值,或者按照某种固定模式生成,仅凭公开可见的签名就… 本文首发于 COINOTAG： https://cn.coinotag.com/german-researchers-recover-410566-bitcoin-private-keys-5 阅读全文 全文及全部数据可通过 API 供软件调用： COINOTAG 数据 API 首页 新闻 市场 分析 学习 我的 COINOTAG 是一家发布影响价格的加密货币新闻的独立媒体网络。 COINOTAG LLC · Shams Business Center, Sharjah, 839, UAE 注册媒体机构；我们的内容遵循公正的编辑标准。 新闻 新闻 快讯 比特币新闻 以太坊新闻 山寨币新闻 TradFi 新闻 新闻稿 所有主题 News Trading 新 市场与工具 爆仓数据 新 Hyperliquid 巨鲸追踪 新 pump.fun 盈利钱包排行榜 新 加密货币ETF资金流向 新 稳定币供应量 新 财经日历 新 加密货币 TradFi 期权数据 新 比特币期权 以太坊期权 技术分析 加密货币技术分析 TradFi 技术分析 Data API & MCP 新 学习 指南 最佳加密货币交易所 交易所手续费计算器 词汇表 加密货币期权是什么？ 公司 关于我们 学术引用 联系我们 作者 服务条款 隐私政策 编辑政策 道德准则 更正政策 刊头信息 Advertise 网站地图 关注我们 X Telegram YouTube Instagram Facebook LinkedIn RSS 订阅 语言 / Language: CN CN 中文 EN English TR Türkçe JP 日本語 AR العربية KR 한국어 © 2026 COINOTAG. 保留所有权利。 COINOTAG 不提供金融咨询服务。本网站的所有内容仅供参考，不应被视为投资建议。加密货币投资具有高风险。 联系我们：contact@coinotag.com"
+  }
+ ]
+}

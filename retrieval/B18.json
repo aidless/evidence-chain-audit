@@ -1,0 +1,25 @@
+{
+ "id": "B18",
+ "query": "25 年底 MCP 和 Skill 火起来的时候，主流做法是给传统软件修管道。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D028",
+   "url": "https://blog.modelcontextprotocol.io/posts/mcp-turns-two/",
+   "score": 38.534,
+   "excerpt": "g the people who helped us build it and everyone building with it. Nov 24, 2026 10 min read David Soria Parra Co-creator of MCP, Lead Maintainer Den Delimarsky Lead Maintainer On this page Open from the start The year of the builder By the builders, for the builders It’s always about the people This week, our little open-source project, the Model Context Protocol (MCP), turns two years old . And what better way to mark this occasion than by celebrating the people who helped us build it and everyone building with it. When MCP first launched, we could not have imagined how creative and ambitious the community would get with it, or how many people would jump in to help make it become what it is today. Developers have been showing up since the very first day the project landed on GitHub, and we’ve had more than 2,500 unique contributors since then. As we’re heading into our third year, it’s worth looking back at some of the highlights since that fateful November of 2024. MCP milestones and spec releases from November 2024 to November 2026 Open from the start # MCP began in the summer of 2024, when David Soria Parra pitched Justin Spahr-Summers on an open protocol for connecting AI applications to tools and data. Justin was on board right away, and the two of them spent the next few months building it . On November 25, Anthropic open-sourced the Model Context Protocol . It didn’t ta"
+  },
+  {
+   "doc_id": "D063",
+   "url": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills",
+   "score": 31.338,
+   "excerpt": "GitHub - brycewang-stanford/Auto-Empirical-Research-Skills: 🔬 Agent skills for reproducible empirical research in 8 social sciences: 1,100+ skills in 78 audited collections, plus a map of 23,000+ skills in 119 repos. | 实证研究 AI Agent 技能库：78 个合集、1,100+ 个 skill，另附 119 个仓库、23,000+ skill 的生态地图。-- By CoPaper.AI from Stanford REAP, the team behind StatsPAI. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security "
+  },
+  {
+   "doc_id": "D029",
+   "url": "https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation",
+   "score": 26.408,
+   "excerpt": "Donating MCP to the Agentic AI Foundation \\ Anthropic Skip to main content News Research Policy Commitments Company Try Claude 01 Model Context Protocol Donating the Model Context Protocol and establishing the Agentic AI Foundation 01 Model Context Protocol 02 The Linux Foundation and the Agentic AI Foundation 03 Donating the Model Context Protocol 04 The future of MCP Published Dec 9, 2025 Category Announcements Topics Model Context Protocol Open source Partnerships Agents Tool use See more... Related articles Product Oct 22, 2026 Donating Agent Skills to the Agentic AI Foundation View more Today, we’re donating the Model Context Protocol (MCP) to the Agentic AI Foundation (AAIF), a directed fund under the Linux Foundation , co-founded by Anthropic, Block and OpenAI, with support from Google, Microsoft, Amazon Web Services (AWS), Cloudflare, and Bloomberg. Model Context Protocol One year ago, we introduced MCP as a universal, open standard for connecting AI applications to external systems. Since then, MCP has achieved incredible adoption: Across the ecosystem: There are now more than 10,000 active public MCP servers, covering everything from developer tools to Fortune 500 deployments; Across platforms: MCP has been adopted by ChatGPT, Cursor, Gemini, Microsoft Copilot, Visual Studio Code, and other popular AI products; Across infrastructure: Enterprise-grade infrastructure no"
+  }
+ ]
+}

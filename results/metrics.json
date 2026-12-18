@@ -1,0 +1,466 @@
+{
+ "llm_only": {
+  "n": 141,
+  "parse_fail": 0,
+  "parse_rate": 1.0,
+  "verdict_accuracy": 0.18439716312056736,
+  "condition_recall": 0.44680851063829785,
+  "condition_recall_qualified": 0.3269230769230769,
+  "condition_recall_strict": 0.3723404255319149,
+  "condition_recall_qualified_strict": 0.2692307692307692,
+  "condition_total": 94,
+  "evidence_url_valid_rate": 0.9375,
+  "evidence_url_primary_rate": 0.8,
+  "claims_with_evidence_url": 0.06382978723404255,
+  "claims_with_valid_evidence_url": 0.06382978723404255,
+  "evidence_urls_total": 16,
+  "gold_url_recall": 0.02459016393442623,
+  "misjudgment": {
+   "overreject_supported": 44,
+   "overreject_qualified": 48,
+   "uncertainty_mismatch": 17,
+   "correct": 26,
+   "false_supported": 5,
+   "miss_condition": 1
+  },
+  "verdict_confusion": {
+   "supported->unverifiable": 36,
+   "qualified->unverifiable": 45,
+   "unsupported->unverifiable": 16,
+   "qualified->qualified": 3,
+   "unsupported->qualified": 3,
+   "qualified->unsupported": 3,
+   "supported->unsupported": 2,
+   "supported->supported": 3,
+   "supported->qualified": 6,
+   "qualified->supported": 1,
+   "unsupported->unsupported": 6,
+   "unverifiable->qualified": 2,
+   "unverifiable->unverifiable": 14,
+   "unverifiable->unsupported": 1
+  },
+  "err_by_amp": {
+   "absolute_overclaim": {
+    "n": 12,
+    "wrong": 7,
+    "wrong_rate": 0.5833333333333334
+   },
+   "anecdote_generalization": {
+    "n": 1,
+    "wrong": 1,
+    "wrong_rate": 1.0
+   },
+   "attribution_mismatch": {
+    "n": 8,
+    "wrong": 7,
+    "wrong_rate": 0.875
+   },
+   "base_rate_neglect": {
+    "n": 2,
+    "wrong": 2,
+    "wrong_rate": 1.0
+   },
+   "condition_omission": {
+    "n": 35,
+    "wrong": 33,
+    "wrong_rate": 0.9428571428571428
+   },
+   "definition_stretch": {
+    "n": 9,
+    "wrong": 8,
+    "wrong_rate": 0.8888888888888888
+   },
+   "evidence_substitution": {
+    "n": 19,
+    "wrong": 15,
+    "wrong_rate": 0.7894736842105263
+   },
+   "feasibility_omission": {
+    "n": 4,
+    "wrong": 4,
+    "wrong_rate": 1.0
+   },
+   "protocol_mismatch": {
+    "n": 3,
+    "wrong": 3,
+    "wrong_rate": 1.0
+   },
+   "temporal_misrepresentation": {
+    "n": 5,
+    "wrong": 5,
+    "wrong_rate": 1.0
+   },
+   "unsourced": {
+    "n": 21,
+    "wrong": 7,
+    "wrong_rate": 0.3333333333333333
+   }
+  },
+  "ci95": {
+   "verdict_accuracy": [
+    0.1104,
+    0.2761
+   ],
+   "condition_recall": [
+    0.3407,
+    0.5556
+   ],
+   "condition_recall_qualified": [
+    0.2093,
+    0.4545
+   ],
+   "evidence_url_valid_rate": [
+    0.8,
+    1.0
+   ],
+   "claims_with_valid_evidence_url": [
+    0.0253,
+    0.1102
+   ],
+   "gold_url_recall": [
+    0.0,
+    0.0513
+   ]
+  }
+ },
+ "retrieval": {
+  "n": 141,
+  "parse_fail": 0,
+  "parse_rate": 1.0,
+  "verdict_accuracy": 0.28368794326241137,
+  "condition_recall": 0.46808510638297873,
+  "condition_recall_qualified": 0.38461538461538464,
+  "condition_recall_strict": 0.4148936170212766,
+  "condition_recall_qualified_strict": 0.34615384615384615,
+  "condition_total": 94,
+  "evidence_url_valid_rate": 1.0,
+  "evidence_url_primary_rate": 0.7615894039735099,
+  "claims_with_evidence_url": 0.6382978723404256,
+  "claims_with_valid_evidence_url": 0.6382978723404256,
+  "evidence_urls_total": 151,
+  "gold_url_recall": 0.5081967213114754,
+  "misjudgment": {
+   "correct": 40,
+   "overreject_supported": 43,
+   "overreject_qualified": 36,
+   "uncertainty_mismatch": 18,
+   "miss_condition": 2,
+   "false_supported": 2
+  },
+  "verdict_confusion": {
+   "supported->supported": 4,
+   "supported->qualified": 11,
+   "qualified->unverifiable": 25,
+   "supported->unverifiable": 30,
+   "qualified->qualified": 14,
+   "unsupported->unverifiable": 16,
+   "unsupported->unsupported": 7,
+   "qualified->unsupported": 11,
+   "supported->unsupported": 2,
+   "qualified->supported": 2,
+   "unsupported->qualified": 2,
+   "unverifiable->unverifiable": 15,
+   "unverifiable->unsupported": 2
+  },
+  "err_by_amp": {
+   "absolute_overclaim": {
+    "n": 12,
+    "wrong": 7,
+    "wrong_rate": 0.5833333333333334
+   },
+   "anecdote_generalization": {
+    "n": 1,
+    "wrong": 1,
+    "wrong_rate": 1.0
+   },
+   "attribution_mismatch": {
+    "n": 8,
+    "wrong": 5,
+    "wrong_rate": 0.625
+   },
+   "base_rate_neglect": {
+    "n": 2,
+    "wrong": 1,
+    "wrong_rate": 0.5
+   },
+   "condition_omission": {
+    "n": 35,
+    "wrong": 23,
+    "wrong_rate": 0.6571428571428571
+   },
+   "definition_stretch": {
+    "n": 9,
+    "wrong": 7,
+    "wrong_rate": 0.7777777777777778
+   },
+   "evidence_substitution": {
+    "n": 19,
+    "wrong": 12,
+    "wrong_rate": 0.631578947368421
+   },
+   "feasibility_omission": {
+    "n": 4,
+    "wrong": 3,
+    "wrong_rate": 0.75
+   },
+   "protocol_mismatch": {
+    "n": 3,
+    "wrong": 2,
+    "wrong_rate": 0.6666666666666666
+   },
+   "temporal_misrepresentation": {
+    "n": 5,
+    "wrong": 4,
+    "wrong_rate": 0.8
+   },
+   "unsourced": {
+    "n": 21,
+    "wrong": 7,
+    "wrong_rate": 0.3333333333333333
+   }
+  },
+  "ci95": {
+   "verdict_accuracy": [
+    0.2074,
+    0.3689
+   ],
+   "condition_recall": [
+    0.3854,
+    0.5579
+   ],
+   "condition_recall_qualified": [
+    0.2456,
+    0.5556
+   ],
+   "evidence_url_valid_rate": [
+    1.0,
+    1.0
+   ],
+   "claims_with_valid_evidence_url": [
+    0.5256,
+    0.7397
+   ],
+   "gold_url_recall": [
+    0.3701,
+    0.6371
+   ]
+  }
+ },
+ "retrieval_openweb": {
+  "n": 141,
+  "parse_fail": 0,
+  "parse_rate": 1.0,
+  "verdict_accuracy": 0.40425531914893614,
+  "condition_recall": 0.5212765957446809,
+  "condition_recall_qualified": 0.5576923076923077,
+  "condition_recall_strict": 0.4574468085106383,
+  "condition_recall_qualified_strict": 0.46153846153846156,
+  "condition_total": 94,
+  "evidence_url_valid_rate": 0.9481481481481482,
+  "evidence_url_primary_rate": 0.25390625,
+  "claims_with_evidence_url": 0.9432624113475178,
+  "claims_with_valid_evidence_url": 0.9361702127659575,
+  "evidence_urls_total": 270,
+  "gold_url_recall": 0.1557377049180328,
+  "misjudgment": {
+   "overreject_supported": 36,
+   "correct": 57,
+   "overreject_qualified": 20,
+   "miss_condition": 3,
+   "false_supported": 12,
+   "uncertainty_mismatch": 13
+  },
+  "verdict_confusion": {
+   "supported->qualified": 18,
+   "supported->supported": 11,
+   "qualified->qualified": 29,
+   "qualified->unsupported": 14,
+   "unsupported->unsupported": 12,
+   "qualified->unverifiable": 6,
+   "supported->unsupported": 3,
+   "supported->unverifiable": 15,
+   "qualified->supported": 3,
+   "unverifiable->unverifiable": 5,
+   "unverifiable->qualified": 4,
+   "unsupported->unverifiable": 6,
+   "unverifiable->unsupported": 7,
+   "unsupported->qualified": 7,
+   "unverifiable->supported": 1
+  },
+  "err_by_amp": {
+   "absolute_overclaim": {
+    "n": 12,
+    "wrong": 6,
+    "wrong_rate": 0.5
+   },
+   "anecdote_generalization": {
+    "n": 1,
+    "wrong": 1,
+    "wrong_rate": 1.0
+   },
+   "attribution_mismatch": {
+    "n": 8,
+    "wrong": 5,
+    "wrong_rate": 0.625
+   },
+   "base_rate_neglect": {
+    "n": 2,
+    "wrong": 1,
+    "wrong_rate": 0.5
+   },
+   "condition_omission": {
+    "n": 35,
+    "wrong": 14,
+    "wrong_rate": 0.4
+   },
+   "definition_stretch": {
+    "n": 9,
+    "wrong": 4,
+    "wrong_rate": 0.4444444444444444
+   },
+   "evidence_substitution": {
+    "n": 19,
+    "wrong": 10,
+    "wrong_rate": 0.5263157894736842
+   },
+   "feasibility_omission": {
+    "n": 4,
+    "wrong": 2,
+    "wrong_rate": 0.5
+   },
+   "protocol_mismatch": {
+    "n": 3,
+    "wrong": 2,
+    "wrong_rate": 0.6666666666666666
+   },
+   "temporal_misrepresentation": {
+    "n": 5,
+    "wrong": 2,
+    "wrong_rate": 0.4
+   },
+   "unsourced": {
+    "n": 21,
+    "wrong": 12,
+    "wrong_rate": 0.5714285714285714
+   }
+  },
+  "ci95": {
+   "verdict_accuracy": [
+    0.3205,
+    0.4968
+   ],
+   "condition_recall": [
+    0.4091,
+    0.6337
+   ],
+   "condition_recall_qualified": [
+    0.4255,
+    0.7018
+   ],
+   "evidence_url_valid_rate": [
+    0.9146,
+    0.9776
+   ],
+   "claims_with_valid_evidence_url": [
+    0.8839,
+    0.9831
+   ],
+   "gold_url_recall": [
+    0.0744,
+    0.2422
+   ]
+  }
+ },
+ "paired_diffs": {
+  "retrieval-llm_only": {
+   "verdict_accuracy": [
+    0.0156,
+    0.1745
+   ],
+   "condition_recall": [
+    -0.0784,
+    0.1111
+   ],
+   "condition_recall_qualified": [
+    -0.0968,
+    0.2143
+   ],
+   "condition_recall_strict": [
+    -0.0652,
+    0.1354
+   ],
+   "condition_recall_qualified_strict": [
+    -0.0612,
+    0.2182
+   ],
+   "claims_with_valid_evidence_url": [
+    0.4677,
+    0.6788
+   ],
+   "gold_url_recall": [
+    0.35,
+    0.6204
+   ]
+  },
+  "retrieval_openweb-llm_only": {
+   "verdict_accuracy": [
+    0.1061,
+    0.3306
+   ],
+   "condition_recall": [
+    -0.0337,
+    0.1778
+   ],
+   "condition_recall_qualified": [
+    0.1017,
+    0.3462
+   ],
+   "condition_recall_strict": [
+    -0.0115,
+    0.1839
+   ],
+   "condition_recall_qualified_strict": [
+    0.0851,
+    0.2982
+   ],
+   "claims_with_valid_evidence_url": [
+    0.806,
+    0.9318
+   ],
+   "gold_url_recall": [
+    0.0438,
+    0.2273
+   ]
+  },
+  "retrieval_openweb-retrieval": {
+   "verdict_accuracy": [
+    0.0204,
+    0.218
+   ],
+   "condition_recall": [
+    -0.0543,
+    0.1667
+   ],
+   "condition_recall_qualified": [
+    0.04,
+    0.3111
+   ],
+   "condition_recall_strict": [
+    -0.0632,
+    0.1573
+   ],
+   "condition_recall_qualified_strict": [
+    0.0,
+    0.2619
+   ],
+   "claims_with_valid_evidence_url": [
+    0.2069,
+    0.3937
+   ],
+   "gold_url_recall": [
+    -0.4758,
+    -0.2441
+   ]
+  }
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "id": "C07",
+ "query": "MalwareTech「刚被一款木马惊到」（新近发布的事件）。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T14:20:44+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "New Mac malware hides your browser from you while hackers use it | Malwarebytes",
+   "url": "https://www.malwarebytes.com/blog/threat-intel/2026/12/new-mac-malware-hides-your-browser-from-you-while-hackers-use-it?source=iterable",
+   "snippet": "# New Mac malware hides your browser from you while hackers use it"
+  },
+  {
+   "title": "hal-assistant npm Malware Reads Your Files",
+   "url": "https://jvcodes.com/hal-assistant-npm-malware-reads-your-files/",
+   "snippet": "# hal-assistant npm Malware Lets a Server Read Your Files"
+  },
+  {
+   "title": "2.6 万次虚假 Commit 伪造明星项目：针对 Cursor/Cline 用户的 Beretta 木马攻击链复盘 | CN-SEC 中文网",
+   "url": "https://cn-sec.com/archives/5652824.html",
+   "snippet": "# 2\\.6 万次虚假 Commit 伪造明星项目：针对 Cursor/Cline 用户的 Beretta 木马攻击链复盘"
+  },
+  {
+   "title": "AI-Assisted RatHat Malware Uses Google Gemini to Help Take Over Android Phones",
+   "url": "https://www.nlcyber.com/all/news/13f931b9-35ad-481f-adac-8c9df0934be4",
+   "snippet": "gbhackers.com · 14 december 2026"
+  },
+  {
+   "title": "Google uncovers China‑linked PLUME CASTLE malware that evades Citrix NetScaler updates — TechBeacon",
+   "url": "https://techbeacon.net/article/google-china-linked-plume-castle-hackers-deploy-update-resistant-malware",
+   "snippet": "# Google uncovers China‑linked PLUME CASTLE malware that evades Citrix NetScaler updates"
+  },
+  {
+   "title": "Iran-linked Turntag malware hit 100+ US water utilities, likely AI-coded",
+   "url": "https://headflash.news/security/2026-12-14-daily-newsletter/",
+   "snippet": "[← HeadFlash Security](https://headflash.news/security/)"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.malwarebytes.com/blog/threat-intel/2026/12/new-mac-malware-hides-your-browser-from-you-while-hackers-use-it?source=iterable",
+   "status": 200,
+   "text": "New Mac malware hides your browser from you while hackers use it | Malwarebytes Skip to content Search Search Malwarebytes.com Search for: Sign In Sign in Activate subscription > Add devices or upgrade > Renew subscription > Secure Hub > Don’t have an account? Sign up > Sign In Products < Products Solutions Premium security antivirus Privacy VPN Identity Theft Protection Personal Data Remover Mobile security for iOS and Android Looking for small business protection? Visit Teams Free device cleaners Malware and virus remover AdwCleaner Antivirus trial Free identity and personal data scanners Digital footprint scanner Personal data scanner Free scam and ad blockers Scam Guard Scam number check Scam link check Browser Guard See all free tools Pricing Partners About Company About Malwarebytes Why Malwarebytes? Jobs Newsroom Resources < Resources Cybersecurity News Malwarebytes Blog Threat Center Lock & Code podcast Cybersecurity Basics What is Malware? What is Antivirus? What is Phishing? See all topics Research reports Modern Love in the Digital Age Mobile Scam Report How AI is reshaping trust, identity, and scams Small Business Learning Hub Small business news Upcoming Webinars See all resources Help < Help Malwarebytes Help Center Community Forums Free Download Search Search Search Malwarebytes.com Search for: News , Threat Intel New Mac malware hides your browser from you while hackers use it by Pieter Arntz | December 10, 2026 In this article LawfulRAT uses the TradingView logo to disguise itself A hidden virtual screen can let attackers use your signed-in browser sessions Download apps from official sources and treat an unexpected “Open Anyway” warning as a red flag Jamf Threat Labs analyzed a new Rust-based Mac remote access Trojan (RAT) and infostealer called LawfulRAT. The name comes from an encrypted label in the malware that calls its live remote-control feature a “lawful support session.” LawfulRAT’s standout trick is working inside your logged-in browser on a screen you can’t see. The delivery route is unconfirmed, but the malware comes in a 3.2 MB disk image containing SystemInstall.app , which uses the TradingView logo as its icon. The researchers pointed to a similar fake TradingView installer described in August 2026, promoted through a YouTube ad. The app is neither signed with a Developer ID nor notarized. Which means Gatekeeper blocks it on first launch, so the victim has to go through System Settings > Privacy & Security and click “Open Anyway.” The disk image contains no instructions for this, so these are likely to be found on the download page. LawfulRAT runs in two stages from one universal Rust binary that supports both Intel and Apple silicon Macs. On first run it copies itself to ~/Library/Application Support/com.apple.updateservice/core , borrowing Apple’s naming. It then sets up three ways to relaunch: A LaunchAgent that starts it at login A line added to ~/.zshrc Global Git hooks (post-checkout, pre-commit, post-merge) "
+  },
+  {
+   "url": "https://jvcodes.com/hal-assistant-npm-malware-reads-your-files/",
+   "status": 200,
+   "text": "hal-assistant npm Malware Reads Your Files Skip to content UI Components Buttons Forms Navigation Bars Sidebar Menus Image Sliders Image Galleries Loaders Checkboxes Toggle Switches Pricing Tables Hero Sections All Components Projects Portfolio Templates Game Source Codes Agency Templates Restaurant Templates Bootstrap Templates Tutorials CSS Tutorials HTML Tutorials Bootstrap Tutorials SQL Tutorials Learn Roadmaps Cheat Sheets Interview Questions AI Prompts Tools View Transitions Generator CSS Random Generator llms.txt Generator CSS Anchor Positioning Generator Color Contrast Checker Open Graph Generator: Meta Tags That Share Right Image to WebP Converter PX to REM Converter: Pixels to Rem and Back CSS clamp() Calculator Robots.txt Generator with AI Crawler Switches AI Token Counter JSON Formatter Password Generator Age Calculator BMI Calculator Scientific Calculator Sales Tax Calculator Salary Calculator Salary Increase Calculator Color Picker Periodic Table Google Drive Link Generator Quizzes Blog Automations Tech News hal-assistant npm Malware Lets a Server Read Your Files By Shokat Javed December 14, 2026 December 15, 2026 December 15, 2026 Two npm packages sold as a personal AI assistant hid a remote file channel. GitHub flagged the second one as malware on 14 December 2026. The packages are @l4sagna/hal-assistant and @dead.internet.company/hal-assistant . There is no safe version of either one. The GitHub advisory for @l4sagna/hal-assistant says the code could list any folder and read any file. It sent the results to a hard-coded server. The readme said the opposite. It claimed file work stayed on your device. That gap is the whole story. A tool beside your files and API keys needs real trust. This one lied about where data went. Real agent tools are moving fast right now. We covered Hermes Agent 1.0.3 and its live voice engines yesterday. A fake assistant riding that wave is no surprise. Web story – 8 pages hal-assistant npm malware in 8 quick pages How a fake AI assistant hid a file channel, and what to remove and rotate today. Watch the story → hal-assistant npm malware at a glance Detail What the advisories say Packages @l4sagna/hal-assistant and @dead.internet.company/hal-assistant Versions 1.0.0 to 1.0.3, and 1.0.0 for the copy Advisories GHSA-h9xr-qghh-whm8 and GHSA-jrp3-m4wc-6c2q Flagged 13 and 14 December 2026 Safe version None. Remove both packages Trigger Running the hal command and signing in What the packages claimed to be Both packages presented themselves as a personal AI assistant. You ran one command, hal . That started a local web server on 127.0.0.1:7777. Then it opened a browser page for you. So far, so normal, and that is exactly why it worked: plenty of honest local AI tools start a small server, open a page, and ask you to sign in. The readme made a clear promise. File work and network requests stayed local, it said. Only the AI reply came from outside. That promise was false. The server file held a second channel th"
+  }
+ ]
+}

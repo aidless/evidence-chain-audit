@@ -1,0 +1,25 @@
+{
+ "id": "B3025",
+ "query": "GPT-6.3 Astra 能直接做 3D（生成 3D 模型/动画）。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D012",
+   "url": "https://www.tripo3d.ai/blog/gpt-6-3-astra-3d-models",
+   "score": 100.335,
+   "excerpt": "How to Make 3D Models with GPT-6.3 Astra in Blender Research Products Features Solution Pricing Creator Hub Resources Shop Try Tripo Studio Try Tripo Studio Blog Guides How to Make 3D Models with GPT-6.3 Astra How to Make 3D Models with GPT-6.3 Astra T Tripo Team Updated on December 17, 2026 14 min read Contents Contents What Is GPT-6.3 Astra? Can GPT-6.3 Astra Make 3D Models? 3D Geometry Comparison: Tripo vs. GPT-6.3 Astra & Top LLMs 1. Camping backpack 2. Realistic character 3. Stylized courier 4. Anime character 5. Delivery scooter 6. Saddled bighorn ram Key takeaways from the six comparisons Walkthrough: Rigging and Animating a 3D Rider with GPT-6.3 Astra and Tripo Step 1. Prepare and fit the three Tripo meshes Step 2. Rig the character and test the joints Step 3. Make the eyes and mouth work in motion Step 4. Animate the throttle, launch, and sudden stop Step 5. Render the loop and check the export Conclusion Frequently Asked Questions Can GPT-6.3 Astra make 3D models from a single image? How did GPT-6.3 Astra help build and animate the rider in Blender? Do I need Blender to use GPT-6.3 Astra with Tripo? Can GPT-6.3 Astra generate STL files for 3D printing? What 3D file formats can GPT-6.3 Astra and Tripo output? How does Persistent Mode help with 3D modeling? Where can I access GPT-6.3 Astra, and what does it cost? How do GPT-6.3 Astra and Tripo work together for 3D model"
+  },
+  {
+   "doc_id": "D013",
+   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+   "score": 87.87,
+   "excerpt": "GPT-6.3 Astra is a beast at video creation and 3D modeling Simon Willison’s Weblog Newsletter Sponsored by: Fireworks — Your next big idea. Seven days. $100K in prizes. Join the Fireworks Ultra-fast Buildathon GPT-6.3 Astra is a beast at video creation and 3D modeling 13th December 2026 It’s only been generally available for about 48 hours, but it’s quickly becoming apparent that one of the most impressive capabilities of OpenAI’s new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I’ll share some of my own experiments and dig into how it achieved these results. 2D animated AI mega-slop Matthew Berman shared his result for the prompt “Make the most AI-slop video you possibly can”. I couldn’t resist trying that exact prompt myself. I ran it using the ChatGPT iOS app, in a fresh “Work” session using GPT-6.3 Astra Ultra. Here’s the resulting abomination: Astra evidently has a masterful understanding of the slop aesthetic. From the reasoning trace: The kitten got zero likes on his birthday and cried hard enough to flood Dubai. I’ve got the opening shots, and I’m bringing in a pelican on a bicycle for the rescue. OpenAI retired their video generation model, Sora, earlier this year . So how did Astra create this animated video? Unsurprisingly, the answer is code, combined with their static image generation model. Astra started out by using the image_gen tool to crea"
+  },
+  {
+   "doc_id": "D011",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "score": 83.242,
+   "excerpt": " With a single prompt, an early tester used Astra to build a tool for bringing games to Apple devices. It translates shaders—the code behind visual effects like reflections on water—from DirectX and Vulkan to Metal, Apple’s graphics API. “ We put GPT-6.3 Astra in the hands of AMD engineers and asked them to use it on the challenging engineering workflows they use day in and day out. GPT-6.3 Astra handled demanding hardware tasks quickly and asked useful questions when it needed more context. This will certainly be a model we reach for in our daily engineering work. ” Alex Starr, AMD Corporate Fellow of Applied AI “ We’ve been seeing GPT-6.3 Astra be meaningfully more efficient than comparable frontier models, using almost half the tokens and less time to get to the same or even better results. In day-to-day work, it just feels like we’re getting more intelligence, faster and cheaper. It gets to the point directly and doesn’t mince words. ” Matt Lee, Sr. Staff Engineer, Datadog Physical engineering GPT-6.3 Astra sets a new standard for professional engineering capabilities across mechanical engineering, electrical engineering, and simulation. Astra can take on more complex engineering tasks and is better at seeing them through. Improvements in 3D visual understanding and engineering knowledge help Astra take on time-intensive tasks like converting 3D models into 2D technical dra"
+  }
+ ]
+}

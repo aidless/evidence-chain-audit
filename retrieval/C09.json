@@ -1,0 +1,25 @@
+{
+ "id": "C09",
+ "query": "OpenAI 的「动态怪机编程」让 AI 边攻击边看对方的内存状态，看到什么样就现场改招。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D027",
+   "url": "https://www.apideck.com/blog/computer-use-agent-vs-api",
+   "score": 22.598,
+   "excerpt": "Computer use agent vs API after OpenAI's 5x faster Skydive Products Solutions Resources Pricing Login Get started for free Toggle theme Home / Blog / Computer use agent vs API after OpenAI's 5x faster Skydive Accounting Industry insights Computer use agent vs API after OpenAI's 5x faster Skydive OpenAI Skydive made its computer use agent 5x faster. Where a computer use agent beats an API, where it fails, and what product features should build on. GJ GJ · Co-founder , Apideck Published Dec 16, 2026 · 10 min read · View as .md On this page The speed numbers measure different things Skydive runs on one person's Mac The vendors' own guidance for developers Ledger screens break agents in ordinary ways Computer use agent vs API, side by side The right jobs for computer use Giving an agent the ledger through an API Ready to get started? Not sure how Apideck can help you scale your business? Get started for free Talk to an expert Discuss with AI Read with Claude Read with ChatGPT On this page The speed numbers measure different things Skydive runs on one person's Mac The vendors' own guidance for developers Ledger screens break agents in ordinary ways Computer use agent vs API, side by side The right jobs for computer use Giving an agent the ledger through an API OpenAI released Skydive on 14 December 2026. It is a computer use agent in the ChatGPT desktop app for macOS that watches a "
+  },
+  {
+   "doc_id": "D022",
+   "url": "https://robrief.com/en/articles/gpt-6-3-astra-96-aa-robotics-1-7-percent-six-easy-tasks",
+   "score": 21.956,
+   "excerpt": "GPT-6.3 Astra scores 96 on one robot-arm test and 1.7% on another · Robrief Skip to content Latest Topics Companies Funding Glossary About English English en 简体中文 zh 日本語 ja 한국어 ko Español es Français fr Deutsch de Português pt Latest Topics Companies Funding Glossary About Home / Embodied AI & Foundation Models / GPT-6.3 Astra scores 96 on one robot-arm test and 1.7% on another Embodied AI & Foundation Models GPT-6.3 Astra scores 96 on one robot-arm test and 1.7% on another OpenAI's Dec. 11 model set a record on Artificial Analysis's AA-Robotics and became the first to pass any trial of Robocurve's Six Easy Tasks: 2 of 120, both capping a bottle. The tests disagree because one grades simple moves with partial credit and the other grades contact-heavy chores pass or fail in six minutes. Robrief Newsroom Dec 11, 2026 · 2 min read · Sources verified Share OpenAI's GPT-6.3 Astra, released on Dec. 11, posted two robot scores within a day. On Artificial Analysis's AA-Robotics v0.1 it scored 96 , the highest the test has recorded and 17 points above GPT-6.2 Astra. On Robocurve's Six Easy Tasks it passed 2 of 120 trials, or 1.7% , Robocurve said on Dec. 12. That is the first score above zero any model has posted there; GPT-6.2 Astra and Claude Fable 5.2 had each failed all 36 of their trials. The two numbers don't contradict each other. They measure different things. AA-Robotics has a "
+  },
+  {
+   "doc_id": "D023",
+   "url": "https://www.leiphone.com/category/academic/BXjWOUI66AzwatGz.html",
+   "score": 21.849,
+   "excerpt": "型先获取屏幕截图，识别界面，再执行点击或输入。操作完成后，还要重新截图，判断下一步怎么做。每一步都需要等待模型处理，任务一复杂，整个过程就会变慢。 Skydive改变了这套流程。它将电脑桌面的视频流持续传给模型，语音也以实时 音频Token的形式输入。模型可以同时接收画面和语音信息，在观察屏幕变化的同时执行操作。这种交互方式具有全双工（Full Duplex）的特点，即 信息输入与操作输出可以重叠进行 。 例如，用户可以让Skydive使用Photoshop制作海报。它能够根据指令操作软件，还可以通过屏幕绘图和标注，指出具体的功能位置。用户也可以在操作过程中随时补充新的要求。 性能方面，相较于原有ChatGPT Computer Use的Fast模式，Skydive在 Default模式下的响应速度提升17倍，在Fastest模式下提升26倍。 据OpenAI研究团队成员Hanson Wang介绍，Skydive在Fastest模式下 每分钟可完成约300次 点击。 在桌面操作基准OSWorld 2.1上，Skydive完成单项任务平均约需2分钟，原有方案约需11分钟，准确率保持在相近水平。 值得注意的是，两组测试使用的底层模型均为GPT-6.1 Terra。这次提速涉及模型推理、网络传输和客户端软件的整体优化。OpenAI还重新设计了安全检测系统，能够在高速交互过程中检查模型即将执行的动作。 目前，Skydive率先在ChatGPT macOS桌面端推出。 02 RUA让通用Agent操作机器人， 实时化仍待突破 从电脑延伸到机器人，具身智能领域有另一条相近路线，让通用大模型操作机器人。这类探索被称为 RUA（Robot Use Agent，机器人操作智能体） 。 RUA与CUA有着相近的工作逻辑。CUA通过屏幕获取信息，调用鼠标和键盘操作软件。RUA则 通过摄像头、传感器获取环境信息，调用机器人控制接口完成物理操作。 从实现方式看，目前RUA已经出现两类不同探索。 一类是 代码驱动 ，由Agent根据任务生成程序，调用机器人已有的感知、规划和控制工具。另一类是 动作驱动 ，由模型根据环境信息直接生成机器人动作。代码驱动依赖工具调用和程序编排，动作驱动让大模型直接参与动作决策与生成。 这条路线已有一些代表性工作。 今年9月，GPT-6 Astra展示了零样本机器人操作能力。不用针对具体任务做专项微调，模型就能根据视觉信息生成操作指令，并在执行过程中纠正部分错误。 10月1日发布的OpenRUA把Claude Code等编程智能体接入ROS 2（机器人操作系统），让Agent自主读取传感器信息、编写程序并调用机器人运动控制功能。 在零样本仿真评测中，使用Claude Opus 5（High推理强度）的Claude Code在CaP-Bench和LIBERO-PRO上的任务成功率分别达到99%和87%，执行过程中无需访问仿真器的特权状态，和任务成功判定条件。 RUA为机器人任务开发提供了另一种思路。 开发者可以利用通用大模型理解任务、组织机器人已有的控制功能，并根据执行反馈调整操作。这有机会减少部分新任务对专项数据采集、模型训练和人工编程的依赖。 不过，现有RUA方案仍面临 推理延迟较高、依赖高性能闭源模型 等问题。机器人需要持续和环境交互，频繁等待模"
+  }
+ ]
+}

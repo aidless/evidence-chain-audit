@@ -1,0 +1,51 @@
+{
+ "id": "G004",
+ "query": "该仓库在 GitHub Python 周榜排第 18。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T17:53:14+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Trending Python Repositories on GitHub This Week | HotRepo",
+   "url": "https://hotrepo.ai/trending/python/weekly",
+   "snippet": "# Trending Python Repositories on GitHub This Week"
+  },
+  {
+   "title": "The most popular Python repositories on GitHub (Dec 13, 2026) | Repocharts",
+   "url": "https://repocharts.com/languages/python",
+   "snippet": "# Top Python repositories"
+  },
+  {
+   "title": "GitHub 本周热门 Python 项目 | HotRepo",
+   "url": "https://hotrepo.ai/zh/trending/python/weekly",
+   "snippet": "# GitHub 本周热门 Python 项目"
+  },
+  {
+   "title": "GitHub AI 热榜 TOP10 2026年第50周 - CodeF.cc",
+   "url": "https://www.codef.cc/github-trending-weekly-2650.html",
+   "snippet": "下面是本周 TOP10 的逐个拆解。数据取自 GitHub Trending 官方周榜（采集于 2026 年 12 月 13 日，全语言主榜共 19 项），并与腾讯云开发者社区 12 月 13 日周榜速报、OSS AI Hub 2026-W50 摘要、meetnewai 12 月 12 日 AI agents 榜、若风 12 月 10 日趋势周报、GitHub 各语言分榜交叉核对；各仓库的本周动作另查了最近提交记录与 SPDX 许可证。 **本期 TOP10 沿用第 48、49 周的口径：以官方周榜 19 项为候选池** ，剔除 2 项后按本周新增星标取前 10，其余放「榜外值得一看」；语言分"
+  },
+  {
+   "title": "Trending Python Repos on GitHub This Week | MostStarred",
+   "url": "https://moststarred.com/trending/python",
+   "snippet": "# Trending Python repos"
+  },
+  {
+   "title": "Most Starred Python Repos on GitHub | MostStarred",
+   "url": "https://moststarred.com/stars/python",
+   "snippet": "# Most starred Python repos"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://hotrepo.ai/trending/python/weekly",
+   "status": 200,
+   "text": "Trending Python Repositories on GitHub This Week | HotRepo esc Find your next open-source project Search by name, purpose, or keyword, or paste a GitHub URL. Start with / to search agent skills (e.g. /pdf) HotRepo Search Trending Topics Skills Picks Digest Stories Monthly Reports Weekly Newsletter Star History MCP EN / 中 Sign in Account Trending Python Repositories on GitHub This Week Trending repositories, ranked by weekly stars gained. Updated 12/17/2026, 08:15 Today This week This month New All languages Python TypeScript JavaScript Go Rust Java C++ C Swift All 19 AI Engineering 8 Security & Privacy 2 Productivity 1 Machine Learning 5 Developer Tools 2 Learning Resources 1 Rising right now ↓ 1 hindsightai/ hindsight +7,890 A self-hostable agent memory server with retain, recall and reflect operations for long-term learning. Python weekly best #6 Python 74.2k 9.2k 1 year old #AI Engineering 2 BitterSecurity/ Decepticon +7,756 An autonomous red-team agent that runs authorized attack chains from recon to C2 inside a Kali sandbox. Python weekly best #1 Python 18.4k 3.1k 1 year old #Security & Privacy 3 langbot-app/ LangBot +5,035 Open-source platform for deploying LLM-powered agent bots across Slack, Discord, Telegram, WeChat, Lark and more. Python weekly best #2 Python 25.4k 2.4k 4 years old #AI Engineering 4 NousResearch/ hermes-agent +4,237 A self-improving terminal and messaging AI agent with persistent memory, skills, and multi-platform gateways. Python weekly best #5 Python 274k 62.5k 1 year old #AI Engineering 5 RinDig/ icm-architect +2,534 Agent skill that designs a process or restructures an existing folder into an ICM workspace of numbered folders and markdown. Python weekly best #7 Python 13.1k 1.1k 5 months old #AI Engineering 6 ethanplusai/ sellbird +2,098 Self-hosted cold outreach pipeline that finds prospects, verifies emails, drafts personalized sequences, and manages replies. Python weekly best #10 Python 11.7k 2.3k 9 months old #Productivity 7 unslothai/ unsloth +1,648 A desktop app to run and fine-tune LLMs and diffusion models locally, aimed at people who want training without a cloud GPU. Python weekly best #8 Python 84.4k 7.9k 3 years old #Machine Learning 8 andrewyng/ openworker +1,233 A local-first desktop AI coworker with an SDK for building agentic apps, bringing your own models and approval-gated tools. Python weekly best #11 Rust 23.7k 3.4k 5 months old #AI Engineering 9 ▲1 KKKKhazix/ khazix-skills +1,082 Seven structured Agent Skills that add multi-model collaboration, goal writing, disk cleanup, AI news, doc hygiene, research reports and writing to compatible agents. Python weekly best #3 Python 24.0k 2.5k 8 months old #AI Engineering 10 ▲3 shiyu-coder/ Kronos +1,074 A pretrained foundation model that forecasts K-line price and volume sequences for quantitative researchers and traders. Python weekly best #9 Python 49.9k 8.2k 1 year old #Machine Learning 11 ▲1 openai/ skills +978 Catalog of installable Codex skills for"
+  },
+  {
+   "url": "https://repocharts.com/languages/python",
+   "status": 200,
+   "text": "The most popular Python repositories on GitHub (Dec 16, 2026) | Repocharts Skip to content Repocharts Charts Year in code RepoClash League Spotter Stats Languages News Blog Sign in Languages › Python JavaScript TypeScript Python Go Rust Java C++ C C# PHP Ruby Swift Kotlin Dart Shell Zig Lua Elixir Haskell Scala Top Python repositories #1 in Python today is public-apis/public-apis with 505,116 stars. GitHub, updated December 16, 2026. 🔥 Trending this week 11.7M stars in the top 100 117k on average +19,346 stars gained today across all 100 repos OpenMontage hottest today +1,335 stars cleanyourtv youngest in the chart 2 months old 3.7 years median age half are younger MIT most common license 38% of the repos Sort Rank Stars gained today Growth, 7 days Biggest climbers Avg. stars per day Longest at position Longest on chart All Climbers Fallers New Rank Repository Stars Today Trend Prev. Peak Days 1 = public-apis public-apis · Python 505k +273 +0.2% 7d 1 1 40 2 = free-programming-books EbookFoundation · Python 404k +78 +0.1% 7d 2 2 40 3 = system-design-primer donnemartin · Python 381k +159 +0.2% 7d 3 3 40 4 = awesome-python vinta · Python 340k +329 +0.4% 7d 4 4 40 5 = project-based-learning practical-tutorials · Python 292k +110 +0.1% 7d 5 5 40 6 = hermes-agent NousResearch · Python 273k +1.2k +1.4% 7d 6 6 40 7 = Python TheAlgorithms · Python 227k +24 +0.0% 7d 7 7 40 8 = yt-dlp yt-dlp · Python 216k +448 +0.8% 7d 8 8 40 9 = skills anthropics · Python 209k +565 +1.1% 7d 9 9 40 10 = markitdown microsoft · Python 202k +375 +0.8% 7d 10 9 40 11 = HelloGitHub 521xueweihan · Python 196k +462 +0.8% 7d 11 11 40 12 = AutoGPT Significant-Gravitas · Python 189k +19 +0.1% 7d 12 10 40 13 = transformers huggingface · Python 170k +87 +0.1% 7d 13 13 40 14 = stable-diffusion-webui AUTOMATIC1111 · Python 165k – +0.0% 7d 14 14 40 15 = ui-ux-pro-max-skill nextlevelbuilder · Python 164k +685 +1.7% 7d 15 15 40 16 = dify langgenius · Python 163k +90 +0.3% 7d 16 15 40 17 = graphify Graphify-Labs · Python 162k +710 +1.7% 7d 17 17 40 18 = langflow langflow-ai · Python 157k +49 +0.1% 7d 18 16 40 19 = spec-kit github · Python 156k +273 +0.7% 7d 19 17 40 20 = ComfyUI Comfy-Org · Python 152k +247 +0.6% 7d 20 20 40 21 = langchain langchain-ai · Python 151k +67 +0.2% 7d 21 17 40 22 = MoneyPrinterTurbo harry0703 · Python 149k +200 +0.6% 7d 22 22 40 23 = awesome-llm-apps Shubhamsaboo · Python 148k +164 +0.6% 7d 23 21 40 24 = youtube-dl ytdl-org · Python 142k +18 +0.0% 7d 24 23 40 25 = hello-algo krahets · Python 133k +9 +0.0% 7d 25 25 38 26 = VoiceStudio debpalash · Python 129k +1.0k +3.0% 7d 26 26 39 27 = browser-use browser-use · Python 124k +197 +0.4% 7d 27 26 40 28 = sherlock sherlock-project · Python 123k +213 +0.8% 7d 28 27 40 29 = Agent-Reach Panniantong · Python 121k +930 +1.9% 7d 29 28 40 30 = whisper openai · Python 115k +155 +0.4% 7d 30 27 40 31 = Scrapling D4Vinci · Python 110k +209 +0.9% 7d 31 30 40 32 = pytorch pytorch · Python 106k +43 +0.1% 7d 32 29 40 33 = fastapi fast"
+  }
+ ]
+}

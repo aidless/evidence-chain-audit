@@ -1,0 +1,51 @@
+{
+ "id": "G031",
+ "query": "这个 Skill 专门解决科研文献引用管理问题。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T17:58:16+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "scientific-agent-skills/skills/citation-management/SKILL.md at main · K-Dense-AI/scientific-agent-skills · GitHub",
+   "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/citation-management/SKILL.md",
+   "snippet": "# Citation Management"
+  },
+  {
+   "title": "GitHub - Tubo2333/zotero-auto-cite: 交互式文献引用向导 —— Claude Code Skill · GitHub",
+   "url": "https://github.com/Tubo2333/zotero-auto-cite",
+   "snippet": "## README.md"
+  },
+  {
+   "title": "GitHub - erkonig861-art/academic-writing-citation-support: Codex skill for academic writing citation support · GitHub",
+   "url": "https://github.com/erkonig861-art/academic-writing-citation-support",
+   "snippet": "## 这个 Skill 解决什么问题"
+  },
+  {
+   "title": "BibTeX and Zotero Citation Skill for Codex: Clean References",
+   "url": "https://codexskills.dev/skills/research/citation-management",
+   "snippet": "4. Citation Management"
+  },
+  {
+   "title": "agent-skills-zh/skills/researcher/info/citation-management/SKILL.md at main · yanqingwang/agent-skills-zh · GitHub",
+   "url": "https://github.com/yanqingwang/agent-skills-zh/blob/main/skills/researcher/info/citation-management/SKILL.md",
+   "snippet": "# 引文管理（Citation Management）"
+  },
+  {
+   "title": "GitHub - keros68/academic-reference-matcher-skill: 通用 AI agent 文献匹配 Skill：识别 claim、验证支撑关系并输出引用 · GitHub",
+   "url": "https://github.com/keros68/academic-reference-matcher-skill",
+   "snippet": "# keros68/academic-reference-matcher-skill"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/citation-management/SKILL.md",
+   "status": 200,
+   "text": "scientific-agent-skills/skills/citation-management/SKILL.md at main · K-Dense-AI/scientific-agent-skills · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} K-Dense-AI scientific-agent-skills Repository navigation Code Issues 17 ( 17 ) Pull requests 91 ( 91 ) Actions Security and quality Insights More items Files Expand file tree main Breadcrumbs scientific-agent-skills / skills / citation-management / SKILL.md Copy path Blame More file actions Blame More file actions Latest commit History History History 359 lines (268 loc) · 16.2 KB main Breadcrumbs scientific-agent-skills / skills / citation-management / SKILL.md Copy path Top File metadata and controls Preview Code Blame 359 lines (268 loc) · 16.2 KB Raw Copy raw file Download raw file Outline Edit and raw actions name citation-management description Comprehensive citation management for academic research. Search OpenAlex, PubMed, and Google Scholar for papers, extract accurate metadata, validate citations, and generate properly formatted BibTeX entries. This skill should be used when you need to find papers, verify citation information, convert DOIs to BibTeX, or ensure reference accuracy in scientific writing. allowed-tools Read Write Edit Bash WebSearch WebFetch license MIT License compatibility Re"
+  },
+  {
+   "url": "https://github.com/Tubo2333/zotero-auto-cite",
+   "status": 200,
+   "text": "GitHub - Tubo2333/zotero-auto-cite: 交互式文献引用向导 —— Claude Code Skill · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} Tubo2333 zotero-auto-cite Repository navigation Code Issues Pull requests Actions Projects Security and quality Insights More items zotero-auto-cite Public Notifications You must be signed in to change notification settings Fork 0 ( 0 ) Star 0 ( 0 ) You must be signed in to star a repository About 交互式文献引用向导 —— Claude Code Skill Resources Readme MIT license Activity Stars 0 stars Watchers 0 watching Forks 0 forks Report repository master Branches Tags Go to file Code Open more actions menu Latest commit History 2 Commits 2 Commits Folders and files Name Name Last commit message Last commit date docs docs ppt ppt references references scripts scripts styles styles tests tests .gitignore .gitignore LICENSE LICENSE README.md README.md SKILL.md SKILL.md View all files Repository files navigation README MIT license More items zotero-auto-cite 交互式文献引用向导 —— 在 Claude Code 中说一句话，自动完成从\"搜文献\"到\"Word 里出现格式化引用\"的完整流程。 写论文最痛苦的事，现在一句话搞定 你刚写完一篇论文的 Introduction 和 Methods，参考文献还是一片空白。接下来你要： 去 CrossRef、PubMed、Semantic Scholar 三个网站来回搜 一篇篇比对，挑出相关的 手动导入 Zotero 在 Word 里一条条插入引用 格式从 APA 改到 GB/T 7714，一改全部重来 这套流程通常要花 2-3 个小时。 现在，你只需要在 Claude Code 里说一句话： 帮我给文章加参考文献 Skill"
+  }
+ ]
+}

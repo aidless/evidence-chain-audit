@@ -1,0 +1,25 @@
+{
+ "id": "G068",
+ "query": "标题会让所有 agent 框架坐立不安。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D019",
+   "url": "https://github.com/Azhi-ss/academic-figure-skills",
+   "score": 10.845,
+   "excerpt": " 2 的画法重画我的框架；保留风格，不复制内容\" 先看有哪些 skill（不安装）： npx skills add Azhi-ss/academic-figure-skills -l 构造、诊断与修订画图提示词 直接调用 fig-draw ，不另建第二套 prompt 编译器： 你可以这样说 交付 “根据这些机制构造英文画图 prompt，先不要生图” 设计简报、完整 prompt、待核实项 “诊断这个 prompt 为什么容易画乱，不改文件” 问题位置、影响和最小修正建议 “颜色丰富一些，但节点、文字、连线不动，修改 prompt” 改动与保留清单、完整新 prompt “按照这个 prompt 直接画图，不用返回提示词” 校验后的内部 prompt、图片和逐版本审核 设计顺序是：读者要看懂什么 → 有证据的结构 → 选定风格或参考图 → 再定布局、锚点和文字 → 把每条边写死 → 出图 → 对照原图检查。风格在布局定稿前就定下，不是写完提示词后补一句形容词。已经选过的风格直接沿用，改图时不再弹菜单。箭头画错时只改端点，不把已定的主区和机制行收成一排等大图标。手绘角色、公式卡和微型图都可以用，但不是每个格子都必须有。多 agent 讨论必须来自材料里的真实交互。 具体见 提示词设计逻辑 、 规范编译器与可填充样板 和 矢量后端 。本次提炼参考 Nuwa 的主题框架方法；成品技能没有 Nuwa 运行时依赖。 审核记录与图片正确性分开 新 RenderAudit v2 将记录绑定到实际 image/spec SHA-256，并逐节点、逐边记录 pass / fail / unverified 。可使用 init_render_audit.py --clean-metadata 一键去元数据并生成全量节点/边账本骨架，再目检填表并用校验器验证： python3 fig-draw/scripts/init_render_audit.py \\ --spec figure.spec.json --image figure.png --out figure.audit.json --clean-metadata python3 fig-draw/scripts/validate_render_audit.py \\ --spec figure.spec.json --image figure.png figure.audit.json 返回码：0 是记录完整且全部断言通过；1 是记录有效但未通过验收；2 是记录缺项、版本绑定不符或状态矛盾。它不能看图，不能证明审核者的断言真实；FigureSpec 校验与记录校验都不能代替实际图片目检。旧 v1 审核只保留为历史，新图重新生成 v2 审核。 顶会级配图风格全景展示 (Style Showcase Gallery) 本技能包内置多种面向学术论文的标准化配图风格。所有提示词均归一化为 结构化紧凑段落（Compact Prose） ，严禁 Markdown 字符泄漏。默认不在画布顶部重复论文 caption；当用户或参考图明确要求时，可保留一个短小、非横幅式的总标题： 现代前沿技术框线风 (Modern Technical Vector) 对标论文： DeepSeek-V3 (arXiv:2412.19437) Fig "
+  },
+  {
+   "doc_id": "D010",
+   "url": "https://github.com/findscripter/everything-skills/blob/main/01-documents/citation-management/SKILL.md",
+   "score": 6.322,
+   "excerpt": " History History 108 lines (84 loc) · 7.9 KB main Breadcrumbs everything-skills / 01-documents / citation-management / SKILL.md Copy path Top File metadata and controls Preview Code Blame 108 lines (84 loc) · 7.9 KB Raw Copy raw file Download raw file Outline Edit and raw actions name citation-management title 研究写作引文系统化管理 description 当撰写论文/学位论文需要系统管理参考文献时使用；做学术检索、元数据提取、引文校验并产出规范 BibTeX 与校验报告；不适用于正文叙事写作或非学术文档排版。触发词：BibTeX、DOI、引文管理、参考文献、PubMed domain 文书/writing triggers BibTeX DOI 引文管理 参考文献 文献检索 PubMed Google Scholar arXiv PMID 引文校验 去重 元数据提取 bibliography tags 文书 misc 学术写作 引文管理 bibtex 文献检索 元数据 校验 level 进阶 status stable agents claude-code codex cursor gemini-cli tools browser Zotero curl LaTeX requires related scientific-database-lookup academic-paper-writer scientific-manuscript-writing fact-checking combines_with academic-paper-writer scientific-manuscript-writing license MIT source sickn33/agentic-awesome-skills source_license MIT source_license_scope Fixed comparison scope: Sickn33: original code MIT; original writing CC-BY-4.0; specific third-party notices take precedence; file metadata MIT License. Original adaptation revision unrecorded; this scope note is not an SPDX expression. 何时使用 在研究与写作全过程中系统化管理引文时使用，典型场景： 在 Google Scholar / PubMed 检索特定主题或高被引论文 把 DOI、PMID、arXiv ID 或 URL 转换为规范 BibTeX 提取完整元数据（作者、标题、期刊、年份、卷期页码、DOI 等） 校验既有引文的准确性与完整性、检测重复条目 清洗、排序、统一格式化 .bib 文件 为论文、学位论文构建可复现的"
+  },
+  {
+   "doc_id": "D036",
+   "url": "https://github.com/gyf2026/zhao-yang-mao",
+   "score": 5.478,
+   "excerpt": "gnore .gitignore LICENSE LICENSE README.md README.md SKILL.md SKILL.md View all files Repository files navigation README MIT license More items 找羊毛 让你想买的东西，拿到此刻最好的价。 通用 Agent 技能 · WorkBuddy / Claude Code / 任意客户端 · 全程只读 · 同款只推一次 它是干什么的 一句话： 你想买什么，它就去把这东西当下的最佳优惠找出来；你想白拿什么，它就去把能领的都翻一遍。 注意「最佳优惠」这四个字。 这件事的核心不是抓错价 ——错价一年遇不上几回，遇上还常被砍单。真正天天有用的是：同一款东西，今天是不是比上个月便宜、是不是全网最低、券叠完还能不能再低一点。 正常商品 + 真优惠，才是绝大多数好价的样子。 传统比价是「你搜一次，它答一次」，搜完就完了。这个技能不一样：它记住你的关注清单（动态血糖仪、某款奶粉、某档显卡），反复扫、自动去重、只挑真正划算的送上来—— 推过的同一个东西不会再推第二遍，除非这次真的更便宜 。 主要作用 作用 具体做什么 典型例子 找最佳优惠 全网比价、核对历史价格、算清券后到手价，确认\"这一单是不是此刻最优\" 你看中的扫地机器人，比上个月低 620，是这个型号近半年最低 薅羊毛 银行立减金、话费充值、红包抽奖、免费领 建行每周三 60-20 银联券、2.8 元充 10 元话费 盯 AI 免费额度 各家 API 试用额度、免费模型、学生优惠 某家新模型送 5 亿 token、Gemini 学生套餐免费一年 定点守候 按你的关注清单逐品类搜，到价就报 你只想盯动态血糖仪，它就只报这个 错价当然也抓 （标价少一位数、原价现价严重脱节那种），但它只是\"最佳优惠\"里最罕见的一种，不是这技能的卖点。把错价当核心去找，结果就是天天翻垃圾、错过真正该下手的那一单。 覆盖的站点：什么值得买（全部好价 / 精选 / 白菜 / 优惠券 / 海淘 / 站内搜索）、慢慢买、爱Q生活网、V2EX 优惠节点、赚客吧、0818 团、LINUX DO 福利板块、X（Twitter）、Slickdeals、DealMoon、CamelCamelCamel。 它不会做的事 全程只读。 不下单、不领券、不加购、不发帖、不填任何表单——只把链接和结论给你，动手的是你自己。 不碰你的账号密码。 需要登录的站点（X、LINUX DO）由你在浏览器窗口里自己扫码或输验证码，技能只在登录成功后留一份 cookie 用于下次免登，密码从头到尾不经手。 不刷屏。 什么值得买一页 20 条，全推等于没推。技能里写死了五道闸——门槛 → 新鲜度（超 12 小时不推）→ 同款合并 → 打分排序 → 限额（一轮最多 3 条、单品类最多 2 条）。顺序和权重都固定，同样的输入必得同样的输出。 不吹牛。 抓到的是被验证码拦了、还是真没货，它会分开报。 绝不把\"没抓到\"说成\"今天没有好价\" 。 名字是怎么来的 仓库名只能是 ASCII，所以英文标识用 zhao-yang-mao （就是「找羊毛」的拼音），页面标题和文档里一律叫 找羊毛 。 三种用法 模式 怎么触发 它会做什么 一次性找最佳优惠 直接说\"帮"
+  }
+ ]
+}

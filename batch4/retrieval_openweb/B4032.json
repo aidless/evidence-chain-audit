@@ -1,0 +1,51 @@
+{
+ "id": "B4032",
+ "query": "Anthropic 刚发布报告测算：2028 年底 AI 在大多数认知任务上远超人类顶尖水平（ASI）的概率超过一半。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-18T09:32:28+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Anthropic未公开模型，已经排到Model 7了-36氪",
+   "url": "https://36kr.com/p/4107446956181252?f=rss",
+   "snippet": "# Anthropic未公开模型，已经排到Model 7了"
+  },
+  {
+   "title": "Anthropic AI 2028 odds of beating the best humans",
+   "url": "https://trendandticker.com/news/technology/2026-12-12/anthropic-ant-economists-odds-ai-beats-top-humans",
+   "snippet": "AI research"
+  },
+  {
+   "title": "Anthropic paper: AI index tops 300 by 2028 in 69% of cases",
+   "url": "https://ailerondaily.com/anthropic-institute-paper-puts-its-ai-capability-index-above-300-by-end-of-2028-in-69-of-modeled-cases-without-pacing-and-authors-see-better-than-even-odds-ai-beats-the-best-humans-at-most-cognitive/",
+   "snippet": "# Anthropic Institute Paper Puts Its AI Capability Index Above 300 by End of 2028 in 69% of Modeled Cases Without Pacing, and Authors See Better Than Even Odds AI Beats the Best Humans at Most Cognitive Tasks"
+  },
+  {
+   "title": "Anthropic report says AI could exceed human cognitive abilities by 2028 in most rising-compute scenarios",
+   "url": "https://cryptobriefing.com/anthropic-report-ai-exceed-human-abilities-2028",
+   "snippet": "A [working paper](https://anthropic.com/research/working-papers/2026-04) published by The Anthropic Institute projects that AI could become vastly more capable than the best humans at most cognitive tasks by the end of 2028, absent efforts to pace AI progress. [TestingCatalog](https://x.com/testingc"
+  },
+  {
+   "title": "Could AI Surpass the Best Humans at Most Intellectual Tasks by the End of 2028? Anthropic Researchers Assess the Odds | Joho no Todai",
+   "url": "https://joho-todai.com/en/ai-exceed-human-level-intellectual-work-2028-anthropic",
+   "snippet": "How far could AI accelerate progress by helping develop its successors? Researchers from Anthropic and elsewhere put the chance that AI will substantially outperform the best humans at most intellectual tasks by the end of 2028 at more than 50%, absent additional measures to slow development."
+  },
+  {
+   "title": "Anthropic RSI Paper: Superhuman AI Odds by the End of 2028",
+   "url": "https://kingy.ai/blog/anthropic-rsi-working-paper/",
+   "snippet": "---"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://36kr.com/p/4107446956181252?f=rss",
+   "status": 200,
+   "text": "火山引擎 正在进行安全检测... 为保障您的访问安全，系统正在检测当前网络环境，该过程通常需要几秒钟，请耐心等待"
+  },
+  {
+   "url": "https://trendandticker.com/news/technology/2026-12-12/anthropic-ant-economists-odds-ai-beats-top-humans",
+   "status": 200,
+   "text": "Anthropic AI 2028 odds of beating the best humans Skip to content News Tech Markets Companies Earnings Data Ctrl K Enterprise Artificial Intelligence Home Technology Artificial Intelligence AI research Anthropic (ANT) economists put better than even odds on AI beating top humans at most cognitive work by 2028 A 45-page Anthropic Institute working paper runs 219 scenarios and finds its capability index passing 300 by the end of 2028 in 69% of core cases, at a pace our math puts at 2.3 times today's. By: Daniel Wilson Software and IT Services Dec 12, 2026, 3:05 PM ET · 3 min read Anthropic Economists at Anthropic, PBC (ANT) see a \"better than even chance\" that by the close of 2028 AI will far outperform the strongest human experts across most thinking work. The estimate assumes no further effort to slow AI progress. It comes from a 45-page working paper the Anthropic Institute released on December 10, with a summary on the company's research site. The authors call it a subjective guess informed by their model, not a fixed probability. Who wrote the paper and what does it measure? Six economists signed it: Charles I. Jones, Johannes Hermle, Benjamin F. Jones, Anton Korinek, Christopher Tonetti and Peter McCrory. Five work at Anthropic, and Tonetti is at Stanford's Graduate School of Business. The paper says the views belong to the authors, not necessarily to the company. Their yardstick is the AECI, Anthropic's version of Epoch AI's Capabilities Index, which folds many benchmarks into one score. The paper puts the frontier at about 186 today, up from 133 two years earlier. Before October 2025 the index rose about 15 points a year. Since then it has climbed about 32 points a year. Where does the 2028 date come from? The team ran 219 scenarios of an economic model of recursive self-improvement, in which AI does a growing share of the research that builds the next AI. In 108 cases that hold compute elasticity constant, 44% pass an AECI of 300 by the end of 2028. In 108 cases where it rises, 94% do. One of three uneven progress examples gets there. Across the 216 cases in those first two groups, the share is 69%, and the baseline median date for reaching 300 is June 2028. The paper stresses that these shares are not probabilities. At the low and high ends of its measurement range, the 69% figure moves to 39% or 96%. How big a step is an AECI of 300? The authors say the gap between 300 and today's frontier is at least as wide as the gap between today's frontier and GPT-2, a 2019 model. Measured by how long a task the best system can finish half the time, they put the jump at roughly one human work week now against over 100,000 years at 300. What does our own math show? As calculated by Trend & Ticker, the recent pace is 2.1 times the earlier one (32 points divided by 15). Getting from 186 to 300 takes 114 more points. At 32 points a year, that needs about 3.6 years (114 divided by 32), which lands in mid 2030. Reaching 300 by the June 2028 median instead"
+  }
+ ]
+}

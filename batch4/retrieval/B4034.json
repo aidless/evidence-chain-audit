@@ -1,0 +1,25 @@
+{
+ "id": "B4034",
+ "query": "马斯克的「约 100%」是对 @scaling01 转述 Anthropic 研究（ASI 概率 >50%）帖子的回复。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D015",
+   "url": "https://digg.com/science/yj7xu45x",
+   "score": 102.466,
+   "excerpt": "o ‘maybe’ in his 2028 superintelligence forecast · Digg Science Report Musk leaves almost no ‘maybe’ in his 2028 superintelligence forecast Elon Musk puts superintelligence by the end of 2028 at approximately 100%, responding to an unverified social-media research summary. digg it 86 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 LG DE NC 8 Sources , , TLDR Elon Musk replied “The probability is ~100%” to a post claiming Anthropic research gives artificial superintelligence a greater-than-50% chance by the end of 2028. His reply offered no calculation, and the paper behind the post's claim wasn't available for inspection. Combined views 1.8M 8 Sources , first seen 7d ago Combined views 1.8M 8 Sources , first seen 7d ago 21.9K likes Image: @_NathanCalvin on X 7d ago first seen 7d ago 21.9K likes 988 comments 3K saves 1.4K reposts 988 comments 3K saves 1.4K reposts Elon Musk put the probability of artificial superintelligence arriving by the end of 2028 at approximately 100% in a December 11, 2026, reply on X. His entire response: “The probability is ~100%.” The reply supplies the confidence, not the calculation. Source Source Featured Source Musk was answering @scaling01, whose December 10 post claimed: “Anthropic research says there is a >50% chance of ASI by the end of 2028.” Source @XFreeze quote-posted Musk and retained the “~100%” qualification; @davidpattersonx described his posit"
+  },
+  {
+   "doc_id": "D016",
+   "url": "https://www.163.com/dy/article/LE2CP3VI055695CS.html",
+   "score": 72.341,
+   "excerpt": "马斯克：2028年AI在认知任务上远超人类顶尖水平的概率是100%；2-3年内智能体token用量将是人类的1000倍|人工智能|首席科学家|埃隆_马斯克|openai_网易订阅 网易首页 应用 网易新闻 网易公开课 网易红彩 网易严选 邮箱大师 网易云课堂 快速导航 新闻 国内 国际 王三三 体育 NBA CBA 综合 中超 国际足球 英超 西甲 意甲 娱乐 明星 电影 电视 音乐 封面故事 财经 股票 原创 智库 汽车 购车 车型库 科技 网易智能 原创 IT 互联网 通信 时尚 艺术 旅游 手机 / 数码 惊奇科技 易评机 家电 房产 / 家居 北京房产 上海房产 广州房产 楼盘库 设计师库 案例库 教育 留学 高考 查看网易地图 登录 注册免费邮箱 注册VIP邮箱（特权邮箱，付费） 免费下载网易官方手机邮箱应用 安全退出 移动端 网易公开课 TED 中国大学视频公开课 国际名校公开课 赏课·纪录片 付费精品课程 北京大学公开课 英语课程学习 网易严选 新人特价 9.9专区 新品热卖 人气好物 居家生活 服饰鞋包 母婴亲子 美食酒水 支付 一卡通充值 一卡通购买 我的网易支付 网易跨境支付 邮箱 免费邮箱 VIP邮箱 企业邮箱 免费注册 客户端下载 网易首页 > 网易号 > 正文 申请入驻 马斯克：2028年AI在认知任务上远超人类顶尖水平的概率是100%；2-3年内智能体token用量将是人类的1000倍 2026-12-13 21:10:06 来源: 问问马斯克AskMusk 上海 举报 0 分享至 用微信扫码二维码 分享至好友和朋友圈 在马斯克肩膀上看世界 欢迎订阅或加星标 12月12日-13日，马斯克在X上接连回复了两条帖子，对人工智能未来两三年的发展做了新的预测。 1、2-3年内智能体的token用量将是人类的1000倍 12日凌晨，他在X上回复研究机构a16z的一条帖子时说： 两到三年内，智能体token用量将是人类的1000倍。 a16z引用了来自OpenRouter的《State of AI 2026》报告，报告显示，智能体的 token 用量在2月2日那一周超过人类；最新一周，智能体为 203 万亿，人类为 24.4 万亿，混用为 23.1 万亿。智能体的用量已大约是人类10倍。 OpenRouter 每周 token 用量图 OpenRouter 是全球最大的AI模型的统一入口和交易市场，目前对接全球700 多个模型、100 多家推理服务商。 OpenRouter 在报告中说明，智能体和人类的用法的差别很明显。人在聊天框里一句一句地提问，读完回答再接着问。智能体则是人交代目标之后，由程序自己连续调用模型、调用工具，并反复把自己之前的工作重新读一遍。10月，被归为智能体的密钥平均每段对话有 112 轮，人类为 6 轮；智能体密钥 80% 的请求调用了工具，人类密钥只有 1%。 这一比例的大幅变化说明智能体正在以远超人类的速度在使用AI工具。 2、2028年底出现ASI的概率约为100% 12月13日，一位用户在X上援引Anthropic的报告称，2028年底，人工智能在大多数认知任务上的能力（ASI）将远远超过人类顶尖水平，这一概率大于五成。 不仅包括编程和数学，也包括生物学、医学、物理学、材料科学、芯片设计等领域的认知工作。"
+  },
+  {
+   "doc_id": "D012",
+   "url": "https://www.ithome.com/1/043/506.htm",
+   "score": 27.295,
+   "excerpt": "“AI 阴谋论”席卷硅谷：多人囤积物资、修建避难所以备“末日” - IT之家 首页 IT圈 最会买 设置 日夜间 随系统 浅色 深色 主题色 黑色 投稿 订阅 RSS订阅 收藏IT之家 软媒应用 App客户端 要知App 软媒魔方 业界 手机 电脑 测评 视频 AI 苹果 iPhone 鸿蒙 软件 智车 数码 学院 游戏 直播 5G 微软 Win10 Win11 专题 搜索 首页 > 智能时代 > 人工智能 “AI 阴谋论”席卷硅谷：多人囤积物资、修建避难所以备“末日” 2026/12/17 15:50:49 来源： IT之家 作者： 问舟 责编： 问舟 评论： IT之家 12 月 17 日消息，随着 AI 技术快速发展，美国硅谷部分 AI 从业者正开始为可能出现的“AI 末日”做准备，上到超级富豪，下到普通企业员工都有涉及。 据《The Information》12 月 12 日报道，一名前 OpenAI 研究员花费 15 万美元 （IT之家注：现汇率约合 100.7 万元人民币） 购买了一座废弃矿井，计划将其改造成能够抵御极端情况的避难所，以应对未来机器人变革下的极端场景。 一名 Anthropic 员工则花费超过 1,000 美元 （现汇率约合 6,712 元人民币） ，在自家地下室储备食品、饮用水、卫生用品、丙烷炉具、便携式电源、口罩和医疗用品，还有弓箭。其后续采购计划还包括 Starlink 联网设备、枪支、太阳能电池板，以及能够在本地计算机上离线运行的 AI 模型。 美国加州射击训练机构 Bay Area Tactical 的联合所有人 Dennis Ho 表示，近期寻求枪械训练的 AI 企业员工有所增加。一些研究人员还开始预留现金，以应对互联网和电力基础设施可能中断的情况。 与此同时，相关避险产品近期订单增加，甚至已出现缺货情况。例如，一款名为 Darkbook 的应急套件售价 3,795 美元 （现汇率约合 25,472 元人民币） ，其中包含电磁信号屏蔽袋、可折叠太阳能电池板，以及预训练过各种生存建议资料 AI 的计算机。 对于可能的风险，硅谷一部分人担心 AI 失控，导致电网、互联网和供应链遭到破坏；另一部分人则更担忧 AI 大规模替代人类工作岗位后，失业问题加剧，进而引发社会矛盾和治安恶化，甚至让 AI 企业员工成为公众发泄不满情绪的目标。 与此同时，科技行业高层此前也曾公开谈及类似的应急准备。OpenAI CEO 萨姆 · 奥尔特曼曾透露，自己储备了黄金、抗生素、饮用水、电池、防毒面具和武器等物资。Meta 的马克 · 扎克伯格则正在夏威夷考艾岛开发大型私人庄园，相关规划包括独立供电设施、食品储存空间及地下掩体。 投诉水文 我要纠错 下载IT之家APP，签到赚金币兑豪礼 相关文章 关键词： OpenAI ， Anthropic ， AI 末日 对标谷歌、苹果，Anthropic 推出 Claude 一键登录功能 OpenAI 高管定调 2027：AI 智能体进入“精简之年” 圣诞节赶紧补觉吧！Anthropic 联合创始人预警：明年 AI 进化速度将暴涨 10 倍，马斯克点赞认同 OpenAI 电脑操作 AI 工具 Skydive 破圈控制宇树机器人，37 秒把可乐放进抽屉 OpenAI Skydive 刚发就被逆向：自己破解"
+  }
+ ]
+}

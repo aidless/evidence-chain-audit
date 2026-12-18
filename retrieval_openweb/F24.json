@@ -1,0 +1,51 @@
+{
+ "id": "F24",
+ "query": "独立 Prompt 岗正在快速萎缩，纯调包和调提示词的红利彻底结束了。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T14:26:28+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "prompt工程师，一个新兴职业的崛起与消失-36氪",
+   "url": "https://36kr.com/p/3997294526844807",
+   "snippet": "# prompt工程师，一个新兴职业的崛起与消失"
+  },
+  {
+   "title": "Prompt engineer jobs: why the title is fading (2026)",
+   "url": "https://newroles.ai/roles/prompt-engineer",
+   "snippet": "[Roles](https://newroles.ai/roles) / Prompt engineer"
+  },
+  {
+   "title": "Prompt engineer in 2026: where the title went and what the skill pays",
+   "url": "https://careerml.com/blog/prompt-engineer-2026-where-the-title-went/",
+   "snippet": "|Title |Count + tracker |Pay signal |Source date |"
+  },
+  {
+   "title": "第一批追赶AI的人，正在被AI甩开-36氪",
+   "url": "https://36kr.com/p/3312273471186179",
+   "snippet": "# 第一批追赶AI的人，正在被AI甩开"
+  },
+  {
+   "title": "大模型三年，一个AI新职业的速朽与变形-36氪",
+   "url": "https://www.36kr.com/p/3682932247392131",
+   "snippet": "## **市场进化：AI Agent设计师，和懂AI开发的产品经理**"
+  },
+  {
+   "title": "提示词工程师这个岗位还有前途吗？",
+   "url": "https://wogaosuni.cn/ai-guides-news/prompt-engineer-future.html",
+   "snippet": "# 提示词工程师这个岗位还有前途吗？"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://36kr.com/p/3997294526844807",
+   "status": 200,
+   "text": "火山引擎 正在进行安全检测... 为保障您的访问安全，系统正在检测当前网络环境，该过程通常需要几秒钟，请耐心等待"
+  },
+  {
+   "url": "https://newroles.ai/roles/prompt-engineer",
+   "status": 200,
+   "text": "Prompt engineer jobs: why the title is fading (2026) Skip to content new roles . ai New roles Dead roles Infographics Method Find a job Hire someone Roles / Prompt engineer Minted · Fading Also called Prompt engineering · Numbers updated 16 December 2026 Prompt engineer A prompt engineer wrote and refined the instructions given to AI models to get reliable outputs. Today the work is mostly a skill inside other roles. NR score 45 (data scientist = 100) · How the NR score works Demand 14 · Talent 55 · Attention 71 · Standing 38 The short answer On 16 December 2026, a few companies had an open prompt engineer posting on the public job boards newroles.ai reads, 2,481 companies in all. Each is at a different company: Beam, Higgsfield and Levio. Companies hiring prompt engineers ↓ 33% of its open postings were first posted in the previous 30 days, and 33% in the previous 90. Cite as: newroles.ai, Prompt engineer, read 16 December 2026, https://newroles.ai/roles/prompt-engineer. Free to reuse under CC BY 4.0 . On this page AI skills profile Type Stage Definition How to become one Beyond job postings Companies hiring Newest jobs Skills asked for Titles counted Where it came from Jobs by region AI skills profile The skills and tools named by the most companies hiring prompt engineers: LLMs (3 of 3 companies); Prompt engineering (2); AI agents (1); APIs and integrations (1); AWS (1) . Every skill asked for ↓ No skill rose between 7 December 2026 and 16 December 2026, comparing runs on the same registry of job boards and the same title rules. Measure your AI fluency on AISA : our sibling site's free assessment gives you a score, where you rank and a personal report. From the full text of open postings at 3 companies, read 16 December 2026; each company counts once. A skill counts as rising when at least 2 more companies name it than in the earliest kept run that read every skill, read the same registry of job boards and counted the role under the same title rules, and its share of companies is at least 5 points higher. Type Prompt engineer is a minted role: one that would not exist without AI. How roles are typed Why it is fading Search interest peaked in April 2023 and is well below that peak; Indeed's economist calls it a skill, not a title. An Indeed economist said prompt engineering \"is still definitely a good thing to have, but it's not an entire title\". Fortune Fading since 30 November 2026. A person sets each stage from dated outside sources, like those above; posting counts alone do not set one. How stages are set Definition A prompt engineer wrote and refined the instructions given to AI models to get reliable outputs. Today the work is mostly a skill inside other roles. Also called Prompt engineering . What a prompt engineer does Wrote and tested instructions for AI models Built prompt libraries and evaluation sets The work has largely moved into AI engineer and context engineer roles How to become a prompt engineer Postings at 1 company had text "
+  }
+ ]
+}

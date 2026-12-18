@@ -1,0 +1,51 @@
+{
+ "id": "G074",
+ "query": "整本书的主线落在最经典的网格世界（grid world）之上。",
+ "engine": "keenable",
+ "retrieved_at": "2026-12-17T18:08:22+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Mathematical Foundations of Reinforcement Learning：强化学习的数学基石——从入门到精通的完整指南",
+   "url": "https://txtmix.com/posts/tech/mathematical-foundations-of-reinforcement-learning-book",
+   "snippet": "> **目标读者**：计算机科学/人工智能研究生、RL 研究者、工程师 **前置知识**：概率论、线性代数基础 **特色**：网格世界（Grid World）贯穿全书的统一示例，数学严谨但叙述友好 **难度定位**：⭐⭐⭐⭐ 专家设计 [...] - **统一示例贯穿全书**：所有概念和算法都用网格世界（Grid World）阐释"
+  },
+  {
+   "title": "强化学习的数学原理：开源课件、PDF 与配套视频",
+   "url": "https://dirnav.com/d5ad3c35946fabde05ef.html",
+   "snippet": "强化学习的数学原理是西湖大学赵世钰的强化学习教材，2025 年由 Springer 出版。GitHub 仓库公开全书课件 PDF、网格世界示例代码与勘误，并配有 210 万次播放的同名中文视频课程。 [...] 4. 进入 Code for grid world 文件夹获取示例代码，在网格世界任务上复现书中的例子，验证对公式和算法的理解。"
+  },
+  {
+   "title": "通过代码学Sutton强化学习第四章动态规划-腾讯云开发者社区-腾讯云",
+   "url": "https://cloud.tencent.com/developer/article/1726504",
+   "snippet": "经典教材Reinforcement Learning: An Introduction 第二版由强化领域权威Richard S. Sutton 和 Andrew G. Barto 完成编写，内容深入浅出，非常适合初学者。本篇详细讲解第四章动态规划算法，我们会通过Grid World示例来结合强化学习核心概念，用python代码实现在OpenAI Gym的模拟环境中第四章基于动态规划的算法：策略评价（Policy Evaluation）、策略提升（Policy Improvment）、策略迭代（Policy Iteration）、值迭代（Value Iteration）和异步迭代方法（Async"
+  },
+  {
+   "title": "Training an Agent to beat Grid World",
+   "url": "https://medium.com/data-science/training-an-agent-to-beat-grid-world-fac8a48109a8",
+   "snippet": "What is Grid World? Grid World is a 2D rectangular grid of size (Ny, Nx) with an agent starting off at one grid square and trying to move to another grid square located elsewhere. Such an environment is a natural one for applying reinforcement learning algorithms to discover optimal paths and polici"
+  },
+  {
+   "title": "《平面设计中的网格系统》出版及试读",
+   "url": "https://www.thetype.com/2016/06/10501/",
+   "snippet": "十分令人期待的平面设计经典著作《[平面设计中的网格系统](https://www.thetype.com/grid-system/)》（Grid systems in graphic design）中文版终于出版。作者 Josef Müller-Brockmann（约瑟夫·米勒－布罗克曼）作为瑞士平面设计风格的先驱，因他的[极简主义和基于网格的平面设计](https://www.thetype.com/2007/05/27/)而闻名，对 21 世纪的平面设计都产生了重大影响。 《[平面设计中的网格系统](https://www.thetype.com/product/grid-systems/"
+  },
+  {
+   "title": "网格系统与版式设计 - 图书",
+   "url": "https://m.douban.com/book/subject/20382273",
+   "snippet": "《网格系统与版式设计》一书通过大量20世纪的经典设计案例，包括包豪斯的平面设计和耐克的产品目录，从构成要素与程序入手，对网格系统做出了通俗易懂的介绍，讲解了网格系统的应用法则，并提供了详细的版式设计步骤。作者凭借其锐利的目光以及清晰的解说，揭示了成功的设计作品是如何运用 各种手段构成视觉关系的，向对此了解较少的中国读者呈现了一个立体、全面的网格系统。本书作为修订版，对第一版中的一些问题作出了修正，使得本书内容更为完整、严谨。 ---"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://txtmix.com/posts/tech/mathematical-foundations-of-reinforcement-learning-book",
+   "status": 200,
+   "text": "Mathematical Foundations of Reinforcement Learning：强化学习的数学基石——从入门到精通的完整指南 - Text Matrix 跳到正文 Text Matrix 技术笔记 行业快讯 视频精读 财富自由 思考与随笔 搜索 Text Matrix 搜索 技术笔记 行业快讯 视频精读 财富自由 思考与随笔 目录 Mathematical Foundations of Reinforcement Learning：强化学习的数学基石——从入门到精通的完整指南 posts posts 2026-04-17T16:05:00+08:00 15K Stars强化学习数学专著完整解读：由施若石编写、Springer出版的《Mathematical Foundations of Reinforcement Learning》，涵盖10章核心内容、54节配套视频、网格世界贯穿始终，210万播放量验证的教学品质。 技术笔记 RL, 强化学习, Python TextMatrix 收录于 技术笔记 2026-04-17 预计阅读 23 分钟 目录 §1 学习目标 §2 背景与动机：为何需要这本书 2.1 现有教材的局限 2.2 本书的独特定位 2.3 影响力 §3 核心概念：RL 的数学基础 3.1 网格世界（Grid World） 3.2 马尔夫决策过程（MDP） §4 核心方程：Bellman 方程体系 4.1 回报（Return）与折扣因子 4.2 Bellman 方程 4.3 Bellman 最优方程 §5 经典算法：基于模型的规划方法 5.1 Value Iteration（值迭代） 5.2 Policy Iteration（策略迭代） 5.3 两者对比 §6 无模型方法：与环境交互学习 6.1 Monte Carlo 方法 6.2 Temporal-Difference (TD) Learning 6.3 Sarsa 与 Q-Learning §7 深度强化学习：从表格到函数逼近 7.1 Value Function Approximation 7.2 Deep Q-Network (DQN) 7.3 DQN 变种概览 §8 策略梯度与 Actor-Critic 8.1 策略梯度基础 8.2 REINFORCE 算法 8.3 Actor-Critic 架构 §9 书籍资源与学习路径 9.1 章节结构 9.2 配套资源 9.3 学习建议 §10 常见问题 相关资源 Mathematical Foundations of Reinforcement Learning：强化学习的数学基石 目标读者 ：计算机科学/人工智能研究生、RL 研究者、工程师 前置知识 ：概率论、线性代数基础 特色 ：网格世界（Grid World）贯穿全书的统一示例，数学严谨但叙述友好 难度定位 ：⭐⭐⭐⭐ 专家设计 §1 学习目标 从数学角度掌握策略、状态值、动作值等核心概念 推导和应用 Bellman 方程与 Bellman 最优方程 理解 Value Iteration、Policy Iteration、Q-Learning、Sarsa 等经典算法 掌握 Monte Carlo 与 TD 两种无模型学习方法的核心原理与对比 理解 DQN、Experience Replay、Policy Gradient、Actor-Critic 等深度 RL 基础 理解 RL 算法的优化理论根基：随机近似与 SGD §2 背景与动机：为何需要这本书 2.1 现有教材的局限 教材类型 代表作 局限 工程实现派 Sutton & Barto《RL 导论》 数学推导较少，直觉多于证明 理论数学派 Bertsekas《RL 与最优控制》 数学要求过高，对初学者不友好 深度学习派 Spinning Up (OpenAI) 侧重深度 RL，缺乏理论基础 2.2 本书的独特定位 《Mathematical Foundations of Reinforcement Learning》 由西湖大学施若石（ShiYuzhao）教授编写，于 2025 年由 Springer 出版。本书定位： 数学严谨但叙述友好 ：不是\"显然可得\"，而是逐步推导 统一示例贯穿全书 ：所有概念和算法都用网格世界（Grid World）阐释 从基础到算法系统覆盖 ：10 章内容形成完整知识体系 配套资源丰富 ：54 节配套视频（B 站 210 万+播放）、PDF 完整版、代码实现 2.3 影响力 指标 数据 GitHub Stars 15,384 Forks 1,443 B 站播放量 210 万+ YouTube 视频 54 节（英/中双语） 第三方代码 Python、MATLAB、R、C++ §3 核心概念：RL 的数学基础 3.1 网格世界（Grid World） 本书统一使用网格世界作为示例环境： 0 1 2 3 ┌───┬───┬───┬───┐ │ S │ │ │ G │ S=起始点, G=目标点 ├───┼───┼───┼───┤ │ │ │ │ │ ├───┼───┼───┼───┤ │ │ │ │ │ └───┴───┴───┴───┘ Agent在4×3网格中移动 网格世界特性 ： 状态空间 S = {0, 1, …, 11}（12 个格子） 动作空间 A = {上， 下， 左， 右} 奖励：每步-1（鼓励快速到达目标） 终止条件：到达目标 G 3.2 马尔夫决策过程（MDP） RL 问题建模为 MDP：$(S, A, P, R, \\gamma)$ # MDP五元组 class MDP : S : List [ State ] # 状态空间 A : List [ Action ] # 动作空间 P : Dict # 转移概率 P(s'|s,a) R : Callable # 奖励函数 R(s,a,s') gamma : float # 折扣因子 γ ∈ [0,1] 核心关系 ： 策略 $\\pi(a|s) = P(a_t|a_{t-1},…)$：状态到动作的概率分布 状态值函数 $V^\\pi(s) = E_\\pi[G_t|S_t=s]$：从状态 s 出发的期望累积奖励 动作值函数 $Q^\\pi(s,a) = E_\\pi[G_t|S_t=s, A_t=a]$：在状态 s 执行动作 a 的期望累积奖励 §4 核心方程：Bellman 方程体系 4.1 回报（Return）与折扣因子 回报是累积折扣奖励： $$G_t = R_{t+1} + \\gamma R_{t+2} + \\gamma^2 R_{t+3} + … = \\sum_{k=0}^{\\infty} \\gamma^k R_{t+k+1}$$ 折扣因子 $\\gamma$ 的物理意义 ： $\\gamma \\to 0$：只关注立即奖励（短视） $\\gamma \\to 1$：平等对待近期和远期奖励（长期规划） 4.2 Bellman 方程 状态值函数的 Bellman 方程 ： $$V^\\pi(s) = \\sum_{a \\in A} \\pi(a|s) \\sum_{s’ \\in"
+  },
+  {
+   "url": "https://dirnav.com/d5ad3c35946fabde05ef.html",
+   "status": 200,
+   "text": "强化学习的数学原理：开源课件、PDF 与配套视频 跳到主要内容 AI工具导航 AI 搜索引擎 AI 聊天问答 Agent智能体 Agent工具 桌面Agent AI 文本写作 写作工具 中文写作 论文写作 内容检测 AI笔记工具 标书写作 AI公文写作 AI 绘画作图 图画生成 图片编辑 智能抠图 头像制作 图片放大 美化修复 AI 设计工具 平面设计 Logo设计 室内设计 UI/UX设计 图标设计 AI 视频创作 视频生成 视频编辑 虚拟数字人 动画创作 短剧创作 AI 音频制作 语音生成 音频编辑 音乐创作 播客工具 AI语音克隆 AI 办公学习 文档处理 学习助手 工作效率 论文助手 智能阅读 营销工具 智能翻译 标书助手 求职招聘 教育助手 数据分析 AI 编程开发 智能编程 无代码/低代码 开放平台 应用开发 网站开发 AI大模型 MCP工具服务 AI算力服务 Prompt指令 AI 3D建模 AI 游戏应用 AI 行业服务 AI电商工具 AI硬件设备 AI法律服务 AI金融理财 AI文旅服务 AI初创公司 AI医疗健康 AI 图书馆 AI教程图书 AI入门图书 AI教研图书 AI人物传记 元宇宙图书 AI科幻作品 首页 AI教程图书 强化学习的数学原理：赵世钰《Mathematical Foundations of Reinforcement Learning》开源课件与代码 浏览量 2.9万 收藏量 3万 强 强化学习的数学原理：赵世钰《Mathematical Foundations of Reinforcement Learning》开源课件与代码 github.com 访问网站 复制链接 手机扫码 正在生成二维码… 手机扫码，直接访问 github.com 收藏 强化学习的数学原理是西湖大学赵世钰的强化学习教材，2025 年由 Springer 出版。GitHub 仓库公开全书课件 PDF、网格世界示例代码与勘误，并配有 210 万次播放的同名中文视频课程。 AI教程图书 网站介绍 产品介绍 强化学习的数学原理对应赵世钰的英文教材《Mathematical Foundations of Reinforcement Learning》，2025 年由 Springer 出版。其 GitHub 仓库是这本书的主页：一方面集中提供目录、前言、十章正文、附录和勘误的 PDF 课件，另一方面放出书中网格世界示例的代码，并链接到累计播放超过 210 万次的配套讲解视频。对于想从数学角度理解强化学习、而不只是记住算法流程的读者，这份材料把书、课件、代码和视频放在了一起。 主要功能 十章内容分成工具与算法两部分 ：全书共十章。前半部分讲基础工具：基本概念、贝尔曼方程、贝尔曼最优方程、值迭代与策略迭代、蒙特卡洛方法、随机近似；后半部分讲算法：时序差分、值函数近似、策略梯度与 Actor-Critic。README 说明各章高度相关，通常需要先学前置章节。 完整课件 PDF 可直接下载 ：仓库根目录按序号存放课件：目录、全书概述、前言、第 1 至第 10 章、附录，另有 Springer 版本的勘误表，以及名为 Book-all-in-one 的合订本。想按章授课或按章复习都能单独取用，不必先拼装整本。 网格世界示例代码 ：仓库包含 Code for grid world 文件夹。README 指出书中所有例子都基于同一个网格世界任务，这样读者不必在理解概念和算法之外，再花精力适应不同的示例环境。 与视频课程一一对应 ：README 列出了 L1 到 L10 的讲解视频清单，从基本概念、贝尔曼方程一直排到 Actor-Critic，每讲再细分为多个小节。中文视频发布在 Bilibili 和 YouTube，英文视频发布在 YouTube，可按课件章节找到对应集数。 控制数学深度，提供灰色框选读 ：作者强调本书是数学视角但保持可读性：数学推导的深度经过控制，部分较难内容放在灰色框中，读者可以按兴趣选择是否深入，避免一开始就被推导卡住。 面向零强化学习背景的读者 ：书从最基本概念讲起，不要求读者已有强化学习基础；但需要具备概率论和线性代数的基础，附录中也补充了必要的数学预备知识。适合高年级本科生、研究生、研究人员和工程实践者。 按章节递进的组织方式 ：作者说明每章都建立在前一章之上，并为后续章节做铺垫；介绍算法时会先拆出核心思想，再处理实现细节，减少旁枝末节对理解的干扰。按顺序读比跳读更省力。 开放 Latex/Beamer 源码供教学使用 ：README 说明仓库内容是其课件的 Latex 源码，课件用 Latex/Beamer 制作。正在备课的教师可以联系作者获取源码，作者也表示欢迎在课程中使用课件内容。 正式出版并单独维护勘误 ：该书由 Springer 于 2025 年出版，可作为正式文献引用；Springer 版本的勘误以单独 PDF 放在仓库中，读纸质书时可以先核对勘误再动手推导。 核心优势 解释算法为何这样设计 ：不少强化学习资料侧重给出算法步骤，读者能跑通却不清楚动机。这本书从数学角度展开，目标是让读者不仅知道算法流程，还理解它为什么被设计成这样、为什么能有效工作。 书、课件、代码、视频四件套对齐 ：同一个仓库里能找到全书 PDF、分章课件、示例代码和视频清单，章节编号相互对应。读到某章卡住时，可以直接切到对应视频小节或代码，而不必在多个站点之间反复搜索。 获取门槛低，适合系统自学 ：仓库公开课件、代码与勘误，无需付费即可开始学习；配套中文视频也免费观看。对于想补数学基础又不想先买书的人，可以先跟课件和视频走一遍，再决定是否购买正式出版的教材。 使用方法与使用场景 使用方法 打开 GitHub 仓库，先读 README 的 Why a new book、Contents 与 Readership 三节，确认自己的数学基础与学习目标是否匹配。 按需下载 1 - Table of contents 与 2 - Overview 两份 PDF，先建立十章的整体框架，再决定从哪一章开始。 按章节下载 3 - Chapter N 课件，同时打开 README 中的视频清单，找到 L1 到 L10 对应的小节边看边记。 进入 Code for grid world 文件夹获取示例代码，在网格世界任务上复现书中的例子，验证对公式和算法的理解。 读 Springer 版纸质书时先对照 5 - Errata 勘误表；需要整本离线阅读时使用 Book-all-in-one 合订本。 使用场景 研究生课程或组会学习 ：如果准备开设强化学习课程或组织读书会，可以直接使用分章课件，按十章顺序推进。作者本人从 2019 年起教授研究生强化学习课程，本书即由讲义整理而来。 工程师补数学基础 ：已经会用强化学习库、但说不清贝尔曼方程和策略梯度推导的工程师，可以重点看前半部分的数学工具，再回到自己用到的算法章节，理清符号与假设。 配合视频自学的初学者 ：没有强化学习背景的读者，建议先看 30 分钟的 Overview 视频建立全局印象，再按 L1 到 L10 顺序推进，遇到推导卡住时回到课件对应页。 教师备"
+  }
+ ]
+}

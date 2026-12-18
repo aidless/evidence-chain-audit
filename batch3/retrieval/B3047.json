@@ -1,0 +1,25 @@
+{
+ "id": "B3047",
+ "query": "BF16 模型仅 6.02GB。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D015",
+   "url": "https://itp.cas.cn/xw/ttxw/202612/t20261214_8325110.html",
+   "score": 15.836,
+   "excerpt": "物理专款 信息公开 信息公开规定 信息公开指南 依申请公开 信息公开目录 财政经费 信息公开联系方式 新闻动态 Toggle navigation 战略发展委员会 --> 头条新闻 综合新闻 科研动态 媒体报道 头条新闻 身板小，叫声响：用张量网络“瘦身”的“吉娃娃”大语言模型开源 文章来源: 发布时间: 2026-12-14 【字体: 大 中 小 】 源自量子物理的方法把 4.2B 模型压缩至 3B ，数学推理反而更强 大语言模型在复杂数学推理上越来越强，但能力的提升往往伴随着参数规模和训练成本的快速增长。训练前沿模型所需的算力和数据投入，已经超出大多数高校和科研院所的承受范围，学术界正逐渐退出大模型核心技术研发的主战场。在这种情况下，研究团队想回答一个问题：能否借助量子物理中的原理，把现有模型压缩得更小、更省，同时不损失它的推理能力？ 张量网络最早是为描述量子多体系统发展起来的数学工具，擅长用少量参数刻画高维数据中的局域关联。基于这一思路，中国科学院理论物理研究所张潘研究团队近日正式开源发布了 3.01B 参数的纯文本数学推理模型 Jiwawa1.2-3B （“ Jiwawa ”取自“吉娃娃”的拼音。吉娃娃体型小、叫声响亮，寓意模型参数少而推理能力强）。该模型先用张量网络压缩开源模型，再用低成本的多阶段公开数据微调，参数比母模型少 28.4% ，数学推理能力不降反升。 在高难度数学竞赛基准 AIME 2024/2025/2026 与 HMMT Feb 2025/2026 共 153 道题目的统一评测中（ 256K 上下文上限， avg@10 ）， Jiwawa1.2-3B 交出了亮眼的成绩：开启 Python 代码执行辅助时， 153 道题整体准确率达到 87.78% ，其中三届 AIME 全部超过 90% （分别为 91.67%、90.00%、90.33% ）， HMMT 2025 与 2026 分别达到 83.33% 和 83.94% ；即便完全关闭工具、只靠纯文本逐步推导，整体准确率也达到 84.12% 。无论是否借助工具，这只“瘦身”后的 3.01B 模型都全面反超了未压缩的 4.21B 文本母模型，并在多项测试中与体量更大的开源模型表现相当。 图 1 . Jiwawa1.2-3B 在 AIME 2024/2025/2026 与 HMMT Feb 2025/2026 共 153 道竞赛数学题上的实测表现（蓝色实心柱为纯文本推理，斜线延伸段为结合 Python 代码执行）。 更值得关注的是它的综合性价比。从模型压缩到全部训练完成， Jiwawa1.2-3B 全程仅使用公开数据集（总计 41.2B Token ），在曙光 8000 平台累计消耗约 10,800 卡时，按每卡时 5 元估算，算力总成本仅约 5.4 万元人民币（约 8,000 美元）。不仅训练成本低，推理使用门槛也同样亲民：完整 BF16 模型体积只有 6.02 GB ，借助配套开源的推理插件，单张 32 GB 消费级显卡（如 RTX 5090 ）就能在本地以原生精度部署，支持最长 256K 上下文。 图 2. Jiwawa1.2-3B 全流程训练成本与各阶段公开数据占比（曙光 8000 平台，总计 41.2B Token 、约 10,800 卡时、算力开销约 5.4 万元人民币"
+  },
+  {
+   "doc_id": "D036",
+   "url": "https://sjtullm.gitbook.io/dive-into-llms",
+   "score": 2.89,
+   "excerpt": "前言 | 动手学大模型 Dive into LLMs For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending .md to page URLs. Skip to content 动手学大模型 Dive into LLMs ⌘ Ctrl k 动手学大模型 Dive into LLMs 前言 1. 预训练语言模型微调与部署 2. 提示学习&思维链 3. 大模型知识编辑 4. 模型水印 Powered by GitBook On this page Copy On this page 前言 《动手学大模型》系列编程实践教程 项目动机 《动手学大模型》系列编程实践教程，由上海交通大学《人工智能安全技术》课程讲义拓展而来（教师： 张倬胜 ），旨在提供大模型相关的入门编程参考。通过简单实践，帮助同学快速入门大模型，更好地开展课程设计或学术研究。如果对您有帮助，欢迎 star 。 教程目录 教程内容 简介 地址 微调与部署 预训练模型微调与部署指南：想提升预训练模型在指定任务上的性能？让我们选择合适的预训练模型，在特定任务上进行微调，并将微调后的模型部署成方便使用的Demo！ [ Slides ] [ Tutorial ] 提示学习与思维链 大模型的API调用与推理指南：“AI在线求鼓励？大模型对一些问题的回答令人大跌眼镜，但它可能只是想要一句「鼓励」 [ Slides ] [ Tutorial ] 知识编辑 语言模型的编辑方法和工具：想操控语言模型在对指定知识的记忆？让我们选择合适的编辑方法，对特定知识进行编辑，并将对编辑后的模型进行验证！ [ Slides ] [ Tutorial ] 模型水印 语言模型的文本水印：在语言模型生成的内容中嵌入人类不可见的水印 [ Slides ] [ Tutorial ] 多模态模型 TBD TBD 后门攻击 TBD TBD 免责声明 本教程所有内容仅仅来自于贡献者的个人经验、互联网数据、日常科研工作中的相关积累。所有技巧仅供参考，不保证百分百正确。若有任何问题，欢迎提交 Issue 或 PR。另本项目所用徽章来自互联网，如侵犯了您的图片版权请联系我们删除，谢谢。 欢迎贡献 本教程目前是一个正在进行中的项目，如有疏漏在所难免，欢迎任何的PR及issue讨论。 贡献者列表 感谢以下同学对本项目的支持与贡献: 上海交通大学 袁童鑫 上海交通大学 马欣贝 上海交通大学 何志威 Next 1. 预训练语言模型微调与部署 Last updated 2 years ago 《动手学大模型》系列编程实践教程 项目动机 教程目录 免责声明 欢迎贡献 贡献者列表"
+  },
+  {
+   "doc_id": "D035",
+   "url": "https://github.com/Lordog/dive-into-llms",
+   "score": 2.882,
+   "excerpt": "GitHub - Lordog/dive-into-llms: 《动手学大模型Dive into LLMs》系列编程实践教程 · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partner"
+  }
+ ]
+}

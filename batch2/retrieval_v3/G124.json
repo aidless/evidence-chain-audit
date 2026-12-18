@@ -1,0 +1,25 @@
+{
+ "id": "G124",
+ "query": "INTACT-JEPA 的 95.61% 平均任务成功率代表其通用机器人任务能力（包括真实机器人操作）。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D012",
+   "url": "http://zju3dv.github.io/INTACT-JEPA",
+   "score": 53.953,
+   "excerpt": "al high-dimensional latent space. The idea A world model should not need broad search to express control knowledge it already learned. Forward latent models learn the conditional “given this action, what changes?” Goal-conditioned control then numerically inverts that knowledge with thousands of candidate sequences. This creates a representation-control asymmetry: action shapes the latent during training, but deployment begins again from generic proposals. Every action-labelled transition already contains the missing supervision. It identifies a state-conditioned motion intent and the action that realizes it. INTACT exposes that relation as a first-class interface, trained end to end with the forward JEPA. TL;DR One shared predictor interprets observed physical change and deployable goal intent. Asymmetric gradients preserve physical grounding without pretending that a future goal is the next frame. The conditional mean becomes a zero-search controller; sampling remains available for diversity or local verification. INTACT turns action-aligned latent intent into search-free control. The matched Cube audit, one-epoch macro result, latency study, and representation correlations are distinct evaluations and are not pooled. 1 full-data epoch 95.61% Direct macro SR 0 Direct candidates 3.9–4.8 ms planner latency 23.44× fewer verification samples Method Two intent families. One condit"
+  },
+  {
+   "doc_id": "D013",
+   "url": "https://github.com/RoboParty/INTACT-JEPA",
+   "score": 30.883,
+   "excerpt": "GitHub - Roboparty/INTACT-JEPA: INTACT: Isomorphic Intent-to-Action Learning for Search-Free World Models. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support "
+  },
+  {
+   "doc_id": "D036",
+   "url": "https://github.com/gyf2026/zhao-yang-mao",
+   "score": 21.928,
+   "excerpt": " file Code Open more actions menu Latest commit History 33 Commits 33 Commits Folders and files Name Name Last commit message Last commit date assets assets references references scripts scripts .gitignore .gitignore LICENSE LICENSE README.md README.md SKILL.md SKILL.md View all files Repository files navigation README MIT license More items 找羊毛 让你想买的东西，拿到此刻最好的价。 通用 Agent 技能 · WorkBuddy / Claude Code / 任意客户端 · 全程只读 · 同款只推一次 它是干什么的 一句话： 你想买什么，它就去把这东西当下的最佳优惠找出来；你想白拿什么，它就去把能领的都翻一遍。 注意「最佳优惠」这四个字。 这件事的核心不是抓错价 ——错价一年遇不上几回，遇上还常被砍单。真正天天有用的是：同一款东西，今天是不是比上个月便宜、是不是全网最低、券叠完还能不能再低一点。 正常商品 + 真优惠，才是绝大多数好价的样子。 传统比价是「你搜一次，它答一次」，搜完就完了。这个技能不一样：它记住你的关注清单（动态血糖仪、某款奶粉、某档显卡），反复扫、自动去重、只挑真正划算的送上来—— 推过的同一个东西不会再推第二遍，除非这次真的更便宜 。 主要作用 作用 具体做什么 典型例子 找最佳优惠 全网比价、核对历史价格、算清券后到手价，确认\"这一单是不是此刻最优\" 你看中的扫地机器人，比上个月低 620，是这个型号近半年最低 薅羊毛 银行立减金、话费充值、红包抽奖、免费领 建行每周三 60-20 银联券、2.8 元充 10 元话费 盯 AI 免费额度 各家 API 试用额度、免费模型、学生优惠 某家新模型送 5 亿 token、Gemini 学生套餐免费一年 定点守候 按你的关注清单逐品类搜，到价就报 你只想盯动态血糖仪，它就只报这个 错价当然也抓 （标价少一位数、原价现价严重脱节那种），但它只是\"最佳优惠\"里最罕见的一种，不是这技能的卖点。把错价当核心去找，结果就是天天翻垃圾、错过真正该下手的那一单。 覆盖的站点：什么值得买（全部好价 / 精选 / 白菜 / 优惠券 / 海淘 / 站内搜索）、慢慢买、爱Q生活网、V2EX 优惠节点、赚客吧、0818 团、LINUX DO 福利板块、X（Twitter）、Slickdeals、DealMoon、CamelCamelCamel。 它不会做的事 全程只读。 不下单、不领券、不加购、不发帖、不填任何表单——只把链接和结论给你，动手的是你自己。 不碰你的账号密码。 需要登录的站点（X、LINUX DO）由你在浏览器窗口里自己扫码或输验证码，技能只在登录成功后留一份 cookie 用于下次免登，密码从头到尾不经手。 不刷屏。 什么值得买一页 20 条，全推等于没推。技能里写死了五道闸——门槛 → 新鲜度（超 12 小时不推）→ 同款合并 → 打分排序 → 限额（"
+  }
+ ]
+}

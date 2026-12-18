@@ -1,0 +1,5 @@
+LLM_DONE=0
+RET_DONE=0
+   131 batch3/runs/llm_only.predictions.jsonl
+   131 batch3/runs/retrieval.predictions.jsonl
+   262 total

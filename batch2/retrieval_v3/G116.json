@@ -1,0 +1,25 @@
+{
+ "id": "G116",
+ "query": "这套开源 Harness 能端到端自动产出论文配图（中途不需要用户选风格或做图片目检）。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D019",
+   "url": "https://github.com/Azhi-ss/academic-figure-skills",
+   "score": 45.265,
+   "excerpt": "ADME_EN.md README_EN.md manifest.json manifest.json View all files Repository files navigation README Contributing MIT license More items Academic Figure Skills 简体中文 | English Academic paper figure skills for Claude Code, Cursor, Codex & Gemini CLI. AI 驱动的学术论文配图技能包：看材料 → 第一次出图前选定风格 → 设计并生图 → 对照原图检查。图交出去之后，会问你要不要把这张示意图做成可编辑 PPT。你同意之后， fig-pptx 才做：干净背景、一张完整的透明框架，文字是真文本框。不把图切成格子再拼回去。 是什么？ 3 个可独立安装的 agent skill。 fig-analyze 看仓库、论文、草稿和参考图。 fig-draw 定风格、写规格、生图、检查。交付后会问要不要做成可编辑 PPT，你同意之后 fig-pptx 才做。第一次出图若还没点名风格、也没有要跟随的参考图，会先展示 6 张预览并停下。「直接画」只跳过提示词展示，不代替选风格。三个画面是 classic-technical 、 pastel-airy-ui 、 illustrated-modular ； reference-led 是照着你给的参考图走，不会自动变成手绘风。互不相关的来源或互不相关的图可以分开做；一张图从设计画到检查仍由同一次流程做完。 3 skills · 3 core style profiles · native Codex rendering · reference-aware revision · Install: npx skills add Azhi-ss/academic-figure-skills -g --all 快速开始（30 秒） # 全局安装全部技能（推荐） npx skills add Azhi-ss/academic-figure-skills -g --all 然后对 agent 说： \"分析这个仓库再出图。还没定风格就先给我看预览，选定后再画，不用展示 prompt\" \"参考这篇论文 Figure 2 的画法重画我的框架；保留风格，不复制内容\" 先看有哪些 skill（不安装）： npx skills add Azhi-ss/academic-figure-skills -l 构造、诊断与修订画图提示词 直接调用 fig-draw ，不另建第二套 prompt 编译器： 你可以这样说 交付 “根据这些机制构造英文画图 prompt，先不要生图” 设计简报、完整 prompt、待核实项 “诊断这个 prompt 为什么容易画乱，不改文件” 问题位置、影响和最小修正建议 “颜色丰富一些，但节点、文字、连线不动，修改 prompt” 改动与保留清单、完整新 prompt “按照这个 prompt 直接画图，不用返回提示词” 校验后的内部 prompt、图片和逐版本审核 设计顺序是：读者要看懂什么 → 有证据的结构 → 选定风格或参考图 → 再定布局、锚点和文字 → 把每条边写死 → 出图"
+  },
+  {
+   "doc_id": "D001",
+   "url": "https://github.com/KKKKhazix/khazix-skills",
+   "score": 20.819,
+   "excerpt": "，你只管验收。 但当 AI 真能跑一整夜，一个以前还能临场补救的问题就变得致命： 你的目标写得对不对 。短任务跑偏你看一眼就能纠正；长程任务跑偏，你睡醒时它已经朝错误方向狂奔了八小时。它越勤奋，浪费得越彻底。 目标里最重要的部分，是「什么不能做」 肯尼迪那句登月宣言，关键不在「登月」，在后半句——把人送上月球， 然后安全带回地球 。多出来的「安全返回」四个字，一笔删掉了「单程票」这个最省钱的解法。 Goal 告诉 AI 往哪走，Harness 告诉它哪些路不许走。 没有 Harness 的 Goal，AI 永远会找到你没想到的捷径。 目标七问（心法） 给 AI 定目标就像派一艘船出海，出海前你必须想清楚七件事，缺一条都不行： # 问题 出海版 落到任务书 1 目的 我们为什么出这趟海，找香料还是探航线 遇到没写到的岔路口，它靠这句自己判断 2 完成态 「出去转一圈」不算，「带回三船香料」才算 具体到靠岸那一刻机器就能判 3 证据 谁上船清点货舱。不能船长说满载就是满载 每条验收都要贴出实际命令输出 4 反作弊 不许劫商船凑数：指标达成，事一件没干 把偷懒路径一条条点名禁止 5 地界 只许走这三条航线；粮食只够三十天 白名单 + 跑满 N 轮即停 6 取舍 风暴里保货还是保船？不说，船长只能猜 「算得对 > 做得全 > 做得快」 7 未知 空白海域别硬闯也别抛锚，记下来绕过去 拿不准的写进待裁决清单，跳过做别的 还有第零问： 这张海图是你自己测的，还是听来的 。所以它动笔前一定先钻进代码库亲手跑一遍——文档里写的命令，实际可能根本不存在。 怎么用 把你的想法直接丢给它（下面随便说哪句都能触发），它会先自己进项目实测调研，挑出最多 5 个真需要你拍板的问题问完，再动笔写任务书。如果你本来就说得很清楚，它也可以不问直接写；拿不准且会影响范围或权限的事，还是会先问你。 帮我给 agent 写个目标 帮我详细拆一下这个目标 写个 goal 提示词 让 agent 自己跑这个项目 写出来的是纯 Markdown，就算你的工具没有 /goal 目标模式，直接整段粘贴发出去也一样跑。如果想让它晚上自己跑完，发之前记得把执行那边的权限切到自动放行—— /goal 不会帮你改权限，手动模式下它一碰到没放行的命令就会停下来等你点同意。一般建议用擅长规划的模型来写任务书、擅长长程执行的模型去干活，具体按你手头有的模型挑就行。 → SKILL.md 💽 storage-analyzer（清理垃圾） \"清 Mac 垃圾这件事，过去十几年都靠 CleanMyMac 这种翻译层软件。现在一个 skill 就够了。\" 随口跟 Agent 说一句\"帮我看看存储\"或\"C 盘满了\"，它会扫一遍整机磁盘，在浏览器里打开一份 交互式 HTML 报告 ：磁盘总览、占用 Top 5、清理优先级、🟢🟡🔴 三色分级清单。命令一键复制，也可以直接点按钮移到废纸篓 / 删除（每次都有二次确认弹窗）。 它和 CleanMyMac 的区别 CleanMyMac 是个写死规则的软件，扫到一个 3.8G 的 Chrome 文件夹只会告诉你\"用户缓存文件，可删\"——但你不知道里面到底是什么、删了哪些网站要重新登录。 这个 skill 由 Agent 驱动，每一项都给你 具体路径 + 类型说明 + 删了的影响 + 推"
+  },
+  {
+   "doc_id": "D023",
+   "url": "http://export.arxiv.org/api/query?search_query=all:%22The+End+of+Harness+Engineering%22&max_results=10",
+   "score": 18.229,
+   "excerpt": "<?xml version='1.0' encoding='UTF-8'?>\n<feed xmlns:opensearch=\"http://a9.com/-/spec/opensearch/1.1/\" xmlns:arxiv=\"http://arxiv.org/schemas/atom\" xmlns=\"http://www.w3.org/2005/Atom\">\n  <id>https://arxiv.org/api/zfnGq2uzqu7SVQlePkr40d5REvI</id>\n  <title>arXiv Query: search_query=all:\"The End of Harness Engineering\"&amp;id_list=&amp;start=0&amp;max_results=10</title>\n  <updated>2026-12-17T09:29:55Z</updated>\n  <link href=\"https://arxiv.org/api/query?search_query=all:%22The+End+of+Harness+Engineering%22&amp;start=0&amp;max_results=10&amp;id_list=\" type=\"application/atom+xml\"/>\n  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>\n  <opensearch:totalResults>1</opensearch:totalResults>\n  <opensearch:startIndex>0</opensearch:startIndex>\n  <entry>\n    <id>http://arxiv.org/abs/2607.14707v2</id>\n    <title>Harnessing LLMs for Reliable Academic Supervision: A Comparative Study</title>\n    <updated>2026-07-20T12:40:07Z</updated>\n    <link href=\"https://arxiv.org/abs/2607.14707v2\" rel=\"alternate\" type=\"text/html\"/>\n    <link href=\"https://arxiv.org/pdf/2607.14707v2\" rel=\"related\" type=\"application/pdf\" title=\"pdf\"/>\n    <summary>Large language models routinely produce fluent answers to single-shot prompts, yet deploying them as reliable components of a domain decision system is substantially harder. Closing this gap is the work of harness engineering: the deliberate composition of determi"
+  }
+ ]
+}

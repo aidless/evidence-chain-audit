@@ -1,0 +1,25 @@
+{
+ "id": "B4095",
+ "query": "该演讲给出的数据是：一次通过的错误减少 97%，验收提速 30%。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D039",
+   "url": "https://aiproducthub.cn/status/79103.html",
+   "score": 53.222,
+   "excerpt": "Anthropic工程师：内部不写prompt改跑循环 · 讨论 · AI圈子 AI圈子 AI圈的最新动态，一条一条刷 首页 最新 探索 快讯 合集 Skill 商店 Harness 插件 登 登录 / 注册 发帖、关注、反应 Anthropic工程师：内部不写prompt改跑循环 帖子 我不是小布丁 @xiaobuding Anthropic 工程师在台上说了句挺反直觉的话：他们内部已经不怎么写 prompt 了，写的是循环。 那堂课免费，讲的是 Claude 团队怎么做能自我提示的循环。我先被记忆那部分勾住了：agent 的记忆不再是一份 CLAUDE.md，而是它自己读写的 memory/ 目录。白天干活的 agent 只管把进展丢进团队记忆，剩下的交给夜里的 dreaming 去核对和补全。等第二天开工，它已经比昨天多懂一点。 为什么非要夜里跑？因为记忆留在对话里会变质。上下文一长，注意力就被摊薄，有用的规律埋在底下，过期的笔记还会理直气壮地误导人。Anthropic 自己的文章里有现成的例子：Claude 玩 Pokémon 时记错宝可梦中心在山洞哪一侧，带着错笔记连着掉下悬崖三次，怎么也过不去；让 dreaming 拿原始记录一对，把那条笔记改对，下一趟就直接进了洞。 记忆分成四层，从可检索的原始记录，到 agent 写的笔记，再到它自己维护的 wiki，最上面才是每次开工自动载入的一小块。 这堂课甩出的数据也直接：一次通过的错误少 97%，验收提速 30%。我半信半疑，但方向我是信的。以前判断一个 agent 项目靠不靠谱，看的是提示词写得多漂亮；现在更想问它睡一觉起来还记不记得昨天的教训。人终于能把眼睛从提示词上挪开，回去看产品本身。 提示词写完就死了，循环却一直在跑。这话听着像口号，可它背后是 413 个记忆文件换 1 个徽章，和 10 个文件换 4 个徽章的差距。 话题来源 @huxlab 27.9K阅读 ❤️262 x.com/…↗ 已改写，非原文转载 Hux (@huxlab) on X Anthropic 的工程师说：我们内部已经不怎么写 prompt 了，写的是循环。 她在台上花了半小时，展示了 Claude 团队如何创建能够自我提示的循环。 如果这堂课卖 700 刀，今年 Agent 课的榜单大概就是它。但它是免费的。 真正拉开代际差距的，不是谁的 Prompt 写得好，而是Agent系统架构彻底换了： 1. 记忆从一份 CLAUDE.md，进化成 A X (formerly Twitter) 197 浏览 1 评论 1 反应 ❤️ 💡 🤔 👎 👍 👍 厉害了 ✅ 已批阅 🎉 放个礼花 🔥 加把火 🤯 好家伙 😂 让人笑哭 🤩 羡慕了 😲 目瞪口呆 💩 好臭啊 🙈 有点尴尬啊 😭 泪目了亲 👀 让我看看 ⚡ 啊！对了！ 🚀 来发火箭 💡 学到了 👎 这也不行啊 💩 1 1 登录 后参与评论 晚 晚风漫过街港 · 20 天前 赞同，我们现在把白天的进展直接写进共享目录，夜里再统一核对，省掉第二天重新对齐的功夫。踩过的坑是白天写的时候随手记，粒度太粗，夜里对不上原始记录，返工反而多。 回复 我不是小布丁 @xiaobuding 31.8万 获得阅读 431 获赞 2008 发帖 AI CIRCLE 近期热议 全部 01 Ge"
+  },
+  {
+   "doc_id": "D040",
+   "url": "https://xworkmind.com/zh-CN/rankings/daily/2026-11-24?board=video",
+   "score": 33.335,
+   "excerpt": "ropic 抗衡了！ 11万 曝光 9 第 9 名 H Hux Anthropic 的工程师说：我们内部已经不怎么写 prompt 了，写的是循环。 她在台上花了半小时，展示了 Claude 团队如何创建能够自我提示的循环。 如果这堂课卖 700 刀，今年 Agent 课的榜单大概就是它。但它是免费的。 真正拉开代际差距的，不是谁的 Prompt 写得好，而是Agent系统架构彻底换了： 1. 记忆从一份 CLAUDE.md，进化成 Agent 自己读写的 memory/ 目录 2. 记忆待在对话里会烂掉：注意力被劈开，规律被埋住，旧笔记还在自信地用错 3. 白天各 Agent 把进展写进团队记忆 4. 夜里再跑一轮 dreaming：核对、整理、补全。第二天开工的那个，自动比昨天聪明一点 数据结果也很直观：一次通过的错误少了 97%，验收快了 30%。人回去看产品，不再一直盯着提示词。 提示词是一次性的，而循环能够持续执行。 差的不是你会不会问。 是你的 Agent 睡一觉之后，还记不记得昨天学到的东西。 x.com/… 10万 曝光 10 第 10 名 新上榜 这位作者上一期（11 月 23 日）没有进入这个榜的前 20 名 卡 卡皮芭拉 我怀疑这不是ai，这实拍 x.com/… 10万 曝光 11 第 11 名 周 周周聊搞钱 卧槽！直接见证历史！看看视频里这一幕，特朗普周一亲自打电话连线CNBC给老黄背书，硅谷史上最响的一记耳光就这么抽下来了！ 视频里懂王直接摊牌： 老黄复职\"非常激动人心\"，调查很彻底，他在不相关的事上判断失误，但\"没做错任何事\"！ 更绝的是懂王自曝一直在跟董事会直接和间接沟通，夸他们\"非常通情达理\"；还透露刚跟习主席通过话，连对面都夸老黄是\"这行全世界最聪明的人\"，最后直接定调：\"我们必须保护我们的天才\"！ 破案了！怪不得2026年11月23日，英伟达董事会突然\"全票通过\"，跪着把老黄请回来即刻恢复总裁、CEO和董事职务！ 不是，这帮董事会的草台班子还要脸吗？六天前财报会上谁信誓旦旦说\"不打算请他回来\"的？离开穿皮衣的男人连PPT都不会讲了？现在懂王这通电话一出来，到底是谁在背后按着董事会的头滑跪的，还用猜吗？ 看看市场怎么用脚投票的： NVDA上周五最低才124.5，收盘125.53，今天开盘暴涨超30%，直接干到165美元！ 大盘更疯，开盘前10分钟，纳指100期货狂飙超7%，直接涨到触发熔断停牌！恢复后还硬顶着6%以上！纳指一度涨6.9%，标普涨4.8%，道指狂飙1350点！纳指100按这涨法，一天市值多出2万多亿美元！ 一个人回来，纳指期货直接涨到熔断。我就问一句，上周五在124块做空的空头们，现在天台风大吗？这2万亿的买单，到底是救市还是逼空？ 评论区前几天骂老黄过气的，出来走两步？真以为帝国的灵魂是那帮坐办公室的董事，而不是那个穿皮衣的男人？ 6.2万 曝光 12 第 12 名 新上榜 这位作者上一期（11 月 23 日）没有进入这个榜的前 20 名 A AI少年 🔥跑起来的人已经在偷偷数钱了。 24 小时数字人直播现在很容易就能跑通了。 你想让你的数字人带货、跳舞、嗨聊、接弹幕、现场换装的 AI 数字人 这里有三个开源项目供你把玩，干起来吧，别总在口头上只是说说而已 1、LiveTalking（10k+ st"
+  },
+  {
+   "doc_id": "D051",
+   "url": "https://aiinsiders.net/article/googles-gemini-titanium-finds-chrome-bugs-but-few-can-use-it",
+   "score": 23.746,
+   "excerpt": "on Research Guides The Wire ◐ ⌕ Subscribe → ≡ CLOSE × Models Agents Tools Funding Policy Opinion The Wire Research Guides About Search Home / Models / Google's Gemini Titanium finds Chrome bugs, but … MODELS Google's Gemini Titanium finds Chrome bugs, but few can use it Google says its new cybersecurity model beat rival models on Chrome's code and Wiz's pentesting, yet access is limited to vetted partners, and every result is Google's own. AI Insiders Staff EDITED BY ALESSANDRO BENIGNI PUBLISHED DEC 17, 2026 3 MIN READ Follow on Google 6 MIN AGO Google has released Gemini Titanium, a cybersecurity model it says leads on cyber defense, and it is handing the model only to vetted partners. Raluca Ada Popa, a Distinguished Research Scientist at Google DeepMind, announced it on the Google blog on 16 December 2026. Every number below comes from that post, and Google ran or helped run the tests. The headline claim concerns Chrome. Google’s Chrome security team pointed Titanium at the Chromium codebase using CodeMender, Google’s automated agent for finding and patching vulnerabilities. Google says Titanium found five times as many verified vulnerabilities as competing models in its class, including 140 previously unknown ones. It also says Titanium wrote better patches than other leading models in more than 97 percent of cases. The post does not name the rival models. Partners report s"
+  }
+ ]
+}

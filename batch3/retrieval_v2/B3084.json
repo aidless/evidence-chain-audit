@@ -1,0 +1,25 @@
+{
+ "id": "B3084",
+ "query": "Sequential Thinking MCP 是深度推理引擎，装上后 Antigravity 会在后台把多步逻辑推演连同边界自检走完。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D034",
+   "url": "https://github.com/modelcontextprotocol/servers/blob/main/src/sequentialthinking/README.md",
+   "score": 72.513,
+   "excerpt": "ise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} modelcontextprotocol servers Repository navigation Code Issues 11 ( 11 ) Pull requests 1 ( 1 ) Only collaborators can create PRs Actions Projects Security and quality 70 ( 70 ) Insights More items Files Expand file tree main Breadcrumbs servers / src / sequentialthinking / README.md Copy path Blame More file actions Blame More file actions Latest commit History History History 264 lines (198 loc) · 10.5 KB main Breadcrumbs servers / src / sequentialthinking / README.md Copy path Top File metadata and controls Preview Code Blame 264 lines (198 loc) · 10.5 KB Raw Copy raw file Download raw file Outline Edit and raw actions Sequential Thinking MCP Server An MCP server implementation that provides a tool for dynamic and reflective proble"
+  },
+  {
+   "doc_id": "D036",
+   "url": "https://cobrain.space/blog/antigravity-long-term-memory",
+   "score": 39.88,
+   "excerpt": "How to give Google Antigravity long-term memory — Cobrain cobrain Shared memory Guides Pricing Blog What's new About Dark Light Create your brain Go to your brain Open the menu Shared memory Guides Pricing Blog What's new About Contact Dark Light Create your brain, free Go to your brain Free. We do not ask for a card, and it does not expire. Blog · 25 November 2026 · 6 min How to give Google Antigravity long-term memory What Google Antigravity remembers between sessions, where rules, skills and /learn stop, and how to give it long-term memory over MCP that other AIs can read. In this article What Antigravity keeps between sessions Where it stops MCP: the way in for a real memory How Cobrain fits Quick answers Start a new conversation in Google Antigravity and the agent knows your code, because it can read it. It doesn't know what you settled yesterday: that the staging database is off limits, that the client wants dates written the European way, that the obvious fix was tried last week and broke the build. Google's own documentation says it plainly: \"Agents don't remember conversations.\" This article covers what Antigravity does keep between sessions, where that stops, and how to give it a long-term memory over MCP that you can read and correct. Everything about Antigravity here was checked against its official documentation on 25 November 2026. What Antigravity keeps between s"
+  },
+  {
+   "doc_id": "D035",
+   "url": "https://qiita.com/WiseYaroslav28/items/c0e8ebf7df78a58d574b",
+   "score": 34.959,
+   "excerpt": "Google AntiGravity 2.0でエージェントが過去の記憶を掘り起こすたびに自動コンパクションが走っていた件（と、38msのローカル検索でそれを解決した話） #MCP - Qiita Go to Qiita Advent Calendar Top search search Search Login Signup search Trend Advent Calendar Stock List Question Official Event Qiita Zine open_in_new Organization Qiita Careers open_in_new AI x Dev x Team open_in_new 0 Go to list of users who liked 0 Share on X(Twitter) Share on Facebook Add to Hatena Bookmark more_horiz Delete article close Deleted articles cannot be recovered. Draft of this article would be also deleted. Are you sure you want to delete this article? Cancel Delete delete @ WiseYaroslav28 Google AntiGravity 2.0でエージェントが過去の記憶を掘り起こすたびに自動コンパクションが走っていた件（と、38msのローカル検索でそれを解決した話） MCP SQLite ONNX OpenSource Antigravity 0 Last updated at 2026-12-06 Posted at 2026-12-05 ある深夜、Google AntiGravity 2.0を使ったプロジェクトの2週目に、私はエージェントにごく普通の質問を投げかけました。「先週対応したクロスボーダーの税務エッジケース、どう処理したか覚えてる？同じ修正をここにも適用して」。 その直後に起きたことは、まるでスペアキーを1本見つけるために、誰かが3つの書類棚の引き出しをまるごと床にぶちまける光景を見ているようでした。 エージェントは迷わず、生データの transcript.jsonl を直接読み込み、800行ずつデータを漁り始めました。1〜800行目：該当なし（+11kトークン）。801〜1600行目：まだ見つからない（+12kトークン）。さらに広範な grep が過去のツールログやシステムラッパーまで引っ張り込んできます。わずか2分で約48,000トークンを焼き尽くし、コンテキストバーは89%に達し、自動コンパクションが発動。結果としてエージェントは、今まさに取り組んでいた実際のタスクの半分を綺麗さっぱり忘れてしまいました。 ちょうどその頃、もう一つの小さなフラストレーションも積み重なっていました。実際の開発におけるエージェントのワークフローでは、決定事項の半分はクリエイティブな文章作成でもコーディングでもありません。それは単なるバイナリの判定やルーティングの分岐です。「このdiffにAPIキーが漏洩していないか？」「このチケットはPostgre"
+  }
+ ]
+}

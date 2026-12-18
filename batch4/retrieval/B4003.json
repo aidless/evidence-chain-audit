@@ -1,0 +1,25 @@
+{
+ "id": "B4003",
+ "query": "2026 年的损失超过 2023、2024 和 2025 三年损失之和。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D042",
+   "url": "https://arxiv.org/html/2605.23872",
+   "score": 49.524,
+   "excerpt": "Euler step on an ODE , we instead treat looping as a refinement of the same approximation, replacing one large update with smaller damped sub-steps. Across seven dense, sparse MoE, and MLA+MoE model families, our method improves Qwen3-4B-Instruct by +2.64 pp on MMLU-Pro, Qwen3-30B-A3B-Instruct by +1.14 pp on CommonsenseQA, and Moonlight-16B-A3B-Instruct by +1.20 pp on OpenBookQA. † † footnotetext: University of Texas at Austin 1 Introduction Looped transformers ( Giannou et al., 2023 ; Fan et al., 2025 ) , Universal Transformers ( Dehghani et al., 2019 ; Lan et al., 2020 ) , and Deep Equilibrium models ( Bai et al., 2019 ; Bai et al., 2020 ) all incorporate recurrence into the architecture ( Xu and Sato, 2025a ; Saunshi et al., 2025 ; Merrill and Sabharwal, 2025 ; Gong et al., 2025 ) and weights ( Geiping et al., 2025a ; Zhu et al., 2025 ; Prairie et al., 2026 ; Wu et al., 2025 ) . Layers are tied across loop iterations and optimized accordingly, so the recurrence structure is inseparable from the trained parameters. As a consequence, looping cannot be applied to a model that was not trained with this methodology in mind, which is the case for almost all publicly released language-model checkpoints. This naturally gives rise to the core question of this paper: Concretely, modern open-weight LLMs, such as Qwen3 ( Team, 2025b ) , Llama-3.2 ( Team, 2024a ) , Moonlight ( Liu et al."
+  },
+  {
+   "doc_id": "D026",
+   "url": "https://arxiv.org/html/2612.06276v1",
+   "score": 37.246,
+   "excerpt": " query reads both memories. The routing split governs cost: training combines a linear-time recurrent pass with pairwise attention over retained keys, while inference carries a fixed-size recurrent state plus the retained entries in the KV cache. Across 400M–2B parameters, Ark is competitive with Transformers and with hybrids that interleave softmax- and linear-attention layers, while storing about 90% and 25–53% less memory, respectively. Ark’s smaller memory thus speeds up long-context decoding: at 64K, the 2B model is 1.8 × 1.8\\times faster than a GLA hybrid and 3.8 × 3.8\\times faster than FlashAttention-4. Code is available at https://github.com/goombalab/ark . 1 Introduction Autoregressive language models differ in how the current token reads past context, and that choice is set by the similarity kernel. Transformers ( Vaswani et al., 2023 ) compare each query to every past key through an exponential (softmax) kernel; because this kernel does not factorize, they must cache the entire history and pay quadratic training cost. Linear-attention and state-space models (SSMs) ( Katharopoulos et al., 2020 ; Gu and Dao, 2024 ) use interactions that factorize, so the past folds into a fixed-size recurrent state that is cheap to carry but cannot recover any single token exactly. Hybrids ( Kimi Team et al., 2025 ; Blakeman et al., 2025 ) interleave the two, but the split is coarse: e"
+  },
+  {
+   "doc_id": "D024",
+   "url": "https://surfing.salty.vip/zh/posts/20261215-jepa-2026-12-15",
+   "score": 36.284,
+   "excerpt": "ine intelligence，指的就是这套完整架构。 三条常见误解，各用一句话澄清：JEPA 是一个架构族，同一思想下有 I-JEPA、V-JEPA、LeJEPA、LeWM、H-JEPA 等不同实现；它不生成任何模态的输出，“多模态时代”的前提需要单独证明；“Joint Embedding” 指联合训练编码器与预测器，和“多模态对齐”没有必然关系。 表征坍缩 这个架构有一个致命的平凡解。训练只最小化表征空间的预测误差，那么编码器把所有输入映射成同一个向量、预测器输出同一个向量，损失就归零，模型什么也没学到。没有重建信号，也没有负样本对比，梯度里没有任何东西阻止编码器走这条捷径。假设一场考试只判“你的答案和标准答案一不一致”。学生很快会发现一个偷懒办法：所有题都写同一个答案。判卷标准用的也是同一套编码器，于是每次都对，其实什么都没学会。JEPA 也会这么偷懒：把猫的图、狗的图都写成同一张小纸条，预测误差变成 0。这叫表征坍缩（representation collapse）。LeCun 在 2022 年原文里用“能量面坍塌”描述过这个风险：压低训练样本的能量容易，难的是让其余输入保持高能量。坍缩失效得毫无征兆，损失曲线看起来完美，下游指标却不动。 flowchart LR subgraph good[\"正常：各写各的纸条\"] A1[\"猫的图\"] --> E1[\"编码器\"] A2[\"狗的图\"] --> E1 E1 --> S1[\"猫有猫的纸条\"] E1 --> S2[\"狗有狗的纸条\"] end subgraph bad[\"坍缩：全写同一张纸条\"] B1[\"猫的图\"] --> E2[\"编码器\"] B2[\"狗的图\"] --> E2 E2 --> S3[\"所有输入同一张纸条\"] S3 --> Z[\"预测误差 = 0，什么也没学到\"] end 图 2：坍缩的两种写法只差一步。正常时每个输入有自己的纸条；坍缩时所有输入写成同一张纸条，预测误差归零，什么也没学到。 SADL 论文还指出一个更细的坑：正则约束加在投影层输出上，编码器自己可能仍然坍缩，因为编码器丢掉的信息在投影层之后找不回来。 LeJEPA 论文对现状的诊断是：缺少理论，防坍缩只能靠 ad-hoc 的工程经验。四年的关键工作都围着这一个点转。防坍缩的路线有四条：I-JEPA 用 EMA 目标编码器加 stop-gradient；LeJEPA 把嵌入分布约束成各向同性高斯，正则项叫 SIGReg；Drive vs Decay 把训练稳定性写成驱动力 γ 与衰减 σ 的相边界；SADL 用 Supply And Demand Loss 直接约束编码器。下面按时间过一遍这些工作。 四年解题史 flowchart TB T1[\"2023-01 I-JEPA：EMA + stop-grad\"] --> T2[\"2024-02 V-JEPA：搬到视频\"] T2 --> T3[\"2025-06 V-JEPA 2：1B 编码器，上真机\"] T3 --> T4[\"2025-11 LeJEPA：SIGReg 理论\"] T4 --> T5[\"2026-03 LeWM 与 V-JEPA 2.1\"] T5 --> T6[\"2026-10 H-JEPA 与 Drive vs Decay\"] T6 --> T7[\"2026-11"
+  }
+ ]
+}

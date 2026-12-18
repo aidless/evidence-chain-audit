@@ -1,0 +1,51 @@
+{
+ "id": "A21",
+ "query": "JEPA 训练 encoder 和 predictor，predictor 预测被遮住部分的 embedding（I-JEPA、V-JEPA）。",
+ "engine": "exa",
+ "retrieved_at": "2026-12-17T14:16:09+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning",
+   "url": "https://arxiv.org/html/2506.09985v1",
+   "snippet": "### 2.1 Methodology ##### Mask-Denoising in Representation Space. The V-JEPA objective aims to predict the learned representation of a video $y$ from a view $x$ of that video that has been masked, i.e., from which patches have been randomly dropped (Figure 2, left). The task meta-architecture consis"
+  },
+  {
+   "title": "Self-Supervised Learning from Images with aJoint-Embedding Predictive Architecture",
+   "url": "https://arxiv.org/html/2301.08243v3",
+   "snippet": "## 3 Method Figure 3: I-JEPA. The Image-based Joint-Embedding Predictive Architecture uses a single context block to predict the representations of various target blocks originating from the same image. The context encoder is a Vision Transformer (ViT), which only processes the visible context patch"
+  },
+  {
+   "title": "Revisiting Feature Prediction for Learning Visual Representations from Video",
+   "url": "https://arxiv.org/html/2404.08471",
+   "snippet": "## 3 Methodology: Video-JEPA Figure 2: Joint-Embedding Predictive Architectures are trained to predict the representation of an input $y$ from the representation of another input $x$. The additional variable $z$ provides the predictor with information about the transformation that computes $y$ from "
+  },
+  {
+   "title": "facebookresearch/jepa",
+   "url": "https://github.com/facebookresearch/jepa",
+   "snippet": "We train a conditional diffusion model to decode the V-JEPA feature-space predictions to interpretable pixels; the pretrained V-JEPA encoder and predictor networks are kept frozen in this process. The decoder is only fed the representations predicted for ---"
+  },
+  {
+   "title": "Tutorial on Joint Embedding Predictive Architectures (JEPA): Foundations, Applications, and Future Directions",
+   "url": "https://doi.org/10.36227/techrxiv.176469421.19270944/v2",
+   "snippet": "V-JEPA [11] applies JEPA to the video domain. The architecture is built on standard ViT. ... This approach creates a challenging prediction task, as it masks out entire regions for the full duration. ... The encoder processes these few visible tokens, and ---"
+  },
+  {
+   "title": "CVPR 2023 Open Access Repository",
+   "url": "https://openaccess.thecvf.com/content/CVPR2023/html/Assran_Self-Supervised_Learning_From_Images_With_a_Joint-Embedding_Predictive_Architecture_CVPR_2023_paper.html",
+   "snippet": "The idea behind I-JEPA is simple: from a single context block, predict the representations of various target blocks in the same image. A core design choice to guide I-JEPA towards producing semantic representations is the masking strategy; specifically, it"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://arxiv.org/html/2506.09985v1",
+   "status": 200,
+   "text": "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning Report GitHub Issue × Title: Content selection saved. Describe the issue below: Description: Submit without GitHub Submit in GitHub arXiv is now an independent nonprofit! Learn more × Back to arXiv Why HTML? Report Issue Back to Abstract Download PDF <path d=\"M32 32C14.3 32 0 46.3 0 64l0 96c0 17.7 14.3 32 32 32s32-14.3 32-32l0-64 64 0c17.7 0 32-14.3 32-32s-14.3-32-32-32L32 32zM64 352c0-17.7-14.3-32-32-32S0 334.3 0 352l0 96c0 17.7 14.3 32 32 32l96 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-64 0 0-64zM320 32c-17.7 0-32 14.3-32 32s14.3 32 32 32l64 0 0 64c0 17.7 14.3 32 32 32s32-14.3 32-32l0-96c0-17.7-14.3-32-32-32l-96 0zM448 352c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 64-64 0c-17. [truncated to 8000 characters]"
+  },
+  {
+   "url": "https://arxiv.org/html/2301.08243v3",
+   "status": 200,
+   "text": "Self-Supervised Learning from Images with aJoint-Embedding Predictive Architecture Report GitHub Issue × Title: Content selection saved. Describe the issue below: Description: Submit without GitHub Submit in GitHub arXiv is now an independent nonprofit! Learn more × Back to arXiv Why HTML? Report Issue Back to Abstract Download PDF <path d=\"M32 32C14.3 32 0 46.3 0 64l0 96c0 17.7 14.3 32 32 32s32-14.3 32-32l0-64 64 0c17.7 0 32-14.3 32-32s-14.3-32-32-32L32 32zM64 352c0-17.7-14.3-32-32-32S0 334.3 0 352l0 96c0 17.7 14.3 32 32 32l96 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-64 0 0-64zM320 32c-17.7 0-32 14.3-32 32s14.3 32 32 32l64 0 0 64c0 17.7 14.3 32 32 32s32-14.3 32-32l0-96c0-17.7-14.3-32-32-32l-96 0zM448 352c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 64-64 0c-17.7 [truncated to 8000 characters]"
+  }
+ ]
+}

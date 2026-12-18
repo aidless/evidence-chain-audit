@@ -1,0 +1,25 @@
+{
+ "id": "G125",
+ "query": "TotalSegmentator 可以从任意（any）CT 或 MRI 影像里稳定分出解剖结构。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D002",
+   "url": "https://github.com/wasserth/TotalSegmentator",
+   "score": 101.625,
+   "excerpt": "ockerfile LICENSE LICENSE README.md README.md pyproject.toml pyproject.toml setup.py setup.py View all files Repository files navigation README Contributing Apache-2.0 license More items TotalSegmentator Tool for segmentation of most major anatomical structures in any CT or MR image. It was trained on a wide range of different CT and MR images (different scanners, institutions, protocols,...) and therefore works well on most images. A large part of the training dataset can be downloaded here: CT dataset (1228 subjects) and MR dataset (616 subjects). You can also try the tool online at totalsegmentator.com or as 3D Slicer extension . ANNOUNCEMENT: TotalSegmentator now can predict height, weight, age and sex: totalseg_get_body_stats . ANNOUNCEMENT: The new tasks vertebrae_pp will greatly improve vertebrae segmentations (less mixup of neighboring vertebrae). ANNOUNCEMENT: We created web applications for abdominal organ volume , aorta diameter , spine report , pulmonary artery diameter , contrast phase detection and body weight prediction . Main classes for CT and MR: TotalSegmentator supports a lot more structures. See subtasks or here for more details. Created by the department of Research and Analysis at University Hospital Basel . If you use it please cite our Radiology AI paper ( free preprint ). If you use it for MR images please cite the TotalSegmentator MRI Radiology paper "
+  },
+  {
+   "doc_id": "D022",
+   "url": "https://theindependentai.com/hype-or-fact/end-of-harness-engineering-paper-claim",
+   "score": 8.467,
+   "excerpt": "Viral post: Chinese researchers published a paper titled… Skip to content 17 December 2026 A clearer view of AI. Submit for review Subscribe WEEKLY NEWSLETTER The AI Insider A weekly round-up of the AI tools worth your time, and the hype to ignore. Email address Subscribe I agree to receive The AI Insider newsletter from The Independent AI by email. Unsubscribe at any time using the link in each newsletter. Calm mode THE INDEPENDENT AI . The Brief AI Tools Agents News Hype or Fact? Worth testing AI Radar About Hype or Fact? / Viral post: Chinese researchers published a paper titled 'The End of Harness Engineering' HYPE OR FACT? · CHECKED 2 DECEMBER 2026 Viral post: Chinese researchers published a paper titled 'The End of Harness Engineering' OUR VERDICT Hype The Independent AI ’s verdict on this claim: Hype . Our original verdict: “ Hype. No paper has that title. The research being shared, 'Harness Learning Enables Generalizable Test-Time Adaptation' (arXiv:2609.35738), trains a small proposer model with reinforcement learning to revise an agent's executable harness from execution feedback, without changing the main model's weights. That automates harness engineering; it doesn't end it. ” How we judge THE CLAIM “ Chinese researchers just dropped a paper with a title that should make every agent framework nervous: 'The End of Harness Engineering'. ” @hanakoxbt · Original post ↗ "
+  },
+  {
+   "doc_id": "D029",
+   "url": "https://github.com/mattpocock/skills",
+   "score": 7.856,
+   "excerpt": "d collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appeara"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "A10",
+ "query": "孙俊涵名下旧仓库一天之内一口气合进了 6 个修复补丁。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D048",
+   "url": "https://partner.open-douyin.com/docs/resource/zh-CN/mini-game/guide/business-guide/revenue/sharingclause/game-settlement-guide",
+   "score": 6.785,
+   "excerpt": "小游戏结算政策导览_抖音开放平台 开发者文档 小游戏 快速入门 开发 运营 社区 “/”唤起搜索 控制台 登录 快速入门 抖音小游戏入门指南 小游戏接入指南 商业能力指南 买量推广 收入结算 结算政策 小游戏结算政策导览 小游戏广告收入结算规则 小游戏内购收入结算规则 小\u0000\u0000游戏减免版内购收益政策说明 小游戏2026年7-8月开发者内容激励政策 小游戏投放金限时激励活动规则 小游戏任务金限时激励活动规则 小游戏任务金常见问题说明 小游戏T+1提现能力开通 结算指引 关于小规模纳税人税率政策调整 未成年人退款功能使用指南 虚拟支付 常见问题 快速入门 / 商业能力指南 / 收入结算 / 结算政策 / 小游戏结算政策导览 小游戏结算政策导览 收藏 我的收藏 本导览对应的结算政策自 2026年11月1日 起生效。为鼓励开发者投入内容经营，生效后发行人及星图一口价场景下满足减免版条件的开发者可获得内购结算基数10%的任务金(相较政策更新前+10%） 导览仅为方便开发者快速理解的概括性内容，可能存在更新延迟的情况。结算相关事宜，最终请以各政策文档的具体约定为准 分类 现金结算 小游戏广告收入结算规则 小游戏内购收入结算规则 投放金 （限时激励活动） 2026年11月1日~2026年12月31日期间 小游戏投放金限时激励活动规则 任务金 （限时激励活动） 2026年11月1日~2026年12月31日期间 小游戏任务金限时激励活动规则 广告收入 ​ • 投广场景 ：开发者可获得广告收入 90% 的 现金 收益 • 非投广场景 ：开发者可获得广告收入 60% 的现金收益 • 投广场景 ：开发者可获得相当于广告收入 5% 的 投放金 ​ 1 . 发行人及星图一口价场景 ：相当于广告收入 20% 的 任务金 2 . 满足 任务金激励规则 要求的开发者可获得： • 投广场景 ：相当于广告收入 5% 的 任务金 内购收入 减免版 ​ 满足 减免版条件 的开发者可获得： • 投广场景 ：内购结算基数 90% 的 现金 收益 • 非投广场景 ：内购结算基数 80% 的 现金 收益 ​ 满足 减免版条件 的开发者可获得： • 投广场景 ：相当于内购结算基数 5% 的 投放金 ​ 1 . 满足 减免版条件 的开发者可获得： • 发行人及星图一口价场景 ：相当于内购结算基数 10% 的 任务金 2 . 满足 减免版条件 ，且满足 任务金激励规则 要求的开发者可获得： • 投广场景： 相当于内购结算基数 5% 的 任务金 一般版 开发者可获得内购结算基数60％的现金收益 无 无 • 内购结算基数定义：扣除支付渠道费后的小游戏 内购 消费总额（苹果支付渠道费为12%，此外苹果可能还会基于汇率、税费等原因代扣其他费用，具体以苹果实际结算为准，其他支付场景则目前统一计为1%；为避免疑义，用户核销的平台小游戏优惠券金额不会产生支付渠道费） • “小游戏内购消费总额”查看路径：「抖音开放平台」-「商业化」-「虚拟支付」-「支付数据」-「分成前内购变现收入」，选择归因渠道来源为「发行人」与「星图一口价」可查看发行人及星图一口价场景的小游戏内购消费总额，选择归因渠道来源为「广告」可查看投广场景的小游戏内购消费总额 • 说明：支付渠道费并非新增费用类目， 《小游戏虚拟道具支付协议》 等协议中早已约定该"
+  },
+  {
+   "doc_id": "D063",
+   "url": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills",
+   "score": 4.106,
+   "excerpt": "GitHub - brycewang-stanford/Auto-Empirical-Research-Skills: 🔬 Agent skills for reproducible empirical research in 8 social sciences: 1,100+ skills in 78 audited collections, plus a map of 23,000+ skills in 119 repos. | 实证研究 AI Agent 技能库：78 个合集、1,100+ 个 skill，另附 119 个仓库、23,000+ skill 的生态地图。-- By CoPaper.AI from Stanford REAP, the team behind StatsPAI. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security "
+  },
+  {
+   "doc_id": "D001",
+   "url": "https://github.com/vanwayplus/open_solved_jepa",
+   "score": 3.127,
+   "excerpt": "ctivity Stars 696 stars Watchers 2 watching Forks 138 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 9 Commits 9 Commits Folders and files Name Name Last commit message Last commit date assets assets benchmarks benchmarks docs docs results results scripts scripts src src .gitignore .gitignore .nojekyll .nojekyll LICENSE LICENSE README.md README.md index.html index.html requirements.txt requirements.txt View all files Repository files navigation README MIT license More items open_solved_jepa Unofficial Reproduction & Empirical Audit of \"I Have Solved JEPA / Platonic INTACT\" (Zero-Template Centered CKA + Δz ) Important Unofficial Reproduction Disclaimer (非官方复现声明) : EN : This repository is NOT the original author's official code release and is unaffiliated with Junhan Sun ( @DavidSunok47 on X ). Following the viral Dec 13, 2026 X post ( \"I have completely solved JEPA. A new era—the multimodal era—is coming. I will open-source it.\" — see @DavidSunok47 and quote thread @HaoZhang623 ), for which official code/paper have not yet been published, this repository is strictly an independent community reproduction and stress-test version built with zero hand-written antonym templates on top of the author's prior open-source SADL / INTACT-JEPA primitives. 中文 ：本仓库 不是原作者官方开源版本 ，仅为 第三方独立复现与压力测试版本 。针对 X 热帖（ @DavidSunok47 与转述帖 @HaoZhang623"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": "B3068",
+ "query": "该工具能够抓取 TikTok 上的内容与互动数据。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:26:27+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "TikTok 数据集_视频创作者评论商品数据采集_Dataify",
+   "url": "https://www.dataify.com/products/tiktok-dataset",
+   "snippet": "# TikTok 数据集"
+  },
+  {
+   "title": "TikTok Scraper - Videos, Hashtags, Profiles & Transcripts (topapi/tiktok-scraper) Actor",
+   "url": "https://apify.com/topapi/tiktok-scraper",
+   "snippet": "# TikTok Scraper - Videos, Hashtags, Profiles & Transcripts (`topapi/tiktok-scraper`) Actor"
+  },
+  {
+   "title": "TikTok Scraper (k-data-lab/tiktok-scraper) Actor",
+   "url": "https://apify.com/k-data-lab/tiktok-scraper?fpr=sian",
+   "snippet": "#### What you get"
+  },
+  {
+   "title": "TikTok 抓取工具：免费导出 CSV | Deviantly",
+   "url": "https://deviantly.ai/zh-cn/tools/tiktok-scraper",
+   "snippet": "---"
+  },
+  {
+   "title": "🎬 TikTok Data Scraper (simpleapi/tiktok-data-scraper) Actor",
+   "url": "https://apify.com/simpleapi/tiktok-data-scraper",
+   "snippet": "````bash"
+  },
+  {
+   "title": "TikTok Scraper (clockworks/tiktok-scraper) Actor",
+   "url": "https://apify.com/clockworks/tiktok-scraper",
+   "snippet": "# README"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.dataify.com/products/tiktok-dataset",
+   "status": 200,
+   "text": "TikTok 数据集_视频创作者评论商品数据采集_Dataify AI web API AI 训练数据 解决方案 定价 资源中心 关于我们 多模态数据 音视频数据 图像数据 文本数据 模型训练 预训练与领域语料 SFT 指令微调数据 偏好与过程监督数据 行业领域 电商数据集 社媒数据集 目标平台 LinkedIn YouTube Facebook Zillow Amazon TikTok Instagram 浏览全部数据集 YouTube、LinkedIn、Amazon 数据定制服务 Web API NEW Search API Extract API Map API 网页采集与访问 SERP API 网页采集 API 网页监控 API NEW 通用采集 API 视频数据 视频搜索 视频采集 Agent 接入 Dataify MCP Dataify Skills 网页采集商店 120+热门网站的采集工具 数据定制服务 AI 训练 生成式 AI 训练 覆盖 CPT/SFT/RLHF 全流程的多模态训练语料 AI 对话与知识库 多轮对话、SFT、RLHF 及 RAG 语料 大模型评估 多维度、多语言、多场景的模型评测数据 数据应用 市场调研与竞品分析 实时价格、库存与竞品动态监测 价格监控与电商情报 实时采集价格、商品与市场反馈数据 SEO 与搜索数据 实时 SERP 数据，赋能关键词监控与排名优化 资源中心 产品教程 快速掌握产品使用方法与最佳实践 MCP 文档 快速配置 MCP，接入 AI 工具调用 Dataify 数据服务 API 文档 查看接口说明、参数与接入示例 系统公告 查看产品更新与服务状态通知 资讯中心 新闻动态 了解产品发布、行业趋势与最新企业动态 公司介绍 了解 Dataify 的使命、团队与发展历程 安全与合规中心 以透明、规范的安全管理体系，保障数据安全与合规可信 启数计划 用数据资源赋能科研教育与社会公益创新 加入我们 与我们一同探索数据智能的未来 简体中文 中文 中文 中文 AI web API 网页采集商店 120+热门网站的采集工具 数据定制服务 Web API Search API Extract API Map API 网页采集与访问 SERP API 网页采集 API 网页监控 API 通用采集 API 视频数据 视频搜索 视频采集 Agent 接入 Dataify MCP Dataify Skills AI 训练数据 浏览全部数据集 YouTube、LinkedIn、Amazon 数据定制服务 多模态数据 音视频数据 图像数据 文本数据 模型训练 预训练与领域语料 SFT 指令微调数据 偏好与过程监督数据 行业领域 电商数据集 社媒数据集 目标平台 LinkedIn YouTube Facebook Zillow Amazon TikTok Instagram 解决方案 AI 训练 生成式 AI 训练 覆盖 CPT/SFT/RLHF 全流程的多模态训练语料 AI 对话与知识库 多轮对话、SFT、RLHF 及 RAG 语料 大模型评估 多维度、多语言、多场景的模型评测数据 数据应用 市场调研与竞品分析 实时价格、库存与竞品动态监测 价格监控与电商情报 实时采集价格、商品与市场反馈数据 SEO 与搜索数据 实时 SERP 数据，赋能关键词监控与排名优化 定价 资源中心 资源中心 产品教程 快速掌握产品使用方法与最佳实践 MCP 文档 快速配置 MCP，接入 AI 工具调用 Dataify 数据服务 API 文档 查看接口说明、参数与接入示例 系统公告 查看产品更新与服务状态通知 资讯中心 新闻动态 了解产品发布、行业趋势与最新企业动态 关于我们 关于我们 公司介绍 了解 Dataify 的使命、团队与发展历程 安全与合规中心 以透明、规范的安全管理体系，保障数据安全与合规可信 启数计划 用数据资源赋能科研教育与社会公益创新 加入我们 与我们一同探索数据智能的未来 切换语言 简体中文 English 数据集 TikTok 数据集 覆盖 TikTok 视频帖子、创作者、评论及商店商品等核心数据，涵盖播放与互动指标、创作者画像、评论内容及带货商品信息。 获取免费样本 联系销售 TikTok 成品数据集 TikTok博主信息 收录TikTok平台用户账号维度的画像数据，覆盖账号标识（account_id、用户ID、安全UID、短ID、主页链接）、基本资料（昵称、简介、简介外部链接、预测语言、个性签名、头像）、社交规模（粉丝数、关注数、总获赞数、发布视频数）、账号状态与属性（认证、私密、是否电商用户、是否关联虚拟广告、FTC联邦贸易委员会标记）、互动与内容设置（评论/二重奏/拼接设置、收藏设置、最佳视频信息）、账号关系与房间ID及创建/入库时间。数据以账号为颗粒度、字段覆盖账号属性与内容偏好设置，可用于TikTok红人营销选号、达人筛选与账号画像分析。 8 积分/千条 8.21亿条 TikTok店铺信息 收录TikTok Shop平台店铺维度的经营数据，覆盖店铺标识与形象（店铺ID、名称、Logo）、销售表现（总销量、总销售额、粉丝量）、店铺属性（入驻时间、店铺类型——跨境店/本土店、店铺模式——全托管/非全托管、店铺定位——品牌/零售商、上架时间、在售商品数）及入库时间。数据以店铺为颗粒度，字段精简聚焦经营规模与运营模式，可用于TikTok电商竞店分析、跨境卖家筛选评估、全托管/非全托管模式对比研究。 8 积分/千条 19.1万条 TikTok商品信息 收录TikTok Shop平台商品维度的电商数据，覆盖商品标识与内容（商品ID、标题、URL、SKU变体）、商品媒体（主图、其他图片）、销售表现（总销量、总销售额、当前售价、运费与包邮状态）、评价口碑（商品评分、评论数）、店铺运营指标（24小时响应率、48小时内发货率、好评率）、履约属性（是否本地仓、上架时间）及入库时间。数据以商品为颗粒度，独有优势是携带店铺服务指标（响应率/发货率/好评率），可用于TikTok社交电商选品、带货店铺评估、跨境电商市场分析。 8 积分/千条 201万条 TikTok作品信息 收录TikTok平台单条帖子维度的内容、互动与技术数据，覆盖帖子标识（post_id、原始链接、短码）、内容信息（描述文案、创建时间、帖子类型、话题标签、背景音乐、宽高比、是否原创/官方内容）、互动指标（点赞数、分享数、收藏数、评论数、播放次数）、作者信息（作者用户ID、用户名、简介、粉丝数、安全UID、认证状态、被标记用户）、商业属性（是否含购物/促销/联盟内容）以及视频技术参数（时长、码率、帧率、编码类型、格式、文件大小、分辨率、清晰度等级）。数据以单条帖子为颗粒度，互动与技术参数双全，可用于内容趋势分析、短视频带货效果评估、博主影响力分析。 8 积分/千条 1283.85亿条 TikTok元信息数据集（可定制） 定制只指定类型的 tiktok meta信息 random.jsonl 30 积分/千条 900亿条 TikTok元信息数据集 基础信息:tiktok短视频、上传时间、时长、语种等; 播放数据:播"
+  },
+  {
+   "url": "https://apify.com/topapi/tiktok-scraper",
+   "status": 200,
+   "text": "TikTok Video Scraper API - Posts, Hashtags & Profiles · Apify Skip to content Start for free Log in Solutions Back MCP server configuration Pick the Actors and tools you want, then use them in Claude, ChatGPT, or any other MCP client. Start building Apify for Enterprise Startups Universities Nonprofits Use cases Data for generative AI Data for AI agents Lead generation Market research View more → Consulting Professional services Apify Partners Product Back Start here! Ready-to-run tools for your AI agents and apps. Just pick one and go. Browse 166,007 Actors Apify platform Apify Store Actors for any job on the web Actors Build and run tools for AI agents and automation Integrations Connect with apps and services Claude & ChatGPT (MCP) Give your AI access to Actors Anti-blocking Anti-blocking Scrape without getting blocked Proxy Rotate scraper IP addresses Open source Crawlee Web scraping and crawling library Developers Back Documentation Full reference for the Apify platform Get started Actor templates Python, JavaScript, and TypeScript Web scraping academy Courses for beginners and experts Monetize your code Publish your Actors and get paid Learn API reference CLI SDK MCP Crawlee Earn from your code $1.9M paid out last month. Many developers earn over $3k. Start earning now Resources Back Help and support Advice and answers about Apify Actor ideas Get inspired to build Actors Changelog See what’s new on Apify Customer stories Find out how others use Apify Company About Apify Contact us Blog Live events Doing Good Jobs We're hiring! Join our Discord Talk to other builders Pricing Contact sales TikTok Scraper - Videos, Hashtags, Profiles & Transcripts Pricing from $0.28 / 1,000 posts scraped Try for free All Actors / Generate leads / Influencer & creator outreach / Analyze creator content & engagement / TikTok Scraper - Videos, Hashtags, Profiles & Transcripts TikTok Scraper - Videos, Hashtags, Profiles & Transcripts topapi/tiktok-scraper Try for free Copy setup for AI Copied Scrape TikTok videos by profile, hashtag, search keyword or video URL: caption, plays, likes, comments, shares, saves, engagement rate, publish date, author stats, sound, resolution, download and subtitle links, optional transcript. Date, like, ad and pinned filters, monitor mode. Pricing from $0.28 / 1,000 posts scraped Rating 0.0 ( 0 ) Developer Top Api Maintained by Community Actor stats 0 Bookmarked 55 Total users 27 Monthly active users 19 days ago Last modified Category Analyze creator content & engagement Track trends Actor type Features Limited permissions Share README Input Output Pricing API Issues What does TikTok Scraper do? TikTok Scraper extracts TikTok videos from tiktok.com and turns a profile, a hashtag or a video URL into structured rows: one post per row with its caption, plays, likes, comments, shares, saves, publish date, author stats, sound, video files and, as an add-on, the transcript of what is said in the video. Built for social-media analysts, influ"
+  }
+ ]
+}

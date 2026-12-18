@@ -1,0 +1,25 @@
+{
+ "id": "G058",
+ "query": "这也是作者实际上用来完成论文作图的工作流。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D010",
+   "url": "https://github.com/findscripter/everything-skills/blob/main/01-documents/citation-management/SKILL.md",
+   "score": 17.234,
+   "excerpt": "合并；不同文献不得只因标题相近合并。缺DOI的记录用题名/作者/年份人工判重。 5. 导出所选集合为BibTeX，保存新文件 final_references.bib ；如需阅读顺序，在管理器按年份排序输出清单。BibTeX最终引用排序由文档样式决定，不能承诺文件顺序决定排版顺序。 6. 建 citation-validation.csv ： key,identifier,metadata_source,checked_at,issue,action,status ，区分字段错误、疑似重复、无法解析和引文不支持论断。卷期可含补刊字母，页码也可为文章号，不能强制纯数字。 7. 在目标LaTeX最小稿件中引用所有key，运行其实际BibTeX/Biber构建链，检查未定义引用、重复key、转义与编码错误；编译成功仍不证明论断正确。缺工具时记录未完成的编译验收。 Google Scholar 高级算符： \"exact phrase\" 、 author:lastname 、 intitle:keyword 、 source:Nature 、 -exclude 、 OR 、 2020..2024 。 PubMed 字段标签： [Title] 、 [Title/Abstract] 、 [Author] 、 [Journal] 、 [Publication Date] 、 [Publication Type] 、 [MeSH] 。 BibTeX 常见条目类型： @article （期刊）、 @book 、 @inproceedings （会议）、 @incollection （书章）、 @phdthesis 、 @misc （预印本/软件/数据集）。期刊条目必填示例： @article { Author2024keyword , author = { Last1, First1 and Last2, First2 } , title = { Article Title } , journal = { Journal Name } , year = { 2024 } , volume = { 10 } , number = { 3 } , pages = { 123--145 } , doi = { 10.1234/example } } 示例 为CRISPR综述建库：在PubMed保存查询与日期 → 导出所选记录并导入本次Zotero集合 → 用已核实DOI补入关键论文 → 逐组核对重复并合并 → 导出 final_references.bib → 生成逐条校验表 → 在目标文稿实际编译并核对引用内容。未获取的记录单列，不填示例DOI冒充真实论文。 注意事项 高被引判断参考阈值：0-3 年 20+ 引用值得关注、100+ 高影响；7+ 年 500+ 为奠基、1000+ 为基础性工作。优先 Tier-1 刊物（Nature、Science、Cell、NEJM、Lancet、JAMA、PNAS）与顶会（NeurIPS、ICML、ICLR）。 不要盲信提取的元数据：关键论文需抽查作者名、刊名、年份、卷期页码是否与原文一致。 优先用 DOI 作为标识符；预印本已正式发表时改引期刊版本，避免引用过期预印本。 提交前务必跑一次完整校验；手动改过 .bib 后需重新校验。 优先"
+  },
+  {
+   "doc_id": "D030",
+   "url": "https://juejin.cn/post/7715369397736538121",
+   "score": 12.453,
+   "excerpt": "Codex： 先 codex plugin marketplace add mattpocock/skills ，再 codex plugin add mattpocock-skills@mattpocock ，启动时自动更新 GitHub Copilot（CLI 与 VS Code）： copilot plugin marketplace add mattpocock/skills 后 copilot plugin install mattpocock-skills@mattpocock ；VS Code 里用 Chat: Install Plugin From Source，填仓库地址即可 Gemini CLI： 分别安装 skills/engineering 与 skills/productivity 两个路径，更新时重跑一遍命令 其他 Agent（Cursor、OpenCode、Windsurf 等）： npx skills@latest add mattpocock/skills -a <agent> ，安装时记得勾上 setup-matt-pocock-skills 装好后，在每个仓库里跑一次 /setup-matt-pocock-skills ：它会问你用哪个 issue 跟踪器（GitHub、GitLab 或本地文件）、triage 时打什么标签、文档存在哪里。配一次，之后这个仓库的技能就按你的规矩工作。作者还留了个订阅入口：想跟进技能更新，可以加入他的 newsletter，README 称已有约 6 万名开发者订阅。 适合谁 每天用 Claude Code、Codex、Copilot 或 Gemini CLI 写真实项目的人最适合——尤其是已经被 Agent“写了一堆能跑但没法改的代码”折磨过的人；带团队做 AI 辅助开发的技术负责人，可以直接把这套技能作为团队的默认工作方式；刚开始把 Agent 引进工作流的新手，用 /grill-me 和 /tdd 这两个就能先避开最常见的两个坑。 注意事项 第一，插件和 skills.sh 二选一。 插件会自动更新；skills.sh 是把可编辑的文件复制进你的项目、手动更新。README 明确提醒：每个 Agent 只装一种，两者都装会导致每个技能出现两次。 第二，技能是方法论，不是保险。 它能逼你把需求问清楚、把测试写扎实，但不能保证 Agent 一次写对； /tdd 和 /diagnosing-bugs 的价值恰恰在于承认这一点，用反馈回路兜底。 第三， /setup-matt-pocock-skills 每个仓库都要跑一次。 不跑它，triage 标签、文档位置这些约定就没落到实处，技能只能按默认方式工作。 第四，改之前先读 SCOPE.md 和 CONTRIBUTING.md。 作者把“什么不在范围”单独写成了 SCOPE.md，技能本身也鼓励你按自己项目改——README 原话是“hack around with them, make them your own”。 结尾 AI 编程的下半场，比的不是谁的模型更会写代码，而是谁的工作方式能让 Agent 稳定地产出好代码。mattpocock/skills 不到十个月冲到 33.9 万星，靠的正是这一点：它不承诺魔法，只把“先问清"
+  },
+  {
+   "doc_id": "D021",
+   "url": "https://www.alphaxiv.org/zh/abs/2611.35517",
+   "score": 11.518,
+   "excerpt": "通用缩放定律 | alphaXiv 博客 意见反馈 摘要 论文 提交于 2026年11月26日 zh 通用缩放定律 计算与语言第11名 · 十一月 Meta Superintelligence Labs ZB Zhiqi Bu Junlin Han Zeyuan Allen-Zhu AC Ashok Cutkosky Aaron Defazio Mike Lewis Lin Xiao 摘要 缩放定律是基础模型训练的基石，但标准缩放定律在很大程度上仅限于评估终止检查点处的交叉熵损失，因而对一般可观测量的连续动态缺乏探索。在这项工作中，我们为大型语言模型（LLM）和多模态语言模型（MMLM）建立了通用缩放定律，能够准确刻画损失、评估指标和参数范数在任意时刻、任意规模下的变化轨迹。为建立这一统一框架，我们整合了三个关键支柱：传统的终点缩放定律、凸优化理论，以及改进的坍缩变换。我们在多种模型架构、优化器、训练超参数、计算量区间和模态上系统验证了这一框架，并提供了一套有理论依据的通用缩放方法。 查看论文 109 保存 codahale/usl4j 引用 AI 概述 复制 编辑 假设你即将启动一次规模庞大的训练，并想在训练结束很久之前就知道验证损失会如何变化。传统缩放定律无法告诉你：它只能预测终止检查点处的损失。 [p 1 ] 论文的做法是将预测拆成两部分。单独已知的终点定律提供损失的绝对尺度，而从较小规模训练中学到的归一化轨迹则给出训练过程中损失相对于终点的变化方式。 [p 1 ] 最引人注目的演示是对 MAI-Base-2（一个拥有 2.8 万亿参数的模型）进行回溯预测：利用一系列规模递增的较小训练，以及目标模型最初的三个检查点，最终加权验证损失与预测值的误差仅为 0.3%。 [p 10 ] 这项工作分析的是已发布的检查点，并非声称作者训练了 MAI-Base-2 或缩短了它的训练时间。 MAI-Base-2（L102，总参数量为 2.8T）的预测。左：虚线为预测值，与观测到的加权验证损失随计算量的变化对比。中：L18–L42 阶梯式训练运行的归一化损失与归一化步数，以及用于拟合的三个 L102 检查点（叉号）和留出的 L102 检查点（圆点）。右：终点定律由 Microsoft AI 提供，并非由作者拟合。 从终点到轨迹 核心方法是缩放坍缩：将训练进度和损失归一化后，不同模型规模和训练预算下的损失曲线会彼此对齐。坍缩现象本身并非本文首创。Shikai Qiu 等人（ Scaling Collapse Reveals Universal Dynamics in Compute-Optimally Trained Neural Networks ）在计算量最优训练的模型中展示了这一现象，主要是在规模较小的实验中；Shane Bergsma 等人（ Scaling with Collapse ）则将其拓展到实际的 LLM 系列，这些系列采用固定的每参数词元数（TPP），并将该方法用于提前停止和诊断。本文的新增之处在于将相对轨迹与绝对终点定律结合起来，使二者互为补充：在归一化进度的每一个固定位置，都适用相同的计算量指数，因此可以预测任意时刻、任意规模下的损失。 [p 5 ] 为使曲线更紧密地对齐，作者通过最小化归一化曲线之间的差异，拟合训练进度偏移量和损失偏移量。"
+  }
+ ]
+}

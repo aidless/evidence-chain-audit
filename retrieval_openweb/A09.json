@@ -1,0 +1,51 @@
+{
+ "id": "A09",
+ "query": "把最花哨的「未来状态预测」删掉，Roll-JEPA 居然还能考 95.4%。",
+ "engine": "exa",
+ "retrieved_at": "2026-12-17T14:14:45+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "teee000/Roll-JEPA",
+   "url": "https://github.com/teee000/Roll-JEPA",
+   "snippet": "## README # Roll-JEPA — Temporally Factorized Latent Prediction for Robot Manipulation  Fan Yang 1, "
+  },
+  {
+   "title": "Roll-JEPA: Temporally Factorized Latent Prediction | Agientry",
+   "url": "https://agientry.com/en/opensource/teee000%2FRoll-JEPA",
+   "snippet": "Roll-JEPA trains one network jointly on all 40 LIBERO tasks and reaches 96.70% success over 2,000 evaluation trials (1,934/2,000) with only 19.88M inference parameters; the author reports about two hours of training on a single RTX 5090. During training, a 16-action horizon is rolled out as four lat"
+  },
+  {
+   "title": "具身智能 SOTA | Agientry",
+   "url": "https://agientry.com/zh/sota/embodied",
+   "snippet": "### Roll-JEPA：面向机器人操作的时序分解隐空间预测策略 Roll-JEPA 用同一个网络在全部 40 个 LIBERO 任务上联合训练，2,000 次评测成功 96.70%（1,934/2,000），推理参数仅 19.88M，仓库称单张 RTX 5090 约两小时可训完。训练时把 16 步动作拆成 4 段隐空间滚动，只让最后一段预测与未来观测对齐；部署时移除预测器，只保留动作头。消融显示即使去掉未来状态预测，成功率仍有 95.40%，长程任务从 92.0% 降到 89.4%。 消融显示即使去掉未来状态预测，成功率仍有 95.40%，长程任务从 92.0% 降到 89.4%。"
+  },
+  {
+   "title": "Architecture Concepts | teee000/roll-jepa | DeepWiki",
+   "url": "https://deepwiki.com/teee000/roll-jepa/1.2-architecture-concepts",
+   "snippet": "1. ## 2. Rollout Horizon and Temporal Factorization ($h = nk$) Copy link to header Instead of predicting a single large action chunk or an unrolled trajectory in one massive step, Roll-JEPA factorizes the long prediction horizon $h$ into $n$ smaller rollout steps, each spanning an action chunk of si"
+  },
+  {
+   "title": "浙大博士的 JEPA 还没发，开源复现版本都有 2 个了 - IT之家",
+   "url": "https://www.ithome.com/1/043/216.htm",
+   "snippet": "开发者 teee000 开源了另一套方案，名叫 Roll-JEPA。 针对潜在空间长时序预测累积误差大的问题，Roll-JEPA 采用时间分解（Temporal Factorization）方式处理表征序列。 方案将较长预测跨度分解为多步短转移，通过循环 MLP 预测器结合连续动作块更新表征，并在预测终点与真实编码特征进行约束。"
+  },
+  {
+   "title": "La-JEPA: Compact Robot Policies with Latent World Modeling",
+   "url": "https://arxiv.org/abs/2611.08156v2",
+   "snippet": "Table ... <sup>†</sup>1.3 seed standard deviations; not established. | | RoboTwin 2.0 | | | | | --- | --- | --- | --- | --- |"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/teee000/Roll-JEPA",
+   "status": 200,
+   "text": "GitHub - teee000/Roll-JEPA: Roll-JEPA achieves 96.7% success across 40 jointly trained LIBERO tasks with a 20M-parameter policy trained in just 2 hours on a single RTX 5090. · GitHub Skip to content <react-partial partial-name=\"keyboard-sho [truncated to 20000 characters]"
+  },
+  {
+   "url": "https://agientry.com/en/opensource/teee000%2FRoll-JEPA",
+   "status": 200,
+   "text": "[truncated to 20000 characters]"
+  }
+ ]
+}

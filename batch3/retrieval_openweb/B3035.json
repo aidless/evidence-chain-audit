@@ -1,0 +1,51 @@
+{
+ "id": "B3035",
+ "query": "作者已把 aleph-tx 开源发布（欢迎借鉴交流）。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:22:23+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "aleph(1) — texlive-binaries — Debian unstable — Debian Manpages",
+   "url": "https://manpages.debian.org/unstable/texlive-binaries/aleph.1.en.html",
+   "snippet": "|ALEPH(1) |General Commands Manual |ALEPH(1) |"
+  },
+  {
+   "title": "alejandro-hp/AlephTTS Hugging Face https://huggingface.co › alejandro-hp › AlephTTS",
+   "url": "https://huggingface.co/alejandro-hp/AlephTTS",
+   "snippet": "# [](https://huggingface.co/alejandro-hp)"
+  },
+  {
+   "title": "aleph(1) — texlive-binaries — Debian experimental — Debian Manpages",
+   "url": "https://manpages.debian.org/experimental/texlive-binaries/aleph.1",
+   "snippet": "Aleph is essentially the extended TeX engine Omega, plus the **etex** (1) extensions. Omega was developed starting in the 1990s to"
+  },
+  {
+   "title": "https://huggingface.co/alejandro-hp/AlephTTS/raw/main/README.md",
+   "url": "https://huggingface.co/alejandro-hp/AlephTTS/raw/main/README.md",
+   "snippet": "---"
+  },
+  {
+   "title": "Aleph: a language for agents to write backends that scale safely",
+   "url": "https://www.aleph-lang.com/",
+   "snippet": "[ℵ Aleph](https://aleph-lang.com/)"
+  },
+  {
+   "title": "GitHub - Hmbown/aleph: Skill + MCP server to turn your agent into an RLM. Load context, iterate with search/code/think tools, converge on answers. · GitHub",
+   "url": "https://github.com/Hmbown/aleph",
+   "snippet": "# Hmbown/aleph"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://manpages.debian.org/unstable/texlive-binaries/aleph.1.en.html",
+   "status": 200,
+   "text": "aleph(1) — texlive-binaries — Debian unstable — Debian Manpages MANPAGES Skip Quicknav Index About Manpages FAQ Service Information / unstable / texlive-binaries / aleph(1) links language-indep link package tracker raw man page table of contents NAME SYNOPSIS DESCRIPTION OPTIONS ENVIRONMENT BUGS FILES SEE ALSO AUTHORS other versions trixie 2024.20240313.70630+ds-6 testing 2026.20260303.78225+ds-6 unstable 2026.20260303.78225+ds-6 Scroll to navigation ALEPH(1) General Commands Manual ALEPH(1) NAME ¶ aleph - extended TeX with Unicode and bidirectional typesetting support SYNOPSIS ¶ aleph [ options ] [ & format ] [ file [ more-input ] | [ \\ more-input ] DESCRIPTION ¶ Run the Aleph typesetter on file , usually creating file.dvi . If the file argument has no extension, \".tex\" will be appended to it. See tex(1) for details of command-line parsing. Aleph is no longer being actively developed; see LuaTeX for current activity with Unicode and TeX. Aleph is still maintained and distributed for the sake of supporting existing documents. Aleph is essentially the extended TeX engine Omega, plus the etex(1) extensions. Omega was developed starting in the 1990s to support Unicode and bidirectional typesetting. To support this, it implements \"Omega translation process\" files ( .otp ), which are compiled into \"Omega compiled process\" files ( .ocp ). Omega, and hence Aleph, also has its own extended font formats, analogous to TeX's: Omega metric files ( .ofm ) and Omega virtual fonts ( .ovf ), along with their corresponding human-readable \"property list\" forms ( .opl and .ovp ). OPTIONS ¶ See tex(1) . The -enc, -mltex, -translate-file, and -8bit options are not present in Aleph. There are no Aleph-specific options. ENVIRONMENT ¶ See tex(1) . BUGS ¶ See tex(1) . FILES ¶ $TEXMFMAIN/tex/plain/config/aleph.ini The driver file that builds the Aleph format file, aleph.fmt , in TeX Live. SEE ALSO ¶ tex(1) , luatex(1) . ofm2opl(1) , opl2ofm(1) , ovf2ovp(1) , ovp2ovf(1) . otangle(1) , odvicopy(1) , odvitype(1) . Aleph package page on CTAN: https://ctan.org/pkg/aleph Omega package page on CTAN: https://ctan.org/pkg/omega Clearly, this manual page is a bare minimum. Unfortunately, there is no comprehensive documentation on either Omega or Aleph. The Web2c ( https://tug.org/web2c ) and Kpathsea ( https://tug.org/kpathsea ) manuals have brief mentions of the programs and file formats. Perhaps most usefully, a number of articles were published in TUGboat on their development and usage, mostly by John Plaice and Yannis Haralambous: https://tug.org/TUGboat . Other than that, use the source. AUTHORS ¶ TeX was created by Donald E. Knuth. The primary authors of the Aleph enhancements are John Plaice and Yannis Haralambous, as they are the authors of Omega. The e-TeX extensions were primarily written by Peter Breitenlohner, and added to Aleph by Giuseppe Bilotta. Public discussion list and bug reports: https://lists.tug.org/tex-k 15 January 2026 Web2C 2026 Source file: aleph.1.en.gz "
+  },
+  {
+   "url": "https://huggingface.co/alejandro-hp/AlephTTS",
+   "status": 200,
+   "text": "alejandro-hp/AlephTTS · Hugging Face Hugging Face Search models, datasets, users... Ctrl K Models Datasets Spaces Buckets Docs Enterprise Pricing More Website Tasks HuggingChat Container Repos Kernels Collections Organizations Community Blog Posts Daily Papers Hardware Learn Discord Forum GitHub Solutions Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up \",\"eos_token\":\"<|im_end|>\",\"unk_token\":\"<unk>\",\"pad_token\":null,\"chat_template\":\"{% for message in messages %}{{'<|im_start|>' + message['role'] + '\\n' + message['content'] + '<|im_end|>' + '\\n'}}{% endfor %}{% if add_generation_prompt %}{{ '<|im_start|>assistant\\n' }}{% endif %}\"}},\"createdAt\":\"2026-11-17T00:05:56.000Z\",\"discussionsDisabled\":false,\"discussionsSorting\":\"recently-created\",\"downloads\":72,\"downloadsAllTime\":117,\"id\":\"alejandro-hp/AlephTTS\",\"isLikedByUser\":false,\"availableInferenceProviders\":[],\"showHuggingChatEntry\":false,\"inference\":\"\",\"lastModified\":\"2026-11-17T00:36:02.000Z\",\"likes\":1,\"pipeline_tag\":\"text-to-speech\",\"library_name\":\"voxcpm\",\"librariesOther\":[],\"trackDownloads\":true,\"model-index\":null,\"private\":false,\"repoType\":\"model\",\"gated\":false,\"tags\":[\"voxcpm\",\"safetensors\",\"text-to-speech\",\"tts\",\"lora\",\"single-speaker\",\"audio\",\"en\",\"dataset:alejandro-hp/AlephTTS-data\",\"arxiv:2509.24650\",\"base_model:openbmb/VoxCPM2\",\"base_model:finetune:openbmb/VoxCPM2\",\"license:apache-2.0\",\"region:us\"],\"tag_objs\":[{\"id\":\"text-to-speech\",\"label\":\"Text-to-Speech\",\"type\":\"pipeline_tag\",\"subType\":\"audio\"},{\"id\":\"voxcpm\",\"label\":\"VoxCPM\",\"type\":\"library\"},{\"id\":\"safetensors\",\"label\":\"Safetensors\",\"type\":\"library\"},{\"id\":\"dataset:alejandro-hp/AlephTTS-data\",\"label\":\"alejandro-hp/AlephTTS-data\",\"type\":\"dataset\",\"extra\":{\"disabled\":false}},{\"id\":\"en\",\"label\":\"English\",\"type\":\"language\"},{\"id\":\"tts\",\"label\":\"tts\",\"type\":\"other\",\"clickable\":true},{\"id\":\"lora\",\"label\":\"lora\",\"type\":\"other\",\"clickable\":true},{\"id\":\"single-speaker\",\"label\":\"single-speaker\",\"type\":\"other\",\"clickable\":true},{\"id\":\"audio\",\"label\":\"audio\",\"type\":\"other\",\"clickable\":true},{\"id\":\"base_model:openbmb/VoxCPM2\",\"label\":\"base_model:openbmb/VoxCPM2\",\"type\":\"other\",\"clickable\":true},{\"id\":\"base_model:finetune:openbmb/VoxCPM2\",\"label\":\"base_model:finetune:openbmb/VoxCPM2\",\"type\":\"other\",\"clickable\":true},{\"id\":\"arxiv:2509.24650\",\"label\":\"arxiv:2509.24650\",\"type\":\"arxiv\",\"extra\":{\"paperTitle\":\"VoxCPM: Tokenizer-Free TTS for Context-Aware Speech Generation and True-to-Life Voice Cloning\"}},{\"id\":\"license:apache-2.0\",\"label\":\"apache-2.0\",\"type\":\"license\"},{\"type\":\"region\",\"label\":\"🇺🇸 Region: US\",\"id\":\"region:us\"}],\"safetensors\":{\"parameters\":{\"BF16\":2290004544},\"total\":2290004544,\"sharded\":false,\"totalFileSize\":4580080624},\"hasBlockedOids\":false,\"region\":\"us\",\"storageVersion\":1,\"isQuantized\":false,\"licenseFilePath\":\"LICENSE\"},\"discussionsStats\":{\"total\":0,\"hasOpen\":false},\"query\":{},\"inferenceContextData\":{\"billableEntities\":[],\"entityName2Providers\":{},\"openRoute"
+  }
+ ]
+}

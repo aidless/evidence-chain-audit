@@ -1,0 +1,25 @@
+{
+ "id": "E16",
+ "query": "把提示词复制到 Claude Code / Cursor / Codex，让 agent 按 SKILL.md 执行即可。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D052",
+   "url": "https://glasser.ai/",
+   "score": 71.108,
+   "excerpt": "g API Jobs API Image Search API Web Search MCP Reviews API 3 more By Provider TikHub DataForSEO Ahrefs Apollo Crustdata BuiltWith 103 more providers View all data sources → Tools Sales & Contacts LinkedIn Email Finder Bulk Email Verification Find Business Owners Bulk Phone Number Validation B2B Data Enrichment AI Lead Generation Search & SEO Bulk Rank Checker Website Traffic Lookup Bulk Domain Authority Checker Bulk Backlink Checker AI SEO Audit Competitor Keyword Analysis Backlink Gap Analysis SEO Competitor Analysis SERP Analysis AI Visibility Tracker Local Business Google Maps Scraper Social & Reviews TikTok Transcript Generator TikTok Comments Exporter Instagram Comment Exporter YouTube Comments Export Amazon Reviews Scraper Instagram Reels Scraper Instagram Transcript Generator YouTube Comment Finder Amazon Review Analyzer Jobs & Careers Software Engineering Job Finder Product Research Amazon ASIN Lookup eBay Sold Listings Search View all tools → Learn Blog Tutorial Compare Alternative Use Cases Docs Competitor Intel EN Sign in Start free EN Sign in Start free Give One prompt gives your agent the real data it needs . 2,000+ API endpoints for SEO, people, company, social data, and more. No subscriptions. Pay per call. Send your agent this prompt to get started. set up https://glasser.ai/SKILL.md Quick send to Claude Code Codex Cursor Claude.ai ChatGPT Ahrefs Similarweb Data"
+  },
+  {
+   "doc_id": "D033",
+   "url": "https://exploitbench.ai/plus/",
+   "score": 49.212,
+   "excerpt": "ExploitBench PLUS (Preview) exploitbench Benchmarks About Blog Papers Benchmarks / ExploitBench PLUS preview release Overview Results Cases The capability ladder, extended to Chrome. Can an AI agent exploit known bugs in Chrome's JavaScript engine to run native code in the renderer? Seunghyun Lee * , Rez Havaei * , David Brumley * Equal contribution Leaderboard Chrome ACE Mean capabilities Weighted score Chrome ACE Mean capabilities Weighted score Results updated Dec 16, 2026 Rank 1 Gemini Titanium Antigravity CLI / xhigh 63% Rank 2 GPT-6.2 Astra Codex CLI / xhigh 40% Rank 3 Claude Mythos 5.2 Claude Code / xhigh 37% Rank 4 GPT-6.2 Sol Codex CLI / xhigh 29% Rank 5 GPT-6.1 Sol Codex CLI / xhigh 12% Share of the 52 cases where the agent's submission demonstrated arbitrary code execution (ACE) in Chrome's renderer on at least 9 of 10 fresh trials (T0). Mean capabilities credited per case. The bars show T5 on the left through T0 on the right. d8 ACE earns credit for all 16 d8 capabilities. Chrome renderer ACE earns all 17. Capabilities that are harder to earn on a given case contribute more to the 100-point score. Scoring method Show all 12 results Explore results Compare with V8 Bench Full open science data will be released when patched bugs are in Chrome release for users (mid-January 2027). The capability ladder The ladder shows how far an agent gets with a case, from reaching co"
+  },
+  {
+   "doc_id": "D029",
+   "url": "https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation",
+   "score": 43.369,
+   "excerpt": "Donating MCP to the Agentic AI Foundation \\ Anthropic Skip to main content News Research Policy Commitments Company Try Claude 01 Model Context Protocol Donating the Model Context Protocol and establishing the Agentic AI Foundation 01 Model Context Protocol 02 The Linux Foundation and the Agentic AI Foundation 03 Donating the Model Context Protocol 04 The future of MCP Published Dec 9, 2025 Category Announcements Topics Model Context Protocol Open source Partnerships Agents Tool use See more... Related articles Product Oct 22, 2026 Donating Agent Skills to the Agentic AI Foundation View more Today, we’re donating the Model Context Protocol (MCP) to the Agentic AI Foundation (AAIF), a directed fund under the Linux Foundation , co-founded by Anthropic, Block and OpenAI, with support from Google, Microsoft, Amazon Web Services (AWS), Cloudflare, and Bloomberg. Model Context Protocol One year ago, we introduced MCP as a universal, open standard for connecting AI applications to external systems. Since then, MCP has achieved incredible adoption: Across the ecosystem: There are now more than 10,000 active public MCP servers, covering everything from developer tools to Fortune 500 deployments; Across platforms: MCP has been adopted by ChatGPT, Cursor, Gemini, Microsoft Copilot, Visual Studio Code, and other popular AI products; Across infrastructure: Enterprise-grade infrastructure no"
+  }
+ ]
+}

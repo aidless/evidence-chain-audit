@@ -1,0 +1,51 @@
+{
+ "id": "G021",
+ "query": "kicad-pcb-workflow 是一个开源项目。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T17:56:25+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "kicad-pcb-workflow/skills/pcb-design-workflow/SKILL.md at main · hminhphi/kicad-pcb-workflow · GitHub",
+   "url": "https://github.com/hminhphi/kicad-pcb-workflow/blob/main/skills/pcb-design-workflow/SKILL.md",
+   "snippet": "# hminhphi/kicad-pcb-workflow — skills/pcb-design-workflow/SKILL.md"
+  },
+  {
+   "title": "GitHub - swayerloren/KICAD_ENGINE: AI-assisted KiCad PCB design workflow for schematics, PCB layouts, DRC, BOM/CPL, and fabrication outputs using Codex or Claude. · GitHub",
+   "url": "https://github.com/swayerloren/KICAD_ENGINE",
+   "snippet": "# swayerloren/KICAD_ENGINE"
+  },
+  {
+   "title": "GitHub - jvanderberg/kicad-skills: Claude Code skills and tools for designing, reviewing and sourcing KiCad PCBs (hobby boards, JLCPCB) · GitHub",
+   "url": "https://github.com/jvanderberg/kicad-skills",
+   "snippet": "# jvanderberg/kicad-skills"
+  },
+  {
+   "title": "GitHub - actions-for-kicad/kicad-actions: A GitHub action that can generate and check KiCad schematics and PCBs. · GitHub",
+   "url": "https://github.com/actions-for-kicad/kicad-actions",
+   "snippet": "# actions-for-kicad/kicad-actions"
+  },
+  {
+   "title": "GitHub - turbyho/kicad-workbench: KiCad Workbench is an MCP server that lets an AI agent work with KiCad projects. The agent reads schematics, boards and libraries, runs the checks of KiCad, makes the",
+   "url": "https://github.com/turbyho/kicad-workbench",
+   "snippet": "# turbyho/kicad-workbench"
+  },
+  {
+   "title": "GitHub - DillanMcDonald/kicad-ci: KiCad CI/CD pipeline: ERC, DRC, Gerber export, schematic PDF, BOM, 3D render via GitHub Actions · GitHub",
+   "url": "https://github.com/DillanMcDonald/kicad-ci",
+   "snippet": "# DillanMcDonald/kicad-ci"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/hminhphi/kicad-pcb-workflow/blob/main/skills/pcb-design-workflow/SKILL.md",
+   "status": 0,
+   "text": ""
+  },
+  {
+   "url": "https://github.com/swayerloren/KICAD_ENGINE",
+   "status": 200,
+   "text": "GitHub - swayerloren/KICAD_ENGINE: AI-assisted KiCad PCB design workflow for schematics, PCB layouts, DRC, BOM/CPL, and fabrication outputs using Codex or Claude. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} swayerloren KICAD_ENGINE Repository navigation Code Issues Pull requests Actions Projects Security and quality Insights More items KICAD_ENGINE Public Notifications You must be signed in to change notification settings Fork 1 ( 1 ) Star 10 ( 10 ) You must be signed in to star a repository About AI-assisted KiCad PCB design workflow for schematics, PCB layouts, DRC, BOM/CPL, and fabrication outputs using Codex or Claude. Resources Readme MIT license Code of conduct Code of conduct Contributing Contributing Security policy Security policy Activity Stars 10 stars Watchers 1 watching Forks 1 fork Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 37 Commits 37 Commits Folders and files Name Name Last commit message Last commit date .codex .codex .devcontainer .devcontainer .github .github .prompts .prompts .vscode .vscode 00_CODEX_START 00_CODEX_START 01_MEMORY 01_MEMORY 02_HISTORY 02_HISTORY 03_TOOLS 03_TOOLS 04_KICAD_PROJECTS 04_KICAD_PROJECTS 05_OUTPUTS 05_OUTPUTS 06_DATASHEETS 06_DATASHEETS 07_REFE"
+  }
+ ]
+}

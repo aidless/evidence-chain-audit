@@ -1,0 +1,25 @@
+{
+ "id": "G105",
+ "query": "数码真低价、银行话费券、各家免费 AI 额度，全丢给它自己去扫。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D036",
+   "url": "https://github.com/gyf2026/zhao-yang-mao",
+   "score": 37.008,
+   "excerpt": "。 传统比价是「你搜一次，它答一次」，搜完就完了。这个技能不一样：它记住你的关注清单（动态血糖仪、某款奶粉、某档显卡），反复扫、自动去重、只挑真正划算的送上来—— 推过的同一个东西不会再推第二遍，除非这次真的更便宜 。 主要作用 作用 具体做什么 典型例子 找最佳优惠 全网比价、核对历史价格、算清券后到手价，确认\"这一单是不是此刻最优\" 你看中的扫地机器人，比上个月低 620，是这个型号近半年最低 薅羊毛 银行立减金、话费充值、红包抽奖、免费领 建行每周三 60-20 银联券、2.8 元充 10 元话费 盯 AI 免费额度 各家 API 试用额度、免费模型、学生优惠 某家新模型送 5 亿 token、Gemini 学生套餐免费一年 定点守候 按你的关注清单逐品类搜，到价就报 你只想盯动态血糖仪，它就只报这个 错价当然也抓 （标价少一位数、原价现价严重脱节那种），但它只是\"最佳优惠\"里最罕见的一种，不是这技能的卖点。把错价当核心去找，结果就是天天翻垃圾、错过真正该下手的那一单。 覆盖的站点：什么值得买（全部好价 / 精选 / 白菜 / 优惠券 / 海淘 / 站内搜索）、慢慢买、爱Q生活网、V2EX 优惠节点、赚客吧、0818 团、LINUX DO 福利板块、X（Twitter）、Slickdeals、DealMoon、CamelCamelCamel。 它不会做的事 全程只读。 不下单、不领券、不加购、不发帖、不填任何表单——只把链接和结论给你，动手的是你自己。 不碰你的账号密码。 需要登录的站点（X、LINUX DO）由你在浏览器窗口里自己扫码或输验证码，技能只在登录成功后留一份 cookie 用于下次免登，密码从头到尾不经手。 不刷屏。 什么值得买一页 20 条，全推等于没推。技能里写死了五道闸——门槛 → 新鲜度（超 12 小时不推）→ 同款合并 → 打分排序 → 限额（一轮最多 3 条、单品类最多 2 条）。顺序和权重都固定，同样的输入必得同样的输出。 不吹牛。 抓到的是被验证码拦了、还是真没货，它会分开报。 绝不把\"没抓到\"说成\"今天没有好价\" 。 名字是怎么来的 仓库名只能是 ASCII，所以英文标识用 zhao-yang-mao （就是「找羊毛」的拼音），页面标题和文档里一律叫 找羊毛 。 三种用法 模式 怎么触发 它会做什么 一次性找最佳优惠 直接说\"帮我找 XX 的好价 / 看看 XX 现在买划不划算\" 多站搜索 + 历史价核对 + 券后到手价，给带链接的结论 关注清单巡查 说\"扫一轮\" 读 watchlist.md ，逐品类搜，命中即报 定时巡检 挂个定时任务 走完整流程，只输出推送正文；没货就一个字不发 门槛是硬的 ，判的不是\"便不便宜\"，而是**\"这一单对这个商品而言，是不是此刻的最优解\"**： 关注清单命中且价格到位 ：到你的目标价，或不高于历史最低价 历史最优 ：明确标注\"历史低价 / 绝对值 / 新低\"且省得够（省 ≥50% 或单件 ≥100 元），或核对过历史价格曲线确认是最低 大幅让利 ：券后比常卖价省 ≥50%，且不靠凑单、拉人、开会员才成立 错价 / bug 价 ：标价与商品明显不符——罕见，但遇到必抓 凑单才省几十块的、纸巾零食小额捡漏的、券后 1–10 元的、票数 <20 的新爆料—— 一律不推 。 \"最佳\"要经"
+  },
+  {
+   "doc_id": "D001",
+   "url": "https://github.com/KKKKhazix/khazix-skills",
+   "score": 16.956,
+   "excerpt": "i Code、MiniMax Code。 默认设置随时能调（换模型、改思考深度、换优先顺序），也支持自定义自己的场景，或者把你自己的 Agent 接进来做二次开发。 几点说明 macOS / Linux / Windows 都能用（需要 Python 3.9+）：15 个工具都在 macOS 上实机跑通过，Windows 和 Linux 已做跨平台适配并过了三端测试；注意要叫来配合的工具必须先装好命令行版并登录，光有网页版不行。 只读场景靠提示约束加事后比对目录，不是系统级的硬隔离， 别拿它去审来历不明的外部代码或陌生仓库 。 配置存在 ~/.config/agent-cast/ ，多个助手共用一份，里面不存任何密钥。 → SKILL.md · 详细说明 · 自定义与二次开发 🧭 leader（领导） \"你说让测试变绿，最省力的办法不是修代码，是把测试删了。\" 它只解决一件事：帮你定义目标。 把你脑子里那句模模糊糊、自己都还没想清楚的需求，变成一份目标任务书——粘进目标模式（Claude Code 和 Codex 都是 /goal ）就能让 AI 独立跑几个小时到完成。你全程只做一次复制粘贴。 为什么是「目标」 人和 AI 的协作单位一直在变大：过去是一轮对话，后来是一个任务，2026 年的今天是一个目标——你给它一个目标，它自己拆任务、自己调工具、自己验证、失败自己重试，跑一整夜，你只管验收。 但当 AI 真能跑一整夜，一个以前还能临场补救的问题就变得致命： 你的目标写得对不对 。短任务跑偏你看一眼就能纠正；长程任务跑偏，你睡醒时它已经朝错误方向狂奔了八小时。它越勤奋，浪费得越彻底。 目标里最重要的部分，是「什么不能做」 肯尼迪那句登月宣言，关键不在「登月」，在后半句——把人送上月球， 然后安全带回地球 。多出来的「安全返回」四个字，一笔删掉了「单程票」这个最省钱的解法。 Goal 告诉 AI 往哪走，Harness 告诉它哪些路不许走。 没有 Harness 的 Goal，AI 永远会找到你没想到的捷径。 目标七问（心法） 给 AI 定目标就像派一艘船出海，出海前你必须想清楚七件事，缺一条都不行： # 问题 出海版 落到任务书 1 目的 我们为什么出这趟海，找香料还是探航线 遇到没写到的岔路口，它靠这句自己判断 2 完成态 「出去转一圈」不算，「带回三船香料」才算 具体到靠岸那一刻机器就能判 3 证据 谁上船清点货舱。不能船长说满载就是满载 每条验收都要贴出实际命令输出 4 反作弊 不许劫商船凑数：指标达成，事一件没干 把偷懒路径一条条点名禁止 5 地界 只许走这三条航线；粮食只够三十天 白名单 + 跑满 N 轮即停 6 取舍 风暴里保货还是保船？不说，船长只能猜 「算得对 > 做得全 > 做得快」 7 未知 空白海域别硬闯也别抛锚，记下来绕过去 拿不准的写进待裁决清单，跳过做别的 还有第零问： 这张海图是你自己测的，还是听来的 。所以它动笔前一定先钻进代码库亲手跑一遍——文档里写的命令，实际可能根本不存在。 怎么用 把你的想法直接丢给它（下面随便说哪句都能触发），它会先自己进项目实测调研，挑出最多 5 个真需要你拍板的问题问完，再动笔写任务书。如果你本来就说得很清楚，它也可以不问直接写；拿不准且会影响范围或权限的事，还是会先问你。 帮我给 ag"
+  },
+  {
+   "doc_id": "D025",
+   "url": "https://github.com/yisubox/gamge",
+   "score": 10.678,
+   "excerpt": "Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} yisubox gamge Repository navigation Code Issues 1 ( 1 ) Pull requests Actions Projects Security and quality Insights More items gamge Public Notifications You must be signed in to change notification settings Fork 173 ( 173 ) Star 2.9k ( 2.9k ) You must be signed in to star a repository About 黄油网址整理 Resources Readme Activity Stars 2.9k stars Watchers 6 watching Forks 173 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 3 Commits 3 Commits Folders and files Name Name Last commit message Last commit date README.md README.md View all files Repository files navigation README More items 黄油免费网址分享 名称 网站 简介 91绅士资源 https://91xiazai.xyz/ 免费 南+ 免空资源区 https://snow-plus.net/thread.php?fid-6.html 论坛性质 ACGCBK - ACGBUSTER https://www.acgcbk.co"
+  }
+ ]
+}

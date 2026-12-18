@@ -1,0 +1,57 @@
+{
+ "tweet_id": "2132883413518672260",
+ "screen": "LanceZPF1",
+ "query": "所谓吃屁（Dust-eating）就是追热点吸别人的汽车尾气。从煤炭土木金融Web3到世界模型，从众几乎总是错的，盛宴结束吃屁到爆炸 NeurIPS此程和各路VC、基模及高校AP聊完更确信：学术界不应被FOMO带偏去卷LLM主流赛道，不如提前布局2-3年后的事 一切都是短暂的，只有吃屁是永存的 https://t.co/Ncd7JZu2mg",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-18T09:20:07+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Yu Chen of Yunqi Capital: After FOMO, Where Is the Next Opportunity? | elsewhere",
+   "url": "https://elsewhere.news/en/yunqipartners/fomo",
+   "snippet": "# Yu Chen of Yunqi Capital: After FOMO, Where Is the Next Opportunity?"
+  },
+  {
+   "title": "资本正在撤离“世界模型” – 量子位",
+   "url": "https://www.qbitai.com/2026/11/508466.html",
+   "snippet": "# 资本正在撤离“世界模型”"
+  },
+  {
+   "title": "The AI industry’s biggest week: Google’s rise, RL mania, and a party boat | The Verge",
+   "url": "https://www.theverge.com/column/841207/ai-neurips-2025",
+   "snippet": "The consensus was clear. “RL RL RL RL is taking over the world,” Anastasios Angelopoulos, CEO of LMArena, told me. The industry is coalescing around the idea that tuning models for specific use cases, rather than scaling the data used for pre-training, will drive the next wave of AI progress. What’s"
+  },
+  {
+   "title": "一线投资人与创业者匿名访谈：到底是谁在逼谁追共识-虎嗅网",
+   "url": "https://www.huxiu.com/article/4901292.html?type=text",
+   "snippet": "\\*\\*一级市场因退出和考核压力追共识，创业者因融资压力靠热点，资金集中大模型与具身智能，AI应用窗口迅速关闭，非共识融资更难。\\*\\*"
+  },
+  {
+   "title": "一线投资人与创业者匿名访谈：到底是谁在逼谁追共识-虎嗅网",
+   "url": "https://www.huxiu.com/article/4901292.html",
+   "snippet": "## 天黑请闭眼"
+  },
+  {
+   "title": "数百亿热钱涌入世界模型，智源王仲远：世界模型是未来，但现在谈现金流还早|连线创始人",
+   "url": "https://www.cls.cn/detail/2487616",
+   "snippet": "数百亿热钱涌入世界模型，智源王仲远：世界模型是未来，但现在谈现金流还早|连线创始人"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://elsewhere.news/en/yunqipartners/fomo",
+   "status": 200,
+   "text": "Yu Chen of Yunqi Capital: After FOMO, Where Is the Next Opportunity? | elsewhere Articles Podcasts Bench beta About 中 Yu Chen of Yunqi Capital: After FOMO, Where Is the Next Opportunity? 云启资本 · December 10, 2026 · 0 · 27 Large Models Move Toward \"Self-Evolution,\" Embodied AI Returns to \"Scenario Penetration\" In 2026, the AI investment market went through a rapid swing from frenzy to calm. In the first half, capital enthusiasm kept building, and a wave of startups emerged across AI subsectors. In the second half, as market liquidity shifted, investors began to reassess technical progress, commercialization capability, and valuation logic. As consensus keeps shifting, where is the next opportunity worth betting on? From the compute and data bottlenecks of large models, to the real-world deployment of embodied AI, to directions like AI Infra, AI for Science, and Physical AI, Yunqi Capital managing partner Yu Chen shared his observations on the AI industry's evolution in 2026 and his judgment on the next stage of investment opportunities at SuperLink, an influential venture capital IP event hosted by Zero2IPO (01945.HK) and PEDaily. This edition of \"Yunqi Insights\" shares his key views with you. The following content is adapted from the PEDaily WeChat account. 1 This Year's Consensus and Non-Consensus FOMO in the First Half, a Cooldown in the Second Host: You invested in MiniMax, one of only two large model companies that went public. Please briefly introduce your firm and talk about the biggest consensus you've seen this year. Yu Chen: Yunqi was founded in 2014 and currently manages five USD funds and four RMB funds. We've long invested in technology, and in recent years we've backed quite a few AI projects, such as MiniMax, Neolix, and Independent Variable Robotics. As for this year's consensus, I'm sure everyone has felt it strongly — the first half and second half were like fire and ice. In the first half there was unprecedented FOMO. With two large model companies going public and their market caps hitting repeated highs, market sentiment was stoked, and new projects kept emerging across AI subsectors. Some later-stage projects were impossible to get into, and some early-stage projects were valued at $200 million or $300 million and quickly closed several rounds. In the second half, under the influence of overseas interest rates, market liquidity, and other factors, investment sentiment cooled, going straight from a hot summer to a cold winter. My sense is that this change may persist for a while, and valuations for some projects may invert between the primary and secondary markets. Quite a few firms are watching and waiting, while also thinking about what to invest in next year. 2 Where Do Large Models Stand? Compute, Data, and Recursive Self-Improvement Host: You've invested in large models. What stage is large model technology actually at right now? What factors are constraining its further development? How do you assess the future of the two"
+  },
+  {
+   "url": "https://www.qbitai.com/2026/11/508466.html",
+   "status": 200,
+   "text": "资本正在撤离“世界模型” – 量子位 首页 资讯 智能车 智库 活动 MEET大会 AIGC 扫码关注量子位 --> 资本正在撤离“世界模型” 衡宇 2026-11-08 12:09:55 来源： 量子位 没有永远的夏天 衡宇 发自 凹非寺 量子位 | 公众号 QbitAI 轰动一时的 田柯宇创业事件 ，可能只是年度风口“世界模型”急转直下的注脚。 在舆论的热议中，VC资本对于创业者职业道德的要求，成了业内业外持续闲谈深思的一题。 但水下，田柯宇所押注的“世界模型”赛道，正在从上半年热钱汹涌，转向了下半年一TS难求——资本确实在抬高世界模型投资意向书发出的门槛，热钱变少，拿得到钱的世界模型创业者也在变少——田柯宇如果不是“NeurIPS最佳论文”，或许会是另一种结果。 因为今夏开始， “不投世界模型了”。 这种变化在量子位近期与多位一线投资人、世界模型公司投融资负责人的交流中感受得尤为明显。 头部基金如今愿意出手的世界模型项目已经是掰着一只手的手指就能数过来。 我们问，“那还能有公司比较顺利地融到钱吗？” 有的，家人们有的。 一位今年频频出手的投资人沉思着告诉了我们 四、五个创始人的名字。 想了想，他又补上一家家底雄厚的具身智能初创公司——由于是大厂子弟，且只做大脑，因而也被归于世界模型这一part。 “还有别的吗？”我问。 “就这些，你就记这几个差不多了。” 神奇的是，其他受访人给出的名字，居然也没有超出这个精悍短小的名单。 几位世界模型公司投融资负责人道出的感受更是出奇一致。 钱越来越难拿了。 没有人一口否定世界模型的技术前景，有些有的投资人仍然在积极寻找下一家值得投资的公司。 但上半年的行情绝对发生了明显改变。 “世界模型”四个字带来的普遍估值溢价，正在迅速缩水，极速缩水。 靠概念和想象空间融资的窗口越来越窄，能够拿出技术证据、研究积累乃至实际应用进展的团队，依然有人抢着投。 至于其他人…… 市场的耐心开始变得有限。大家都免不了有些焦躁。 △图片由AI生成 极速降温 其实 从火热的夏天开始，风向就发生着变化。 直到今年7月中下旬的WAIC上，世界模型无疑还是最热门、最吸睛的当红炸子鸡。 颇有一种大家憋了半年大招，就等着在WAIC上集体孔雀开屏的架势。 大量创业公司发布新模型，展示技术进展和演示demo，一些系统还能让用户像玩游戏一样，在AI创造的环境里自由探索。 对普通观众来说，当然足够新鲜。 但 对已经看过几十个项目的行内人而言，新鲜感正在迅速消退 。 看得越多，问题 （甚至是共同问题） 也越明显。于是WAIC和WRC结束后，原先热闹的项目接洽也开始冷却。 △图片由AI生成 不过说实话，这场降温也不能全怪世界模型公司和世界模型概念挂钩公司。 今年上半年资本本身就有点出手过猛。 不少投资机构担心错过下一家明星公司，在项目还很早期的时候就完成了布局。 为了押注AI，某头部人民币基金上半年出手频率比成立十几年来任何同期项目数量都要多。 某头部美元基金在上半年就已经花光了2026年整年投资AI的“预算”。 短时间内连续投资、老股东接连加注、同时融三轮且一轮比一轮价更高的奇观，进一步推高了市场对整个方向的预期。 此外， 部分美元基金进入新一轮募资周期 （如红杉、高瓴、博裕、启明、Monolith正在募资，星连、线性、晨壹等于下半年宣布新一期美元基金首轮关账） 。这势必会重新评估资金储备与投资节奏。 偏偏就在这时候， 二级市场也给大家上了一课。 8月19日，宇树科技登陆科创板。 上市首日，宇树股价一度冲至1100元，市值曾达到约4449亿元。此后却一路调整，到10月15日一度跌至404.03元。 虽然10月下旬又出现明显反弹，但这场过山车，还是给不少具身智能领域的投资人提了个醒。 宇树当然不是世界模型公司。 但你无法否认 对于正在给具身智能、物理AI相关项目定价的机构来说，宇树提供了一个难以回避的公开市场参照。 连具备产品和商业化基础的头部机器人公司，都可能面临如此剧烈的估值调整，那些尚未证明规模化应用价值的模型公司，又该值多少钱？ 这笔账，投资人开始算得更仔细了。 △图片由AI生成 有的人可能奇怪，打开下半年的融资新闻，世界模型领域似乎仍然热闹，钱不是还在源源不断地进来吗？ 里面其实存在一个时间差。 融资官宣时间，往往晚于实际交易发生的时间。 业内普遍做法是压三个月再对外发声。 因此资本市场的出手节奏已经慢下来了，但上半年完成的交易，还在陆续变成下半年的融资新闻。 虽然确实还有公司在逆势拿钱——比如 原力无限。 8月，这家具身大脑公司宣布完成近10亿元A轮及A+轮融资。10月下旬，又披露获得浙江省创业投资集团近亿元A++轮投资。 量子位获悉，该公司 已跻身独角兽 之列，并火速开启新一轮融资。 不过，能够这样马不停蹄融资的公司，已经很难代表整个市场的温度。 财联社创投通数据显示，据不完全统计，10月物理AI及世界模型相关一级市场融资事件共5起，较此前明显减少。 即便把物理AI公司也算进来，市场上的融资事件也已经明显稀疏。 如此一来，下半年世界模型投融资市场的变化，也就逐渐清晰了。 有公司还在拿钱，而且一拿就是大钱。但更多项目已经没有了上半年那种被投资人追着跑的待遇。 但你要说世界模型已经凉透了，恐怕也有点冤枉人家。 极速分化 因为就在不少项目为下一轮融资发愁的时候，仍有少数公司拿钱拿得相当顺利。 而且一出手就是数亿元。 哪些公司还有这样的待遇？ 回头看看开头那位投资人给出的名单，还真能发现一些门道。 先看钱。 今年7月，清华大学助理教授丁宁创办的自然意志，在4月完成融资后，又引入了红杉中国、蚂蚁集团、宁德时代等投资方。 9月，00后刘松铭创办的LiberAI宣布完成数亿元Pre-A++轮融资。 还有吴海旭创办的物原科技，成立仅数月就已经完成多轮融资，估值来到数亿美元。 北大毕业生陈博远、吉嘉铭创办的逆矩阵更早，6月便官宣了超亿美元种子++轮融资。量子位最新获悉，逆矩阵新一轮融资也已经交割，只是尚未对外公布。 这些融资节奏看似和前面那些投资人的谨慎态度有点割裂，但清华、北大、MIT……大概能咋摸出点味道来。 陈博远22岁创办逆矩阵，此前已经担任智源研究院行为世界模型创新中心负责人；丁宁是清华大学助理教授、博士生导师；吴海旭本科期间拿过清华特等奖学金，后来赴MIT从事博士后研究；刘松铭同样是清华特奖得主，还是一位00后创业者。 顶尖高校、年轻、研究履历亮眼。 上半年世界模型热起来时，最抢手的就是这类配置。怎么到了投资人开始精挑细选的下半年，挑出来的还是他们？ 答案是，少数outlier才能顺利拿到钱了。 △图片由AI生成 何况这几家除了创始人履历，各自还有些拿得出手的东西。 比如 逆矩阵 已经发布Physis系列模型，试图让AI学习物理世界的状态变化，并进一步预测和推演。 物原科技 创始人吴海旭此前发表的GeoPT，则探索如何从静态几何信息中学习物体的运动规律，在圈内影响不小。 这两支团队都在研究AI怎么理解物理世界，只是从不同的技术路径入手。 另外两家的切入点又不太一样。 自然意志 10月发布Natura-1，尝试利用超百万小时人类第一视角数据，让机器人学会人类的灵巧操作。 LiberAI 则"
+  },
+  {
+   "url": "https://www.theverge.com/column/841207/ai-neurips-2025",
+   "status": 200,
+   "text": "The AI industry’s biggest week: Google’s rise, RL mania, and a party boat | The Verge Skip to main content The homepage Tech Reviews Science Entertainment AI Policy The homepage Navigation Drawer Login / Sign Up close Search Light System Dark Tech Amazon Apple Facebook Google Microsoft Samsung Business See all tech Reviews Smart Home Reviews Phone Reviews Tablet Reviews Headphone Reviews See all reviews Science Space Energy Environment Health See all science Entertainment TV Shows Movies Audio See all entertainment AI OpenAI Anthropic See all AI Policy Antitrust Politics Law Security See all policy Gadgets Laptops Phones TVs Headphones Speakers Wearables See all gadgets Verge Shopping Buying Guides Deals Gift Guides See all shopping Gaming Xbox PlayStation Nintendo See all gaming Streaming Disney HBO Netflix YouTube Creators See all streaming Transportation Electric Cars Autonomous Cars Ride-sharing Scooters See all transportation Features Verge Video TikTok YouTube Instagram Podcasts Decoder The Vergecast Version History Newsletters Archives Store Verge Product Updates Subscribe The AI industry’s biggest week: Google’s rise, RL mania, and a party boat Comments Drawer Comments Loading comments Getting the conversation ready... Column Column Posts from this topic will be added to your daily email digest and your homepage feed. Follow See All Column AI AI Posts from this topic will be added to your daily email digest and your homepage feed. Follow See All AI Tech Tech Posts from this topic will be added to your daily email digest and your homepage feed. Follow See All Tech The AI industry’s biggest week: Google’s rise, RL mania, and a party boat I asked attendees for their takeaways from this year’s NeurIPS in San Diego. I asked attendees for their takeaways from this year’s NeurIPS in San Diego. by Alex Heath Alex Heath Sources author Last published Jan 23 Posts from this author will be added to your daily email digest and your homepage feed. Follow See All by Alex Heath Dec 10, 2025, 2:00 AM UTC Image: Google Alex Heath Alex Heath Posts from this author will be added to your daily email digest and your homepage feed. Follow See All by Alex Heath is a contributing writer and author of the Sources newsletter. This is an excerpt of Sources by Alex Heath , a newsletter about AI and the tech industry, syndicated just for The Verge subscribers once a week. Reinforcement learning (RL) is the next frontier, Google is surging, and the party scene has gotten completely out of hand. Those were the through lines from this year’s NeurIPS in San Diego. NeurIPS, or the “Conference on Neural Information Processing Systems,” started in 1987 as a purely academic affair. It has since ballooned alongside the hype around AI into a massive industry event where labs come to recruit and investors come to find the next wave of AI startups. I was regretfully unable to attend NeurIPS this year, but I still wanted to know what people were talking about on the ground in San "
+  }
+ ]
+}

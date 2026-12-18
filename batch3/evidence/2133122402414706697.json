@@ -1,0 +1,52 @@
+{
+ "tweet_id": "2133122402414706697",
+ "screen": "kewangx",
+ "query": "外面卖几千块的 AI 开发训练营，OpenAI 自己直接免费放出来了——而且全套自学，学完还能拿官方认证徽章（包括 Codex Certified Developer）。  整套课程围绕两大核心赛道展开，从应用开发到 AI 驱动的软件工程全覆盖，全部在 OpenAI Academy 免费开放：  第一部分：用 OpenAI API 构建真实应用（5",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T22:56:24+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "OpenAI Academy courses | OpenAI Help Center",
+   "url": "https://help.openai.com/en/articles/20001270-openai-academy-courses",
+   "snippet": "# OpenAI Academy courses"
+  },
+  {
+   "title": "OpenAI Academy courses | OpenAI Help Center",
+   "url": "https://help.openai.com/en/articles/20001270-openai-academy-courses?external_id=7befc459-9ea6-468c-995e-4198decfb47d&fbp=fb.1.1793838848618.7041516647&ip=84.37.37.197&sck=7befc459-9ea6-468c-995e-4198decfb47d",
+   "snippet": "+ Scope AI Solutions"
+  },
+  {
+   "title": "OpenAI's Free AI Courses",
+   "url": "https://sammys.ai/downloads/OpenAI_Free_AI_Courses.pdf",
+   "snippet": "## **02 Build with AI (API pathway)**"
+  },
+  {
+   "title": "OpenAI Certification: Free Courses & Access (2026)",
+   "url": "https://onlinecourseing.com/openai-certification",
+   "snippet": "* **Best for developers:** the Codex or API pathway, depending on whether you work in repositories or build applications"
+  },
+  {
+   "title": "OpenAI Academy Free Courses: All 14 Reviewed (Nov 2026) | Hyperautomation Labs",
+   "url": "https://www.hyperautomationlabs.co/blog/openai-academy-free-courses-certificate-all-14-reviewed",
+   "snippet": "## All 14 courses at a glance"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://help.openai.com/en/articles/20001270-openai-academy-courses",
+   "status": 200,
+   "text": "OpenAI Academy courses | OpenAI Help Center OpenAI Support Language English Login All Collections ChatGPT OpenAI Academy courses OpenAI Academy courses Learn what OpenAI Academy courses are, who they are for, how to access them, and how assessments and OpenAI Academy badges work. Updated: 5 days ago Overview This article covers courses available through OpenAI Academy . For information about the OpenAI Certified app in ChatGPT, see: OpenAI Certified App . OpenAI Academy offers free, self-paced courses to help you build practical AI skills. Courses cover using AI at work, building with AI, leading AI adoption, and teaching and learning with AI. You can choose the courses that match your role and goals. Sign in with your ChatGPT account to enroll and save your progress. Courses are hosted on Gradual , which manages enrollment and progress tracking. Availability OpenAI Academy courses are available globally to anyone with a ChatGPT account. Courses are free and do not require a workspace membership. Learners can access courses as individuals or through an organization. Courses are designed for different levels of experience, including introductory learning and technical courses for developers. OpenAI Academy badges recognize that a learner completed a course and passed its respective assessment with a score of 80% or higher. Learners who complete every course and pass each assessment in an eligible pathway can also earn a certificate of completion. These badges and certificates of completion are not certifications and do not guarantee eligibility for a future certification. Courses Category Course Estimated time What you’ll learn OpenAI product focus Apply AI at work AI Foundations 60–75 min Learn AI basics, write clearer prompts, add useful context, review outputs, and use AI responsibly. ChatGPT Apply AI at work Applied AI Foundations 75–90 min Break work into steps, choose capabilities, define inputs and outputs, and build repeatable workflows with review points. ChatGPT Apply AI at work Agents and Workflows 75–90 min Delegate structured tasks to agents, define context, boundaries, and checkpoints, and review and improve results with human oversight. ChatGPT Work Build with AI Scope AI Solutions 30 min Identify valuable AI opportunities and turn a selected use case into a solution plan. OpenAI API Build with AI Evaluate AI Applications 70 min Build representative evaluations, diagnose failures, and prevent quality regressions. OpenAI API Build with AI Design and Build Agentic Systems 110 min Design reliable agents with clear roles, controlled tools, and safe handoffs. OpenAI API Build with AI Build with Retrieval-Augmented Generation 100 min Build retrieval pipelines and evaluate the quality of generated answers. OpenAI API Build with AI Optimize AI Application Performance 30 min Use production evidence to balance quality, latency, throughput, reliability, and cost. OpenAI API Build with AI Get Started with Codex 80 min Scope coding tasks in a re"
+  },
+  {
+   "url": "https://help.openai.com/en/articles/20001270-openai-academy-courses?external_id=7befc459-9ea6-468c-995e-4198decfb47d&fbp=fb.1.1793838848618.7041516647&ip=84.37.37.197&sck=7befc459-9ea6-468c-995e-4198decfb47d",
+   "status": 200,
+   "text": "OpenAI Academy courses | OpenAI Help Center OpenAI Support Language English Login All Collections ChatGPT OpenAI Academy courses OpenAI Academy courses Learn what OpenAI Academy courses are, who they are for, how to access them, and how assessments and OpenAI Academy badges work. Updated: 5 days ago Overview This article covers courses available through OpenAI Academy . For information about the OpenAI Certified app in ChatGPT, see: OpenAI Certified App . OpenAI Academy offers free, self-paced courses to help you build practical AI skills. Courses cover using AI at work, building with AI, leading AI adoption, and teaching and learning with AI. You can choose the courses that match your role and goals. Sign in with your ChatGPT account to enroll and save your progress. Courses are hosted on Gradual , which manages enrollment and progress tracking. Availability OpenAI Academy courses are available globally to anyone with a ChatGPT account. Courses are free and do not require a workspace membership. Learners can access courses as individuals or through an organization. Courses are designed for different levels of experience, including introductory learning and technical courses for developers. OpenAI Academy badges recognize that a learner completed a course and passed its respective assessment with a score of 80% or higher. Learners who complete every course and pass each assessment in an eligible pathway can also earn a certificate of completion. These badges and certificates of completion are not certifications and do not guarantee eligibility for a future certification. Courses Category Course Estimated time What you’ll learn OpenAI product focus Apply AI at work AI Foundations 60–75 min Learn AI basics, write clearer prompts, add useful context, review outputs, and use AI responsibly. ChatGPT Apply AI at work Applied AI Foundations 75–90 min Break work into steps, choose capabilities, define inputs and outputs, and build repeatable workflows with review points. ChatGPT Apply AI at work Agents and Workflows 75–90 min Delegate structured tasks to agents, define context, boundaries, and checkpoints, and review and improve results with human oversight. ChatGPT Work Build with AI Scope AI Solutions 30 min Identify valuable AI opportunities and turn a selected use case into a solution plan. OpenAI API Build with AI Evaluate AI Applications 70 min Build representative evaluations, diagnose failures, and prevent quality regressions. OpenAI API Build with AI Design and Build Agentic Systems 110 min Design reliable agents with clear roles, controlled tools, and safe handoffs. OpenAI API Build with AI Build with Retrieval-Augmented Generation 100 min Build retrieval pipelines and evaluate the quality of generated answers. OpenAI API Build with AI Optimize AI Application Performance 30 min Use production evidence to balance quality, latency, throughput, reliability, and cost. OpenAI API Build with AI Get Started with Codex 80 min Scope coding tasks in a re"
+  },
+  {
+   "url": "https://sammys.ai/downloads/OpenAI_Free_AI_Courses.pdf",
+   "status": 200,
+   "text": "%PDF-1.4 % ReportLab Generated PDF document (opensource) 1 0 obj > endobj 2 0 obj > endobj 3 0 obj > endobj 4 0 obj > /Border [ 0 0 0 ] /Rect [ 197.81 561.4 295.63 573.4 ] /Subtype /Link /Type /Annot >> endobj 5 0 obj > /Border [ 0 0 0 ] /Rect [ 361.77 513.4 524.62 525.4 ] /Subtype /Link /Type /Annot >> endobj 6 0 obj > endobj 7 0 obj > /Border [ 0 0 0 ] /Rect [ 58.4 135.0875 134.819 148.0875 ] /Subtype /Link /Type /Annot >> endobj 8 0 obj > /Border [ 0 0 0 ] /Rect [ 58.4 101.9 266.488 112.4 ] /Subtype /Link /Type /Annot >> endobj 9 0 obj > /Rotate"
+  }
+ ]
+}

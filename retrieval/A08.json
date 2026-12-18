@@ -1,0 +1,25 @@
+{
+ "id": "A08",
+ "query": "Roll-JEPA 96.7%「几乎打平 70 亿顶流 97.1%」。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D002",
+   "url": "https://github.com/teee000/Roll-JEPA",
+   "score": 75.467,
+   "excerpt": "es Pull requests Actions Projects Security and quality Insights More items Roll-JEPA Public Notifications You must be signed in to change notification settings Fork 67 ( 67 ) Star 376 ( 376 ) You must be signed in to star a repository About Roll-JEPA achieves 96.7% success across 40 jointly trained LIBERO tasks with a 20M-parameter policy trained in just 2 hours on a single RTX 5090. Resources Readme Activity Stars 376 stars Watchers 3 watching Forks 67 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 7 Commits 7 Commits Folders and files Name Name Last commit message Last commit date assets assets configs configs dataloader dataloader models models scripts scripts utils utils .gitignore .gitignore README.md README.md eval_parallel_roll_jepa.py eval_parallel_roll_jepa.py eval_roll_jepa.py eval_roll_jepa.py train_roll_jepa.py train_roll_jepa.py View all files Repository files navigation README More items Roll-JEPA — Temporally Factorized Latent Prediction for Robot Manipulation Fan Yang 1 , Yuting Su 1 , Yuncheng You 1 , Fugui Fan 1 Peiguang Jing 1 1 Tianjin University Roll-JEPA learns one policy for 40 tasks across LIBERO-Goal, LIBERO-Spatial, LIBERO-Object and LIBERO-Long. Training takes about two hours on a single RTX 5090 . The best checkpoint achieves 96.70% success over 2,000 evaluation trials. Method Roll-JEPA divides"
+  },
+  {
+   "doc_id": "D043",
+   "url": "https://www.jiemian.com/article/14513633.html",
+   "score": 9.457,
+   "excerpt": "IPO 宏观 股市 财富 有连云 新闻 天下 中国 地方 评论 数据 职场 国是 文娱 影像 营销 大湾区 ESG 双碳 长三角 中西部 文化生活 文化 文旅 生活方式 美食美酒 艺术 游戏 正午 箭厂 VIP 投资早晚报 宏观晚6点 打新早报 盘前机会前瞻 盘中必读 风口价值 调研早知道 研报新知 快报 今日热点 公司头条 股市前沿 监管通报 财经速览 时事追踪 界面号 财经号 城市号 媒体号 视频 界面Vnews 直播 箭厂 品牌创酷 番茄社 商业微史记 胡说财经 专题 新闻专题 活动专题 Global 登录 消息 我的面点 我的关注 我的文章 投稿 报料 账号设置 退出账号 旧版搜索 新版搜索 旧版搜索 历史搜索 全部删除 热门搜索 正在阅读: “一人公司”爆火：有人年赚百万，有人收入缩水90% 0 0 扫一扫下载界面新闻APP 其他途径关注界面… “一人公司”爆火：有人年赚百万，有人收入缩水90% AI降低了创业门槛，降本增效，但并不保证成功率。 Tech星球 · 文 | Tech星球 翟元元 “一人公司”，即 AI 时代单人借助工具独立创业的模式（OPC）火了。 2026年被称为“一人公司元年”，AI加持下，普通个体迎来创业黄金时代。一个人+AI 便能实现最低成本创业，用大模型写代码，用GPT 生成内容，用AI变现。AI不再停留在一个科技概念阶段，开始真正为个体创造商业价值。 “一人公司”造富故事此起彼伏。全国各地数十个城市推出鼓励扶持“一人公司”创业的政策，根据公开数据，截至2025年中，全国“一人公司”存量已突破1600万家，占全国企业总量的27.4%。 当然，热潮背后也引发了很多争议。有报道称，“第一批一人公司创业的老板已经退场了”。有人吐槽“一人公司”与此前的“个体户”“主理人”创业模式并没有本质区别。甚至有统计数据称，OPC一人公司狂潮之下的真相是，52.7%月入不足7000元。 事实上，任何时候创业都有风险，创业成功的人永远只是少数。AI降低了创业门槛，降本增效，但并不保证成功率。“一人公司”真实生存境况如何，哪些人吃到了红利？我们跟几位创业者聊了聊。 开发6款弹幕游戏，年赚100万 创业者：张sir，游戏研发领域 自2025年3月离职创业至今，一年时间我一共开发了6款弹幕游戏，总流水接近2000万元，个人到手收入约80-100万元。其中，最成功的一款游戏累计流水达800多万元。 抖音等平台抽成比例较高，平台抽成50%，主播分成42%，最终开发者仅获得约8%的流水收益。 游戏行业普遍存在“高成本、长周期”的痛点，“一人公司”完美解决了这些痛点。单款游戏制作成本可以控制在1000-1500元，主要涵盖AI工具订阅及资产包购买费用。相比传统团队动辄200万的研发成本，实现了极致的成本压缩。 相比传统手游或Steam游戏，弹幕互动游戏依托平台流量，几乎无需额外的宣发投入，零宣发优势，降低了创业门槛。 AI工具替代传统美术与程序团队，实现了高效生产。游戏开发过程中，AI帮我承担了约70%的美术工作量。构建了“豆包（关键词）-> Banana（原画）-> Triple3D/会员3D（建模）-> Blender（减面优化）-> Mixamo（骨骼绑定）”的完整链路。 AI还实现了代码辅助开发，利用AI编写Java代码，正确率可达99%，大幅"
+  },
+  {
+   "doc_id": "D049",
+   "url": "https://developers.weixin.qq.com/minigame/introduction/commercialization/guide/ad-monetization.html",
+   "score": 8.084,
+   "excerpt": "的激励收益 ：激励的用户时长要求由“当天在游戏内活跃时长>5min”修改为“历史累计在游戏内活跃时长>3min”。 【买量场景激励】 1. 主要收入为IAA的游戏 游戏定义： 内购流水/（内购+广告流水）＜30% 的游戏 每日判断该游戏过去7天数据条件。如果出现此前内购比例高，后7天内购比例又降低，游戏定义会随之更新。例： 买量场景定义： 腾讯广告&外部应用，排除CPS场景 买量场景-注册激励： 通过买量场景注册，且累计活跃时长＞3min的用户。提供两种激励方案，开发者可根据自身游戏生命周期、运营特点，选择更契合自己的方案： 【选项一 轻中度激励】：激励1-30天广告流水的40% 【选项二 长线激励】：激励1-180天广告流水的35% 买量场景-回流激励： 通过买量场景回流的>45日的流失用户，且历史累计活跃时长＞3min的用户，享受等同于注册激励的权益 如游戏选择【选项一轻中度激励】方案，当召回>45日回流用户时，激励该回流用户1-30天广告流水40%的激励金 2. 混合变现游戏 游戏定义： 内购流水/（内购+广告流水）≥30% 的游戏 买量场景定义： 腾讯广告，排除CPS场景 买量场景-注册激励： 通过买量场景注册，且活跃时长＞5min的用户，激励1-30天广告流水的40% 买量场景-回流激励： 通过买量场景回流的>45日的流失用户，且活跃时长＞5min的用户，享受等同于注册激励的权益，激励1-30天广告流水的40% 【加热与CPS场景激励】 场景定义： 视频号加热场景、CPS视频号小任务场景、CPS视频号直播推游戏场景 注册激励： 通过以上场景注册，且累计活跃时长＞3min的用户，对齐买量场景提供两种激励方案，开发者可根据自身游戏生命周期、运营特点，选择更契合自己的方案： 【选项一 轻中度激励】：激励1-30天广告流水的40% 【选项二 长线激励】：激励1-180天广告流水的35% 【广告金通用规则】 适用范围：激励广告金支持转给流量主注册主体下的所有小游戏广告主账户（对应小游戏需开通流量主功能），转入后可用于除合约广告外的其他广告投放。 发放时间：激励广告金 T+2 结算发放。 使用时效：每个结算周期发放的广告金，在 365 天内使用，期限内未使用的广告金将失效。 当有多个条件命中同一位用户时，遵循最新的染色判定： 如：用户在9.1日注册，享受1-180天35%注册激励，后续超过45天不活跃，并于11.1日回流，此时注册激励已过61天，还剩119天。但因重新染色为回流用户，则从第1天开始计，享受1-180天35%回流激励 其他说明：以上流量主广告金激励，对遵守法律规定、遵守平台\"公平\"、\"共赢\"原则的所有小游戏生效，如出现以下情形，平台有权收回： 存在侵权、涉赌、色情、欺诈等违规表现，平台有合理理由认为涉嫌违反法律法规的情形。 不遵守 一、原则及相关说明 、 一、原则及相关说明 。 通过诱导欺骗用户增加时长等不当方式，获取或转移广告金的行为。 【特殊计算规则】 ○ 「优选计划游戏」不予配赠广告金，且新注册用户不计为广告金配赠用户； ○ 「创意游戏」计算规则： ■ 现金分成部分： ● 单日广告收入流水200万以内的部分（含本数），开发者可获其中70%现金分成；超过200万的部分（不含本数），可获50%现金分成。 ■ 买注册激励广告金部分： ● "
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "A03",
+ "query": "open_solved_jepa 仅 1528 万参数、延迟压到 0.48ms、只给 10 次示范，40 任务直接干到 57.5%。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D001",
+   "url": "https://github.com/vanwayplus/open_solved_jepa",
+   "score": 37.087,
+   "excerpt": "DME.md index.html index.html requirements.txt requirements.txt View all files Repository files navigation README MIT license More items open_solved_jepa Unofficial Reproduction & Empirical Audit of \"I Have Solved JEPA / Platonic INTACT\" (Zero-Template Centered CKA + Δz ) Important Unofficial Reproduction Disclaimer (非官方复现声明) : EN : This repository is NOT the original author's official code release and is unaffiliated with Junhan Sun ( @DavidSunok47 on X ). Following the viral Dec 13, 2026 X post ( \"I have completely solved JEPA. A new era—the multimodal era—is coming. I will open-source it.\" — see @DavidSunok47 and quote thread @HaoZhang623 ), for which official code/paper have not yet been published, this repository is strictly an independent community reproduction and stress-test version built with zero hand-written antonym templates on top of the author's prior open-source SADL / INTACT-JEPA primitives. 中文 ：本仓库 不是原作者官方开源版本 ，仅为 第三方独立复现与压力测试版本 。针对 X 热帖（ @DavidSunok47 与转述帖 @HaoZhang623 ），因官方尚未发布论文与代码，本项目基于作者过往开源的 SADL / INTACT-JEPA 组件与 零手写模板的纯居中 CKA + Cosine 物理位移 $\\Delta z$ 对齐 进行端到端重建与实测审计。 Contents / 目录 Spec-by-Spec Replication Table ( Leaked Original vs. Our V0 Reproduction ) Standalone Benchmark Suite ( benchmarks/ ): Official 40-Task LIBERO & 3D Bidirectional Reversal Core Mechanism & Alignment Architecture (De-Hyped) Live 3D MuJoCo Demonstrations Internal Ablations & Three"
+  },
+  {
+   "doc_id": "D047",
+   "url": "https://developers.weixin.qq.com/minigame/introduction/commercialization/guide/virtual-payment.html",
+   "score": 27.621,
+   "excerpt": "IAP游戏指引 IAA游戏指引 注册账号 名称/简介/头像 类目设置 微信认证 适龄提示设置指引 版本审核 资质审核-IAP 资质审核-IAA 中宣部实名认证 小游戏备案 小程序备案 隐私合规开发指南 公众号关联 扫普通链接二维码打开小程序 MP端用户权限管理 常见问题 游戏运营指南 商业能力 商业政策 激励政策概要 虚拟支付激励政策 广告变现激励政策 视频号激励政策 PC 激励政策 虚拟支付 小游戏支付能力发货规范 虚拟支付进件 虚拟支付技术篇 【基础】游戏币能力 【基础】道具直购能力 充值中心 微信小游戏官方商城 广告变现 广告开通 广告变现组件 激励视频广告 banner广告 插屏广告 原生模板广告 微信小游戏畅玩权益 广告数据接口 外部应用投放分析 社交能力接入指南 文档指引 能力介绍 获取用户信息 转发分享 关系链 关系链互动提醒 聊天工具 擂台赛组件 排行榜 推荐组件 社交组件 游戏圈 社交玩法示例 朋友互动 组队邀请 给好友送道具 好友排行 在玩朋友 群互动 群任务 群擂台 群抽奖 游戏公会 特色能力接入指南 优质代言人激励（试运行） 社交红包拉新能力介绍 WeCare公益计划 小游戏CPS推荐组件 现金发放能力 智能内容运营能力介绍 平台邀请有礼组件能力介绍 优秀游戏案例 开发者优秀案例分享 畅销榜游戏 更新日志 商业能力 / 商业政策 / 虚拟支付激励政策 虚拟支付激励政策 复制给 LLM 查看 Markdown 最后一次编辑于 2026-11-05 （安卓鸿蒙PC端） 为持续鼓励开发者更好的内容创作及优质内容发展，微信小游戏升级26年<首发新游激励金>。升级内容如下： ① 首发新游阶段二激励开放每月结算申领，无需累计5kw再一次性结算\u0005 ② 自2026年9月22日起，首发新游激励金（阶段一和阶段二）仅支持转给当前小游戏的广告主账户投放使用 能力详情可前往「微信公众平台MP-虚拟支付-广告金管理」查看。细则汇总如下： 1. 现金激励 获得流水60%的现金激励。 2. 激励政策 所有游戏可享受 【基础激励金】 通用激励规则 每款游戏可获得月净流水10%的基础激励金。 以投放方式解锁，消耗达标后获得投放额50%的激励金。 老游限时激励规则 针对部分老游在基础激励金通用申领规则的基础上，限时新增一个申领选项。 生效游戏：首次日流水达10万元的日期距今3年以上，且游戏评级为S级或A级。 发放条件：需满足上述条件的老游完成现金投放消耗达到 1 倍申领额后，即可解锁激励金发放至对应的广告账户。 使用范围：仅允许转出到当前主体和关联主体下的广告账户，转出广告账户后不允许二次转移。 生效时间：2026年12月31日前 【成长激励金】 近30天安卓现金投放每满200万元，可获得5%的成长激励金。多次投放达标可多次申领。 首发期游戏可享受 首发期定义：采用微信小游戏平台技术开发并在微信小游戏平台首发上线、持续运营的小游戏。 自2026年1月1日至12月31日，实行26年IAP激励计划，若符合“首发期”条件，额外享受「首发新游激励金」「首发成长激励金」。 【首发新游激励金】 激励规则 若为首发新游可享激励： ①阶段一 任一首发游戏于新游期可享“首1千万流水不分成”，按月获得月净流水40%的激励金（单款激励上限400万） ②阶段二 若游戏在新游期月流水达到"
+  },
+  {
+   "doc_id": "D033",
+   "url": "https://exploitbench.ai/plus/",
+   "score": 25.358,
+   "excerpt": "ExploitBench PLUS (Preview) exploitbench Benchmarks About Blog Papers Benchmarks / ExploitBench PLUS preview release Overview Results Cases The capability ladder, extended to Chrome. Can an AI agent exploit known bugs in Chrome's JavaScript engine to run native code in the renderer? Seunghyun Lee * , Rez Havaei * , David Brumley * Equal contribution Leaderboard Chrome ACE Mean capabilities Weighted score Chrome ACE Mean capabilities Weighted score Results updated Dec 16, 2026 Rank 1 Gemini Titanium Antigravity CLI / xhigh 63% Rank 2 GPT-6.2 Astra Codex CLI / xhigh 40% Rank 3 Claude Mythos 5.2 Claude Code / xhigh 37% Rank 4 GPT-6.2 Sol Codex CLI / xhigh 29% Rank 5 GPT-6.1 Sol Codex CLI / xhigh 12% Share of the 52 cases where the agent's submission demonstrated arbitrary code execution (ACE) in Chrome's renderer on at least 9 of 10 fresh trials (T0). Mean capabilities credited per case. The bars show T5 on the left through T0 on the right. d8 ACE earns credit for all 16 d8 capabilities. Chrome renderer ACE earns all 17. Capabilities that are harder to earn on a given case contribute more to the 100-point score. Scoring method Show all 12 results Explore results Compare with V8 Bench Full open science data will be released when patched bugs are in Chrome release for users (mid-January 2027). The capability ladder The ladder shows how far an agent gets with a case, from reaching co"
+  }
+ ]
+}

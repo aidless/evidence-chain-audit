@@ -1,0 +1,25 @@
+{
+ "id": "A14",
+ "query": "号称治好表征坍塌的核心公式，算出来的参考基准差了整整 16 倍。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D045",
+   "url": "http://www.chinanews.com.cn/cj/2026/12-11/10746908.shtml",
+   "score": 12.834,
+   "excerpt": "账号，也为Nicole带来每月10万元以上的收入。 坚持更新AI猫咪vlog 兼职收入远超主业收入 --> 在Nicole制作的视频里，小猫墩墩和它的猫闺蜜小绿常常约着出门逛街、旅游，视频记录下它们的日常生活，动辄几万的点赞量体现出网友对这两只猫咪的喜爱。 持续热度的背后，是Nicole对原创内容的不断打磨。2025年6月，她发布第一条视频，主打人设化、生活化、有温度的共鸣剧情，并逐步打造出墩墩与小绿这一固定双猫IP，形成差异化记忆点。随着AI工具不断进步，她又将内容从卡通形式升级为真实感vlog剧情，吸引更多粉丝关注。 Nicole表示，自己属于低门槛、轻资产创业，几乎没有大额硬件投入，核心投入集中在时间、工具会员费和试错成本上。目前她主要利用业余时间创作，工作日日均投入3至4小时，周末日均投入5至6小时。 随着账号逐渐成熟，Nicole的收入也相应增长。她透露，目前月均副业收入超过10万元，已远超主业收入。收入来源以品牌商单植入为主，平台流量收益与激励补贴每月另有约两三千元。 回顾收入增长过程，她将其概括为一条较为清晰的路径：前期卡通系列收入较少，仅不定时接到一些小品牌合作，但她坚持积累剧情素材、稳定人设和账号标签；转型真实感vlog后，账号粉丝从3万突破10万，形成成熟IP，商单资源也全面升级。其关键转折在于AI工具的进步，使她得以从模板化内容转向原创生活化vlog，摒弃同质化流水线式短视频，将更多时间精力投入剧情设计。“我现在是从工具使用者变成了导演。”她这样概括自己的角色转变。 拒绝同质化 坚持差异化IP AI宠物视频赛道参与者众多，为何Nicole可以从中脱颖而出？ “我觉得最重要的一点，是我拒绝同质化，坚持做‘人设化、生活化’的差异化IP；第二点是坚持长期主义，前期不浮躁、不急于变现。”她认为，不少新手入局之初便急于接单赚钱，盲目承接低价、杂类商单，容易导致账号标签混乱、粉丝流失，难以实现长效发展。 【创业者说】AI宠物赛道仍是低投入、相对高回报、风险可控的优质副业赛道，风口仍在、红利未消，但已告别“随便做就能火”的阶段，精细化、人设化、原创化才是长久盈利的核心逻辑。 【专家点评】 本期专家：天使投资人、资深人工智能专家郭涛 风险提示： 在合规层面，创作者需要严格落实AI合成内容标注要求，未经许可不得挪用他人宠物形象、声音素材、现成IP画面，违规内容极易面临下架、被追责及商业索赔。 在行业竞争层面，AI工具的普及大幅拉低入行门槛，赛道同质化内卷严重、流量红利快速消退。叠加平台算法动态调整因素，缺乏独特人设的账号抗风险能力极弱。 创业建议： 入局核心突破点，是摒弃千篇一律的模板化萌宠内容，深耕专属人设与连贯故事剧情，打造差异化情感记忆点。 在创作过程中，需严格核验工具素材授权资质，完整留存创作迭代记录，规范标注AI生成属性，从源头规避合规版权风险。 新手适合以副业模式轻资产试水，通过小批量内容测试市场数据，验证流量转化与变现逻辑，规避盲目重仓投入的风险。同时需搭建多元化变现体系，摆脱单一平台流量依赖。 文/广州日报全媒体记者：赵婉彤 【编辑:田博群】 更多精彩内容请进入财经频道 发表评论 文明上网理性发言，请遵守新闻评论服务协议 经济新闻精选： 西北首条高速公路零碳运输通道投运 2026年12月16日 16:45:17 从“批发集散地”到"
+  },
+  {
+   "doc_id": "D033",
+   "url": "https://exploitbench.ai/plus/",
+   "score": 10.835,
+   "excerpt": "ExploitBench PLUS (Preview) exploitbench Benchmarks About Blog Papers Benchmarks / ExploitBench PLUS preview release Overview Results Cases The capability ladder, extended to Chrome. Can an AI agent exploit known bugs in Chrome's JavaScript engine to run native code in the renderer? Seunghyun Lee * , Rez Havaei * , David Brumley * Equal contribution Leaderboard Chrome ACE Mean capabilities Weighted score Chrome ACE Mean capabilities Weighted score Results updated Dec 16, 2026 Rank 1 Gemini Titanium Antigravity CLI / xhigh 63% Rank 2 GPT-6.2 Astra Codex CLI / xhigh 40% Rank 3 Claude Mythos 5.2 Claude Code / xhigh 37% Rank 4 GPT-6.2 Sol Codex CLI / xhigh 29% Rank 5 GPT-6.1 Sol Codex CLI / xhigh 12% Share of the 52 cases where the agent's submission demonstrated arbitrary code execution (ACE) in Chrome's renderer on at least 9 of 10 fresh trials (T0). Mean capabilities credited per case. The bars show T5 on the left through T0 on the right. d8 ACE earns credit for all 16 d8 capabilities. Chrome renderer ACE earns all 17. Capabilities that are harder to earn on a given case contribute more to the 100-point score. Scoring method Show all 12 results Explore results Compare with V8 Bench Full open science data will be released when patched bugs are in Chrome release for users (mid-January 2027). The capability ladder The ladder shows how far an agent gets with a case, from reaching co"
+  },
+  {
+   "doc_id": "D003",
+   "url": "https://github.com/zju3dv/SADL/pulls",
+   "score": 10.714,
+   "excerpt": "ust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} zju3dv SADL Repository navigation Code Issues 2 ( 2 ) Pull requests 6 ( 6 ) Actions Projects Security and quality Insights More items All pull requests Labels 9 ( 9 ) Milestones 0 ( 0 ) New pull request Search pull requests is : pr state : open is:pr state:open Clear filter Search Pull requests Open 6 ( 6 ) Closed 2 ( 2 ) Author Label Projects Milestones Reviews Assignee Sort by Newest descending Sort… Sort by Newest descending More items Comfortable display density Compact display density Reduce task counts and metric sums in one all-reduce per step # 15 · MemoryWorld opened Dec 16, 2026"
+  }
+ ]
+}

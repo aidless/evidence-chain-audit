@@ -1,0 +1,25 @@
+{
+ "id": "E07",
+ "query": "制作流程：GPT/Claude 策划选题、Nano Banana 生成角色和场景、Seedance/可灵图片转视频、剪映配音字幕剪辑。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D020",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "score": 36.925,
+   "excerpt": "Introducing GPT‑6.3 Astra | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI GPT-6.3 Astra Expanding what you can build with AI. Try GPT‑6.3 Astra (opens in a new window) Software and hardware engineering Software and hardware engineering Visual and audio intelligence Professional work Persistent mode Safety and alignment Pricing and availability We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work. It’s smarter, faster, and a better collaborator. GPT‑6.3 Astra sets a new frontier across coding, visual design, and professional work. Together, these advances unlock the ability to build things end to end that no model could before. On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Benchmark GPT-6.3 Astra Claude Opus 5.5 Claude Fable 5.2 Gemini 4 Neon Vals Index v2.3 Professional work 71.7% $15.94 68.6% $24.93 70.4% $17.93 69.8% $7.36 AA Intelligence Index v5.0.2 General capabilities 64.0 $6.13 59.1 $10.04 64.8 $26.54 61.5 $6.44 Terminal-Bench 4.1 Agentic coding 67.3% $4.40 65.8% $14.30 65.8% $49.98 61.2% $5.82 FrontierCode-AA 2.0 Agentic codi"
+  },
+  {
+   "doc_id": "D043",
+   "url": "https://www.jiemian.com/article/14513633.html",
+   "score": 32.321,
+   "excerpt": "功的一款游戏累计流水达800多万元。 抖音等平台抽成比例较高，平台抽成50%，主播分成42%，最终开发者仅获得约8%的流水收益。 游戏行业普遍存在“高成本、长周期”的痛点，“一人公司”完美解决了这些痛点。单款游戏制作成本可以控制在1000-1500元，主要涵盖AI工具订阅及资产包购买费用。相比传统团队动辄200万的研发成本，实现了极致的成本压缩。 相比传统手游或Steam游戏，弹幕互动游戏依托平台流量，几乎无需额外的宣发投入，零宣发优势，降低了创业门槛。 AI工具替代传统美术与程序团队，实现了高效生产。游戏开发过程中，AI帮我承担了约70%的美术工作量。构建了“豆包（关键词）-> Banana（原画）-> Triple3D/会员3D（建模）-> Blender（减面优化）-> Mixamo（骨骼绑定）”的完整链路。 AI还实现了代码辅助开发，利用AI编写Java代码，正确率可达99%，大幅降低了程序开发门槛。AI之外，我个人主要负责最终的拼装、UI界面调整及引擎适配工作。 游戏开发周期方面，AI有效压缩了制作周期，传统团队（10人左右）开发同类游戏需耗时2-4个月，而利用AI工具链，单人开发周期缩短至15天左右。而且，最终成品质量几乎可以对标大厂，与传统游戏公司团队产出无异，普通玩家及主播几乎无法辨别是否由AI制作。 当然，一人公司的游戏开发创业，对创业者核心能力有一定要求：一人公司模式适合“有渠道（甲方资源）”或“懂流程、有想法”的从业者。AI无法替代创意和项目管理能力。经验是最好的创业壁垒，虽然AI降低了技术门槛，但缺乏行业经验的“零基础”人员难以驾驭，因为无法判断AI生成内容的正确性从而进行有效纠偏。 当前游戏行业裁员严重，传统岗位求职困难。AI工具的应用使得个人具备了与团队抗衡的生产力，反而为具备经验的从业者提供了独立创业的窗口期。 对我个人而言，除自研游戏外，还会利用成熟的AI制作流程承接外包项目，单笔订单报价3-5万元，工期约一周，主要为实现“旱涝保收”的稳定现金流。 工作无时无刻离不开AI，收入为同龄白领3倍 创业者：十月，材料研发领域 我是在日本进行一人公司创业的创业者，拥有日本永久居留权（永住），此前在传统材料研发行业工作。去年7月成立一人公司，从事深度加工+零售业（定制服务），目前公司运营不足一年。 目前月收入约为日本同龄白领平均水平的3倍左右，年收入约1500万日元左右，比以前上班赚得多很多。 关于创业契机，我是在看到生成式AI的出现，才决定开始创业。普通个体在AI加持下拥有了独立创业的能力，90%的问题可以通过查询AI工具解决。我现在每天工作，几乎无时无刻都离不开AI工具：客服翻译、聊天、作图、订单处理、编程、法律顾问等等。 目前，我在AI工具方面的使用成本不高，仅需支付约3400日元/月的月费，工作不涉及高成本的API调用，主要使用场景是： 1、语言本地化：利用ChatGPT进行专业词汇的校正、润色以及本地化翻译，解决中日语言差异问题。 2、知识获取与学习：针对创业中遇到的新领域知识（如税务、法规、加工知识，商务判断），通过AI进行快速查询与归纳，辅助决策。 跟国内“一人公司”风潮相比，日本“一人公司”创业的人不多，但是比之前有所增加，日本人做一人公司的人数在成倍增长。外国人在日创业门槛相对较高：需办理经营管理签，要求初期投"
+  },
+  {
+   "doc_id": "D071",
+   "url": "https://x.com/liutx0312/status/2133254506972647440",
+   "score": 32.238,
+   "excerpt": "天上白玉京 on X: \"如果你还在靠写代码、写方案、做分析吃饭， 一定一定一定一定要读 Meta 首席 AI 官这篇 2,400 万浏览的预警！！！！ 他话说得很冷血：连黎曼猜想都被 AI 啃下来了，大多数白领工作的难度连它的零头都不到 把链接丢给 GPT/Claude，直接发这句： “别安慰我，按这篇判断结合你对我的了解：1. 我现在引以为傲的技能里，哪 2 项最快会在 2 年内烂大街？2. 哪 1 个方向值得我现在就切进去抢身位？直接给一份 90 天行动单” 问完冷汗会下来，但越早醒越值钱\" / X Post Log in Sign up Post Log in Sign up 天上白玉京 on X: \"如果你还在靠写代码、写方案、做分析吃饭， 一定一定一定一定要读 Meta 首席 AI 官这篇 2,400 万浏览的预警！！！！ 他话说得很冷血：连黎曼猜想都被 AI 啃下来了，大多数白领工作的难度连它的零头都不到 把链接丢给 GPT/Claude，直接发这句： “别安慰我，按这篇判断结合你对我的了解：1. 我现在引以为傲的技能里，哪 2 项最快会在 2 年内烂大街？2. 哪 1 个方向值得我现在就切进去抢身位？直接给一份 90 天行动单” 问完冷汗会下来，但越早醒越值钱\" Conversation 天上白玉京 @liutx0312 Show translation 如果你还在靠写代码、写方案、做分析吃饭， 一定一定一定一定要读 Meta 首席 AI 官这篇 2,400 万浏览的预警！！！！ 他话说得很冷血：连黎曼猜想都被 AI 啃下来了，大多数白领工作的难度连它的零头都不到 把链接丢给 GPT/Claude，直接发这句： “别安慰我，按这篇判断结合你对我的了解：1. 我现在引以为傲的技能里，哪 2 项最快会在 2 年内烂大街？2. 哪 1 个方向值得我现在就切进去抢身位？直接给一份 90 天行动单” 问完冷汗会下来，但越早醒越值钱 Alexandr Wang @alexandr_wang Nov 22 Article Superintelligence is Arriving Superintelligence is arriving. How humanity acts over the next year will have great consequence on what future world we live in. As someone who has spent much of my life in math and science, I see the 5:34 PM · Dec 16, 2026 · 17.8K Views 4 12 12 Log in or sign up for X See what’s happening and join the conversation Continue with phone Continue with Apple Continue with Google or Log in with username or email Relevant people 天上白玉京 @ liutx0312 Follow 分享 AI 实用工具、开源外挂、模型动态与避坑指南 天上白玉京，十二楼五城。 Wh"
+  }
+ ]
+}

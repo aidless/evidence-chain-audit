@@ -1,0 +1,51 @@
+{
+ "id": "G016",
+ "query": "Hugging Face 发布了 tokenizers v1.0.0。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T17:54:51+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+   "url": "https://huggingface.co/blog/tokenizers-v1-release",
+   "snippet": "The title tokenizers v1.0.0 cut into its Llama 3 tokens, glitching between the text, the token ids and the token strings"
+  },
+  {
+   "title": "Hugging Face releases tokenizers version 1.0.0 · Tensor Journal",
+   "url": "https://tensorjournal.com/en/news/hugging-face-tokenizers-library-release",
+   "snippet": "3. Hugging Face releases tokenizers version 1.0.0"
+  },
+  {
+   "title": "Tokenizers 1.0 Changes the Upgrade Question from Speed to Compatibility · Hugging Face Blog",
+   "url": "https://huggingface.blog/blog/tokenizers-v1-release/",
+   "snippet": "# Tokenizers 1.0 Changes the Upgrade Question from Speed to Compatibility"
+  },
+  {
+   "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+   "url": "https://voicevox.ai/news/tokenizers-v100-faster-correct-everywhere-2026-12-16",
+   "snippet": "AI & Machine Learning"
+  },
+  {
+   "title": "feat: tokenizers v1.0.0 announcement blogpost (#3668) · huggingface/blog@cb343c7",
+   "url": "https://github.com/huggingface/blog/commit/cb343c7bea30e0658242ae1fab9fda66a01f92f7",
+   "snippet": "# feat: tokenizers v1.0.0 announcement blogpost (\\#3668)"
+  },
+  {
+   "title": "Hugging Face releases tokenizers v1.0.0, up to 50x faster than 0.23 · hype or slop",
+   "url": "https://hypeorslop.com/story/hugging-face-releases-1d52",
+   "snippet": "[Open Source](https://hypeorslop.com/c/open-source) · [Hugging Face](https://hypeorslop.com/company/huggingface) Available now Follow story"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://huggingface.co/blog/tokenizers-v1-release",
+   "status": 200,
+   "text": "tokenizers v1.0.0: Faster. Correct. Everywhere. Hugging Face Search models, datasets, users... Ctrl K Models Datasets Spaces Buckets Docs Enterprise Pricing More Website Tasks HuggingChat Container Repos Kernels Collections Organizations Community Blog Posts Daily Papers Hardware Learn Discord Forum GitHub Solutions Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> tokenizers v1.0.0: Faster. Correct. Everywhere. Published December 16, 2026 Update on GitHub Upvote 55 +49 Simon Brandeis sbrandeis Follow Arthur Zucker ArthurZ Follow Luc Georges mcpotato Follow Lysandre lysandre Follow :last-child]:mb-0\"> bitcannon</code>) &amp; dropping the Unicode dependency\",\"children\":[],\"isValid\":true,\"title\":\"1. SIMD bitstreams (<code>bitcannon</code>) &amp; dropping the Unicode dependency\"},{\"id\":\"2-compact-vocabulary-lookups-perfect-hashing-ptrhash\",\"label\":\"2. Compact vocabulary lookups: perfect hashing (<code>PtrHash</code>)\",\"children\":[],\"isValid\":true,\"title\":\"2. Compact vocabulary lookups: perfect hashing (<code>PtrHash</code>)\"},{\"id\":\"3-fast-added-token-matching-a-simd-first-byte-scan\",\"label\":\"3. Fast added-token matching: a SIMD first-byte scan\",\"children\":[],\"isValid\":true,\"title\":\"3. Fast added-token matching: a SIMD first-byte scan\"},{\"id\":\"4-caching-in-front-of-the-bpe-merge\",\"label\":\"4. Caching in front of the BPE merge\",\"children\":[],\"isValid\":true,\"title\":\"4. Caching in front of the BPE merge\"},{\"id\":\"5-faster-bpe-merges-internal-renumbering-a-512×512-hot-grid-and-hybrid-engines\",\"label\":\"5. Faster BPE merges: internal renumbering, a 512×512 hot grid, and hybrid engines\",\"children\":[],\"isValid\":true,\"title\":\"5. Faster BPE merges: internal renumbering, a 512×512 hot grid, and hybrid engines\"},{\"id\":\"6-zero-memory-allocations-on-the-hot-path-reusable-scratch-buffers\",\"label\":\"6. Zero memory allocations on the hot path (reusable scratch buffers)\",\"children\":[],\"isValid\":true,\"title\":\"6. Zero memory allocations on the hot path (reusable scratch buffers)\"},{\"id\":\"7-multi-threading-model\",\"label\":\"7. Multi-threading model\",\"children\":[],\"isValid\":true,\"title\":\"7. Multi-threading model\"},{\"id\":\"other-under-the-hood-optimizations\",\"label\":\"Other under-the-hood optimizations\",\"children\":[],\"isValid\":true,\"title\":\"Other under-the-hood optimizations\"}],\"isValid\":true,\"title\":\"Technical deep dive\"},{\"id\":\"wrapping-up\",\"label\":\"Wrapping up\",\"children\":[],\"isValid\":true,\"title\":\"Wrapping up\"},{\"id\":\"appendix-reproducing-the-numbers\",\"label\":\"Appendix: reproducing the numbers\",\"children\":[{\"id\":\"throughput-figures-1-and-3\",\"label\":\"Throughput (figures 1 and 3)\",\"children\":[],\"isValid\":true,\"title\":\"Throughput (figures 1 and 3)\"},{\"id\":\"parity-check\",\"label\":\"Parity check\",\"children\":[],\"isValid\":true,\"title\":\"Parity check\"}],\"isValid\":true,\"title\":\"Appendix: reproducing the numbers\"}],\"classNames\":\"not-prose hidden lg:block\"}\"> Quick start Faster: a year "
+  },
+  {
+   "url": "https://tensorjournal.com/en/news/hugging-face-tokenizers-library-release",
+   "status": 200,
+   "text": "Hugging Face releases tokenizers version 1.0.0 · Tensor Journal Skip to content Menu News Research Analysis Opinion Briefs Explainers English Português Follow Tensor Journal X Facebook Subscribe Search English Português System Tensor Journal AI news with the math left in. News Research Analysis Opinion Briefs Explainers Home / News / Hugging Face releases tokenizers version 1.0.0 News Hugging Face releases tokenizers version 1.0.0 Hugging Face reports a speed gain of up to 50× over its earlier release; some features are not yet ported. By Elena Voss Published Dec 16, 2026 1 min read Tensor Journal Key facts Organization Hugging Face Event Other Date Dec 16, 2026 Primary source huggingface.co Hugging Face says it released tokenizers version 1.0.0 on December 16, 2026. The library was first released in December 2019, and the new release followed the first release candidate by three months. Hugging Face describes the speed result as a company-reported claim: the library is up to 50× faster than the earlier release. In a separate reported comparison, Hugging Face says 100% of encodes produce exactly the same token IDs as before. Hugging Face also says other libraries remain faster on some benchmarks. Hugging Face’s parity survey compared 3,611 tokenizers, including about 1,500 with chat templates. The organization says differences involving rare scripts are concentrated in BERT-style tokenizers. The WebAssembly bindings package is under 2 MB unpacked. The native library in Python wheels for Linux and macOS has a size reduction of 2.1×. For the Llama 3 tokenizer, memory use through the Rust API is 9.8 MiB. Some features from the earlier release, including windowing and token byte offsets, have not been ported. The Transformers library continues to use that earlier release because it depends on features missing from the new one. The new release also does not expose a training API yet. Hugging Face gives vocabulary sizes for two indexes: its perfect hash for GPT-2 covers 50,257 tokens, while the Llama 3 index starts from 128,000 tokens. Words of up to 7 bytes can be packed into hash keys. The offline bitmap generator queries 1,114,112 codepoints. Hugging Face also reports a pre-tokenization binary size reduction by factor 13. Report an error Tell us what is wrong. Quote the exact words if you can: we check them against the facts the article was written from. What is it about? A factual error A reply from an organization named in the article A legal matter: copyright or DMCA, a privacy request Something else Legal matters always go to a person. The words you dispute (optional) Copy them from the article, up to 500 characters. Your message What is wrong, and a source that shows the right fact if you have one. Your email Required for a reply or a legal matter, so we can answer; optional otherwise. Company We use what you send only to handle this report. The privacy policy says what we keep, and for how long. Send report Thank you: your report reached us. W"
+  }
+ ]
+}

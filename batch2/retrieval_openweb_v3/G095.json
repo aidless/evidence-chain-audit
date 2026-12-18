@@ -1,0 +1,51 @@
+{
+ "id": "G095",
+ "query": "NVIDIA 现在开源做得越来越好，最近一直在发布新的开源模型和项目。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T18:04:05+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "NVIDIA Open Models Advance Frontier for Enterprises and Industries | NVIDIA Newsroom",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries?ncid=so-twit-387810-vt48",
+   "snippet": "# NVIDIA Open Models Advance Frontier for Enterprises and Industries"
+  },
+  {
+   "title": "NVIDIA Introduces Nemotron for Science to Accelerate Discoveries With Agents | NVIDIA Newsroom",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-introduces-nemotron-for-science-to-accelerate-discoveries-with-agents",
+   "snippet": "# NVIDIA Introduces Nemotron for Science to Accelerate Discoveries With Agents"
+  },
+  {
+   "title": "NVIDIA Dynamo Recipes Bring Korea’s Leading Open Models to Production | NVIDIA Blog",
+   "url": "https://blogs.nvidia.com/blog/nvidia-dynamo-korea-open-models",
+   "snippet": "NVIDIA is releasing Dynamo-optimized deployment recipes for Korea’s leading open models: A.X K2 from SK Telecom , K-EXAONE 2.0 from LG AI Research , Solar Open 2 from Upstage and Motif-3 from Motif Technologies ."
+  },
+  {
+   "title": "NVIDIA Open Models: Model List, Licenses and Articles | Local Model Watch",
+   "url": "https://localmodelwatch.tsuchitsuchi.com/en/publisher-nvidia-en/",
+   "snippet": "→ Scroll horizontally to see all columns"
+  },
+  {
+   "title": "Nvidia releases Nemotron 3.5 Decision, an open 8B model for agent choices",
+   "url": "http://growthengineer.ai/news/nvidia-releases-nemotron-3-5-decision-an-open-8b-model-for-agent-choices",
+   "snippet": "Wednesday, 16 December 2026"
+  },
+  {
+   "title": "英伟达开源表格语言预测：7.1万行变15倍推理 · AI CAKE",
+   "url": "https://aiwebcool.com/zh/posts/nvidia-tabular-language-prediction-opensource",
+   "snippet": "# 英伟达开源表格语言预测：7.1万行变15倍推理"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries?ncid=so-twit-387810-vt48",
+   "status": 200,
+   "text": "NVIDIA Open Models Advance Frontier for Enterprises and Industries | NVIDIA Newsroom --> PLATFORMS Autonomous Machines Cloud & Data Center Deep Learning & Ai Design & Pro Visualization Healthcare High Performance Computing Self-Driving Cars Gaming & Entertainment other links Developers Industries Shop Drivers Support About NVIDIA View All Products GPU TECHNOLOGY CONFERENCE NVIDIA Blog Community Careers TECHNOLOGIES Newsroom Exec Bios NVIDIA Blog Podcast Media Assets In the News Press Contacts Online Press Kits Exec Bios NVIDIA Blog Podcast Media Assets In the News Press Contacts Online Press Kits Press Release Share Tweet Twitter Share LinkedIn Share Facebook Email NVIDIA Open Models Advance Frontier for Enterprises and Industries NVIDIA Nemotron 4 Family to Debut With Nemotron 4 Super for Enterprise Agents, Alongside Open Models for Financial Services, Self-Driving and Healthcare and a New Model Risk Bench Built With Technology Leaders December 1, 2026 News Summary: NVIDIA Nemotron 4 Super delivers the highest efficiency in its class to generate tokens 5x faster with frontier accuracy for agentic tasks, including coding and enterprise knowledge work — built with data, expertise and domain intelligence from the global NVIDIA Nemotron Coalition, including new cybersecurity partners. NVIDIA Nemotron 3.5 Decision, a new open, post-trainable decision model, makes fast, accurate choices to speed up agents while lowering compute consumption. New Model Risk Bench, drawing on contributions from Microsoft and broader ecosystem partners, equips enterprises with a framework to assess and address model risk. For healthcare, the NVIDIA CodonFM 5B open model, available through NVIDIA BioNeMo, unlocks new therapeutic designs for partners, including Therna Biosciences. NVIDIA Kumo models and tools support model training for leaders like DoorDash, Expedia Group and PayPal across a broad range of use cases, from strengthening fraud detection to accelerating recommendation services. For robotics, GR00T 2 — an open frontier world action model built on NVIDIA Cosmos — helps robots learn dexterous skills from human demonstrations, transfer them across robot bodies and perform complex, multistep tasks. For physical AI, NVIDIA Alpamayo 2 Edge brings autonomous mobility beyond passenger cars to industrial vehicles, humanoids, mobile robots and quadrupeds. GTC Washington, D.C. —NVIDIA today announced new open models and tools to advance U.S. technology leadership across virtually every domain, including enterprise platforms, financial services, robotics, autonomous vehicles and healthcare. NVIDIA Nemotron™ 4 Super will be the first to debut in the new Nemotron 4 open model family, coming in early 2027. Built with data, expertise and domain intelligence from the global Nemotron Coalition — which has expanded with new cybersecurity partners — Nemotron 4 is powered by a new architecture slated to deliver the highest efficiency in its class for agentic tasks, including coding"
+  },
+  {
+   "url": "https://nvidianews.nvidia.com/news/nvidia-introduces-nemotron-for-science-to-accelerate-discoveries-with-agents",
+   "status": 200,
+   "text": "NVIDIA Introduces Nemotron for Science to Accelerate Discoveries With Agents | NVIDIA Newsroom --> PLATFORMS Autonomous Machines Cloud & Data Center Deep Learning & Ai Design & Pro Visualization Healthcare High Performance Computing Self-Driving Cars Gaming & Entertainment other links Developers Industries Shop Drivers Support About NVIDIA View All Products GPU TECHNOLOGY CONFERENCE NVIDIA Blog Community Careers TECHNOLOGIES Newsroom Exec Bios NVIDIA Blog Podcast Media Assets In the News Press Contacts Online Press Kits Exec Bios NVIDIA Blog Podcast Media Assets In the News Press Contacts Online Press Kits Press Release Share Tweet Twitter Share LinkedIn Share Facebook Email NVIDIA Introduces Nemotron for Science to Accelerate Discoveries With Agents New Open Dataset and Post-Training Recipes Help Researchers Adapt Nemotron 3.5 Super VL for Life Sciences and Chemistry November 16, 2026 News Summary: NVIDIA Nemotron for Science brings together the Nemotron 3.5 Super VL model, scientific evaluations, a new open chemistry dataset and recipes to help researchers build domain-specific science agents. LitmusBench v0.2 supports both evaluation and post-training for chemistry reasoning, helping researchers assess model capabilities and adapt models to scientific tasks. NVIDIA DGX Spark and data center infrastructure take Nemotron 3.5 Super VL from researchers’ desktops to supercomputing centers, enabling secure scientific workflows on infrastructure organizations control. Leading global research institutions, including the U.S. Department of Energy’s Argonne National Laboratory, are using Nemotron to build agents to speed scientific discovery. NVIDIA today introduced NVIDIA Nemotron for Science, bringing together scientific applications of its NVIDIA Nemotron™ 3.5 Super VL open model, a new open chemistry dataset and post-training recipes to help researchers build specialized agents for scientific discovery. Built on Nemotron 3.5 Super VL, Nemotron for Science helps researchers develop agents that reason through scientific problems and put specialized research tools to work. With post-training, scientists can adapt the model to specialized tasks such as conducting experiments for chemistry, protein design and more. Part of Nemotron for Science, LitmusBench v0.2 is a new open dataset with nearly 50,000 questions for training and evaluating language models on chemistry reasoning. Drawing on molecular properties and experimental drug discovery data, it helps researchers improve models’ ability to predict how molecules behave, including their solubility and how the human body processes them. Life sciences companies Lila Sciences, Terray Therapeutics and Therna are using and customizing NVIDIA Nemotron 3.5 Super VL for science applications. Use cases include extracting chemical knowledge, planning experiments and designing therapeutics and laboratory protocols. Major research centers like Argonne and Jülich Supercomputing Centre are integrating it into their "
+  }
+ ]
+}

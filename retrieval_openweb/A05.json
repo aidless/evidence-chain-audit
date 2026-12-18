@@ -1,0 +1,51 @@
+{
+ "id": "A05",
+ "query": "白桌多丢俩红块就当场翻车。",
+ "engine": "exa",
+ "retrieved_at": "2026-12-17T14:14:11+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "open_solved_jepa — Empirical Audit & 3D MuJoCo Reproduction of Tangent-Bundle JEPA",
+   "url": "http://whoisevan.com/open_solved_jepa/",
+   "snippet": "# “表征王”刷屏的 JEPA 新作到底做出了啥？ `Platonic INTACT` 端到端复现与祛魅审计   We reconstructed the leaked `siglip_cka_delta_hybrid` recipe on top of official `SADL + INTACT-JEPA` primitives and ran 360 live 3D MuJoCo rollouts across all 40 LIBERO tasks plus a 3-camera bimanual red-block handoff & clutter stress test.   "
+  },
+  {
+   "title": "docs/FAQ_CN.md",
+   "url": "https://github.com/vanwayplus/open_solved_jepa/blob/main/docs/FAQ_CN.md",
+   "snippet": "# docs/FAQ_CN.md - Branch: main - Repository: vanwayplus/open_solved_jepa"
+  },
+  {
+   "title": "97314 - 天平（balance）",
+   "url": "https://old.ynoip.cn/p/97314",
+   "snippet": "## 题目描述 小B在学校科技节上参加了一个天平游戏。桌上有 n 块石头，编号为 1,2,\\ldots,n。每块石头都被涂成红色或蓝色，第 i 块石头的重量为 a_i。 小B先从桌上恰好拿走一块红色石头和一块蓝色石头，再从剩下的石头中选出最重的 k 块，放入天平左边的托盘，其余石头全部放入天平右边的托盘。如果两个托盘中石头的总重量相差不超过 \\Delta，这次选择就符合游戏要求。"
+  },
+  {
+   "title": "不变量：讲解与练习 · 思考的乐趣",
+   "url": "https://www.sikaodelequ.com/zh/faqs/wiki/invariants",
+   "snippet": "在一连 在一连串操作中始终不变的量叫不变量。 ## 怎样找不变量"
+  },
+  {
+   "title": "紅積木走白瓷磚-遊戲世界",
+   "url": "https://i-gameworld.com/games/gc2443.php",
+   "snippet": "紅積木走白瓷磚-遊戲世界 # 紅積木走白瓷磚  遊戲說明： 翻滾積木鑽洞洞的新一代-紅積木走白瓷磚，精彩的益智遊戲，你要操控一塊紅磚在白瓷瓦面上滾動到達最後的洞裡，但是遊戲目的不僅於此，還需要敲碎所有的白瓷方可過關。 遊戲操作： 方向鍵移動紅積木，30關可以挑戰。"
+  },
+  {
+   "title": "积木走白瓷砖小游戏_在线玩_下载 -  - NOYES小游戏",
+   "url": "https://www.noyes88.com/xyx/flash/23288-1.html",
+   "snippet": "# 积木走白瓷砖3 ### 操作指南： - mouseleft确认"
+  }
+ ],
+ "pages": [
+  {
+   "url": "http://whoisevan.com/open_solved_jepa/",
+   "status": 200,
+   "text": "open_solved_jepa — Empirical Audit & 3D MuJoCo Reproduction of Tangent-Bundle JEPA open_solved_jepa Mechanism 核心机制 3D MuJoCo Demos 实录 Demo 40-Task Benchmark 40任务评测 Hard Limits 三大硬伤 Reproduce 一键复现 Cite 引用 EN 中文 Unofficial Community Reproduction · NOT the Original Author's Release 非官方社区独立复现版（非原作者代码） · 40 任务 3D 闭环审计 Did “Tangent-Bundle Grounding” Really Solve JEPA? De-Hyping & Reproducing Platonic INTACT “表征王”刷屏的 JEPA 新作到底做出了啥？ Platonic INTACT 端到端复现与祛魅审计 We reconstructed the leaked siglip_cka_delta_hybrid recipe on top of official SADL + INTACT-JEPA primitives and ran 360 live 3D MuJoCo rollouts across all 40 LIBERO tasks plus a 3-camera bimanual red-block handoff & clutter stress test . 基于泄露实验图与作者此前开源的 SADL + INTACT-JEPA 组件，我们完整重建了 siglip_cka_delta_hybrid 切空间对齐算法，跑完 40 个 LIBERO 3D 任务（360 场闭环测试） 与 双臂空中追抓换手 + 干扰红块压力测试 。 GitHub Repository Reproduction Author (@Evanwwwwei) 复现作者 X (@Evanwwwwei) Original Post (@DavidSunok47) 原帖 X (@DavidSunok47) Quote Thread (@HaoZhang623) 转述帖 (@HaoZhang623) Full Technical Report 英文完整技术报告 中文大白话 FAQ Benchmark Suite (JSONs) 独立评测榜 (benchmarks/) ⚠️ Disclaimer — Unofficial Reproduction Only (Not the Author's Code): This project is NOT an official release by the original author and has no affiliation with Junhan Sun ( @DavidSunok47 on X ). Following the viral Dec 13, 2026 X post ( “I have completely solved JEPA. A new era—the multimodal era—is coming. I will open-source it.” — see @DavidSunok47 & quote thread @HaoZhang623 ), for which official paper and weights have not yet been published, this repository is strictly an independent community reproduction and empirical stress-test version reconstructed from leaked benchmark plots and the author's prior open-source SADL / INTACT-JEPA repositories. ⚠️ 免责声明 —— 仅为非官方第三方复现版本（非原作者代码）： 本仓库与页面 不是原作者官方开源版本 ，与原作者（Junhan Sun， X @DavidSunok47 ）无任何关联。针对 2026 年 12 月 13 日 X 热帖（ “I have completely solved JEPA. A new era—the multimodal era—is coming. I will open-source it.” ，参见 原帖 @DavidSunok47 与 转述帖 @HaoZhang623 ），因官方尚未放出论文与代码，本项目 仅为社区根据流传实验图表与作者此前开源的 SADL / INTACT-JEPA 独立逆向重建的复现与压力测试版本 。 46.7% vs 17.5% 40-Task LIBERO Closed-Loop SR 40 任务 3D 闭环总成功率 2.67× over static frame align · 66.7% on LIBERO-Goal 静态对齐 2.67 倍 · LIBERO-Goal 达 66.7%（反超图像先知） 0.739 val_cos Zero-Template Tangent Alignment 零模板切向量余弦对齐度 Matches leaked 0.73 ref · CKA = 0.742 · Goal R@1 = 100% 精准复现原图 0.73 · CKA = 0.742 · Goal R@1 = 100% 75.0% 1.62 ms Zero-Template 3D Flip & 4.49× Speed 零模板 3D 涌现反转与 4.49× 调速 100% unseen close box · 87.5–100% unseen pull · 0.44 ms CG 未见 close box 100% · 未见 pull 87.5–100% · CG 0.44 ms 23.3% / 0% Exposed Hard Bottlenecks 压力测试暴露的硬伤边界 23.3% on multi-step LIBERO-10 · 0% with 2 distractor blocks 长程两步任务跌至 23.3% · 白桌多丢俩红块当场 0% Executive Audit Verdict 一句话审计结论（去魅版） Strip away the viral “I solved JEPA / non-black-box True Intelligence” hype and you find a genuinely clean, lightweight 75/100 architectural idea : keep the physical JEPA state manifold \\(\\mathcal{M}_z\\) completely untouched by language, and align cor"
+  },
+  {
+   "url": "https://github.com/vanwayplus/open_solved_jepa/blob/main/docs/FAQ_CN.md",
+   "status": 200,
+   "text": "open_solved_jepa/docs/FAQ_CN.md at main · vanwayplus/open_solved_jepa · GitHub Skip to content [truncated to 20000 characters]"
+  }
+ ]
+}

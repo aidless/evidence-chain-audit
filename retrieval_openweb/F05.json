@@ -1,0 +1,51 @@
+{
+ "id": "F05",
+ "query": "斯坦福 3 门含金量极高的 AI 公开课：CS336、CS224N、CS229（链接与免费公开）。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T14:24:34+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Stanford CS 224N | Natural Language Processing with Deep Learning",
+   "url": "https://cs224n.stanford.edu/",
+   "snippet": "# CS224N: Natural Language Processing with Deep Learning"
+  },
+  {
+   "title": "LLM and AI-agent courses: Stanford, CMU, MIT",
+   "url": "https://llm-tools.chenrui.dev/learning/llm-agent-courses",
+   "snippet": "## How to read this page [¶](#how-to-read-this-page)"
+  },
+  {
+   "title": "Stanford CS336 | Language Modeling from Scratch",
+   "url": "https://cs336.stanford.edu/",
+   "snippet": "[CS336](https://cs336.stanford.edu/)"
+  },
+  {
+   "title": "Natural Language Processing Deep Learning I Stanford Online",
+   "url": "https://online.stanford.edu/courses/cs224n-natural-language-processing-deep-learning",
+   "snippet": "# Natural Language Processing with Deep Learning"
+  },
+  {
+   "title": "CS229: Machine Learning",
+   "url": "https://cs229.stanford.edu/",
+   "snippet": "[](http://cs229.stanford.edu/) [CS229](http://cs229.stanford.edu/)"
+  },
+  {
+   "title": "Stanford Online",
+   "url": "https://www.youtube.com/stanfordonline",
+   "snippet": "[1:15:20](https://youtube.com/watch?v=jGwO_UgTS7I)"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://cs224n.stanford.edu/",
+   "status": 200,
+   "text": "Stanford CS 224N | Natural Language Processing with Deep Learning CS224N Home Coursework Schedule Office Hours Final projects Lecture Videos Ed Forum CS224N: Natural Language Processing with Deep Learning Stanford / Winter 2026 Note: In the 2023–24 academic year, CS224N will be taught in both Winter and Spring 2024. --> Natural language processing (NLP) is a crucial part of artificial intelligence (AI), modeling how people share information. In recent years, deep learning approaches have obtained very high performance on many NLP tasks. In this course, students gain a thorough introduction to cutting-edge neural networks for NLP. --> Instructors Diyi Yang Yejin Choi Course Staff John Cho (Course Manager) Swati Dube Batra (Course Manager Advisor) Teaching Assistants Julie Kallini (Head TA) Ahmed Ahmed David Anugraha Luke Bailey Sarah Chen Caroline Choi Advit Deepak Nevin George Simon Kim Ali Sartaz Khan Arpandeep Khatua Alisa Levin Shicheng Liu Wei Liu Minsik Oh Chenglei Si Mirac Suzgun Tristan Thrush Fang Wu Qinan Yu Logistics Lectures: are on Tuesday/Thursday 4:30 PM - 5:50 PM Pacific Time in NVIDIA Auditorium . The lectures will also be livestreamed on Canvas via Panopto. Lecture videos for enrolled students: are posted on Canvas (requires login) shortly after each lecture ends. Unfortunately, it is not possible to make these videos viewable by non-enrolled students. Publicly available lecture videos and versions of the course: Complete videos for the CS224N course are available (free!) on the CS224N 2024 YouTube playlist . Anyone is welcome to enroll in XCS224N: Natural Language Processing with Deep Learning , the Stanford Artificial Intelligence Professional Program version of this course, throughout the year (medium fee, community TAs and certificate). Stanford students enroll normally in CS224N and others can also enroll in CS224N via Stanford online (high cost, limited enrollment, gives Stanford credit). The lecture slides and assignments are updated online each year as the course progresses. We are happy for anyone to use these resources, and we are happy to get acknowledgements. Office hours : Hybrid format with remote (over Zoom) or in person options. Information here . Contact : Students should ask all course-related questions in the Ed forum, where you will also find announcements. You will find the course Ed on the course Canvas page or in the header link above. For external enquiries, emergencies, or personal matters that you don't wish to put in a private Ed post, you can email us at cs224n-staff-win2526@cs.stanford.edu . Please send all emails to this mailing list - do not email the instructors directly. Content What is this course about? Natural language processing (NLP) or computational linguistics is one of the most important technologies of the information age. Applications of NLP are everywhere because people communicate almost everything in language: web search, advertising, emails, customer service, language translation, vi"
+  },
+  {
+   "url": "https://llm-tools.chenrui.dev/learning/llm-agent-courses",
+   "status": 200,
+   "text": "LLM & Agent Courses - LLM Tool Research Skip to content LLM Tool Research LLM & Agent Courses Initializing search Overview Coding Agents Developer Workflows Learning Tool Landscape Evaluation Research Operations Historical Research LLM Tool Research Overview Coding Agents Coding Agents Ecosystem Comparison OMP / Pi Deep Dive Pi Ecosystem Developer Workflows Developer Workflows Infrastructure Playbooks Multi-Agent Orchestration & Worktrees Context Engineering MCP, Skills & Memory Learning Learning LLM & Agent Courses LLM & Agent Courses Table of contents How to read this page Stanford Carnegie Mellon MIT Candidates checked but not listed Suggested learning paths Practitioner using coding agents Infra engineer serving or training models Researcher-oriented Access notes Sources Tool Landscape Tool Landscape Tool Catalog Cloud Services & Gateways (Feb 2026) Homebrew Inventory (Apr 2026) Repomix Guide Evaluation Evaluation Benchmark Methodology Experiments Evaluation Rubric Research Operations Research Operations Methodology Repository Audit (Oct 2026) Research History Research-Agent Instructions Catalog Refresh Catalog Refresh Latest Summary Dashboard Latest Tool Metrics Discovery Review Queue Discovery & Scoring Historical Research Historical Research Expanded Ecosystem (Apr 2026) Codex & Claude Code Workflows (Apr 2026) Reddit Community Research (Apr 2026) Skills & MCP Playbook (Feb 2026) Table of contents How to read this page Stanford Carnegie Mellon MIT Candidates checked but not listed Suggested learning paths Practitioner using coding agents Infra engineer serving or training models Researcher-oriented Access notes Sources LLM and AI-agent courses: Stanford, CMU, MIT ¶ Research status Published: 2026-10-18 · Last verified: 2026-10-18 · Status: Current guide Confidence labels follow the research methodology . This page lists university courses on large language models (LLMs), LLM systems, NLP with deep learning, AI agents, efficient ML, and AI-assisted software engineering. It covers three schools only: Stanford, Carnegie Mellon (CMU), and MIT. The goal is to help people who use coding agents choose what to study, and to show which materials they can reach without enrolling. How to read this page ¶ Latest offering is the most recent term shown on the official page on 2026-10-18. Fall 2026 courses are in progress, so their schedules and materials may still change. Status: Verified means the linked official page (course site, department catalog, or registrar listing) was read on 2026-10-18 and shows the number, title, term, and instructors given in the row. Verified (catalog) means only a department or registrar listing was found. No course website was checked. Unknown marks a fact the official page does not state. Unverified marks an access claim we could not check, usually because a login wall blocked it. Public materials lists only what the official page links to. Recordings hosted on Canvas or Panopto may require a university login. We did no"
+  }
+ ]
+}

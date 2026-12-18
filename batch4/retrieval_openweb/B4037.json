@@ -1,0 +1,51 @@
+{
+ "id": "B4037",
+ "query": "Google 的研究团队分析了约 100 万次 Gemini 交互。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-18T09:33:15+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Google 与 MIT FutureTech 分析超 100 万次科学 AI 交互，近八成科学家称每周省约 8 小时 · 蘑菇hot",
+   "url": "https://www.yzmg.com/items/jyavq0cbl9yujhllcg0bjl5fx",
+   "snippet": "Google AI Blog · 2026-12-15 23:00 · 4 小时前 精选 AI 评分 54"
+  },
+  {
+   "title": "谷歌联合MIT发布AI科研实证报告：百万级交互数据显示科学家每周省8小时 – 企服科学",
+   "url": "https://qifukexue.com/news/59573.html",
+   "snippet": "# 谷歌联合MIT发布AI科研实证报告：百万级交互数据显示科学家每周省8小时"
+  },
+  {
+   "title": "Google, Google DeepMind and MIT FutureTech add 186,525 Antigravity agent runs and a 71-country survey to their AI in Science study: 11.5% of the agent runs name a specialised AI tool - AI4S.fyi",
+   "url": "https://ai4s.fyi/timeline/e/google-ai-in-science-early-insights-antigravity-1647-scientists",
+   "snippet": "## What happened"
+  },
+  {
+   "title": "Google AI in Science: 8 Hours Saved a Week, New Sample",
+   "url": "https://theterminal.space/ai/google-ai-in-science-8-hours-week-sample-changed",
+   "snippet": "## The short version"
+  },
+  {
+   "title": "Google says 9 in 10 Gemini and AI Mode chats have nothing to do with work",
+   "url": "https://growthengineer.ai/news/google-says-9-in-10-gemini-and-ai-mode-chats-have-nothing-to-do-with-work",
+   "snippet": "Wednesday, 16 December 2026"
+  },
+  {
+   "title": "Google's 60-million-chat study finds AI's real gap is the internet connection, not interest | Signal Desk",
+   "url": "https://deskofai.com/news/3-things-we-learned-from-60-million-ai-interactions",
+   "snippet": "Google's second ATLAS report says most AI use happens away from work, trades and rural regions are catching up, and the biggest global divide is who is online at all. The data is useful, and self-selected."
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.yzmg.com/items/jyavq0cbl9yujhllcg0bjl5fx",
+   "status": 200,
+   "text": "Google 与 MIT FutureTech 分析超 100 万次科学 AI 交互，近八成科学家称每周省约 8 小时 · 蘑菇hot 跳到正文 精选 全部 热点 日报 我的 蘑菇 hot 内容 精选 全部动态 热点榜 蘑菇日报 主题 收藏 产品 变化卡 发布日历 更多 判断框架 关于 更新日志 反馈 深色 跟随系统 浅色 苏ICP备17037124号-4 精选 Google 与 MIT FutureTech 分析超 100 万次科学 AI 交互，近八成科学家称每周省约 8 小时 返回 来源 Google AI Blog blog.google 发布时间 2026-12-15 23:00 2 天前 本文目录 回答更难的问题 通用工具与专用工具搭配使用 让更多人参与科学 以真实世界的结果为优化目标 返回 目录 打开原文 Google AI Blog · 2026-12-15 23:00 · 2 天前 精选 AI 评分 54 Google 与 MIT FutureTech 分析超 100 万次科学 AI 交互，近八成科学家称每周省约 8 小时 How scientists really use AI, according to new data AI 导读 Google、Google DeepMind 与 MIT FutureTech 于 12 月 15 日发布《AI in Science: Early Insights》。 变化判断 Google、Google DeepMind 与 MIT FutureTech 汇总超 100 万次科学 AI 交互和 1600 多名科学家问卷，近八成使用者称每周省下约 8 小时，36% 的人说瓶颈已转到实验与验证。 正文 · AI 翻译 中文 原文 2026年12月15日 | Google、Google DeepMind 与 MIT FutureTech 分析了超过 100 万次科学领域的 AI 交互、18.5 万个 Google Antigravity 智能体科研工作流、超过 2.2 万个专用 AI 模型与工具，并调查了 1600 多名科学家。 Mihai Codreanu 首席经济学家办公室高级研究经济学家 Juan Mateos-Garcia Google DeepMind 影响分析师 科学发现是长期经济增长的主要驱动力之一。尽管人们对 AI 将如何影响科学依然充满兴奋——也充满担忧——但我们掌握的数据有限，难以更好地了解研究人员实际是如何使用这些工具的。 今天，我们分享 AI in Science 工作流中的一组新发现： AI in Science: Early Insights ，这是一篇由 Google、Google DeepMind 和 MIT FutureTech 共同完成的实证研究论文。这些新发现建立在我们 此前的洞察 之上，也体现了我们持续探索科学家如何使用 AI 的承诺。我们采用保护隐私的方法，汇集了超过 100 万次去标识化的 Gemini（Gemini App、Google AI Mode 和 Gemini API）科学交互、18.5 万个 Google Antigravity 智能体科研工作流和 2.2 万个科学专用 AI 工具，并调查了全球 1600 多名活跃科学家。 核心结论：科学家在各领域广泛使用 AI 完成多种任务。研究人员报告称节省了大量时间，并表示 AI 正在帮助他们攻克此前无法回答的科学问题。 回答更难的问题 使用 AI 的科学家中有近五分之四表示 AI 为他们节省了时间：AI 用户平均每周节省 8 小时，并表示将大部分时间重新投入到研究中。三分之二的人表示，他们现在可以研究此前认为不切实际或不可能的问题。借助 AI，科学家报告在跨学科洞察（74%）、更宏大的目标（69%）和更广的研究范围（66%）方面有所收获。当 AI 帮助研究人员连接不同学科的想法时，就能加速经济增长所依赖的突破。 通用工具与专用工具搭配使用 科学家并不依赖“一刀切”的 AI。他们使用聊天机器人、智能体和专用工具来完成截然不同的工作。聊天机器人和智能体帮助他们生成假设、编写代码、进行分析和写作，而专用工具则负责特定领域的预测，比如蛋白质结构或天气预报。 他们也开始将这些工具配合使用。Google Antigravity 的科研工作流中，近 12% 提到了专用工具——包括生命科学领域的 AlphaFold 2 和 3 或 AlphaGenome——这让我们初步看到，人们如何用通用型“编排”智能体来操作领域专用工具。 让更多人参与科学 我们的发现显示，科学家使用 Gemini 的比例高于其他职业的人群。AI 现已触及约 94% 的科学子领域和略超过一半的科学任务（54%）——而在已发表研究中最常见的任务中，这一比例升至近五分之四（79%）。不过，各领域的采用情况存在差异：计算机科学和数学等更偏形式化和计算性的领域，在多达十分之八的研究任务中使用 AI，而药理学和毒理学等一些实验室领域仅为十分之三。 从全球来看，AI 的采用情况仍不均衡，但在中低收入国家，AI 展现出了潜力。这些国家的科学家报告称，他们日常使用 AI 的频率较低，但 AI 帮助他们节省了更多时间，而且他们对 AI 未来影响的看法也更为乐观。 以真实世界的结果为优化目标 AI 生成的想法只有在真实世界中得到验证后才有意义。随着 AI 加快分析速度，36% 的科学家表示，他们的主要瓶颈已经转移到下游的物理实验、验证和写作环节。他们还提到了其他挑战：未验证的假设越积越多（37%）、把节省下来的时间中超过四分之一用于核验输出结果（50%）、认为低质量论文在增多（49%），以及感到自己被推向更稳妥、有基准可循的问题（38%，而从事风险更高工作的比例为 28%）。 根据我们的调查，科学家希望看到更好的基准和审计工具、动手实践式的 AI 评估培训，以及同行评审改革——这些诉求排在开放数据集、额外算力和验证资助之前。 与 Google 的 AI & Economy ATLAS 2.0 一样， AI in Science 也是一项持续进行的研究工作。我们将与学术合作伙伴一起，继续评估并分享 AI 如何重塑科学 ，为判断新模型和工具、培训、标准、投资和政策在哪些方面能发挥最大作用提供参考。 本文内容基于与 Google DeepMind AGI 经济学总监 Alex Imas 共同主导的研究。我们感谢 MIT FutureTech 的 Joseph Emmens、Ana Trisovic 以及总监 Neil Thompson 的合作与支持。 来源： Google AI Blog · blog.google 收录于 12月16日 蘑菇日报 学习 被用 摩擦 显性变革 # 调查/数据 # Google 打开原文 变化判断 精选 AI 评分 54 Google、Google DeepMind 与 MIT FutureTech 汇总超 100 万次科学 AI 交互和 1600 多名科学家问卷，近八成使用者称每周省下约 8 小时，36% 的人说瓶颈已转到实验与验证。 收录于 12月16日 蘑菇日报 主题 学习 被"
+  },
+  {
+   "url": "https://qifukexue.com/news/59573.html",
+   "status": 200,
+   "text": "谷歌联合MIT发布AI科研实证报告：百万级交互数据显示科学家每周省8小时 – 企服科学 企服科学 成就企业服务 × 情报与研究 情报首页 LIVE 企服日报 日/周/月 关注度指数 行业报告 生态与百科 开源项目库 企服百科 2190 接入与服务 AI 订阅 增长与 GEO 服务 关于我们 沪ICP备2021012797号 上海 · 专注企业服务产业 · 企服 登录 取消 谷歌联合MIT发布AI科研实证报… 2026年12月18日 · 成就企业服务 / AI 订阅 登录 / 注册 ← 返回情报首页 所属赛道 AI IDE 与智能补全 正文目录 关键词标签 #AI Agent #AI大模型 #Gemini #案例 #深度 情报首页 / AI IDE 与智能补全 / 正文详情 AI IDE 与智能补全 深度综述 企服评分 86 谷歌联合MIT发布AI科研实证报告：百万级交互数据显示科学家每周省8小时 信源： Google DeepMind 新闻原文链接 ↗ 发布：2026-12-16 02:25 约 847 字 · 阅读需 2 分钟 核心结论 谷歌、DeepMind与MIT FutureTech联合分析超100万次Gemini科研交互、18.5万条Antigravity智能体工作流及2.2万个专业AI工具，并调研1600余名科学家。数据显示近八成用户每周省约8小时，三分之二得以探索此前不可行的问题，但36%的人瓶颈已转向实验验证与写作。 Google、Google DeepMind 与 MIT FutureTech 联合发布《AI in Science: Early Insights》实证研究，基于超 100 万次去标识化 Gemini 科研交互、18.5 万条 Google Antigravity 智能体科研工作流、2.2 万个专业科研 AI 工具及 1600 余名全球科学家的问卷，首次系统量化 AI 在科研工作流中的真实渗透与瓶颈迁移： 近五分之四使用 AI 的科学家报告节省时间，平均每周约 8 小时，且多数将省下的时间重新投入研究；三分之二表示 AI 让他们得以推进此前认为不切实际或不可能的问题，74% 获得跨学科洞察，69% 设定更宏大目标，66% 拓展了研究广度。 科学家并非依赖单一通用模型，而是组合使用聊天机器人、智能体与专业工具：前者承担假设生成、编码、分析与写作，后者处理蛋白质结构、天气预报等域内预测；Google Antigravity 的科研工作流中近 12% 已调用专业工具，包括 AlphaFold 2/3 与 AlphaGenome，显示通用“编排器”智能体调度专业工具的早期形态。 AI 已覆盖约 94% 的科研子领域和 54% 的科研任务，在发表论文最常用的任务上这一比例升至近 79%；但学科差异显著，计算机科学与数学等偏形式化、计算型领域在多达 8/10 的研究任务中使用 AI，而药理学、毒理学等实验室领域仅约 3/10。 全球采用仍不均衡，但中低收入国家科学家虽日均使用率较低，却报告节省更多时间、对未来影响更乐观，AI 在这些地区呈现更强的杠杆效应。 瓶颈正在向下游迁移：36% 的科学家表示主要卡点已转向物理实验、验证与写作；37% 面临未验证假设积压，50% 将超过四分之一的节省时间用于核验输出，49% 认为低质量论文在增加，38% 感到被推向更安全、更易基准化的问题（仅 28% 在 pursuing 更高风险工作）。 受访科学家最希望优先获得更好的基准与审计工具、动手式 AI 评估培训以及同行评审改革，其优先级高于开放数据集、额外算力与验证资助。 想看更完整的论证过程与原话细节，可直接点击下方原文链接。 参考信源： Google DeepMind · 查看原文 ↗ ← 上一篇 Eagle Eye 发布 AI 个性化推荐引擎 Personalized Picks，按客户相关性对每周零售促销排序 下一篇 → Supermetrics 推出 Gemini 插件与 AI 对话式广告活动管理功能 延伸阅读 · 同赛道情报 Lovable 上线原生 iOS/Android 应用构建，vibe-coding 战场转向应用商店 2026-12-18 Datadog复盘生产环境PHP崩溃：持续剖析器的可靠性工程 2026-12-18 OpenCode 弃用 Electron 转投 Rust：启动内存低至 40MB，宣称提速百倍 2026-12-18 编辑推荐理由 评分 86 百万级交互加1600人调研，首次量化AI对科研工作流的真实渗透率与瓶颈迁移，对AI产品定位与科研工具选型有直接参考。 涉及厂商档案 Go Google AgentOps 与 MCP 治理 98分 → 涉及产品词条 Antigravity Google · AI IDE 与智能补全 产品 → Gemini Google · 开源权重基座模型 产品 → 打开原文 ↗ 分享本文（微信 / 职场社交 / 工作群） 微信 微博 LinkedIn X 复制链接 情报首页 目录/标签 系统分享 清空 开始 A vs B 选型对比 企服百科词条认领 × 提交资料后，我们将审核企业信息并开通厂商自助后台、GEO 结构化信源包与行业案例库权限。 企业/品牌全称 需求类型 官方企业词条认领与年度认证会员 业务用词关联推荐厂商位（SEO + GEO） 行业案例库建档与选型维度共建 联系人与微信 / 邮箱 补充说明 取消 提交申请 企服科学账号 支持原站账号直接登录，认证会员直达厂商自助后台 × 账号登录 免费注册 用户名 / 邮箱 密码 登录企服科学 用户名 企业邮箱 注册成功后系统将发送密码设置链接至邮箱；厂商认证签约后可开通「厂商自助后台」。 免费注册 情报 指数 报告 百科 我的 成就企业服务 × 登录企服科学账号 免费阅读完整行业研究报告，认证厂商直达自助管理后台 账号登录 免费注册 频道与服务 企服日报 开源项目库 AI 订阅 增长与 GEO 关于我们 词条认领 沪ICP备2021012797号 · 企服科学 qifukexue.com"
+  }
+ ]
+}

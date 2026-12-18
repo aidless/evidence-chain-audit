@@ -1,0 +1,51 @@
+{
+ "id": "B3035",
+ "query": "作者已把 aleph-tx 开源发布（欢迎借鉴交流）。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-18T08:55:48+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "花了数万美元token, 我决定开源我这套程序化交易基Aleph-TX",
+   "url": "https://x.com/WeBTC_ETH/status/2133107948809527737",
+   "snippet": "花了数万美元token, 我决定开源我这套程序化交易基Aleph-TX"
+  },
+  {
+   "title": "aleph(1) — Arch manual pages",
+   "url": "https://man.archlinux.org/man/extra/texlive-doc/aleph.1.en",
+   "snippet": "|ALEPH(1) |General Commands Manual |ALEPH(1) |"
+  },
+  {
+   "title": "aleph(1) — texlive-binaries — Debian testing — Debian Manpages",
+   "url": "https://manpages.debian.org/testing/texlive-binaries/aleph.1.en.html",
+   "snippet": "|ALEPH(1) |General Commands Manual |ALEPH(1) |"
+  },
+  {
+   "title": "Ubuntu Manpage: aleph - extended Unicode TeX",
+   "url": "https://manpages.ubuntu.com/manpages/resolute/man1/aleph.1.html",
+   "snippet": "# aleph"
+  },
+  {
+   "title": "https://man.archlinux.org/man/aleph.1.en.txt",
+   "url": "https://man.archlinux.org/man/aleph.1.en.txt",
+   "snippet": "ALEPH(1)                    General Commands Manual                   ALEPH(1)"
+  },
+  {
+   "title": "aleph(1) — texlive-aleph",
+   "url": "https://manpages.opensuse.org/Tumbleweed/texlive-aleph/aleph.1.en.html",
+   "snippet": "Aleph is essentially the extended TeX engine Omega, plus the [etex(1)](https://manpages.opensuse.org/Tumbleweed/texlive-etex-doc/etex.1.en.html) extensions. Omega was developed starting in the 1990s to"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://x.com/WeBTC_ETH/status/2133107948809527737",
+   "status": 200,
+   "text": "小凡 on X: \"历时六个月，花了数万美元token, 我决定开源我这套程序化交易基 Aleph-TX\" / X Article Log in Sign up Article Log in Sign up Conversation Log in or sign up for X See what’s happening and join the conversation Continue with phone Continue with Apple Continue with Google or Log in with username or email Relevant people 小凡 @ WeBTC_ETH Follow 自己做交易，也写交易系统（某A股量化公司） Ex-Google Software Engineer What’s happening Show more Terms · Privacy · Cookies · Accessibility · Ads Info · More © 2026 X Corp. 小凡 @WeBTC_ETH Show translation 牺牲了六个月了业余时间，一直在用 sota 模型不断优化我的量化交易基础设施 aleph-tx ，前后花了几万美元的token。 同时也跟业内大佬不断交流改进，我决定开源出来，欢迎大佬们拍砖,借鉴交流！ 历时六个月，花了数万美元token, 我决定开源我这套程序化交易基 Aleph-TX 11 min read 前前后后参考了 很多篇推文和开源项目，历时六个月，花费了数万美元的token。 现在，我把程序化交易基础设施 AlephTX 开源了。 代码放出来，欢迎同行帮忙挑挑毛病。账单我已经付了，能帮大家省一点重复造轮子的时间，也算值了。 GitHub： AlephTX/aleph-tx 项目采用 MIT 协议，围绕多交易所永续合约，把行情、策略、执行和研究接到一起。 跨平台交易只成交了一条腿怎么办？撤单超时后，原来的风险额度能释放吗？回测里的价差，当时到底能不能成交？ 下面从行情、执行和研究三条线，把主要模块和设计取舍拆开讲。 01｜从行情到研究，系统怎么搭 AlephTX 主要用四种语言，各有分工。 Go 接交易所，维护订单簿，发布行情和支持的私有事件。 Rust 做策略计算、风控与执行，保存订单状态，也负责回放。 Python 整理历史数据，组织实验，检查假设，生成报告。 React + TypeScript 做控制台，让运行状态和成交证据看得见。 实时执行处理当前状态，公共录制保存历史证据。两条路径在成交归因时对齐。 实时路径里，Go 通过共享内存把信息交给 Rust。下单之后的状态，要靠订单回报、查询和对账持续更新。 公共行情录制独立运行，封存后可以反复分析、重放。修改研究方法时，也能回到同一份原始数据，检查结论为什么变了。 完整模块关系见 README 。下面几节讲其中最值得拿出来交流的取舍。 02｜先确认，你看到的价差还能不能交易 一份已经断流的盘口，照样能在屏幕上显示一个很诱人的价差。 所以 Feeder 除了搬运数据，还要判断这份盘口是否有效。当前实时行情包含 Lighter Core、Lighter Robinhood、Arcus、Hyperliquid、Entropy、TradeXYZ，以及 Binance 参考行情。 Go Feeder：连接、重建、失效处理。 以 Lighter 的增量订单簿为例，数量变成零表示删除价位，没有出现在本次消息里的价位要继续保留。重复消息可以忽略，序列断档却必须处理。 出现序列缺口、时间回退或买卖盘交叉，本地盘口会失效，等待新快照。连接断了，旧报价的可用状态也要撤销。 市场身份同样要分清。Lighter Core 和 Robinhood 是独立行情域，相同 market ID 也可能指向不同的订单簿。Hyperliquid、Entropy 和 TradeXYZ 可以复用连接，市场身份仍分别保留。 共享内存：行情要最新，成交要逐条。 策略读盘口时通常关心当前值。一次成交却会改变仓位和后续对冲数量，不能被下一条事件覆盖掉。 BBO 保存最新状态；Lighter 私有事件逐条消费，发现缺口就要求对账。 BBO，也就是最优买卖价，使用最新状态矩阵。当前布局为 2048 个 symbol × 12 个 exchange slot，每槽 64 字节 。部分 slot 用于预留或旧路径，这个容量不代表接入了 12 家实时交易所。 读写通过 seqlock 协调。写入时版本变成奇数，完成后变回偶数；读端核对前后版本，避免拿到半更新的盘口。支持深度的路径另有五档矩阵，每槽 256 字节。 Lighter 私有事件则使用 1024 槽 × 128 字节的 V2 ring 。读端检查事件序列、发布完整性和生产者重启，溢出或丢事件都需要进入对账。 基础层有三个 crate：aleph-abi 定义跨语言布局，aleph-shm 封装 Rust 侧读取，aleph-domain 区分身份、时间和单位。执行边界使用 PriceTicks 和 SizeLots，先把价格与数量对齐到平台的 tick、lot，再进入下单流程。 代码入口： Feeder · IPC 与 ABI 03｜请求超时了，风险并没有消失 举一个订单执行里很具体的场景。 买单还挂在盘口上，程序已经发出撤单请求。请求在路上的这段时间，买单仍然可能成交。 如果本地提前释放额度，再开一张新单，原本以为控制住的敞口就可能超出预算。 已经提交、但结果不确定的订单，也要占用风险额度。 释放的是这笔订单的预留额度。释放之前，需要确认终态，并完成路由要求的成交与仓位核对。 共享执行库 aleph-exec 提供了带类型约束的步骤：DraftIntent 生成意图，RiskReservedIntent 表示完成检查并预留额度，JournaledIntent 表示意图已进入执行日志，然后才发送。 采用这条路径的 runner，不能拿草稿意图直接调用后面的发送接口。顺序被写进了 Rust 类型里，日志也必须先于发单。 风险准入检查敞口与当日亏损，处理时钟回退、接口预算和适用路由的撤单保护。新增风险被阻止时，撤单、只减仓退出和紧急对冲仍保留通道。 下单之后，OMS 区分受理、挂单、部分成交、撤单中和终态。收到 ACK 只说明请求被受理，仍要继续核对实际成交。 重启也要读执行日志。发现未解释的订单或未核实的停机状态，会阻止直接重启，先完成对账恢复。接口暂时返回“没有挂单”，不足以单独清掉旧账。 目前各条路由复用共享库的深度不同。Lighter supervised runner 保留独立 OrderTracker 和恢复路径；部分其他 runner 使用 UnifiedOms。pair_basis 共用执行日志及先记账后发单的边界。 代码入口： 执行核心 · 恢复流程 04｜接口统一之后，交易所的差异仍要处理 Adapter 统一签名、请求和回报的接入方式，Runner 负责把策略、预检、执行与退出串起来。 各家的差异会一直影响到成交和恢"
+  },
+  {
+   "url": "https://man.archlinux.org/man/extra/texlive-doc/aleph.1.en",
+   "status": 200,
+   "text": "aleph(1) — Arch manual pages Arch Linux Home Packages Forums Wiki GitLab Security AUR Download ALEPH(1) General Commands Manual ALEPH(1) NAME aleph - extended TeX with Unicode and bidirectional typesetting support SYNOPSIS aleph [ options ] [ & format ] [ file [ more-input ] | [ \\ more-input ] DESCRIPTION Run the Aleph typesetter on file , usually creating file.dvi . If the file argument has no extension, \".tex\" will be appended to it. See tex(1) for details of command-line parsing. Aleph is no longer being actively developed; see LuaTeX for current activity with Unicode and TeX. Aleph is still maintained and distributed for the sake of supporting existing documents. Aleph is essentially the extended TeX engine Omega, plus the etex(1) extensions. Omega was developed starting in the 1990s to support Unicode and bidirectional typesetting. To support this, it implements \"Omega translation process\" files ( .otp ), which are compiled into \"Omega compiled process\" files ( .ocp ). Omega, and hence Aleph, also has its own extended font formats, analogous to TeX's: Omega metric files ( .ofm ) and Omega virtual fonts ( .ovf ), along with their corresponding human-readable \"property list\" forms ( .opl and .ovp ). OPTIONS See tex(1) . The -enc, -mltex, -translate-file, and -8bit options are not present in Aleph. There are no Aleph-specific options. ENVIRONMENT See tex(1) . BUGS See tex(1) . FILES $TEXMFMAIN/tex/plain/config/aleph.ini The driver file that builds the Aleph format file, aleph.fmt , in TeX Live. SEE ALSO tex(1) , luatex(1) . ofm2opl(1) , opl2ofm(1) , ovf2ovp(1) , ovp2ovf(1) . otangle(1) , odvicopy(1) , odvitype(1) . Aleph package page on CTAN: https://ctan.org/pkg/aleph Omega package page on CTAN: https://ctan.org/pkg/omega Clearly, this manual page is a bare minimum. Unfortunately, there is no comprehensive documentation on either Omega or Aleph. The Web2c ( https://tug.org/web2c ) and Kpathsea ( https://tug.org/kpathsea ) manuals have brief mentions of the programs and file formats. Perhaps most usefully, a number of articles were published in TUGboat on their development and usage, mostly by John Plaice and Yannis Haralambous: https://tug.org/TUGboat . Other than that, use the source. AUTHORS TeX was created by Donald E. Knuth. The primary authors of the Aleph enhancements are John Plaice and Yannis Haralambous, as they are the authors of Omega. The e-TeX extensions were primarily written by Peter Breitenlohner, and added to Aleph by Giuseppe Bilotta. Public discussion list and bug reports: https://lists.tug.org/tex-k 15 January 2026 Web2C 2026 Package information: Package name: extra/texlive-doc Version: 2026.1-1 Upstream: https://tug.org/texlive/ Licenses: GPL Manuals: /listing/extra/texlive-doc/ Table of contents NAME SYNOPSIS DESCRIPTION OPTIONS ENVIRONMENT BUGS FILES SEE ALSO AUTHORS In other packages: extra/texlive-bin: aleph(1) Other formats: txt , raw Powered by archmanweb , using mandoc for the conversion of manual pages. The website"
+  }
+ ]
+}

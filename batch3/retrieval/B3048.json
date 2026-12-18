@@ -1,0 +1,25 @@
+{
+ "id": "B3048",
+ "query": "LangChain 的博客介绍了搭建能连续自主做科研实验的 Research Agent 的参考方案。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D019",
+   "url": "https://thatsneural.com/en/news/deep-agents-used-open-weight-models-to-design-protein-binders",
+   "score": 38.77,
+   "excerpt": "Deep Agents used open-weight models to design protein binders — That's Neural That's Neural AI news, explained Model catalog All topics Models Agents Tools Research Industry RSS That's Neural Agents Deep Agents used open-weight models to design protein binders Read in EN ES PT Agents Deep Agents used open-weight models to design protein binders LangChain reports 30 runs across five protein targets. The designs scored promisingly on simpler targets, but have not been tested in a lab. 15.12.2026 Published on That's Neural LangChain reports that its Deep Agents system, running the open-weight models Kimi K3 and GLM-5.3, produced promising computational scores for protein-binder designs across five targets. The designs have not been tested in a wet lab, and a high score does not establish that a binder will work. Protein minibinders are engineered to attach to target proteins, with potential uses including antibiotics, antivenoms, biomarker sensors and cancer treatments. Designing and testing them can take specialists months and cost hundreds of thousands of dollars, prompting research into agents that coordinate the process. The team selected TREM2 and BHRF1, two small single-subunit proteins; EGFR, a large protein; and the multimeric proteins VEGF-A and TNF-α. For each target, it ran both models three times. Each run had 24 hours to design 30 binders, making 30 runs in total. AWS"
+  },
+  {
+   "doc_id": "D017",
+   "url": "https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models",
+   "score": 34.473,
+   "excerpt": "a computational metric that suggests that a protein may successfully bind—after just 24 hours on an NVIDIA H100 GPU. To further our mission of letting organizations own their own intelligence , we tested whether our open-source Deep Agents harness running open-weight models could also design promising binders. Long-horizon autonomous agents We recently wrote about persistent agents that act as long-lived assistants, waking whenever they are called upon to perform a task and selectively remembering important information to improve over time. A related, but distinct class of agents are long-horizon autonomous agents, which work over long stretches with little to no human intervention to accomplish a specific goal, often in scientific research. Such agents have recently made headlines for discoveries in math , astronomy , and cellular biology . Building them presents unique challenges. Long-horizon agents fill their context window many times, requiring their inputs to be repeatedly summarized without losing critical information. The agents must be able to retain input data, intermediate results, scripts, and notes in a read-write filesystem. Agent-written code must be executed in a safely sandboxed environment. The agent’s state must be recoverable and ready to be resumed if an infrastructure failure occurs. Deep Agents, LangChain’s open-source agent harness, and LangGraph , the a"
+  },
+  {
+   "doc_id": "D018",
+   "url": "https://builder.aws.com/content/3Ml3cwNlOjuiiQ5pmE84jFCyeT9/open-source-protein-binder-design-with-langchain-deep-agents-and-langsmith",
+   "score": 29.373,
+   "excerpt": "Open-Source Protein Binder Design With LangChain Deep Agents and LangSmith | AWS Builder Center Builder Center More Home Learn Students Topics Build Capabilities New Hackathons Toolbox Workshops Connect Events New Spaces Community Heroes Community Builders User Groups Student Builder Groups Wishlist AWS Builder Center ... Open-Source Protein Binder Design With LangChain Deep Agents and LangSmith AWS Builder Center Open-Source Protein Binder Design With LangChain Deep Agents and LangSmith Open-Source Protein Binder Design With LangChain Deep Agents and LangSmith LangChain Deep Agents and LangSmith can coordinate entirely open-source protein binder design campaigns on AWS, often matching frontier models’ results. Michael Cunningham Follow Deployed Engineer @ LangChain Published Dec 7, 2026 Last modified Dec 7, 2026 4 5 Authors: Michael Cunningham (LangChain), Gokhul Srinivasan (AWS), ND Ngoka (AWS), and Nneoma Okoroafor (AWS) ﻿ The problem ﻿ Protein binders are molecules that attach to a target protein and block or change its activity. Antibodies are a familiar type of binder: natural ones that the immune system makes to recognize and neutralize pathogens like bacteria and viruses. Researchers also create synthetic binders, which are smaller, cheaper to make, or built for targets the immune system doesn't handle well. Many pharmaceutical and biotech companies spend millions of do"
+  }
+ ]
+}

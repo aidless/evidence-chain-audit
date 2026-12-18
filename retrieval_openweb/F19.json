@@ -1,0 +1,51 @@
+{
+ "id": "F19",
+ "query": "前缀缓存从第 0 个 token 逐位匹配，滑动窗口会整段击穿缓存。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T14:25:46+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "主流 LLM API 的上下文管理与缓存机制：从前缀缓存到有状态会话",
+   "url": "https://dieken.github.io/posts/llm-api-context-caching",
+   "snippet": "## 缓存的本质：为什么只能缓存「前缀」"
+  },
+  {
+   "title": "agent-systems/docs/concepts/cache-and-cost-economics.md at main · chicogong/agent-systems · GitHub",
+   "url": "https://github.com/chicogong/agent-systems/blob/main/docs/concepts/cache-and-cost-economics.md",
+   "snippet": "不少团队第一次把多步编码或网页操作 Agent 推上生产时，都会被月底账单和首字响应速度吓一跳：明明每一步模型只吐出百来个 Token 的工具调用 JSON，跑完一单 30 步的修 Bug 任务，累计消耗的输入 Token 却高达 90 万，每一步等模型吐第一个字（TTFT）还要干等好几秒。翻开代码一查，罪魁祸首往往只是一行看似无害的习惯写法——有人在 System Prompt 第一行拼了句 `当前时间：2026-11-18 22:10:32`，还在历史超长时用了“每进一条新消息，就删掉最老一条消息”的滑动窗口。"
+  },
+  {
+   "title": "同一段长 prompt，为什么第二次调用「理论上」可以快约二十倍：前缀缓存到底存了什么、又省掉了哪一段算力 - 技术文章 - MagicNetWorld",
+   "url": "https://magicnetworld.com/tech/articles/2026-10-24-prefix-caching-what-gets-cached-and-what-gets-saved",
+   "snippet": "## 七、什么会命中、什么不会：三条边界"
+  },
+  {
+   "title": "Automatic Prefix Caching - vLLM Documentation",
+   "url": "https://docs.vllm.ai/en/stable/features/automatic_prefix_caching/",
+   "snippet": "# Automatic Prefix Caching ¶"
+  },
+  {
+   "title": "Walter Fan's Blog – LLM 的 KV Cache：一个时间戳，能让你的账单比不开缓存还贵",
+   "url": "https://www.fanyamin.com/blog/llm-kv-cache-prefix-caching.html",
+   "snippet": "### 2\\. 跨请求的 Prefix Caching：账单上那个"
+  },
+  {
+   "title": "MaaS提升缓存命中率实践方案_Token缓存命中率提升指南_最佳实践_MaaS模型即服务-华为云",
+   "url": "https://support.huaweicloud.com/bestpractice-maas/bestpractice_maas_0027_02.html",
+   "snippet": "#### 缓存命中基本原理"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://dieken.github.io/posts/llm-api-context-caching",
+   "status": 200,
+   "text": "主流 LLM API 的上下文管理与缓存机制：从前缀缓存到有状态会话 随记 Development OS Reading About 随记 ☰ Development OS Reading About 2026-07-23 | tags: [ AI LLM ] categories: [ Development ] 主流 LLM API 的上下文管理与缓存机制：从前缀缓存到有状态会话 为什么上下文管理会成为一个问题 缓存的本质：为什么只能缓存「前缀」 因果注意力决定了缓存的形状 message、block 与断点：为什么只标「结尾」 KV 缓存 vs Prompt 缓存：别把两个层次搞混 两大流派：隐式缓存 vs 显式缓存 显式派：由你标记断点 隐式派：默认自动、零代码 有意思的中间态：Qwen 的双轨，与 Kimi 的历史转向 更多双轨玩家：MiniMax 与百度 横向大对比：缓存策略 TTL：KV 缓存与消息历史，能不能由你控制？ KV 缓存的 TTL：基本不可控（Anthropic 是例外） 消息历史的 TTL：只在有状态 API 下才存在 无状态 vs 有状态：消息流模型的分野 无状态：客户端每轮重发全部历史 有状态：服务端维护历史，客户端只传增量 服务端到底存了什么：原文，还是只存哈希？ DeepSeek 的磁盘 KV：一个被 MLA 解锁的选项 为什么别家不把 KV Cache 放到 SSD 里？ 为什么 DeepSeek 不引入 Anthropic 那样的显式断点？ 延伸：压缩 KV 的四条架构路线，各家怎么走 开源可查的四家：路线分化明显 闭源四家：只能靠开源版和论文侧写 回扣前缀缓存：哪条路线对缓存友好 Token 级传输：为什么云 API 几乎都不支持 有状态的代价与收益：为什么厂商没有统一到「服务端存历史」 总结：一张选型速查表 参考资料 一句话结论： 几乎所有云端 LLM API 的服务端缓存，本质都是「前缀缓存（Prefix Caching）」 ——它由 Transformer 的因果注意力机制决定，只能缓存从序列开头开始、逐字节相同的一段前缀。各家真正的分歧不在「缓存什么」，而在两个维度上： 缓存是隐式默认开启还是需要显式声明断点 ，以及 消息流是无状态（客户端每轮重发）还是有状态（服务端维护历史） 。本文用具体 API 示例把这两条主线讲透。 为什么上下文管理会成为一个问题 现代 Agent 的工作方式是一个循环（Agent Loop）：模型输出一个工具调用 → 客户端执行 → 把结果拼回对话 → 再次请求模型 → 如此往复几十上百轮。编程类 Agent 尤其如此，一次任务里读几十个文件、跑测试、看 diff，上下文轻松涨到几百 KB。 这里藏着一个容易被忽视的成本结构： 在无状态 API 下，Agent Loop 的每一轮都要把「到目前为止的全部历史」重新发一遍 。第 50 轮请求携带的 tokens ≈ 前 49 轮的全部内容 + 新增的一点点。如果没有缓存，这几百 KB 的前缀会在每一轮都被模型从头「预填充（prefill）」一次——既烧钱，又拖慢首 token 延迟（TTFB）。 缓存机制就是为了解决这个「重复预填充」问题而生的。要理解各家的取舍，得先从底层原理讲起。 缓存的本质：为什么只能缓存「前缀」 因果注意力决定了缓存的形状 Transformer 在自回归生成时使用 因果注意力掩码（causal attention mask） ：位置 N 的 token 只能 attend 到位置 0..N 的 token。这意味着，位置 N 处那份用于加速推理的 Key/Value 张量（即 KV Cache） ，是由「它自己 + 它前面所有 token」共同算出来的。 由此推出一个刚性约束： 只要前缀里任何一处 token 改变，从该位置往后所有 token 的 KV 全部失效，必须重算。 这也解释了为什么 不能缓存消息队列的中间或末尾 ：一段文字的 KV 依赖于它前面的完整上下文，换一段前缀，同样这段文字算出来的 KV 就不同。缓存只能从「位置 0」开始，向后延伸到某一点为止——它天然是「前缀形」的。 vLLM 的 Automatic Prefix Caching 正是把这个原理固化进了缓存 key 的设计：每个 KV block 的哈希 = 「block 内的 token」+「block 之前全部前缀 token 的哈希」，形成一条 链式哈希 ——block 3 的 hash 含 block 2 的 hash，block 2 又含 block 1……只有 token 历史完全相同的 block 才能共享 KV。 SGLang 的 RadixAttention 更进一步，把所有请求的 KV cache 组织进一棵 radix tree（压缩前缀树） ，用 LRU 管理，在数据结构层面就只对公共前缀做匹配与复用。这是「前缀缓存」这个概念在工程上的两种主流实现。 message、block 与断点：为什么只标「结尾」 以 Anthropic 的 Messages API 为例，理清几个概念的对应关系： 一条 message 有 role （user/assistant）和 content ； content 可以是字符串，也可以是一个 content block（part）数组 ，每个 block 有自己的 type （ text / image / tool_use / tool_result / document ）； 缓存断点 cache_control 是打在 单个 block 上的，粒度是 block，不是整条 message。 Anthropic 官方文档对断点语义的描述很关键： Prompt caching references the entire prompt — tools , system , and messages (in that order) up to and including the block designated with cache_control . … Cache writes happen only at your breakpoint. 也就是说，拼接与哈希顺序 固定为 tools → system → messages ，是一个层级化的前缀；在某个 block 上打断点，含义是「从最开头到 包含 该 block 的整段前缀，写入一条缓存」。 这就回答了一个常见困惑： 为什么断点只需标记「结尾」，不需要标记「开头」？ 因为缓存的对象永远是「从位置 0 开始的前缀」，起点恒为 0、是隐含固定的，唯一需要你指定的信息就是「缓存到哪里为止」。标「开头」没有任何意义。 一个完整的、在合适位置打断点的请求示例（把断点放在「稳定前缀的最后一个 block」上，让高频变化的最新用户输入留在断点之后）： { \"model\" : \"claude-opus-4-8\" , \"max_tokens\" : 1024 , \"tools\" : [ { \"name\" : \"get_weather\" , \"description\" : \"查"
+  },
+  {
+   "url": "https://github.com/chicogong/agent-systems/blob/main/docs/concepts/cache-and-cost-economics.md",
+   "status": 200,
+   "text": "agent-systems/docs/concepts/cache-and-cost-economics.md at main · chicogong/agent-systems · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} chicogong agent-systems Repository navigation Code Issues Pull requests Actions Projects Security and quality Insights More items Files Expand file tree main Breadcrumbs agent-systems / docs / concepts / cache-and-cost-economics.md Copy path Blame More file actions Blame More file actions Latest commit History History History 117 lines (77 loc) · 13.6 KB main Breadcrumbs agent-systems / docs / concepts / cache-and-cost-economics.md Copy path Top File metadata and controls Preview Code Blame 117 lines (77 loc) · 13.6 KB Raw Copy raw file Download raw file Outline Edit and raw actions 前缀缓存（KV Cache）与上下文经济学：为什么乱改提示词会让账单暴涨十倍 返回机制目录 · 上下文与记忆 · 长会话压缩与记忆 · 可编辑图源 · PNG 预览 不少团队第一次把多步编码或网页操作 Agent 推上生产时，都会被月底账单和首字响应速度吓一跳：明明每一步模型只吐出百来个 Token 的工具调用 JSON，跑完一单 30 步的修 Bug 任务，累计消耗的输入 Token 却高达 90 万，每一步等模型吐第一个字（TTFT）还要干等好几秒。翻开代码一查，罪魁祸首往往只是一行看似无害的习惯写法——有人在 System Prompt 第一行拼了句 当前时间：2026-11-18 22:10:32 ，还在历史超长时用了“每进一条新消息，就删掉最老一条消息”的滑动窗口。 在单轮问答里，这种写法无关痛痒；但在 Agent 循环里，它会直接废掉现代大模型推理底座最重要的一项硬件级红利—— 前缀缓存 （Prefix Caching / Prompt Caching）。 [!TIP] 10 秒心智模型（Mental Model） 一句话直觉 ：前缀缓存就像中央厨房的“老汤底料”，只要中间不小心洒进了一滴变质的调料（动态时间戳或乱序工具），整锅底料都得倒掉重熬。 核心守则 "
+  }
+ ]
+}

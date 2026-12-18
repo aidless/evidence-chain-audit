@@ -1,0 +1,51 @@
+{
+ "id": "B3016",
+ "query": "Rust 版比 Claude Code 占用更少内存（Less RAM Usage）。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:19:45+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "单会话 27.8 MB，比 Claude Code 省 13 倍内存——我试了 Rust 写的 jcode-阿里云开发者社区",
+   "url": "https://developer.aliyun.com/article/1752930",
+   "snippet": "**简介：** jcode是Rust编写的轻量级AI编程Agent框架，单会话仅占27.8MB内存（比Claude Code省13倍），冷启动仅14ms。支持多会话并行、Swarm协作与可选本地embedding，专为内存受限设备（如8GB MacBook Air）优化，兼顾性能与灵活性。（239字）"
+  },
+  {
+   "title": "GitHub - 1jehuang/jcode: High performance coding agent harness written in rust · GitHub",
+   "url": "https://github.com/1jehuang/jcode?aid=recuYFRTyLDgJkwjh",
+   "snippet": "### RAM comparison"
+  },
+  {
+   "title": "jcode | Open-source AI coding agent for your terminal",
+   "url": "https://jcode.sh/",
+   "snippet": "# jcode"
+  },
+  {
+   "title": "Coding agent resource benchmark - Harness Lab",
+   "url": "https://leonardcser.github.io/harness-lab/resources",
+   "snippet": "Resources"
+  },
+  {
+   "title": "jcode vs Claude Code in 2026: The 245x Startup Speed Gap (and Why It Matters for Multi-Agent Work)",
+   "url": "https://aitecharchive.com/articles/jcode-vs-claude-code-2026-speed-memory-comparison",
+   "snippet": "jcode, a Rust coding-agent harness, starts 245x faster than Claude Code and uses 14x less RAM — but the win is multi-agent workflows, not single-session output. Here's the verified comparison."
+  },
+  {
+   "title": "GitHub - devswha/claw-bench: Benchmark suite: Claw Code (Rust) vs Claude Code (Node.js) · GitHub",
+   "url": "https://github.com/devswha/claw-bench",
+   "snippet": "[Claw Code Performance Benchmarks](https://github.com/devswha/claw-bench/blob/main/assets/benchmark-chart.svg)  "
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://developer.aliyun.com/article/1752930",
+   "status": 200,
+   "text": "单会话 27.8 MB，比 Claude Code 省 13 倍内存——我试了 Rust 写的 jcode-阿里云开发者社区 大模型 产品 解决方案 权益 定价 AI 应用市场 伙伴 服务 了解阿里云 查看 \"\" 全部搜索结果 AI 助理 文档 备案 控制台 开发者社区 首页 模型体验 探索云世界 探索云世界 热门 百炼大模型 Modelscope模型即服务 弹性计算 通义灵码 云原生 数据库 云效DevOps 龙蜥操作系统 云计算 弹性计算 无影 存储 网络 倚天 大数据 大数据计算 实时数仓Hologres 实时计算Flink E-MapReduce DataWorks Elasticsearch 机器学习平台PAI 智能搜索推荐 数据可视化DataV 云原生 容器 serverless 中间件 微服务 可观测 消息队列 人工智能 机器学习平台PAI 视觉智能开放平台 智能语音交互 自然语言处理 多模态模型 pythonsdk 通用模型 数据库 关系型数据库 NoSQL数据库 数据仓库 数据管理工具 PolarDB开源 向量数据库 开发与运维 云效DevOps 钉钉宜搭 镜像站 问产品 动手实践 官方博客 考认证 TIANCHI大赛 活动广场 活动广场 丰富的线上&线下活动，深入探索云世界 任务中心 做任务，得社区积分和周边 训练营 资深技术专家手把手带教 直播 技术交流，直击现场 乘风者计划 让创作激发创新 下载 下载 海量开发者使用工具、手册，免费下载 镜像站 极速、全面、稳定、安全的开源镜像 技术资料 开发手册、白皮书、案例集等实战精华 探索云世界 热门 百炼大模型 Modelscope模型即服务 弹性计算 通义灵码 云原生 数据库 云效DevOps 龙蜥操作系统 云计算 弹性计算 无影 存储 网络 倚天 云原生 容器 serverless 中间件 微服务 可观测 消息队列 数据库 关系型数据库 NoSQL数据库 数据仓库 数据管理工具 PolarDB开源 向量数据库 大数据 大数据计算 实时数仓Hologres 实时计算Flink E-MapReduce DataWorks Elasticsearch 机器学习平台PAI 智能搜索推荐 数据可视化DataV 人工智能 机器学习平台PAI 视觉智能开放平台 智能语音交互 自然语言处理 多模态模型 pythonsdk 通用模型 开发与运维 云效DevOps 钉钉宜搭 镜像站 开发者社区 开发与运维 文章 正文 单会话 27.8 MB，比 Claude Code 省 13 倍内存——我试了 Rust 写的 jcode 2026-08-03 556 版权 版权声明： 本文内容由阿里云实名注册用户自发贡献，版权归原作者所有，阿里云开发者社区不拥有其著作权，亦不承担相应法律责任。具体规则请查看《 阿里云开发者社区用户服务协议 》和 《 阿里云开发者社区知识产权保护指引 》。如果您发现本社区中有涉嫌抄袭的内容，填写 侵权投诉表单 进行举报，一经查实，本社区将立刻删除涉嫌侵权内容。 简介： jcode是Rust编写的轻量级AI编程Agent框架，单会话仅占27.8MB内存（比Claude Code省13倍），冷启动仅14ms。支持多会话并行、Swarm协作与可选本地embedding，专为内存受限设备（如8GB MacBook Air）优化，兼顾性能与灵活性。（239字） 我日常工作会同时开好几个 AI 编程会话：一个改后端，一个调前端，一个写脚本。但机器内存只有 16GB，开三个 Claude Code 会话就开始风扇狂转，开五个基本就卡得没法用了。 然后我发现了 jcode 。Rust 写的 coding agent harness，单 session 占用 27.8 MB，冷启动 14ms，10 个 session 并行也才 117 MB。GitHub 周增 3550 Star。 我把它装在一台老 MacBook Air 上试了一周。今天聊聊这个工具到底怎么把内存压下来的，以及它适合谁。 一、先上硬数据 我根据公开 benchmark 整理了一张对比表： Harness 单 session 内存 10 sessions 内存 冷启动时间 jcode（关 embedding） 27.8 MB 117 MB 14 ms jcode（开 embedding） 167.1 MB 260.8 MB 约 50 ms Codex CLI 140.0 MB 334.8 MB 882 ms Cursor Agent 214.9 MB 约 1.9 GB 1,949 ms Claude Code 386.6 MB 约 2.3 GB 3,436 ms OpenCode 371.5 MB 3,237 MB 1,035 ms 最直观的感受： jcode 关 embedding 时，一个 session 的内存连 Claude Code 的零头都不到。 这意味着在 8GB 的 MacBook Air 上同时跑 5-10 个 session 完全不慌。 二、jcode 是什么 简单说，jcode 是一个 原生的 AI 编程 Agent 执行框架（harness） 。它提供： 启动 session 加载 LLM provider（Claude / GPT / Gemini / OpenRouter） 运行 agent 循环 执行工具调用（文件读写、shell、搜索等） 管理上下文和记忆 和 Claude Code、Codex CLI 属于同一类产品，但 jcode 是从 Rust 原生构建的，不走 Node.js / Electron 路线。 核心分成四个模块： Harness Runtime ：启动 session、加载 provider、调度 agent 循环 Memory Subsystem ：跨 session 的语义记忆 Provider / MCP 适配层 ：接入 LLM 和外部 MCP 工具 TUI ：终端交互界面 三、内存是怎么压到 27.8 MB 的 jcode 能做到这个内存占用，主要靠三点。 1. Rust 原生，无 Electron / Node.js Claude Code、OpenCode 这类工具基于 Node.js 和 V8。V8 本身的 baseline 内存就不低，再加上 transitive dependencies，单进程几百 MB 是常态。jcode 是 Rust 编译的原生二进制，没有 JIT 运行时，PSS 接近普通系统进程。 2. 本地 embedding 是可选开关 这是最关键的一项。jcode 的记忆系统用本地 ONNX embedding 做语义检索，但这个模块 可以关掉 ： 开 embedding：单 session 167.1 MB 关 embedding：单 session 27.8 MB 关掉后，记忆子系统退化成\"文件 + 文本索引\"，但 session 间持久化、命令历史、调用栈记录这些功能都还在。对于资源敏感的机器，这个开关非常实用。 3. 多 session 内存增长接近常数 jcode 的设计目标不是"
+  },
+  {
+   "url": "https://github.com/1jehuang/jcode?aid=recuYFRTyLDgJkwjh",
+   "status": 200,
+   "text": "GitHub - 1jehuang/jcode: High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} 1jehuang jcode Repository navigation Code Issues 756 ( 756 ) Pull requests 396 ( 396 ) Actions Projects Security and quality Insights More items jcode Public Sponsor Notifications You must be signed in to change notification settings Fork 2.7k ( 2.7k ) Star 22.7k ( 22.7k ) You must be signed in to star a repository About High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows jcode.sh Topics ai ai-agent ai-coding-agent claude cli coding-agent llm mcp openai rust terminal tui Resources Readme MIT license Contributing Contributing Activity Stars 22.7k stars Watchers 110 watching Forks 2.7k forks Report repository master Branches Tags Go to file Code Open more actions menu Latest commit History 13,608 Commits 13,608 Commits Folders and files Name Name Last commit message Last commit date .cargo .cargo .claude .claude .github .github .jcode .jcode assets assets changelog changelog crates crates docs docs examples examples packaging packaging scripts scripts sdk sdk src src telemetry-worker telemetry-worker tests tests vendor/ ratatui-jcode vendor/ "
+  }
+ ]
+}

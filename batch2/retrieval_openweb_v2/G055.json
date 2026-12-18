@@ -1,0 +1,51 @@
+{
+ "id": "G055",
+ "query": "它支持 Apple Health、Garmin、Fitbit。",
+ "engine": "tavily",
+ "retrieved_at": "2026-12-17T18:06:28+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "What apps and devices are compatible with Apple Health and Health Connect? | Dexcom",
+   "url": "https://www.dexcom.com/en-ca/faqs/what-apps-and-devices-are-compatible-with-apple-health-and-health-connect",
+   "snippet": "# What apps and devices are compatible with Apple Health and Health Connect?"
+  },
+  {
+   "title": "What apps and devices are compatible with Apple Health and Health Connect? | Dexcom",
+   "url": "https://www.dexcom.com/en-za/faqs/what-apps-and-devices-are-compatible-with-apple-health-and-health-connect",
+   "snippet": "# What apps and devices are compatible with Apple Health and Health Connect?"
+  },
+  {
+   "title": "Wearable Integration: Syncing Apple Health, Google Fit, Fitbit & Garmin Into Your Fitness CRM",
+   "url": "https://www.linkedin.com/pulse/wearable-integration-syncing-apple-health-google-fit-fitbit-q0dqc",
+   "snippet": "# Wearable Integration: Syncing Apple Health, Google Fit, Fitbit & Garmin Into Your Fitness CRM"
+  },
+  {
+   "title": "Best Smartwatches: Apple vs Garmin vs Fitbit | Back Market",
+   "url": "https://www.backmarket.co.uk/en-gb/c/apple-watch/apple-watch-vs-garmin-watch-vs-fitbit",
+   "snippet": "Garmin has an independent fitness-focused ecosystem that prioritises minimal reliance on a smartphone, with all its fitness and health analytics self-contained in watches like the Venu 4. Fitbit splits the difference by offering a cross-platform system that provides ease of use for simple wellness t"
+  },
+  {
+   "title": "ONVY app merges health data from over 300 services including Apple Watch, Fitbit, Garmin and Oura - Notebookcheck News",
+   "url": "https://www.notebookcheck.net/ONVY-app-merges-health-data-from-over-300-services-including-Apple-Watch-Fitbit-Garmin-and-Oura.620252.0.html",
+   "snippet": "# ONVY app merges health data from over 300 services including Apple Watch, Fitbit, Garmin and Oura"
+  },
+  {
+   "title": "How to Connect Apple Health, Garmin Connect, and Fitbit with Peloton | The Output by Peloton",
+   "url": "https://www.onepeloton.com/en-CA/blog/wearables-integration",
+   "snippet": "# What Wearables and Fitness Apps Can Be Integrated with Peloton?"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.dexcom.com/en-ca/faqs/what-apps-and-devices-are-compatible-with-apple-health-and-health-connect",
+   "status": 200,
+   "text": "What apps and devices are compatible with Apple Health and Health Connect? | Dexcom CA EN FR What apps and devices are compatible with Apple Health and Health Connect? Health Connect: A full list of compatible apps that will work with Health Connect on the Google Playstore can be found here . Wear OS watches, Oura rings, Fitbit devices, and several other third-party devices support Health Connect. However, other mainstream fitness apps and platforms like Strava and Garmin, do not work with Health Connect at this time. Apple Health: Apple Health is compatible with a wide variety of activity and fitness apps including Apple Watch, Garmin Watch, Oura Ring, Strava, and Peloton. Fitbit does not work with Apple Health. You can visit the Apple Health webpage HERE which provides a comprehensive overview of Apple Health. Was this content helpful? MAT-3733 Dexcom Care is here to help. Reimbursement & insurance support A summary of online resources and enroll to speak with our Insurance Specialists. Financial assistance Those in need of copay assistance can take advantage of the Dexcom G7 Patient Benefit Program. CGM & diabetes education Support with setting up your app or receiver, and you can book a training session with a Certified Diabetes Educator (CDE) . Technical product support For troubleshooting technical issues, with the Dexcom CGM mobile app, receiver or the Dexcom sensor. About Dexcom About Dexcom Dexcom's story Careers Dexcom Care Terms & Policies Terms & Policies Privacy policy Cookie Policy Safety information Sensor replacement policy Terms of use Terms of sale Trust center More information More information Healthcare professionals Dexcom Clarity Compatibility Downloads and guides Dexcom System Status Dexcom, Dexcom G6, Dexcom G7, Dexcom G5 Mobile, Dexcom G4, Dexcom Follow, Dexcom Share and Dexcom Clarity are registered trademarks of Dexcom Inc. in the U.S. and may be registered in other countries. LBL-1001709 Rev001 • MAT-3733 © 2026 Dexcom Canada, Co. All rights reserved. This product is covered by US Patent. CA Change region"
+  },
+  {
+   "url": "https://www.dexcom.com/en-za/faqs/what-apps-and-devices-are-compatible-with-apple-health-and-health-connect",
+   "status": 200,
+   "text": "What apps and devices are compatible with Apple Health and Health Connect? | Dexcom ZA What apps and devices are compatible with Apple Health and Health Connect? Health Connect: A full list of compatible apps that will work with Health Connect on the Google Playstore can be found here . Wear OS watches, Oura rings, Fitbit devices, and several other third-party devices support Health Connect. However, other mainstream fitness apps and platforms like Strava and Garmin, do not work with Health Connect at this time. Apple Health: Apple Health is compatible with a wide variety of activity and fitness apps including Apple Watch, Garmin Watch, Oura Ring, Strava, and Peloton. Fitbit does not work with Apple Health. You can visit the Apple Health webpage HERE which provides a comprehensive overview of Apple Health. MAT-3304 Terms & Policies Terms & Policies Privacy Policy Terms of Use Dexcom, Dexcom Clarity, Dexcom Follow, Dexcom One, Dexcom Share, Share are trademark or registered trademarks in the U.S. and may be in other countries. MAT-3304 © 2026 Dexcom, Inc. All rights reserved. ZA Change region"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": "G006",
+ "query": "agent-cast 这个 Skill 能让当前助手叫上电脑里其他 AI 一起出方案、看方案、干活、审改动。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T17:53:20+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "khazix-skills/agent-cast/README.md at d7d6b2b20e6372e9be012d57897b7113d49b4f96 · KKKKhazix/khazix-skills · GitHub",
+   "url": "https://github.com/KKKKhazix/khazix-skills/blob/HEAD/agent-cast/README.md",
+   "snippet": "# KKKKhazix/khazix-skills — agent-cast/README.md"
+  },
+  {
+   "title": "分享一个我自己的Agent调度Skill，让Claude、GPT和Gemini完美协同。_数字生命卡兹克_InfoQ写作社区",
+   "url": "https://xie.infoq.cn/article/7c93a0dbb766ca504ed067542",
+   "snippet": "**Agent Cast。**"
+  },
+  {
+   "title": "让Claude、GPT、Gemini互相派活！这个开源Skill太实用了 - 优设网 - 学AI设计上优设",
+   "url": "https://www.uisdc.com/agent-cast-skill",
+   "snippet": "让Claude、GPT、Gemini互相派活！这个开源Skill太实用了"
+  },
+  {
+   "title": "分享一个我自己的Agent调度Skill，让Claude、GPT和Gemini完美协同。 - Ifeed",
+   "url": "https://www.ifeed.cc/articles/f62b1eab-5ee6-4f09-8bc8-823f26c10296",
+   "snippet": "这确实是个问题。"
+  },
+  {
+   "title": "https://www.techub.news/articles/482b40a0-963b-4d57-a59a-3ccd8df667c0",
+   "url": "https://www.techub.news/articles/482b40a0-963b-4d57-a59a-3ccd8df667c0",
+   "snippet": "于是我就搓了这么一个小东西，Skill的名字叫："
+  },
+  {
+   "title": "告别跨AI复制粘贴！Agent Cast简化多模型协同-赛博情报员-塔猴",
+   "url": "https://www.tahou.com/article/225262159202259973",
+   "snippet": "# 告别跨AI复制粘贴！Agent Cast简化多模型协同"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/KKKKhazix/khazix-skills/blob/HEAD/agent-cast/README.md",
+   "status": 200,
+   "text": "khazix-skills/agent-cast/README.md at d7d6b2b20e6372e9be012d57897b7113d49b4f96 · KKKKhazix/khazix-skills · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} KKKKhazix khazix-skills Repository navigation Code Issues 10 ( 10 ) Pull requests 12 ( 12 ) Actions Security and quality Insights More items Files Expand file tree d7d6b2b20e6372e9be012d57897b7113d49b4f96 Breadcrumbs khazix-skills / agent-cast / README.md Copy path Blame More file actions Blame More file actions Latest commit History History History 95 lines (60 loc) · 6.37 KB d7d6b2b Breadcrumbs khazix-skills / agent-cast / README.md Copy path Top File metadata and controls Preview Code Blame 95 lines (60 loc) · 6.37 KB Raw Copy raw file Download raw file Outline Edit and raw actions agent-cast 让你正在用的 AI 编程助手，随时叫电脑上装的其他 AI 过来配合：一起独立出方案、帮着挑毛病、接一块活去写，或者改完代码审一遍。 你只管像平时一样开口。找谁、怎么交代、回来怎么核对，主助手自己会处理好。 前提很简单：想叫来配合的 AI 工具，得先在电脑上装好它的命令行版本并登录好（只有网页版的不行）。 平时怎么用 直接按日常说话的方式提需求就行： “这个方案也让 Gemini 独立出一份” — 它不看当前方案，各出各的思路；主助手核对完合出一份给你。 “让 GPT 看看我的方案” — 帮忙查查漏洞和风险，说说换它会怎么做。 “这块交给 Codex 来做” — 给它一个干净的独立副本干活，不碰你当前的文件，验收没问题再合进来。 “让 GPT 审一下刚才的改动” — 自动带上未提交的改动，按轻重列出问题，主助手回代码核实后再处理。 “问问 Gemini 怎么看” — 卡壳或拿不准时，随口听听另一个模型的意见。 “让 GPT 和 Gemini 都看看我的方案” — 两个模型同时独立看，互不干扰，主助手对照核实后一起汇报。 无论你主力用的是 Claude Code、Codex 还是 Antigravity，电脑上装的其他"
+  },
+  {
+   "url": "https://xie.infoq.cn/article/7c93a0dbb766ca504ed067542",
+   "status": 200,
+   "text": "1796874135377 --> 分享一个我自己的Agent调度Skill，让Claude、GPT和Gemini完美协同。_数字生命卡兹克_InfoQ写作社区"
+  }
+ ]
+}

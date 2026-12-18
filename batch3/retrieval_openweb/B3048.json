@@ -1,0 +1,51 @@
+{
+ "id": "B3048",
+ "query": "LangChain 的博客介绍了搭建能连续自主做科研实验的 Research Agent 的参考方案。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:24:09+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "\"Research Assistant\": Exploring UXs Besides Chat",
+   "url": "https://www.langchain.com/blog/exploring-uxs-besides-chat-with-research-assistant",
+   "snippet": "Agent Architecture"
+  },
+  {
+   "title": "Build a deep research agent",
+   "url": "https://docs.langchain.com/oss/python/deepagents/deep-research?_rsc=19cae",
+   "snippet": "# Build a deep research agent"
+  },
+  {
+   "title": "How to Build the Ultimate AI Automation with Multi-Agent Collaboration",
+   "url": "https://blog.langchain.com/how-to-build-the-ultimate-ai-automation-with-multi-agent-collaboration",
+   "snippet": "LangGraph provides developers with a high degree of controllability and is important for creating custom agents and flows. Nearly all agents in production are customized towards the specific use case they are trying solve. LangGraph gives you the flexibility to create arbitrary customized agents, wh"
+  },
+  {
+   "title": "Build a deep research agent - Docs by LangChain",
+   "url": "https://docs.langchain.com/oss/python/deepagents/deep-research",
+   "snippet": "# Build a deep research agent"
+  },
+  {
+   "title": "Open Deep Research",
+   "url": "http://langchain.com/blog/open-deep-research",
+   "snippet": "> _“Is X really true?”_"
+  },
+  {
+   "title": "deepagents/examples/deep_research/README.md at main ... - GitHub",
+   "url": "https://github.com/langchain-ai/deepagents/blob/main/examples/deep_research/README.md",
+   "snippet": "| Instruction Set | Purpose |"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.langchain.com/blog/exploring-uxs-besides-chat-with-research-assistant",
+   "status": 200,
+   "text": "\"Research Assistant\": Exploring UXs Besides Chat New: LangSmith Managed Agents. The simplest way to build and deploy persistent agents. New users can build for free through 12/31. | Learn more ↗ Products LangSmith Platform Agent Improvement Engine Improve agents autonomously Observability See exactly what your agents are doing Evaluation Score and improve agent performance Agent Runtime Managed Agents Build and deploy persistent agents Agent Server Ship and scale agents in production Sandboxes Run agent-generated code safely Fleet Agents for the whole company Agent Governance LLM Gateway Control agent model calls Open Source Agent Frameworks deepagents Build long-running agents for complex tasks langgraph Build agents with low-level control langchain Quick start agents with any model provider Resources Learn Academy Free courses on building agents Certification Become a certified agent engineer Blog Product news and deep dives Documentation Guides and API references Library Guides, reports, and ebooks Max Agency Podcast on building agents Webinars Live and recorded expert sessions YouTube Video tutorials and walkthroughs Interrupt On-Demand Recorded sessions from Interrupt events Connect Community Connect with other agent builders Meetups Local, community-led gatherings Events Find events online and near you Roundtable: Scaling Agents in Healthcare & Life Sciences Jan 20 · Virtual LangSmith Hands-on Labs Jan 13 · Virtual Work with us Professional Services Expert guidance for building and scaling agents Partner Overview Explore our partner ecosystem Docs Customers Pricing Try LangSmith Get a demo Try LangSmith Get a demo Agent Architecture \"Research Assistant\": Exploring UXs Besides Chat The LangChain Team November 16, 2023 6 min Go back to blog Create agents Create agents Share TLDR: We’re excited to announce a new LangChain template for helping with research, heavily inspired by and in collaboration with the GPT Researcher team. We are excited about this because it is one of the best performing, long-running, general, non-chat “cognitive architectures” that we’ve seen. Key Links: Access the “research assistant” template here Watch us code the \"research assistant\" from scratch here The Downside of Chat Most LLM applications so far have been chat based. This isn’t terribly surprising - ChatGPT is the fastest growing consumer application , and chat is a reasonable UX (allows for back and forth, is a natural medium). However, chat as a UX also has some downsides, and can often make it harder to create highly performant applications. Latency Expectations The main downside are the latency expectations that come with chat. When you are using a chat application, there is a certain expectation you have as a user around the latency of that application. Specifically, you expect a quick response. This is why streaming is an incredibly important functionality in LLM applications - it gives the illusion of a fast response and shows progress. These latency exp"
+  },
+  {
+   "url": "https://docs.langchain.com/oss/python/deepagents/deep-research?_rsc=19cae",
+   "status": 200,
+   "text": "Build a deep research agent - Docs by LangChain Documentation Index Fetch the complete documentation index at: /llms.txt Use this file to discover all available pages before exploring further. Skip to main content Docs by LangChain home page Build Search... ⌘ K Ask AI GitHub Try LangSmith Try LangSmith Search... Navigation Deep Agents Build a deep research agent Overview Managed Agents Deep Agents LangChain LangGraph OpenWiki Integrations Learn Reference Contribute Python Learn Tutorials Deep Agents Data Analysis Deep Research Content Builder RAG LangChain Deep Agent Semantic search Chunk documents Improve retrieval quality SQL agent Voice agent Multi-agent Subagents: Personal assistant Handoffs: Customer support Router: Knowledge base Skills: SQL assistant LangGraph Custom RAG agent Custom SQL agent Conceptual overviews LangChain vs. LangGraph vs. Deep Agents Providers and models Component architecture Memory Context Human-in-the-loop Graph API Functional API Additional resources Use docs programmatically LangChain Academy Case studies Get help On this page Back to top Overview Key concepts Prerequisites Choose your path Next steps Tutorials Deep Agents Build a deep research agent Copy page Copy page Build a multi-step web research agent with subagent delegation using LangSmith Managed Agents or the Deep Agents SDK Copy page Copy page Overview This guide shows how to build a multi-step web research agent with Deep Agents . The agent decomposes research questions into focused tasks, delegates them to specialized sub-agents, and synthesizes findings into a comprehensive report. The agent you build will: Plan research using the opt-in todo list middleware Delegate focused research tasks to sub-agents with isolated context Assess search results and plan next steps as you gather information Synthesize findings with proper citations into a final report The spawned sub-agents conduct web searches with Tavily, fetching full webpage content for analysis. Key concepts This tutorial covers: Subagents for parallel, context-isolated research Custom tools for web search Multi-step planning with the opt-in planning tool Prerequisites API keys for: Anthropic (Claude) or Google (Gemini) Tavily for web search (optional; free tier is sufficient) LangSmith for tracing (optional if you are using the SDK; required for LangSmith Managed Agents) Choose your path This guide shows how to build this agent with LangSmith Managed Agents and the Deep Agents SDK. Managed Agents lets you deploy agents without having to manage infrastructure. The Deep Agents SDK, lets you have maximum flexibility while using the same Deep Agents harness and you can host agents yourself, or run a custom Agent Server . Managed Agents Deep Agents SDK LangSmith Managed Agents is in beta on LangSmith Cloud , Bring Your Own Cloud (BYOC) , and self-hosted LangSmith v0.18 or later . Use Managed Agents CLI and SDK v0.10 or later for BYOC and v0.11 or later for self-hosted. Setup To follow along, you nee"
+  }
+ ]
+}

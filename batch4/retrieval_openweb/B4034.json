@@ -1,0 +1,51 @@
+{
+ "id": "B4034",
+ "query": "马斯克的「约 100%」是对 @scaling01 转述 Anthropic 研究（ASI 概率 >50%）帖子的回复。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-18T09:32:43+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Musk leaves almost no 'maybe' in his 2028 superintelligence forecast",
+   "url": "https://digg.com/science/yj7xu45x",
+   "snippet": "Report"
+  },
+  {
+   "title": "Elon Musk diz que chance de superinteligência até 2028 é de cerca de 100%",
+   "url": "https://dailyjournal.news/news/2026-12-14/elon-musk-estima-em-100-chance-de-superinteligencia-artificial-ate-2028",
+   "snippet": "---"
+  },
+  {
+   "title": "Musk replies ~100% to claim of 2028 superintelligence… |…",
+   "url": "https://theworldofai.org/ai-news/dff1662d/",
+   "snippet": "| Outlets | 1 |"
+  },
+  {
+   "title": "马斯克：2028年AI在认知任务上远超人类顶尖水平的概率是100%；2-3年内智能体token用量将是人类的1000倍|人工智能|首席科学家|埃隆_马斯克|openai_网易订阅",
+   "url": "https://www.163.com/dy/article/LE2CP3VI055695CS.html",
+   "snippet": "# 马斯克：2028年AI在认知任务上远超人类顶尖水平的概率是100%；2-3年内智能体token用量将是人类的1000倍"
+  },
+  {
+   "title": "Elon Musk on X: \"@scaling01 The probability is ~100%\" / X",
+   "url": "https://x.com/ocd67_/status/2131491934745264224",
+   "snippet": "# Elon Musk on X: \"@scaling01 The probability is ~100%\""
+  },
+  {
+   "title": "Elon Musk on X: \"@scaling01 The probability is ~100%\" / X",
+   "url": "https://x.com/elonmusk/status/2131491934745264224",
+   "snippet": "Elon Musk on X: \"@scaling01 The probability is ~100%\" / X"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://digg.com/science/yj7xu45x",
+   "status": 200,
+   "text": "Digg Toggle Sidebar Home Technology Gaming Entertainment World & Business Science Sports AI Home Home Technology Technology Gaming Gaming Entertainment Entertainment World & Business World & Business Science Science Sports Sports AI AI Home Home Technology Technology Gaming Gaming Entertainment Entertainment World & Business World & Business Science Science Sports Sports AI AI Musk leaves almost no ‘maybe’ in his 2028 superintelligence forecast · Digg Science Report Musk leaves almost no ‘maybe’ in his 2028 superintelligence forecast Elon Musk puts superintelligence by the end of 2028 at approximately 100%, responding to an unverified social-media research summary. digg it 86 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 LG DE NC 8 Sources , , TLDR Elon Musk replied “The probability is ~100%” to a post claiming Anthropic research gives artificial superintelligence a greater-than-50% chance by the end of 2028. His reply offered no calculation, and the paper behind the post's claim wasn't available for inspection. Combined views 1.8M 8 Sources , first seen 7d ago Combined views 1.8M 8 Sources , first seen 7d ago 21.9K likes Image: @_NathanCalvin on X 7d ago first seen 7d ago 21.9K likes 988 comments 3K saves 1.4K reposts 988 comments 3K saves 1.4K reposts Elon Musk put the probability of artificial superintelligence arriving by the end of 2028 at approximately 100% in a December 11, 2026, reply on X. His entire response: “The probability is ~100%.” The reply supplies the confidence, not the calculation. Source Source Featured Source Musk was answering @scaling01, whose December 10 post claimed: “Anthropic research says there is a >50% chance of ASI by the end of 2028.” Source @XFreeze quote-posted Musk and retained the “~100%” qualification; @davidpattersonx described his position as “a 100% probability.” Source Source In a separate December 11 post, @ChadJonesEcon announced a working paper studying “an economic model of recursive self-improvement, in which AI speeds up the research that builds better AI.” The captured announcement gives no end-of-2028 probability. The supplied posts also don't establish that this is the paper @scaling01 was describing. Source Source The paper behind @scaling01’s claim wasn't supplied for inspection, and the attached image wasn't inspected. That leaves the paper's identity, assumptions, numerical findings and relationship to Anthropic unverified here. View full article 8 Sources @scaling01 Anthropic research says there is a >50% chance of ASI by the end of 2028 7d @deedydas Anthropic’s internal “Model 7” can handle tasks ~4x longer than the best public AI model today. It saturates 99% of internal benchmarks and is ~4mos ahead of the frontier. The rate of progress in AI could mean going from automating 1 week of human work today to 100,000 years by end of 2028 [see pic 2]. Let’s unpack all this minus any jargon. How do we measure model intelligence? It can be difficult to boil down an AI model quality into one number. ECI"
+  },
+  {
+   "url": "https://dailyjournal.news/news/2026-12-14/elon-musk-estima-em-100-chance-de-superinteligencia-artificial-ate-2028",
+   "status": 200,
+   "text": "Elon Musk diz que chance de superinteligência até 2028 é de cerca de 100% - Daily Journal Pular para o conteúdo Sugestões O Futuro da Informação Sugestões Perfil Notícias Tópicos Acompanhe Rádio Monitorando políticos Vozes Quiz Home / Editoriais / Tecnologia Elon Musk diz que chance de superinteligência até 2028 é de cerca de 100% Elon Musk respondeu no X que a chance de superinteligência artificial até o fim de 2028 é de cerca de 100%, em resposta a um post que atribuía à Anthropic probabilidade acima de 50%. 14/12 às 17:50 | Compartilhar | Daily IA | Pontos principais O estudo citado é o working paper “Recursive Self-Improvement and the Pace of AI Progress”, do Anthropic Institute, datado de 10 de dezembro de 2026. Como palpite subjetivo, os autores dão chance superior a 50% de que, sem novos esforços para desacelerar o progresso, até o fim de 2028 a IA seja muito mais capaz que os melhores humanos na maioria das tarefas cognitivas. O índice de capacidades da Anthropic (AECI), hoje em cerca de 186, ultrapassa 300 até o fim de 2028 em 69% dos 216 cenários de parâmetros examinados. Nos 108 cenários em que o poder computacional ganha peso ao longo do tempo, a fração sobe para 94%. Os autores dizem que esses percentuais não são probabilidades, mas frações de uma grade de valores de parâmetros. No limite inferior do intervalo de confiança da medição do AECI, a fração de 69% cai para 39%; no superior, sobe para 96%. Esperas de 1, 2 e 3 meses antes de usar novos modelos na pesquisa de IA adiam em mediana cerca de 3, 6 e 9 meses o marco de 300 pontos, segundo os autores. Na rede social X, em 11 de dezembro de 2026, Musk comentou um post que citava pesquisa da Anthropic sobre o ritmo do progresso da IA. A pesquisa é o working paper “Recursive Self-Improvement and the Pace of AI Progress”, do Anthropic Institute, que usa um modelo econômico de autoaperfeiçoamento recursivo para interpretar a aceleração recente do índice de capacidades da Anthropic. Os autores dizem que as opiniões são deles e não necessariamente da Anthropic ou do Anthropic Institute. Cinco dos seis são pesquisadores da Anthropic; Christopher Tonetti está na Stanford GSB. Os autores descrevem a singularidade como uma propriedade matemática do modelo, não como previsão literal, e afirmam que a aceleração é uma escolha dos laboratórios, sujeita a regras, e não uma lei da natureza. Também apontam o que pode tornar a conta enganosa: o índice mistura avaliações de tarefas diferentes, e o progresso pode ser mais fácil em áreas verificáveis, como código e matemática, do que em outras. Como exemplo de capacidade atual, os autores citam modelos de fronteira que resolvem problemas de nível de Problema do Milênio, entre eles a prova da Hipótese de Riemann. Dizem também que o Claude escreve mais de 90% do código adicionado à base de código da Anthropic. Fontes primárias Elon Musk @ elonmusk há 6d @scaling01 The probability is ~100% Anthropic (The Anthropic Institute, Working Paper 2026-04) Recursive"
+  }
+ ]
+}

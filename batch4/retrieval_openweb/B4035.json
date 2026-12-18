@@ -1,0 +1,51 @@
+{
+ "id": "B4035",
+ "query": "2025 年 10 月之后，Anthropic 自家模型的迭代速度直接翻倍。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-18T09:32:53+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Anthropic's models improving nearly twice as fast with help from AI, study finds | Reuters",
+   "url": "https://www.reuters.com/technology/anthropics-models-improving-nearly-twice-fast-with-help-ai-study-finds-2026-11-05",
+   "snippet": "The 11-week assessment between August and October, which drew on confidential research, interviews and ​performance data from unreleased models, found Anthropic's benchmark capabilities had been improving 1.9 ⁠times faster since October 2025 than previously."
+  },
+  {
+   "title": "METR：Anthropic 模型能力提升速度约为此前 2 倍 · 半个Token",
+   "url": "https://halfatoken.com/insights/metr-anthropic-rd-acceleration",
+   "snippet": "[热点观察](https://halfatoken.com/insights/) 大模型 / 安全 2026-11-06 约 12 分钟 [Anthropic 全部 31 篇](https://halfatoken.com/company/anthropic/)"
+  },
+  {
+   "title": "How is Anthropic using AI to speed up its own development? Key takeaways from new METR report | Technology News - The Indian Express",
+   "url": "http://indianexpress.com/article/technology/artificial-intelligence/anthropic-ai-speed-up-development-metr-report-key-findings-10955551",
+   "snippet": "Anthropic is using AI models to accelerate the development of more powerful AI systems, making in one year the kind of progress that would have taken the Claude-maker roughly two years, according to a new report."
+  },
+  {
+   "title": "Claude进化速度翻倍了，80%增量来自AI-36氪",
+   "url": "https://www.36kr.com/p/4057518313690248",
+   "snippet": "# Claude进化速度翻倍了，80%增量来自AI"
+  },
+  {
+   "title": "有关 Anthropic AI 研发加速情况的独立评估（截至 2026 年 10 月） - METR",
+   "url": "http://metr.org/zh-hans/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment",
+   "snippet": "在第二部分中，我们会分享 [完整报告中的一些主要发现](#key-findings) ："
+  },
+  {
+   "title": "有关 Anthropic AI 研发加速情况的独立评估（截至 2026 年 10 月） - METR",
+   "url": "https://evals.alignment.org/zh-hans/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment",
+   "snippet": "[数据为虚构，仅用于示意：模型能力呈对数坐标显示，历史增长率为每年 2 倍；截至 2026 年 10 月的当前增长率为每年 9 倍；不使用人工智能来加快 AI 进步的前提下，反事实增长率为每年 3 倍。AI 带来的加速比为 log(9) / log(3) = 2；相对于历史增长率的加速比为 log(9) / log(2)，约 3.2。](https://evals.alignment.org/assets/images/ai-rd-acceleration-assessment/zh-Hans/growth-rates-illustration.png)"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.reuters.com/technology/anthropics-models-improving-nearly-twice-fast-with-help-ai-study-finds-2026-11-05",
+   "status": 0,
+   "text": ""
+  },
+  {
+   "url": "https://halfatoken.com/insights/metr-anthropic-rd-acceleration",
+   "status": 200,
+   "text": "METR：Anthropic 模型能力提升速度约为此前 2 倍 · 半个Token 2026-12-12 星期六 AI 产品账本 · 每篇只拆一件事，数字都标口径 RSS 订阅 半个Token 收入拆解 工具实测 热点观察 落地案例 一周热点 收入库 搜索 ⌘K 热点观察 大模型 / 安全 2026-11-06 约 12 分钟 Anthropic 全部 33 篇 METR：Anthropic 模型能力提升速度约为此前 2 倍 METR 11 月 5 日公布对 Anthropic 的 AI 研发加速评估。8 月 12 日到 10 月 29 日看过内部数据后，METR 判断 Anthropic 在定义清楚的任务上，能力提升速度约为此前的 2 倍，可能在 1.3 到 3 倍之间；能力指数 AECI 自 2025 年 10 月起增速是此前的 1.9 倍。METR 认为最有分量的证据，大部分被 Anthropic 涂黑。 三句话版 METR 两个多月里看了 Anthropic 的内部基准分、算力、人头、代码量和员工访谈，主观判断到 2026 年 10 月，Anthropic 模型在定义清楚的任务上能力提升速度约为 2024 年 3 月到 2025 年 10 月的 2 倍，可能在 1.3 到 3 倍之间。 测得出的硬数是 AECI：2025 年 10 月以前每年涨约 15 点，此后约 29 点，加速 1.9 倍（95% 置信区间 1.5–2.8 倍）；换题目难度假设后在 1.1 到 2.9 倍之间，放进其他公司模型只有 1.4 倍。“约八成来自用 AI 做研发”是 METR 的主观猜测。 METR 列的 7 类证据里 4 类结果没能公开，它自己在评估清单上写明外界无法独立复核。Anthropic 8 月风险报告公开说加速“低于 2 倍”，METR 按同一报告的未公开数字算出 1.97；11 月 2 日的招股书修订版新加了一句，公司可能很快达到自己政策里“AI 导致进展显著加速”的定义。 结论 这是第一次有外部机构拿着一家前沿实验室的内部数据，量出 AI 在给自家研发提速，2 倍左右的方向可信。但能核的只有一条基准指数，归因和瓶颈判断都压在涂黑的材料上，读者只能选择信不信 METR。 项目 数字 口径 / 来源 评估时间 2026-08-12 至 10-29，约 11 周 METR 披露；合同原定 4 周 投入人力 2.5 个全职当量 METR 披露，4 名主要作者 总体判断 约 2 倍，可能 1.3–3 倍 METR 主观判断，对象是定义清楚的任务 AECI 加速 1.9 倍（95% 置信区间 1.5–2.8） METR 用 Anthropic 内部数据测算 AECI 年涨幅 约 15 点 → 约 29 点 METR 主图，拐点 2025-10-07 换假设后的 AECI 加速 1.1–2.9 倍 METR 稳健性检验 放进其他公司模型 1.4 倍 METR 附录 加速里归于 AI 的份额 约 80% METR 主观猜测 员工自报提效 约 12 倍（2026 年 10 月最强内部模型） Anthropic 内部 Slack 投票 7 类证据中结果未能公开的 4 类，另 2 类只公开一部分 METR 披露的涂黑表 Claude 主导的研发工作占比 26%（2026 年 8 月，2 月不到 1%） Anthropic 自报 前九个月研发费用 192.40 亿美元 S-1/A，2026-11-02 提交 METR 是一家美国非营利机构，专门测前沿 AI 智能体能干什么、会不会失控。11 月 5 日它发布了对 Anthropic 2026 年 10 月 AI 研发加速情况的独立评估。四名主要作者在 8 月 12 日到 10 月 29 日之间，用 Anthropic 的设备看了大量内部数据，想弄清 Anthropic 的能力增速有没有变快、变快的部分有多少要算在 AI 头上、未来一年有没有什么会卡住它。 METR 多数参与者认为，到 2026 年 10 月，Anthropic 在定义清楚的任务上提升模型能力的速度，大约是 2024 年 3 月到 2025 年 10 月那段时间的 2 倍，真实值落在 1.3 倍或 3 倍附近他们都不会意外。 这个 2 倍里，只有一条是能复核的测量 2 倍是判断，背后能公开的测量只有一条，就是 AECI。 AECI 是 Anthropic 自己版本的 Epoch 能力指数（ECI）。Epoch AI 的 ECI 把一个模型在很多基准上的得分，压成一个“潜在能力”分数：假设每道题有一个难度，模型能力越高，答对难题的概率越大，这个关系用一条 logistic 曲线来描述。Anthropic 版的区别在于掺进了大量内部基准，而且覆盖还没发布的模型。METR 用 Epoch 公开的代码重算了一遍，置信区间靠对基准分数做自助抽样得出。 METR 报告主图：横轴是多数 Anthropic 员工能用上该模型快照的日期，橙点是未发布的内部模型。灰线为 2025 年 10 月前的趋势，约每年 +15 点；黑线为此后趋势，约每年 +29 点。 横轴按多数员工能用上某个快照的日期排，对外发布日不算，这样内部模型才能放进同一把尺子。METR 说，用发布日会让加速看起来略小，因为 Anthropic 现在把新模型在手里留得比以前久。橙点里的 Model 2、3、4 是 METR 拿到的代号，分别在 2026 年 7 月、8–9 月、9–10 月训练完。最新的 Model 4，AECI 是 178.6。 METR 拟合趋势时只允许一个拐点，拐点由数据自己选，落在 2025 年 10 月 7 日。拐点之前每年涨约 15 点，之后约 29 点，两条斜率一比就是 1.9 倍。METR 对这个倍数的白话解释是，过去一年 Anthropic 在基准上走完了 2023 年 10 月到 2025 年 10 月两年的路，大致是 Claude 2.1 到 Sonnet 4.5 那一段。 这个数比 Anthropic 自己最近一份系统卡（Haiku 5.5）里的 1.7 倍高，差别主要来自 METR 把还没发布的内部模型也算了进去。按图上读数，Model 4 比旧趋势外推的位置高出约 14 点，差不多是旧速度下一年的进步。 1.9 倍最怕的是题目难度的假设 METR 花了很大篇幅检验 1.9 倍稳不稳。换模型快照的选法，加速在 1.9 到 2.2 倍之间；去掉视觉类基准、只留和 AI 研发相关的基准、去掉拟合差的基准、基准分过 85% 就停用，都在 1.9 到 2.2 倍；正则化调大调小或者干脆不要，1.9 到 2.1 倍。 METR 附录里六种连接函数的结果。六种的样本外拟合度都在 86%–87%，数据本身分不出哪种更对，METR 沿用 Epoch 和 Anthropic 默认的 logistic。 每个基准里题目难度怎么分布，这个假设一换，数字就大幅摆动。假设基准里有一长串容易猜中的题，加速只有 1.1 倍，区间下限 0.8 倍，等于可能根本没加速。假设基准里有少数极难的题，加速是 2.9 倍，上限到 4.9 倍。METR"
+  }
+ ]
+}

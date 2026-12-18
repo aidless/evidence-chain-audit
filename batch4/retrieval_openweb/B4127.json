@@ -1,0 +1,51 @@
+{
+ "id": "B4127",
+ "query": "CVE-2026-131524 是影响 Cisco Secure Firewall ASA 和 FTD 软件 VPN Web 服务器的远程代码执行漏洞。",
+ "engine": "exa",
+ "retrieved_at": "2026-12-18T09:44:49+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software VPN Web Server Remote Code Execution Vulnerability",
+   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV",
+   "snippet": "Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software VPN Web Server Remote Code Execution Vulnerability # Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software VPN Web Server Remote Code Execution Vulnerability Critical"
+  },
+  {
+   "title": "CVE Record: CVE-2026-131524",
+   "url": "https://www.cve.org/CVERecord?id=CVE-2026-131524",
+   "snippet": "CVE Record: CVE-2026-131524 # CNA: Cisco Systems, Inc. Collapse CNA: Cisco Systems, Inc."
+  },
+  {
+   "title": "CVE-2026-131524: Cisco ASA, FTD VPN RCE FAQ | Tenable®",
+   "url": "https://www.tenable.com/blog/cve-2026-131524-frequently-asked-questions-about-the-cisco-secure-firewall-asa-and-ftd-vpn-web",
+   "snippet": "By Alexis Clark Dec 17 2026 7 minute read **What is CVE-2026-131524?**"
+  },
+  {
+   "title": "CVE-2026-131524, Critical RCE Vulnerability in Cisco ASA and FTD",
+   "url": "https://www.rapid7.com/blog/post/etr-cve-2026-131524-critical-rce-vulnerability-in-cisco-asa-and-ftd",
+   "snippet": "## Overview On December 16, 2026, Cisco confirmed active exploitation of CVE-2026-131524, a critical remote code execution (RCE) vulnerability in the VPN web server shared by Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software. Cis"
+  },
+  {
+   "title": "金融資安資訊分享與分析中心",
+   "url": "https://www.fisac.tw/STIX_CASE/QueryStixCase/Detail?Uno=4PLkB__p_TI73ECrV3HrIo2ISrVcaPDLC1n2M2X3gn7sb0__e_",
+   "snippet": "設備須啟用IKEv2遠端存取VPN（client services）或SSL VPN功能方受影響，Secure Firewall Management Center（FMC）不受影響。 Cisco FTD 7.3、7.4版本受到影響，建議更新至7.4.8或以上版本。 Cisco FTD 7.6版本受到影響，建議更新至7.6.6或以上版本。"
+  },
+  {
+   "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+   "snippet": "IKEv2 Remote Access VPN (with client services): crypto ikev2 enable <interface name> client-services port <port_numbers> Cisco has also not shared any details about the attacks exploiting the vulnerability, including when they began, who is"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV",
+   "status": 200,
+   "text": "Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software VPN Web Server Remote Code Execution Vulnerability Home / Cisco Security / Security Advisories Cisco Security Advisory Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software VPN Web Server Remote Code Execution Vulnerability Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software VPN Web Server Remote Code Execution Vulnerability --> Cisco Security Advisory Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software VPN Web Server Remote Code Execution Vulnerability Critical Advisory ID: cisco-sa-asaftd-vpn-rce-r4rHZ4QV First Published: 2026 December 16 16:00 GMT Version 1.0: Final Workarounds: No workarounds available Cisco Bug IDs: CSCwu17860 CVE-2026-131524 CWE-122 CVSS Score: Base 10.0 Click Icon to Copy Verbose Score CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H/E:X/RL:X/RC:X CVE-2026-131524 CWE-122 Download CSAF Email Summary A vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device. This vulnerability is due to improper handling of an internal buffer. An attacker could exploit this vulnerability by sending crafted HTTP requests to an affected device. A successful exploit could allow the attacker to trigger a crash, resulting in a denial of service (DoS) condition, or to execute arbitrary code as root , possibly resulting in the complete compromise of the affected device. Cisco has released software updates that address this vulnerability. There are no workarounds that address this vulnerability. This advisory is available at the following link: https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV This advisory is part of a group of advisories. For a complete list of the advisories and links to them, see Cisco Advance Notification for Publication of December 16, 2026, Security Advisories . Affected Products Vulnerable Products This vulnerability affects Cisco devices if they are running a vulnerable release of Cisco Secure Firewall ASA Software or Cisco Secure FTD Software and have one or more of the vulnerable configurations that are listed in the following table. For information about which Cisco software releases are vulnerable, see the Fixed Software section of this advisory. Vulnerable Configurations In the following table, the left column lists features that are potentially vulnerable. The right column indicates the basic configuration for the feature from the show running-config CLI command, if it can be determined. These features could cause the SSL listen sockets to be enabled. Software Feature Possible Vulnerable Configuration IKEv2 Remote Access VPN (with client services) cryp"
+  },
+  {
+   "url": "https://www.cve.org/CVERecord?id=CVE-2026-131524",
+   "status": 200,
+   "text": "Common vulnerabilities and Exposures (CVE)"
+  }
+ ]
+}

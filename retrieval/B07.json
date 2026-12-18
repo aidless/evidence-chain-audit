@@ -1,0 +1,25 @@
+{
+ "id": "B07",
+ "query": "Astra 在第三方真机机械臂测试中直接拿到了 96 分。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D022",
+   "url": "https://robrief.com/en/articles/gpt-6-3-astra-96-aa-robotics-1-7-percent-six-easy-tasks",
+   "score": 61.516,
+   "excerpt": "GPT-6.3 Astra scores 96 on one robot-arm test and 1.7% on another · Robrief Skip to content Latest Topics Companies Funding Glossary About English English en 简体中文 zh 日本語 ja 한국어 ko Español es Français fr Deutsch de Português pt Latest Topics Companies Funding Glossary About Home / Embodied AI & Foundation Models / GPT-6.3 Astra scores 96 on one robot-arm test and 1.7% on another Embodied AI & Foundation Models GPT-6.3 Astra scores 96 on one robot-arm test and 1.7% on another OpenAI's Dec. 11 model set a record on Artificial Analysis's AA-Robotics and became the first to pass any trial of Robocurve's Six Easy Tasks: 2 of 120, both capping a bottle. The tests disagree because one grades simple moves with partial credit and the other grades contact-heavy chores pass or fail in six minutes. Robrief Newsroom Dec 11, 2026 · 2 min read · Sources verified Share OpenAI's GPT-6.3 Astra, released on Dec. 11, posted two robot scores within a day. On Artificial Analysis's AA-Robotics v0.1 it scored 96 , the highest the test has recorded and 17 points above GPT-6.2 Astra. On Robocurve's Six Easy Tasks it passed 2 of 120 trials, or 1.7% , Robocurve said on Dec. 12. That is the first score above zero any model has posted there; GPT-6.2 Astra and Claude Fable 5.2 had each failed all 36 of their trials. The two numbers don't contradict each other. They measure different things. AA-Robotics has a "
+  },
+  {
+   "doc_id": "D021",
+   "url": "https://x.com/ArtificialAnlys/status/2131542968603668871",
+   "score": 60.302,
+   "excerpt": "Artificial Analysis on X: \"GPT-6.3 Astra scores 96 on AA-Robotics v0.1, the highest we have measured on our zero-shot research preview tasks and 17 points above GPT-6.2 Astra (79) In the 14 weeks since GPT-6 Astra launched, AA-Robotics v0.1 scores for the Astra family have increased +27 whilst tim… / X Post Log in Sign up Post Log in Sign up Artificial Analysis on X: \"GPT-6.3 Astra scores 96 on AA-Robotics v0.1, the highest we have measured on our zero-shot research preview tasks and 17 points above GPT-6.2 Astra (79) In the 14 weeks since GPT-6 Astra launched, AA-Robotics v0.1 scores for the Astra family have increased +27 whilst time per task has fallen from 32 to 22 minutes\" Conversation Log in or sign up for X See what’s happening and join the conversation Continue with phone Continue with Apple Continue with Google or Log in with username or email Relevant people Artificial Analysis @ ArtificialAnlys Follow Independent analysis of AI What’s happening Show more Terms · Privacy · Cookies · Accessibility · Ads Info · More © 2026 X Corp. Artificial Analysis @ArtificialAnlys GPT-6.3 Astra scores 96 on AA-Robotics v0.1, the highest we have measured on our zero-shot research preview tasks and 17 points above GPT-6.2 Astra (79) In the 14 weeks since GPT-6 Astra launched, AA-Robotics v0.1 scores for the Astra family have increased +27 whilst time per task has fallen from 32 to 22 m"
+  },
+  {
+   "doc_id": "D020",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "score": 26.512,
+   "excerpt": "Introducing GPT‑6.3 Astra | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI GPT-6.3 Astra Expanding what you can build with AI. Try GPT‑6.3 Astra (opens in a new window) Software and hardware engineering Software and hardware engineering Visual and audio intelligence Professional work Persistent mode Safety and alignment Pricing and availability We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work. It’s smarter, faster, and a better collaborator. GPT‑6.3 Astra sets a new frontier across coding, visual design, and professional work. Together, these advances unlock the ability to build things end to end that no model could before. On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Benchmark GPT-6.3 Astra Claude Opus 5.5 Claude Fable 5.2 Gemini 4 Neon Vals Index v2.3 Professional work 71.7% $15.94 68.6% $24.93 70.4% $17.93 69.8% $7.36 AA Intelligence Index v5.0.2 General capabilities 64.0 $6.13 59.1 $10.04 64.8 $26.54 61.5 $6.44 Terminal-Bench 4.1 Agentic coding 67.3% $4.40 65.8% $14.30 65.8% $49.98 61.2% $5.82 FrontierCode-AA 2.0 Agentic codi"
+  }
+ ]
+}

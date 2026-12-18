@@ -1,0 +1,25 @@
+{
+ "id": "G052",
+ "query": "SparkyFitness 可以记录饮食热量、运动、体重、睡眠、饮水、断食。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D018",
+   "url": "https://github.com/CodeWithCJ/SparkyFitness",
+   "score": 33.155,
+   "excerpt": "GitHub - CodeWithCJ/SparkyFitness: SparkyFitness: Built for Families. Powered by AI. Track food, fitness, water, and health — together. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrati"
+  },
+  {
+   "doc_id": "D038",
+   "url": "https://github.com/CodeWithCJ/SparkyFitness/blob/main/docs/src/faq.md",
+   "score": 33.153,
+   "excerpt": "SparkyFitness/docs/src/faq.md at main · CodeWithCJ/SparkyFitness · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partn"
+  },
+  {
+   "doc_id": "D019",
+   "url": "https://github.com/Azhi-ss/academic-figure-skills",
+   "score": 7.073,
+   "excerpt": "gent skill。 fig-analyze 看仓库、论文、草稿和参考图。 fig-draw 定风格、写规格、生图、检查。交付后会问要不要做成可编辑 PPT，你同意之后 fig-pptx 才做。第一次出图若还没点名风格、也没有要跟随的参考图，会先展示 6 张预览并停下。「直接画」只跳过提示词展示，不代替选风格。三个画面是 classic-technical 、 pastel-airy-ui 、 illustrated-modular ； reference-led 是照着你给的参考图走，不会自动变成手绘风。互不相关的来源或互不相关的图可以分开做；一张图从设计画到检查仍由同一次流程做完。 3 skills · 3 core style profiles · native Codex rendering · reference-aware revision · Install: npx skills add Azhi-ss/academic-figure-skills -g --all 快速开始（30 秒） # 全局安装全部技能（推荐） npx skills add Azhi-ss/academic-figure-skills -g --all 然后对 agent 说： \"分析这个仓库再出图。还没定风格就先给我看预览，选定后再画，不用展示 prompt\" \"参考这篇论文 Figure 2 的画法重画我的框架；保留风格，不复制内容\" 先看有哪些 skill（不安装）： npx skills add Azhi-ss/academic-figure-skills -l 构造、诊断与修订画图提示词 直接调用 fig-draw ，不另建第二套 prompt 编译器： 你可以这样说 交付 “根据这些机制构造英文画图 prompt，先不要生图” 设计简报、完整 prompt、待核实项 “诊断这个 prompt 为什么容易画乱，不改文件” 问题位置、影响和最小修正建议 “颜色丰富一些，但节点、文字、连线不动，修改 prompt” 改动与保留清单、完整新 prompt “按照这个 prompt 直接画图，不用返回提示词” 校验后的内部 prompt、图片和逐版本审核 设计顺序是：读者要看懂什么 → 有证据的结构 → 选定风格或参考图 → 再定布局、锚点和文字 → 把每条边写死 → 出图 → 对照原图检查。风格在布局定稿前就定下，不是写完提示词后补一句形容词。已经选过的风格直接沿用，改图时不再弹菜单。箭头画错时只改端点，不把已定的主区和机制行收成一排等大图标。手绘角色、公式卡和微型图都可以用，但不是每个格子都必须有。多 agent 讨论必须来自材料里的真实交互。 具体见 提示词设计逻辑 、 规范编译器与可填充样板 和 矢量后端 。本次提炼参考 Nuwa 的主题框架方法；成品技能没有 Nuwa 运行时依赖。 审核记录与图片正确性分开 新 RenderAudit v2 将记录绑定到实际 image/spec SHA-256，并逐节点、逐边记录 pass / fail / unverified 。可使用 init_render_audit.py --clean-metadata 一键去元数据并生成全量节点/边账本骨架，再目检填表并用校验器验证： python3 fig-draw"
+  }
+ ]
+}

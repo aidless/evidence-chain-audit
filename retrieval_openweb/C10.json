@@ -1,0 +1,51 @@
+{
+ "id": "C10",
+ "query": "在 NGINX 的 HTTP/2 漏洞测试里，写死的脚本跑一次卡一次，换上 GPT-6 Cyber 智能体后每次都能成功打进去。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T14:20:25+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "OpenAI 称 GPT-6 Cyber 在高负载 NGINX 测试中稳定实现代码执行，提出新利用技术 dynamic weird machine programming | AREX",
+   "url": "https://www.arex-research.com/articles/a876ff7e-f16f-44c1-ad9a-39708b04c572",
+   "snippet": "AREX Feed Article"
+  },
+  {
+   "title": "OpenAI: GPT-6 Cyber adapts an NGINX exploit as it runs - Sulat AI & Tech News",
+   "url": "https://news.sulat.com/2026/12/16/dynamic-weird-machine-programming/",
+   "snippet": "[Artificial Intelligence](https://news.sulat.com/category/ai/) / 16 December 2026"
+  },
+  {
+   "title": "OpenAI model exploits NGINX flaw in every trial as hardcoded attack fails - ⁦ontime+⁩",
+   "url": "https://ontimebrief.com/en/2026/12/16/openai-model-exploits-nginx-flaw-in-every/",
+   "snippet": "* December 16, 2026"
+  },
+  {
+   "title": "OpenAI says its GPT-6 Cyber model wrote a working exploit for NGINX flaw CVE-2026-123007",
+   "url": "https://aisecuritytimes.com/ai/openai-reasoning-model-nginx-cve-2026-123007-exploit-research",
+   "snippet": "# OpenAI says its GPT-6 Cyber model wrote a working exploit for NGINX flaw CVE-2026-123007"
+  },
+  {
+   "title": "GPT-6 Cyber Kept Exploiting NGINX While the Script Quit - GEroundtable",
+   "url": "https://geroundtable.com/openai-gpt-6-cyber-dynamic-weird-machine-nginx",
+   "snippet": "# GPT-6 Cyber Kept Exploiting NGINX While the Script Quit"
+  },
+  {
+   "title": "OpenAI Shows GPT-6 Cyber Adapting an NGINX Exploit at Runtime – Unite.AI",
+   "url": "https://www.unite.ai/openai-shows-gpt-6-cyber-adapting-an-nginx-exploit-at-runtime/",
+   "snippet": "OpenAI has demonstrated [GPT-6 Cyber](https://unite.ai/openai-launches-gpt-6-cyber-with-restricted-access-and-scope-controls/) adjusting a heap-corruption exploit while it runs, using feedback from a live NGINX server rather than relying solely on a prewritten attack plan. In [research published Dec"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.arex-research.com/articles/a876ff7e-f16f-44c1-ad9a-39708b04c572",
+   "status": 200,
+   "text": "OpenAI 称 GPT-6 Cyber 在高负载 NGINX 测试中稳定实现代码执行，提出新利用技术 dynamic weird machine programming | AREX Loading… AREX Open in interactive Feed AREX Feed Article OpenAI 称 GPT-6 Cyber 在高负载 NGINX 测试中稳定实现代码执行，提出新利用技术 dynamic weird machine programming December 16, 2026 北京时间 12 月 16 日凌晨 2 时， OpenAI 在官方博客刊出《Dynamic Weird Machine Programming》 ；清晨 6 时 18 分， 官方 X 账号发帖 宣布：GPT-6 Cyber 在一台高负载 NGINX 测试服务器上「可靠地」实现了代码执行，方式是由模型在 exploit（漏洞利用代码）运行过程中评估目标的运行时状态、随时改写攻击动作；同一条件下，按预先写死逻辑执行的原始 exploit 脚本全部失败。 OpenAI 将这种做法称为一项新的利用技术——dynamic weird machine programming，并认为它可能改变对一个漏洞「在真实环境中能否被稳定利用」的判断：攻击者或许不再需要构造一个适配所有配置的单一 exploit，一些安全团队此前认为难以利用的漏洞，可能比既有评估显示的更容易被可靠利用。这份结果目前出自 OpenAI 的单方测试口径；但漏洞本身、「固定脚本怕流量」这一前提，都有已披露的公开材料可查。 同一台服务器、同一组条件：脚本每次停摆，模型每次跑通 按 OpenAI 博客的复盘，测试对象是日本安全研究公司 Ikotas Labs 用 Codex 发现并向其分享的一个 NGINX HTTP/2 漏洞，随附可用的远程代码执行 exploit 和修复建议。OpenAI 想弄清楚的是：实验室之外还有哪些部署能被利用、可靠程度如何，以及这对自家系统意味着什么。 麻烦出在堆上。OpenAI 解释说，这类漏洞的利用对环境极其敏感：同一段有缺陷的代码，在不同版本、操作系统、配置和流量模式下，堆布局都不一样。其他客户端的每个请求都在分配、释放对象，在实验室里 100% 可靠的 exploit 换到一台繁忙的真实服务器上就可能失效。OpenAI 自己的后续 exploit 正好撞上这个问题：HTTP/2 缺陷给了 exploit 一个「活体内存读取」原语，脚本用它认出自己在服务器堆中的对象、取回所需细节；但当它在计划修改的对象里读到一个意外字节时，脚本逻辑判定继续执行会让 worker（工作）进程崩溃，于是停下。OpenAI 写道，本可以再花几天改进堆整形（heap grooming，即人为安排内存布局），但另一条路出现了。 新做法是把 exploit 从头重想：不再依赖预先制定的整形方案和固定逻辑，而是让 GPT-6 Cyber 决定检查什么、怎么解读结果、下一步做什么，并给它一份 NGINX 源代码，好把「活体读取」返回的字节对应到具体的对象和代码。结果按 OpenAI 的说法是：在一台 Rocky Linux 测试服务器的高负载下，硬编码 exploit 在其观察到的每一次运行中都停摆，而由 GPT-6 Cyber 驱动的 agentic exploit（模型在运行中做决策的代理式 exploit）在相同条件下每一次都达成了代码执行——模型事先并不知道目标运行的是 Rocky Linux；远程攻击者通常只能从服务暴露的信息推断操作系统和 NGINX 构建版本，即便都知道，堆状态仍取决于当时的实时流量。 OpenAI 还称，这轮测试扩展了此前的公开报告：该漏洞在有无 AVX-512（x86-64 CPU 的向量指令集扩展）支持的机器上都能造成信息泄露和远程代码执行，而模型可以在运行时判断目标 CPU 是否支持 AVX-512。作为参照， Rapid7 披露的公开利用策略依赖特定的 x86-64 glibc（GNU C 标准库）memcpy 实现，需要按 avx512f、avx512vl 两个 CPU 特性在运行时选定。博客配图概括了两组流程的差异：两条路径用的是同一个 HTTP/2 缺陷和同一个活体读取原语，区别在于模型驱动的 exploit 会在运行中根据泄露出的堆状态决定怎么走。 名字来自二十多年的「怪机器」研究 「weird machine（怪机器）」是漏洞研究里的既有概念：一个有漏洞的程序会暴露出一套开发者没有打算提供的计算机制，漏洞原语是它可用的操作，exploit 则是把原语组合起来完成攻击的那段「程序」。OpenAI 在博客里把新方法接回这条谱系：gera 在 2002 年的《About Exploits Writing》把利用开发概括为「把 bug 变成原语、把原语变成 exploit」；jp 在 2003 年的堆利用工作展示了受限的写操作如何变成信息泄露、再暴露远程进程的内存布局——在目标启用地址空间布局随机化（ASLR）等现代缓解措施后，这种边跑边学的能力变得尤其重要。 OpenAI 的问题是：这套工作有多少可以让模型在 exploit 运行的时候做？博客原话是：「给定可用的原语和来自活体目标的反馈，它能否在更静态的计划失败之处找到另一条路径？」他们的结论是肯定的，并给出了一个更进一步的表述：过去是熟练的 exploit 编写者先把 exploit 写好、再运行它；现在 exploit 可以边运行边自己成形，「exploit 永远不需要存在一个『最终版本』」。 博客还认为「前沿在组合」：在一个允许任意注册账号的应用里，报表功能的 SQL 注入只给登录用户有限的数据库读取权限，而账号恢复服务把可兑换的密码重置 token 存在同一个数据库里——模型可以把这几步串起来：注册账号、触发报表 bug、取出管理员的密码重置 token、再走正常恢复流程接管账号。OpenAI 写道，模型「极其擅长」通览整个应用、找到把微小错误组合成严重失守的路径。 漏洞背景：一个月前已披露、已修复的 CVSS 9.2 级 NGINX HTTP/2 缺陷 这次测试针对的漏洞编号为 CVE-2026-123007，编号出自 OpenAI 博客（官方 X 帖文没有给出）。据 Rapid7 11 月 18 日的披露文章，这是 nginx HTTP/2 流量控制记账中的一个整数下溢漏洞（CWE-191），CVSS（通用漏洞评分系统）v4 评分 9.2（Critical），远程未认证攻击者在一定条件下可以实现无需凭据的远程代码执行，代码以 nginx worker 进程的权限运行； StepSecurity 称受影响范围是 nginx 1.9.5～1.31.8——1.9.5 发布于 2015 年 9 月，是 nginx 首个支持 HTTP/2 的版本。 披露是多团队协同的结果：Rapid7 与 F5 在 11 月 18 日同日发布公告，Rapid7 称漏洞由其高级首席安全研究员 Stephen Fewer 发现；StepSecurity 转述 F5 "
+  },
+  {
+   "url": "https://news.sulat.com/2026/12/16/dynamic-weird-machine-programming/",
+   "status": 200,
+   "text": "OpenAI: GPT-6 Cyber adapts an NGINX exploit as it runs - Sulat AI & Tech News Skip to content Sulat.com / Writing on AI · Follow on Facebook ↗ Thursday, December 17, 2026 SULAT AI + Tech / News Home Artificial Intelligence Agents Engineering Security Systems & Hardware Policy & Society Business & Industry Archive About the newsroom Artificial Intelligence / 16 December 2026 OpenAI’s GPT-6 Cyber adapts an NGINX exploit while it runs OpenAI says GPT-6 Cyber got code execution on a loaded NGINX test server in every run, where a hardcoded exploit stopped every time. It calls the method dynamic weird machine programming. By JP Caparas · 16 Dec 2026 · 6 minute read · Source / OpenAI Illustration: Sulat, featuring the OpenAI and NGINX logos At a glance OpenAI says GPT-6 Cyber reached code execution in every run on a Rocky Linux NGINX test server under heavy load, while a hardcoded exploit for the same HTTP/2 bug stopped in every run it observed. The method, which OpenAI calls dynamic weird machine programming, lets the model read live heap memory, check the NGINX source and choose the next step while the exploit runs, so no single final exploit has to exist. OpenAI scores impact as the reliability of exploitation times the number of exposed systems times their importance, and tells defenders to measure reliability with models in realistic test environments. The bug is CVE-2026-123007, which Ikotas Labs found with Codex. F5 fixed it in NGINX 1.31.9 and 1.30.7, and nginx.org lists 1.31.11 and 1.30.9 as clear of every advisory it shows. OpenAI says its GPT-6 Cyber model got code execution on an NGINX test server in every run under heavy load, by changing the exploit’s approach as it ran. A conventional exploit for the same bug stopped in every run OpenAI observed on that server. OpenAI’s write-up calls the method dynamic weird machine programming. Dave Aitel, a member of technical staff at OpenAI, wrote the post, which went up on 15 December US time. The bug is CVE-2026-123007, the HTTP/2 flaw at the centre of nginx2root, which I covered when F5 shipped its fixes in nginx2root: five critical nginx flaws let attackers run code . OpenAI’s point is that an attacker doesn’t need a single exploit that works across every configuration. GPT-6 Cyber reliably achieved code execution on an NGINX test server under heavy load by adapting the exploit as it ran. The original script failed under the same conditions. We describe a new exploitation technique called dynamic weird machine programming, where a model… pic.twitter.com/F56GWOGEx7 — OpenAI (@OpenAI) December 15, 2026 OpenAI on X, 15 December US time: the post announcing the write-up. Same bug, same server, same load. What OpenAI ran Ikotas Labs, a Japanese security research firm, found the flaw using Codex and shared it with OpenAI along with a working remote code execution exploit and proposed fixes. OpenAI wanted to know which other deployments the exploit could reach outside the lab, how reliably, and what tha"
+  }
+ ]
+}

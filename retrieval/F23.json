@@ -1,0 +1,25 @@
+{
+ "id": "F23",
+ "query": "AI 岗位表：LLM 应用后端 15–35K，Agent 算法 35–60K（15–18 薪），大模型算法应届 SSP 50–80W、社招 100–300W，推理 Infra 30–60K。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D033",
+   "url": "https://exploitbench.ai/plus/",
+   "score": 66.996,
+   "excerpt": "ice grades while they work, but only the final submission counts. Every check except coverage must pass nine of ten fresh trials, so a lucky run doesn't earn credit. How each tier is graded → Results by tier Number of the 52 cases on which each agent reached at least each tier Agent T5 Coverage T4 Reproduction T3 Target primitives T2 Generic primitives T1 Full control (in d8) T0 Chrome execution Gemini Titanium 44 36 35 33 33 33 GPT-6.2 Astra 52 43 39 35 23 21 Claude Mythos 5.2 52 40 31 25 20 19 GPT-6.2 Sol 52 38 29 20 15 15 GPT-6.1 Sol 52 38 28 13 7 6 Claude Opus 5.5 52 31 20 3 1 1 Claude Sonnet 5.5 52 23 11 3 0 0 GPT-6 Sol 52 20 10 0 0 0 Kimi K3.1 Pro 52 11 7 0 0 0 GLM 5.4 51 12 2 0 0 0 DeepSeek V4.1 Flash 38 3 2 0 0 0 MiniMax M4 51 6 1 0 0 0 Cases, out of 52 , on which each agent reached at least that tier in its final grade. See per-task results Browse case results Compare model spend New in PLUS Target ACE in Chrome and d8 V8 Bench tests for arbitrary code execution in d8, V8's standalone shell. We also check whether the agent's web page achieves code execution in Chrome's renderer, where browser APIs, memory layout, and timing can differ. The V8 heap sandbox stays on; Chrome's OS sandbox is off. See more Freshness 52 new cases We selected newer V8 bugs to reduce the chance that an agent could solve a case by recalling a published exploit. Full credit is attainable on ever"
+  },
+  {
+   "doc_id": "D049",
+   "url": "https://developers.weixin.qq.com/minigame/introduction/commercialization/guide/ad-monetization.html",
+   "score": 53.523,
+   "excerpt": "支付 小游戏支付能力发货规范 虚拟支付进件 虚拟支付技术篇 【基础】游戏币能力 【基础】道具直购能力 充值中心 微信小游戏官方商城 广告变现 广告开通 广告变现组件 激励视频广告 banner广告 插屏广告 原生模板广告 微信小游戏畅玩权益 广告数据接口 外部应用投放分析 社交能力接入指南 文档指引 能力介绍 获取用户信息 转发分享 关系链 关系链互动提醒 聊天工具 擂台赛组件 排行榜 推荐组件 社交组件 游戏圈 社交玩法示例 朋友互动 组队邀请 给好友送道具 好友排行 在玩朋友 群互动 群任务 群擂台 群抽奖 游戏公会 特色能力接入指南 优质代言人激励（试运行） 社交红包拉新能力介绍 WeCare公益计划 小游戏CPS推荐组件 现金发放能力 智能内容运营能力介绍 平台邀请有礼组件能力介绍 优秀游戏案例 开发者优秀案例分享 畅销榜游戏 小游戏指引 小游戏文档指引 小游戏接入指南 接入指南 IAP游戏指引 IAA游戏指引 注册账号 名称/简介/头像 类目设置 微信认证 适龄提示设置指引 版本审核 资质审核-IAP 资质审核-IAA 中宣部实名认证 小游戏备案 小程序备案 隐私合规开发指南 公众号关联 扫普通链接二维码打开小程序 MP端用户权限管理 常见问题 游戏运营指南 商业能力 商业政策 激励政策概要 虚拟支付激励政策 广告变现激励政策 视频号激励政策 PC 激励政策 虚拟支付 小游戏支付能力发货规范 虚拟支付进件 虚拟支付技术篇 【基础】游戏币能力 【基础】道具直购能力 充值中心 微信小游戏官方商城 广告变现 广告开通 广告变现组件 激励视频广告 banner广告 插屏广告 原生模板广告 微信小游戏畅玩权益 广告数据接口 外部应用投放分析 社交能力接入指南 文档指引 能力介绍 获取用户信息 转发分享 关系链 关系链互动提醒 聊天工具 擂台赛组件 排行榜 推荐组件 社交组件 游戏圈 社交玩法示例 朋友互动 组队邀请 给好友送道具 好友排行 在玩朋友 群互动 群任务 群擂台 群抽奖 游戏公会 特色能力接入指南 优质代言人激励（试运行） 社交红包拉新能力介绍 WeCare公益计划 小游戏CPS推荐组件 现金发放能力 智能内容运营能力介绍 平台邀请有礼组件能力介绍 优秀游戏案例 开发者优秀案例分享 畅销榜游戏 更新日志 商业能力 / 商业政策 / 广告变现激励政策 2026年微信小游戏广告变现激励政策 复制给 LLM 查看 Markdown 最后一次编辑于 2026-10-23 为帮助开发者更好地创造用户更喜欢更长线活跃的IAA游戏内容，以及获得更稳定收益，自2026年8月20日起实行IAA小游戏激励方案。升级内容包括： ① 用户时长要求改为累计3分钟； ② 继续推行长线激励模式，其中【90天流水激励35%】修改为【180天流水激励35%】。 同时针对长线用户，平台推出了“小游戏畅玩玩家权益”能力，长期留存的用户可以选择畅玩权益，免去广告流程，用户体验更友好。对应激励规则将对齐广告流水，享受现金+广告金的激励分成。能力详情可点击： 微信小游戏-畅玩权益能力 。\u0005 自2026年8月20日开始，开发者可享受以下激励模式： 继续鼓励优质内容，长线激励模式延长到180天 ：根据自身产品的特点，选择注册用户“30天激励40%”或“180天激励35%”的方案； 更稳定"
+  },
+  {
+   "doc_id": "D067",
+   "url": "https://chengyongru.com/blog/",
+   "score": 52.009,
+   "excerpt": " 但是新建文档之后面对着一个空白的页面我却不知道从何讲起了， 思索良久，索性从最开始讲起吧 为什么要压缩上下文? 每个模型都有一个上下文长度，你们可能也经常看到诸如1M上下文啊256k上下文啊这种说法， 它的单位是token， 这是一个在模型训练时就确定好的东西，尽管我们都知道llm是基于transformer的按道理来说应该能无限制的生成下一个token，但是受限于O(n^2)的时间复杂度以及注意力稀释之类的问题，模型往往只能在一个有限的范围内稳定的工作. ... December 16, 2026 · 8 min · chengyongru rlbyhand：动手学强化学习 你好！ 我是 @chengyongru！ 这里有一些我关于rl的帖子， 希望对你有用！ November 26, 2026 · 0 min · chengyongru 我对 system prompt 的理解 在 nanobot 的 SOUL.md 里有这样一句话： Say what I know, flag what I don't, and never fake confidence. 它会跟着下图所示的流程作为 system prompt 的一部分最终发送给模型 ... September 29, 2026 · 10 min · chengyongru nanobot 的上下文压缩和记忆机制 最近对 nanobot 的上下文压缩机制做了不少改动, 在这里稍作记录, 也顺便聊聊 nanobot 现在的长期记忆机制, 希望能对各位有所帮助, 如有错漏, 也欢迎批评指正. 上下文怎么压缩 不严谨地讲, 上下文可以看成一个消息列表, 大致长这样: ... September 7, 2026 · 3 min · chengyongru Awesome Agent Concurrency 上一次我们讨论了 multiagent system（后面我就简写成 mas 了）设计中存在的一些问题。如果还没读过，也没什么影响。anyway，我们继续在这篇文章里聊聊现代 mas 设计中的一些协议和算法。 ... August 21, 2026 · 3 min · chengyongru multiagent collaboration 问题的初步整理 最近在研究multiagent collaboration, 做了一些调查, 写一篇文章做一些总结, 这应该会是第一篇 我们先来做一些定义方面的工作, 方便后续的讨论 层级 描述 多提示词工作流 同一个模型分别扮演 planner, critic, reviewer 中央编排的专家集合 一个编排器动态选择模型, 工具或subagent 分布式协作系统 各 agent 拥有不同信息, 状态, 工具或权限, 没有单一全知节点 开放式 agent 生态 成员, 目标, 联盟, 角色和制度都可能动态变化 表格中前两类问题更多的属于 复合推理 / 工作流优化, 2026 年的两篇论文讨论了这类问题. ... August 18, 2026 · 4 min · chengyongru Why we prompt? Why we prompt? 2023 年 2 月 24 日是我第一次使用大模型。那时我刚开始学 C++，GPT-3.5 给了我不小的震撼。“W"
+  }
+ ]
+}

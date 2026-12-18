@@ -1,0 +1,25 @@
+{
+ "id": "G040",
+ "query": "动作搜索：9,000 条候选序列→0 条（Direct 模式）。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D012",
+   "url": "http://zju3dv.github.io/INTACT-JEPA",
+   "score": 31.953,
+   "excerpt": "nt intent families and their action families survives direct readout. Results One epoch makes broad action search optional. Task-specific INTACT is trained end to end for one full-data epoch. Direct evaluates no candidate sequence and makes no terminal latent-cost call. Guarded A keeps the coherent Direct plan as its center and verifies only a small local neighborhood. Task Direct · 0 Guarded A · 384 Published LeWM PushT 87.44 ± 1.26 91.56 ± 0.69 96.0 ± 4.0 Cube 100.00 ± 0.00 99.67 ± 0.33 74.0 ± 3.0 Reacher 97.33 ± 0.00 97.56 ± 0.51 86.0 ± 5.0 TwoRoom 97.67 ± 1.20 97.56 ± 1.26 87.0 ± 2.5 Macro 95.61 ± 0.59 96.58 ± 0.44 85.75 INTACT values average three independently trained models per task, each evaluated with three 100-episode seeds. Published LeWM retains its own 10-epoch CEM protocol and is landscape context rather than a paired significance control. Search-free control Controller first, search second. One epoch turns a latent goal into a coherent action plan. Search becomes a small local verifier, not the controller itself. 01 Control interface comparison Task-specific checkpoints · published LeWM uses CEM Published LeWM · CEM INTACT Direct INTACT Guarded A 100 75 50 25 0 96.0 87.4 +4.1 91.6 PushT 74.0 100 −0.3 99.7 Cube 86.0 97.3 +0.2 97.6 Reacher 87.0 97.7 −0.1 97.6 TwoRoom 02 Verify locally Same PushT goal-displacement checkpoints 0 → 384 → 9,000 candidate sequences per "
+  },
+  {
+   "doc_id": "D013",
+   "url": "https://github.com/RoboParty/INTACT-JEPA",
+   "score": 19.93,
+   "excerpt": "oboParty Lab † Corresponding authors Why INTACT? · Method Notes · Audited Results · Reproducibility · 中文 Project Film Watch the 61.9-second project film in 1080p · Download the share edition with project QR · Open the interactive project page A strong representation keeps the information that matters intact. INTACT does exactly that, turning LeWM into a stronger world model. Why INTACT? We introduce INTACT ( IN tent-To- ACT ion), an end-to-end JEPA that turns action-labeled, reward-free trajectories into a deployable intent-to-action interface. The name captures both the structure we impose and the information we preserve: Isomorphic between predictor graphs. Local and goal motion-intent calls use the same four-slot input grammar and the same parameters. Isomorphic between supported families. Local and goal intent families correspond through the action-law semantics induced by that shared predictor, not through pointwise latent equality. Intact from RGB evidence to latent intent. End-to-end action gradients retain action-effective visual information while suppressing nuisance that is unrelated to motion intent. Intact from intent families to action-law families. The shared predictor preserves the supported family correspondence all the way to direct action readout. TL;DR Forward world models answer \"what will happen if I execute this action?\" Yet deployment asks the inverse que"
+  },
+  {
+   "doc_id": "D026",
+   "url": "https://gittrend.io/repo/yisubox/gamge",
+   "score": 15.756,
+   "excerpt": "t day · Dec 3 #22,512 across all languages Daily stars · last 30 days Nov 18 Dec 2 Dec 17 7 days + 445 64 a day · + 21 forks 30 days + 1.0k 34 a day · + 62 forks 90 days + 2.0k 23 a day · + 123 forks gamge gained 1.0k stars in the last 30 days, about 34 a day , and now has 2.9k . It is about 2 years old and has averaged roughly 1.6k stars a year. It ranks # 22,512 by stars across all repositories on GitTrend. It crossed 1.0k stars on Oct 12, 2026 and crossed 2.5k stars on Dec 13, 2026 . GitTrend daily lists Trending Record Trending today 112 days on trending #77 best · Dec 3, 2026 Jun 6, 2026 first appearance Today on the list today gamge has appeared on GitTrend's daily trending lists on 112 days since Jun 6, 2026, peaking at #77 on Dec 3, 2026. It is on the list today (exploding). Last 30 days Nov 17 Dec 16 Exploding Rising Trending Stable No activity See today's trending repositories → Guide to gamge Overview A markdown file that lists free adult game and resource websites. Each entry contains a name, URL, and brief description. The list is curated and updated regularly. It focuses on providing free access to adult content. Key Features Comprehensive list of free adult game sites. Direct URLs and concise descriptions. Provides passwords for protected downloads. Covers Galgame, ACG, and adult games. Regularly updated with new entries. Simple markdown table, easy to read. How "
+  }
+ ]
+}

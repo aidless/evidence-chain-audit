@@ -1,0 +1,25 @@
+{
+ "id": "G090",
+ "query": "普通笔记本 / 8GB 显存就能丝滑跑。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D036",
+   "url": "https://github.com/gyf2026/zhao-yang-mao",
+   "score": 4.287,
+   "excerpt": "、不领券、不加购、不发帖、不填任何表单——只把链接和结论给你，动手的是你自己。 不碰你的账号密码。 需要登录的站点（X、LINUX DO）由你在浏览器窗口里自己扫码或输验证码，技能只在登录成功后留一份 cookie 用于下次免登，密码从头到尾不经手。 不刷屏。 什么值得买一页 20 条，全推等于没推。技能里写死了五道闸——门槛 → 新鲜度（超 12 小时不推）→ 同款合并 → 打分排序 → 限额（一轮最多 3 条、单品类最多 2 条）。顺序和权重都固定，同样的输入必得同样的输出。 不吹牛。 抓到的是被验证码拦了、还是真没货，它会分开报。 绝不把\"没抓到\"说成\"今天没有好价\" 。 名字是怎么来的 仓库名只能是 ASCII，所以英文标识用 zhao-yang-mao （就是「找羊毛」的拼音），页面标题和文档里一律叫 找羊毛 。 三种用法 模式 怎么触发 它会做什么 一次性找最佳优惠 直接说\"帮我找 XX 的好价 / 看看 XX 现在买划不划算\" 多站搜索 + 历史价核对 + 券后到手价，给带链接的结论 关注清单巡查 说\"扫一轮\" 读 watchlist.md ，逐品类搜，命中即报 定时巡检 挂个定时任务 走完整流程，只输出推送正文；没货就一个字不发 门槛是硬的 ，判的不是\"便不便宜\"，而是**\"这一单对这个商品而言，是不是此刻的最优解\"**： 关注清单命中且价格到位 ：到你的目标价，或不高于历史最低价 历史最优 ：明确标注\"历史低价 / 绝对值 / 新低\"且省得够（省 ≥50% 或单件 ≥100 元），或核对过历史价格曲线确认是最低 大幅让利 ：券后比常卖价省 ≥50%，且不靠凑单、拉人、开会员才成立 错价 / bug 价 ：标价与商品明显不符——罕见，但遇到必抓 凑单才省几十块的、纸巾零食小额捡漏的、券后 1–10 元的、票数 <20 的新爆料—— 一律不推 。 \"最佳\"要经得起追问 ：报的时候得说清比什么价最优（历史最低？全网最低？比常卖价低多少）、凭什么这么说（页面标注 / 历史价格曲线 / 台账里记的价）。 说不出比较基准的\"便宜\"，不算好价。 即使有好几条都过了门槛，也不是全推： 一轮最多 3 条、单品类最多 2 条 ，按「关注清单 > 确证最低价 > 错价 > 省额 > 新低标注 > 值率」排序，发布超过 12 小时的不进候选。这部分由 scripts/pick.py 执行，同输入必得同输出。 它扫的不是一个频道 很多人以为看「精选」就够了。实测不是： 精选只是全部好价的人工子集 。同一时刻对比，首页 65%、排行榜 78% 的条目在精选里根本找不到，商城页和海淘页更是 100% 不重合。 所以主力源是 faxian.smzdm.com （全部好价，默认最新、可翻页、可按品类筛），精选用来看值 / 不值票数做质量旁证，白菜、优惠券、海淘、商城页按需补。 盯着一个子集，等于漏掉三分之二。 定时巡检前，先满足这三个条件 开着定时任务却什么都没收到？九成是下面三条里断了一条。 任务不会报错，它会静默跳过。 1. 电脑不能关机、不能睡眠 一旦休眠，这一轮扫描就不会执行 ——睡眠时进程冻结、网络断开，浏览器和脚本都起不来，而且 不会醒来补跑 ，只是白白错过这一轮。不是\"晚点再扫\"，是这一轮直接没了。 系统 必做设置 macOS 插电源、别合盖（ 笔记本"
+  },
+  {
+   "doc_id": "D030",
+   "url": "https://juejin.cn/post/7715369397736538121",
+   "score": 3.516,
+   "excerpt": "今日 GitHub 最热开源：mattpocock/skills，33.9 万星的 AI 编程技能包，让 Agent 按真工程师的方法干活 - 掘金 首页 沸点 课程 APP AI用量 作品广场 搜索历史 清空 创作者中心 写文章 发沸点 写笔记 写代码 草稿箱 创作灵感 查看更多 登录 注册 今日 GitHub 最热开源：mattpocock/skills，33.9 万星的 AI 编程技能包，让 Agent 按真工程师的方法干活 Yangpo 2026-12-05 81 阅读6分钟 一句话讲清：mattpocock/skills 是 Matt Pocock 每天真实在用的那套 AI 编程助手技能合集——不是帮你“vibe coding”的魔法提示词，而是把几十年软件工程经验压缩成 27 个小而可组合的技能，让 Claude Code、Codex、Copilot、Gemini CLI 这些 Agent 在动手之前先对齐需求、写代码时有反馈回路、做完之后还能保持架构不腐烂。 项目：mattpocock / skills；仓库： github.com/mattpocock/… ；2026 年 12 月 5 日 GitHub Trending 日榜第 1 位；总 star 339,576，fork 28,706；当日新增 694 star；作者 Matt Pocock（TypeScript 教学作者，aihero.dev），MIT 协议；仓库创建于 2026 年 2 月 3 日，现有 590 次提交、10 个 Release。 先看数字：不到一年冲到 33.9 万星 这个仓库 2026 年 2 月 3 日才创建，到今天不到十个月，总 star 已经 339,576，fork 28,706，watcher 1,716。今天一天又涨了 694 star，登顶 GitHub Trending 日榜第一。 这个量级说明一件事：AI 编程助手已经进了大量开发者的日常工作流，但大家共同的痛点不是“AI 会不会写代码”，而是“AI 写出来的东西能不能用、好不好改”。这个项目火，正是因为它直面了这四个失败模式——作者在 README 里原话说，这些技能就是为了修他在 Claude Code、Codex 等 Agent 上反复看到的毛病。 它解决的四个真问题 第一，Agent 没理解你要什么。 软件开发最常见的失败就是需求错位，你以为对方懂了，做出来才发现完全不是那回事，AI 时代也一样。解法是开工前先“拷问”一轮： /grill-me 会就你的计划追问到底，直到设计树的每个分支都敲定； /grill-with-docs 在此基础上还会顺手帮你建领域模型、写进术语表和架构决策记录（ADR）。作者说，这是他最受欢迎的技能，每次改动前都值得用一次。 第二，Agent 话太多、术语对不上。 刚进项目的 Agent 不懂你们的行话，20 个词才能说清 1 个词的意思。解法是建立一套共享语言：项目里的 GLOSSARY.md 把啰嗦表述统一成术语。好处不只是读起来顺——变量、函数、文件命名随之统一，代码库更好导航，Agent 思考花的 token 也更少。 第三，代码跑不起来。 对齐了需求，写出的代码还是可能是坏的，根源是缺少反馈回路：没有静态类型、浏览器验证和自动化测试，Agent"
+  },
+  {
+   "doc_id": "D010",
+   "url": "https://github.com/findscripter/everything-skills/blob/main/01-documents/citation-management/SKILL.md",
+   "score": 2.459,
+   "excerpt": "4 loc) · 7.9 KB Raw Copy raw file Download raw file Outline Edit and raw actions name citation-management title 研究写作引文系统化管理 description 当撰写论文/学位论文需要系统管理参考文献时使用；做学术检索、元数据提取、引文校验并产出规范 BibTeX 与校验报告；不适用于正文叙事写作或非学术文档排版。触发词：BibTeX、DOI、引文管理、参考文献、PubMed domain 文书/writing triggers BibTeX DOI 引文管理 参考文献 文献检索 PubMed Google Scholar arXiv PMID 引文校验 去重 元数据提取 bibliography tags 文书 misc 学术写作 引文管理 bibtex 文献检索 元数据 校验 level 进阶 status stable agents claude-code codex cursor gemini-cli tools browser Zotero curl LaTeX requires related scientific-database-lookup academic-paper-writer scientific-manuscript-writing fact-checking combines_with academic-paper-writer scientific-manuscript-writing license MIT source sickn33/agentic-awesome-skills source_license MIT source_license_scope Fixed comparison scope: Sickn33: original code MIT; original writing CC-BY-4.0; specific third-party notices take precedence; file metadata MIT License. Original adaptation revision unrecorded; this scope note is not an SPDX expression. 何时使用 在研究与写作全过程中系统化管理引文时使用，典型场景： 在 Google Scholar / PubMed 检索特定主题或高被引论文 把 DOI、PMID、arXiv ID 或 URL 转换为规范 BibTeX 提取完整元数据（作者、标题、期刊、年份、卷期页码、DOI 等） 校验既有引文的准确性与完整性、检测重复条目 清洗、排序、统一格式化 .bib 文件 为论文、学位论文构建可复现的参考文献库 不该用的边界： 仅做正文叙事写作、文章结构编排（属写作类技能，本技能只管引文层） 非学术文档的普通参考链接整理、网页书签管理 需要绕过出版商付费墙获取全文（本技能只处理元数据，不抓全文） 输入标识符（DOI/PMID 等）、API 权限或成功标准缺失时，应先停下确认而非臆造 步骤 引文管理遵循五阶段流程： 检索发现：用 Google Scholar（跨学科覆盖最广）或 PubMed（生"
+  }
+ ]
+}

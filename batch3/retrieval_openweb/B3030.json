@@ -1,0 +1,51 @@
+{
+ "id": "B3030",
+ "query": "作者为优化 aleph-tx 牺牲了六个月的业余时间。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:21:19+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Bienenelfe-Mini Hands Researchers Aleph Alpha's Whole Training Pipeline in a Model With 0.65B Active Parameters | Writeble",
+   "url": "https://writeble.com/2026/12/13/aleph-alpha-bienenelfe-mini-every-training-stage/",
+   "snippet": "# Bienenelfe-Mini Hands Researchers Aleph Alpha's Whole Training Pipeline in a Model With 0.65B Active Parameters"
+  },
+  {
+   "title": "Aleph Alpha Bienenelfe-Mini: An 11.9B Open MoE With 0.65B Active and Every Checkpoint · CuriousLM",
+   "url": "https://curiouslm.com/blog/aleph-alpha-bienenelfe-mini-open-weights-moe-every-checkpoint-gguf",
+   "snippet": "# Aleph Alpha Bienenelfe-Mini: An 11\\.9B Open MoE With 0\\.65B Active and Every Checkpoint"
+  },
+  {
+   "title": "aleph(1) — texlive-binaries — Debian unstable — Debian Manpages",
+   "url": "https://manpages.debian.org/unstable/texlive-binaries/aleph.1.en.html",
+   "snippet": "|ALEPH(1) |General Commands Manual |ALEPH(1) |"
+  },
+  {
+   "title": "Aleph Alpha 开源 Bienenelfe-Mini：11.9B 总参仅激活 0.65B 的单卡 MoE 模型｜觉醒AI知识库",
+   "url": "https://www.jxxy.net/ai/articles/marktechpost-aleph-alpha-bienenelfe-mini-11-9b-moe-0-65b-active-2026-12-13/",
+   "snippet": "# Aleph Alpha 开源 Bienenelfe-Mini：11.9B 总参仅激活 0.65B 的单卡 MoE 模型"
+  },
+  {
+   "title": "Bienenelfe-Mini: 11.9B MoE Model for Efficient AI — Analytics Digest",
+   "url": "https://analyticsdigest.com/articles/aleph-alpha-ships-bienenelfe-mini-11-9b-param-moe-under-apache-2-0",
+   "snippet": "[ML in Production](https://analyticsdigest.com/categories/ml-production) · 4min read"
+  },
+  {
+   "title": "GitHub - AbstractEyes/alephllm: Home for the colab-friendly alephllm structure meant to train and continue training on the system, the experts, and the expansions. · GitHub",
+   "url": "https://github.com/AbstractEyes/alephllm",
+   "snippet": "# AbstractEyes/alephllm"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://writeble.com/2026/12/13/aleph-alpha-bienenelfe-mini-every-training-stage/",
+   "status": 200,
+   "text": "Bienenelfe-Mini Hands Researchers Aleph Alpha's Whole Training Pipeline in a Model With 0.65B Active Parameters | Writeble Skip to main content menu Writeble search bolt Latest deployed_code Opensource smart_toy AI Agents graphic_eq Voice AI rocket_launch Startups widgets Products security Cyber Security Writeble close Desks deployed_code Opensource smart_toy AI Agents graphic_eq Voice AI rocket_launch Startups widgets Products security Cyber Security Explore bolt Latest News search Search info About rss_feed RSS Feed Home / Opensource / Bienenelfe-Mini Hands Researchers Aleph Alpha's Whole Training Pipeline in a Model With 0.65B Active Parameters deployed_code Opensource news Bienenelfe-Mini Hands Researchers Aleph Alpha's Whole Training Pipeline in a Model With 0.65B Active Parameters Aleph Alpha has released Bienenelfe-Mini, an 11.9B-parameter English-German mixture-of-experts model that activates 0.65B parameters per token, under Apache 2.0 with checkpoints from pre-training, mid-training, supervised fine-tuning and reinforcement learning. The company built it as a cheap proxy for its larger Bienenelfe models and says it is for research, not production. Raj M Contributor Dec 13, 2026 · 4 min read X LinkedIn mail link Copy A long clay workbench holding seven versions of the same small bee-winged creature, from a rough lump to a finished glowing figure, each under a lifted glass dome while two clay researchers study them through magnifying lenses. Aleph Alpha has published Bienenelfe-Mini, the smallest model in its Bienenelfe family, together with a checkpoint from every stage of the training run that produced it. The English-German mixture-of-experts (MoE) model has 11.9 billion total parameters, activates 0.65 billion per token, and is available on Hugging Face under the Apache 2.0 license. Its model card gives the release date as December 12. The German company frames the release as a holiday project for researchers, “a small model to play with, train, and probe.” It is also explicit about what the model is not. “Bienenelfe-Mini is not intended for production use,” the announcement says. “For production use, we recommend Bienenelfe 1.1.” A proxy that turned out strong enough to ship Bienenelfe-Mini began as an internal tool. While developing Bienenelfe 1.0 and 1.1, Aleph Alpha used it to test pre-training and post-training recipes before running them at full scale. Its early checkpoints, from the first 3.2 trillion tokens, served as the proxy for mid-training data ablations. Post-training needed a small model that had gone through the entire pipeline, so the team kept training it, eventually to 10 trillion pre-training tokens, followed by 2 trillion tokens of mid-training and 100 billion tokens of long-context extension. The company also reports how well the proxy predicted results at scale. Across 18 supervised fine-tuning data recipes trained on both the small and full-size models, the two agreed on which of a pair of recipes was better in"
+  },
+  {
+   "url": "https://curiouslm.com/blog/aleph-alpha-bienenelfe-mini-open-weights-moe-every-checkpoint-gguf",
+   "status": 200,
+   "text": "Aleph Alpha Bienenelfe-Mini: An 11.9B Open MoE With 0.65B Active and Every Checkpoint · CuriousLM Skip to main content Curious LM About How it works Android Guides CuriousLM Blog Local AI models Aleph Alpha Bienenelfe-Mini: An 11.9B Open MoE With 0.65B Active and Every Checkpoint Aleph Alpha Bienenelfe-Mini: An 11.9B Open MoE With 0.65B Active and Every Checkpoint Bienenelfe-Mini is an open-weight mixture-of-experts model Aleph Alpha released on 12 December 2026 under Apache 2.0. It has 11.9 billion total parameters but only 0.65 billion active per token, speaks German and English, and ships with base, SFT and RL checkpoints plus official GGUF files from 5.4 GB. Aleph Alpha says it is for research, not production use. Ebenezer Don Published 13 December 2026 4 min read Share On this page A tiny-active MoE built as a research proxy Every training stage is downloadable How it scores, by Aleph Alpha's own numbers Running it on your own machine A tiny-active MoE built as a research proxy Aleph Alpha published Bienenelfe-Mini on 12 December, describing it as a capable mixture-of-experts model for research rather than a product. The model card lists 11.9 billion total parameters, of which only about 0.65 billion are active for any given token, spread across 50 MoE layers with 384 routed experts per layer, six chosen per token, and one shared expert. It handles German and English, supports tool calling and four reasoning-effort settings, and has a native context window of 262,144 tokens that Aleph Alpha says extrapolates to about a million. The point of the release is to give researchers a cheap stand-in for Aleph Alpha's larger Bienenelfe 1 models. It uses the same building blocks at a narrower width, and the company says it was trained from scratch on about 12.1 trillion tokens: 10 trillion in pre-training, 2 trillion in mid-training and 100 billion of long-context data, all drawn from the existing Bienenelfe 1 data pool. The blog is open that the proxy does not reproduce every behaviour of its bigger siblings. Every training stage is downloadable What sets the release apart is how much of the training run is public. There is a base model (an average of 20 late checkpoints), a separate SFT model, and the final model after 2,000 steps of reinforcement learning, published in FP8. The main repository also has branches holding RL checkpoints every 500 steps, plus a parallel run that added on-policy distillation from Bienenelfe 1.1, so researchers can compare how a model changes across RL with and without a teacher. Aleph Alpha reports almost no difference at the end: 65.5 overall without distillation and 65.3 with it. Everything is under Apache 2.0, though the GGUF card notes that the licence does not extend to the underlying code, architecture, parameter settings or training methods. More important for most readers, the card says the model is solely intended for research and should not be built into AI systems placed on the market or put into production; "
+  }
+ ]
+}

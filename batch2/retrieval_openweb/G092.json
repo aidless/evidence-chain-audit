@@ -1,0 +1,51 @@
+{
+ "id": "G092",
+ "query": "Loyal AI 最新开源了 Loyal 6GB。",
+ "engine": "keenable",
+ "retrieved_at": "2026-12-17T18:08:34+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Loyal 6GB",
+   "url": "https://loyal.ai/6gb",
+   "snippet": "# Loyal 6GB A 27B ternary model built for local AI and personal assistants, in one 6.16 GB download. It keeps the full 262K context, thinks before it answers and calls tools. [...] This is the first checkpoint of Loyal 6GB. We are still training it."
+  },
+  {
+   "title": "LoyalAI/loyal-6gb · Hugging Face",
+   "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+   "snippet": "# Loyal 6GB ### A 27B ternary model for local AI and personal assistants. A 6.16 GB download. **26.90B parameters · 262K context · Ternary weights · Thinking and tool calls · First checkpoint** [Download](https://huggingface.co/LoyalAI/loyal-6gb/resolve/main/loyal-6gb.gguf) · Benchmarks · Quick star"
+  },
+  {
+   "title": "Loyal AI (@loyal) on X",
+   "url": "https://x.com/loyal/status/2133032083480355182",
+   "snippet": "Today we're releasing Loyal 6GB Based on Qwen 3.8 27B, Loyal 6GB is ~9x smaller than full-precision Qwen while improving its performance on personal assistant tasks It's our smallest 27B model built to runs on devices you already own Loyal 6GB is open weight & available today under Apache 2.0. Try t"
+  },
+  {
+   "title": "Loyal AI 发布 Loyal 6GB：27B 个人助理模型压至 6.16 GB，Apache 2.0 开放权重",
+   "url": "https://arex-research.com/articles/d4be8038-4a4e-4c82-8c9a-0f4bb8f873ff",
+   "snippet": "# Loyal AI 发布 Loyal 6GB：27B 个人助理模型压至 6.16 GB，Apache 2.0 开放权重 北京时间 12 月 16 日上午 10 时 50 分（UTC 02:50），Loyal AI 在[官方 X 发布帖](https://twitter.com/loyal/status/2133032083480355182)中宣布发布 Loyal 6GB：一个基于 Qwen 3.8 27B 的开放权重个人助理模型，权重以 Apache 2.0 许可同日上线 Hugging Face 仓库 [LoyalAI/loyal-6gb](https://huggingface.co/"
+  },
+  {
+   "title": "Loyal 6GB ternary 27B model for local assistants",
+   "url": "https://aiholics.com/loyal-6gb-ternary-27b-local-assistant-model",
+   "snippet": "# A 27B model in a 6.16 GB file: Loyal 6GB beats its 16-bit base on tool tests LoyalAI's ternary Loyal 6GB shrinks a 27B Qwen-based model to a 6.16 GB file for local assistants, and its own benchmarks put it ahead of the full-size original on tool use. [...] LoyalAI has published [Loyal 6GB](https:/"
+  },
+  {
+   "title": "Loyal 6GB: A 27B Ternary Model for Local Assistants, 6.16 GB, Apache 2.0, With Its Own Benchmark Table",
+   "url": "https://explainx.ai/blog/loyal-6gb-27b-ternary-local-assistant-model-qwen3-8-apache-gguf-december-2026",
+   "snippet": "# Loyal 6GB: A 27B Ternary Model for Local Assistants, 6.16 GB, Apache 2.0, With Its Own Benchmark Table Loyal AI released Loyal 6GB, a 27B ternary model built on Qwen3.8-27B in one 6.16 GB GGUF. Benchmarks vs Bonsai 2.5 and Qwen, how to run it, and what is still unverified. [...] **Loyal AI has rel"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://loyal.ai/6gb",
+   "status": 200,
+   "text": "Loyal 6GB · Loyal AI Loyal 6GB Size Bonsai Scores Hugging Face Our models Loyal 6GB A 27B ternary model built for local AI and personal assistants, in one 6.16 GB download. It keeps the full 262K context, thinks before it answers and calls tools. The Loyal AI team 6 December 2026 Try it in Loyal Download on Hugging Face 6.16 GB one download tokenizer and chat template included 75.0 BFCL v4 Bonsai 2.5 27B reports 67.2 75.9 IFBench Bonsai 2.5 27B reports 71.0 84.2 τ³-bench Bonsai 2.5 27B reports 73.9 8.7 × smaller than the same model at 16 bits Qwen 3.8 27B at 16 bits 53.8 GB Loyal 6GB 6.16 GB Download size. Same 26.90B parameters, same 262K context. Doing a job for a customer τ-bench tests whether a model can solve a customer’s problem using the company’s tools and following its rules. Benchmark Loyal 6GB τ²-bench 82.4 τ³-bench 84.2 We rescored the original τ² conversations using the updated list of required actions and responses. For τ³, we ran the updated tasks. What it is Loyal 6GB is a 27B model with almost every weight stored as one of three values: −1, 0 or +1. That is what ternary means. A normal model keeps each weight as a 16-bit number, so the same 27B model takes 53.8 GB. Loyal 6GB takes 6.16 GB. Small is the point. It is built for local AI: a personal assistant that runs on your own computer, next to your other apps, so what you ask it stays on your machine. We built it for the work an assistant does: following your instructions, calling the right tools and seeing a job through. It keeps the full 262,144-token context, so a long thread or a big document fits in one go. It thinks before it answers, and it calls tools in the same format as Loyal. This is the first checkpoint of Loyal 6GB. We are still training it. Next to Bonsai 2.5 and Qwen 3.8 IFEval Instruction following 91.8 90.8 91.3 Loyal 6GB 6.16 GB Bonsai 2.5 27B 5.99 GB Qwen 3.8 27B 53.8 GB Higher is better IFBench Instruction following (new rules) 75.9 71.0 71.0 Loyal 6GB 6.16 GB Bonsai 2.5 27B 5.99 GB Qwen 3.8 27B 53.8 GB Higher is better τ²-bench Solving user problems 82.4 82.0 80.6 Loyal 6GB 6.16 GB Bonsai 2.5 27B 5.99 GB Qwen 3.8 27B 53.8 GB Higher is better BFCL v3 Tool calling 76.2 72.6 71.2 Loyal 6GB 6.16 GB Bonsai 2.5 27B 5.99 GB Qwen 3.8 27B 53.8 GB Higher is better BFCL v4 Tools and memory 75.0 67.2 70.8 Loyal 6GB 6.16 GB Bonsai 2.5 27B 5.99 GB Qwen 3.8 27B 53.8 GB Higher is better τ³-bench Completing tasks 84.2 73.9 72.8 Loyal 6GB 6.16 GB Bonsai 2.5 27B 5.99 GB Qwen 3.8 27B 53.8 GB Higher is better Bonsai 2.5 and Qwen 3.8 27B scores as reported in PrismML’s whitepaper . Scores Following instructions Test Loyal 6GB IFEval Rules you can check, like word counts 91.8 IFBench New kinds of rules, several at once 75.9 Calling tools Test Loyal 6GB Non-live AST Written test cases 84.4 Live Functions people submitted 78.2 Irrelevance detection Knowing when no tool fits 77.9 Multi-turn Long conversations with tools 53.0 Memory Remembering across sessions 69.3 Try it in Loyal Lo"
+  },
+  {
+   "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+   "status": 200,
+   "text": "LoyalAI/loyal-6gb · Hugging Face Hugging Face Search models, datasets, users... Ctrl K Models Datasets Spaces Buckets Docs Enterprise Pricing More Website Tasks HuggingChat Container Repos Kernels Collections Organizations Community Blog Posts Daily Papers Hardware Learn Discord Forum GitHub Solutions Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up <|image_pad|><|vision_end|>' }}\\n {%- elif 'video' in item or item.type == 'video' %}\\n {%- if is_system_content %}\\n {{- raise_exception('System message cannot contain videos.') }}\\n {%- endif %}\\n {%- if do_vision_count %}\\n {%- set video_count.value = video_count.value + 1 %}\\n {%- endif %}\\n {%- if add_vision_id %}\\n {{- 'Video ' ~ video_count.value ~ ': ' }}\\n {%- endif %}\\n {{- '<|vision_start|><|video_pad|><|vision_end|>' }}\\n {%- elif 'text' in item %}\\n {{- item.text }}\\n {%- else %}\\n {{- raise_exception('Unexpected item type in content.') }}\\n {%- endif %}\\n {%- endfor %}\\n {%- elif content is none or content is undefined %}\\n {{- '' }}\\n {%- else %}\\n {{- raise_exception('Unexpected content type.') }}\\n {%- endif %}\\n{%- endmacro %}\\n{%- if not messages %}\\n {{- raise_exception('No messages provided.') }}\\n{%- endif %}\\n{%- set reasoning_instructions = '' %}\\n{%- if enable_thinking is undefined or enable_thinking is true %}\\n {%- set resolved_reasoning_effort = reasoning_effort|default('xhigh') %}\\n {%- if resolved_reasoning_effort not in ('xhigh', 'medium', 'low') %}\\n {{- raise_exception('Unexpected reasoning effort ' ~ reasoning_effort ~ '. Supported types are xhigh (default), medium, and low.') }}\\n {%- endif %}\\n {%- if resolved_reasoning_effort == 'xhigh' %}\\n {%- set reasoning_instructions = 'Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.' %}\\n {%- elif resolved_reasoning_effort == 'low' %}\\n {%- set reasoning_instructions = 'Reasoning effort is set to low. Keep your thinking brief and focused, moving directly to the conclusion without unnecessary elaboration.' %}\\n {%- endif %}\\n{%- endif %}\\n{%- if tools and tools is iterable and tools is not mapping %}\\n {{- '<|im_start|>system\\\\n' }}\\n {%- if reasoning_instructions %}\\n {{- reasoning_instructions + '\\\\n\\\\n' }}\\n {%- endif %}\\n {{- \\\"# Tools\\\\n\\\\nYou have access to the following functions:\\\\n\\\\n<tools>\\\" }}\\n {%- for tool in tools %}\\n {{- \\\"\\\\n\\\" }}\\n {{- tool | tojson }}\\n {%- endfor %}\\n {{- \\\"\\\\n</tools>\\\" }}\\n {{- '\\\\n\\\\nIf you choose to call a function ONLY reply in the following format with NO suffix:\\\\n\\\\n<tool_call>\\\\n<function=example_function_name>\\\\n<parameter=example_parameter_1>\\\\nvalue_1\\\\n</parameter>\\\\n<parameter=example_parameter_2>\\\\nThis is the value for the second parameter\\\\nthat can span\\\\nmultiple lines\\\\n</parameter>\\\\n</function>\\\\n</tool_call>\\\\n\\\\n<IMPORTANT>\\\\nReminder"
+  }
+ ]
+}

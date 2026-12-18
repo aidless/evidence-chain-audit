@@ -1,0 +1,25 @@
+{
+ "id": "B3010",
+ "query": "只用自己的 Google Flow 会员积分创作（无需额外付费或 API key）。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D005",
+   "url": "https://github.com/ZSeven-W/craft-flow/blob/main/docs/FLOW_QUICKSTART.md",
+   "score": 74.236,
+   "excerpt": "装。不会降级。旧预览版看不到按钮时，按下方手动升级说明操作。 更新受限 0.5.3 在 GitHub API 限流时会自动改查同一仓库的发布页。缺少校验信息时会停止。请稍后再试，或按下方说明手动安装对应平台的公开版本。 长时间排队 30 分钟自动检查结束后，仍可在提交后 7 天内从原账号、原工程点「查找已生成的作品」。先核对作品和已下载的原件，不要重新提交。 已有配乐 在 Chrome 选中原对话，在音轨工坊点「查找对话里的成曲」。最后一条请求只有一首可核对的歌曲时，确认账号、标题和时长，再点「取回这首 MP3」。已有背景音乐会保留。取回无需发送新请求。 反馈问题 打开设置，点「复制诊断信息」。检查内容后自行粘贴到 Issue。剪贴板被限制时可手动复制。报告只显示上次检查的环境和状态，不含账号、密钥、路径、提示词或作品名。 取回提示 如果下载目录不可用，点「选择文件夹」选中 Chrome 实际下载位置，再点「查找已生成的作品」。若 60 秒后仍未匹配到原件，先检查工程和下载目录。已有原件可直接拖入，无需重新生成。 Mac 升级到 0.5.3 0.5.0 至 0.5.2 正式版请在「设置 → 检查更新」升级。从 0.3.6 或 0.4.x 预览版升级，请手动安装一次正式版 ZIP。旧预览版只检查预览渠道。保存工程，等生成和取回完成，将旧的 craft-flow 文件夹移到插件目录外备份，再放入新版。保留插件数据目录，勿合并文件夹。只重启 Craft Flow 的 studio 服务，重新打开面板。以后可在「设置 → 检查更新」获取 Mac 正式版。 使用提示 模型 新版 Chats 展开「所有媒体」或 All media。输入框为空时，插件会尝试切到生图或生视频。点「查看可用模型」，选择官网当前可识别的模型。查价后切换模型要重新查价。已有草稿请先自行处理。 取回 在原工程点「选择文件夹」，选择 Chrome 实际下载目录。图片、视频和音乐共用这一设置。插件不修改 Chrome。需要重置时点「恢复默认」。 后台检查 有本地工程且面板提示可以关闭时，关闭面板后仍会查收，最长到提交后 30 分钟。保留 Antigravity 插件服务和选中的 Chrome 项目页。图片和视频可点「暂停检查」。服务重启后回原工程继续，别重复生成。 进入音乐工作室 在「配音乐」点「打开 Flow Music」，或在常用 Chrome 打开 Flow Music 工作室 。看到原对话就直接点「连接当前音乐对话」。只有官网要求时才登录。若打开了其他账号，请先在正确的 Chrome 个人资料中选中原对话。 免 Key 音乐 核对账号、模型和余额，准备草稿。接受单次扣点和出歌数量未知后，点「发送一次」。保持原对话选中。只取回唯一匹配的 MP3，已有配乐时新曲存到工程音轨。中断后回原工程检查作品。 在 Antigravity 里用自己的 Google Flow 积分生图、生视频。首次在常用 Chrome 登录，之后在插件里查价、确认生成和取回作品。这条路径无需 API Key、Chrome 扩展或单独安装 Node.js。官网改版或权限受限时，可从 Google Flow 下载原件，拖入插件。 English instructions are in the “English · Mac "
+  },
+  {
+   "doc_id": "D004",
+   "url": "https://github.com/ZSeven-W/craft-flow",
+   "score": 66.573,
+   "excerpt": "GitHub - ZSeven-W/craft-flow: AI-native creative studio for Google Antigravity. Use your Google Flow credits to generate images and videos without an API key or Chrome extension. Edit layers, SVG text and timelines locally. Lyria 4 music is in preview. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Reso"
+  },
+  {
+   "doc_id": "D001",
+   "url": "https://github.com/any4ai/AnyCrawl",
+   "score": 33.041,
+   "excerpt": "dd-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} any4ai AnyCrawl Repository navigation Code Issues 6 ( 6 ) Pull requests Actions Projects Security and quality Insights More items AnyCrawl Public Sponsor Notifications You must be signed in to change notification settings Fork 378 ( 378 ) Star 3.6k ( 3.6k ) You must be signed in to star a repository About AnyCrawl 🚀: A Node.js/TypeScript crawler that turns websites into LLM-ready data and extracts structured SERP results from Google/Bing/Baidu/etc. Native multi-threading for bulk processing. anycrawl.dev Topics ai-scraping aitools crawl data html-to-markdown rag scrape scraping serp webscraper Resour"
+  }
+ ]
+}

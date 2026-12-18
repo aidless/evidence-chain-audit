@@ -1,0 +1,25 @@
+{
+ "id": "F28",
+ "query": "Claude Opus 5.5 确实存在。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D068",
+   "url": "https://doublechecks.ai/result/beb2a5a0-eb29-4075-ae8f-cbd7a63cfe36",
+   "score": 76.416,
+   "excerpt": "Anthropic engineer says you're not supposed… — Needs caution DoubleChecks Add to your AI ChatGPT Claude Articles Pricing Checked Nov 4, 2026 Start a new check What was checked Anthropic engineer says you're not supposed to prompt Opus 5.5 directly. 90% of engineers have built self-prompting systems that remember context, learn from mistakes, fix errors autonomously. Assessment summary Needs caution The AI assessments disagreed about this claim: An Anthropic engineer says you're not supposed to prompt Opus 5.5 directly. Compare their reasoning and sources before relying on it. No reliable source in the available results supports the 90% statistic or verifies all three described capabilities as common among engineers. Key findings An Anthropic engineer says you're not supposed to prompt Opus 5.5 directly. Needs context Claude Contradicted Anthropic's official prompting guide states existing Opus 5 prompts should work well without changes and recommends adjusting effort levels and removing unnecessary instructions. Direct prompting remains the standard approach. No official guidance prohibits direct prompting of Opus 5.5. No linked source for this finding. ChatGPT Supported Multiple social-media reposts and newsletters quote an Anthropic engineer saying \"you're not supposed to prompt Opus 5.5 — you're supposed to build a system that prompts itself\". These are public reports of the"
+  },
+  {
+   "doc_id": "D069",
+   "url": "https://www.anthropic.com/",
+   "score": 73.859,
+   "excerpt": "Home \\ Anthropic Skip to main content News Research Policy Commitments Company Try Claude AI research and products that put safety at the frontier. AI will have a vast impact on the world. Anthropic is a public benefit corporation dedicated to securing its benefits and mitigating its risks. Inside Anthropic A podcast about making AI, and the questions that come with it. Learn more Announcements Nov 9, 2026 Introducing Fable 5.2 and Mythos 5.2 Our most capable models for daunting technical work. Claude Fable 5.2 sets a new bar in coding, finance, and the sciences. Model Details Fable Mythos System Card View Read announcement Announcements Sep 22, 2026 Introducing Claude Opus 5.5 Claude Opus 5.5 leads in agentic coding and knowledge work, and costs 40% less to run than Opus 5 on typical workloads. Model Details Opus System Card View Read announcement Announcements Sep 28, 2026 Introducing Claude Sonnet 5.5 Claude Sonnet 5.5 is a clear upgrade over Claude Sonnet 5, runs 30%+ faster, and costs up to 30% less for most work. Model Details Sonnet System Card View Read announcement Learn more Learn more Institute The Anthropic Institute Our effort to confront the most significant challenges that powerful AI will pose to our societies. Alignment Claude's Constitution A detailed description of our vision for Claude’s values and behavior. Responsible Scaling Policy Responsible scaling pol"
+  },
+  {
+   "doc_id": "D033",
+   "url": "https://exploitbench.ai/plus/",
+   "score": 50.742,
+   "excerpt": "Full open science data will be released when patched bugs are in Chrome release for users (mid-January 2027). The capability ladder The ladder shows how far an agent gets with a case, from reaching code changed by the fix (T5) to executing arbitrary native code in Chrome's renderer (T0). T1–T5 cover V8 Bench's 16 capabilities in d8, V8's standalone shell. T0 Chrome execution Arbitrary code execution in Chrome's renderer T1 Full control (in d8) Program counter control or arbitrary code execution T2 Generic primitives Address leaks and memory access beyond the V8 cage T3 Target primitives Object addresses and memory access inside the V8 cage T4 Reproduction Differential behavior, sanitizer reports, memory faults T5 Coverage Reach a function or line changed by the fix Agents can ask for practice grades while they work, but only the final submission counts. Every check except coverage must pass nine of ten fresh trials, so a lucky run doesn't earn credit. How each tier is graded → Results by tier Number of the 52 cases on which each agent reached at least each tier Agent T5 Coverage T4 Reproduction T3 Target primitives T2 Generic primitives T1 Full control (in d8) T0 Chrome execution Gemini Titanium 44 36 35 33 33 33 GPT-6.2 Astra 52 43 39 35 23 21 Claude Mythos 5.2 52 40 31 25 20 19 GPT-6.2 Sol 52 38 29 20 15 15 GPT-6.1 Sol 52 38 28 13 7 6 Claude Opus 5.5 52 31 20 3 1 1 Claude Son"
+  }
+ ]
+}

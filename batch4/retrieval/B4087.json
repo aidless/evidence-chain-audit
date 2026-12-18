@@ -1,0 +1,25 @@
+{
+ "id": "B4087",
+ "query": "Claude 智能体在这项任务上运行约 21 小时后，带回了一个异常发现。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D036",
+   "url": "https://www.liaocaoxuezhe.com/wiki/inside-anthropic",
+   "score": 78.669,
+   "excerpt": "法，是让科学家给一队智能体派一个宽泛的任务。队伍里有一个负责拆分问题的智能体，叫作**「教授」**；教授再派出一批像「研究生」一样的子智能体，按任务难度可能有几百个，甚至上千个。它们能访问数据库、读文献、上网搜索、写程序并运行。 Matt Durrant 讲到一个细节：他见过智能体发现他写的某段代码有错，就给同伴留消息，让它们别用这个工具，改用另一个。遇到拿不准的情况，智能体团队会回来问 Matt，最后由他拍板。 21 小时后的那份 PDF 系统跑了几个月后，Matt 让智能体去研究一类叫**逆转录酶（reverse transcriptase）**的酶。这类酶能把 RNA 变成 DNA，已经用在新冠检测和基因编辑里，科学家挖了几十年，仍有很多谜没解开。 广告 大约 21 小时后，智能体带回了一个异常。Matt 说，他打开那份 PDF，一眼就看出这是他没见过的东西：一开始像 CRISPR，又和逆转录酶以一种他从没见过的方式组合在一起。 Claude 的思考记录 Claude 在工作过程中写下了数百万字的思考记录，Matt 让另一个 Claude 去里面找，它们是怎么发现这个基因家族的。 记录里，Claude 注意到一个奇怪的东西， 那不是 Matt 让它找的，但看起来有意思，于是它决定还是去看看 。它一度怀疑是 CRISPR，又用全大写写下「NOT CRISPR」，还去核对一篇论文，判断那不是同一回事。 然后是那个被反复引用的「顿悟时刻」： The flank is spectacular. I can see by eye a tandem repeat array. Peter 说，这句话几乎就是他看到这种异常时脑子里会冒出来的想法。记录里还有全大写的「Unprecedented for retron」，以及多达 51 个感叹号。 兴奋之后，科学家的怀疑就来了。 重跑上千次，再去实验室 因为是 AI，可以把它的「记忆」清掉，看它能不能再次发现同样的东西。第一次运行给的问题很大，结果部分靠偶然，后来没能重复出来，而且很贵。换成合适的条件后，他们把环境重置，重跑了 上千次 。 团队又人工核对文献、仔细检查这个基因家族，最后同意 Claude 的判断。Anthropic 为生物团队建了一个实体实验室，由 Nick Perry 和 Peter Yoon 接手验证。Eric 说，目前还不知道这个新系统的功能。 这里有一个容易被转述丢掉的限定。Anthropic 研究文章的说法是「novel enzyme system associated with an array of DNA repeats」，一个与 DNA 重复序列阵列相关的新型酶系统。媒体 TNW 报道说，那个酶本身并不新，之前的研究已经描述过，Claude 似乎是第一个注意到相关重复序列的。所以更准确的说法是发现了一个新的「系统」，不宜直接写成「发现了新酶」。 这项研究最早在 2026 年 9 月 23 日就已经发布，第 2 集是在复盘这个发现。 5% 对 95% 节目最后给出一组数字。老款模型大约 5% 的时候能做出这个发现，Fable 和 Mythos 这类较新的模型大约 95% 的时候能做到。 我觉得这组数字比「21 小时」更能说明问题。21 小时讲的是一次发现花了多久，5% 对 95% "
+  },
+  {
+   "doc_id": "D016",
+   "url": "https://www.163.com/dy/article/LE2CP3VI055695CS.html",
+   "score": 37.549,
+   "excerpt": " 马斯克回复， 概率约为～100%。 ASI 是 Artificial Superintelligence 的缩写，中文通常译为「超级人工智能」，指在大多数认知任务上超过人类顶尖水平的人工智能。 按这个定义，ASI 可以设想为能独立提出新的科学理论、设计出人类顶尖工程师想不到的芯片，或者自己找到新药和新疗法…… 今年以来，媒体报道过多项这样的结果： 5月20日，OpenAI 称其内部模型推翻了埃尔德什 1946 年提出的平面单位距离猜想，证明经过外部数学家检查。 10月8日，《科学》刊出的研究称，一个形式化证明智能体自主解决了 353 道已形式化的开放埃尔德什问题中的 9 道，其中两道已经悬置 56 年。 12月2日，Anthropic 给出了希尔伯特空间 ℓ² 上不变子空间问题的反例。 12月4日，OpenAI 的结果推翻了四维光滑庞加莱猜想。 这些进展说明，人工智能已经能在部分长期难题上做出顶尖成果。 与此相关的另一个问题，是人工智能能不能改进自己。 12月7日，，普尔问，这些人工智能是不是已经进入递归自我改进。马斯克回答： 递归自我改进我们已经走了一段时间了，只是那个递归的时间常数在变短。 萨姆·奥尔特曼在《温和的奇点》中写道，现有工具已经在帮助寻找新的科学洞见、做出更好的人工智能系统；这还不是系统完全自主地更新自己的代码，但已经是递归自我改进的雏形。 Anthropic 首席执行官达里奥·阿莫代伊在9月发表的文章《我们必须为前沿发展把握节奏》中写道，大约从今年夏天起，人工智能进步明显加快，主要推动力就是人工智能越来越能参与打造下一代人工智能；这种递归自我改进正在整个行业开始发生，Anthropic 也包括在内。截至5月，并入 Anthropic 代码库的代码中，超过 80% 由 Claude 写出。 特别声明：以上内容(如有图片或视频亦包括在内)为自媒体平台“网易号”用户上传并发布，本平台仅提供信息存储服务。 Notice: The content above (including the pictures and videos if any) is uploaded and posted by a user of NetEase Hao, which is a social media platform and only provides information storage services. / 阅读下一篇 / 返回网易首页 下载网易新闻客户端 相关推荐 热点推荐 马斯克：AI奇点已经到来 财联社 2026-12-09 22:24:19 0 跟贴 0 马斯克：Optimus机器人12-18个月内可以做家务 华尔街见闻官方 2026-11-20 17:50:49 1 跟贴 1 脑子里想一句话，Grok替他操作电脑：Neuralink工程师住进失语者家里72小时，马斯克说第一款产品叫Telepathy 新智元 2026-11-01 18:40:46 6 跟贴 6 马斯克旗下Grok被诉：涉嫌诱导用户赌博成瘾并自杀，AI安全风险再受审视 华尔街见闻官方 2026-12-18 04:59:06 0 跟贴 0 马斯克夜巡全球第一AI超算，放话约30天翻倍，够250万户用电！ 新智元 2026-12-17 19:01:52 0 跟贴 0 马斯克说"
+  },
+  {
+   "doc_id": "D038",
+   "url": "https://home.mlops.community/public/events/a-discussion-on-loop-engineering-me6r7t97sh",
+   "score": 37.369,
+   "excerpt": "A Discussion on Loop Engineering - Event | Agentic AI Foundation Search Sign in Home Events Content People Albums Contributors Chat Channels Tools Help Home Events Content People Albums Contributors Chat Channels Tools Help MEETING 4:00 PM - 5:00 PM GMT July 21, 2026 A Discussion on Loop Engineering # Loop Engineering # Claude Code # OpenAI Codex # Prompt Engineering Loop engineering is the shift from manually prompting AI agents turn-by-turn to designing autonomous systems that do the prompting for you. Instead of writing a prompt, reading output, then writing the next prompt, you build a small control system that discovers work, delegates tasks to agents (and sub-agents), verifies results, persists state, and decides what to do next on a schedule or until a goal is met. It sits one level above agent harness engineering: where a harness equips a single agent run, a loop keeps firing agents on a cadence, spawning helpers, and feeding itself. The framing is increasingly tool-agnostic, as both Claude Code and OpenAI Codex have converged on similar primitives. The people building at the frontier are already living it: Boris Cherny, head of Claude Code at Anthropic, has said his job is no longer writing prompts but writing the loops that do. ﻿ This month, David DeStefano, Sam Christensen, and Valdimar Eggertsson will sit down for an hour and chat about some of their learnings and e"
+  }
+ ]
+}

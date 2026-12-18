@@ -1,0 +1,46 @@
+{
+ "id": "C01",
+ "query": "MalwareTech 直呼这款木马是「十五年职业生涯最复杂、最邪门」的。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T14:20:23+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "木马内置自创编程语言实时编译，MalwareTech 称 15… · AGI Hunt",
+   "url": "https://agihunt.info/p/1a27eb5a5c539c45b7fd0c0271a",
+   "snippet": "[NEWS](https://agihunt.info/) / @Promptmethus"
+  },
+  {
+   "title": "AI-era malware TunnelVX embeds a custom… · AGI Hunt",
+   "url": "https://agihunt.info/en/p/1a27eb5a5c539c45b7fd0c0271a",
+   "snippet": "# AI-era malware TunnelVX embeds a custom streaming language, stuns MalwareTech"
+  },
+  {
+   "title": "Marcus Hutchins :verified:: \"Imagine if malware implemented…\" - Infosec Exchange",
+   "url": "https://infosec.exchange/@malwaretech/117791841454446014",
+   "snippet": "# Post by Marcus Hutchins :verified:"
+  },
+  {
+   "title": "TunnelVX - A VM-Based Backdoor That Streams Bytecode From The C2 In Realtime — Newsdeck",
+   "url": "https://newsdeck.live/c/111168/tunnelvx-a-vm-based-backdoor-that-streams-bytecode-from-the-c2-in",
+   "snippet": "Malwaretech NEW 1h ago"
+  },
+  {
+   "title": "MalwareTech",
+   "url": "https://malwaretech.com/",
+   "snippet": "---"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://agihunt.info/p/1a27eb5a5c539c45b7fd0c0271a",
+   "status": 200,
+   "text": "AGI Hunt · AI 快讯 / AI 日报 · 实时更新的 AI 资讯站"
+  },
+  {
+   "url": "https://agihunt.info/en/p/1a27eb5a5c539c45b7fd0c0271a",
+   "status": 200,
+   "text": "AGI Hunt · AI 快讯 / AI 日报 · 实时更新的 AI 资讯站"
+  }
+ ]
+}

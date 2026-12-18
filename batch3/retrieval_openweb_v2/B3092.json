@@ -1,0 +1,51 @@
+{
+ "id": "B3092",
+ "query": "核心内容包含大语言模型的架构与内部运作原理。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:28:40+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Large Language Models — OECS",
+   "url": "https://oecs.mit.edu/pub/zp5n8ivs?readingCollection=c9f599c5",
+   "snippet": "A _large language model_ (LLM) is a computational system, typically a deep neural network with a large number of tunable parameters (i.e., weights), that implements a mathematical function called a _language model_ . A _language model_ (LM), in its most general form, is a probability distribution ov"
+  },
+  {
+   "title": "LLM 内部原理 | AI 系统设计指南",
+   "url": "https://chihoc.github.io/ai-system-design-guide-zh/01-foundations/01-llm-internals",
+   "snippet": "# LLM 内部原理 [​](#llm-内部原理)"
+  },
+  {
+   "title": "LLMs: What's a large language model?  |  Machine Learning  |  Google for Developers",
+   "url": "https://developers.google.com/machine-learning/crash-course/llm/transformers",
+   "snippet": "## Page Summary"
+  },
+  {
+   "title": "ai-system-design-guide-zh/01-foundations/01-llm-internals.md at main · ChiHoc/ai-system-design-guide-zh · GitHub",
+   "url": "https://github.com/ChiHoc/ai-system-design-guide-zh/blob/main/01-foundations/01-llm-internals.md",
+   "snippet": "- Ref: main"
+  },
+  {
+   "title": "[PDF] 中国人工智能系列白皮书——大模型技术（2023 版） - 信息资源系统",
+   "url": "https://32634607.s21i.faiusr.com/61/ABUIABA9GAAglrLduwYoisz_sQQ.pdf",
+   "snippet": "### 业甚至国家的敏感数据可能被编码进大模型参数中，因而存在数据隐"
+  },
+  {
+   "title": "LLM Fundamentals | Microsoft Learn",
+   "url": "https://learn.microsoft.com/en-us/agent-framework/journey/llm-fundamentals",
+   "snippet": "## What is an LLM?"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://oecs.mit.edu/pub/zp5n8ivs?readingCollection=c9f599c5",
+   "status": 0,
+   "text": ""
+  },
+  {
+   "url": "https://chihoc.github.io/ai-system-design-guide-zh/01-foundations/01-llm-internals",
+   "status": 200,
+   "text": "LLM 内部原理 | AI 系统设计指南 Skip to content AI 系统设计指南 搜索文档 K Main Navigation 学习路径 主题 面试准备 英文原仓库 主题 目录 回到顶部 Sidebar Navigation 00 面试准备 面试准备 AI 系统设计面试题库 面向 AI 系统设计面试的回答框架 AI 系统设计面试中的常见陷阱 AI 系统设计白板题 AI/ML 岗位的行为面试问题 AI 就业市场趋势 - 2026 年 11 月 常见问题：AI 工程、RAG 与智能体 AI 系统设计面试准备 01 基础 基础 LLM 内部原理 Tokenization（分词）深度解析 注意力机制 Transformer Architecture（Transformer 架构） Embedding 与向量空间 推理流水线（Inference Pipeline） 02 模型版图 模型版图 模型分类体系 能力评估（Capability Assessment） 定价与成本 模型选型指南 03 训练与适配 训练与适配 预训练基础 微调策略 LoRA、QLoRA 和 PEFT RLHF 与 DPO（对齐） 知识蒸馏 合成数据生成 量化深度解析 训练推理模型：RLVR 与 GRPO 04 推理优化 推理优化 推理基础 KV 缓存和上下文缓存 推测解码 批处理策略 PagedAttention Serving Infrastructure（Serving Infrastructure，服务基础设施） AI 成本优化实践手册 扩散语言模型（Diffusion Language Models） 端侧与边缘部署（On-Device and Edge Deployment） 05 Prompt 与上下文 Prompt 与上下文 提示工程基础 少样本（Few-Shot）与上下文学习（In-Context Learning, ICL） 思考链（Chain-of-Thought, CoT） 树状思维（Tree-of-Thought, ToT） 上下文工程 Structured Generation（结构化生成） 提示优化（DSPy） Prompt Injection and Defense（提示词注入与防御） 06 检索系统 检索系统 RAG 基础知识 分块策略（Chunking） 嵌入模型（Embedding Models） 向量数据库 混合检索（Hybrid Search） 重排序策略 GraphRAG Agentic RAG 高级检索模式 上下文检索 Late Interaction 与 ColBERT Multi-Modal RAG（多模态 RAG） RAG 评估模式 生产级 RAG 规模化 面向 AI 的数据工程 07 Agentic Systems Agentic Systems 智能体基础 推理循环：ReAct 及其他模式 工具使用与 MCP 多智能体编排 代理记忆与状态 规划与分解 错误处理与恢复 人类在环模式（Human-in-the-Loop Patterns） 代理式安全性（Agentic Security）与沙箱化（Sandboxing） 评估 Agentic 系统 面向长期运行 Agent 的 Durable Execution（持久化执行） 循环工程 Agentic Systems（智能体系统） 08 Memory 与状态 Memory 与状态 记忆架构 短期上下文管理 长期记忆 具有 Mem0 的 Agentic Memory（代理式记忆） 语义缓存（Semantic Caching） 状态管理模式 09 框架与工具 框架与工具 LangChain 深入解析 LangGraph 编排 LangSmith 可观测性 LlamaIndex DSPy：编程式语言模型 语义内核（Semantic Kernel） Microsoft Agent Framework、CrewAI 与 Agent SDK 生态 框架选择指南 Claude Code：自主编码代理 OpenCoder：AI 编码智能体（Coding Agents）全景图 Pydantic AI 与 Mastra：类型化 Agent 框架（2026） 应对框架更迭 10 文档处理 文档处理 OCR 与版面分析 11 基础设施与 MLOps 基础设施与 MLOps LLM 基础设施 大语言模型应用的 CI/CD（持续集成/持续交付） AI 网关与模型路由 FinOps 和 Token Economics（令牌经济学） 12 安全与访问控制 安全与访问控制 LLM 安全 LLM 系统的访问控制 13 可靠性与安全 可靠性与安全 Guardrails（安全护栏）与安全 LLM（大型语言模型）可靠性中的集成方法 可靠性模式 人工智能治理与合规 14 评估与可观测性 评估与可观测性 LLM 评估 大语言模型可观察性（LLM Observability） 基准测试与排行榜 15 AI 设计模式 AI 设计模式 AI 设计模式（AI Design Patterns） AI 反模式 16 案例研究 案例研究 案例研究：企业 RAG（Retrieval-Augmented Generation，检索增强生成）系统 案例研究：Customer Support Conversational Agent（客户支持对话代理） 案例研究：使用集成验证的金融分析 案例研究：AI 代码助手 案例研究：大规模内容审核 案例研究：实时 AI 搜索引擎 案例研究：自主编码智能体（Autonomous Coding Agent） 案例研究：多租户 AI SaaS 平台 案例研究：AI 驱动的客户支持 (AI-Powered Customer Support) 案例研究：Document Intelligence Pipeline（文档智能流水线） 案例研究：AI 驱动的推荐引擎 案例研究：法规合规自动化 案例研究：医疗领域的语音 AI 助手 案例研究：实时欺诈检测 案例研究：企业知识管理（Enterprise Knowledge Management） 生产环境计算机使用智能体案例研究 案例研究：多租户微调平台 案例研究：AI 产品的评估门禁（eval-gated）CI/CD 案例研究：面向客户的蒸馏（Customer-Specific Distillation）流水线 案例研究：企业 MCP 知识代理（Enterprise MCP Knowledge Agent） 17 工具使用与计算机 Agent 工具使用与计算机 Agent 2026 Tool-Use（工具调用）与 Computer Agent（计算机代理）格局 工具调用代理的架构模式 OpenClaw 深度解析：开源个人 AI 智能体 计算机使用智能体 构建工具使用智能体（Tool-Use Agents） 工具使用型 Agent 的使用场景与案例研究 工具使用型代理的安全与治理 18 语音与音频 Agent 语音与音频 Agent 实时语音智能体（Real-Time Voice Agents） 19 多模态生成"
+  }
+ ]
+}

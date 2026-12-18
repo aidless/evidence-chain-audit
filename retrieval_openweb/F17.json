@@ -1,0 +1,51 @@
+{
+ "id": "F17",
+ "query": "只要是开源的敢带 Awesome 的，含金量必须高。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T14:25:44+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Awesome 清单大合集，优质资源随心取 | 开源专题 No.83-腾讯云开发者社区-腾讯云",
+   "url": "https://cloud.tencent.com/developer/article/2422938",
+   "snippet": "### **awesome-selfhosted/awesome-selfhosted _https://github.com/awesome-selfhosted/awesome-selfhosted_**"
+  },
+  {
+   "title": "awesome/awesome.md at main · sindresorhus/awesome · GitHub",
+   "url": "https://github.com/sindresorhus/awesome/blob/main/awesome.md",
+   "snippet": "# The awesome manifesto"
+  },
+  {
+   "title": "一个几乎没有代码的项目，凭什么成为 GitHub 历史级 Top 3？",
+   "url": "https://wangruofeng007.com/blog/2026-05/awesome-github-legend",
+   "snippet": "# 一个几乎没有代码的项目，凭什么成为 GitHub 历史级 Top 3？"
+  },
+  {
+   "title": "Awesome：GitHub 上最全的开源项目资源汇总索引 | Blog - XLapTop",
+   "url": "https://blog.xlap.top/post/tech/2026-07-07/awesome",
+   "snippet": "# Awesome：GitHub 上最全的开源项目资源汇总索引"
+  },
+  {
+   "title": "Awesome Lists on GitHub: How They Work and How to Get Listed",
+   "url": "https://www.startrust.dev/guides/awesome-lists",
+   "snippet": "If you maintain a software project or useful resource, an Awesome list can help people discover it. An Awesome list is a collection of links to useful projects, usually stored in a [GitHub repository](https://startrust.dev/guides/what-is-a-github-repository/) and grouped by topic in a Markdown READM"
+  },
+  {
+   "title": "【GitHub项目推荐--Awesome：终极精选资源列表集合完全指南】_awesome github-CSDN博客",
+   "url": "https://blog.csdn.net/j8267643/article/details/152124209",
+   "snippet": "关注"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://cloud.tencent.com/developer/article/2422938",
+   "status": 200,
+   "text": "Awesome 清单大合集，优质资源随心取 | 开源专题 No.83-腾讯云开发者社区-腾讯云 小柒 Awesome 清单大合集，优质资源随心取 | 开源专题 No.83 关注作者 腾讯云 开发者社区 文档 建议反馈 控制台 登录/注册 首页 学习 活动 专区 圈层 工具 MCP广场 文章/答案/技术大牛 搜索 搜索 关闭 发布 小柒 社区首页 > 专栏 > Awesome 清单大合集，优质资源随心取 | 开源专题 No.83 Awesome 清单大合集，优质资源随心取 | 开源专题 No.83 小柒 关注 发布 于 2024-05-29 13:05:22 发布 于 2024-05-29 13:05:22 934 0 举报 文章被收录于专栏： 开源服务指南 开源服务指南 picture awesome-selfhosted/awesome-selfhosted https://github.com/awesome-selfhosted/awesome-selfhosted Stars: 137.7k License: NOASSERTION Awesome-Selfhosted 是一个列出了可以在自己的服务器上托管的免费软件网络服务和 Web 应用程序列表。 以下是该项目的主要功能： 提供各种类型 (如分析、备份、博客平台等) 的开源软件和应用程序。 可以帮助用户选择适合他们需求并满足隐私保护要求的解决方案。 通过提供丰富多样化选项，使用户能够完全控制其数据，并避免依赖 SaaS 提供商。 该项目具有以下关键特性和核心优势： 多样性：包含大量不同领域中可自行托管部署使用或定制化配置所需工具与系统； 高度灵活：根据个人偏好及实际情况进行选择，确保最佳匹配； 数据安全：用户拥有对所有数据完全控制权，并能够更好地维护隐私； 社区支持：拥有庞大而积极参与贡献者社群，在问题解答及新功能改进方面提供强力支持； 如果您正在寻找一些替代传统云服务模式的常见应用程序或想获得更高程度自定义管理体验，请考虑 Awesome-Selfhosted。 fffaraz/awesome-cpp https://github.com/fffaraz/awesome-cpp Stars: 51.0k License: MIT 这个项目是一个精心策划的 C++(或者 C) 框架、库、资源和其他有趣东西的列表。它收集了各种标准库，如 STL 容器和算法；不同领域的框架，比如人工智能、异步事件循环等；以及一系列功能强大且优秀特色鲜明的第三方库。 包含多个领域下专业级别的开源软件 提供了广泛而全面覆盖各类需求所需要使用到得相关组件与解决方案 为用户提供便捷高效地获取并应用于实际场景中所需的技术支持 rust-unofficial/awesome-rust https://github.com/rust-unofficial/awesome-rust Stars: 38.1k License: CC0-1.0 Awesome Rust 是一个精选的 Rust 代码和资源列表。该项目主要功能包括： 提供了各种应用程序、开发工具、库以及其他相关内容的分类目录。 收集了大量与 Rust 相关的应用程序，如终端模拟器、游戏引擎实现等。 包含丰富多样的领域，涵盖音频处理、加密货币技术、数据库管理等。 核心优势和关键特点包括： 为用户提供方便快捷地查找并使用 Rust 生态系统中不同类型软件所需信息； 汇总了众多高质量的第三方库和工具，使得开发者可以更轻松地构建自己想要实现或解决问题所需要的功能； hehonghui/awesome-english-ebooks https://github.com/hehonghui/awesome-english-ebooks Stars: 7.1k License: NOASSERTION 这是一个英语杂志合集项目。它支持多种英文杂志，每周都会更新最新一期内容。 为广大读者提供了许多知名权威出版物上精选而来的文章资源； 涵盖了各类领域 (如经济学、时事评论) 与不同周期 (如周刊或月刊) 内发布的重要信息； josephmisiti/awesome-machine-learning https://github.com/josephmisiti/awesome-machine-learning Stars: 60.3k License: NOASSERTION 这个项目是一个精选的机器学习框架、库和软件列表，按语言分类。它提供了各种功能强大的工具和库，以帮助开发者在不同编程语言中进行机器学习任务。该项目主要有以下特点和优势： 提供多种常见编程语言下的机器学习框架、库和软件 支持通用目标的机器学习算法 包括计算机视觉、自然语言处理等领域相关工具与库 本文参与 腾讯云自媒体同步曝光计划 ，分享自微信公众号。 原始发表：2024-05-24 ，如有侵权请联系 cloudcommunity@tencent.com 删除 工具 框架 软件 机器学习 开源 目录 awesome-selfhosted/awesome-selfhostedhttps://github.com/awesome-selfhosted/awesome-selfhosted fffaraz/awesome-cpphttps://github.com/fffaraz/awesome-cpp rust-unofficial/awesome-rusthttps://github.com/rust-unofficial/awesome-rust hehonghui/awesome-english-ebookshttps://github.com/hehonghui/awesome-english-ebooks josephmisiti/awesome-machine-learninghttps://github.com/josephmisiti/awesome-machine-learning 社区 技术文章 技术问答 技术沙龙 技术视频 学习中心 技术百科 技术专区 活动 自媒体同步曝光计划 邀请作者入驻 自荐上首页 圈层 腾讯云最具价值专家 腾讯云架构师技术同盟 腾讯云创作之星 腾讯云TDP 关于 社区规范 免责声明 联系我们 友情链接 MCP广场开源版权声明 腾讯云开发者 扫码关注腾讯云开发者 领取腾讯云代金券 热门产品 域名注册 云服务器 区块链服务 消息队列 网络加速 云数据库 域名解析 云存储 视频直播 热门推荐 人脸识别 腾讯会议 企业云 CDN加速 视频通话 图像分析 MySQL 数据库 SSL 证书 语音识别 更多推荐 数据安全 负载均衡 短信 文字识别 云点播 大数据 小程序开发 网站监控 数据迁移 Copyright © 2013 - 2026 Tencent Cloud. All Rights Reserved. 腾讯云 版权所有 深圳市腾讯计算机系统有限公司 ICP备案/许可证号： 粤B2-20090059 粤公网安备44030502008569号 腾讯云计算（北京）有限责任公司 京ICP证150476号 | 京ICP备11"
+  },
+  {
+   "url": "https://github.com/sindresorhus/awesome/blob/main/awesome.md",
+   "status": 200,
+   "text": "awesome/awesome.md at main · sindresorhus/awesome · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} sindresorhus awesome Repository navigation Code Issues 15 ( 15 ) Only collaborators can create issues Pull requests 87 ( 87 ) Only collaborators can create PRs Actions Security and quality Insights More items Files Expand file tree main Breadcrumbs awesome / awesome.md Copy path Blame More file actions Blame More file actions Latest commit History History History 85 lines (49 loc) · 4.2 KB main Breadcrumbs awesome / awesome.md Copy path Top File metadata and controls Preview Code Blame 85 lines (49 loc) · 4.2 KB Raw Copy raw file Download raw file Outline Edit and raw actions The awesome manifesto If you want your list to be included in awesome , try to only include actual awesome stuff in your list. After all, it's a curation, not a collection. But what is awesome? Only awesome is awesome Research if the stuff you're including is actually awesome. Only put stuff on the list that you or another contributor can personally recommend. You should rather leave stuff out than include too much. Awesome badge This badge is for Awesome lists. Add an awesome badge to the top of your list, right next to the title. Example . You can choose either the regular badge or"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "C11",
+ "query": "连目标 CPU 支不支持某个指令集，它都是现场摸的。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D007",
+   "url": "https://github.com/zju3dv/SADL/pull/9",
+   "score": 18.197,
+   "excerpt": "817:fix/collapse-reference-batch-shape ShayChen817/SADL:fix/collapse-reference-batch-shape Copy head branch name Conversation Commits 1 ( 1 ) Checks Files changed Open Recompute the SADL collapse reference D(0) when the batch shape changes # 9 ShayChen817 wants to merge 1 commit into zju3dv:main zju3dv/SADL:main from ShayChen817:fix/collapse-reference-batch-shape ShayChen817/SADL:fix/collapse-reference-batch-shape Copy head branch name Conversation ShayChen817 commented Dec 15, 2026 Copy link Copy Markdown Summary CanonicalCapacityMatching._collapse_reference() caches D(0) from its first call and reuses it for every later input shape. With SIGReg, D(0) grows linearly with the batch size, so a call with a different batch size computes the demand q_reg = 1 - D(z)/D(0) against the wrong reference. Where it matters MixedModel._regularize_group() (the released 4-GPU path) already resets the cache when the logical batch shape changes, so released training runs and checkpoints are not affected . Standalone use is affected: the Lightning trainer ( single_baseline.joint_regularizer ), whose validation loader uses drop_last=False , and any training loop that adds SADL as a drop-in regularizer with a varying batch size. Reproduction (CPU) SIGReg(knots=17) on zeros, T=8 , D=192 : batch D(0) 256 102.92 64 25.73 16 6.43 One module called with B=256 , then with B=16 (example batch): current ("
+  },
+  {
+   "doc_id": "D060",
+   "url": "https://cs336.stanford.edu/",
+   "score": 18.133,
+   "excerpt": "ion dynamics. --> Understand the function of each component of the Transformer. Query a training API to fit a scaling law to project model scaling. Assignment 4 : Data Convert raw Common Crawl dumps into usable pretraining data. Perform filtering and deduplication to improve model performance. Assignment 5 : Alignment and Reasoning RL Apply supervised finetuning and reinforcement learning to train LMs to reason when solving math problems. Optional Part 2 : implement and apply safety alignment methods such as DPO. All (currently tentative) deadlines are listed in the schedule . GPU compute for self-study If you are following along at home, you can access GPU compute from a cloud provider to complete the assignments. Here are a few options (public pricing for a single B200 GPU on March 28, 2026): Modal (sponsor): $6.25/hour . Offers $30 of free monthly compute. You are only charged for actual compute (no idle resources) and their UX makes switching between local dev and large-scale gpu experiments simple. ( Modal Pricing ) Lambda Labs : $6.69/hour ( Lambda Pricing ) RunPod : $4.99/hour ( RunPod Pricing ) Nebius : $5.50/hour ($3.05/hour preemptible) ( Nebius Pricing ) Together : $7.49/hour , minimum 8 GPUs, cheaper for longer commitments ( Together Pricing ) For convenience and to save money, we recommend debugging correctness of your implementation on CPU first and then using GPU"
+  },
+  {
+   "doc_id": "D005",
+   "url": "https://github.com/zju3dv/SADL/pull/12",
+   "score": 17.89,
+   "excerpt": " ( engine.py , task_loss : contexts = z[:, i:i+3] , actions = act[:, i:i+3] ). In the Direct planner's internal rollout ( JEPA.get_action → rollout_one_step ), the executed action is written only into a temporary copy of the context and then appended to the unmodified history. The stored slot of every earlier latent therefore keeps the previous step's action, and from the second predictor call on, every context position except the newest is shifted by one step: predictor call action tokens fed (oldest → newest) training pairing 0 a0 a0 1 a-1, a1 a0, a1 2 a-1, a0, a2 a0, a1, a2 3 a0, a1, a3 a1, a2, a3 4 a1, a2, a4 a2, a3, a4 The actor's previous-action input is correct; only the predictor context is affected. JEPA.rollout , which scores CEM candidates, is already aligned. Why it reaches the reported numbers With horizon: 5 and receding_horizon: 5 , stable-worldmodel 0.1.0 executes all five planned blocks before replanning ( WorldModelPolicy.get_action : plan = actions[:, :receding_horizon] ). Blocks a2 – a4 of every Direct plan are computed from latents predicted with misaligned contexts, i.e. 15 of every 25 executed primitive actions. Guarded A uses the same Direct plan as its CEM centre and keeps it in the population. Reproduction (released checkpoint, CPU, FP32) checkpoints/intact/four_task/seed3072/pusht (sha256 matches the Hub file), loaded with strict=True . get_action(hor"
+  }
+ ]
+}

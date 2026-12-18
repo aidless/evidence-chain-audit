@@ -1,0 +1,25 @@
+{
+ "id": "B3015",
+ "query": "该项目零遥测（Zero telemetry），不追踪用户。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D017",
+   "url": "https://raw.githubusercontent.com/AlephTX/aleph-tx/main/README.md",
+   "score": 39.88,
+   "excerpt": "E_TRADING.md#execution-and-recovery)\n\n**Runner boundaries.** The supervised Lighter runner uses its own order tracker,\nsession supervision, and hedge recovery path. It supports inventory-neutral quoting\nand a Lighter Core mode that hedges confirmed inventory with protected Hyperliquid\nimmediate-or-cancel (IOC) orders. The basis and turnover runners — Arcus × `xyz:`\n(`arcus_xyz_basis`), Entropy or TradeXYZ × Lighter (`entropy_lighter_basis`),\nArcus × Lighter Core (`arcus_lighter_basis`), Arcus turnover (`arcus_rh_turnover`),\nand the exchange-agnostic single-pair and portfolio basis CLI (`pair_basis`:\n`--check`, `--probe`, `--shadow`, `--canary-preflight`, `--canary`, `--flatten-once`,\n`--portfolio-check`, `--portfolio-shadow`, `--portfolio-preflight`,\n`--portfolio-canary`, `--portfolio-flatten-once`, `--matrix`) — use the shared\ndispatch and journal primitives with route-specific preflight, reconciliation,\nexplicit state-directory recovery, and WebSocket-first venue writes. The shadow\nrunner replays research tracks without credentials.\n[Lighter entry point](src/bin/lighter_inventory_mm.rs) ·\n[Pair-basis entry point](src/bin/pair_basis.rs) · [Live hedge](src/live_hedge.rs) ·\n[Route implementations](src/runtime/runners/) ·\n[Shared execution core](crates/aleph-exec/src/lib.rs)\n\n**Audit and observability.** A bounded channel moves telemetry writes off the\nexecution path and counts d"
+  },
+  {
+   "doc_id": "D014",
+   "url": "https://github.com/AlephTX/aleph-tx",
+   "score": 25.538,
+   "excerpt": "ive journal. Where supported, venue-side cancel leases provide protection if the runner stops renewing. Order management · Execution journal · Recovery procedure Runner boundaries. The supervised Lighter runner uses its own order tracker, session supervision, and hedge recovery path. It supports inventory-neutral quoting and a Lighter Core mode that hedges confirmed inventory with protected Hyperliquid immediate-or-cancel (IOC) orders. The basis and turnover runners — Arcus × xyz: ( arcus_xyz_basis ), Entropy or TradeXYZ × Lighter ( entropy_lighter_basis ), Arcus × Lighter Core ( arcus_lighter_basis ), Arcus turnover ( arcus_rh_turnover ), and the exchange-agnostic single-pair and portfolio basis CLI ( pair_basis : --check , --probe , --shadow , --canary-preflight , --canary , --flatten-once , --portfolio-check , --portfolio-shadow , --portfolio-preflight , --portfolio-canary , --portfolio-flatten-once , --matrix ) — use the shared dispatch and journal primitives with route-specific preflight, reconciliation, explicit state-directory recovery, and WebSocket-first venue writes. The shadow runner replays research tracks without credentials. Lighter entry point · Pair-basis entry point · Live hedge · Route implementations · Shared execution core Audit and observability. A bounded channel moves telemetry writes off the execution path and counts dropped records. The monitor ingests "
+  },
+  {
+   "doc_id": "D002",
+   "url": "https://anycrawl.dev/",
+   "score": 18.806,
+   "excerpt": "o card required 🚀 Turn Web into AI Built for AI Models Transform any website into clean, structured data that AI models love. 🤖 LLM-Ready ⚡ Real-time 🔧 Multi-Engine Powerful Features for Modern Web Crawling AnyCrawl delivers high-performance web crawling with features designed specifically for LLM integration and data processing. Born for LLMs Purpose-built crawler that delivers clean, structured data perfectly optimized for Large Language Models. Extract meaningful content from any website. <div class=\"product\"> <h1>iPhone 14 Pro</h1> <p>$999</p> <span>In stock</span> </div> Clean Format Markdown # iPhone 14 Pro Price: $999 Status: **In stock** <!-- LLM-ready --> High Performance Multi-threaded architecture ensures blazing-fast crawling speeds. Handle complex websites and large-scale data extraction with ease. Input URLs Processing 8 Threads Output Clean Data High Performance Developer-Friendly API Comprehensive OpenAPI specification with well-documented endpoints. Seamlessly integrate web crawling capabilities into your applications. Terminal $ curl --location 'https://api.anycrawl.dev/v1/scrape' \\\\ --header 'Content-Type: application/json' \\\\ --header 'Authorization: Bearer 84eb9691...' \\\\ --data ' { ' \"url\" : \"https://www.example.com/...\" , \"engine\" : \"auto\" }' API Ready { } API JSON Ready Out of the Box Zero configuration needed to get started. Simple deployment via Docker"
+  }
+ ]
+}

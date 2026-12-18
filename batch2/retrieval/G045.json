@@ -1,0 +1,25 @@
+{
+ "id": "G045",
+ "query": "awesome-gamedev-agent-skills 是一套游戏开发 Agent 技能集合。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D016",
+   "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+   "score": 34.704,
+   "excerpt": "GitHub - gamedev-skills/awesome-gamedev-agent-skills: Game dev agent skills for Claude Code, Codex, Cursor and more. 82 game development skills for Godot, Unity, Unreal, Bevy, Phaser, three.js, Roblox and 5 more engines, with a router that picks what your project needs. Game Loop turns a rough idea into a playable game and refines it through playtests. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code securit"
+  },
+  {
+   "doc_id": "D017",
+   "url": "https://gamedev-skills.github.io/awesome-gamedev-agent-skills",
+   "score": 34.235,
+   "excerpt": "Game Development Agent Skills for AI Coding Agents Skip to main content gamedev-skills Skills Engines Install Search skills / GitHub Skills Engines Install How it picks skills GitHub Game dev skills for your AI coding agent 82 skills · 12 engines · one install New in 3.0: Game Loop builds a playable game from a rough idea and playtests it. $ npx skills add gamedev-skills/ awesome-gamedev-agent-skills -y Copy 15.5k stars on GitHub 1.8M skill installs Works with and more Just ask. It picks the right skills. Your agent reads the request, spots your engine and loads only the skills that fit, out of all 82. Double jump in Godot Unity RPG inventory Roguelike dungeon Puzzle in Ebitengine Ship to itch.io Add a double jump to my Godot player Loading 2 skills for Godot Godot 2D movement Platformer run and jump, top-down 8-direction motion, slopes and one-way platforms with a headless landing test Genre Platformer Designs 2D platformer movement and levels The other 80 skills stay unloaded until a task needs them. Pick your engine Godot 4.8 16 skills Unity 6.7 LTS 9 skills Roblox 8 skills Unreal Engine 5.9 6 skills three.js r187 3 skills Phaser 4.3 2 skills Ebitengine 2.10.7 1 skill PixiJS 8.23 1 skill Bevy 0.20 1 skill pygame-ce 2.5.8 1 skill LÖVE 11.5 1 skill Defold 1.14.2 1 skill 16 skills Any engine AI, saves, shaders, camera, audio and game feel 9 skills Genres Platformers, roguelikes"
+  },
+  {
+   "doc_id": "D030",
+   "url": "https://juejin.cn/post/7715369397736538121",
+   "score": 16.311,
+   "excerpt": " Agent 在动手之前先对齐需求、写代码时有反馈回路、做完之后还能保持架构不腐烂。 项目：mattpocock / skills；仓库： github.com/mattpocock/… ；2026 年 12 月 5 日 GitHub Trending 日榜第 1 位；总 star 339,576，fork 28,706；当日新增 694 star；作者 Matt Pocock（TypeScript 教学作者，aihero.dev），MIT 协议；仓库创建于 2026 年 2 月 3 日，现有 590 次提交、10 个 Release。 先看数字：不到一年冲到 33.9 万星 这个仓库 2026 年 2 月 3 日才创建，到今天不到十个月，总 star 已经 339,576，fork 28,706，watcher 1,716。今天一天又涨了 694 star，登顶 GitHub Trending 日榜第一。 这个量级说明一件事：AI 编程助手已经进了大量开发者的日常工作流，但大家共同的痛点不是“AI 会不会写代码”，而是“AI 写出来的东西能不能用、好不好改”。这个项目火，正是因为它直面了这四个失败模式——作者在 README 里原话说，这些技能就是为了修他在 Claude Code、Codex 等 Agent 上反复看到的毛病。 它解决的四个真问题 第一，Agent 没理解你要什么。 软件开发最常见的失败就是需求错位，你以为对方懂了，做出来才发现完全不是那回事，AI 时代也一样。解法是开工前先“拷问”一轮： /grill-me 会就你的计划追问到底，直到设计树的每个分支都敲定； /grill-with-docs 在此基础上还会顺手帮你建领域模型、写进术语表和架构决策记录（ADR）。作者说，这是他最受欢迎的技能，每次改动前都值得用一次。 第二，Agent 话太多、术语对不上。 刚进项目的 Agent 不懂你们的行话，20 个词才能说清 1 个词的意思。解法是建立一套共享语言：项目里的 GLOSSARY.md 把啰嗦表述统一成术语。好处不只是读起来顺——变量、函数、文件命名随之统一，代码库更好导航，Agent 思考花的 token 也更少。 第三，代码跑不起来。 对齐了需求，写出的代码还是可能是坏的，根源是缺少反馈回路：没有静态类型、浏览器验证和自动化测试，Agent 就是在盲飞。解法是 /tdd 技能，把红-绿-重构循环钉死：先写一个失败的测试，再让测试通过，一次只做一个垂直切片；调试则有 /diagnosing-bugs ，按“复现—缩小范围—假设—插桩—修复—回归测试”的步骤分阶段推进。 第四，攒出一团乱麻。 Agent 写代码越快，软件熵增得越快，应用很快变得复杂难改。解法是把“关心设计”做到每一层： /to-spec 在动代码前先问清你要碰哪些模块、再出 spec； /improve-codebase-architecture 定期扫描代码库，找出值得加深的模块候选，以可视化报告呈现，再逐个过一遍。作者特别提醒，这是一个调查工具，不是救援工具——老代码库它能找到真问题，但不会替你把烂摊子收拾干净。 27 个技能，怎么分 README 把技能分成两组。工程组（Engineering）是每天写代码用的：用户主动调用的有 /grill-with-d"
+  }
+ ]
+}

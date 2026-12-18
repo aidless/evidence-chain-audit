@@ -1,0 +1,25 @@
+{
+ "id": "A18",
+ "query": "把 Platonic Representation Hypothesis 变成了数学定理。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D010",
+   "url": "https://arxiv.org/abs/2610.39302",
+   "score": 90.598,
+   "excerpt": "[2610.39302] Proving and Improving the Platonic Representation Hypothesis with JEPAs Skip to main content Search Submit Donate Log in Search arXiv Press Enter to search · Advanced search --> Computer Science > Artificial Intelligence arXiv:2610.39302 (cs) [Submitted on 29 Oct 2026] Title: Proving and Improving the Platonic Representation Hypothesis with JEPAs Authors: Randall Balestriero , Yann LeCun View a PDF of the paper titled Proving and Improving the Platonic Representation Hypothesis with JEPAs, by Randall Balestriero and 1 other authors View PDF HTML (experimental) Abstract: Whether models trained on different modalities converge to the same representation of the world is central to AI. The Platonic Representation Hypothesis (PRH) conjectures that they do as they scale, but without a proof it offers neither a guarantee nor a recipe. We turn the hypothesis into a theorem. First, we prove a \\emph{Platonic Representation Theorem}: Joint-Embedding Predictive Architectures (JEPAs) trained separately on any number of modalities learn the same representation up to one rotation whenever their positive pairs are two observations of one scene--\\emph{good views}--and their misalignment is bounded otherwise. Second, we show that next-token prediction is a JEPA with \\emph{bad views}, parts of a single document, which explains why language models align with vision only through scale."
+  },
+  {
+   "doc_id": "D011",
+   "url": "https://github.com/galilai-group/prh-proof",
+   "score": 49.609,
+   "excerpt": "oad to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} galilai-group prh-proof Repository navigation Code Issues 2 ( 2 ) Pull requests Actions Projects Security and quality Insights More items prh-proof Public Notifications You must be signed in to change notification settings Fork 31 ( 31 ) Star 324 ( 324 ) You must be signed in to star a repository About No description, website, or topics provided. Resources Readme MIT license Activity Custom properties Stars 324 stars Watchers 8 watching Forks 31 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 2 Commits 2 Commits Folders and files Name Name Last commit message Last commit date .github/ workflows .github/ workflows docs docs paper paper prh prh tests tests .gitignore .gitignore .pre-commit-config.yaml .pre-commit-config.yaml AGENTS.md AGENTS.md LICENSE LICENSE README.md README.md caption.py caption.py evaluate.py evaluate.py figures.py figures.py pyproject.toml pyproject.toml submit.sh submit.sh tables.py tables.py train.py train.py View all files Repository files navigation README MIT license More items Proving and Improving the Platonic Representation Hypothesis with JEPAs Randall Balestriero · Yann LeCun Live demo ·"
+  },
+  {
+   "doc_id": "D070",
+   "url": "https://x.com/liutx0312/status/2124636606959345776",
+   "score": 30.717,
+   "excerpt": "Alexandr Wang on X: \"Superintelligence is Arriving\" / X Article Log in Sign up Article Log in Sign up Conversation Log in or sign up for X See what’s happening and join the conversation Continue with phone Continue with Apple Continue with Google or Log in with username or email Relevant people Alexandr Wang @ alexandr_wang Follow chief ai officer @meta , founder meta superintelligence labs, founder @scale_ai . give everyone the adulthood they dreamed of in childhood What’s happening Show more Terms · Privacy · Cookies · Accessibility · Ads Info · More © 2026 X Corp. Alexandr Wang @alexandr_wang Superintelligence is Arriving 3 min read Superintelligence is arriving. How humanity acts over the next year will have great consequence on what future world we live in. As someone who has spent much of my life in math and science, I see the proof of the Riemann Hypothesis as clearly marking the beginning of a significant change. For most who have studied math, this represents the absolute pinnacle of intellectual accomplishment—nothing humanity has ever accomplished compares to proving the Riemann Hypothesis in terms of sheer intellectual might and strength. As someone who grew up in Los Alamos, New Mexico, many physicists would agree that the discovery of the atomic bomb is a homework problem compared to the Riemann Hypothesis. It is hard to overstate the magnitude of discovery that w"
+  }
+ ]
+}

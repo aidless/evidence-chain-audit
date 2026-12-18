@@ -1,0 +1,25 @@
+{
+ "id": "G035",
+ "query": "浙大联合清华等团队开源了机器人世界模型 INTACT-JEPA。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D013",
+   "url": "https://github.com/RoboParty/INTACT-JEPA",
+   "score": 30.883,
+   "excerpt": "GitHub - Roboparty/INTACT-JEPA: INTACT: Isomorphic Intent-to-Action Learning for Search-Free World Models. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support "
+  },
+  {
+   "doc_id": "D012",
+   "url": "http://zju3dv.github.io/INTACT-JEPA",
+   "score": 28.687,
+   "excerpt": "INTACT | Intent-to-Action Learning Skip to content INTACT Idea Method Geometry Results Evidence Community GitHub ↗ World models · latent intent · direct control Isomorphic Intent-to-Action Learning for Search-Free World Models World models already learn what actions do. INTACT teaches the same representation which action realizes a requested latent change. Junhan Sun 1,4 , Hao Zhao 2,4,† , Guofeng Zhang 1,3,† 1 State Key Laboratory of CAD&CG, Zhejiang University 2 AIR, Tsinghua University 3 InSpatio 4 RoboParty Lab Paper ↗ Code ↗ Reproducibility Watch the project film ↓ ▶ INTACT in one loop. Synchronized failures and recoveries lead into the intent-to-action interface, E1–E5 correspondence, controlled shared-encoder results, and the paper's headline operating point. Demo identities and quantitative frames come from audited artifacts. 2K 4K Interactive evidence Unified-task JEPA representation geometry, from initialization to outcome. Follow the same fixed observations from PushT, Cube, Reacher, and TwoRoom through 7,075 measured training states. Compare complete collapse, partial collapse, and a well-formed outcome in independently fitted 2D and 3D t-SNE. Effective rank – Mean cosine – Measured frame – 2D 3D 2D + 3D 2D t-SNE 3D t-SNE Preparing measured checkpoints… Training state E 0.00 step 0 ▶ E0 E1 E2 E3 E4 E5 ↺ Well-formed geometry Loading trajectory metadata. Complete E0–E"
+  },
+  {
+   "doc_id": "D030",
+   "url": "https://juejin.cn/post/7715369397736538121",
+   "score": 9.916,
+   "excerpt": "今日 GitHub 最热开源：mattpocock/skills，33.9 万星的 AI 编程技能包，让 Agent 按真工程师的方法干活 - 掘金 首页 沸点 课程 APP AI用量 作品广场 搜索历史 清空 创作者中心 写文章 发沸点 写笔记 写代码 草稿箱 创作灵感 查看更多 登录 注册 今日 GitHub 最热开源：mattpocock/skills，33.9 万星的 AI 编程技能包，让 Agent 按真工程师的方法干活 Yangpo 2026-12-05 81 阅读6分钟 一句话讲清：mattpocock/skills 是 Matt Pocock 每天真实在用的那套 AI 编程助手技能合集——不是帮你“vibe coding”的魔法提示词，而是把几十年软件工程经验压缩成 27 个小而可组合的技能，让 Claude Code、Codex、Copilot、Gemini CLI 这些 Agent 在动手之前先对齐需求、写代码时有反馈回路、做完之后还能保持架构不腐烂。 项目：mattpocock / skills；仓库： github.com/mattpocock/… ；2026 年 12 月 5 日 GitHub Trending 日榜第 1 位；总 star 339,576，fork 28,706；当日新增 694 star；作者 Matt Pocock（TypeScript 教学作者，aihero.dev），MIT 协议；仓库创建于 2026 年 2 月 3 日，现有 590 次提交、10 个 Release。 先看数字：不到一年冲到 33.9 万星 这个仓库 2026 年 2 月 3 日才创建，到今天不到十个月，总 star 已经 339,576，fork 28,706，watcher 1,716。今天一天又涨了 694 star，登顶 GitHub Trending 日榜第一。 这个量级说明一件事：AI 编程助手已经进了大量开发者的日常工作流，但大家共同的痛点不是“AI 会不会写代码”，而是“AI 写出来的东西能不能用、好不好改”。这个项目火，正是因为它直面了这四个失败模式——作者在 README 里原话说，这些技能就是为了修他在 Claude Code、Codex 等 Agent 上反复看到的毛病。 它解决的四个真问题 第一，Agent 没理解你要什么。 软件开发最常见的失败就是需求错位，你以为对方懂了，做出来才发现完全不是那回事，AI 时代也一样。解法是开工前先“拷问”一轮： /grill-me 会就你的计划追问到底，直到设计树的每个分支都敲定； /grill-with-docs 在此基础上还会顺手帮你建领域模型、写进术语表和架构决策记录（ADR）。作者说，这是他最受欢迎的技能，每次改动前都值得用一次。 第二，Agent 话太多、术语对不上。 刚进项目的 Agent 不懂你们的行话，20 个词才能说清 1 个词的意思。解法是建立一套共享语言：项目里的 GLOSSARY.md 把啰嗦表述统一成术语。好处不只是读起来顺——变量、函数、文件命名随之统一，代码库更好导航，Agent 思考花的 token 也更少。 第三，代码跑不起来。 对齐了需求，写出的代码还是可能是坏的，根源是缺少反馈回路：没有静态类型、浏览器验证和自动化测试，Agent"
+  }
+ ]
+}

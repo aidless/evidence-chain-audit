@@ -1,0 +1,51 @@
+{
+ "id": "B3113",
+ "query": "推文末尾「第一部分：用 OpenAI API 构建真实应用（5…」及第二部分的完整内容被截断（tweets.jsonl 文本长度 175 字符），无法核对两部分的具体清单与数量。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:32:05+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "机器学习 Twitter 数据集：现成下载还是自己构建",
+   "url": "https://api.sorsa.io/zh-hans/blog/build-twitter-dataset-for-machine-learning",
+   "snippet": "# 为机器学习构建 Twitter 数据集"
+  },
+  {
+   "title": "用大模型 API 构建应用入门：从第一次调用到生产级 | AI之旅导航",
+   "url": "https://www.aijourney.vip/2131.html",
+   "snippet": "# 用大模型 API 构建应用入门：从第一次调用到生产级"
+  },
+  {
+   "title": "OpenAI finish_reason length 截断怎么办？调大输出上限与分段请求的做法",
+   "url": "https://biegao.ai/openai-finish-reason-length-truncation-fix",
+   "snippet": "遇到 OpenAI finish\\_reason length 截断，结论先说：这表示模型是因为达到了本次请求设定的输出上限才停下，并不是自然写完。作文、讲义或长代码半截断时，先确认这个字段的值，再决定是调大输出上限，还是把任务拆成几次请求。"
+  },
+  {
+   "title": "Building a serverless API that tweets about my blog posts using Azure OpenAI and LangChain :: my tech ramblings — A blog for writing about my techie ramblings",
+   "url": "https://www.mytechramblings.com/posts/build-an-api-that-tweets-using-azure-openai-and-langchain",
+   "snippet": "# [Building a serverless API that tweets about my blog posts using Azure OpenAI and LangChain](https://mytechramblings.com/posts/build-an-api-that-tweets-using-azure-openai-and-langchain/)"
+  },
+  {
+   "title": "通过 OpenAI 和 Langchain 构建 Arxiv 论文摘要 Twitter 机器人-阿里云开发者社区",
+   "url": "https://developer.aliyun.com/article/1394412",
+   "snippet": "# 通过 OpenAI 和 Langchain 构建 Arxiv 论文摘要 Twitter 机器人"
+  },
+  {
+   "title": "如何从嵌套字典读取推特JSON数据的推文文本并生成DataFrame列",
+   "url": "https://www.volcengine.com/article/573244",
+   "snippet": "# 如何从嵌套字典读取推特JSON数据的推文文本并生成DataFrame列"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://api.sorsa.io/zh-hans/blog/build-twitter-dataset-for-machine-learning",
+   "status": 200,
+   "text": "机器学习 Twitter 数据集：现成下载还是自己构建 跳到正文 API 领取 100 次免费请求 价格 文档 用 AI 构建 免费工具 登录 领取 100 次免费请求 语言 语言 简体中文 English Español Português (BR) Français Bahasa Indonesia Türkçe العربية ไทย 日本語 한국어 简体中文 繁體中文 主题 深色 浅色 API 价格 文档 用 AI 构建 免费工具 博客 ZH 登录 领取 100 次免费请求 价格 文档 用 AI 构建 免费工具 登录 领取 100 次免费请求 首页 博客 抓取和导出 机器学习 Twitter 数据集 本页内容 Twitter 数据集从哪里来 本页内容 Twitter 数据集从哪里来 公开 Twitter 数据集的局限 如何用 Sorsa API 构建新的 Twitter 数据集 补全推文 ID 数据集 清洗并去重推文 标注数据集 划分训练集和测试集，避免泄漏 保存成模型能读的格式 Twitter 数据集要花多少钱 如何分享推文数据集并用于训练 先试采，再开始你的数据集 常见问题 我们如何核实 本页内容 Twitter 数据集从哪里来 公开 Twitter 数据集的局限 如何用 Sorsa API 构建新的 Twitter 数据集 补全推文 ID 数据集 清洗并去重推文 标注数据集 划分训练集和测试集，避免泄漏 保存成模型能读的格式 Twitter 数据集要花多少钱 如何分享推文数据集并用于训练 先试采，再开始你的数据集 常见问题 我们如何核实 免费采集 2,000 条推文 用 Sorsa API 每个新账号送 100 次免费请求：无需绑卡，永不过期。 领取 100 次免费请求 为机器学习构建 Twitter 数据集 机器学习用的 Twitter 数据集，是一组带有文本、日期和作者的推文，要么从 Sentiment140（2009 年的 160 万条推文）这类公开存档下载，要么通过 API 新采集。 Sorsa API 团队 更新于 2026年11月18日 发布于 2026年6月13日 阅读约 11 分钟 简短回答： 公开数据集免费，但已有多年历史，而且多数只提供推文 ID，要重新查询一遍才有文本。新采集一套数据，官方 X API 每 1,000 条帖子收费 $5.00。要构建新数据集，用 Sorsa API： POST /search-tweets 按主题采集推文，每 1,000 条 $0.07 起， 100 次免费请求 足够做一次 2,000 条推文的试采。 接口 POST /search-tweets 每页条数 每次请求约 20 条推文 价格 每 1,000 条 $0.07 起 Twitter 数据集从哪里来 # 每个 Twitter（X）数据集都来自两处之一：别人已经发布的集合，或者你自己通过 API 采集的推文。已发布的数据集免费，几分钟就能加载。自己采集的集合则能贴合你的主题、语言、日期和标签，因为这些都由你来定；我们的 如何爬取推特数据 指南对比了 2026 年拉取推文的所有方式。 最知名的公开数据集采集于 2009 年到 2022 年之间，当时 Twitter 还向研究者免费开放 API，其中有几个如今已不再提供推文文本。 数据集 规模 采集时间 如今能拿到什么 Sentiment140 160 万条推文，其中 498 条用于测试 2009 年 文本，带有根据表情符号得出的正面或负面标签 TweetEval（Cardiff NLP） 7 个分类任务 2020 年的基准 情感、情绪、反讽、仇恨、冒犯性语言、表情符号和立场的文本与标签 COVID-19-TweetIDs 超过 10 亿条推文 自 2020 年 1 月起 仅有推文 ID ArchiveTeam Twitter archive 约 160 亿条记录 2011 年至 2022 年 原始 JSON，无标签 SNAP Twitter7（斯坦福） 4.76 亿条推文 2009 年 无：应 Twitter 要求已撤下 Sentiment140 规模 160 万条推文，其中 498 条用于测试 采集时间 2009 年 如今能拿到什么 文本，带有根据表情符号得出的正面或负面标签 TweetEval（Cardiff NLP） 规模 7 个分类任务 采集时间 2020 年的基准 如今能拿到什么 情感、情绪、反讽、仇恨、冒犯性语言、表情符号和立场的文本与标签 COVID-19-TweetIDs 规模 超过 10 亿条推文 采集时间 自 2020 年 1 月起 如今能拿到什么 仅有推文 ID ArchiveTeam Twitter archive 规模 约 160 亿条记录 采集时间 2011 年至 2022 年 如今能拿到什么 原始 JSON，无标签 SNAP Twitter7（斯坦福） 规模 4.76 亿条推文 采集时间 2009 年 如今能拿到什么 无：应 Twitter 要求已撤下 如果只需要通用的情感或情绪基线，带标签的数据集是最快的起点。社区维护的 awesome-twitter-data 列表 （在新标签页打开） 收录了数百个其他数据集，并标明哪些仍提供文本。如果需求具体，比如用户对你产品的反应、今年发生的事件、存档不覆盖的语言，或你自己的标签体系，就需要自己构建数据集。 公开 Twitter 数据集的局限 # 公开 Twitter 数据集有四个共同问题：时间久远，多数只含 ID，这些 ID 逐年失效，而且标签是为别人的任务做的。 文本陈旧。 Sentiment140 里的每条推文都不超过 140 个字符，因为 Twitter 直到 2017 年 11 月才把上限提高到 280。用 2009 年的语言训练的模型，会遇到从未见过的 2026 年的俚语、话题和帖子长度。 只有 ID，没有文本。 对外分享的数据集通常只包含帖子 ID 和用户 ID，所以许多研究数据集，包括大型 COVID-19 集合，都只是一串数字。要拿回文本，需要补全（rehydrate）这些 ID：通过 API 把每个 ID 重新查询一遍。 失效。 被删除的推文，或者作者转为私密、被封禁的推文，都不会再返回。丢失的行并非随机，所以重建后的数据集会偏向仍然活跃的账号。 借来的标签。 Sentiment140 的标签来自表情符号，不是人读过推文后标注的，而基准数据集的标签回答的是基准的问题，不是你的问题。 要让模型理解今年的帖子，只剩一条路：新采集一套数据，并针对一项任务清洗和标注。 如何用 Sorsa API 构建新的 Twitter 数据集 # 构建新数据集，用 Sorsa API，一款 Twitter（X）API 与爬虫：一个 API 密钥，支持 X 的搜索运算符并可回溯到 2006 年，每次请求约 20 条推文，每 1,000 条 $0.07 起，所有套餐每秒 20 次请求，所以采集一个 100 万条推文的主题数据集约需 42 分钟。每条推文都附带作者的完整资料，不额外收费，也不会动用你的任何 X 账号。 采集只是循环里的一次 API 调用。决定"
+  },
+  {
+   "url": "https://www.aijourney.vip/2131.html",
+   "status": 200,
+   "text": "用大模型 API 构建应用入门：从第一次调用到生产级 | AI之旅导航 首页 AI日报 AI教程 全部文章 未登录 登录后即可体验更多功能 登录 注册 找回密码 首页 AI日报 AI教程 全部文章 未登录 登录后即可体验更多功能 登录 注册 找回密码 首页 • 开发 • 用大模型 API 构建应用入门：从第一次调用到生产级 用大模型 API 构建应用入门：从第一次调用到生产级 开发 7个月前发布 程序员阿超 38.1K 0 0 把大模型（LLM）接进自己的应用，已经成了今天每个开发者的基础技能。无论你想做一个智能客服、一个文档问答、一个代码助手，还是一个能自己调工具的 Agent，背后都绕不开同一件事： 调用大模型的 API 。但”能调通”和”能上生产”之间，隔着流式输出、上下文管理、工具调用、结构化输出、 提示缓存 降本、限流重试、错误处理、密钥安全一整套功课。本文以调用 LLM API 为主线（用 OpenAI / Claude 这类主流接口举例，二者的 messages 风格高度相似），带你从”第一次成功调用”一路走到”生产级应用”，每个环节都配代码与避坑提示，帮你建立完整的工程心智。 一、第一次调用：messages 与核心参数 现代 LLM API 几乎都采用 messages（消息列表） 的对话格式。你把一段由角色（role）标记的消息列表发给模型，模型返回一条新消息。最常见的角色有三种： system （系统指令，定义模型的身份和规则）、 user （用户输入）、 assistant （模型自己的回复，多轮时用来携带历史）。一个最小调用是这样的（以 Python、OpenAI 兼容风格为例）： from openai import OpenAI client = OpenAI() # 密钥从环境变量 OPENAI_API_KEY 读取 resp = client.chat.completions.create( model=\"gpt-4o\", messages=[ {\"role\": \"system\", \"content\": \"你是一个简洁专业的中文助手。\"}, {\"role\": \"user\", \"content\": \"用一句话解释什么是大模型。\"}, ], temperature=0.7, max_tokens=200, ) print(resp.choices[0].message.content) 这里几个核心参数务必理解透： system ：系统提示，奠定模型的角色、语气、规则与边界。它通常放在最前面，且在多轮中保持稳定——这点对后面要讲的”提示缓存”非常关键。 temperature ：采样温度，控制随机性。值越低（如 0~0.3）回答越确定、越适合事实性/抽取任务；越高（如 0.8~1.0）越发散、越适合创意写作。需要稳定可复现的结果就调低它。 max_tokens ：限制模型本次最多生成多少 token，既防止跑飞，也直接影响成本和延迟。务必根据场景设一个合理上限。 Claude 的 Messages API 风格几乎一致，区别在于 system 通常作为独立参数传入（而非塞进 messages 列表），调用方法名是 messages.create 。掌握一种，另一种几乎无缝迁移。 二、流式输出（streaming） 默认调用是”等模型全部生成完才一次性返回”，对长回答来说用户要干等好几秒，体验很差。 流式输出 让模型一边生成一边把 token 推给你，实现”打字机效果”，大幅提升体感。开启方式通常是加一个 stream=True ，然后遍历返回的增量片段： stream = client.chat.completions.create( model=\"gpt-4o\", messages=[{\"role\": \"user\", \"content\": \"写一首关于春天的短诗\"}], stream=True, ) for chunk in stream: delta = chunk.choices[0].delta.content if delta: print(delta, end=\"\", flush=True) 流式不仅改善体验，还能更早拿到首个 token（降低”首字延迟”），对聊天类产品几乎是标配。需要注意的是：流式下你拿到的是一段段增量，要自己拼接成完整回复；同时错误可能在流中途发生，处理逻辑要相应调整。 三、多轮对话与上下文管理 模型本身是 无状态 的——它不会”记得”上一轮你说了什么。所谓”多轮对话”，其实是 每次调用都把完整历史一起发过去 。你需要在应用侧维护一个 messages 列表，把每轮的 user 输入和 assistant 回复都追加进去： history = [{\"role\": \"system\", \"content\": \"你是中文助手。\"}] def chat(user_input): history.append({\"role\": \"user\", \"content\": user_input}) resp = client.chat.completions.create(model=\"gpt-4o\", messages=history) answer = resp.choices[0].message.content history.append({\"role\": \"assistant\", \"content\": answer}) return answer 这带来一个绕不开的问题：历史会越积越长，而每个模型都有 上下文窗口（context window） 上限，且 token 越多越贵、越慢。所以生产应用必须做 上下文管理 ，常见策略有： 滑动窗口 ：只保留最近 N 轮，丢弃过早的对话。 摘要压缩 ：把早期对话用模型总结成一段摘要，替换掉原始长文本，既省 token 又保留要点。 检索增强（RAG） ：不把所有历史/知识塞进上下文，而是按需检索最相关的片段再喂给模型。 四、工具调用（Function / Tool Calling） 纯聊天的模型只会”说”，不会”做”。要让它查天气、查数据库、下单、算数，就需要 工具调用 。机制是：你把可用工具的定义（名字、说明、参数 schema）告诉模型；当模型判断需要某个工具时，它不会直接回答，而是返回一个”调用意图”（要调哪个工具、参数是什么）；你的代码执行真正的函数，再把结果回传给模型，模型据此给出最终答复。 tools = [{ \"type\": \"function\", \"function\": { \"name\": \"get_weather\", \"description\": \"查询指定城市的当前天气\", \"parameters\": { \"type\": \"object\", \"properties\": { \"city\": {\"type\": \"string\", \"description\": \"城市名\"} }, \"required\": [\"city\"], }, }, }] resp = client.chat.completions.create( model=\"gpt-4o\", messages=[{\"ro"
+  }
+ ]
+}

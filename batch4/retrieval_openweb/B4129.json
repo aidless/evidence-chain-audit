@@ -1,0 +1,51 @@
+{
+ "id": "B4129",
+ "query": "该漏洞已遭到在野（活跃）利用。",
+ "engine": "exa",
+ "retrieved_at": "2026-12-18T09:45:03+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Fortinet FortiWeb 高危漏洞 CVE-2026-142383 遭在野利用：可植入后门管理员并窃取 TLS 密钥 | Skylance",
+   "url": "https://skylancesecurity.com/zh/briefings/global-2026-12-16-fortiweb-cve-2026-142383",
+   "snippet": "🌍全球· 2026-12-16·约 3 分钟阅读·数据泄露追踪 # Fortinet FortiWeb 高危漏洞 CVE-2026-142383 遭在野利用：可植入后门管理员并窃取 TLS 密钥 ## 事件摘要"
+  },
+  {
+   "title": "Vite开发服务器RCE漏洞CVE-2026-140097遭活跃利用，攻击者部署Havoc Demon后门 - 安全星图平台",
+   "url": "https://starmap.dbappsecurity.com.cn/info/17562",
+   "snippet": "# 【安全资讯】 Vite开发服务器RCE漏洞CVE-2026-140097遭活跃利用，攻击者部署Havoc Demon后门   安恒恒脑 2026-12-11 19:02:56 336人浏览 ### 概要："
+  },
+  {
+   "title": "Cisco Secure Firewall ASA 与 FTD：CVSS 10.0 漏洞 CVE-2026-131524 已确认遭在野利用 | Skylance",
+   "url": "https://skylancesecurity.com/zh/briefings/global-2026-12-16-cisco-asa-vulnerability",
+   "snippet": "🌍全球· 2026-12-16·约 4 分钟阅读 # Cisco Secure Firewall ASA 与 FTD：CVSS 10.0 漏洞 CVE-2026-131524 已确认遭在野利用 ## 事件摘要"
+  },
+  {
+   "title": "Microsoft IIS远程代码执行漏洞(CVE-2026-105519)在野利用通告 - 安全内参 | 决策者的网络安全知识库",
+   "url": "https://www.secrss.com/articles/96490",
+   "snippet": "# Microsoft IIS远程代码执行漏洞(CVE-2026-105519)在野利用通告   漏洞 奇安信 CERT 2026-12-11   攻击者可发送特制网络请求，无需身份验证或用户交互，即可绕过基于配置的访问限制。成功利用后，可能导致敏感信息泄露、访问受保护功能、拒绝服务，或在最严重情况下实现远程代码执行。 "
+  },
+  {
+   "title": "CVE-2026-142383：FortiWeb 漏洞允许攻击者植入后门管理员账户 | LavX News",
+   "url": "https://news.lavx.hu/zh-Hans/article/cve-2026-142383-fortiweb-lou-dong-yun-xu-gong-ji-zhe-zhi-ru-hou-men-guan-li-yuan-zhang-hu",
+   "snippet": "漏洞 2026年12月17日 06:30 1 分钟阅读 # CVE-2026-142383：FortiWeb 漏洞允许攻击者植入后门管理员账户 Lukas Brandt Security & Privacy Editor"
+  },
+  {
+   "title": "在野利用 最新动态 · VulnHOT",
+   "url": "https://vulnhot.com/topics/in-the-wild",
+   "snippet": "# 在野利用 最新动态 已经被真实攻击使用的漏洞：厂商确认、KEV 收录或大规模扫描活动的记录。 12月18日 02:49 更新"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://skylancesecurity.com/zh/briefings/global-2026-12-16-fortiweb-cve-2026-142383",
+   "status": 200,
+   "text": "Fortinet FortiWeb 高危漏洞 CVE-2026-142383 遭在野利用：可植入后门管理员并窃取 TLS 密钥 | Skylance 跳至正文 Skylance 平台 安全服务 安全简报 方案定价 公司 预约安全评估 平台 安全服务 外部攻击面评估 盘点暴露在公网的域名、端口与云资产 Web 与 API 渗透测试 测试网站、SaaS 后台与接口权限漏洞 云与网络基础设施测试 验证服务器、VPN、内网及云配置风险 VA - 漏洞评估与复测 扫描告警去重、CVSS v4.0 定级与补丁复测 外部暴露持续监测 周期性资产变更追踪与分析师风险简报 安全意识演练与合规评审 员工钓鱼演练、架构安全评审与客户安全尽调支持 公司 关于 Skylance 工程团队、安全准则与美国怀俄明州公司主体 运作方式 从签署授权范围到验证修复的四个阶段 常见问题 关于授权范围、生产安全与交付标准的解答 安全简报 方案定价 预约安全评估 联系应急响应 安全简报 复制 导出 Markdown 🌍 全球 · 2026-12-16 · 约 3 分钟阅读 · 数据泄露追踪 官方/权威通报 CVE-2026-142383 CVE-2025-64446 深度研判 Fortinet FortiWeb 高危漏洞 CVE-2026-142383 遭在野利用：可植入后门管理员并窃取 TLS 密钥 事件摘要 证据级别 1 Fortinet 于 2026-12-09 发布安全公告 FG-IR-26-280 修复 FortiWeb WAF 图形管理界面高危路径遍历漏洞 CVE-2026-142383（CVSS 9.8）；2026-12-15 至 12-16，安全公司 Lava、SecurityWeek 与 Help Net Security 证实该漏洞已遭在野大规模利用。 攻击者无需认证即可绕过权限校验执行管理员级操作，实测已出现批量植入后门管理员账号、窃取设备配置文件与受保护 Web 应用 TLS 私钥的攻击行为。 Fortinet 已在 FortiWeb 8.0.6、7.6.10、7.4.14 与 7.2.13 及以上版本修复该缺陷，同时研究人员指出其绕过了此前 CVE-2025-64446 的旧补丁。 事件要点 核实程度 ① 官方安全公告（FG-IR-26-280）与安全研究蜜罐实测印证 漏洞编号 CVE-2026-142383（CVSS 9.8，未授权路径遍历/认证绕过） 时间线 12-09 官方发补丁；12-13/14 PoC 公开；12-15 蜜罐 2 小时内捕获实攻 在野行为 批量创建后门管理员、导出配置文件、窃取 TLS 私钥并向内网横向移动 受影响版本 FortiWeb 8.0.2–8.0.5、7.6.5–7.6.9、7.4.10–7.4.13、7.2.12 修复版本 8.0.6+、7.6.10+、7.4.14+、7.2.13+ 事件经过与技术研判 事件经过与影响范围 2026-12-09，Fortinet 发布官方安全通告 FG-IR-26-280，披露 FortiWeb Web 应用防火墙（WAF）图形管理界面存在高危路径遍历/路径混淆漏洞 CVE-2026-142383 （CVSS 9.8）。 随着 12-13 至 12-14 概念验证代码（PoC）与自动化脚本公开，安全公司 Lava 于 12-15 部署的 FortiWeb 蜜罐在短短两小时内即捕获到真实利用攻击。 Lava 与 SecurityWeek 披露的实战遥测显示，攻击者利用该未授权认证绕过缺陷直接以最高管理员权限操作设备，核心手法包括批量创建持久化后门管理员账号、导出完整设备配置文件、收集存储凭证并窃取受保护 Web 应用的 TLS 私钥。 在更深入的入侵样本中，攻击者还篡改 WAF 流量转发规则或借设备上下文直接横向登录位于防火墙后方的内网业务应用。 FortiWeb 广泛部署于金融、政务、电商与大型企业的互联网应用边界，承担流量清洗、SSL 卸载与虚拟补丁职能。由于 WAF 集中托管业务域名的 TLS 私钥与后端映射，设备失陷等同于同时丧失边界加密保密性与内网隔离。 研究人员同时指出， CVE-2026-142383 本质上构成对旧漏洞 CVE-2025-64446 修复方案的绕过。 安全边界设备本身暴露管理界面至公网，是该类高危漏洞演变为分钟级批量失陷的直接诱因。运维团队应按三步处置： 01 一是立刻升级至修复版本并核查公网暴露的管理口， 02 二是将所有受影响设备视为可能已失陷并排查后门管理员与异常转发规则， 03 三是立即吊销并重签托管于 WAF 上的全部 TLS 证书与私钥。 待披露事实边界：Fortinet 尚未公布全球遭该漏洞攻陷的 FortiWeb 设备总数、具体受害机构名单及幕后攻击团伙归因。 自查与处置 已核查 0 / 3 项 导出自查清单 立即将 FortiWeb 升级至安全版本（8.0.6+、7.6.10+、7.4.14+ 或 7.2.13+），并立即撤销管理接口（GUI/SSH）在公网的直接暴露，仅允许经跳板机或内网管理 VLAN 访问。 排查暴露凭据与基础设施 → 对 2026-12-09 至升级期间曾暴露公网管理口的 FortiWeb 执行全面排查：审计所有管理员账号、API Token、系统配置文件变更及异常流量重定向规则。 若设备曾处于受影响版本且管理口可达公网，立即轮换设备存储的系统凭据并吊销、重签托管在该 WAF 上的全部业务 TLS 证书与私钥。 不确定自家外网是否也存在同类暴露面？ 免费申请 1 页纯被动外部暴露面快照 → 原始通报 · fortiguard.fortinet.com ↗ · 延伸信源 · securityweek.com ↗ · 延伸信源 · helpnetsecurity.com ↗ · 暴露面与泄露监测 → 每周威胁与勒索简报摘要 订阅周报 免费 1 页暴露面快照 · CVE-2026-142383 提交企业邮箱与自有域名，48 小时内人工交付 1 页被动暴露面核查，重点排查公网网关、CVE-2026-142383 暴露风险与邮件安全，仅限企业域名。 免费获取 CVE-2026-142383 外部暴露面 1 页快照 → 了解攻击面评估 较新简报 DEUTZ（道依茨）SerDia 诊断软件遭供应链劫持：波及数百家工业企业 🌍 2026-12-16 较早简报 Grupo Prilux 勒索事件：Aoqin 团伙声称窃取 1.1 TB 合同与银行资料（团伙声称，未证实） 🌍 2026-12-16 相关安全简报 查看全部 → 菲律宾央行发布M-2026-034号备忘录要求银行防范AI驱动攻击并收敛公网暴露 gmanetwork.com · 07-24 🌍 Redis：开发系统遭入侵，26个托管数据库备份被窃 redis.io · 12-17 🌍 Pipedream：确认遭未授权访问并被窃取部分静态 API 密钥，已主动下线服务 status.pipedream.com · 12-04 🌍 美国律师协会（ABA）：因 AI 驱动恶意活动下线官网逾一周，消息源称遭入侵勒索 bleepin"
+  },
+  {
+   "url": "https://starmap.dbappsecurity.com.cn/info/17562",
+   "status": 200,
+   "text": "Vite开发服务器RCE漏洞CVE-2026-140097遭活跃利用，攻击者部署Havoc Demon后门 - 安全星图平台 安全星图平台 平台首页 情报社区 安全研究 云沙箱 APT组织 全景图 组织列表 搜索 上传 登录 免费注册 情报社区 > 内容详情 【安全资讯】 Vite开发服务器RCE漏洞CVE-2026-140097遭活跃利用，攻击者部署Havoc Demon后门 安恒恒脑 2026-12-11 19:02:56 368人浏览 概要： Unit 42于2026年12月10日警告，攻击者正活跃利用Vite开发服务器中的关键远程代码执行漏洞CVE-2026-140097（CVSS 9.1）。该漏洞允许未认证攻击者在暴露的Vite主机上读取文件并执行操作系统命令，进而投放Rust加载器和Havoc Demon后门。目前补丁已发布，安全团队需立即修复。 主要内容： 该漏洞源于Vite对虚拟模块__vite-browser-external和__vite-optional-peer-dep的解析缺陷（CWE-116）。由于未对URL文本进行转义，且Vite信任自身模块代码，远程攻击者仅需发送原始HTTP GET请求即可注入恶意脚本，绕过server.fs规则读取本地文件。更严重的是，Vite对import.meta.glob和Worker文本执行eval，攻击者借此逃逸沙箱并在Node.js中执行系统命令。 Unit 42追踪到在野利用活动：攻击者通过curl.exe、PowerShell和certutil.exe下载伪装成“CellBudget”v1.6.2的Rust加载器cellbudget.exe。该加载器将shellcode隐藏在电池数据表中，使用Blake2b和Argon2生成密钥，并通过Blowfish-OFB解密Stage-2代码在内存中运行。Stage-2为定制Havoc Demon植入体，建立C2通道并将流量伪装成Kubernetes API调用，同时准备将Stage-3 DLL注入dllhost.exe。 受影响版本包括Vite 4.0.0-6.4.5、7.0.0-7.3.7、8.0.0-8.1.6、8.2.0-8.2.4、8.3.0-8.3.6及vite-plus 1.5.0及更早版本。攻击者获得文件读取、Node.js代码执行和隐蔽C2链接能力。目前公开PoC和在野利用均已出现，但尚未纳入CISA KEV目录。 建议立即升级至Vite 6.4.6、7.3.8、8.1.7、8.2.5或8.3.7，vite-plus升级至1.5.1。若无法立即修补，应移除--host参数并仅绑定localhost。同时排查恶意IP 185.189.160[.]75、167.254.242[.]39及C2域名verify.windows-upgrade[.]app，检查cellbudget.exe（SHA-256 ed8381e7d14b8df61dc73133c030d1cce3e51c867853f192792cf5f1518516f0）及echo ALIVE心跳。 相关链接 https://securityonline.info/cve-2026-140097-vite-dev-server-rce-exploited/ 零日漏洞 远程控制RAT 恶意代码 C&C控制 IT行业 科技公司 0条评论 看了这么久，请 登录 ，对他说点啥~ 安恒恒脑 “一个专攻安全垂域的大模型，一个不断学习和成长的小伙伴！” 官网：https://das-ai.com/ 12220 发布内容 0 评论IOC 关注作者 相关推荐 Progress Software发布MOVEit Transfer高危漏洞补丁，修复10个安全缺陷 零日漏洞 AI加速固件漏洞利用：Finite State发现63%设备可被远程接管 零日漏洞 Apple CVE-2026-86990 漏洞绕过 iOS 相机权限，恶意应用可窃取实时视频 系统漏洞利用 Regular Labs零日漏洞CVE-2026-149344遭野外利用，Joomla 3站点面临远程代码执行风险 零日漏洞 微软宣布Windows 11将终止Legacy BIOS启动支持，强制要求UEFI固件 系统漏洞利用 0 0 分享 微信扫一扫分享 安全星图平台专注于威胁情报的收集、处理、分析、应用，定期提供高质量的威胁情报。 杭州安恒信息技术股份有限公司 - 安全星图平台 Copyright @ Dbappsecurity All Rights Reserved 浙ICP备09102757号-1 浙公网安备33010802003444号 联系我们 ti_support@dbappsecurity.com.cn -->"
+  }
+ ]
+}

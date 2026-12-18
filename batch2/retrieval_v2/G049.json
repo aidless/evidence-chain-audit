@@ -1,0 +1,25 @@
+{
+ "id": "G049",
+ "query": "喂给 AI 编码工具，它就懂游戏开发规范，写代码稳不少，Game Jam 神器。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D017",
+   "url": "https://gamedev-skills.github.io/awesome-gamedev-agent-skills",
+   "score": 51.893,
+   "excerpt": "or your AI coding agent 82 skills · 12 engines · one install New in 3.0: Game Loop builds a playable game from a rough idea and playtests it. $ npx skills add gamedev-skills/ awesome-gamedev-agent-skills -y Copy 15.5k stars on GitHub 1.8M skill installs Works with and more Just ask. It picks the right skills. Your agent reads the request, spots your engine and loads only the skills that fit, out of all 82. Double jump in Godot Unity RPG inventory Roguelike dungeon Puzzle in Ebitengine Ship to itch.io Add a double jump to my Godot player Loading 2 skills for Godot Godot 2D movement Platformer run and jump, top-down 8-direction motion, slopes and one-way platforms with a headless landing test Genre Platformer Designs 2D platformer movement and levels The other 80 skills stay unloaded until a task needs them. Pick your engine Godot 4.8 16 skills Unity 6.7 LTS 9 skills Roblox 8 skills Unreal Engine 5.9 6 skills three.js r187 3 skills Phaser 4.3 2 skills Ebitengine 2.10.7 1 skill PixiJS 8.23 1 skill Bevy 0.20 1 skill pygame-ce 2.5.8 1 skill LÖVE 11.5 1 skill Defold 1.14.2 1 skill 16 skills Any engine AI, saves, shaders, camera, audio and game feel 9 skills Genres Platformers, roguelikes, RPGs, tower defense and more 6 skills Workflows Game Loop, jams, prototypes, Steam and itch.io All 82 skills Search / Godot 16 2D movement 3D essentials Animation Audio C# / .NET Export & builds GDS"
+  },
+  {
+   "doc_id": "D016",
+   "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+   "score": 27.934,
+   "excerpt": "GitHub - gamedev-skills/awesome-gamedev-agent-skills: Game dev agent skills for Claude Code, Codex, Cursor and more. 82 game development skills for Godot, Unity, Unreal, Bevy, Phaser, three.js, Roblox and 5 more engines, with a router that picks what your project needs. Game Loop turns a rough idea into a playable game and refines it through playtests. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code securit"
+  },
+  {
+   "doc_id": "D026",
+   "url": "https://gittrend.io/repo/yisubox/gamge",
+   "score": 23.923,
+   "excerpt": "nguages Best Rising Hidden Gems Insights ⌘K Promote your project Home / Curated List / yisubox/gamge Sponsored by Domain Tracker LinkPls - Instagram DM Automation yisubox / gamge 黄油网址整理 Curated List View on GitHub 2.9k Stars 171 Forks 1 Issues #22,512 Global rank 112 Days trending Overview Badges Star History Image Embed Share Stars on GitHub Momentum +1.0k stars · last 30 days 34 per day +188 best day · Dec 3 #22,512 across all languages Daily stars · last 30 days Nov 18 Dec 2 Dec 17 7 days + 445 64 a day · + 21 forks 30 days + 1.0k 34 a day · + 62 forks 90 days + 2.0k 23 a day · + 123 forks gamge gained 1.0k stars in the last 30 days, about 34 a day , and now has 2.9k . It is about 2 years old and has averaged roughly 1.6k stars a year. It ranks # 22,512 by stars across all repositories on GitTrend. It crossed 1.0k stars on Oct 12, 2026 and crossed 2.5k stars on Dec 13, 2026 . GitTrend daily lists Trending Record Trending today 112 days on trending #77 best · Dec 3, 2026 Jun 6, 2026 first appearance Today on the list today gamge has appeared on GitTrend's daily trending lists on 112 days since Jun 6, 2026, peaking at #77 on Dec 3, 2026. It is on the list today (exploding). Last 30 days Nov 17 Dec 16 Exploding Rising Trending Stable No activity See today's trending repositories → Guide to gamge Overview A markdown file that lists free adult game and resource websites. Each ent"
+  }
+ ]
+}

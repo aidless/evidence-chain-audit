@@ -1,0 +1,25 @@
+{
+ "id": "G054",
+ "query": "它能靠聊天记饮食。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D030",
+   "url": "https://juejin.cn/post/7715369397736538121",
+   "score": 3.263,
+   "excerpt": " Agent 在动手之前先对齐需求、写代码时有反馈回路、做完之后还能保持架构不腐烂。 项目：mattpocock / skills；仓库： github.com/mattpocock/… ；2026 年 12 月 5 日 GitHub Trending 日榜第 1 位；总 star 339,576，fork 28,706；当日新增 694 star；作者 Matt Pocock（TypeScript 教学作者，aihero.dev），MIT 协议；仓库创建于 2026 年 2 月 3 日，现有 590 次提交、10 个 Release。 先看数字：不到一年冲到 33.9 万星 这个仓库 2026 年 2 月 3 日才创建，到今天不到十个月，总 star 已经 339,576，fork 28,706，watcher 1,716。今天一天又涨了 694 star，登顶 GitHub Trending 日榜第一。 这个量级说明一件事：AI 编程助手已经进了大量开发者的日常工作流，但大家共同的痛点不是“AI 会不会写代码”，而是“AI 写出来的东西能不能用、好不好改”。这个项目火，正是因为它直面了这四个失败模式——作者在 README 里原话说，这些技能就是为了修他在 Claude Code、Codex 等 Agent 上反复看到的毛病。 它解决的四个真问题 第一，Agent 没理解你要什么。 软件开发最常见的失败就是需求错位，你以为对方懂了，做出来才发现完全不是那回事，AI 时代也一样。解法是开工前先“拷问”一轮： /grill-me 会就你的计划追问到底，直到设计树的每个分支都敲定； /grill-with-docs 在此基础上还会顺手帮你建领域模型、写进术语表和架构决策记录（ADR）。作者说，这是他最受欢迎的技能，每次改动前都值得用一次。 第二，Agent 话太多、术语对不上。 刚进项目的 Agent 不懂你们的行话，20 个词才能说清 1 个词的意思。解法是建立一套共享语言：项目里的 GLOSSARY.md 把啰嗦表述统一成术语。好处不只是读起来顺——变量、函数、文件命名随之统一，代码库更好导航，Agent 思考花的 token 也更少。 第三，代码跑不起来。 对齐了需求，写出的代码还是可能是坏的，根源是缺少反馈回路：没有静态类型、浏览器验证和自动化测试，Agent 就是在盲飞。解法是 /tdd 技能，把红-绿-重构循环钉死：先写一个失败的测试，再让测试通过，一次只做一个垂直切片；调试则有 /diagnosing-bugs ，按“复现—缩小范围—假设—插桩—修复—回归测试”的步骤分阶段推进。 第四，攒出一团乱麻。 Agent 写代码越快，软件熵增得越快，应用很快变得复杂难改。解法是把“关心设计”做到每一层： /to-spec 在动代码前先问清你要碰哪些模块、再出 spec； /improve-codebase-architecture 定期扫描代码库，找出值得加深的模块候选，以可视化报告呈现，再逐个过一遍。作者特别提醒，这是一个调查工具，不是救援工具——老代码库它能找到真问题，但不会替你把烂摊子收拾干净。 27 个技能，怎么分 README 把技能分成两组。工程组（Engineering）是每天写代码用的：用户主动调用的有 /grill-with-d"
+  },
+  {
+   "doc_id": "D015",
+   "url": "https://techmoon.xyz/janestreet-agent-skills",
+   "score": 3.161,
+   "excerpt": "are 沒聽過這個東西 1 heard of it 聽過名字而已 2 can follow along 別人講解時能跟著理解 3 can do with help 有人幫就能做到 4 can do independently 能獨立做到 5 can teach it / handle edge cases 能教別人，也扛得住邊界案例 地圖用 ASCII 字元畫出進度條，整體完成度以百分比呈現，當前練習的子技能會標上記號，每升一級或使用者要求看進度時就重新畫一次，進度在整個課程裡是持續可見的。 真正的核心是教學循環與評價紀律，規則寫得相當細： 一次只問一個問題，訊息在問題結束的地方就停，後面不得補提示、範例答案或講解。 使用者答錯時不給答案，改問一個更窄的問題，讓矛盾自己浮出來；只有連續 2 到 3 次失敗後才直接講解，而且講完立刻換一個角度重測同一個觀念。 使用者答對時，偶爾要扮演魔鬼代言人追問「你確定嗎」，答對的人也要能頂得住壓力。 有工具可用時要出實作題，例如「寫一條查詢」「預測這段程式碼會印出什麼」，並檢查使用者的實際輸出，口頭描述自己會了不算數。 升級不能白給：每個等級要在兩次以上彼此獨立的驗證都過關才能升，其中至少一次是非提示回憶（不是剛被教完就立刻覆誦）。 週期性無預警複習舊子技能，複習失敗就降級重練。 不奉承。模糊或部分正確的答案不算正確，寧可繼續探問，也不把使用者沒說過的洞見算到他頭上。 課程結束的條件是每個子技能都到達目標等級（預設 4 級，要求完整精通則 5 級），最後還有一場混合總測驗，每個子技能至少一題，外加一題整合題，沒過就回到循環。 這套規則的密度正是它與一般「請用蘇格拉底法教學」提示詞的差距所在。 市面上同類提示詞 大多只交代互動風格，這份檔案把評價的判準、升級的證據門檻、失敗的處置與退場條件全部寫死，代理沒有放水空間。從「等級五的定義是能教別人」與「非提示回憶才算數」這類設計，看得出機構內部訓練的思維：知識要能自主提取、能向他人轉述，才算真的學會。 SKILL.md 開頭的前置資料寫明觸發短語 teach me 與不適用的一次性問題，正文從 Socratic Tutor 標題展開行為規則（圖片來源：GitHub） 檔案也替使用者留了退場與控制權：隨時可以說 show progress 看地圖、harder 或 easier 調難度、just tell me 讓代理在這一題破例直接給答案、save state 產生一段可貼進新對話的存檔、resume from 接著上次的進度繼續。整份檔案沒有程式碼，全部是行為規則，所以它能原封不動搬進任何支援這個格式的代理。 掛進自己的代理有兩條路，相容清單的出處要認清楚 Jane Street 在 README 給的用法只有兩條路：代理支援 SKILL.md 格式的，把技能目錄複製進代理的 skills 資料夾，然後對代理說「教我 X」；用一般聊天機器人的，直接把 SKILL.md 的內容貼進對話或系統提示詞。要注意的是，README 從頭到尾沒有點名任何一家工具，相容性的依據是「支援 SKILL.md 格式」這一個條件。 SKILL.md 這個格式本身有明確出處。按照官方標準的定義，一個技能就是一個資料夾加上一份 SKILL.md，檔案開頭的元資料至少寫出名稱與描述，讓代理判斷什麼"
+  },
+  {
+   "doc_id": "D001",
+   "url": "https://github.com/KKKKhazix/khazix-skills",
+   "score": 1.628,
+   "excerpt": "storage-analyzer storage-analyzer tests tests .gitattributes .gitattributes .gitignore .gitignore AGENTS.md AGENTS.md LICENSE LICENSE README.en.md README.en.md README.md README.md STATES.md STATES.md View all files Repository files navigation README MIT license More items 中文 · English 🧰 Khazix Skills 我自己每天在用的一些 AI Skill，都开源在这里 都是在自己项目里跑通了一段时间，确实省事，才搬出来开源的。没什么花活，就是几个挺实用的东西。 这里的每个 Skill 都是 Agent 能直接加载的结构化指令集，遵循 Agent Skills 开放标准。Claude Code、Codex、Qoder、Kimi Code、iFlow、CodeBuddy、Cursor 等 40+ 支持该标准的 Agent 都能装。 📋 目录 名字 一句话 讲解 🎭 agent-cast（多模型协作） 让你正在用的 AI 助手，随时叫电脑上装的其他 AI 过来一起出方案、看方案、干活、审改动 详细说明 🧭 leader（领导） 帮你把一句模糊的想法定义成一个清晰的 目标 ，让 AI 拿着自己跑几个小时到完成 — 💽 storage-analyzer（清理垃圾） 一句话扫描 Mac / Windows / Linux 整机磁盘，三色分级给清理决策，网页上一键移废纸篓 公众号文章 🔥 aihot（AI HOT 资讯查询） 让 Agent 用一句话拿到 aihot.news 每天的 AI HOT 日报和全部 AI 动态，无需 API Key aihot.news 🧹 neat-freak（洁癖） 干完活跑一下 /neat ，自动对齐项目文档、CLAUDE.md、Agent 记忆，并审计规则有没有被执行 公众号文章 🔭 hv-analysis（横纵分析法） 想搞懂一个产品/公司/概念是怎么回事，丢给它，给你一份万字 PDF 研究报告 公众号文章 ✍️ khazix-writer（卡兹克写作） 装上之后，Agent 用我的口吻和节奏写公众号长文 公众号文章 📦 安装方式 在 Claude Code、Codex 等支持 Agent Skills 的工具里，直接说： 帮我安装这个 skill：https://github.com/KKKKhazix/khazix-skills/tree/main/<skill-name> 把 <skill-name> 换成你想装的那个，比如 agent-cast 、 leader 、 neat-freak 。Agent 会自己 clone 到对应目录，不用你操心路径。 装的时候把整个 Skill 文件夹一起放进去，别只复制单个 SKILL.md ——里面还带着配套脚本和参考资料，光看文字干不了活。另外，扫硬盘、联网调研、生成文件这些能力都需要 Agent 有读写文件和上网权限，纯网页聊天框用不了；具体用哪个模型或搜索工具都行，不挑厂商。 手动安装就把整个目"
+  }
+ ]
+}

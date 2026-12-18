@@ -1,0 +1,25 @@
+{
+ "id": "G070",
+ "query": "gamge 已经收获 2.9K Star。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D026",
+   "url": "https://gittrend.io/repo/yisubox/gamge",
+   "score": 64.703,
+   "excerpt": "yisubox/gamge — GitHub Star History & Stats | GitTrend Built something? Get a paid video reel about it on Instagram, YouTube and more. Promote your project → GitTrend Explore News Developers Topics Languages Best Rising Hidden Gems Insights ⌘K Promote your project Home / Curated List / yisubox/gamge Sponsored by Domain Tracker LinkPls - Instagram DM Automation yisubox / gamge 黄油网址整理 Curated List View on GitHub 2.9k Stars 171 Forks 1 Issues #22,512 Global rank 112 Days trending Overview Badges Star History Image Embed Share Stars on GitHub Momentum +1.0k stars · last 30 days 34 per day +188 best day · Dec 3 #22,512 across all languages Daily stars · last 30 days Nov 18 Dec 2 Dec 17 7 days + 445 64 a day · + 21 forks 30 days + 1.0k 34 a day · + 62 forks 90 days + 2.0k 23 a day · + 123 forks gamge gained 1.0k stars in the last 30 days, about 34 a day , and now has 2.9k . It is about 2 years old and has averaged roughly 1.6k stars a year. It ranks # 22,512 by stars across all repositories on GitTrend. It crossed 1.0k stars on Oct 12, 2026 and crossed 2.5k stars on Dec 13, 2026 . GitTrend daily lists Trending Record Trending today 112 days on trending #77 best · Dec 3, 2026 Jun 6, 2026 first appearance Today on the list today gamge has appeared on GitTrend's daily trending lists on 112 days since Jun 6, 2026, peaking at #77 on Dec 3, 2026. It is on the list today (exploding). Last 3"
+  },
+  {
+   "doc_id": "D025",
+   "url": "https://github.com/yisubox/gamge",
+   "score": 50.261,
+   "excerpt": "terprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} yisubox gamge Repository navigation Code Issues 1 ( 1 ) Pull requests Actions Projects Security and quality Insights More items gamge Public Notifications You must be signed in to change notification settings Fork 173 ( 173 ) Star 2.9k ( 2.9k ) You must be signed in to star a repository About 黄油网址整理 Resources Readme Activity Stars 2.9k stars Watchers 6 watching Forks 173 forks Report repos"
+  },
+  {
+   "doc_id": "D030",
+   "url": "https://juejin.cn/post/7715369397736538121",
+   "score": 8.674,
+   "excerpt": "今日 GitHub 最热开源：mattpocock/skills，33.9 万星的 AI 编程技能包，让 Agent 按真工程师的方法干活 - 掘金 首页 沸点 课程 APP AI用量 作品广场 搜索历史 清空 创作者中心 写文章 发沸点 写笔记 写代码 草稿箱 创作灵感 查看更多 登录 注册 今日 GitHub 最热开源：mattpocock/skills，33.9 万星的 AI 编程技能包，让 Agent 按真工程师的方法干活 Yangpo 2026-12-05 81 阅读6分钟 一句话讲清：mattpocock/skills 是 Matt Pocock 每天真实在用的那套 AI 编程助手技能合集——不是帮你“vibe coding”的魔法提示词，而是把几十年软件工程经验压缩成 27 个小而可组合的技能，让 Claude Code、Codex、Copilot、Gemini CLI 这些 Agent 在动手之前先对齐需求、写代码时有反馈回路、做完之后还能保持架构不腐烂。 项目：mattpocock / skills；仓库： github.com/mattpocock/… ；2026 年 12 月 5 日 GitHub Trending 日榜第 1 位；总 star 339,576，fork 28,706；当日新增 694 star；作者 Matt Pocock（TypeScript 教学作者，aihero.dev），MIT 协议；仓库创建于 2026 年 2 月 3 日，现有 590 次提交、10 个 Release。 先看数字：不到一年冲到 33.9 万星 这个仓库 2026 年 2 月 3 日才创建，到今天不到十个月，总 star 已经 339,576，fork 28,706，watcher 1,716。今天一天又涨了 694 star，登顶 GitHub Trending 日榜第一。 这个量级说明一件事：AI 编程助手已经进了大量开发者的日常工作流，但大家共同的痛点不是“AI 会不会写代码”，而是“AI 写出来的东西能不能用、好不好改”。这个项目火，正是因为它直面了这四个失败模式——作者在 README 里原话说，这些技能就是为了修他在 Claude Code、Codex 等 Agent 上反复看到的毛病。 它解决的四个真问题 第一，Agent 没理解你要什么。 软件开发最常见的失败就是需求错位，你以为对方懂了，做出来才发现完全不是那回事，AI 时代也一样。解法是开工前先“拷问”一轮： /grill-me 会就你的计划追问到底，直到设计树的每个分支都敲定； /grill-with-docs 在此基础上还会顺手帮你建领域模型、写进术语表和架构决策记录（ADR）。作者说，这是他最受欢迎的技能，每次改动前都值得用一次。 第二，Agent 话太多、术语对不上。 刚进项目的 Agent 不懂你们的行话，20 个词才能说清 1 个词的意思。解法是建立一套共享语言：项目里的 GLOSSARY.md 把啰嗦表述统一成术语。好处不只是读起来顺——变量、函数、文件命名随之统一，代码库更好导航，Agent 思考花的 token 也更少。 第三，代码跑不起来。 对齐了需求，写出的代码还是可能是坏的，根源是缺少反馈回路：没有静态类型、浏览器验证和自动化测试，Agent"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": "F04",
+ "query": "同一项目里还有研究选题、论文构思、投稿前审查等一系列 Skill。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T14:24:23+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GitHub - HKUSTDial/Supervisor-Skills: 将博导十年科研经验炼化为可直接调用的 AI 技能。从 Idea 构思到论文投稿，你的 AI 科研副导师。 · GitHub",
+   "url": "https://github.com/HKUSTDial/Supervisor-Skills",
+   "snippet": "# HKUSTDial/Supervisor-Skills"
+  },
+  {
+   "title": "GitHub - MMMCCY/Skill · GitHub",
+   "url": "https://github.com/MMMCCY/Skill",
+   "snippet": "## 📰 News"
+  },
+  {
+   "title": "GitHub - cabbage2000-lab/paper-tutor-skills: 面向中文研究生与科研工作者的学术辅导 skill 套件（支持 Claude Code / Codex 等编程智能体）：选题 → 检索 → 成文 → 评审 → 投稿全链路 25 个命令，引用核验以真实 API 响应为准、不凭模型记忆编造，AI 管效率、人管研究决策——辅导不代笔 · GitHub",
+   "url": "https://github.com/cabbage2000-lab/paper-tutor-skills",
+   "snippet": "# cabbage2000-lab/paper-tutor-skills"
+  },
+  {
+   "title": "Auto-Empirical-Research-Skills/docs/01-选题与研究设计.md at main · brycewang-stanford/Auto-Empirical-Research-Skills · GitHub",
+   "url": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills/blob/main/docs/01-%E9%80%89%E9%A2%98%E4%B8%8E%E7%A0%94%E7%A9%B6%E8%AE%BE%E8%AE%A1.md",
+   "snippet": "> 🇬🇧 **English version available:** [docs/en/01-research-topic-and-design.md](en/01-research-topic-and-design.md)"
+  },
+  {
+   "title": "GitHub - DT-wanf/SCI-Skills: SCI-Skills，一个专门为科研论文设计的全流程论文保姆，你可以叫我“山海”，也可以叫我“宝宝巴士”。 · GitHub",
+   "url": "https://github.com/DT-wanf/SCI-Skills",
+   "snippet": "## README.md"
+  },
+  {
+   "title": "GitHub - qiaomiaojoe/ai-academic-workflow: AI学术工作流 · 乔淼PhD「AI学术训练营」skills 库，按工作流分类：期刊初稿 / 综述文章 / 投稿与审稿。涵盖选题、文献、研究设计、数据分析、写作、改稿、投稿与返修，支持 Claude Code / Codex；后续按工作流扩展。 · GitHub",
+   "url": "https://github.com/qiaomiaojoe/ai-academic-workflow",
+   "snippet": "## 这是什么"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/HKUSTDial/Supervisor-Skills",
+   "status": 200,
+   "text": "GitHub - HKUSTDial/Supervisor-Skills: 将博导十年科研经验炼化为可直接调用的 AI 技能。从 Idea 构思到论文投稿，你的 AI 科研副导师。 · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} HKUSTDial Supervisor-Skills Repository navigation Code Issues 2 ( 2 ) Pull requests 3 ( 3 ) Actions Projects Security and quality Insights More items Supervisor-Skills Public Notifications You must be signed in to change notification settings Fork 894 ( 894 ) Star 15k ( 15k ) You must be signed in to star a repository About 将博导十年科研经验炼化为可直接调用的 AI 技能。从 Idea 构思到论文投稿，你的 AI 科研副导师。 Topics ai-research ai-researcher awesome awesome-list phd-research research-skills skills vibe-research Resources Readme License Contributing Contributing Activity Custom properties Stars 15.0k stars Watchers 38 watching Forks 894 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 89 Commits 89 Commits Folders and files Name Name Last commit message Last commit date .github/ workflows .github/ workflows assets assets handbook-en handbook-en handbook handbook others others scripts scripts skills skills .gitignore .gitignore CHANGELOG.md CHANGELOG.md CONTRIBUTING.md CONTRIBUTING.md LICENSE LICENSE README.en.md README.en.md README.md README.md llms.txt llms.txt requirements-lint.txt requirement"
+  },
+  {
+   "url": "https://github.com/MMMCCY/Skill",
+   "status": 200,
+   "text": "GitHub - MMMCCY/Skill · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} MMMCCY Skill Repository navigation Code Issues Pull requests 1 ( 1 ) Actions Projects Security and quality Insights More items Skill Public Notifications You must be signed in to change notification settings Fork 0 ( 0 ) Star 0 ( 0 ) You must be signed in to star a repository About No description, website, or topics provided. Resources Readme License Contributing Contributing Activity Stars 0 stars Watchers 0 watching Forks 0 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 61 Commits 61 Commits Folders and files Name Name Last commit message Last commit date .github/ workflows .github/ workflows assets assets handbook-en handbook-en handbook handbook scripts scripts skills skills .gitignore .gitignore CHANGELOG.md CHANGELOG.md CONTRIBUTING.md CONTRIBUTING.md LICENSE LICENSE README.en.md README.en.md README.md README.md llms.txt llms.txt requirements-lint.txt requirements-lint.txt View all files Repository files navigation README Contributing License More items Supervisor-Skills: 将博导十年科研经验，炼化为你的 AI 副导师。 English · 中文 📰 News [2026-07-15] 🤝 团队与 豆包 达成合作，Supervisor-Skills 正式作为 豆包·办公模式 的核心科研技能完成部署，驱动「 科研评估 」与「 学术创作 」两大官方能力，将本项目沉淀的科研方法"
+  }
+ ]
+}

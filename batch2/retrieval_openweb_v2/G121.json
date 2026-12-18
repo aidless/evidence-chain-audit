@@ -1,0 +1,51 @@
+{
+ "id": "G121",
+ "query": "「手写 harness 作为一门手艺到头了」这一论断有同行评议论文的实验证据支持。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T21:12:51+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "[2612.02442] Freehand: The Bitter Lesson Comes to Agent Harnesses",
+   "url": "https://arxiv.org/abs/2612.02442",
+   "snippet": "# Computer Science > Artificial Intelligence"
+  },
+  {
+   "title": "Meta-Harness: End-To-End Optimization of Model Harnesses",
+   "url": "https://proceedings.colm.cc/paper_files/paper/2026/file/fde1a69a5b6e554b2f1f727197d2651d-Paper-Conference.pdf",
+   "snippet": "Published as a conference paper at COLM 2026"
+  },
+  {
+   "title": "Harness Engineering:Anatomy, Architecture, and Evolution of Coding AgentsA Source-Code Study of Eleven Systems",
+   "url": "https://arxiv.org/html/2609.00006",
+   "snippet": "arXiv:2609.00006v1 [cs.SE] 15 Jul 2026"
+  },
+  {
+   "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses - Microsoft Research",
+   "url": "https://www.microsoft.com/en-us/research/publication/freehand-the-bitter-lesson-comes-to-agent-harnesses",
+   "snippet": "It outscores the first-party harness of every model (Codex, Claude Code, and Gemini CLI) in all 11 settings, by 5.1 points on average at 49% lower cost, and runs fastest on average: in a controlled side-by-side rerun, each of the other harnesses takes 17-62% longer. It also outperforms OpenCode, Pi,"
+  },
+  {
+   "title": "Beyond the Model: Demystifying Harness Effects in Software Engineering Agents",
+   "url": "https://arxiv.org/html/2609.32459",
+   "snippet": "September 26, 2026"
+  },
+  {
+   "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+   "url": "https://arxiv.org/html/2612.02442v1",
+   "snippet": "arXiv:2612.02442v1 [cs.AI] 01 Dec 2026"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://arxiv.org/abs/2612.02442",
+   "status": 200,
+   "text": "[2612.02442] Freehand: The Bitter Lesson Comes to Agent Harnesses Skip to main content Search Submit Donate Log in Search arXiv Press Enter to search · Advanced search --> Computer Science > Artificial Intelligence arXiv:2612.02442 (cs) [Submitted on 1 Dec 2026 ( v1 ), last revised 9 Dec 2026 (this version, v2)] Title: Freehand: The Bitter Lesson Comes to Agent Harnesses Authors: Zezi Zeng , Yuke Zhao , Muzhao Tian , Yifan Yang , Qi Dai , Bei Liu , Kai Qiu , Zhaoxin Luo , Ji Li , Rao Fu , Carlos Castro , Shengyu Fu , Bohan Zhuang , Jihua Zhu , Chong Luo View a PDF of the paper titled Freehand: The Bitter Lesson Comes to Agent Harnesses, by Zezi Zeng and 14 other authors View PDF HTML (experimental) Abstract: The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool suites and timeouts fix how to act, and threshold compaction decides what to remember -- and every such decision is fixed before the model has seen the task. For weaker models these presets are a crutch; for frontier models they become a cage. We introduce Freehand, a general-purpose harness built on one rule: give the model a shell, its own memory, and a meter -- and let it decide everything else. Across five domains and three frontier model families, Freehand is better, cheaper, and faster at the same time. It outscores the first-party harness of every model (Codex, Claude Code, and Gemini CLI) in all 11 settings, by 5.1 points on average at 45% lower cost, and runs fastest on average: in a controlled side-by-side rerun, each of the other harnesses takes 17-62% longer. It also outperforms OpenCode, Pi, DeepSeek Harness, and a bash-only harness that still fixes its workflow and timeouts, while with lower-tier models the first-party harnesses win again. As models grow stronger, the best harness is the one that decides the least. Code: this https URL Comments: 34 pages, 7 figures, 17 tables Subjects: Artificial Intelligence (cs.AI) ; Computation and Language (cs.CL); Software Engineering (cs.SE) Cite as: arXiv:2612.02442 [cs.AI] (or arXiv:2612.02442v2 [cs.AI] for this version) https://doi.org/10.48550/arXiv.2612.02442 Focus to learn more arXiv-issued DOI via DataCite Submission history From: Zezi Zeng [ view email ] [v1] Tue, 1 Dec 2026 18:59:11 UTC (1,176 KB) [v2] Wed, 9 Dec 2026 16:03:09 UTC (1,012 KB) Full-text links: Access Paper: View a PDF of the paper titled Freehand: The Bitter Lesson Comes to Agent Harnesses, by Zezi Zeng and 14 other authors View PDF HTML (experimental) TeX Source view license Additional Features Audio Summary Current browse context: cs.AI < prev | next > new | recent | 2026-12 Change to browse by: cs cs.CL cs.SE References & Citations SciX Google Scholar Semantic Scholar export BibTeX citation Loading... BibTeX formatted cit"
+  },
+  {
+   "url": "https://proceedings.colm.cc/paper_files/paper/2026/file/fde1a69a5b6e554b2f1f727197d2651d-Paper-Conference.pdf",
+   "status": 200,
+   "text": "%PDF-1.7 % 4 0 obj > stream x\u000fP(\u0002\u0000\u0007\u0001 endstream endobj 7 0 obj > stream x\u000fP(\u0002\u0000\u0007\u0001 endstream endobj 9 0 obj > stream x\u000fP(\u0002\u0000\u0007\u0001 endstream endobj 11 0 obj > stream x\u000fP(\u0002\u0000\u0007\u0001 endstream endobj 17 0 obj > stream x\u000fP(\u0002\u0000\u0007\u0001 endstream endobj 20 0 obj > stream x\u000fP(\u0002\u0000\u0007\u0001 endstream endobj 23 0 obj > stream x\u000fP(\u0002\u0000\u0007\u0001 endstream endobj 26 0 obj > stream x\u000fP(\u0002\u0000\u0007\u0001 endstream endobj 29 0 obj > stream x\u000fP(\u0002\u0000\u0007\u0001 endstream endobj 31 0 obj > stream x\u000fP(\u0002\u0000\u0007\u0001 endstream endobj 33 0 obj > stream x\u000fP(\u0002\u0000\u0007\u0001 endstream endobj 35 0 obj > stream x\u000fP(\u0002\u0000\u0007\u0001 endstream endobj 142 0 obj > stream xڭYKs8\u0012W6TI\u0013\u0004-Iv'v=@\u0014$qB\u001aӍnH,v| Gl3gqquNdɬ,fL,O(bX>\u0007\u0018Mmf5\u000f4\u000e/}]\\\u0014i+Cs{)͇{\u001a%qoW\u0002؈go\u0015QΪ\u00152Hjv0G$)LH*\u0001G$ \u0014d\u0007ܛ^?Ck}5\u000fPv\u0015]\b dN\u0006 }}ݵ8nM+44d\u0012Ƣ\u0018H}v!2\u0007\u000e4JTJ {\u0003Ův;c \u0005XlrwfCga\u0017\\$Ҩ@?j{\u0005KQVY\u0014\u00003s>4[{ .]\\ (ʉ o]]ݶB_ ..|d\u00027.J\u00141\u0012En|~5U=tþxCߺAW} +Nܝ\u000e^t 8޾yrF\u0018\u0013Uf7\u000f4ؒܜ5b[Hb\u0016&$?\u0007 >vX:,iu|eA}-q_HK\u0012 nЊ>\u001auD\u000eDVDEH,\u000f|\u001bNP8\u0013$J\u0002,4\u0001{* H\u0016[x%\u0000\u0016i8x\u0006Xf׎ _4 d{C\u0011Mvw\u0004ٲ\u00181Wi FdAe`7P\u0007?)dvZS\"sF:P\u0012\u0002G\u0012-l\u0007-EP\u0005\u0004!qMlźih2޴εWC6= L, !1\u000f\u0003\u0006B\u000e\u0015|z|`|\u000e@,y3 E h\u0013\u001b Cp\u0019 #PE3s4eF\\mwpVK\u0004\u0004vA\bu' \u0007{ F8PK!#1γ.5ݥ[v D,2ln$9\u0005BD,\u0003*gޫs4 z\u000f0 Kk݃KFF\u0004^w~rT\u0018+N\u000fe\u00114XOWGCyfRFB\u0014\u001bBQӀLw2\bHiz\u0003i`=Ÿ_^\u0004K jaP\u0010xNxLI\u0012 \u0010w L`mT@^lߒ4fˇ%\u0013p\u0001>\u0004\u0012ͬm\u0000q8\u0006F1R.\bA6/\u00041`\u0015g\u0011 nab _\"P\"&@' \u0000Q\u0019\u0010\u0016T]A\u0001v996f$0WC.\u0004\u0014\u0018\u0005/݄zؠB%\u001bE\u0019% \u0018-)@S\u0016,\u0019@\u0003ϔJc S\u0011\u0011 o x UQSPh\u0007{:l8ҐS \u0001\u0010 s%L\\\u0015b8쵵 r\u0018Z\u0010Rv\u00034\u0014l^~i.Tp4.\u0014gq+Ysye\"\u0015@\u0001 \u000e u.*ɧiI= Xy\u0011He\u0018$6\u0012ȏ\"oW)s ݒ?\u00137;1\bGHB\\ҟp\u0014NG* t̓;Kg 9![\u0019vGr}\u0000\u0016\ba Jm\"j\u0018 M|)T CK\u0000z\u0015ӿ pPm=_⒣o IPz\u000f \u001asո\u0004\u0000L[H`k\"뇺A6 -Tw \\c\u0017 \\Gأ )\u0003xؕG^\u0002lVG˱fPbZѫ8L(\"| '-1aK.jS\\\\\u0018FcGe\u000f\\M=\u0015yi!\u0004ڎ~+c\u0019\u000ed\u0012%} > /Type /XObject /Subtype /Form /FormType 1 /PTEX.FileName (./figures/learning_curves_simple.pdf) /PTEX.PageNumber 1 /PTEX.InfoDict 152 0 R /BBox [0 0 230.86110377 141.50251135] /Resources > /XObject >/ExtGState > /A2 > /A3 > /A4 > >>/Pattern >/Shading >/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ] >> /Length 1814 /Filter /FlateDecode >> stream xŘ[o\u001b7\u0010yž\u0014 Ls8@&1PI Gq\u0012Nk\u000e_ÕEr\u0018i4\u0001jC ^ 8 |9f\u00076t \u0015{sXce`J:@v\u0005j\u0010*KdB\u0010AT eEFC\u0010اm2 *]\u000e%Ή {\u000f\u00021^.GA\u0004cF.EǋA,D[Km\u0010.\u0007,a\u00175\u0010[ \"r\u001ab m\u0014 ^\u000eT\b\u0016\u001b0LqnЫА XYm\u0004=I9t:g-d 2rtx7p=\\\u000fom^\"Is|6 Wz,L\\5).N0G=\u0019 ^OMW\u00033;! r\"\u0005Vy,\u0011\u001b{6?\u0001('\u0006S &IY\u0018 b|6qڨ \\on0#.0MY\b\u0013nΊkOZLy0]Ȉ\b}Uمw;jr-%C~K$ -fO(\u0018:\u0005@V.\u0017i\u001b VH\u0000U c; G%\b2| N:\u0000:@\u0016s \u0018Ó8Z_\u000fw'V\bS\u0011\\p0\u0004 'oѐMl @ ;xJQƧEe\u00132|5o>|s7~\u0001Ɖ6x/ <>\u0012zt\u0012\"i,`J&?*5YL~Op\u000fs\u000fղix3\u0005ηp>\u000egØs \u0011N|\u0019.z } \u0007{iq p2ANd!3!d _ZZ4+AҲ2Dz$.n&p3 \\ Mh\u0012\u0017K\u0013z\u0004n\\[[p5ɫu8:^[s#J*\u0005 &ݭ:^Mjp /\u000e'y\u0017x19ɫu؜:\\\u0004Ϟ6 \u0013 / endstream endobj 156 0 obj > stream x]=o0 At@H\u000fvB7@bP\u0012\u0010\u0006}\u0018H+?~ %vt^*%-D f5Z\u0012\u0006i1 A*\u0016' $[\u0014N>E^gc\u0015\u0005D.9[*\u000e \u0018\u0000DFj&T/Z %\bu~kG(\u0014+ҮgWZ5B\u0012☞'n9V Ȋ[%\u0014[%C%sÞ\bg'iH \u0001{iH ;~\u0003Ґ\u0012\bg\u001b6qH8O\u0002S{ӻr5?o|1Ƶ, +wI* > stream x]SMk0\u0014+r \u0016WWM \"C?i!kPDoI\\̛/%>/\u0017\u0016mha]y؅ɾ] > stream xc`\u0019`!K\u0017+F\u000ev(́! \u0018\u0019x\u0000 \u0000I endstream endobj 164 0 obj > stream x\u000eP DO\"* \b\bMC't 6u\u001468\u0014q8|\u0013\u0010\u0012\u0011+hݕTvF޴BTSQ󠑴Iǋ^遑7 L \u0015\u0003 endstream endobj 165 0 obj > stream x7ixTUn-ՒTlB(\u0016 I\u0002&,)$\u0012\u0000\u0011\u00131FX\u0004҂v# \u0018T\u0010\u0011m\u0005i\u0011\u0016\u0010\u0014\u0014DEfĵCdZ>\u0011\u0018u|}^sv=s;\u0005 \u0000\u0004dp\u0019{#D \u001b5.o ^Ӊ~vo-\u0010%zÔɩR\u0016|\u000e IҪP-+4v\u0010}\u0013w4F4\u0004[_Q;j4\"\u0000$١Z0 \u0006u\u0015ɛ$z\u0007PY\u0000Jb؞7.%:辕U wf?$Z?}~MiȰd%C|UZ4`\u000f\u0013\u000eU'ZG\u0012%A7l-h\u0018Q[W^/\u0000 }\u0001O\u0016\u001b?\u0012QHӚ\u0002I0\u0002\u001b'm~\u001a)tw\u0003\\tyu`\u0019H&齉t]s\u0014L\"\u0006g b\u0010f$]N&W)}|}\u0000 \u0004oBu\u0012X\u0019%u94T]Orvy P5T\u0010g^:\u0004+j|\u001a5 5Ty\u001afv V-&͆\u0004+5?!?$j 4\b+= )`1!\u001adI{pɫ\u0018[\u0006>\u0018 \u0006p&c\u0015\u0017:\u0003' y;a F`V"
+  }
+ ]
+}

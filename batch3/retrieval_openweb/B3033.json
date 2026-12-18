@@ -1,0 +1,46 @@
+{
+ "id": "B3033",
+ "query": "作者与业内大佬不断交流来改进 aleph-tx。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:22:18+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "aleph(1) — texlive-binaries — Debian testing — Debian Manpages",
+   "url": "https://manpages.debian.org/testing/texlive-binaries/aleph.1.en.html",
+   "snippet": "|ALEPH(1) |General Commands Manual |ALEPH(1) |"
+  },
+  {
+   "title": "T-Free: Hierarchische autoregressive Transformer für Sprach-Fairness und Souveränität — Aleph Alpha",
+   "url": "https://aleph-alpha.com/blog/t-free-hierarchische-autoregressive-transformer",
+   "snippet": "## Ein Gamechanger für ressourcenarme Sprachen und Out-of-Distribution-Finetuning"
+  },
+  {
+   "title": "Aleph Alpha 开源 Kolibri 1.1：德英双语 MoE 引入稀疏注意力，官方称每任务 GPU 时间少 3.4 倍 | AREX",
+   "url": "https://www.arex-research.com/articles/dbbc356d-9917-4fea-8313-582e715db01a",
+   "snippet": "# Aleph Alpha 开源 Kolibri 1.1：德英双语 MoE 引入稀疏注意力，官方称每任务 GPU 时间少 3.4 倍"
+  },
+  {
+   "title": "Aleph-Alpha - Hugging Face",
+   "url": "https://huggingface.co/Aleph-Alpha",
+   "snippet": "### Team members 167"
+  },
+  {
+   "title": "Words don’t come easy (… to LLMs): Universal Text-Encoding for dynamic, multi-lingual alphabets revolutionizing efficiency and effectiveness for LLM training and inference — Aleph Alpha",
+   "url": "https://aleph-alpha.com/en/blog/words-dont-come-easy-to-llms-universal-text-encoding-for-dynamic-multi-lingual-alphabets-revolutionizing-efficiency-and-effectiveness-for-llm-training-and-inference-2",
+   "snippet": "Still, the preferred industries’ solution for overcoming such challenges is the investment"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://manpages.debian.org/testing/texlive-binaries/aleph.1.en.html",
+   "status": 200,
+   "text": "aleph(1) — texlive-binaries — Debian testing — Debian Manpages MANPAGES Skip Quicknav Index About Manpages FAQ Service Information / testing / texlive-binaries / aleph(1) links language-indep link package tracker raw man page table of contents NAME SYNOPSIS DESCRIPTION OPTIONS ENVIRONMENT BUGS FILES SEE ALSO AUTHORS other versions trixie 2024.20240313.70630+ds-6 testing 2026.20260303.78225+ds-6 unstable 2026.20260303.78225+ds-6 Scroll to navigation ALEPH(1) General Commands Manual ALEPH(1) NAME ¶ aleph - extended TeX with Unicode and bidirectional typesetting support SYNOPSIS ¶ aleph [ options ] [ & format ] [ file [ more-input ] | [ \\ more-input ] DESCRIPTION ¶ Run the Aleph typesetter on file , usually creating file.dvi . If the file argument has no extension, \".tex\" will be appended to it. See tex(1) for details of command-line parsing. Aleph is no longer being actively developed; see LuaTeX for current activity with Unicode and TeX. Aleph is still maintained and distributed for the sake of supporting existing documents. Aleph is essentially the extended TeX engine Omega, plus the etex(1) extensions. Omega was developed starting in the 1990s to support Unicode and bidirectional typesetting. To support this, it implements \"Omega translation process\" files ( .otp ), which are compiled into \"Omega compiled process\" files ( .ocp ). Omega, and hence Aleph, also has its own extended font formats, analogous to TeX's: Omega metric files ( .ofm ) and Omega virtual fonts ( .ovf ), along with their corresponding human-readable \"property list\" forms ( .opl and .ovp ). OPTIONS ¶ See tex(1) . The -enc, -mltex, -translate-file, and -8bit options are not present in Aleph. There are no Aleph-specific options. ENVIRONMENT ¶ See tex(1) . BUGS ¶ See tex(1) . FILES ¶ $TEXMFMAIN/tex/plain/config/aleph.ini The driver file that builds the Aleph format file, aleph.fmt , in TeX Live. SEE ALSO ¶ tex(1) , luatex(1) . ofm2opl(1) , opl2ofm(1) , ovf2ovp(1) , ovp2ovf(1) . otangle(1) , odvicopy(1) , odvitype(1) . Aleph package page on CTAN: https://ctan.org/pkg/aleph Omega package page on CTAN: https://ctan.org/pkg/omega Clearly, this manual page is a bare minimum. Unfortunately, there is no comprehensive documentation on either Omega or Aleph. The Web2c ( https://tug.org/web2c ) and Kpathsea ( https://tug.org/kpathsea ) manuals have brief mentions of the programs and file formats. Perhaps most usefully, a number of articles were published in TUGboat on their development and usage, mostly by John Plaice and Yannis Haralambous: https://tug.org/TUGboat . Other than that, use the source. AUTHORS ¶ TeX was created by Donald E. Knuth. The primary authors of the Aleph enhancements are John Plaice and Yannis Haralambous, as they are the authors of Omega. The e-TeX extensions were primarily written by Peter Breitenlohner, and added to Aleph by Giuseppe Bilotta. Public discussion list and bug reports: https://lists.tug.org/tex-k 15 January 2026 Web2C 2026 Source file: aleph.1.en.gz (f"
+  },
+  {
+   "url": "https://aleph-alpha.com/blog/t-free-hierarchische-autoregressive-transformer",
+   "status": 200,
+   "text": "T-Free: Hierarchische autoregressive Transformer für Sprach-Fairness und Souveränität — Aleph Alpha Unsere Modelle Offering Blog Newsroom Kontakt Meet our model Zur Model-Seite Modellübersicht Unsere Modelle Bienenelfe Angebotsübersicht Solutions Plattform Services Aktuelle Blogbeiträge Alle Blogposts Bienenelfe-Mini: A Capable MoE for Research YASA: How Sparse Attention Made Bienenelfe 1.1 up to 14× More Efficient Aktuelle Meldungen Alle Newsartikel Aleph Alpha x Opper Aleph Alpha releases Bienenelfe 1.1: sovereign open-weight AI model with 3.4 times higher cost efficiency Unsere Modelle Modellübersicht Unsere Modelle Bienenelfe Offering Angebotsübersicht Solutions Plattform Services Blog Aktuelle Blogbeiträge Alle Blogposts Bienenelfe-Mini: A Capable MoE for Research YASA: How Sparse Attention Made Bienenelfe 1.1 up to 14× More Efficient Newsroom Aktuelle Meldungen Alle Newsartikel Aleph Alpha x Opper Aleph Alpha releases Bienenelfe 1.1: sovereign open-weight AI model with 3.4 times higher cost efficiency Kontakt Forschung Aleph Alpha Blog 22.01.2025 T-Free: Hierarchische autoregressive Transformer für Sprach-Fairness und Souveränität Gamechanger für ressourcenarme Sprachen Subwort-Tokenizer-Probleme HAT-Architektur Pre-Training Lass uns Finnisch lernen! Continued Pre-Training Instruction-Finetuning Inferenz-Effizienz Robustheit Fazit Ein Gamechanger für ressourcenarme Sprachen und Out-of-Distribution-Finetuning Unser Ziel bei Aleph Alpha Research ist es, robuste und leistungsfähige Sprachmodelle zu bauen, die sich einfach und effizient an viele unterschiedliche Sprachen, Domänen und Use-Cases anpassen lassen. Ein Aspekt, der diese Anpassbarkeit behindert, ist der Einsatz von Tokenizern mit starren, vorab gefitteten Vokabularen. Deshalb arbeiten wir an vokabular-freien Sprachmodellen. Diese Forschungsrichtung fassen wir unter dem Namen „T-Free“ zusammen, der unser erstes peer-reviewtes Paper war, das wir vor etwa einem Jahr auf der EMNLP 2024 vorgestellt haben. In diesem Blogpost schauen wir uns einen tokenizer-freien Ansatz genauer an, den wir in einem aktuellen Paper vorgeschlagen und Hierarchical Autoregressive Transformers (HAT) genannt haben. Wir zeigen insbesondere, wie ein solches Modell auf Englisch vortrainiert und effizient an das Lernen einer neuen, zuvor ungesehenen Sprache angepasst werden kann. Unser HAT-Modell erreicht beim englischen Pre-Training und beim finnischen Continued Pre-Training vergleichbare Evaluationsergebnisse wie ein tokenizer-basiertes Modell – und ist während der Inferenz im Englischen 18% effizienter und im Finnischen 200% effizienter. Subwort-Tokenizer und ihre Probleme In der computergestützten Sprachmodellierung bezeichnet Tokenisierung den Prozess, einen Textabschnitt in Einheiten zu zerlegen, die ein Modell verarbeiten kann. Zwei grundlegende Ansätze sind Tokenisierung auf Zeichen-Ebene [Fußnote: Zeichen können sich auf unterschiedliche Basis-Alphabete beziehen. Eine gängige Wahl, die wir unten übernehmen,"
+  }
+ ]
+}

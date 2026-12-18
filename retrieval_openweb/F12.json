@@ -1,0 +1,51 @@
+{
+ "id": "F12",
+ "query": "GitHub 上那个拿到 56 万 Star 的项目就是 Build Your Own X。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T14:24:41+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "codecrafters-io/build-your-own-x: Comprehensive directory… | RepoRadar",
+   "url": "https://reporadar.spreix.com/repos/codecrafters-io/build-your-own-x",
+   "snippet": "# [codecrafters-io](https://github.com/codecrafters-io) / build-your-own-x Public"
+  },
+  {
+   "title": "build-your-own-x：GitHub 上 star 最多的仓库，只是一份从零实现的教程清单 - Text Matrix",
+   "url": "https://txtmix.com/posts/tech/codecrafters-build-your-own-x-programming-guide",
+   "snippet": "大部分程序员的学习路径是：先学会用某个工具，然后读文档，遇到问题去搜答案。这套方法对付日常开发够用，但很难深入——你一直在用技术，很少真正理解它。"
+  },
+  {
+   "title": "codecrafters-io/build-your-own-x GitHub stats: 569k stars, star history and rank | Repocharts",
+   "url": "https://www.repocharts.com/repo/github/codecrafters-io/build-your-own-x",
+   "snippet": ""
+  },
+  {
+   "title": "GitHub Star 排名（2026/5/19–2026/12/14）| Data Race",
+   "url": "https://data-races.com/zh/datasets/brand-github-stars",
+   "snippet": "# GitHub Star 排名"
+  },
+  {
+   "title": "codecrafters-io/build-your-own-x GitHub stars and rank | git-star-ranking",
+   "url": "https://git-star-ranking.com/codecrafters-io/build-your-own-x",
+   "snippet": "# [codecrafters-io](https://git-star-ranking.com/codecrafters-io) / build-your-own-x"
+  },
+  {
+   "title": "Build Your Own X GitHub Repo: 382 Tutorials, 10 to Start With — Pickuma",
+   "url": "https://pickuma.com/for-dev/build-your-own-x-10-project-tutorials/",
+   "snippet": "# Build Your Own X GitHub Repo: 382 Tutorials, 10 to Start With"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://reporadar.spreix.com/repos/codecrafters-io/build-your-own-x",
+   "status": 200,
+   "text": "codecrafters-io/build-your-own-x: Comprehensive directory… | RepoRadar RepoRadar / Trending Reports Blog MCP Watchlist Request a repo Subscribe All repositories Browse by category Trending today Trending this week Trending this month Trending archive (by date) Reports archive All topics All languages Your watchlist Most starred build-your-own-x 569.6K awesome 553.8K public-apis 505.2K rea 501.8K freeCodeCamp 460.3K openclaw 396.3K system-design-primer 380.6K coding-interview-university 365.8K Languages Python 355 TypeScript 290 Rust 133 JavaScript 92 Go 73 C++ 38 C 30 Shell 23 Swift 23 HTML 22 Topics ai-agents ai claude-code llm python mcp developer-tools cli automation typescript codex rust ai-agent claude codecrafters-io / build-your-own-x Public Master programming by recreating your favorite technologies from scratch. AI summary: Comprehensive directory of tutorials for recreating major software tools and technologies from scratch. Star on GitHub Overview Activity Insights Issues 279 Pull requests 382 Releases 0 Tags 1 Stars 569.6K +223 today Forks 53.1K Watchers 6.8K Open issues 279 Open PRs 382 Contributors ~178 Commits 662 Branches 3 Views (30d) 13 Markdown No license Created May 9, 2018 Last push 27d ago + 1.2K stars this week + 6.4K this month Quick answers What is build-your-own-x? Comprehensive directory of tutorials for recreating major software tools and technologies from scratch. What does build-your-own-x do? This repository curates links to tutorials that guide you through recreating popular software. It covers everything from databases and operating systems to programming languages and 3D renderers. Users learn by building these fundamental technologies entirely from scratch. The project emphasizes practical, hands-on learning over theoretical study. It serves as a comprehensive index for developers wanting to truly understand how underlying systems work. Who is build-your-own-x for? Self-taught programmers and computer science students seeking practical experience. Senior developers looking to understand the inner workings of fundamental systems will also benefit. How do I get started with build-your-own-x? git clone https://github.com/codecrafters-io/build-your-own-x How popular is build-your-own-x on GitHub? codecrafters-io/build-your-own-x has 569,579 stars and 53,138 forks on GitHub, and gained 1,247 stars in the last 7 days. Star history since Jul 29, 2026 569.6K stars as of Dec 16, 2026 . Measured daily since Jul 29, 2026; GitHub no longer exposes earlier star timestamps. Contribution activity commits per day, last 52 weeks 46 commits in the last year Less More Signals and awards derived from tracked data Landmark project 569,579 stars Battle-tested 8 years of history Community-driven ~178 contributors Continuous integration Automated checks passing Repeat trending 27 trending appearances Top 10% tracked Rank 1 of 1305 What build-your-own-x does This repository curates links to tutorials that guide you through recreating po"
+  },
+  {
+   "url": "https://txtmix.com/posts/tech/codecrafters-build-your-own-x-programming-guide",
+   "status": 200,
+   "text": "build-your-own-x：GitHub 上 star 最多的仓库，只是一份从零实现的教程清单 - Text Matrix 跳到正文 Text Matrix 技术笔记 行业快讯 视频精读 财富自由 思考与随笔 搜索 Text Matrix 搜索 技术笔记 行业快讯 视频精读 财富自由 思考与随笔 目录 build-your-own-x：GitHub 上 star 最多的仓库，只是一份从零实现的教程清单 posts posts 2026-04-25T11:20:00+08:00 build-your-own-x：一份按 30 个技术方向整理的外部教程清单，55 万 star，GitHub 上 star 最多的仓库。它不提供教程，只做筛选和归类——让你跟着好教程从零写出 Git、Docker、BitTorrent。 技术笔记 教育, 编程语言, 系统设计, 学习路径 TextMatrix 收录于 技术笔记 2026-04-25 预计阅读 18 分钟 目录 目录 它是什么 收录全景 组织方式的取舍 三个教程深拆 从 wyag 理解 Git 的内容寻址 从 500 行 C 代码理解容器本质 从 BitTorrent 客户端理解 P2P 协议 选择与学习路径 按难度梯度 按职业方向 一篇教程怎么推进 要不要上 Codecrafters 平台 边界与价值 延伸阅读 大部分程序员的学习路径是：先学会用某个工具，然后读文档，遇到问题去搜答案。这套方法对付日常开发够用，但很难深入——你一直在用技术，很少真正理解它。 build-your-own-x 仓库换了一条路： 从零实现你每天依赖的技术 。跟着一份份手把手的教程，写出一个能跑的 Git、一个能下载文件的 BitTorrent 客户端、一个能隔离进程的容器。 这个仓库 2018 年 5 月由 Daniel Stefanovic 创建，现由 CodeCrafters 公司维护，内容只有一个 README。截至 2026 年 10 月 5 日，它累计 551,544 Stars ，是 GitHub 上 star 最多的仓库——第二名 sindresorhus/awesome 是 51.5 万，第三名 public-apis 是 48.6 万。 先说清它到底是什么：这不是一个自带代码的教程项目，而是一份 精选的教程清单 。它不提供需求规范和测试用例，只负责把散落在各处的「从零实现某个技术」的优秀教程按主题归类。判断它有没有价值，要看它选进来的教程质量，而不是它自己写了什么。 目录 它是什么 收录全景 组织方式的取舍 三个教程深拆 选择与学习路径 边界与价值 延伸阅读 它是什么 看文档学会的是 API 调用顺序，不是设计决策背后的权衡。读源码面临的是信息过载——你打开 Linux 内核的 TCP/IP 协议栈实现，几万行代码扑面而来，根本不知道从哪入手。 build-your-own-x 收录的教程换了一种方式： 学习理论 → 从零实现简化版本 → 对比官方实现 → 理解设计权衡 每篇教程给你「做什么」和「怎么做」的完整路径，细节由你自己填。自己实现一遍，卡住的每一步都是知识里的空洞，补洞的效率比通读文档高。README 卷首引了费曼的那句话：What I cannot create, I do not understand——我造不出来的东西，说明我还没弄懂它。 收录全景 仓库按技术方向归类教程，共 30 个方向、359 篇教程，涉及 30 余种编程语言（2026 年 10 月统计）。以下是几个代表性方向及其收录的知名教程： 方向 代表教程 语言 Git Write yourself a Git（wyag） 、 Gitlet 、 ugit Python / JavaScript Docker Linux containers in 500 lines of code 、 bocker（约 100 行 bash） C / Shell 数据库 Let’s Build a Simple Database 、 Build Your Own Redis from Scratch 、 Build Your Own Database from Scratch C / C++ / Go BitTorrent Building a BitTorrent client from the ground up in Go 、 A BitTorrent client in Python 3.5 Go / Python 编程语言 Build Your Own Lisp 、 Crafting Interpreters 、 Write Yourself a Scheme in 48 Hours C / Java / Haskell 操作系统 os-tutorial 、 Writing an OS in Rust 、 Operating Systems: From 0 to 1 C / Rust 3D 渲染 Ray Tracing in One Weekend 、 tinyrenderer C++ 前端框架 Build your own React（pomb.us） 、 Redux: Implementing Store from Scratch JavaScript 完整分类（3D Renderer、AI Model、Blockchain、Database、Docker、Emulator、Game、Git、Network Stack、Neural Network、Operating System、Programming Language、Shell、Web Browser、Web Server 等）见仓库 README 顶部的目录。 组织方式的取舍 这个仓库的做法有三处值得拆开看。 按主题归类，每个主题配多个语言版本。 想深入数据库底层，可以按 C → C++ → Go 的顺序读三篇不同实现，看到的是同一问题在不同语言里的不同解法。 链接外部教程，不自建教程。 仓库维护者只负责筛选和归类，内容质量由社区和原文作者背书。代价是链接可能失效、教程深度参差；好处是能收录不同作者的视角，避开单一团队的「标准答案」。 免费索引与付费平台并存。 同一个团队还维护着 Codecrafters 平台 ，把「从零实现」做成了带自动化测试的付费挑战。两者什么关系、各适合谁，见后文「选择与学习路径」。 三个教程深拆 挑三个有代表性的教程做完整走查，感受「从零构建」到底意味着什么。 从 wyag 理解 Git 的内容寻址 Write yourself a Git（wyag） 用 Python 从零实现 Git 的核心命令。它带出的 Git 内部架构大致分这几层： ┌─────────────────────────────────────────┐ │ 用户命令层（git init / add / commit） │ ├─────────────────────────────────────────┤ │ 命令分派层（解析子命令、参数与帮助） │ ├────────────────────────────"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": "B3109",
+ "query": "学完还能拿官方认证徽章。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:31:41+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "认证 - 亚马逊广告学习在线的认证培训课程",
+   "url": "https://advertising.amazon.com/academy/certifications?activeLocale=zh-cn",
+   "snippet": "logo Amazon Ads Academy"
+  },
+  {
+   "title": "关于 Coursera 徽章",
+   "url": "https://www.coursera.support/s/article/learner-000002274?language=zh_CN",
+   "snippet": "## 关于 Coursera 徽章"
+  },
+  {
+   "title": "Can I get an IBM Badge?",
+   "url": "https://help.edx.org/edxlearner/s/article/Can-I-get-an-IBM-Badge?language=en_US",
+   "snippet": "## Can I get an IBM Badge?"
+  },
+  {
+   "title": "Can I get an IBM Badge? – edX Help Center ",
+   "url": "https://support.edx.org/hc/en-us/articles/1500006702781-Can-I-get-an-IBM-Badge",
+   "snippet": "# Can I get an IBM Badge?"
+  },
+  {
+   "title": "Earning Credentials - TKMG Academy",
+   "url": "https://tkmgacademy.com/faqs/earning-credentials",
+   "snippet": "That said—because we recognize that continuous learning is a powerful career booster and that proof of learning is an important means to demonstrate one’s commitment to continuous learning—TKMG Academy learners receive a signed and numbered **Certification of Completions** after completing our cours"
+  },
+  {
+   "title": "About Coursera Badges",
+   "url": "https://www.coursera.support/s/article/learner-000002274?language=en_US",
+   "snippet": "## About Coursera Badges"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://advertising.amazon.com/academy/certifications?activeLocale=zh-cn",
+   "status": 200,
+   "text": "认证 - 亚马逊广告学习在线的认证培训课程 Amazon Ads Academy Amazon Ads Academy 亚马逊广告认证 获取认证，证明您在亚马逊广告方面的专业能力。通过认证评估后，您将获得亚马逊广告数字徽章和可下载的证书，这能展示您在亚马逊广告产品与解决方案（从搜索广告到程序化广告）方面的专业水平。获得认证，即可向广告行业展示您在运用亚马逊广告推动成效方面的专业能力。 认证 我的成就 常见 问题解答 我可以在亚马逊广告学习在线获得哪些类型的认可？ 您可以获得两种类型的认可：完成产品认证评估的认证徽章和完成非认证教育内容的学习路径奖励。 认证徽章和学习路径奖励有什么区别？ 学习路径和认证都支持您通过亚马逊广告实现职业发展。认证徽章是行业认可的证书，可通过严格的评估来验证您的专业知识。学习路径奖励旨在表彰您在持续学习和完成实用的互动培训方面所做的努力，这些培训可以帮助您完成日常广告任务。 何时能获得亚马逊广告认证徽章？ 您完成认证评估且结果显示成功后，徽章通常会在 24 小时之内显示在您的账户中。 我可以下载我的认证吗？ 可以，您可以从亚马逊广告学习在线个人资料中的 我的成就 页面下载您的认证。每项已完成的认证均提供可下载的 PDF 证书，其中包含您的姓名、认证名称、完成编号、完成日期以及有效期。您还可以直接在 LinkedIn 上分享您的认证。 我能否在 LinkedIn 上分享我的认证徽章和奖励？ 可以，您可以通过手动输入认证信息或使用 我的成就 页面上的分享功能将您的认证徽章或学习路径奖励添加到您的 LinkedIn 个人资料中。 如果我没通过认证评估，可以重新参加吗？ 是的，如果您没有通过评估，只需等待 24 小时后，就能再次参加评估。您可以按照自身需求，多次参与评估。 如何重新获得认证？ 如果您的认证即将到期或已经过期，您可以通过点击认证学习路径上的“重考”按钮来获得重新认证。要获得重新认证，您需要再次完成规定的课程模块以及相应的评估。如果仅参加评估，即便您通过了评估，也不会获得新的认证。 我必须一次性完成认证评估吗？ 是的，一旦您开启了认证评估，就必须在一个会话流程中完成该评估。要是您中途退出或者网络连接中断了，您的进度将不会被保存，需要重新开始。在开始评估之前，建议您预留出大约 60 至 90 分钟不间断的时间，同时要确保网络连接稳定可靠。"
+  },
+  {
+   "url": "https://www.coursera.support/s/article/learner-000002274?language=zh_CN",
+   "status": 0,
+   "text": ""
+  }
+ ]
+}

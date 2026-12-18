@@ -1,0 +1,25 @@
+{
+ "id": "G043",
+ "query": "这个 Skill 专门为了解决「一看就会、一做就废」的学习问题。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D001",
+   "url": "https://github.com/KKKKhazix/khazix-skills",
+   "score": 21.953,
+   "excerpt": "hazix-skills codex plugin add khazix-skills@khazix-skills 更新： codex plugin marketplace upgrade khazix-skills 。 插件装出来的 Skill 会带 khazix-skills: 前缀（比如 khazix-skills:leader ）。插件和手动复制选一种就行，别两边都装，免得列表里出现两份一样的。 想直接下压缩包或看历史版本，去 Releases 。有些第三方市场同步慢，或者会漏掉里面的脚本和资料，完整版都以这个仓库和 Release 为准。 顺带说一句，以前老教程里提过的 skill-manage ／自演进管理器三件套不在这里分发，现在维护的就是下面这七个。 ✨ Skills 🎭 agent-cast（多模型协作） \"别让一个模型自己写、自己审、自己拍板。需要时叫另一个模型过来配合，最终决定权还在你正在用的主助手手里。\" 让你正在用的 AI 编程助手，随时调用电脑上装的其他 AI 工具过来配合：一起独立出方案、帮忙挑毛病、接一块活在独立目录里写，或者改完代码审一遍。你只管开口，找谁、怎么交代、回来怎么核实，主助手自己会办妥。 平时怎么用 “这个方案也让 Gemini 独立出一份”：各出各的思路，主助手核对完合出一份给你 “让 GPT 看看我的方案”：帮忙查查漏洞和风险，说说换它会怎么做 “这块交给 Codex 来做”：给它一个干净的独立副本干活，不碰当前文件，验收没问题再合进来 “让 GPT 审一下刚才的改动”：自动带上未提交改动和新建文件，按轻重列出问题，主助手回代码核实后再处理 “问问 Gemini 怎么看”：卡壳或拿不准时听听另一个模型的意见；点两个模型就会并行独立看、互不干扰 开箱即用，随时扩展 只需 Python 3.9+，零外部依赖。首次自动扫描本机已安装的命令行工具，用到谁直接叫就行，无需提前折腾。 内置 15 个工具的自动识别：Codex、Claude Code、Antigravity、智谱 ZCode、OpenClaw，以及通过 ACP 协议接入的 Gemini CLI、Grok Build（原 Cursor）、OpenCode、Hermes Agent、pi、DeepSeek Harness、CodeBuddy、Qwen Code、Kimi Code、MiniMax Code。 默认设置随时能调（换模型、改思考深度、换优先顺序），也支持自定义自己的场景，或者把你自己的 Agent 接进来做二次开发。 几点说明 macOS / Linux / Windows 都能用（需要 Python 3.9+）：15 个工具都在 macOS 上实机跑通过，Windows 和 Linux 已做跨平台适配并过了三端测试；注意要叫来配合的工具必须先装好命令行版并登录，光有网页版不行。 只读场景靠提示约束加事后比对目录，不是系统级的硬隔离， 别拿它去审来历不明的外部代码或陌生仓库 。 配置存在 ~/.config/agent-cast/ ，多个助手共用一份，里面不存任何密钥。 → SKILL.md · 详细说明 · 自定义与二次开发 🧭 leader（领导） \"你说让测试变绿，最省力的办法不是修代码，是把测试删了。\" 它只解决一件事：帮你定义目标"
+  },
+  {
+   "doc_id": "D019",
+   "url": "https://github.com/Azhi-ss/academic-figure-skills",
+   "score": 13.741,
+   "excerpt": "ADME_EN.md README_EN.md manifest.json manifest.json View all files Repository files navigation README Contributing MIT license More items Academic Figure Skills 简体中文 | English Academic paper figure skills for Claude Code, Cursor, Codex & Gemini CLI. AI 驱动的学术论文配图技能包：看材料 → 第一次出图前选定风格 → 设计并生图 → 对照原图检查。图交出去之后，会问你要不要把这张示意图做成可编辑 PPT。你同意之后， fig-pptx 才做：干净背景、一张完整的透明框架，文字是真文本框。不把图切成格子再拼回去。 是什么？ 3 个可独立安装的 agent skill。 fig-analyze 看仓库、论文、草稿和参考图。 fig-draw 定风格、写规格、生图、检查。交付后会问要不要做成可编辑 PPT，你同意之后 fig-pptx 才做。第一次出图若还没点名风格、也没有要跟随的参考图，会先展示 6 张预览并停下。「直接画」只跳过提示词展示，不代替选风格。三个画面是 classic-technical 、 pastel-airy-ui 、 illustrated-modular ； reference-led 是照着你给的参考图走，不会自动变成手绘风。互不相关的来源或互不相关的图可以分开做；一张图从设计画到检查仍由同一次流程做完。 3 skills · 3 core style profiles · native Codex rendering · reference-aware revision · Install: npx skills add Azhi-ss/academic-figure-skills -g --all 快速开始（30 秒） # 全局安装全部技能（推荐） npx skills add Azhi-ss/academic-figure-skills -g --all 然后对 agent 说： \"分析这个仓库再出图。还没定风格就先给我看预览，选定后再画，不用展示 prompt\" \"参考这篇论文 Figure 2 的画法重画我的框架；保留风格，不复制内容\" 先看有哪些 skill（不安装）： npx skills add Azhi-ss/academic-figure-skills -l 构造、诊断与修订画图提示词 直接调用 fig-draw ，不另建第二套 prompt 编译器： 你可以这样说 交付 “根据这些机制构造英文画图 prompt，先不要生图” 设计简报、完整 prompt、待核实项 “诊断这个 prompt 为什么容易画乱，不改文件” 问题位置、影响和最小修正建议 “颜色丰富一些，但节点、文字、连线不动，修改 prompt” 改动与保留清单、完整新 prompt “按照这个 prompt 直接画图，不用返回提示词” 校验后的内部 prompt、图片和逐版本审核 设计顺序是：读者要看懂什么 → 有证据的结构 → 选定风格或参考图 → 再定布局、锚点和文字 → 把每条边写死 → 出图"
+  },
+  {
+   "doc_id": "D030",
+   "url": "https://juejin.cn/post/7715369397736538121",
+   "score": 12.044,
+   "excerpt": "今日 GitHub 最热开源：mattpocock/skills，33.9 万星的 AI 编程技能包，让 Agent 按真工程师的方法干活 - 掘金 首页 沸点 课程 APP AI用量 作品广场 搜索历史 清空 创作者中心 写文章 发沸点 写笔记 写代码 草稿箱 创作灵感 查看更多 登录 注册 今日 GitHub 最热开源：mattpocock/skills，33.9 万星的 AI 编程技能包，让 Agent 按真工程师的方法干活 Yangpo 2026-12-05 81 阅读6分钟 一句话讲清：mattpocock/skills 是 Matt Pocock 每天真实在用的那套 AI 编程助手技能合集——不是帮你“vibe coding”的魔法提示词，而是把几十年软件工程经验压缩成 27 个小而可组合的技能，让 Claude Code、Codex、Copilot、Gemini CLI 这些 Agent 在动手之前先对齐需求、写代码时有反馈回路、做完之后还能保持架构不腐烂。 项目：mattpocock / skills；仓库： github.com/mattpocock/… ；2026 年 12 月 5 日 GitHub Trending 日榜第 1 位；总 star 339,576，fork 28,706；当日新增 694 star；作者 Matt Pocock（TypeScript 教学作者，aihero.dev），MIT 协议；仓库创建于 2026 年 2 月 3 日，现有 590 次提交、10 个 Release。 先看数字：不到一年冲到 33.9 万星 这个仓库 2026 年 2 月 3 日才创建，到今天不到十个月，总 star 已经 339,576，fork 28,706，watcher 1,716。今天一天又涨了 694 star，登顶 GitHub Trending 日榜第一。 这个量级说明一件事：AI 编程助手已经进了大量开发者的日常工作流，但大家共同的痛点不是“AI 会不会写代码”，而是“AI 写出来的东西能不能用、好不好改”。这个项目火，正是因为它直面了这四个失败模式——作者在 README 里原话说，这些技能就是为了修他在 Claude Code、Codex 等 Agent 上反复看到的毛病。 它解决的四个真问题 第一，Agent 没理解你要什么。 软件开发最常见的失败就是需求错位，你以为对方懂了，做出来才发现完全不是那回事，AI 时代也一样。解法是开工前先“拷问”一轮： /grill-me 会就你的计划追问到底，直到设计树的每个分支都敲定； /grill-with-docs 在此基础上还会顺手帮你建领域模型、写进术语表和架构决策记录（ADR）。作者说，这是他最受欢迎的技能，每次改动前都值得用一次。 第二，Agent 话太多、术语对不上。 刚进项目的 Agent 不懂你们的行话，20 个词才能说清 1 个词的意思。解法是建立一套共享语言：项目里的 GLOSSARY.md 把啰嗦表述统一成术语。好处不只是读起来顺——变量、函数、文件命名随之统一，代码库更好导航，Agent 思考花的 token 也更少。 第三，代码跑不起来。 对齐了需求，写出的代码还是可能是坏的，根源是缺少反馈回路：没有静态类型、浏览器验证和自动化测试，Agent"
+  }
+ ]
+}

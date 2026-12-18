@@ -1,0 +1,51 @@
+{
+ "id": "B3087",
+ "query": "给 Antigravity 配上这两个 MCP 后，整个过程都在本机跑。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:28:57+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Google Antigravity MCP 与 MCP Apps 实战：agy mcp、懒加载与 ui:// | 小河马的博客",
+   "url": "https://hippo0913.com/2026/11/28/antigravity/08-mcp-servers-and-mcp-apps-ui",
+   "snippet": "# Google Antigravity MCP 与 MCP Apps 实战：agy mcp、懒加载与 ui://"
+  },
+  {
+   "title": "Antigravity how to add MCP: IDE, app and CLI | ClaudeGPT Si",
+   "url": "https://claudegpt.si/news/antigravity-how-to-add-mcp",
+   "snippet": "# How to add an MCP server in Google Antigravity: IDE, app and CLI"
+  },
+  {
+   "title": "MCP Server 整合教學（2026）：在 Antigravity 連接資料庫、GitHub 與 Figma | 小人物看世界",
+   "url": "https://blog.che-ya.com/antigravity-mcp-server-integration/",
+   "snippet": "在 Antigravity 中整合 MCP Server：連接資料庫、GitHub、Figma 與外部服務封面圖"
+  },
+  {
+   "title": "Add MCP Servers to Antigravity | ClawDocx",
+   "url": "https://clawdocx.com/docs/antigravity-add-mcp-servers",
+   "snippet": "Intermediate Configuration [Google Antigravity](https://clawdocx.com/ai-agents/antigravity) [MCP](https://clawdocx.com/ai-agents/mcp)"
+  },
+  {
+   "title": "MCP in Antigravity CLI | Google Antigravity Docs",
+   "url": "https://antigravity.google/docs/cli/mcp",
+   "snippet": "### Antigravity CLI"
+  },
+  {
+   "title": "How to Install an MCP Server in Antigravity, Step by Step",
+   "url": "https://agxmart.com/blog/install-mcp-server-antigravity",
+   "snippet": "To install an MCP server in Google Antigravity, either pick it from the built-in MCP Store, or add an entry under `mcpServers` in `~/.gemini/config/mcp_config.json` (or in `.agents/mcp_config.json` inside your workspace), using `command` for a local server or `serverUrl` for a remote one, then refre"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://hippo0913.com/2026/11/28/antigravity/08-mcp-servers-and-mcp-apps-ui",
+   "status": 200,
+   "text": "Google Antigravity MCP 与 MCP Apps 实战：agy mcp、懒加载与 ui:// | 小河马的博客 文章 88 标签 11 分类 3 首页 专栏 Antigravity 实战 (15篇) Antigravity 工程化 (6篇) Claude Code 入门 (32篇) Claude Code 进阶 (11篇) Ubuntu 工作站搭建 (10篇) Agent Harness 工程 (4篇) 归档 分类 标签 资源 关于 中文 简体中文 English 日本語 한국어 繁體中文 Español Français Русский 小河马的博客 Google Antigravity MCP 与 MCP Apps 实战：agy mcp、懒加载与 ui:// 返回首页 搜索 首页 专栏 Antigravity 实战 (15篇) Antigravity 工程化 (6篇) Claude Code 入门 (32篇) Claude Code 进阶 (11篇) Ubuntu 工作站搭建 (10篇) Agent Harness 工程 (4篇) 归档 分类 标签 资源 关于 中文 简体中文 English 日本語 한국어 繁體中文 Español Français Русский Google Antigravity MCP 与 MCP Apps 实战：agy mcp、懒加载与 ui:// 发表于 2026-11-28 | 更新于 2026-11-28 | Antigravity 实战 | 总字数: 5.3k | 阅读时长: 20分钟 | 浏览量: Google Antigravity MCP（ mcp_config.json ） 负责把 Jira、数据库、文档检索与本机浏览器调试等外部工具按 Stdio 或 Streamable HTTP 接入 Agent， MCP Apps（ ui:// ） 则允许服务端直接在隔离 iframe 中渲染可点击交互的看板与表单界面。 把 MCP 真正用进日常研发流，通常会卡在三个地方： 远程服务连不上 ：拿了老文档里的 /sse 地址填进配置，握手直接失败； 上下文突然变贵 ：刚挂上 chrome-devtools 、 memory 、 context7 等三四个服务，还没开始写代码，上下文就先吃掉一两万 Token； 纯文本输出交互太差 ：工单列表、任务看板、数据库表结构全打印成几百行 Markdown，改个状态还得再打字让模型重跑一遍。 这篇基于本机 agy v1.5.19 实测与官方 mcp_servers.md / mcp-app-development 规范，完整拆解 agy mcp 命令参数红线、Lazy Loading 省 Token 机制与 ui:// 内嵌界面排错（重型 MCP 代理封装见 工程化实战 #2：MCP 懒加载代理 ，安装与全局常见故障见 Antigravity 实战 FAQ ）。 一、MCP 配置位置、两种传输与 /sse 大坑 在 Antigravity 里，MCP Server 统一写在 mcp_config.json 中，按生效范围分两个位置： 配置位置 生效范围 命名空间与变量支持 适用场景 ~/.gemini/config/mcp_config.json 全局，所有会话自动生效 原样使用配置的 server 名 个人常用基础工具（文档查询、记忆库、浏览器调试） plugins/<name>/mcp_config.json 随所属插件启用/禁用 自动加前缀 <plugin>_<server> ；支持 ${PLUGIN_ROOT} 与 ${PLUGIN_DATA} 团队共享工具、带独立前端界面的 MCP Apps 1. 仅支持两种传输：Stdio 与 Streamable HTTP 一份标准的 mcp_config.json 长这样： 1 2 3 4 5 6 7 8 9 10 11 12 13 14 { \"mcpServers\" : { \"sqlite-helper\" : { \"command\" : \"sqlite-mcp-server\" , \"args\" : [ \"/path/to/database.db\" ] , \"env\" : { \"DB_READONLY\" : \"true\" } } , \"remote-service\" : { \"url\" : \"https://mcp.mycompany.com/mcp\" } } } 两种传输的字段非常干净： Stdio（本地进程）由 Language Server 直接拉起本地可执行文件或脚本，通过标准输入输出通信。必填 command ，可选 args （字符串数组）和 env （注入进程的环境变量键值对象）。 Streamable HTTP（远程服务）遵循 MCP 2025-03-26 规范，只需填 url （为了兼容早期配置，旧键名 serverUrl 也能识别）。 高频大坑：不支持旧版 HTTP+SSE（MCP spec 2024-11-05） 很多早期开源 MCP 服务默认暴露的是 /sse 端点。Antigravity 不支持 旧版 HTTP+SSE 传输，把 url 指向 /sse 会直接连接失败。远程服务必须填它的 Streamable HTTP 端点（通常是 /mcp ）；如果上游服务确实只支持老 SSE 且短期没法升级，只能退一步，用 mcp-remote 这类 Stdio 桥接器包一层，在 mcp_config.json 里按 Stdio 方式配： 1 2 3 4 5 6 7 8 { \"mcpServers\" : { \"legacy-sse-bridge\" : { \"command\" : \"npx\" , \"args\" : [ \"-y\" , \"mcp-remote\" , \"https://legacy.example.com/sse\" ] } } } 2. 用 agy mcp 管理服务：记住参数顺序红线 不想手改 JSON 时，直接用 agy mcp 的 5 个子命令就行： add 、 remove 、 list 、 enable 、 disable 。 我在本机跑 agy mcp add --help 时，里面有一条必须重点画线的规则： 所有 flags（ -e / --env 、 -H / --header 、 -t / --type ）必须写在 <name> 前面 ，一旦把 -e 或 -H 顺手敲在 server 名字后面，命令会直接拒绝执行。 另外两个顺手的小规律： 目标参数以 http:// 或 https:// 开头时，CLI 会自动判定为 http 类型，一般不用额外加 -t http ； 如果 Stdio 启动命令或它的参数本身以 - 开头，在 <name> 和命令之间插一个 -- 做分隔，避免被 CLI 当成自身 flag 解析。 看三条最常用的真实写法： 1 2 3 4 5 6 7 8 # 1. 本地 Stdio：用 npx 拉起文件系统 MCP agy mcp add fs npx -y @modelcontextprot"
+  },
+  {
+   "url": "https://claudegpt.si/news/antigravity-how-to-add-mcp",
+   "status": 200,
+   "text": "Antigravity how to add MCP: IDE, app and CLI | ClaudeGPT Si Skip to content claudegpt.sı News AI Tools Apps Models Research Guides Reviews RSS feed Home Guides How to add an MCP server in Google Antigravity: IDE, app and CLI Gd Guides Guide How to add an MCP server in Google Antigravity: IDE, app and CLI Install from the MCP Store, or add an entry to mcp_config.json. Remote servers must use Streamable HTTP and the serverUrl key, per Google's docs. CS By ClaudeGPT Si Newsroom Dec 1, 2026 6 min read Image: Google Key takeaways In the Antigravity IDE, click the … menu in the agent side panel, select MCP Servers, and install from the MCP Store or open the raw config. Custom servers go in ~/.gemini/config/mcp_config.json for all projects or .agents/mcp_config.json for one workspace, under an mcpServers key. Remote servers must use Streamable HTTP with serverUrl; Google's docs say the older HTTP+SSE transport and the httpUrl field are not supported. In this article How to add an MCP server in the Antigravity IDE How to add an MCP server in the Antigravity App How to add an MCP server in the Antigravity CLI The mcp_config.json format Sign in to a server that needs it Stop the approval prompts Common problems To add an MCP server in Google Antigravity, install it from the built-in list (the MCP Store in the IDE, the Customizations page in the app), or write an entry for it in mcp_config.json . The file lives at ~/.gemini/config/mcp_config.json for every project, or at .agents/mcp_config.json inside one workspace. Google's MCP documentation shows how for the Antigravity IDE, the Antigravity App and the Antigravity CLI ( agy ), and all three read the same JSON format. MCP, the Model Context Protocol, is an open standard for connecting an AI agent to outside tools: a database, an issue tracker, a design file. Everything below comes from Google's Antigravity docs as they stood on December 1, 2026. The commands were not run for this guide. How to add an MCP server in the Antigravity IDE The IDE has an MCP Store, and Google calls it the easiest route. Click … at the top of the editor's agent side panel and select MCP Servers . Hover over a server and click Install , or click the server to read its details first and then click Install . Follow any prompts on screen. After that, the docs say, the server's tools and resources are available to the editor automatically. For a server that isn't in the store: Click … at the top of the agent side panel and select MCP Servers . Click Manage MCP Servers . Click View raw config . Add your server to the mcp_config.json file that opens, in the format shown further down. How to add an MCP server in the Antigravity App The app keeps MCP servers on its Customizations page. Click Customizations in the sidebar. Click Installed and scroll to the MCP Servers section. Click Add MCP Server (+) . A searchable list opens. Find the server you want and click Add . To restart, disable or delete a server, click More actions (⋮) next to i"
+  }
+ ]
+}

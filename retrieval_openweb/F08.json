@@ -1,0 +1,46 @@
+{
+ "id": "F08",
+ "query": "斯坦福 REAP 联合 copaper 把 23000+ 个专业 Agent 技能开源了。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T14:24:35+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GitHub - brycewang-stanford/Auto-Empirical-Research-Skills: 🔬 A curated collection of 23,000+ agent skills for reproducible empirical research across 8 social science disciplines. | 精选 23,000+ AI Agen",
+   "url": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills",
+   "snippet": "# brycewang-stanford/Auto-Empirical-Research-Skills"
+  },
+  {
+   "title": "GitHub - fanniuzzp/Awesome-Agent-Skills-for-Empirical-Research: 🔬 A curated collection of 23,000+ agent skills for empirical research across 8 social science disciplines. | 精选 23,000+ AI Agent 技能库，覆盖8",
+   "url": "https://github.com/fanniuzzp/Awesome-Agent-Skills-for-Empirical-Research",
+   "snippet": "## README.md"
+  },
+  {
+   "title": "GitHub - JamesSmith20/Awesome-Agent-Skills-for-Empirical-Research: 🔬 A curated collection of 23,000+ agent skills for empirical research across 8 social science disciplines. | 精选 23,000+ AI Agent 技能库，",
+   "url": "https://github.com/JamesSmith20/Awesome-Agent-Skills-for-Empirical-Research",
+   "snippet": "**🎓 三层信用锚点 · 为什么是我们做这件事**"
+  },
+  {
+   "title": "GitHub - ZhuoXiaoJun0217/Awesome-Agent-Skills-for-Empirical-Research: 🔬 A curated collection of 23,000+ agent skills for empirical research across 8 social science disciplines. | 精选 23,000+ AI Agent 技",
+   "url": "https://github.com/ZhuoXiaoJun0217/Awesome-Agent-Skills-for-Empirical-Research",
+   "snippet": "## README.md"
+  },
+  {
+   "title": "GitHub - brycewang-stanford/Free-Research-Crew: Free-Research-Crew (免费助研团): a crew of RA agents that works under you as PI on CS & social-science papers, running real experiments and data models, buil",
+   "url": "https://github.com/brycewang-stanford/Free-Research-Crew",
+   "snippet": "# brycewang-stanford/Free-Research-Crew"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills",
+   "status": 200,
+   "text": "GitHub - brycewang-stanford/Auto-Empirical-Research-Skills: 🔬 Agent skills for reproducible empirical research in 8 social sciences: 1,100+ skills in 78 audited collections, plus a map of 23,000+ skills in 119 repos. | 实证研究 AI Agent 技能库：78 个合集、1,100+ 个 skill，另附 119 个仓库、23,000+ skill 的生态地图。-- By CoPaper.AI from Stanford REAP, the team behind StatsPAI. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} brycewang-stanford Auto-Empirical-Research-Skills Repository navigation Code Issues 1 ( 1 ) Pull requests 2 ( 2 ) Discussions Actions Projects Security and quality Insights More items Auto-Empirical-Research-Skills Public Notifications You must be signed in to change notification settings Fork 620 ( 620 ) Star 5.6k ( 5.6k ) You must be signed in to star a repository About 🔬 Agent skills for reproducible empirical research in 8 social sciences: 1,100+ skills in 78 audited collections, plus a map of 23,000+ skills in 119 repos. | 实证研究 AI Agent 技能库：78 个合集、1,100+ 个 skill，另附 119 个仓库、23,000+ skill 的生态地图。-- By CoPaper.AI from Stanford REAP, the team behind StatsPAI. copaper.ai Topics academic-research agent-skills ai-agent awesome-list communication copaper economics education empirical-research international-relations political-science psychology public-administra"
+  },
+  {
+   "url": "https://github.com/fanniuzzp/Awesome-Agent-Skills-for-Empirical-Research",
+   "status": 200,
+   "text": "GitHub - fanniuzzp/Awesome-Agent-Skills-for-Empirical-Research: 🔬 A curated collection of 23,000+ agent skills for empirical research across 8 social science disciplines. | 精选 23,000+ AI Agent 技能库，覆盖8大社会科学学科的实证研究。CoPaper.AI 20分钟完成一篇可复现的规范实证论文，并支持用户上传 Skills。-- Maintained by CoPaper.AI from Stanford REAP. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} fanniuzzp Awesome-Agent-Skills-for-Empirical-Research Repository navigation Code Pull requests Actions Projects Security and quality Insights More items Awesome-Agent-Skills-for-Empirical-Research Public forked from brycewang-stanford / Auto-Empirical-Research-Skills Notifications You must be signed in to change notification settings Fork 0 ( 0 ) Star 1 ( 1 ) You must be signed in to star a repository About 🔬 A curated collection of 23,000+ agent skills for empirical research across 8 social science disciplines. | 精选 23,000+ AI Agent 技能库，覆盖8大社会科学学科的实证研究。CoPaper.AI 20分钟完成一篇可复现的规范实证论文，并支持用户上传 Skills。-- Maintained by CoPaper.AI from Stanford REAP. copaper.ai Resources Readme License Contributing Contributing Activity Stars 1 star Watchers 0 watching Forks 0 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 45 Commits 45 Commits Folders and files Name Nam"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": "B4059",
+ "query": "两个问题中的第一个是「一个正方形是如何发生坍缩的」。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-18T09:35:06+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Why triangles are rigid and squares collapse: predict, then test · Fermi News",
+   "url": "https://news.fermi.ai/learning-ai/triangle-rigid-square-collapses",
+   "snippet": "# Why triangles are rigid and squares collapse: predict, then test"
+  },
+  {
+   "title": "What shape is a squashed square? - Answers",
+   "url": "https://math.answers.com/math-and-arithmetic/What_shape_is_a_squashed_square",
+   "snippet": "# [What shape is a squashed square?](https://math.answers.com/math-and-arithmetic/What_shape_is_a_squashed_square)"
+  },
+  {
+   "title": "Compression of a Geometric Figure — Definition & Examples",
+   "url": "https://www.mathwords.com/c/compression_geometric_figure.htm",
+   "snippet": "# Compression of a Geometric Figure — Definition & Examples"
+  },
+  {
+   "title": "Zooming in on the Squares",
+   "url": "https://nrich.maths.org/articles/zooming-squares",
+   "snippet": "**Age** 7 to 14 | **Article by** Bob Burn | **Published** Tue, 01/02/2011 - 00:00"
+  },
+  {
+   "title": "mathematics - Must these shapes converge to a square? - Puzzling Stack Exchange",
+   "url": "https://puzzling.stackexchange.com/questions/139072/must-these-shapes-converge-to-a-square",
+   "snippet": "$\\\\begingroup$"
+  },
+  {
+   "title": "Thermodynamics- Collapsing Can – UW-Madison Demonstration Lab – UW–Madison",
+   "url": "https://demolab.chem.wisc.edu/physical-chemistry-demonstrations/thermodynamics-collapsing-can",
+   "snippet": "**Collapsing Can**"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://news.fermi.ai/learning-ai/triangle-rigid-square-collapses",
+   "status": 200,
+   "text": "Why triangles are rigid and squares collapse: predict, then test · Fermi News Skip to content News Latest Exam News Student Life Parenting & Family Research Great Minds More Academic Success Learning & AI Product Try Fermi Loading the latest blogs… © 2026 Fermi. News from the Fermi team. About Editorial policy Corrections Privacy Contact RSS Loading… Loading the article… News Learning & AI Learning & AI Why triangles are rigid and squares collapse: predict, then test Predict which frame keeps its shape under a push, a square or a triangle, then test it with sticks and see why one diagonal brace fixes the square. By Fermi Editorial 31 Oct 2026, 6:11 PM IST · 5 min read Share Copy link Three pin-jointed frames pushed sideways at the top. The square (dashed: original position) shears 30 degrees into a rhombus with every bar still the same length, computed from the bar length and the shear angle; the equilateral triangle and the square with one diagonal brace keep their shape. Diagram: Fermi. Fermi On this page Why is a triangle rigid but a square is not? How can you test it at home with sticks? How many braces does a frame need? Where do triangles hold real structures up? What should you try next? In short A triangle is rigid because its three side lengths fix all three of its angles, so a push cannot change its shape without stretching or squashing a bar. A square's four sides can keep their lengths while its angles change, so it folds into a rhombus. Laman's 1970 theorem says a flat frame with j joints needs 2j − 3 well-placed bars to be rigid: a square has 4, needs 5, and one diagonal brace supplies the fifth. Before you read on, make a prediction. Take a square frame and a triangle frame, each built from identical sticks joined at the corners by pins that let them turn. Push each top corner sideways. Which one keeps its shape? Write down your answer and one sentence explaining why. If you picked the triangle, you are right. The useful part is the reason, because the same reason tells you how many braces any flat frame needs. Why is a triangle rigid but a square is not? A triangle's shape is fixed the moment its three side lengths are fixed. The TeachEngineering lesson \"Triangles & Trusses\" puts it simply: \"The angle between two sides of the triangle is based on the length of the opposite side of the triangle.\" You can check this with the cosine rule: c² = a² + b² − 2ab cos C. If a, b and c cannot change, cos C cannot change, so angle C is locked, and so are the other two. To squash a triangle, your push has to stretch or compress one of the sticks, and a stick resists that strongly. A square has no such lock. Its four sides can stay exactly the same length while its corner angles change. As the same lesson says, \"if you push down on top of the square, its 90 degree angles collapse and it becomes a simple rhombus.\" The one-line rule A triangle's three side lengths decide its three angles. A square's four side lengths do not decide its angles, so "
+  },
+  {
+   "url": "https://math.answers.com/math-and-arithmetic/What_shape_is_a_squashed_square",
+   "status": 0,
+   "text": ""
+  }
+ ]
+}

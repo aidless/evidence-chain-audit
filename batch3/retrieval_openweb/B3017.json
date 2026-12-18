@@ -1,0 +1,51 @@
+{
+ "id": "B3017",
+ "query": "Rust 版比 Claude Code 运行更快（faster）。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:19:45+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GitHub - devswha/claw-bench: Benchmark suite: Claw Code (Rust) vs Claude Code (Node.js) · GitHub",
+   "url": "https://github.com/devswha/claw-bench",
+   "snippet": "[License: MIT](https://github.com/devswha/claw-bench/blob/main/LICENSE) [CI](https://github.com/devswha/claw-bench/actions/workflows/benchmark.yml) [Benchmark](https://github.com/devswha/claw-bench/blob/main/bench-all.sh)"
+  },
+  {
+   "title": "fast-anything: Python to Rust vs Plain Claude Code",
+   "url": "https://www.ceos3c.com/ai/fast-anything",
+   "snippet": "# fast-anything: Python to Rust vs Plain Claude Code"
+  },
+  {
+   "title": "jcode vs Claude Code in 2026: The 245x Startup Speed Gap (and Why It Matters for Multi-Agent Work)",
+   "url": "https://shaam.blog/articles/jcode-vs-claude-code-2026-speed-memory-comparison",
+   "snippet": "# jcode vs Claude Code in 2026: The 245x Startup Speed Gap (and Why It Matters for Multi-Agent Work)"
+  },
+  {
+   "title": "jcode vs Claude Code in 2026: The 245x Startup Speed Gap (and Why It Matters for Multi-Agent Work)",
+   "url": "https://aitecharchive.com/articles/jcode-vs-claude-code-2026-speed-memory-comparison",
+   "snippet": "jcode, a Rust coding-agent harness, starts 245x faster than Claude Code and uses 14x less RAM — but the win is multi-agent workflows, not single-session output. Here's the verified comparison."
+  },
+  {
+   "title": "GitHub - 1jehuang/jcode: High performance coding agent harness written in rust · GitHub",
+   "url": "https://github.com/1jehuang/jcode?aid=recuYFRTyLDgJkwjh",
+   "snippet": "## Installation"
+  },
+  {
+   "title": "fastsh review: does it really make Claude Code faster?",
+   "url": "https://fastsh.dev/blog/fastsh-review/",
+   "snippet": "Review Updated 2026-12-10"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/devswha/claw-bench",
+   "status": 200,
+   "text": "GitHub - devswha/claw-bench: Benchmark suite: Claw Code (Rust) vs Claude Code (Node.js) · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} devswha claw-bench Repository navigation Code Issues Pull requests Actions Projects Security and quality Insights More items claw-bench Public Notifications You must be signed in to change notification settings Fork 1 ( 1 ) Star 22 ( 22 ) You must be signed in to star a repository About Benchmark suite: Claw Code (Rust) vs Claude Code (Node.js) Topics ai-tools benchmark cli developer-tools nodejs performance rust Resources Readme MIT license Activity Stars 22 stars Watchers 1 watching Forks 1 fork Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 55 Commits 55 Commits Folders and files Name Name Last commit message Last commit date .github/ workflows .github/ workflows assets assets docs docs experimental experimental polyglot polyglot scripts scripts swebench swebench tasks tasks terminal-bench terminal-bench .gitignore .gitignore AGENTS.md AGENTS.md LICENSE LICENSE README.md README.md bench-all.sh bench-all.sh bench-memory.sh bench-memory.sh bench-size.sh bench-size.sh bench-startup.sh bench-startup.sh env.example.sh env.example.sh View all files Repository files navig"
+  },
+  {
+   "url": "https://www.ceos3c.com/ai/fast-anything",
+   "status": 200,
+   "text": "fast-anything: Python to Rust vs Plain Claude Code Skip to content ceoS 3 C // Complicated Things - Made Easy AI Workflows Claude Code on a VPS Claude Custom Instructions Indie Making Maker Stories YogaPoseMastery Partners Self-Hosting Tools All Topics Web Development JavaScript TypeScript Python Linux WSL2 Cyber Security pfSense SysAdmin Content Creation Discord About stefanrows.com Support Amazon Store Contact Search Search AI Workflows All AI Workflows Claude Code on a VPS Claude Custom Instructions Indie Making All Indie Making Maker Stories YogaPoseMastery Partners Self-Hosting Tools All Topics All Topics Web Development JavaScript TypeScript Python Linux WSL2 Cyber Security pfSense SysAdmin Content Creation Discord About All About stefanrows.com Support All Support Amazon Store Contact Table of Contents fast-anything Quick Start Install and Setup Install Rust with rustup Install fast-anything with npm Check your machine with fast-anything doctor What fast-anything Does Run the fast-anything Example Clone the repo and time plain Python Run scan, port, checks and benchmark with go See what changed in the Python file Check Which Model Writes the Rust Test fast-anything on NLTK edit_distance Clone NLTK and create the virtual environment Create the benchmark script Find the slow function with scan Port the function to Rust Check the 800 calls Switch it on and run the benchmark Time the finished version twice Switch the Rust Version Off Again Give Plain Claude Code the Same Job Set up a fresh copy of NLTK Set the model and effort in the command Let Claude profile, port and test fast-anything vs Claude Code: The Result What this test doesn't show Three Doubts From Hacker News You can just ask your agent Amdahl's law limits the gain Calls from Python to Rust cost time Verdict: Built-in Checks or Your Own Prompt Prompts The prompt for plain Claude Code (05:34 in the video) Gotchas Related Guides Your Turn Home AI Workflows fast-anything: Python to Rust vs Plain Claude Code By Stefan Rows December 2, 2026 16 min read Rather watch than read? I show how I work with AI on YouTube. Subscribe On Hacker News, somebody asked why you would need a tool like fast-anything when you can just tell your coding agent to rewrite the slow part in Rust. I wanted to know that too, so I tried both. In this post, I show you how to set up fast-anything, run its own example, port one NLTK function to Rust, and then give plain Claude Code the same job. My Python script took about 10 seconds before. The tool got it down to 0.11 seconds, and Claude alone got it to 0.13 and 0.14 seconds on the same model with the same effort. Like the video? Subscribe on YouTube for the next one. Table of Contents fast-anything Quick Start Install and Setup Install Rust with rustup Install fast-anything with npm Check your machine with fast-anything doctor What fast-anything Does Run the fast-anything Example Clone the repo and time plain Python Run scan, port, checks and benchmark with go See"
+  }
+ ]
+}

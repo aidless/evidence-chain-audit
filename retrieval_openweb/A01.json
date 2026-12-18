@@ -1,0 +1,51 @@
+{
+ "id": "A01",
+ "query": "孙俊涵（@DavidSunok47）宣布「彻底解决 JEPA」后，官方代码至今没有公开。",
+ "engine": "exa",
+ "retrieved_at": "2026-12-17T14:13:29+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "宣称彻底解决 JEPA 并开源：目前还下不到新代码",
+   "url": "https://www.toolai.io/zh/info/no-new-code-yet-after-viral-solved-jepa-open-source-post",
+   "snippet": "# 宣称“彻底解决 JEPA”并开源，目前 GitHub 还下不到新代码 如果你想现在就下载所谓的“多模态 JEPA”开源代码来跑通实验，目前还会扑个空。浙江大学计算机学院博士生孙俊涵（@DavidSunok47）于2026年12月13日在 X 发帖，宣称“已经彻底解决了 JEPA，一个新时代——多模态时代——即将到来，我会将其开源”，截至12月14日已获 341K 次浏览和 4.2K 次点赞。但核对他的公开代码主页，对应的新仓库、论文和权重均未上线。 ## 现在能拉下来跑的只有旧仓库"
+  },
+  {
+   "title": "浙大博士生称\"彻底解决 JEPA\":48 小时过去,无论文、无代码…",
+   "url": "https://www.aimodeling.com/news/slug/sun-junhan-jepa-solved-claim-fact-check",
+   "snippet": "2026年12月15日 04:14· 667 views ## 要点 - 浙大计算机学院博一孙俊涵 12 月 13 日在 X 宣称\"已彻底解决 JEPA\",获 365 万浏览,LeCun 回应\"等着看结果\""
+  },
+  {
+   "title": "hhxpoint/solved-jepa",
+   "url": "https://github.com/hhxpoint/solved-jepa",
+   "snippet": "- Created: 2026-12-14T14:35:49Z **Tracking the \"solved JEPA\" story and the JEPA representation-collapse frontier** 2026-12-13 / 2026-12-14 · 浙江大学博士生 Junhan Sun（孙俊涵，@DavidSunok47）X 帖文事件 · 论文 / 代码 / 主图 / 时间线"
+  },
+  {
+   "title": "浙大博一学生宣称解决JEPA，尚无代码论文公开，杨立昆已关注但技术待验证 - 网通社科技",
+   "url": "http://tech.news18a.com/article/21328",
+   "snippet": "2026-12-15 15:43 人工智能 阅读量: 29.92万 分享海报  12月13日晚，一条仅三句话的社交媒体帖子在AI领域迅速发酵。浙江大学计算机系博士一年级学生孙俊涵（@DavidSunok47）在X平台发文称：“自己已经彻底解决了JEPA，多模态的新时代要来了，后面会开源。”约四十分钟后，他又补充一句：“真正的AI革命要来了，大语言模型确实走错了路。”该帖浏览量迅速突破34万，连JEPA架构提出者、Meta首席AI科学家杨立昆（Yann LeCun）也进入评论区围观。 消息扩散后，国内多个技术社群开始流传所谓“私聊记录”，称其将新成果命名为“真正的智能”，并有传言指阿里通义千问（"
+  },
+  {
+   "title": "浙大博士的 JEPA 还没发，开源复现版本都有 2 个了 - IT之家",
+   "url": "https://www.ithome.com/1/043/216.htm",
+   "snippet": "量子位 2026/12/17 8:57:11 责编：汪淼  好家伙，原版还没露面，民间已经搞出俩版 JEPA 了？？ 前几天，浙大博士孙俊涵（Junhan Sun）在 X 上的一句豪言，引爆了全球 AI 社区："
+  },
+  {
+   "title": "JEPA 是什么？孙俊涵宣称解决 JEPA 的最新进展",
+   "url": "https://jepasolved.com/zh",
+   "snippet": "Last updated 2026-12-16 一句话回答： JEPA 的全称是 Joint Embedding Predictive Architecture，中文一般译作「联合嵌入预测架构」，是 Yann LeCun（杨立昆）在 2022 年提出的一种 AI 训练思路。它不要求模型把缺失的像素或下一个词原样还原出来，而是让模型根据看得见的部分，去预测看不见那部分的「嵌入」，也就是一种抽象表示。2026 年 12 月 13 日，浙江大学博士生孙俊涵在 X 上发帖称自己「彻底解决了 JEPA」（原文 “completely solved JEPA”），这个词因此又火了起来。截至我们最近一次核查"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.toolai.io/zh/info/no-new-code-yet-after-viral-solved-jepa-open-source-post",
+   "status": 200,
+   "text": "AI 工具 免费工具 AI 模型 GitHub 项目 分类 排行榜 AI 新闻 提交 提交工具 发布文章 中文 ZH English 中文 Français 日本語 한국어 Español Português (Brasil) Deutsch Bahasa Indonesia Tiếng Việt Italiano हिन्दी Русский Nederlands اردو বাংলা 登录 注册 ToolAI.io 账户 登录 注册 AI 工具 免费工具 AI 模型 GitHub 项目 分类 排行榜 AI 新闻 提交工具 发布文章 语言 English 中文 Français 日本語 한국어 Español Português (Brasil) Deutsch Bahasa Indonesia Tiếng Việt Italiano हिन्दी Русский Nederlands اردو বাংলা 主页 宣称“彻底解决 JEPA”并开源，目前 GitHub 还下不到新代码 宣称“彻底解决 JEPA”并开源，目前 GitHub 还下不到新代码 如果你想现在就下载所谓的“多模态 JEPA”开源代码来跑通实验，目前还会扑个空。浙江大学计算机学院博士生孙俊涵（ @DavidSunok47 ）于2026年12月13日在 X 发帖，宣称“已经彻底解决了 JEPA，一个新时代——多模态时代——即将到来，我会将其开源”，截至12月14日已获 341K 次浏览和 4.2K 次点赞。但核对他的公开代码主页，对应的新仓库、论文和权重均未上线。 现在能拉下来跑的只有旧仓库 查看他的 GitHub 仓库列表 与 Hugging Face 主页 ，最新公开动态仍停留在上周：评测套件 CLEAR-LeWM 更新于2026年12月4日，模型仓库 DavidSunok/SADL 最后更新停在 23 天前，页面上尚无任何多模态新模型或新数据集。 目前真正开源且可运行的两套代码，均聚焦具身控制与世界模型防坍缩，而非通用多模态任务： SADL ：2026年11月发布论文与 MIT 协议代码，通过单侧正则项抑制编码器表征坍缩，不增加额外网络参数，支持 PushT、Cube、Reacher、TwoRoom 四个控制任务及 ImageNet-100 训练评测。 INTACT-JEPA ：2026年8月开源主代码，12月1日补充搭配 SADL 的训练入口，用于无大量动作采样的目标条件机器人控制。 工程实绩和“彻底解决”之间还有距离 在已公布的基准上，这套路线确有可复现的数据支撑。四任务联合训练中，INTACT 加入 SADL 后，1 个轮次后的直接控制成功率从 28.2% 升至 95.6%；在 ImageNet-100 配合 ViT-S/16 的高学习率设定下，SADL 也将 VICReg 和 BYOL 的在线线性精度分别提升了 8.4 和 4.9 个百分点。 但能稳住特定控制任务和图像分类，并不等于跨过了多模态理解与生成的门槛。原帖既未交代支持的模态类型，也没有给出显存与数据规模要求，现阶段无法直接接进现有多模态工作流。 等代码落地时先核对三件事 如果后续看到作者真正贴出开源链接，建议先做三项检查再决定是否配环境：去 GitHub 看清楚仓库里有没有完整训练与评测脚本，到 Hugging Face 核对权重与数据清单是否同步到位，再翻一遍评测表确认指标是否已覆盖跨模态基准。 可用广告位 USD 300 / 月 此广告位可用 展示在文章正文之后、相关内容之前。 选择此广告位 分享这篇文章 ToolAI.io 帮你更快找到适合的 AI 工具，覆盖写作、图像、编程、视频和效率等实用场景。 AI 工具目录 AI 写作助手 AI 艺术 AI 生产力 编程工具 发现 AI 工具 免费工具 排行榜 AI 模型 GitHub 项目 供应商 分类 全部标签 发现 (Random) 社区 收藏 提交 发布文章 文章提交条款 AI 新闻 链接到我们 联系我们 support@toolai.io 联系我们 热门 AI 模型与工具 GPT Claude Gemini DeepSeek Qwen Grok Llama Kling AI FaceFusion Height Comparison AI API Token 计算器 <a href=\" [truncated to 20000 characters]"
+  },
+  {
+   "url": "https://www.aimodeling.com/news/slug/sun-junhan-jepa-solved-claim-fact-check",
+   "status": 200,
+   "text": "返回 English ai-progress fact-check jepa world-model 浙大博士生称\"彻底解决 JEPA\":48 小时过去,无论文、无代码、无复现 2026年12月15日 04:14 · 717 views 要点 浙大计算机学院博一孙俊涵 12 月 13 日在 X 宣称\"已彻底解决 JEPA\",获 365 万浏览,LeCun 回应\"等着看结果\" 截至 12 月 15 日,该声明无论文、无代码、无权重、无独立复现 可核验的公开成果是其此前 INTACT 与 SADL 两篇预印本(坍缩率 50%→0%、无搜索控制 95.6%),但两者均不能推出\"解决 JEPA\" 本文附 JEPA 原理简介与后续核验清单 2026 年 12 月 13 日晚，浙江大学计算机学院一年级博士生孙俊涵（ @DavidSunok47 ，导师章国锋）在 X 上发帖，原文三行： \"I've completely solved JEPA. A new era—the multimodal era—is coming. I will open-source it.\" 帖子获约 365 万浏览，约 6 小时后 JEPA 提出者 Yann LeCun 在帖下回复了一个 👀 表情，次日又补充：\"JEPA 出来 4 年了，之后有 4400 篇论文——我们等着看结果。\"中文科技媒体随即以\"浙大博士生彻底攻克 JEPA\"为题跟进，但把 LeCun 的围观式回应包装成了某种背书。 JEPA 是什么，为什么\"解决\"它是个大声明 JEPA（Joint-Embedding Predictive Architecture，联合嵌入预测架构）是 LeCun 2022 年提出的世界模型路线：不在像素或词元空间做预测，而是让编码器把观测压进抽象表征空间，预测器在潜空间里预测\"下一时刻/另一个视角\"的表征。LeCun 的判断是，LLM 逐 token 生成是在\"背台词\"，而智能体需要在抽象层面\"预演世界\"——这正是他与 OpenAI 路线分歧的核心。 JEPA 的死穴是 表征坍缩 ：编码器可以偷懒把所有输入压成同一个向量，预测误差趋近于零，但模型什么都没学到。四年来全部工作（I-JEPA 的 EMA、LeJEPA 的 SIGReg、SADL 的供需几何）本质上都是在堵这一个洞。谁能让 JEPA 训练\"开箱即稳\"并推到多模态，谁就改写了这条路线的可用性边界——这就是\"彻底解决\"四个字的分量，也是 365 万围观的原因。 48 小时核查：四个\"没有\" 截至 12 月 15 日，与该声明对应的： 无论文 ：arXiv 上查不到任何与声明关联的新论文（作者此前两篇预印本均为 12 月 13 日之前发表）； 无代码 ：作者个人 GitHub 与浙大 ZJU3DV 实验室仓库均无新提交； 无权重 ：Hugging Face 无新 checkpoint； 无复现 ：社区自发建了 追踪仓库 与 每小时刷新的状态页 ，四项状态全部为\"未发布\"。流传的\"18M 参数跑通\"聊天截图未经证实。 媒体转述其新论文暂定名《真正的智能》、下周有预告——同样未经本人核实。 他此前真的发表了什么 声明虽无产出，孙俊涵并不是无名之辈。他此前有两篇一作预印本，均可运行、可复现： INTACT （2026-07）：把\"意图到动作\"的反向求解放进世界模型训练，免搜索直接从视觉目标映射到动作。四个视觉控制任务 1 epoch 训练，无搜索控制成功率 95.61%，规划延迟比 CEM 降低约 300 倍，仿真训练免微调直接上真机达 60%。 SADL （2026-11）：针对 JEPA 的表征坍缩问题——编码器把所有输入映射成同一个向量、预测误差趋零但什么都没学到——提出\"需求-供给\"几何约束，只当编码器供给低于投影输出需求时才直接干预。十个随机种子下坍缩率从 50% 降到 0%，与 INTACT 联用后平均成功率 28.2%→95.6%。据媒体记录，LeCun 曾对 SADL 回复过\"Nice\"。 这两篇是扎实的工程贡献，但 它们解决的是\"JEPA 训练不稳定\"这一个环节 ，防坍缩也只是 JEPA 稳定化的路径之一（LeJEPA 的 SIGReg、Drive vs. Decay 的理论、ResidualPred 都在同一条赛道上）。从\"SADL 把坍缩率降到 0\"推不出\"JEPA 已被彻底解决\"，更推不出\"多模态时代到来\"——声明指向的工作至今没有任何公开物。 后续怎么验证 声明若为真，未来数周应依次出现：arXiv 新论文（含实验章节与限制说明）→ 独立代码仓库（含完整训练评测脚本）→ HF 权重 → 在统一协议下与 LeJEPA、LeWM、V-JEPA 2、SADL、INTACT 的对比 → 第三方复现。\"多模态\"的说法还需额外检验：评测是否真正跨模态，而非只在单域控制任务上换了个说法。 本文更新策略：以上任一环节落地，我们会更新本文并重新核验。在此之前，\"JEPA 被解决\"应当按 未验证的个人声明 引用。 本文首发于 AILog（aimodeling.com） 分享 相关文章 12/16 5 万个模型的权重训出 Theta:压缩一半,解回来还能用 12/16 同一套题换斯瓦希里语,Qwen 从 5.79 掉到 1.45 12/15 同一批训练,换套评测协议,「遗忘」没了 12/15 每个 key 都能读右边:128K 长上下文 37.9 对 19.8 12/13 同一份简历换成德语,前10短名单只剩1% 12/13 轨迹里插一条纠错指令,成功率从20%到50% · 联系我们 · 隐私政策 · 沪ICP备16003613号-6 · 沪公网安备31011302009062号"
+  }
+ ]
+}

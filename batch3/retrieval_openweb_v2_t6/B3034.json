@@ -1,0 +1,51 @@
+{
+ "id": "B3034",
+ "query": "aleph-tx 是作者的量化交易基础设施项目。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-18T08:55:31+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GitHub - AI4Finance-Foundation/FinRL-Trading: FinRL-X: An AI-Native Modular Infrastructure for Quantitative Trading · GitHub",
+   "url": "https://github.com/AI4Finance-Foundation/FinRL-Trading",
+   "snippet": "# AI4Finance-Foundation/FinRL-Trading"
+  },
+  {
+   "title": "AlephNull",
+   "url": "http://carterbain.github.io/AlephNull",
+   "snippet": "# AlephNull"
+  },
+  {
+   "title": "GitHub - ai-yang/AlphaPilot: NEW [🔥 updating...]LLM 驱动的股票量化因子挖掘与交易平台，现在支持MCP接入Codex、Claude Code。支持A股:多 Agent + 公式化挖掘、Qlib 回测、Web 门户、日频信号、Telegram/飞书 通知。 · GitHub",
+   "url": "https://github.com/ai-yang/AlphaPilot",
+   "snippet": "# ai-yang/AlphaPilot"
+  },
+  {
+   "title": "GitHub - trynhexagon/aleph-trading: A multi-agent LLM workbench for equity research — desktop UI, FastAPI backend, ten providers, one graph. · GitHub",
+   "url": "https://github.com/trynhexagon/aleph-trading",
+   "snippet": "# trynhexagon/aleph-trading"
+  },
+  {
+   "title": "GitHub - vnpy/vnpy: 基于Python的开源量化交易平台开发框架 · GitHub",
+   "url": "https://github.com/vnpy/vnpy?tab=readme-ov-file",
+   "snippet": "# vnpy/vnpy"
+  },
+  {
+   "title": "GitHub - laxjesse/AlephNull: A python module for algorithmic trading and strategy validation · GitHub",
+   "url": "https://github.com/laxjesse/AlephNull",
+   "snippet": "# laxjesse/AlephNull"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/AI4Finance-Foundation/FinRL-Trading",
+   "status": 200,
+   "text": "GitHub - AI4Finance-Foundation/FinRL-Trading: FinRL-X: An AI-Native Modular Infrastructure for Quantitative Trading · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} AI4Finance-Foundation FinRL-Trading Repository navigation Code Issues 41 ( 41 ) Pull requests 15 ( 15 ) Discussions Actions Projects Security and quality Insights More items FinRL-Trading Public Notifications You must be signed in to change notification settings Fork 1.2k ( 1.2k ) Star 4k ( 4k ) You must be signed in to star a repository About FinRL-X: An AI-Native Modular Infrastructure for Quantitative Trading ai4finance.org Topics a2c-algorithm automated-stock-trading ddpg deep-reinforcement-learning ensemble-strategy finrl finrl-x portfolio portfolio-allocation ppo sharpe-ratio stock-selection stock-trading stock-trading-strategy Resources Readme Apache-2.0 license Activity Custom properties Stars 4.0k stars Watchers 114 watching Forks 1.2k forks Report repository master Branches Tags Go to file Code Open more actions menu Latest commit History 322 Commits 322 Commits Folders and files Name Name Last commit message Last commit date data data docs docs examples examples figs figs src src .dockerignore .dockerignore .env.example .env.example .gitattributes .gitattributes .gitignore .gitig"
+  },
+  {
+   "url": "http://carterbain.github.io/AlephNull",
+   "status": 200,
+   "text": "AlephNull About Download Contact Updates AlephNull An algorithmic trading platform built with python and open source technologies About Aleph Aleph is a fork of the Zipline trading library, with the aim to extend the platform to support futures trading and live execution on your local machine. Live Execution requires the addtional Medici module which extends IbPy to include a more pythonic client. This project would not be possible without the great team over at Quantopian who provided the majority of the code base. If you don't require alternative asset classes you should use either Zipline or the web based backtester which provides the data and execution (beta) through Interactive Brokers. Upon solidifying support for futures and live execution, our aim is to integrate methods for robust strategy optimization though machine learning and statistics packages Download Aleph The source code for Aleph is available for download at the github link below. Building the source likely will not work, as the project is currently in an early alpha stage and setup.py hasn't been modified since forking from Zipline. Visit Download Page Contact Feel free to email us to provide feedback on Aleph, give us suggestions on how to improve it or if you are interested in becoming a contributor. brandon.ogle@carterbain.com.com Github Credits"
+  }
+ ]
+}

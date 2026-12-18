@@ -1,0 +1,25 @@
+{
+ "id": "A07",
+ "query": "Roll-JEPA 身上只装一个手腕摄像头，一张 5090 训 2 小时，LIBERO 40 任务考出 96.7%。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D002",
+   "url": "https://github.com/teee000/Roll-JEPA",
+   "score": 148.417,
+   "excerpt": "GitHub - teee000/Roll-JEPA: Roll-JEPA achieves 96.7% success across 40 jointly trained LIBERO tasks with a 20M-parameter policy trained in just 2 hours on a single RTX 5090. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Comm"
+  },
+  {
+   "doc_id": "D049",
+   "url": "https://developers.weixin.qq.com/minigame/introduction/commercialization/guide/ad-monetization.html",
+   "score": 19.222,
+   "excerpt": "支付 小游戏支付能力发货规范 虚拟支付进件 虚拟支付技术篇 【基础】游戏币能力 【基础】道具直购能力 充值中心 微信小游戏官方商城 广告变现 广告开通 广告变现组件 激励视频广告 banner广告 插屏广告 原生模板广告 微信小游戏畅玩权益 广告数据接口 外部应用投放分析 社交能力接入指南 文档指引 能力介绍 获取用户信息 转发分享 关系链 关系链互动提醒 聊天工具 擂台赛组件 排行榜 推荐组件 社交组件 游戏圈 社交玩法示例 朋友互动 组队邀请 给好友送道具 好友排行 在玩朋友 群互动 群任务 群擂台 群抽奖 游戏公会 特色能力接入指南 优质代言人激励（试运行） 社交红包拉新能力介绍 WeCare公益计划 小游戏CPS推荐组件 现金发放能力 智能内容运营能力介绍 平台邀请有礼组件能力介绍 优秀游戏案例 开发者优秀案例分享 畅销榜游戏 小游戏指引 小游戏文档指引 小游戏接入指南 接入指南 IAP游戏指引 IAA游戏指引 注册账号 名称/简介/头像 类目设置 微信认证 适龄提示设置指引 版本审核 资质审核-IAP 资质审核-IAA 中宣部实名认证 小游戏备案 小程序备案 隐私合规开发指南 公众号关联 扫普通链接二维码打开小程序 MP端用户权限管理 常见问题 游戏运营指南 商业能力 商业政策 激励政策概要 虚拟支付激励政策 广告变现激励政策 视频号激励政策 PC 激励政策 虚拟支付 小游戏支付能力发货规范 虚拟支付进件 虚拟支付技术篇 【基础】游戏币能力 【基础】道具直购能力 充值中心 微信小游戏官方商城 广告变现 广告开通 广告变现组件 激励视频广告 banner广告 插屏广告 原生模板广告 微信小游戏畅玩权益 广告数据接口 外部应用投放分析 社交能力接入指南 文档指引 能力介绍 获取用户信息 转发分享 关系链 关系链互动提醒 聊天工具 擂台赛组件 排行榜 推荐组件 社交组件 游戏圈 社交玩法示例 朋友互动 组队邀请 给好友送道具 好友排行 在玩朋友 群互动 群任务 群擂台 群抽奖 游戏公会 特色能力接入指南 优质代言人激励（试运行） 社交红包拉新能力介绍 WeCare公益计划 小游戏CPS推荐组件 现金发放能力 智能内容运营能力介绍 平台邀请有礼组件能力介绍 优秀游戏案例 开发者优秀案例分享 畅销榜游戏 更新日志 商业能力 / 商业政策 / 广告变现激励政策 2026年微信小游戏广告变现激励政策 复制给 LLM 查看 Markdown 最后一次编辑于 2026-10-23 为帮助开发者更好地创造用户更喜欢更长线活跃的IAA游戏内容，以及获得更稳定收益，自2026年8月20日起实行IAA小游戏激励方案。升级内容包括： ① 用户时长要求改为累计3分钟； ② 继续推行长线激励模式，其中【90天流水激励35%】修改为【180天流水激励35%】。 同时针对长线用户，平台推出了“小游戏畅玩玩家权益”能力，长期留存的用户可以选择畅玩权益，免去广告流程，用户体验更友好。对应激励规则将对齐广告流水，享受现金+广告金的激励分成。能力详情可点击： 微信小游戏-畅玩权益能力 。\u0005 自2026年8月20日开始，开发者可享受以下激励模式： 继续鼓励优质内容，长线激励模式延长到180天 ：根据自身产品的特点，选择注册用户“30天激励40%”或“180天激励35%”的方案； 更稳定"
+  },
+  {
+   "doc_id": "D001",
+   "url": "https://github.com/vanwayplus/open_solved_jepa",
+   "score": 19.002,
+   "excerpt": "DME.md index.html index.html requirements.txt requirements.txt View all files Repository files navigation README MIT license More items open_solved_jepa Unofficial Reproduction & Empirical Audit of \"I Have Solved JEPA / Platonic INTACT\" (Zero-Template Centered CKA + Δz ) Important Unofficial Reproduction Disclaimer (非官方复现声明) : EN : This repository is NOT the original author's official code release and is unaffiliated with Junhan Sun ( @DavidSunok47 on X ). Following the viral Dec 13, 2026 X post ( \"I have completely solved JEPA. A new era—the multimodal era—is coming. I will open-source it.\" — see @DavidSunok47 and quote thread @HaoZhang623 ), for which official code/paper have not yet been published, this repository is strictly an independent community reproduction and stress-test version built with zero hand-written antonym templates on top of the author's prior open-source SADL / INTACT-JEPA primitives. 中文 ：本仓库 不是原作者官方开源版本 ，仅为 第三方独立复现与压力测试版本 。针对 X 热帖（ @DavidSunok47 与转述帖 @HaoZhang623 ），因官方尚未发布论文与代码，本项目基于作者过往开源的 SADL / INTACT-JEPA 组件与 零手写模板的纯居中 CKA + Cosine 物理位移 $\\Delta z$ 对齐 进行端到端重建与实测审计。 Contents / 目录 Spec-by-Spec Replication Table ( Leaked Original vs. Our V0 Reproduction ) Standalone Benchmark Suite ( benchmarks/ ): Official 40-Task LIBERO & 3D Bidirectional Reversal Core Mechanism & Alignment Architecture (De-Hyped) Live 3D MuJoCo Demonstrations Internal Ablations & Three"
+  }
+ ]
+}

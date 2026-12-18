@@ -1,0 +1,25 @@
+{
+ "id": "B3063",
+ "query": "它提供运营监控和流量监测。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D026",
+   "url": "https://x.com/czzzzzzJ_/article/2122266042491642027",
+   "score": 16.155,
+   "excerpt": "被问爆的 AI 自媒体工作台，我直接开源了：一个人管 7 个平台的发布 + 监控系统｜麦田 | 麦当mdldm (@czzzzzzJ_) on X 被问爆的 AI 自媒体工作台，我直接开源了：一个人管 7 个平台的发布 + 监控系统｜麦田 麦当mdldm @ czzzzzzJ_ Nov 16 8 min read 175 405 2.2K 495K 我一个人，管着七个平台。 B站、抖音、小红书、视频号、YouTube、X，再加上我自己的知识站。每期视频都要发一遍，每个平台的数据每天都要看一遍。 前几天我随手在推上发了一张自己工作台的截图，就是我管这七个平台用的那个页面，本来就是想晒一下。结果评论和私信里问得最多的居然是同一句话：这个界面怎么做的，能不能给我一份。 还有好多朋友说，就是喜欢这个审美，喜欢这个样式。 说实话我挺意外的。那行吧，既然大家喜欢，干脆开源。 它叫麦田。 名字没什么讲究，就是我自己天天在里面「种内容、收数据」。 我是一个自媒体博主，自己还有一个知识站，平时主要做长视频。同一条视频，要发到六个平台，每个平台的素材、文案、发布形式都不一样。以前一期视频全部发完，要花我一个小时左右。现在 Agent 写文案、插件去填、麦田盯着，我要做的基本只剩一件事：国内那四家，最后自己点一下发布。 所以它其实是一套东西：自动化发布，加上运营监控，加上流量监控。 如果你也在做内容，想做多平台分发，或者手里已经有好几个平台的账号，想把数据放在一起盯着看，希望我这套东西能帮上你一点。 省流版 ：所有功能、整个流程，已经全部开源了。懒得看的直接拿走： - 麦田 https://github.com/CzzzzzzJ/mdldm-maitian - 麦田发布助手（Chrome 插件） https://github.com/CzzzzzzJ/mdldm-maitian-publisher - 一行安装：bash -c \"$(curl -fsSL https://raw.githubusercontent.com/CzzzzzzJ/mdldm-maitian/main/scripts/install.sh )\" 想知道它到底能干嘛，接着往下看。 中间是粉丝：七个平台加起来一共多少粉，今天、近 7 天、近 30 天各涨了多少。柱子是每天的净增，发视频的日子会标出来，哪一期带粉了，一眼就看得到。 右边这块我最喜欢，它直接用人话告诉我：这周哪个平台涨粉最多，这一期发布当天有没有带来额外涨粉，哪个平台互动率最高。不用我自己去算。 这一期到底行不行？ 点进任何一期，能看到它在每个平台的状态、链接和播放走势。 这里最有用的是复盘。发布后第 1、3、7 天，麦田各给我推一次，而且是拿同一天比同一天。 为什么要这么比？新视频才发了一天，你拿它去跟老视频攒了好几天的播放比，那永远是输的。同一天对同一天，才看得出这一期到底行不行。我上一期发出去一天两万两千多播放，是上一期同一天的六倍，看到的时候还挺开心的。 哪个平台值得我花力气？ 转化页，哪个渠道带来了多少注册、会员、收入，每一期从播放到注册、到会员、到收入，一层一层的漏斗。这一块为什么对我这么重要，下一节细说。 除了这三块，还有几个页面是日常用的：日历，看上周到未来两周排了哪些内容；流量，看每一期在每个平台的播放和互动；档案和系统"
+  },
+  {
+   "doc_id": "D027",
+   "url": "https://xtracticle.com/czzzzzzJ_/status/2122266042491642027",
+   "score": 15.826,
+   "excerpt": "被问爆的 AI 自媒体工作台，我直接开源了：一个人管 7 个平台的发布 + 监控系统｜麦田 — 麦当mdldm (@czzzzzzJ_) | Xtracticle Xtracticle X Article Downloader Download X (Twitter) articles, threads and posts as PDF, Markdown, EPUB or text — free, no login. Watch the 30-second demo 0:34 Extract Tip: change x.com to xtracticle.com in any post link to open it here. Add to Chrome — free Add to Edge — free Export bookmarks Save posts and export your bookmarks right on X. Not now 被问爆的 AI 自媒体工作台，我直接开源了：一个人管 7 个平台的发布 + 监控系统｜麦田 by 麦当mdldm ( @czzzzzzJ_ ) · November 16, 2026 · 6 min read 我一个人，管着七个平台。 B站、抖音、小红书、视频号、YouTube、X，再加上我自己的知识站。每期视频都要发一遍，每个平台的数据每天都要看一遍。 前几天我随手在推上发了一张自己工作台的截图，就是我管这七个平台用的那个页面，本来就是想晒一下。结果评论和私信里问得最多的居然是同一句话：这个界面怎么做的，能不能给我一份。 还有好多朋友说，就是喜欢这个审美，喜欢这个样式。 说实话我挺意外的。那行吧，既然大家喜欢，干脆开源。 它叫麦田。 名字没什么讲究，就是我自己天天在里面「种内容、收数据」。 我是一个自媒体博主，自己还有一个知识站，平时主要做长视频。同一条视频，要发到六个平台，每个平台的素材、文案、发布形式都不一样。以前一期视频全部发完，要花我一个小时左右。现在 Agent 写文案、插件去填、麦田盯着，我要做的基本只剩一件事：国内那四家，最后自己点一下发布。 所以它其实是一套东西：自动化发布，加上运营监控，加上流量监控。 如果你也在做内容，想做多平台分发，或者手里已经有好几个平台的账号，想把数据放在一起盯着看，希望我这套东西能帮上你一点。 省流版 ：所有功能、整个流程，已经全部开源了。懒得看的直接拿走： 麦田 https://github.com/CzzzzzzJ/mdldm-maitian 麦田发布助手（Chrome 插件） https://github.com/CzzzzzzJ/mdldm-maitian-publisher 一行安装：bash -c \"$(curl -fsSL https://raw.githubusercontent.com/CzzzzzzJ/mdldm-maitian/main/scripts/install.sh)\" 想知道它到底能干嘛，接着往下看。 中间是粉丝：七个平台加起来一共多少粉，今天、近 7 天、近 30 天各涨了多少。柱子是每天的净增，发视频的日子会标出来，哪一期带粉了，一眼就看得到。 右边这块我最喜欢，它直接用人话告诉我：这周哪个平台涨粉最多，这一期发布当天"
+  },
+  {
+   "doc_id": "D032",
+   "url": "https://github.com/shy3130/tick-stock-panel",
+   "score": 7.726,
+   "excerpt": ".zcodeignore .zcodeignore AGENTS.md AGENTS.md CONTRIBUTING.md CONTRIBUTING.md Dockerfile Dockerfile LICENSE LICENSE README.md README.md VERSION VERSION community-qr-code.jpg community-qr-code.jpg dev.ps1 dev.ps1 dev.sh dev.sh docker-compose.yml docker-compose.yml tiers.yaml tiers.yaml 操作说明书.md 操作说明书.md View all files Repository files navigation README Contributing MIT license More items Tick Stock Panel 自托管 · 零运维 · 核心能力全部开放成接口的可扩展 A 股量化工作台 赞助商 为什么做 TSP 核心功能 快速开始 界面预览 整体架构 扩展与导入 AI 接入 交流群 赞助支持 感谢 ModelGo 赞助本项目！ ModelGo 是一站式 AI 模型聚合平台，一个 API Key 即可调用 Claude、GPT、Gemini、DeepSeek 等热门模型和最新的图片、语音、视频多模态模型。兼容 OpenAI 和 Anthropic 协议，无缝接入 Claude Code、Codex、Cursor 等工具。服务可用性 99.99%，提供 7×24 小时技术支持。调用费用逐笔可查，提供可视化看板，支持预算与消费上限管理。🎁 注册即享 DeepSeek V4.1 Flash 1214 最新版 5 折，首次充值最高还可享 25 美元奖励 → 感谢 Modelflare 赞助本项目！ 由美国 Havenbyte LLC 运营，满血稳定不掺水，低成本接入 GPT、Claude、Gemini、Grok 及 40+ 图片/视频模型。指定 OpenAI 分组提供 65% / 75% / 85% 每日缓存命中率保障。单笔充值 US$20 解锁 GPT 0.015x，US$50 解锁 Claude 0.1x。支持大陆正规商务合作。 专属链接注册 → 本项目由赞助商 RunningHub 提供支持 · 一个 API Key 直连 400+ 主流大模型 · 立即免费测试 → 合作伙伴 x6.ai · 一个 Key 直连 Claude、GPT、Gemini、Grok 及国产主流模型等 100+ 模型，缓存命中率保底 91%。 专用客户端一键下载登录，免配置。会员 US$5/月起，支持支付宝、Visa 和万事达卡。 专属链接注册，领 8 折、9 折优惠券 → Important TSP 面向本地量化学习与研究。 项目走独立的研究工作台路线，不对标同花顺、通达信等投资及看盘软件。AI 助手用于取数、分析和策略研究，产品范围不含 AI 荐股与涨停预测。行情数据可通过插件接入第三方来源。 为什么做 TSP 做本地量化时常遇到的问题 TSP 的做法 换行情源要重写取数脚本 日 K、分钟 K、实时行情和除权因子可分别切换数据源。 策略筛选、回测和监控分散在多个工具里 在同一个工作台定义策"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "G106",
+ "query": "它海内外十几个羊毛站一起扫（慢慢买、V2EX、LINUX DO 等）。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D036",
+   "url": "https://github.com/gyf2026/zhao-yang-mao",
+   "score": 47.549,
+   "excerpt": "l claude-skill deal-hunter deals python scraping smzdm workbuddy-skill Resources Readme MIT license Activity Stars 58 stars Watchers 0 watching Forks 2 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 33 Commits 33 Commits Folders and files Name Name Last commit message Last commit date assets assets references references scripts scripts .gitignore .gitignore LICENSE LICENSE README.md README.md SKILL.md SKILL.md View all files Repository files navigation README MIT license More items 找羊毛 让你想买的东西，拿到此刻最好的价。 通用 Agent 技能 · WorkBuddy / Claude Code / 任意客户端 · 全程只读 · 同款只推一次 它是干什么的 一句话： 你想买什么，它就去把这东西当下的最佳优惠找出来；你想白拿什么，它就去把能领的都翻一遍。 注意「最佳优惠」这四个字。 这件事的核心不是抓错价 ——错价一年遇不上几回，遇上还常被砍单。真正天天有用的是：同一款东西，今天是不是比上个月便宜、是不是全网最低、券叠完还能不能再低一点。 正常商品 + 真优惠，才是绝大多数好价的样子。 传统比价是「你搜一次，它答一次」，搜完就完了。这个技能不一样：它记住你的关注清单（动态血糖仪、某款奶粉、某档显卡），反复扫、自动去重、只挑真正划算的送上来—— 推过的同一个东西不会再推第二遍，除非这次真的更便宜 。 主要作用 作用 具体做什么 典型例子 找最佳优惠 全网比价、核对历史价格、算清券后到手价，确认\"这一单是不是此刻最优\" 你看中的扫地机器人，比上个月低 620，是这个型号近半年最低 薅羊毛 银行立减金、话费充值、红包抽奖、免费领 建行每周三 60-20 银联券、2.8 元充 10 元话费 盯 AI 免费额度 各家 API 试用额度、免费模型、学生优惠 某家新模型送 5 亿 token、Gemini 学生套餐免费一年 定点守候 按你的关注清单逐品类搜，到价就报 你只想盯动态血糖仪，它就只报这个 错价当然也抓 （标价少一位数、原价现价严重脱节那种），但它只是\"最佳优惠\"里最罕见的一种，不是这技能的卖点。把错价当核心去找，结果就是天天翻垃圾、错过真正该下手的那一单。 覆盖的站点：什么值得买（全部好价 / 精选 / 白菜 / 优惠券 / 海淘 / 站内搜索）、慢慢买、爱Q生活网、V2EX 优惠节点、赚客吧、0818 团、LINUX DO 福利板块、X（Twitter）、Slickdeals、DealMoon、CamelCamelCamel。 它不会做的事 全程只读。 不下单"
+  },
+  {
+   "doc_id": "D001",
+   "url": "https://github.com/KKKKhazix/khazix-skills",
+   "score": 22.64,
+   "excerpt": " Codex & 40+ agents Topics agent-skills ai-agents claude claude-code codex developer-tools llm skills vibe-coding Resources Readme MIT license Activity Stars 24.1k stars Watchers 118 watching Forks 2.5k forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 98 Commits 98 Commits Folders and files Name Name Last commit message Last commit date .claude-plugin .claude-plugin .github/ workflows .github/ workflows agent-cast agent-cast aihot aihot hv-analysis hv-analysis khazix-writer khazix-writer leader leader neat-freak neat-freak scripts scripts storage-analyzer storage-analyzer tests tests .gitattributes .gitattributes .gitignore .gitignore AGENTS.md AGENTS.md LICENSE LICENSE README.en.md README.en.md README.md README.md STATES.md STATES.md View all files Repository files navigation README MIT license More items 中文 · English 🧰 Khazix Skills 我自己每天在用的一些 AI Skill，都开源在这里 都是在自己项目里跑通了一段时间，确实省事，才搬出来开源的。没什么花活，就是几个挺实用的东西。 这里的每个 Skill 都是 Agent 能直接加载的结构化指令集，遵循 Agent Skills 开放标准。Claude Code、Codex、Qoder、Kimi Code、iFlow、CodeBuddy、Cursor 等 40+ 支持该标准的 Agent 都能装。 📋 目录 名字 一句话 讲解 🎭 agent-cast（多模型协作） 让你正在用的 AI 助手，随时叫电脑上装的其他 AI 过来一起出方案、看方案、干活、审改动 详细说明 🧭 leader（领导） 帮你把一句模糊的想法定义成一个清晰的 目标 ，让 AI 拿着自己跑几个小时到完成 — 💽 storage-analyzer（清理垃圾） 一句话扫描 Mac / Windows / Linux 整机磁盘，三色分级给清理决策，网页上一键移废纸篓 公众号文章 🔥 aihot（AI HOT 资讯查询） 让 Agent 用一句话拿到 aihot.news 每天的 AI HOT 日报和全"
+  },
+  {
+   "doc_id": "D004",
+   "url": "https://huggingface.co/blog/tokenizers-v1-release",
+   "score": 16.593,
+   "excerpt": "1,500) on 120,677 chat and agent conversations; all 3,611 on a 64,000-document sample plus Unicode edge cases. Figure 2: Share of encodes where tokenizers v1 gives the same ids as 0.23.3. Code , results . v1 gives exactly the same ids as 0.23 in 99.99% of encodes (one encode is one document through one tokenizer), on FineWeb and on the conversations alike. The differences are concentrated in rare scripts only on BERT-style tokenizers: Newa, Cree and Canadian Syllabics, Telugu, Tamil, Balinese, Thai, Kannada, Linear A, Braille, Myanmar and Hebrew. They come from punctuation and Unicode tables which were updated in v1, and are tracked in #2728 , #2729 and #2730 . The data and code to reproduce this are in the appendix . Everywhere On every device tokenizers should run everywhere your model does. v1 includes WebAssembly bindings and reduces the library size and memory use, to make it easier to run tokenizers in the browser and on edge devices. The demo below runs entirely in your browser, with tokenizers compiled to WebAssembly. Give it a spin with any tokenizer from the Hub and your own text! Beyond this demo, tokenizers ships precompiled for every major target: Python wheels, precompiled for Linux, macOS and Windows and all major hardware architectures, 16 platforms overall. Node.js bindings ( tokenizers on npm) for servers, on Linux, macOS, Windows and Android; new: WebAssembly"
+  }
+ ]
+}

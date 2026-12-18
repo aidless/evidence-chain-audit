@@ -1,0 +1,25 @@
+{
+ "id": "F10",
+ "query": "选题到投稿一气呵成、全程自动。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D063",
+   "url": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills",
+   "score": 12.72,
+   "excerpt": "demo-StatsPAI-skill demo-notebooks demo-notebooks docs docs ecosystem ecosystem eval-harness eval-harness evals evals images images plugins plugins scripts scripts skills skills tests tests tools tools .gitignore .gitignore .gitmodules .gitmodules .nojekyll .nojekyll .pre-commit-config.yaml .pre-commit-config.yaml CHANGELOG.md CHANGELOG.md CITATION.cff CITATION.cff CODE_OF_CONDUCT.md CODE_OF_CONDUCT.md CONTRIBUTING.md CONTRIBUTING.md INSTALL.md INSTALL.md LICENSE LICENSE Makefile Makefile README-en.md README-en.md README-ja.md README-ja.md README-ko.md README-ko.md README-zh-CN.md README-zh-CN.md README-zh-TW.md README-zh-TW.md README.md README.md SECURITY-SCAN-REPORT.md SECURITY-SCAN-REPORT.md SECURITY.md SECURITY.md SKILL.md SKILL.md index.html index.html pyproject.toml pyproject.toml requirements.txt requirements.txt View all files Repository files navigation README Code of conduct Contributing License Security More items Auto-Empirical Research Skills (AERS) 面向实证社会科学研究的 AI 智能体技能库 语言： English · 简体中文（默认） · 繁體中文 · 日本語 · 한국어 Stanford REAP × StatsPAI 由斯坦福大学 REAP 实证研究方法团队开发与维护 摘要 AERS 是一个面向实证社会科学研究的 AI 智能体技能（agent skills）库，目前收录 78 个合集、共 1,151 个 skill（以 catalog/skills.json 为准），覆盖选题、文献综述、数据获取、识别策略、估计、稳健性检验、表格与图形、论文写作、同行评审与投稿等研究环节。 本库由两部分构成：其一，由 Stanford REAP × StatsPAI 团队开发的少量自研旗舰 skill，用于执行从数据清洗到投稿初稿的完整实证分析流程；其二，经过安全审计、按研究阶段组织的社区 skill 合集，均以上游快照形式收录，并保留来源与许可证信息。与单纯的数量汇编不同，本库旗舰流程的行"
+  },
+  {
+   "doc_id": "D059",
+   "url": "https://github.com/HKUSTDial/Supervisor-Skills",
+   "score": 7.339,
+   "excerpt": "sights More items Supervisor-Skills Public Notifications You must be signed in to change notification settings Fork 893 ( 893 ) Star 15k ( 15k ) You must be signed in to star a repository About 将博导十年科研经验炼化为可直接调用的 AI 技能。从 Idea 构思到论文投稿，你的 AI 科研副导师。 Topics ai-research ai-researcher awesome awesome-list phd-research research-skills skills vibe-research Resources Readme License Contributing Contributing Activity Custom properties Stars 15.0k stars Watchers 38 watching Forks 893 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 89 Commits 89 Commits Folders and files Name Name Last commit message Last commit date .github/ workflows .github/ workflows assets assets handbook-en handbook-en handbook handbook others others scripts scripts skills skills .gitignore .gitignore CHANGELOG.md CHANGELOG.md CONTRIBUTING.md CONTRIBUTING.md LICENSE LICENSE README.en.md README.en.md README.md README.md llms.txt llms.txt requirements-lint.txt requirements-lint.txt View all files Repository files navigation README Contributing License More items Supervisor-Skills: 将博导十年科研经验，炼化为你的 AI 副导师。 English · 中文 想让日常用的 Agent 带着 Supervisor-Skills 干活，还把每一步背后的科研判断讲给你？欢迎使用 Ducktor / DeepSeek-Ducktor 。 📰 News [2026-11-05] 🚀 Supervisor-Skills 的 Agent 原生完全体来了！ Ducktor （Claude Code / Codex）与 DeepSeek-Ducktor 正式发布！它以 Supervisor-Skills 为底座，从“手动调单个 Skill”升级为全程陪伴的原生插件：只需"
+  },
+  {
+   "doc_id": "D072",
+   "url": "https://github.com/ccch1mneyyy/dsh-Go",
+   "score": 5.263,
+   "excerpt": "its 5,081 Commits Folders and files Name Name Last commit message Last commit date .agents/ skills .agents/ skills .github .github app app docs docs examples/ plugins examples/ plugins infra/ forum infra/ forum market market packages packages runtime runtime sdk sdk services/ share-worker services/ share-worker site site tooling tooling .gitattributes .gitattributes .gitignore .gitignore AGENTS.md AGENTS.md ASSETS.md ASSETS.md CLAUDE.md CLAUDE.md CONTRIBUTING.en.md CONTRIBUTING.en.md CONTRIBUTING.md CONTRIBUTING.md LICENSE LICENSE README.en.md README.en.md README.md README.md SECURITY.en.md SECURITY.en.md SECURITY.md SECURITY.md THIRD_PARTY_NOTICES.md THIRD_PARTY_NOTICES.md View all files Repository files navigation README Contributing AGPL-3.0 license Security More items 简体中文 · English DeepSeek Harness 的移动客户端，支持 Android · iOS · 鸿蒙（HarmonyOS） （ 使用指南 · 架构 ）。 Trendshift 全语言日榜 #1 · 2026-10-30 Deepy 和鲸娘，陪你干活 干活时敲代码，做完来个空翻，等你确认会举手。打开「App 外显示」，它们还会跟你到桌面。 互动动画： 淡定吃糖 下载 DSH Go Android、iOS、鸿蒙三端现已全部就绪！ 在 GitHub Releases 获取各平台安装包，Android 也可通过官网加速下载。 Android 提供 arm64 APK（支持应用内更新）；iOS（未签名 IPA）与鸿蒙（未签名 HAP）从 Releases 下载后自签安装。 第一次用请看 使用指南 （ 鸿蒙版 ），有问题欢迎来 论坛和 QQ 群 。 本机运行，也能遥控电脑 内置本机引擎，免 Root、免折腾。电脑上的 DSH，也能一键切过去接着用。 插话、打断，过程自动收好 回复中途也能插话，排队的消息随时「立即发送」。做完的过程折叠成一行。 原生界面，也有网页版 和官方网页版一键切换，停在同一段对话，下次打开还是你上次用的那个。 分享卡、对话回放和链接 回复一键做成分享卡。整段对话生成链接，对方在浏览器里回放，链接端到端加密。 横屏与平板 横屏手机和平板重新排版：侧栏常驻，内容居中，弹出键盘也不挤。 主题"
+  }
+ ]
+}

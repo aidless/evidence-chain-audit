@@ -1,0 +1,25 @@
+{
+ "id": "G126",
+ "query": "50 倍加速适用于所有平台、所有输入与所有使用方式。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D036",
+   "url": "https://github.com/gyf2026/zhao-yang-mao",
+   "score": 14.828,
+   "excerpt": "。 传统比价是「你搜一次，它答一次」，搜完就完了。这个技能不一样：它记住你的关注清单（动态血糖仪、某款奶粉、某档显卡），反复扫、自动去重、只挑真正划算的送上来—— 推过的同一个东西不会再推第二遍，除非这次真的更便宜 。 主要作用 作用 具体做什么 典型例子 找最佳优惠 全网比价、核对历史价格、算清券后到手价，确认\"这一单是不是此刻最优\" 你看中的扫地机器人，比上个月低 620，是这个型号近半年最低 薅羊毛 银行立减金、话费充值、红包抽奖、免费领 建行每周三 60-20 银联券、2.8 元充 10 元话费 盯 AI 免费额度 各家 API 试用额度、免费模型、学生优惠 某家新模型送 5 亿 token、Gemini 学生套餐免费一年 定点守候 按你的关注清单逐品类搜，到价就报 你只想盯动态血糖仪，它就只报这个 错价当然也抓 （标价少一位数、原价现价严重脱节那种），但它只是\"最佳优惠\"里最罕见的一种，不是这技能的卖点。把错价当核心去找，结果就是天天翻垃圾、错过真正该下手的那一单。 覆盖的站点：什么值得买（全部好价 / 精选 / 白菜 / 优惠券 / 海淘 / 站内搜索）、慢慢买、爱Q生活网、V2EX 优惠节点、赚客吧、0818 团、LINUX DO 福利板块、X（Twitter）、Slickdeals、DealMoon、CamelCamelCamel。 它不会做的事 全程只读。 不下单、不领券、不加购、不发帖、不填任何表单——只把链接和结论给你，动手的是你自己。 不碰你的账号密码。 需要登录的站点（X、LINUX DO）由你在浏览器窗口里自己扫码或输验证码，技能只在登录成功后留一份 cookie 用于下次免登，密码从头到尾不经手。 不刷屏。 什么值得买一页 20 条，全推等于没推。技能里写死了五道闸——门槛 → 新鲜度（超 12 小时不推）→ 同款合并 → 打分排序 → 限额（一轮最多 3 条、单品类最多 2 条）。顺序和权重都固定，同样的输入必得同样的输出。 不吹牛。 抓到的是被验证码拦了、还是真没货，它会分开报。 绝不把\"没抓到\"说成\"今天没有好价\" 。 名字是怎么来的 仓库名只能是 ASCII，所以英文标识用 zhao-yang-mao （就是「找羊毛」的拼音），页面标题和文档里一律叫 找羊毛 。 三种用法 模式 怎么触发 它会做什么 一次性找最佳优惠 直接说\"帮我找 XX 的好价 / 看看 XX 现在买划不划算\" 多站搜索 + 历史价核对 + 券后到手价，给带链接的结论 关注清单巡查 说\"扫一轮\" 读 watchlist.md ，逐品类搜，命中即报 定时巡检 挂个定时任务 走完整流程，只输出推送正文；没货就一个字不发 门槛是硬的 ，判的不是\"便不便宜\"，而是**\"这一单对这个商品而言，是不是此刻的最优解\"**： 关注清单命中且价格到位 ：到你的目标价，或不高于历史最低价 历史最优 ：明确标注\"历史低价 / 绝对值 / 新低\"且省得够（省 ≥50% 或单件 ≥100 元），或核对过历史价格曲线确认是最低 大幅让利 ：券后比常卖价省 ≥50%，且不靠凑单、拉人、开会员才成立 错价 / bug 价 ：标价与商品明显不符——罕见，但遇到必抓 凑单才省几十块的、纸巾零食小额捡漏的、券后 1–10 元的、票数 <20 的新爆料—— 一律不推 。 \"最佳\"要经"
+  },
+  {
+   "doc_id": "D010",
+   "url": "https://github.com/findscripter/everything-skills/blob/main/01-documents/citation-management/SKILL.md",
+   "score": 14.092,
+   "excerpt": "4 loc) · 7.9 KB Raw Copy raw file Download raw file Outline Edit and raw actions name citation-management title 研究写作引文系统化管理 description 当撰写论文/学位论文需要系统管理参考文献时使用；做学术检索、元数据提取、引文校验并产出规范 BibTeX 与校验报告；不适用于正文叙事写作或非学术文档排版。触发词：BibTeX、DOI、引文管理、参考文献、PubMed domain 文书/writing triggers BibTeX DOI 引文管理 参考文献 文献检索 PubMed Google Scholar arXiv PMID 引文校验 去重 元数据提取 bibliography tags 文书 misc 学术写作 引文管理 bibtex 文献检索 元数据 校验 level 进阶 status stable agents claude-code codex cursor gemini-cli tools browser Zotero curl LaTeX requires related scientific-database-lookup academic-paper-writer scientific-manuscript-writing fact-checking combines_with academic-paper-writer scientific-manuscript-writing license MIT source sickn33/agentic-awesome-skills source_license MIT source_license_scope Fixed comparison scope: Sickn33: original code MIT; original writing CC-BY-4.0; specific third-party notices take precedence; file metadata MIT License. Original adaptation revision unrecorded; this scope note is not an SPDX expression. 何时使用 在研究与写作全过程中系统化管理引文时使用，典型场景： 在 Google Scholar / PubMed 检索特定主题或高被引论文 把 DOI、PMID、arXiv ID 或 URL 转换为规范 BibTeX 提取完整元数据（作者、标题、期刊、年份、卷期页码、DOI 等） 校验既有引文的准确性与完整性、检测重复条目 清洗、排序、统一格式化 .bib 文件 为论文、学位论文构建可复现的参考文献库 不该用的边界： 仅做正文叙事写作、文章结构编排（属写作类技能，本技能只管引文层） 非学术文档的普通参考链接整理、网页书签管理 需要绕过出版商付费墙获取全文（本技能只处理元数据，不抓全文） 输入标识符（DOI/PMID 等）、API 权限或成功标准缺失时，应先停下确认而非臆造 步骤 引文管理遵循五阶段流程： 检索发现：用 Google Scholar（跨学科覆盖最广）或 PubMed（生"
+  },
+  {
+   "doc_id": "D015",
+   "url": "https://techmoon.xyz/janestreet-agent-skills",
+   "score": 12.198,
+   "excerpt": "： Sliven 褚崇名 發佈： 2026-11-21 加入 Google 我的收藏 （另開 Google 我的收藏設定頁） 用 AI 快速摘要這篇文章 支援 ChatGPT・Claude・Perplexity・Grok，一鍵帶入原文與查證指令 選擇 AI ▾ ChatGPT 摘要 ↗ Claude 摘要 ↗ Perplexity 查證 ↗ Grok 摘要 ↗ 複製摘要 Prompt 免安裝・100% 瀏覽器本機零上傳 想直接動手做？立即免費使用「AI 專案規範產生器」 立即開啟工具 → AI Token 計算機 → ⚡ 60 秒重點結論（Key Takeaways） 華爾街量化交易公司 Jane Street 在 2026 年 11 月 3 日把內部使用的 AI 代理技能 repo「agent_skills」放上 GitHub，到 11 月 21 日早上（UTC）已累積 10,443 顆星、721 次 fork。 這個成長速度放在開源 AI 專案裡相當罕見，而它走紅的原因更反常：整個 repo 拆開來看，真正的主角只有一份 102 行的提示詞檔案，沒有多餘的程式碼，也沒有一整排技能清單。 這份檔案叫 socratic-tutor，掛在 repo 唯一的技能目錄裡。 華爾街量化交易公司 Jane Street 在 2026 年 11 月 3 日把內部使用的 AI 代理技能 repo「agent_skills」放上 GitHub，到 11 月 21 日早上（UTC）已累積 10,443 顆星、721 次 fork。這個成長速度放在開源 AI 專案裡相當罕見，而它走紅的原因更反常：整個 repo 拆開來看，真正的主角只有一份 102 行的提示詞檔案，沒有多餘的程式碼，也沒有一整排技能清單。 這份檔案叫 socratic-tutor，掛在 repo 唯一的技能目錄裡。它的工作是把 AI 代理變成一位嚴格的家教：你說「教我某個主題」，它會先花幾題診斷你會什麼、不會什麼，畫出一張零到五級的技能地圖，接著一次只問一個問題；你答錯了，它不給答案，反過來問一個更窄的問題，逼你自己把推理裡的矛盾找出來。repo 採 MIT 授權，著作權人登記為 Jane Street Group, LLC，商用與改作都沒有額外限制。 repo 裡的東西半小時就能看完：三個 commit、一份 102 行技能檔案、一份授權與兩份說明文件。以下整理它實際的內容、規則細節、掛載方式，以及幾個在按下星號之前值得先知道的事實。 十八天一萬顆星，走紅的主角是檔案本身而非框架 先看時間軸。GitHub API 顯示，這個 repo 建立於 2026 年 11 月 3 日 16:50 UTC，最初的 commit 作者名稱就叫做 public-release，訊息是 Initial commit；整整 63 分鐘後，下一個 commit 把所有實際內容一次推上來，包括授權檔、貢獻說明、.ocamlformat 設定，以及 socratic-tutor 目錄下的 SKILL.md。這個 commit 的訊息不是任何制式說明，而是一串內部版本號：v0.18~preview.133.03+642。這串號碼符合 OCaml 生態常見的版本格式，repo 裡的 .ocamlformat 也明確寫著 profi"
+  }
+ ]
+}

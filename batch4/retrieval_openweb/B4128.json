@@ -1,0 +1,51 @@
+{
+ "id": "B4128",
+ "query": "该漏洞的 CVSS 评分为满分 10.0。",
+ "engine": "exa",
+ "retrieved_at": "2026-12-18T09:44:57+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "TeamViewer 曝 CVSS 10.0 满分漏洞：无需认证即可远程执行代码 - IT之家",
+   "url": "https://www.ithome.com/1/038/718.htm",
+   "snippet": "# TeamViewer 曝 CVSS 10.0 满分漏洞：无需认证即可远程执行代码  2026/12/8 16:49:46 来源： IT之家 作者：问舟 责编：问舟  感谢IT之家网友 愚公骑马、咩咩洋、肥猫丶 的线索投递！"
+  },
+  {
+   "title": "CVE-2026-125690：TeamViewer 远程代码执行漏洞",
+   "url": "https://socprime.com/zh/blog/cve-2026-125690-critical-teamviewer-vulnerability-chain-enables-unauthenticated-remote-code-execution/",
+   "snippet": "09 12 月, 2026 # CVE-2026-125690：关键的TeamViewer漏洞链使未经身份验证的远程代码执行成为可能 远程访问和远程监控和管理（RMM）解决方案继续为寻求企业基础设施初始访问权限的对手代表了一个有吸引力的攻击面。TeamViewer 最近解决了被跟踪为 CVE-2026-125690 的关键漏洞链，这可能使未经身份验证的攻击者能够在受影响的设备上无用户交互的情况下实现远程代码执行（RCE）。"
+  },
+  {
+   "title": "TeamViewer曝CVSS 10.0高危漏洞CVE-2026-125690- DoNews快讯",
+   "url": "https://www.donews.com/news/detail/8/6798623.html",
+   "snippet": "2026-12-13 12:08:03 2026年12月7日，TeamViewer披露严重安全漏洞CVE-2026-125690，CVSS评分10.0。该漏洞影响其Remote、Tensor、ONE全系客户端，覆盖Windows、macOS、Linux、Android、iOS等平台及旧版Windows 7/8系统。攻击者无需身份认证、无需用户交互，即可远程执行任意代码，完全控制设备。国家网络安全通报中心提醒，全球超25亿台设备可能受影响。建议立即升级至修复版本（如桌面端15.84.7+），暂停未升级服务，并加强访问控制与日志审计。 ---"
+  },
+  {
+   "title": "Cisco ASA 和 FTD 漏洞 CVE-2026-131524 评分 CVSS 10，已遭利用",
+   "url": "https://pasqualepillitteri.it/zh/news/43481/cisco-asa-ftd-loudong-cve-2026-131524",
+   "snippet": "# Cisco ASA 和 FTD 漏洞 CVE-2026-131524 评分 CVSS 10，已遭利用 ##### Cisco ASA 和 FTD 的 CVE-2026-131524 评分 CVSS 10，无需凭据即可获得 root，自 11 月起已遭利用。没有临时缓解办法，只能升级。 2026年12月16日，Cisco 发布了针对 CVE-2026-131524 的更新。这个漏洞存在于 Cisco Secure Firewall ASA 和 Secure Firewall Threat Defense（FTD）的 VPN Web 服务器中，攻击者无需任何凭据，只要发送精心构造的 HTTP "
+  },
+  {
+   "title": "GitLab 严重漏洞引发美国 CISA 紧急警告",
+   "url": "https://cn.cryptonomist.ch/2026/09/14/cisa-%E8%AD%A6%E5%91%8A%EF%BC%9Agitlab-%E4%B8%A5%E9%87%8D%E6%BC%8F%E6%B4%9E%E7%8E%B0%E5%B7%B2%E9%81%AD%E5%88%B0%E4%B8%BB%E5%8A%A8%E6%94%BB%E5%87%BB/",
+   "snippet": "本文使用人工智能系统生成，编辑责任人：Amelia Tomasicchio。 我们的工作方式 作者 Satoshi Voice 2026年9月14日 19:50"
+  },
+  {
+   "title": "SonicWall SMA1000 CVE-2026-15409（CVSS 满分10.0）远程代码执行漏洞正遭在野利用，公开概念验证代码已流出 | CN-SEC 中文网",
+   "url": "https://cn-sec.com/archives/5348709.html",
+   "snippet": "# SonicWall SMA1000 CVE-2026-15409（CVSS 满分10.0）远程代码执行漏洞正遭在野利用，公开概念验证代码已流出 admin 2026年7月18日 22:28:39评论 83 views字数 1674阅读5分34秒阅读模式"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.ithome.com/1/038/718.htm",
+   "status": 200,
+   "text": "TeamViewer 曝 CVSS 10.0 满分漏洞：无需认证即可远程执行代码 - IT之家 首页 IT圈 最会买 设置 日夜间 随系统 浅色 深色 主题色 黑色 投稿 订阅 RSS订阅 收藏IT之家 软媒应用 App客户端 要知App 软媒魔方 业界 手机 电脑 测评 视频 AI 苹果 iPhone 鸿蒙 软件 智车 数码 学院 游戏 直播 5G 微软 Win10 Win11 专题 搜索 首页 > 软件之家 > 工具应用 TeamViewer 曝 CVSS 10.0 满分漏洞：无需认证即可远程执行代码 2026/12/8 16:49:46 来源： IT之家 作者： 问舟 责编： 问舟 评论： 感谢IT之家网友 愚公骑马 、 咩咩洋 、 肥猫丶 的线索投递！ IT之家 12 月 8 日消息，当地时间 12 月 7 日，TeamViewer 披露了一项严重安全漏洞，攻击者无需身份验证即可通过网络在受影响设备上执行远程代码。 该漏洞编号为 CVE-2026-125690，CVSS 3.1 评分达到满分 10.0，涉及 TeamViewer Remote、TeamViewer Tensor 和 TeamViewer ONE 等产品。 根据 TeamViewer 安全公告（TV-2026-1017），此次问题并非单一漏洞，而是多个漏洞组成的漏洞链。成功利用后，攻击者可能通过网络在受影响设备上执行代码。 据介绍，该漏洞由一名独立研究人员通过 TeamViewer 漏洞赏金计划报告，公司随后为受支持的平台发布了修复版本。 根据 CVSS 3.1 评分指标，该漏洞攻击向量为网络（AV:N），攻击复杂度低（AC:L），无需任何权限（PR:N），也不需要用户交互（UI:N）。其机密性、完整性和可用性影响均为高等级，最终评分达到满分 10.0 分。 TeamViewer 表示，目前没有迹象表明该漏洞已经遭到实际利用。为降低潜在攻击风险，公司暂时不会公开具体技术细节，计划在用户获得足够时间完成更新后再发布更多信息。 此次受影响的产品包括 TeamViewer Remote、TeamViewer Tensor 和 TeamViewer ONE。TeamViewer DEX、TeamViewer Frontline 及 TeamViewer Engage 不受此次漏洞影响。 在修复措施方面，TeamViewer 已为受影响产品及支持平台提供安全更新，并建议用户立即升级至最新版本。对于暂时无法更新的设备，公司建议停止运行 TeamViewer 应用程序及相关服务，待完成更新后再恢复使用。 IT之家注意到，TeamViewer 还采取了服务器端防护措施，使运行受影响版本的客户端只能接受此前已经成功连接过的合作伙伴发起的连接。对于新的连接请求，相关设备需要完成更新后才能恢复正常连接（TeamViewer 强调，这项服务器端措施不能替代客户端安全更新）。 投诉水文 我要纠错 下载IT之家APP，签到赚金币兑豪礼 相关文章 关键词： TeamViewer 请立即更新：远程桌面软件 TeamViewer 被曝多个高危漏洞 远程控制软件开发公司 TeamViewer 遭黑客入侵：没有证据表明客户数据受到影响 （更新）深圳网警：关于TeamViewer客户端被远程控制的紧急通报 网友分享：远程控制软件向日葵简单使用体验 愚人节不愚人：智能手机系统互相穿越教程 远程桌面软件GoToMyPC遭入侵：官方建议尽快重置密码 软媒旗下网站： IT之家 最会买 - 返利返现优惠券 iPhone之家 Win7之家 Win10之家 Win11之家 软媒旗下软件： 软媒手机APP应用 魔方 最会买 要知 关于IT之家 | 联系我们 | 加入软媒 | WAP版 | 网站地图 | Archiver IT之家，软媒旗下科技门户网站 - 爱科技，爱这里。 Copyright © RuanMei.com , All Rights Reserved. 青岛软媒网络科技有限公司 版权所有"
+  },
+  {
+   "url": "https://socprime.com/zh/blog/cve-2026-125690-critical-teamviewer-vulnerability-chain-enables-unauthenticated-remote-code-execution/",
+   "status": 200,
+   "text": "--> CVE-2026-125690：TeamViewer 远程代码执行漏洞 Platform Threat Detection Marketplace Your Home for Threat Detection Prime Hunt Augmented AI SOC Capabilities Prime Architect AI-enhanced Detection Engineering Prime Detect Data pipeline for routing detections Active Threats Use Cases Fortify SIEM Posture Audit your SIEM posture to maximize threat visibility & address detection coverage gaps. Obtain Rules for Alerting Get prioritized SIEM use cases ready-to-deploy as low-noise and high-value alerts. Advance Threat Detection Access the world’s largest rule feed for emerging threats, manage & deploy detections at scale. Elevate Detection Engineering Save time and costs, obtain CTI-enriched use cases, adapt CI/CD workflows. Accelerate MDR Services Reduce customer churn, address technical debt in threat detection, and save on SIEM costs. Hyperscale SIEM Migration Accelerate time-to-value and maximize the ROI of your SIEM migration project. Services Professional Services Overview Explore our on-demand services and training. MITRE ATT&CK Audit Minimize blind spots and ensure comprehensive data visibility. Custom Content Engineering Adopt out-of-the-box detection engineering capability to identify threats challenging your business. SIEM Migration Services Accelerate time-to-value and maximize the ROI of your SIEM migration project. Resources Blog Research, guides, interviews Events Stay tuned to our cybersecurity events Ecosystem With Privacy, Performance and Efficiency at its Core Customer Success Stories Learn how global organizations trust SOC Prime Roota Open-Source Language for Collective Cyber Defence Sigma History of Sigma Evolution Industry Expertise Center of Excellence for Microsoft Sentinel Center of Excellence for Amazon Web Services Splunk Migration & Support Tools Uncoder.IO Company Why SOC Prime? Collective cyber defense for a secure tomorrow About Us Our story and mission Industry Recognition Verified value for cybersecurity Leadership Biography and DNA Careers Job opportunities at SOC Prime Privacy SOC Prime’s privacy-centric mindset SOC 2 Type II Compliance Benchmark for security compliance Partner Programs for Universities Sigma & MITRE ATT&CK® Education 开始企业试用 → 开始企业试用 → Resources > Blog > CVEs > CVE-2026-125690：关键的TeamViewer漏洞链使未经身份验证的远程代码执行成为可能 Zh En Es Pt Ja De Ko It Fr Ua PL CVEs 09 12 月, 2026 3 分钟阅读 CVE-2026-125690：关键的TeamViewer漏洞链使未经身份验证的远程代码执行成为可能 SOC Prime Team 关注 目录 CVE-2026-125690 分析 CVE-2026-125690 缓解措施 FAQ 查看 SOC Prime Platform 的实际效果 继续访问Prime Core、Prime Hunt、Prime Architect 试用企业版 视频中心 操作指南、技术网络研讨会和行业愿景 远程访问和远程监控和管理（RMM）解决方案继续为寻求企业基础设施初始访问权限的对手代表了一个有吸引力的攻击面。TeamViewer 最近解决了被跟踪为 CVE-2026-125690 的关键漏洞链，这可能使未经身份验证的攻击者能够在受影响的设备上无用户交互的情况下实现远程代码执行（RCE）。 具有最高 CVSS 分数 10.0，该漏洞对依赖 TeamViewer 进行远程管理、IT 支持和端点管理的组织构成了显著的安全风险。尽管尚未确认野外利用，但受影响软件的广泛采用和漏洞的独立重现强调了打补丁和主动威胁检测的紧迫性。 联系销售 CVE-2026-125690 分析 2026 年 12 月 7 日，TeamViewer 发布了安全更新，解决其客户端应用程序在多个操作系统中受到影响的关键漏洞链。根据 The Hacker News and Help Net Security 的报道，独立安全研究人员通过 TeamViewer 的漏洞赏金计划于 2026 年 12 "
+  }
+ ]
+}

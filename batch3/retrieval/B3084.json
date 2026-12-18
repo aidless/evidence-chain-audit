@@ -1,0 +1,25 @@
+{
+ "id": "B3084",
+ "query": "Sequential Thinking MCP 是深度推理引擎，装上后 Antigravity 会在后台把多步逻辑推演连同边界自检走完。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D029",
+   "url": "https://github.com/modelcontextprotocol/servers/blob/main/src/sequentialthinking/README.md",
+   "score": 70.176,
+   "excerpt": "ise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} modelcontextprotocol servers Repository navigation Code Issues 11 ( 11 ) Pull requests 1 ( 1 ) Only collaborators can create PRs Actions Projects Security and quality 70 ( 70 ) Insights More items Files Expand file tree main Breadcrumbs servers / src / sequentialthinking / README.md Copy path Blame More file actions Blame More file actions Latest commit History History History 264 lines (198 loc) · 10.5 KB main Breadcrumbs servers / src / sequentialthinking / README.md Copy path Top File metadata and controls Preview Code Blame 264 lines (198 loc) · 10.5 KB Raw Copy raw file Download raw file Outline Edit and raw actions Sequential Thinking MCP Server An MCP server implementation that provides a tool for dynamic and reflective proble"
+  },
+  {
+   "doc_id": "D031",
+   "url": "https://cobrain.space/blog/antigravity-long-term-memory",
+   "score": 37.655,
+   "excerpt": "How to give Google Antigravity long-term memory — Cobrain cobrain Shared memory Guides Pricing Blog What's new About Dark Light Create your brain Go to your brain Open the menu Shared memory Guides Pricing Blog What's new About Contact Dark Light Create your brain, free Go to your brain Free. We do not ask for a card, and it does not expire. Blog · 25 November 2026 · 6 min How to give Google Antigravity long-term memory What Google Antigravity remembers between sessions, where rules, skills and /learn stop, and how to give it long-term memory over MCP that other AIs can read. In this article What Antigravity keeps between sessions Where it stops MCP: the way in for a real memory How Cobrain fits Quick answers Start a new conversation in Google Antigravity and the agent knows your code, because it can read it. It doesn't know what you settled yesterday: that the staging database is off limits, that the client wants dates written the European way, that the obvious fix was tried last week and broke the build. Google's own documentation says it plainly: \"Agents don't remember conversations.\" This article covers what Antigravity does keep between sessions, where that stops, and how to give it a long-term memory over MCP that you can read and correct. Everything about Antigravity here was checked against its official documentation on 25 November 2026. What Antigravity keeps between s"
+  },
+  {
+   "doc_id": "D005",
+   "url": "https://github.com/ZSeven-W/craft-flow/blob/main/docs/FLOW_QUICKSTART.md",
+   "score": 33.197,
+   "excerpt": " -Mac.zip 结尾的安装包。 升级前请等正在下载的文件完成，把旧的 craft-flow 文件夹移到插件目录外备份，保留数据和本机恢复记录。请勿合并两个版本。 双击 Mac 版 ZIP 解压。找到包含 plugin.json 的 craft-flow 文件夹，保留这个访达窗口。 在访达按 ⌘N 新开窗口，再按 ⇧⌘G 打开「前往文件夹」。复制下面这一行，粘贴并按回车。 ~/.gemini/config/plugins/ 若找不到目录，先前往 ~/.gemini/，按 ⇧⌘N 依次新建缺少的 config 和 plugins 文件夹。将整个 craft-flow 文件夹拖入 plugins。安装后检查文件位置。 ~/.gemini/config/plugins/craft-flow/plugin.json 打开 Antigravity 左侧的 Plugins，选择 Craft Flow。点顶部的「登录 Google Flow」。识别到已连接或已保存的项目后，按钮显示「Google Flow」。找不到插件时，先确认没有多套一层文件夹。仍未显示时，保存工作，等其他任务完成后再重新打开 Antigravity。 升级后，请等当前任务结束，在 Customizations → Installed → Craft Flow → MCP 中重启 studio ，关闭旧面板再打开。无需重启其他插件。 连接你的 Google Flow macOS 的「辅助功能」允许 Antigravity 控制其他应用。Craft Flow 使用它操作 Chrome 的 Flow 网页、核对账号和积分、取回作品。若同意，点「打开辅助功能设置」，在「系统设置 → 隐私与安全性 → 辅助功能」里开启 Antigravity。列表中没有时，点「+」从「应用程序」添加。返回插件后会自动检查，也可以点「重新检查」。不授权时仍能在官网生成、下载后拖入原件。 可使用简体中文或英文界面。繁体中文常用控件已适配，若未识别，可切换英文界面再连接。根据你的情况选择入口。 已有项目 在 Chrome 打开目标项目的素材库，把它放在其他 Chrome 窗口前面，回插件点「连接当前项目」。再次使用时也可点「继续上次项目」。 首次登录 点「用 Google 账号登录 Flow」，在 Chrome 亲自选账号、完成 Google 验证和「开始使用」等提示。登录本身不会新建项目。 已登录或有多个 Gmail 在目标账号的 Chrome 窗口打开 Flow 首页 ，放在其他 Chrome 窗口前面，回插件点「使用当前 Flow 窗口」。登录中也能这样换窗口。 若需要空白项目，先点官网头像核对账号和权益，再回插件点一次「确认账号并新建项目」。新建空白项目不扣积分。若官网弹出首次使用提示，点「查看 Flow 窗口」亲自处理，然后等原项目打开。请勿重复新建。 看到「已连接」后，核对邮箱、项目名和剩余积分。余额没显示时，可点「检查连接」或在官网头像下查看。 保持项目标签页选中，Chrome 窗口可以放在后台，请勿最小化。 第一次先查价，不花积分 新版 Chats 界面（0.5.3 正式版） 展开侧栏，选中「所有媒体」「所有媒體」「全部媒體」或 All media 。查价时插件会尝试在空白输入框里切换模式。若提示手动选择，"
+  }
+ ]
+}

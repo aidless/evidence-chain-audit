@@ -1,0 +1,51 @@
+{
+ "id": "G011",
+ "query": "这套工具能自动完成解剖结构分割，省掉手工勾轮廓的活。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T17:54:30+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Automatic contouring | Mediq Help - Synaptiq",
+   "url": "https://mediq.synaptiq.io/help/automatic-contouring",
+   "snippet": "# Automatic contouring"
+  },
+  {
+   "title": "GitHub - murong-xu/SlicerCADSWholeBodyCTSeg: 🩻 A 3D Slicer plugin for fully automated segmentation of 167 anatomical structures in CT. · GitHub",
+   "url": "https://github.com/murong-xu/SlicerCADSWholeBodyCTSeg",
+   "snippet": "## README.md"
+  },
+  {
+   "title": "AutoContour | Radformation's Deep Learning Automated AI Contouring Software",
+   "url": "http://radformation.com/autocontour/autocontour",
+   "snippet": "# AutoContour"
+  },
+  {
+   "title": "AI-Enabled Automatic Segmentation in Materialise Mimics",
+   "url": "https://www.materialise.com/en/healthcare/mimics/ai-enabled-segmentation",
+   "snippet": "AI-Enabled Segmentation"
+  },
+  {
+   "title": "TotalSegmentator使用指南：CT多器官自动分割工具",
+   "url": "https://agent2research.com/tools/totalsegmentator",
+   "snippet": "## 核心功能"
+  },
+  {
+   "title": "Automatic CBCT Segmentation Software | GuideMia",
+   "url": "https://guidemia.com/products/cbct-segmentation",
+   "snippet": "# CBCT Segmentation"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://mediq.synaptiq.io/help/automatic-contouring",
+   "status": 200,
+   "text": "Automatic contouring | Mediq Help Skip to main content Mediq Help English English Română Italiano Български Magyar Getting started Intended purpose Managing your account Navigating through slices Image display options Contouring tools Automatic contouring Reviewing the plan Shortcut cheat sheet Automatic contouring On this page Automatic contouring The great power of the Mediq software comes from its performant AI-based 🧠 workflows to automatically generate structures of interest. This reduces the manual effort required, enhancing the efficiency and accuracy of your delineation. In order to access the Automatic Contouring interface, just click the blue button on the tool bar. The interface dialog ​ You can select structures from multiple templates from the dialog. You can select specific structures to contour by anatomical site, allowing for targeted segmentation of individual organs. tip Use the Select All button on the bottom left side of the interface dialog to automatically select all the structures displayed inside a template. After you selected the desired structures, click the blue Start button to start processing the image and getting the automatic contouring. Checking the progress ​ Progress shown on the status bar. Once the process is started, you will see a loading indicator on the status bar at the bottom of the screen, showing the current status of the automatic contouring process. Progress shown on the structures list. Furthermore, new structures will also appear in the structure set. Initially, they will all have an animated icon, indicating the new structure is currently loading. warning Always verify the automatically-generated contours thoroughly, slice by slice. Do not assume the correctness of the generated contours. Previous Margin tool Next Reviewing the plan The interface dialog Checking the progress Copyright © 2026 Synaptiq."
+  },
+  {
+   "url": "https://github.com/murong-xu/SlicerCADSWholeBodyCTSeg",
+   "status": 200,
+   "text": "GitHub - murong-xu/SlicerCADSWholeBodyCTSeg: 🩻 A 3D Slicer plugin for fully automated segmentation of 167 anatomical structures in CT. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} murong-xu SlicerCADSWholeBodyCTSeg Repository navigation Code Issues Pull requests Actions Security and quality Insights More items SlicerCADSWholeBodyCTSeg Public Notifications You must be signed in to change notification settings Fork 4 ( 4 ) Star 38 ( 38 ) You must be signed in to star a repository About 🩻 A 3D Slicer plugin for fully automated segmentation of 167 anatomical structures in CT. Topics 3d-slicer-extension Resources Readme Apache-2.0 license Code of conduct Code of conduct Activity Stars 38 stars Watchers 3 watching Forks 4 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 68 Commits 68 Commits Folders and files Name Name Last commit message Last commit date CADSWholeBodyCTSeg CADSWholeBodyCTSeg .gitignore .gitignore CADSWholeBodyCTSeg.png CADSWholeBodyCTSeg.png CMakeLists.txt CMakeLists.txt CODE_OF_CONDUCT.md CODE_OF_CONDUCT.md LICENSE LICENSE LICENSE_DATA LICENSE_DATA LICENSE_MODEL LICENSE_MODEL README.md README.md Screenshot_01.png Screenshot_01.png Screenshot_02.png Screenshot_02.png View all files "
+  }
+ ]
+}

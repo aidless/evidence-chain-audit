@@ -1,0 +1,25 @@
+{
+ "id": "F29",
+ "query": "Meta 首席 AI 官 Alexandr Wang 这篇帖子有 2,400 万浏览。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D071",
+   "url": "https://x.com/liutx0312/status/2133254506972647440",
+   "score": 128.532,
+   "excerpt": "天上白玉京 on X: \"如果你还在靠写代码、写方案、做分析吃饭， 一定一定一定一定要读 Meta 首席 AI 官这篇 2,400 万浏览的预警！！！！ 他话说得很冷血：连黎曼猜想都被 AI 啃下来了，大多数白领工作的难度连它的零头都不到 把链接丢给 GPT/Claude，直接发这句： “别安慰我，按这篇判断结合你对我的了解：1. 我现在引以为傲的技能里，哪 2 项最快会在 2 年内烂大街？2. 哪 1 个方向值得我现在就切进去抢身位？直接给一份 90 天行动单” 问完冷汗会下来，但越早醒越值钱\" / X Post Log in Sign up Post Log in Sign up 天上白玉京 on X: \"如果你还在靠写代码、写方案、做分析吃饭， 一定一定一定一定要读 Meta 首席 AI 官这篇 2,400 万浏览的预警！！！！ 他话说得很冷血：连黎曼猜想都被 AI 啃下来了，大多数白领工作的难度连它的零头都不到 把链接丢给 GPT/Claude，直接发这句： “别安慰我，按这篇判断结合你对我的了解：1. 我现在引以为傲的技能里，哪 2 项最快会在 2 年内烂大街？2. 哪 1 个方向值得我现在就切进去抢身位？直接给一份 90 天行动单” 问完冷汗会下来，但越早醒越值钱\" Conversation 天上白玉京 @liutx0312 Show translation 如果你还在靠写代码、写方案、做分析吃饭， 一定一定一定一定要读 Meta 首席 AI 官这篇 2,400 万浏览的预警！！！！ 他话说得很冷血：连黎曼猜想都被 AI 啃下来了，大多数白领工作的难度连它的零头都不到 把链接丢给 GPT/Claude，直接发这句： “别安慰我，按这篇判断结合你对我的了解：1. 我现在引以为傲的技能里，哪 2 项最快会在 2 年内烂大街？2. 哪 1 个方向值得我现在就切进去抢身位？直接给一份 90 天行动单” 问完冷汗会下来，但越早醒越值钱 Alexandr Wang @alexandr_wang Nov 22 Article Superintelligence is Arriving Superintelligence is arriving. How humanity acts over the next year will have great consequence on what future world we live in. As someone who has spent much of my life in math and science, I see the 5:34 PM · Dec 16, 2026 · 17.8K Views 4 12 12 Log in or sign up for X See what’s happening and join the conversation Continue with phone Continue with Apple Continue with Google or Log in with username or email Relevant people 天上白玉京 @ liutx0312 Follow 分享 AI 实用工具、开源外挂、模型动态与避坑指南 天上白玉京，十二楼五城。 Wh"
+  },
+  {
+   "doc_id": "D070",
+   "url": "https://x.com/liutx0312/status/2124636606959345776",
+   "score": 81.976,
+   "excerpt": "Alexandr Wang on X: \"Superintelligence is Arriving\" / X Article Log in Sign up Article Log in Sign up Conversation Log in or sign up for X See what’s happening and join the conversation Continue with phone Continue with Apple Continue with Google or Log in with username or email Relevant people Alexandr Wang @ alexandr_wang Follow chief ai officer @meta , founder meta superintelligence labs, founder @scale_ai . give everyone the adulthood they dreamed of in childhood What’s happening Show more Terms · Privacy · Cookies · Accessibility · Ads Info · More © 2026 X Corp. Alexandr Wang @alexandr_wang Superintelligence is Arriving 3 min read Superintelligence is arriving. How humanity acts over the next year will have great consequence on what future world we live in. As someone who has spent much of my life in math and science, I see the proof of the Riemann Hypothesis as clearly marking the beginning of a significant change. For most who have studied math, this represents the absolute pinnacle of intellectual accomplishment—nothing humanity has ever accomplished compares to proving the Riemann Hypothesis in terms of sheer intellectual might and strength. As someone who grew up in Los Alamos, New Mexico, many physicists would agree that the discovery of the atomic bomb is a homework problem compared to the Riemann Hypothesis. It is hard to overstate the magnitude of discovery that w"
+  },
+  {
+   "doc_id": "D000",
+   "url": "https://jepasolved.com/",
+   "score": 31.894,
+   "excerpt": "e claim found on Hugging Face or GitHub releases. His only Hugging Face model, DavidSunok/SADL, was created Nov 19, 2026. huggingface.co/DavidSunok DavidSunok/SADL model page checked 1 hr ago Independent reproduction Not yet No third party has published a reproduction or independent evaluation of the claim that we could find. There is nothing public to reproduce yet. AInvest: “The JEPA ‘Breakthrough’ Has No Code” (Dec 14, 2026) checked 1 hr ago Status reflects only what we could verify from public primary sources at the last check. 'Not yet' means we looked and found nothing, not that nothing exists. Is it open source yet? Get notified when the code drops We email you only when a status light changes: when the paper, code, weights or an independent reproduction goes public. No newsletters, no spam. Your email address Notify me By subscribing you agree to receive an email each time the JEPA “solved” status changes. You'll confirm by email first, and every message has a one-click unsubscribe. See our Privacy policy . Milestones: from LeCun's 2022 paper to the “JEPA solved” claim 2022 LeCun's JEPA position paper 2022-06-27 “A Path Towards Autonomous Machine Intelligence” (v0.9.2), posted on OpenReview. LeCun's announcement on X (links the OpenReview paper) Paper on OpenReview 2023 I-JEPA 2023-01-19 First JEPA model for images. Paper on arXiv Jan 19, 2023; Meta open-sourced the cod"
+  }
+ ]
+}

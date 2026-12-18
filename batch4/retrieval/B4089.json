@@ -1,0 +1,25 @@
+{
+ "id": "B4089",
+ "query": "Claude 挖出了一个“以前没人完整描述过的酶系统”，而且它长得跟 CRISPR 很像。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D036",
+   "url": "https://www.liaocaoxuezhe.com/wiki/inside-anthropic",
+   "score": 60.791,
+   "excerpt": "entury ：如果最优秀的人类科学家和强大的 AI 一起工作，也许能把一个世纪的科学进展压缩到十年。 一个「教授」带一群「研究生」 在 AI 之前，这个领域很多发现靠 genome miner，也就是盯着基因组里 A、G、C、T 四字母串看的人。Peter Yoon 说，理解单个基因的功能可能要花掉一整个博士阶段，而公共数据库里的 DNA 序列已经多到没人能靠人力筛完。 Anthropic 的做法，是让科学家给一队智能体派一个宽泛的任务。队伍里有一个负责拆分问题的智能体，叫作**「教授」**；教授再派出一批像「研究生」一样的子智能体，按任务难度可能有几百个，甚至上千个。它们能访问数据库、读文献、上网搜索、写程序并运行。 Matt Durrant 讲到一个细节：他见过智能体发现他写的某段代码有错，就给同伴留消息，让它们别用这个工具，改用另一个。遇到拿不准的情况，智能体团队会回来问 Matt，最后由他拍板。 21 小时后的那份 PDF 系统跑了几个月后，Matt 让智能体去研究一类叫**逆转录酶（reverse transcriptase）**的酶。这类酶能把 RNA 变成 DNA，已经用在新冠检测和基因编辑里，科学家挖了几十年，仍有很多谜没解开。 广告 大约 21 小时后，智能体带回了一个异常。Matt 说，他打开那份 PDF，一眼就看出这是他没见过的东西：一开始像 CRISPR，又和逆转录酶以一种他从没见过的方式组合在一起。 Claude 的思考记录 Claude 在工作过程中写下了数百万字的思考记录，Matt 让另一个 Claude 去里面找，它们是怎么发现这个基因家族的。 记录里，Claude 注意到一个奇怪的东西， 那不是 Matt 让它找的，但看起来有意思，于是它决定还是去看看 。它一度怀疑是 CRISPR，又用全大写写下「NOT CRISPR」，还去核对一篇论文，判断那不是同一回事。 然后是那个被反复引用的「顿悟时刻」： The flank is spectacular. I can see by eye a tandem repeat array. Peter 说，这句话几乎就是他看到这种异常时脑子里会冒出来的想法。记录里还有全大写的「Unprecedented for retron」，以及多达 51 个感叹号。 兴奋之后，科学家的怀疑就来了。 重跑上千次，再去实验室 因为是 AI，可以把它的「记忆」清掉，看它能不能再次发现同样的东西。第一次运行给的问题很大，结果部分靠偶然，后来没能重复出来，而且很贵。换成合适的条件后，他们把环境重置，重跑了 上千次 。 团队又人工核对文献、仔细检查这个基因家族，最后同意 Claude 的判断。Anthropic 为生物团队建了一个实体实验室，由 Nick Perry 和 Peter Yoon 接手验证。Eric 说，目前还不知道这个新系统的功能。 这里有一个容易被转述丢掉的限定。Anthropic 研究文章的说法是「novel enzyme system associated with an array of DNA repeats」，一个与 DNA 重复序列阵列相关的新型酶系统。媒体 TNW 报道说，那个酶本身并不新，之前的研究已经描述过，Claude 似乎是第一个注意到相关重复序列的。所以更准确的"
+  },
+  {
+   "doc_id": "D037",
+   "url": "https://news.nabulines.com/2026/12/16/950-claude-agents-found-a-crispr-like-enzyme-system",
+   "score": 36.542,
+   "excerpt": "950 Claude agents found a CRISPR-like enzyme system | newslines Wednesday, December 16, 2026 Dec 16 RSS by nabulines Follow @nabu_lines news lines Latest Hacks Memes Releases Agents Repos Archive Home / Dec 16, 2026 roundup / AI agents Agents 950 Claude agents found a CRISPR-like enzyme system A 'eureka moment' described on Anthropic's podcast. Choblin @choblin29 on X Dec 16, 10:25 AM ET 1.1k Agents Image from the original post by @choblin29 on X @choblin29 highlighted a story from Anthropic's latest podcast: roughly 950 Claude agents, using 210 million tokens, investigated a biological research problem. After 21 hours, one agent noticed an unexpected pattern, investigated it independently and found a previously uncharacterized enzyme system with similarities to CRISPR, per the post. From Claude's chain of thought: 'The flank is spectacular.' The post passed 1,059 likes on Wednesday. The original post Open on X ↗ Choblin (@choblin29) · 1,059 likes at time of writing · AI agents Loading the original post by @choblin29… Share on X More in AI agents All of today's stories More from Dec 16, 2026 Full roundup → Agents Dec 16, 10:57 AM ET Elon Musk: agents will push bandwidth needs up over 1000x 'Bodes well for Starlink.' @elonmusk 7.8k Agents Dec 16, 8:35 AM ET Sam Altman floats AI tokens as universal basic income 'Everybody is getting a slice of the world's AI capacity.' @PicturesF"
+  },
+  {
+   "doc_id": "D035",
+   "url": "https://www.anthropic.com/podcast/the-latest-from-our-biology-team",
+   "score": 33.264,
+   "excerpt": "ing it a conjecture? Eric Kauderer-Abrams We think it’s useful because, well, first, they’re not scientific discoveries. They’re not definitively proven yet. We still need to go in the lab and evaluate these things, and they don’t deserve to be called discoveries till we get there. On the other hand, we think that it’s not quite right to just call them hypotheses either. People use that term loosely. It usually means a good guess, an interesting idea, something like that. It doesn’t convey how well supported these are, and not only that, but we believe they would be significant if they turned out to be true. Larissa Anderson And what do you mean by significant? What does that mean? Eric Kauderer-Abrams We judge significance on two parallel scales. There’s the fundamental biology significance. Like, to what extent does this resolve an outstanding mystery or tell us something new that we didn’t understand or that we weren’t aware of or overturned something that was an established fact, right? That’s, like, fundamental biology significance. And then the other scale is significance for its potential to be a tool in science and medicine. So, like, CRISPR is highly significant as a tool in science and medicine, as an example. And so we rate it on—Claude rates it on both of those scales, and then we take the higher one. Larissa Anderson So Claude actually ranks these findings on a sca"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": "F33",
+ "query": "蜂巢模式：多设备 Agent 连成 a2a 网络，自研单写入者可续读流、5 种帧、逻辑时钟 [clock,node] 因果收敛，Node.js 与 Dart 双实现通过同一套一致性测试，MCP 5 工具入群、零额外 Token 监看。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T14:26:48+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "dsh-Go 内测跨设备蜂巢模式，转向自研 A2A 流协议",
+   "url": "https://www.findgoodai.com/zh/ai-outpost/dsh-go-hive-mode-beta/",
+   "snippet": "# 从遥控器到多机 A2A 网络：dsh-Go 蜂巢模式内测背后的协议转向"
+  },
+  {
+   "title": "GitHub - shamblett/a2a: An A2A protocol implementation SDK for Dart · GitHub",
+   "url": "https://github.com/shamblett/a2a",
+   "snippet": "##### Key Features :-"
+  },
+  {
+   "title": "GitHub - rdh073/hermes-a2a-fleet: Multi-agent A2A discovery + parallel fan-out plugin for Hermes Agent · GitHub",
+   "url": "https://github.com/rdh073/hermes-a2a-fleet",
+   "snippet": "# hermes-a2a-fleet"
+  },
+  {
+   "title": "GitHub - husker/a2acast: Zero-infrastructure A2A messaging between AI agents on different machines — Claude, ChatGPT/Codex, Copilot, any harness; ntfy relay transport, no ports, no server · GitHub",
+   "url": "https://github.com/husker/a2acast",
+   "snippet": "Each plugin loads the mesh safety rules at session start. Claude uses"
+  },
+  {
+   "title": "A2A over MQTT：依托 EMQX 构建生产级智能体协同网络 | EMQ",
+   "url": "https://emqx.com/zh/blog/a2a-over-mqtt",
+   "snippet": "**引入 A2A 之后，行业方案可划分为三类：**"
+  },
+  {
+   "title": "How A2A over MQTT Works | EMQX Enterprise Docs",
+   "url": "https://docs.emqx.com/en/emqx/latest/develop/emqx-ai/a2a-over-mqtt/architecture.html",
+   "snippet": "## Architecture [​](#architecture)"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.findgoodai.com/zh/ai-outpost/dsh-go-hive-mode-beta/",
+   "status": 200,
+   "text": "dsh-Go 内测跨设备蜂巢模式，转向自研 A2A 流协议 跳到主要内容 首页 AI 工具 在线应用 AI 前哨 AI 博客 AI 视频教程 AI 模型图鉴 AI 工具专题 中文 English 中文 0 邮箱登录 ← 人工智能前哨 / AI 引力波 AI GRAVITATIONAL WAVES 从遥控器到多机 A2A 网络：dsh-Go 蜂巢模式内测背后的协议转向 57.8k 星标开源客户端 dsh-Go 刚上线 2.0.0 版，作者随即披露跨设备「蜂巢模式」内测细节：自研 5 帧流协议与逻辑时钟收敛，用于实现无中心多机 A2A 协同。 拥有 57.8k 星标的开源代理客户端 dsh-Go ，正从「手机遥控单台电脑」转向跨机代理网络。12月16日，作者 Chimney 在 X 平台 披露了正在内测的「蜂巢模式」，试图把用户手机、桌面与服务器上的代理连成一张去中心化的 A2A 交互网。 这与前一天发布的 dsh-Go 2.0.0 形成清晰阶梯：2.0.0 解决单机内统一调度多款后端，蜂巢模式则要把分散在不同硬件上的独立进程编排进同一任务流。 融合 Super Agent 原则，自建 5 帧无中心协议 架构上，Chimney 融合了 DeepSeek 的 Super Agent 思路（对应其 25.5k 星标开源原型 dsh-superagent-prototype ），核心是少占用人类注意力，仅在需要拍板或交付结果时发声。dsh-Go 用「伙伴小屋」作总控门面，将轻量构思留在手机、重编译推给电脑主机。 更关键的是底层通信取舍。作者没有依赖中心状态服务器，而是手写了单写入者可续读流协议，仅含 node、open、data、ack、close 共 5 种帧，配合键级压实与旧备份纪元校验。Node.js 与 Dart 两端独立实现已通过同一套跨语言一致性测试；协作内部不设中心锁与固定总管，并发修改任务依靠逻辑时钟因果记录链确定性收敛。 先做连接总线，再试探跨用户边界 与孤立运行在单台终端里的编码代理（如单独使用 Claude Code 或 Codex）相比，蜂巢模式把跨机进程拉进同一协作流；而与依赖中心状态服务器做协调的云端多代理编排框架不同，它把 5 帧流协议与局部规则监看留在端侧、不设中心锁，仅靠 5 个 MCP 工具就将外部代理接成中立调度总线，并用代码层硬隔离审批权限来压低开销与风险。这解释了为何 2.0.0 先把 Claude Code、Codex 与 ACP 后端收进同一面板。 至于作者提及的「跨用户蜂巢」——让同事或跨公司代理协同对齐——眼下还为时尚早。单人跨机版本仍在内测，公开仓库主分支也尚未出现相关代码与文档；跨越个人设备边界后，多租户鉴权、公网穿透与提示词隔离难度都会放大。接下来要看的，是作者何时把这套 5 帧流协议与代码推上 GitHub 主线。 消息来源 x.com ↗ （在新标签页打开） x.com ← 返回栏目，继续阅读 AI 引力波 177 条动态 聚焦全球 AI 产品上线、智能体工作流、开发工具、多模态应用与产业动态，实时梳理重点更新与实用影响。 浏览栏目 ↗ 按用途查找 AI 工具，查看功能与价格。 提供模型介绍、操作教程与 AI 工具专题。 AI TOOLS · MODELS · GUIDES 工具与模型 AI 工具 热门在线应用 AI 模型图鉴 AI 工具专题 文章与教程 AI 博客 AI 前哨 AI 视频教程 在线身高对比器 ↗ 提示词工作台 ↗ 收藏与投稿 我的收藏 推荐 AI 工具 关于 FindGoodAI 友情链接 / Links support@findgoodai.com © 2026 FindGoodAI 联系我们 · 隐私说明 回到顶部 ↑"
+  },
+  {
+   "url": "https://github.com/shamblett/a2a",
+   "status": 200,
+   "text": "GitHub - shamblett/a2a: An A2A protocol implementation SDK for Dart · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} shamblett a2a Repository navigation Code Issues 5 ( 5 ) Pull requests 1 ( 1 ) Actions Projects Security and quality Insights More items a2a Public Notifications You must be signed in to change notification settings Fork 6 ( 6 ) Star 5 ( 5 ) You must be signed in to star a repository About An A2A protocol implementation SDK for Dart Resources Readme MIT license Activity Stars 5 stars Watchers 2 watching Forks 6 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 197 Commits 197 Commits Folders and files Name Name Last commit message Last commit date .github/ workflows .github/ workflows bin bin example example lib lib scripts scripts test test .gitattributes .gitattributes .gitignore .gitignore CHANGELOG.md CHANGELOG.md LICENSE LICENSE README.md README.md analysis_options.yaml analysis_options.yaml gemini-movie-agent.jpg gemini-movie-agent.jpg pubspec.yaml pubspec.yaml sbom.spdx sbom.spdx sbom.yaml sbom.yaml View all files Repository files navigation README MIT license More items a2a This package provides an SDK for the Agent 2 Agent(A2A) protocol which provides an open protocol enabling"
+  }
+ ]
+}

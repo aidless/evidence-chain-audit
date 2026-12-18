@@ -1,0 +1,51 @@
+{
+ "id": "B3004",
+ "query": "它具备原生多线程（多线程/多进程）架构。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:17:39+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "多线程架构 - GaussDB轻量化部署形态 25.1.32 分布式版产品文档 01 - 华为",
+   "url": "https://support.huawei.com/enterprise/zh/doc/EDOC1100484840/9496d521",
+   "snippet": "# GaussDB轻量化部署形态 25.1.32 分布式版产品文档 01"
+  },
+  {
+   "title": "Threads and threading - .NET | Microsoft Learn",
+   "url": "https://learn.microsoft.com/en-us/dotnet/standard/threading/threads-and-threading",
+   "snippet": "## In this article"
+  },
+  {
+   "title": "操作系统线程实现及用户级内核级多线程模型-开发者社区-阿里云",
+   "url": "https://developer.aliyun.com/article/1518152",
+   "snippet": "**简介：** 【操作系统】线程、多线程模型"
+  },
+  {
+   "title": "Linux 线程实现机制分析 - 阿里云开发者社区",
+   "url": "https://developer.aliyun.com/article/422963",
+   "snippet": "**简介：**"
+  },
+  {
+   "title": "多线程 - QuecPython",
+   "url": "https://developer.quectel.com/doc/quecpython/Application_guide/zh/system/thread.html",
+   "snippet": "# 多线程"
+  },
+  {
+   "title": "一文带你读懂：系统线程模型与实现原理-腾讯云开发者社区-腾讯云",
+   "url": "https://cloud.tencent.com/developer/article/2011943",
+   "snippet": "作者头像"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://support.huawei.com/enterprise/zh/doc/EDOC1100484840/9496d521",
+   "status": 0,
+   "text": ""
+  },
+  {
+   "url": "https://learn.microsoft.com/en-us/dotnet/standard/threading/threads-and-threading",
+   "status": 200,
+   "text": "Threads and threading - .NET | Microsoft Learn Skip to main content Skip to Ask Learn chat experience This browser is no longer supported. Upgrade to Microsoft Edge to take advantage of the latest features, security updates, and technical support. Download Microsoft Edge More info about Internet Explorer and Microsoft Edge Documentation index: https://learn.microsoft.com/llms.txt Table of contents Exit editor mode Ask Learn Ask Learn Reading mode Table of contents Read in English Add Add to Plans Edit Copy Markdown Print Note Access to this page requires authorization. You can try signing in or changing directories . Access to this page requires authorization. You can try changing directories . Threads and threading Feedback Summarize this article for me In this article Multithreading allows you to increase the responsiveness of your application and, if your application runs on a multiprocessor or multi-core system, increase its throughput. Processes and threads A process is an executing program. An operating system uses processes to separate the applications that are being executed. A thread is the basic unit to which an operating system allocates processor time. Each thread has a scheduling priority and maintains a set of structures the system uses to save the thread context when the thread's execution is paused. The thread context includes all the information the thread needs to seamlessly resume execution, including the thread's set of CPU registers and stack. Multiple threads can run in the context of a process. All threads of a process share its virtual address space. A thread can execute any part of the program code, including parts currently being executed by another thread. Note .NET Framework provides a way to isolate applications within a process with the use of application domains . (Application domains are not available on .NET Core.) For more information, see the Application domains and threads section of the Application domains article. By default, a .NET program is started with a single thread, often called the primary thread. However, it can create additional threads to execute code in parallel or concurrently with the primary thread. These threads are often called worker threads. When to use multiple threads You use multiple threads to increase the responsiveness of your application and to take advantage of a multiprocessor or multi-core system to increase the application's throughput. Consider a desktop application, in which the primary thread is responsible for user interface elements and responds to user actions. Use worker threads to perform time-consuming operations that, otherwise, would occupy the primary thread and make the user interface non-responsive. You can also use a dedicated thread for network or device communication to be more responsive to incoming messages or events. If your program performs operations that can be done in parallel, the total execution time can be decreased by performing those operations in sep"
+  }
+ ]
+}

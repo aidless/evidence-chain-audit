@@ -1,0 +1,51 @@
+{
+ "id": "A18",
+ "query": "把 Platonic Representation Hypothesis 变成了数学定理。",
+ "engine": "anysearch",
+ "retrieved_at": "2026-12-17T14:18:41+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "[2405.07987] The Platonic Representation Hypothesis",
+   "url": "https://arxiv.org/abs/2405.07987",
+   "snippet": "by M Huh · 2024 · Cited by 1127 — We hypothesize that this convergence is driving toward a shared statistical model of reality, akin to Plato's concept of an ideal reality. We ..."
+  },
+  {
+   "title": "Position: The Platonic Representation Hypothesis",
+   "url": "https://proceedings.mlr.press/v235/huh24a.html",
+   "snippet": "by M Huh · 2024 · Cited by 1127 — We hypothesize that this convergence is driving toward a shared statistical model of reality, akin to Plato's concept of an ideal reality. We term such a ..."
+  },
+  {
+   "title": "The Platonic Representation Hypothesis",
+   "url": "https://phillipi.github.io/prh/",
+   "snippet": "We conjecture that representations learned on each modality on its own will converge to similar representations of Z. Conventionally, different AI systems ..."
+  },
+  {
+   "title": "The Platonic Representation Hypothesis",
+   "url": "https://www.youtube.com/watch?v=1_xH2mUFpZw",
+   "snippet": "The Platonic Representation Hypothesis. MITCBMM · 7.8K views ; CSAIL Forum, Philip Isola, \"The Platonic Representation Hypothesis\". Symposia at ..."
+  },
+  {
+   "title": "An Information-Geometric View of the Platonic Hypothesis",
+   "url": "https://neurips.cc/virtual/2025/136815",
+   "snippet": "The Platonic Representation Hypothesis suggests that diverse, large-scale neural networks trained on similar data learn aligned internal representations."
+  },
+  {
+   "title": "Musing 38: The Platonic Representation Hypothesis",
+   "url": "https://aiscientist.substack.com/p/musing-38-the-platonic-representation",
+   "snippet": "Musing 38: The Platonic Representation Hypothesis. A very interesting paper on the nature of representations being learned by neural networks."
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://arxiv.org/abs/2405.07987",
+   "status": 200,
+   "text": "[2405.07987] The Platonic Representation Hypothesis Skip to main content Search Submit Donate Log in Search arXiv Press Enter to search · Advanced search Computer Science > Machine Learning arXiv:2405.07987 (cs) <link rel=\"stylesheet\" type=\"text/css\" href=\"/st [truncated to 8000 characters]"
+  },
+  {
+   "url": "https://proceedings.mlr.press/v235/huh24a.html",
+   "status": 200,
+   "text": "Position: The Platonic Representation Hypothesis Proceedings of Machine Learning Research Volume 235 JMLR DMLR TMLR MLOSS FAQ Submission Format [ edit ] Position: The Platonic Representation Hypothesis Minyoung Huh, Brian Cheung, Tongzhou Wang, Phillip Isola Proceedings of the 41st International Conference on Machine Learning , PMLR 235:20617-20642, 2024. Abstract We argue that representations in AI models, particularly deep networks, are converging. First, we survey many examples of convergence in the literature: over time and across multiple domains, the ways by which different neural networks represent data are becoming more aligned. Next, we demonstrate convergence across data modalities: as vision models and language models get larger, they measure distance between datapoints in a more and more alike way. We hypothesize that this convergence is driving toward a shared statistical model of reality, akin to Plato’s concept of an ideal reality. We term such a representation the platonic representation and discuss several possible selective pressures toward it. Finally, we discuss the implications of these trends, their limitations, and counterexamples to our analysis. Cite this Paper BibTeX @InProceedings{pmlr-v235-huh24a, title = {Position: The Platonic Representation Hypothesis}, author = {Huh, Minyoung and Cheung, Brian and Wang, Tongzhou and Isola, Phillip}, booktitle = {Proceedings of the 41st International Conference on Machine Learning}, pages = {20617--20642}, year = {2024}, editor = {Salakhutdinov, Ruslan and Kolter, Zico and Heller, Katherine and Weller, Adrian and Oliver, Nuria and Scarlett, Jonathan and Berkenkamp, Felix}, volume = {235}, series = {Proceedings of Machine Learning Research}, month = {21--27 Jul}, publisher = {PMLR}, pdf = {https://raw.githubusercontent.com/mlresearch/v235/main/assets/huh24a/huh24a.pdf}, url = {https://proceedings.mlr.press/v235/huh24a.html}, abstract = {We argue that representations in AI models, particularly deep networks, are converging. First, we survey many examples of convergence in the literature: over time and across multiple domains, the ways by which different neural networks represent data are becoming more aligned. Next, we demonstrate convergence across data modalities: as vision models and language models get larger, they measure distance between datapoints in a more and more ali [truncated to 8000 characters]"
+  }
+ ]
+}

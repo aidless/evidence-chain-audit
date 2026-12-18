@@ -1,0 +1,51 @@
+{
+ "id": "E14",
+ "query": "TikTok 小游戏需企业认证才能变现；Telegram Mini Apps 可经 Fragment 提现 TON；Reddit Devvit 按互动发奖金；YouTube Playables 处于 Early Access 试点。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T14:23:19+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Reddit Developer Funds H2 2026 Terms – Reddit Help",
+   "url": "https://support.reddithelp.com/hc/en-us/articles/50860336905108-Reddit-Developer-Funds-H2-2026-Terms",
+   "snippet": "# Reddit Developer Funds H2 2026 Terms"
+  },
+  {
+   "title": "Playables  |  Google for Developers",
+   "url": "https://developers.google.com/youtube/gaming/playables",
+   "snippet": "YouTube Playables"
+  },
+  {
+   "title": "Enable Monetization Features | TikTok for Developers",
+   "url": "https://developers.tiktok.com/docs/en/enable-monetization-features",
+   "snippet": "# Enable Monetization Features"
+  },
+  {
+   "title": "Monetization Overview | TikTok for Developers",
+   "url": "https://developers.tiktok.com/docs/en/monetization-overview",
+   "snippet": "# Monetization Overview"
+  },
+  {
+   "title": "YouTube Playables monetization  |  Google for Developers",
+   "url": "https://developers.google.com/youtube/gaming/playables/reference/monetization",
+   "snippet": "Turn your Playables into revenue with YouTube's built-in monetization."
+  },
+  {
+   "title": "Verify Your Business | TikTok for Developers",
+   "url": "https://developers.tiktok.com/docs/en/verify-your-business",
+   "snippet": "On this page"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://support.reddithelp.com/hc/en-us/articles/50860336905108-Reddit-Developer-Funds-H2-2026-Terms",
+   "status": 0,
+   "text": ""
+  },
+  {
+   "url": "https://developers.google.com/youtube/gaming/playables",
+   "status": 200,
+   "text": "Playables | Google for Developers Skip to main content YouTube Home Playables APIs & services Overview All APIs and services Authentication Players and widgets IFrame Player API iOS Helper Library Player Parameters YouTube Subscribe Buttons YouTube Playables Data and reporting APIs YouTube Data API YouTube Analytics & Reporting APIs YouTube Content ID API Devices and integrations Cobalt Resources Overview All developer resources Tools and samples Google APIs Explorer Google Cloud console Quota Calculator YouTube Player Demo Configure a Subscribe Button Code samples Client libraries Support and updates Issue Tracker File a bug YouTube Blog YouTube Researcher Program Terms and policies YouTube API Services Terms of Service Developer Policies Complying with the YouTube Developer Policies Required Minimum Functionality Branding Guidelines / English Deutsch Español Español – América Latina Français Indonesia Italiano Polski Português – Brasil Tiếng Việt Türkçe Русский עברית العربيّة فارسی हिंदी বাংলা ภาษาไทย 中文 – 简体 中文 – 繁體 日本語 한국어 Playables Portal Sign in Playables Reference Samples Developer Portal Publishing Test Suite Support YouTube Home Playables Reference Samples Developer Portal Publishing Test Suite Support APIs & services More Resources More Playables Portal Home Getting started Playables SDK Playables SDK Test Suite guide Monetization Overview All APIs and services Authentication Players and widgets IFrame Player API iOS Helper Library Player Parameters YouTube Subscribe Buttons YouTube Playables Data and reporting APIs YouTube Data API YouTube Analytics & Reporting APIs YouTube Content ID API Devices and integrations Cobalt Overview All developer resources Tools and samples Google APIs Explorer Google Cloud console Quota Calculator YouTube Player Demo Configure a Subscribe Button Code samples Client libraries Support and updates Issue Tracker File a bug YouTube Blog YouTube Researcher Program Terms and policies YouTube API Services Terms of Service Developer Policies Complying with the YouTube Developer Policies Required Minimum Functionality Branding Guidelines Home Products YouTube Playables Reference Stay organized with collections Save and categorize content based on your preferences. YouTube Playables Bring your game to YouTube Playables are interactive games and experiences published to YouTube, playable through our apps and website. Get started Playables SDK Try YouTube Playables arrow_outward info Developer access for Playables is in an early access stage. If you are interested in submitting your game or company for Playables consideration, fill out the Playables interest form . sports_esports Build, test, and publish your Playable code Develop Integrate the Playables SDK into your web game and learn how it communicates with YouTube. Getting started SDK reference fact_check Test Use the Playables SDK Test Suite to check your integration before you submit. Test Suite guide Open Test Suite rocket_launch Publish Create and submit yo"
+  }
+ ]
+}

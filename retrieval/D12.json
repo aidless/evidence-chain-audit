@@ -1,0 +1,25 @@
+{
+ "id": "D12",
+ "query": "开放版模型权重已上架 Hugging Face，MIT 开源协议。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D040",
+   "url": "https://github.com/shiyu-coder/Kronos",
+   "score": 42.345,
+   "excerpt": " financial candlesticks (K-lines), trained on data from over 45 global exchanges . 📰 News 🚩 [2025.11.10] Kronos has been accpeted by AAAI 2026. 🚩 [2025.08.17] We have released the scripts for fine-tuning! Check them out to adapt Kronos to your own tasks. 🚩 [2025.08.02] Our paper is now available on arXiv ! 📜 Introduction Kronos is a family of decoder-only foundation models, pre-trained specifically for the \"language\" of financial markets—K-line sequences. Unlike general-purpose TSFMs, Kronos is designed to handle the unique, high-noise characteristics of financial data. It leverages a novel two-stage framework: A specialized tokenizer first quantizes continuous, multi-dimensional K-line data (OHLCV) into hierarchical discrete tokens . A large, autoregressive Transformer is then pre-trained on these tokens, enabling it to serve as a unified model for diverse quantitative tasks. ✨ Live Demo We have set up a live demo to visualize Kronos's forecasting results. The webpage showcases a forecast for the BTC/USDT trading pair over the next 24 hours. 👉 Access the Live Demo Here 📦 Model Zoo We release a family of pre-trained models with varying capacities to suit different computational and application needs. All models are readily accessible from the Hugging Face Hub. Model Tokenizer Context length Params Open-source Kronos-mini Kronos-Tokenizer-2k 2048 4.1M ✅ NeoQuasar/Kronos-mini Kro"
+  },
+  {
+   "doc_id": "D042",
+   "url": "https://huggingface.co/NeoQuasar",
+   "score": 34.29,
+   "excerpt": "NeoQuasar (ShiYu) Hugging Face Search models, datasets, users... Ctrl K Models Datasets Spaces Buckets Docs Enterprise Pricing More Website Tasks HuggingChat Container Repos Kernels Collections Organizations Community Blog Posts Daily Papers Hardware Learn Discord Forum GitHub Solutions Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up ShiYu NeoQuasar 15 Follow IVGoblin's profile picture abi1225's profile picture CHG8295's profile picture 232 followers · 0 following shiyu-coder AI & ML interests None yet Organizations None yet models 9 Sort: Recently updated NeoQuasar/WindFM-robust Time Series Forecasting • 4.1M • Updated Apr 21 • 240 • 3 NeoQuasar/WindFM-Tokenizer-robust Time Series Forecasting • 3.96M • Updated Apr 21 • 252 • 2 NeoQuasar/Kronos-small Time Series Forecasting • 24.7M • Updated Sep 9, 2025 • 2.24M • 59 NeoQuasar/Kronos-Tokenizer-base Time Series Forecasting • 3.96M • Updated Sep 9, 2025 • 3.41M • 102 NeoQuasar/Kronos-Tokenizer-2k Time Series Forecasting • 3.96M • Updated Sep 9, 2025 • 411k • 16 NeoQuasar/Kronos-mini Time Series Forecasting • 4.11M • Updated Sep 9, 2025 • 449k • 43 NeoQuasar/Kronos-base Time Series Forecasting • 0.1B • Updated Sep 9, 2025 • 545k • 340 NeoQuasar/WindFM-Tokenizer Time Series Forecasting • 3.96M • Updated Sep 5, 2025 • 757 • 2 NeoQuasar/WindFM Time Series For"
+  },
+  {
+   "doc_id": "D014",
+   "url": "https://arxiv.org/abs/2509.14252",
+   "score": 29.748,
+   "excerpt": "s the Explorer? ) Connected Papers Toggle Connected Papers ( What is Connected Papers? ) Litmaps Toggle Litmaps ( What is Litmaps? ) scite.ai Toggle scite Smart Citations ( What are Smart Citations? ) Code, Data, Media Code, Data and Media Associated with this Article alphaXiv Toggle alphaXiv ( What is alphaXiv? ) Links to Code Toggle CatalyzeX Code Finder for Papers ( What is CatalyzeX? ) DagsHub Toggle DagsHub ( What is DagsHub? ) GotitPub Toggle Gotit.pub ( What is GotitPub? ) Huggingface Toggle Hugging Face ( What is Huggingface? ) ScienceCast Toggle ScienceCast ( What is ScienceCast? ) Demos Demos Replicate Toggle Replicate ( What is Replicate? ) Spaces Toggle Hugging Face Spaces ( What is Spaces? ) Spaces Toggle TXYZ.AI ( What is TXYZ.AI? ) Related Papers Recommenders and Search Tools Link to Influence Flower Influence Flower ( What are Influence Flowers? ) Core recommender toggle CORE Recommender ( What is CORE? ) Author Venue Institution Topic About arXivLabs arXivLabs: experimental projects with community collaborators arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them"
+  }
+ ]
+}

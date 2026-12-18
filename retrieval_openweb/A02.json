@@ -1,0 +1,51 @@
+{
+ "id": "A02",
+ "query": "open_solved_jepa 是「民间看图逆向」的第三方复现，不是孙俊涵官方代码。",
+ "engine": "exa",
+ "retrieved_at": "2026-12-17T14:13:33+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "vanwayplus/open_solved_jepa",
+   "url": "https://github.com/vanwayplus/open_solved_jepa",
+   "snippet": "# vanwayplus/open_solved_jepa Open 'Solved JEPA' - Stars: 696"
+  },
+  {
+   "title": "docs/FAQ_CN.md",
+   "url": "https://github.com/vanwayplus/open_solved_jepa/blob/main/docs/FAQ_CN.md",
+   "snippet": "# 大白话拆解与复现问答（FAQ） > **⚠️ 非官方复现声明**：本项目**不是原作者官方版本**，仅为第三方独立复现版本，与原作者（Junhan Sun，X @DavidSunok47）无任何关联。原讨论参见 X 热帖 @DavidSunok47（*\"I have completely solved JEPA...\"*）及转述帖 @HaoZhang623。 针对近期刷屏的 *“I have solved JEPA / Platonic INTACT”* 讨论，我们在**零手写反义词模板**的严格设定下，完成了全部 **40 个官方 LIBERO 3D 机械臂操作任务（360 场闭环）**"
+  },
+  {
+   "title": "docs/TECHNICAL_REPORT.md",
+   "url": "https://github.com/vanwayplus/open_solved_jepa/blob/main/docs/TECHNICAL_REPORT.md",
+   "snippet": "- Branch: main - Repository: vanwayplus/open_solved_jepa ---"
+  },
+  {
+   "title": "open_solved_jepa rebuilds a viral \"solved JEPA\" claim before any code exists, and prints where it breaks | PromptFission",
+   "url": "https://promptfission.com/posts/open-solved-jepa-reproduction-viral-claim-libero/",
+   "snippet": "On December 13 a post on X by Junhan Sun (@DavidSunok47) announced, in the words quoted by this repository, “I have completely solved JEPA.” Code was promised. As of the README we read, neither code nor a paper had appeared. open_solved_jepa is what someone else built in the meantime: an unofficial "
+  },
+  {
+   "title": "Is JEPA Open Source? Code and Weights Status (Dec 2026)",
+   "url": "https://jepasolved.com/is-jepa-open-source",
+   "snippet": "# Is JEPA open source? Last updated 2026-12-16 - Paper Not yet"
+  },
+  {
+   "title": "vanwayplus/open_solved_jepa：JEPA 语言接地非官方复现与审计 | HotRepo",
+   "url": "https://hotrepo.ai/zh/vanwayplus/open_solved_jepa",
+   "snippet": "open_solved_jepa 是一个社区独立完成的复现与实证审计项目，针对「已解决 JEPA / Platonic INTACT」这一说法，而不是原作者发布的官方代码。README 明确说明：官方论文和代码尚未发布，本项目依据流传的实验图和作者此前开源的 SADL、INTACT-JEPA 组件重建，相关声明不应归到原作者名下 repository README。 它不是一个装好即用的产品，而是一套研究复现材料。 代码采用 MIT 许可证，但仓库性质是独立复现，不能把结果算作原作者公开实现。项目也不消除从有限公开信息重建未发表方法所带来的复现不确定性。"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/vanwayplus/open_solved_jepa",
+   "status": 200,
+   "text": "GitHub - vanwayplus/open_solved_jepa: Open 'Solved JEPA' · GitHub Skip to content <link crossorigin=\"anonymous\" media=\"all\" rel=\"s [truncated to 20000 characters]"
+  },
+  {
+   "url": "https://github.com/vanwayplus/open_solved_jepa/blob/main/docs/FAQ_CN.md",
+   "status": 200,
+   "text": "open_solved_jepa/docs/FAQ_CN.md at main · vanwayplus/open_solved_jepa · GitHub Skip to content [truncated to 20000 characters]"
+  }
+ ]
+}

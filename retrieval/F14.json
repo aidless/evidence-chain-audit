@@ -1,0 +1,25 @@
+{
+ "id": "F14",
+ "query": "语言覆盖 Python、Go、Rust、C++ 等多种选择，每一类都配了分步骤的实现教程。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D064",
+   "url": "https://github.com/codecrafters-io/build-your-own-x",
+   "score": 30.872,
+   "excerpt": "GitHub - codecrafters-io/build-your-own-x: Master programming by recreating your favorite technologies from scratch. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Custome"
+  },
+  {
+   "doc_id": "D040",
+   "url": "https://github.com/shiyu-coder/Kronos",
+   "score": 21.055,
+   "excerpt": "GitHub - shiyu-coder/Kronos: Kronos: A Foundation Model for the Language of Financial Markets · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitH"
+  },
+  {
+   "doc_id": "D061",
+   "url": "https://web.stanford.edu/class/cs224n/",
+   "score": 19.361,
+   "excerpt": " project, students will learn the necessary skills to design, implement, and understand their own neural network models, using the Pytorch framework. “Take it. CS221 taught me algorithms. CS229 taught me math. CS224N taught me how to write machine learning models.” – A CS224N student on Carta Previous offerings Below you can find archived websites and student project reports from previous years. Disclaimer: assignments change from year to year; please do not do assignments from previous years! CS224N Websites : Winter 2025 / Spring 2024 / Winter 2024 / Winter 2023 / Winter 2022 / Winter 2021 / Winter 2020 / Winter 2019 / Winter 2018 / Winter 2017 / Autumn 2015 / Autumn 2014 / Autumn 2013 / Autumn 2012 / Autumn 2011 / Winter 2011 / Spring 2010 / Spring 2009 / Spring 2008 / Spring 2007 / Spring 2006 / Spring 2005 / Spring 2004 / Spring 2003 / Spring 2002 / Spring 2000 CS224N Lecture Videos : Spring 2024 / Winter 2023 / Winter 2021 / Winter 2019 / Winter 2017 CS224N Reports : Winter 2024 / Winter 2023 / Winter 2022 / Winter 2021 / Winter 2020 / Winter 2019 / Winter 2018 / Winter 2017 / Autumn 2015 and earlier CS224d Reports : Spring 2016 / Spring 2015 Prerequisites Proficiency in Python All class assignments will be in Python (using NumPy and PyTorch ). If you need to remind yourself of Python, or you're not very familiar with NumPy, you can come to the Python review session in we"
+  }
+ ]
+}

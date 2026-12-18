@@ -1,0 +1,25 @@
+{
+ "id": "B3013",
+ "query": "推文链接的是一个「Claude Code 被用 Rust 重写」的项目（Claude Code 的 Rust 版）。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D007",
+   "url": "http://github.com/kuberwastaken/claude-code",
+   "score": 55.717,
+   "excerpt": "Hub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} Kuberwastaken claurst Repository navigation Code Issues 29 ( 29 ) Pull requests 14 ( 14 ) Discussions Actions Projects Security and quality Insights More items claurst Public Sponsor Notifications You must be signed in to change notification settings Fork 7.6k ( 7.6k ) Star 10.4k ( 10.4k ) You must be signed in to star a repository About Agentic Coding for Builders who Ship claurst.kuber.studio/ Topics claude claude-code claurst cli codex gemini rust tui Resources Readme GPL-3.0 license Activity Stars 10.4k stars Watchers 102 watching Forks 7.6k fo"
+  },
+  {
+   "doc_id": "D006",
+   "url": "https://github.com/Kuberwastaken/claurst",
+   "score": 55.717,
+   "excerpt": "Hub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} Kuberwastaken claurst Repository navigation Code Issues 29 ( 29 ) Pull requests 14 ( 14 ) Discussions Actions Projects Security and quality Insights More items claurst Public Sponsor Notifications You must be signed in to change notification settings Fork 7.6k ( 7.6k ) Star 10.4k ( 10.4k ) You must be signed in to star a repository About Agentic Coding for Builders who Ship claurst.kuber.studio/ Topics claude claude-code claurst cli codex gemini rust tui Resources Readme GPL-3.0 license Activity Stars 10.4k stars Watchers 102 watching Forks 7.6k fo"
+  },
+  {
+   "doc_id": "D027",
+   "url": "https://github.com/shy3130/tick-stock-panel",
+   "score": 44.275,
+   "excerpt": ".zcodeignore .zcodeignore AGENTS.md AGENTS.md CONTRIBUTING.md CONTRIBUTING.md Dockerfile Dockerfile LICENSE LICENSE README.md README.md VERSION VERSION community-qr-code.jpg community-qr-code.jpg dev.ps1 dev.ps1 dev.sh dev.sh docker-compose.yml docker-compose.yml tiers.yaml tiers.yaml 操作说明书.md 操作说明书.md View all files Repository files navigation README Contributing MIT license More items Tick Stock Panel 自托管 · 零运维 · 核心能力全部开放成接口的可扩展 A 股量化工作台 赞助商 为什么做 TSP 核心功能 快速开始 界面预览 整体架构 扩展与导入 AI 接入 交流群 赞助支持 感谢 ModelGo 赞助本项目！ ModelGo 是一站式 AI 模型聚合平台，一个 API Key 即可调用 Claude、GPT、Gemini、DeepSeek 等热门模型和最新的图片、语音、视频多模态模型。兼容 OpenAI 和 Anthropic 协议，无缝接入 Claude Code、Codex、Cursor 等工具。服务可用性 99.99%，提供 7×24 小时技术支持。调用费用逐笔可查，提供可视化看板，支持预算与消费上限管理。🎁 注册即享 DeepSeek V4.1 Flash 1214 最新版 5 折，首次充值最高还可享 25 美元奖励 → 感谢 Modelflare 赞助本项目！ 由美国 Havenbyte LLC 运营，满血稳定不掺水，低成本接入 GPT、Claude、Gemini、Grok 及 40+ 图片/视频模型。指定 OpenAI 分组提供 65% / 75% / 85% 每日缓存命中率保障。单笔充值 US$20 解锁 GPT 0.015x，US$50 解锁 Claude 0.1x。支持大陆正规商务合作。 专属链接注册 → 本项目由赞助商 RunningHub 提供支持 · 一个 API Key 直连 400+ 主流大模型 · 立即免费测试 → 合作伙伴 x6.ai · 一个 Key 直连 Claude、GPT、Gemini、Grok 及国产主流模型等 100+ 模型，缓存命中率保底 91%。 专用客户端一键下载登录，免配置。会员 US$5/月起，支持支付宝、Visa 和万事达卡。 专属链接注册，领 8 折、9 折优惠券 → Important TSP 面向本地量化学习与研究。 项目走独立的研究工作台路线，不对标同花顺、通达信等投资及看盘软件。AI 助手用于取数、分析和策略研究，产品范围不含 AI 荐股与涨停预测。行情数据可通过插件接入第三方来源。 为什么做 TSP 做本地量化时常遇到的问题 TSP 的做法 换行情源要重写取数脚本 日 K、分钟 K、实时行情和除权因子可分别切换数据源。 策略筛选、回测和监控分散在多个工具里 在同一个工作台定义策"
+  }
+ ]
+}

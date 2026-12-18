@@ -1,0 +1,19 @@
+{
+ "id": "G018",
+ "query": "tokenizers v1.0.0 轻 2 倍。",
+ "n_hits": 2,
+ "hits": [
+  {
+   "doc_id": "D004",
+   "url": "https://huggingface.co/blog/tokenizers-v1-release",
+   "score": 62.007,
+   "excerpt": "tokenizers v1.0.0: Faster. Correct. Everywhere. Hugging Face Search models, datasets, users... Ctrl K Models Datasets Spaces Buckets Docs Enterprise Pricing More Website Tasks HuggingChat Container Repos Kernels Collections Organizations Community Blog Posts Daily Papers Hardware Learn Discord Forum GitHub Solutions Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> tokenizers v1.0.0: Faster. Correct. Everywhere. Published December 16, 2026 Update on GitHub Upvote 53 +47 Simon Brandeis sbrandeis Follow Arthur Zucker ArthurZ Follow Luc Georges mcpotato Follow Lysandre lysandre Follow :last-child]:mb-0\"> bitcannon</code>) &amp; dropping the Unicode dependency\",\"children\":[],\"isValid\":true,\"title\":\"1. SIMD bitstreams (<code>bitcannon</code>) &amp; dropping the Unicode dependency\"},{\"id\":\"2-compact-vocabulary-lookups-perfect-hashing-ptrhash\",\"label\":\"2. Compact vocabulary lookups: perfect hashing (<code>PtrHash</code>)\",\"children\":[],\"isValid\":true,\"title\":\"2. Compact vocabulary lookups: perfect hashing (<code>PtrHash</code>)\"},{\"id\":\"3-fast-added-token-matching-a-simd-first-byte-scan\",\"label\":\"3. Fast added-token matching: a SIMD first-byte scan\",\"children\":[],\"isValid\":true,\"title\":\"3. Fast added-token matching: a SIMD first-byte scan\"},{\"id\":\"4-caching-in-front-of-the-bpe-merge"
+  },
+  {
+   "doc_id": "D005",
+   "url": "https://huggingface.co/blog/tokenizers-v1",
+   "score": 28.748,
+   "excerpt": "tokenizers v1: encode, decode and scaling, measured Hugging Face Search models, datasets, users... Ctrl K Models Datasets Spaces Buckets Docs Enterprise Pricing More Website Tasks HuggingChat Container Repos Kernels Collections Organizations Community Blog Posts Daily Papers Hardware Learn Discord Forum GitHub Solutions Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> tokenizers v1: encode, decode and scaling, measured Published September 21, 2026 Update on GitHub Upvote 101 +95 Arthur Zucker ArthurZ Follow Simon Brandeis sbrandeis Follow Luc Georges mcpotato Follow Lysandre lysandre Follow :last-child]:mb-0\"> Results What V1 Is The Split: Bitstreams Instead Of A Regex The Word Cache The Merge Loop Method What This Adds Up To Getting It Progress Towards V1 Release Candidate: Implemented 1.0.0 After 1.0.0 The tokenizer has not historically been the bottleneck within ML workflows. Compute-wise, tokenization is light compared to the heavy modeling happening in the rest of the pipeline. Yet, in some cases, it has rapidly become key to accelerating (or slowing down) your machine learning work. As models become faster and workloads scale, that balance begins to shift. Training on massive datasets, serving many concurrent requests, or repeatedly processing long inputs can put enoug"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": "B4132",
+ "query": "未认证的远程攻击者可发送特制 HTTP 请求，以 root 权限执行任意代码，或触发设备崩溃造成拒绝服务。",
+ "engine": "exa",
+ "retrieved_at": "2026-12-18T09:45:32+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Cisco Small Business远程代码执行漏洞安全风险通告 - 安全内参 | 决策者的网络安全知识库",
+   "url": "https://www.secrss.com/articles/43698",
+   "snippet": "# Cisco Small Business远程代码执行漏洞安全风险通告   漏洞 奇安信 CERT 2022-06-17   如果目标设备开启远程管理功能，则未经身份验证的远程攻击者可在受影响的设备上以 root 权限执行任意代码。 "
+  },
+  {
+   "title": "Cisco ASA 和 FTD 漏洞 CVE-2026-131524 评分 CVSS 10，已遭利用",
+   "url": "https://pasqualepillitteri.it/zh/news/43481/cisco-asa-ftd-loudong-cve-2026-131524",
+   "snippet": "##### Cisco ASA 和 FTD 的 CVE-2026-131524 评分 CVSS 10，无需凭据即可获得 root，自 11 月起已遭利用。没有临时缓解办法，只能升级。 Pasquale Pillitteri 17/12/2026 8 分钟阅读 2026年12月16日，Cisco 发布了针对 CVE-2026-131524 的更新。这个漏洞存在于 Cisco Secure Firewall ASA 和 Secure Firewall Threat Defense（FTD）的 VPN Web 服务器中，攻击者无需任何凭据，只要发送精心构造的 HTTP 请求，就能以 root 身份执"
+  },
+  {
+   "title": "Cisco Small Business RV110W、RV130、RV130W 和 RV215W 路由器多個弱點 (cis...<!-- --> | Tenable®",
+   "url": "https://zh-tw.tenable.com/plugins/nessus/163404",
+   "snippet": "# Cisco Small Business RV110W、RV130、RV130W 和 RV215W 路由器多個弱點 (cisco-sa-sb-rv-rce-overflow-ygHByAK) #### 概要 遠端裝置不受支援且受到多個弱點影響。 "
+  },
+  {
+   "title": "Cisco 防火牆爆 CVSS 10.0 最高危漏洞　已遭黑客實際利用　企業應盡快更新 - PCM",
+   "url": "https://www.pcmarket.com.hk/cisco-secure-firewall-critical-rce-vulnerability-active-exploitation/",
+   "snippet": "PCM 編輯部 Published: 2026-12-17"
+  },
+  {
+   "title": "N/A",
+   "url": "https://www.venustech.com.cn/new_type/aqtg/20200421/18358.html",
+   "snippet": "### CVE-2020-3161| Cisco IP Phones远程代码执行漏洞通告  发布时间 2020-04-21  0x00 漏洞概述 "
+  },
+  {
+   "title": "CVE-2021-1335 Cisco RV系列路由器Web管理界面存在远程代码执行及拒绝服务漏洞 · CVE 双语情报库",
+   "url": "https://cve.xzxzc.com/zh/cve/CVE-2021-1335",
+   "snippet": "CVE-2021-1335 Cisco RV系列路由器Web管理界面存在远程代码执行及拒绝服务漏洞 · CVE 双语情报库 # Cisco RV系列路由器Web管理界面存在远程代码执行及拒绝服务漏洞 发布: 2021-02-04 17:15 UTC更新: 2024-11-21 05:44 UTC· Modified"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.secrss.com/articles/43698",
+   "status": 200,
+   "text": "Cisco Small Business远程代码执行漏洞安全风险通告 - 安全内参 | 决策者的网络安全知识库 Toggle navigation 首页 政策法规 威胁态势 技术前沿 安全实践 产业研究 登录/注册 APP下载 --> Cisco Small Business远程代码执行漏洞安全风险通告 漏洞 奇安信 CERT 2022-06-17 如果目标设备开启远程管理功能，则未经身份验证的远程攻击者可在受影响的设备上以 root 权限执行任意代码。 近日，奇安信CERT监测到官方发布了 Cisco Small Business 远程代码执行漏洞(CVE-2022-20825)通告，Cisco Small Business 路由器 Web 管理界面存在栈溢出漏洞，由于对用户请求的 HTTP 数据包输入验证不足，此漏洞可能允许未经身份验证的远程攻击者在受影响的设备上以 root 权限执行任意代码或导致拒绝服务。 利用此漏洞需要访问 Web 管理界面，如果目标设备开启远程管理功能，则未经身份验证的远程攻击者可在受影响的设备上以 root 权限执行任意代码，否则攻击者需要通过某些手段接入本地 LAN 网络才可以利用此漏洞。 默认情况下，远程管理功能处于禁用状态。 鉴于此漏洞影响范围较大且相关产品已进入停服流程，建议用户尽快采取缓解措施或迁移至安全产品。 漏洞名称 Cisco Small Business 远程代码执行漏洞(CVE-2022-20825) 公开时间 2022-06-15 更新时间 2022-06-17 CVE编号 CVE-2022-20825 其他编号 QVD-2022-9317 威胁类型 代码执行 技术类型 栈缓冲区溢出 厂商 Cisco 产品 Cisco Small Business RV Series Routers 风险等级 奇安信CERT风险评级 风险等级 高危 蓝色（一般事件） 现时威胁状态 POC状态 EXP状态 在野利用状态 技术细节状态 未知 未知 未知 未知 漏洞描述 Cisco Small Business 路由器 Web 管理界面存在栈溢出漏洞，由于对用户请求的 HTTP 数据包输入验证不足，此漏洞可能允许未经身份验证的远程攻击者在受影响的设备上以 root 权限执行任意代码或导致拒绝服务。 影响版本 Cisco Small Business RV110W Cisco Small Business RV130 Cisco Small Business RV130W Cisco Small Business RV215W 不受影响版本 Cisco Small Business RV132W Cisco Small Business RV160 Cisco Small Business RV160W 其他受影响组件 无 风险等级 奇安信 CERT风险评级为：高危 风险等级：蓝色（一般事件） 威胁评估 漏洞名称 Cisco Small Business 远程代码执行漏洞(CVE-2022-20825) CVE编号 CVE-2022-20825 其他编号 QVD-2022-9317 CVSS 3.1评级 高危 CVSS 3.1分数 9.8 CVSS向量 访问途径（AV） 攻击复杂度（AC） 网络 低 所需权限（PR） 用户交互（UI） 不需要 不需要 影响范围（S） 机密性影响（C） 不变 高 完整性影响（I） 可用性影响（A） 高 高 危害描述 Cisco Small Business 路由器 Web 管理界面存在栈溢出漏洞，由于对用户请求的 HTTP 数据包输入验证不足，此漏洞可能允许未经身份验证的远程攻击者在受影响的设备上以 root 权限执行任意代码或导致拒绝服务。 处置建议 1. 远程管理功能检测方案 打开Web管理界面，选择\" 基础设置 > 远程管理 \"。如果选中了 启用 复选框，则表示此设备已启用远程管理功能。 如没有相关业务需求，建议关闭设备的远程管理功能 。 2. 解决方案 由于此漏洞影响的相关产品已进入停服流程，厂商不会发布解决此漏洞的相关补丁，建议客户迁移到 Cisco Small Business RV132W、RV160 或 RV160W 路由器。 参考资料 [1]https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-sb-rv-overflow-s2r82P9v 声明：本文来自奇安信 CERT，版权归作者所有。文章内容仅代表作者独立观点，不代表安全内参立场，转载目的在于传递更多信息。如有侵权，请联系 anquanneican@163.com。 漏洞 相关资讯 Linux Kernel kTLS Dirty Wrap本地权限提升漏洞(CVE-2026-145930)安全风险通告 漏洞 奇安信 CERT 23小时前 攻击者可利用该漏洞，以普通用户权限覆盖如 /bin/su 等 setuid 程序的内存缓存内容，随后执行该程序即可获得 root 权限，实现本地权限提升；在部分默认加载 tls 模块的发行... Oracle Database Server远程代码执行漏洞(CVE-2026-127507)安全风险通告 漏洞 奇安信 CERT 2026-12-16 成功利用后可导致以 oracle 操作系统账户执行任意命令，进而完全接管 XML Database 及宿主系统。 Linux Kernel本地权限提升漏洞(CVE-2026-143204)安全风险通告 漏洞 奇安信 CERT 2026-12-15 成功利用后，本地普通用户可获得 root 权限，读取 /etc/shadow、修改系统配置、加载内核模块或进一步持久化；对多用户主机、容器宿主、云桌面和共享开发机危害较大。 评论（0） 登录后才能发表评论，请先 登录 / 注册 --> 关于我们 联系我们 用户协议 隐私政策 移动客户端 --> 安全内参 © 2026 沪ICP备19008222号-1 微信公众号 回到顶部"
+  },
+  {
+   "url": "https://pasqualepillitteri.it/zh/news/43481/cisco-asa-ftd-loudong-cve-2026-131524",
+   "status": 0,
+   "text": ""
+  }
+ ]
+}

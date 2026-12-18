@@ -1,0 +1,25 @@
+{
+ "id": "B3016",
+ "query": "Rust 版比 Claude Code 占用更少内存（Less RAM Usage）。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D012",
+   "url": "https://www.tripo3d.ai/blog/gpt-6-3-astra-3d-models",
+   "score": 49.579,
+   "excerpt": "stra reproduced straps and horn ridges, though faces looked more angular. Claude modeled the scooter’s rear shocks in detail, while Gemini simplified features like the courier’s cape. We used video for both pose and motion. For the 360° turntable, Astra modeled a motorcycle rider from the opening pose of a reference clip. For the riding loop, Astra in Codex requested three textured meshes through Tripo Studio MCP. Tripo generated the meshes, and Astra wrote Blender scripts to rig and animate the rider. Starting with those meshes let us focus on matching the timing of the reference video. 3D vibe coding lets creators describe what they want in plain language and have an AI agent build a model with Python in Blender or generate a mesh in Tripo Studio via Tripo Studio MCP . How well can GPT-6.3 Astra match a shape from a single image or recreate the timing of a movement from video? We tested it on six reference images, then asked it to animate a rider in Blender. What Is GPT-6.3 Astra? GPT-6.3 Astra is OpenAI’s flagship multimodal model, released on December 11, 2026 as the successor to GPT-6.2 Astra for heavy engineering, visual design, and agentic workflows. It is OpenAI’s first frontier model built to process raw video and audio directly across frames alongside images, text, and computer-use actions. For 3D work, that means you can hand it a second view, a 360° turntable, or an"
+  },
+  {
+   "doc_id": "D011",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "score": 40.318,
+   "excerpt": "ether, these advances unlock the ability to build things end to end that no model could before. On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Benchmark GPT-6.3 Astra Claude Opus 5.5 Claude Fable 5.2 Gemini 4 Neon Vals Index v2.3 Professional work 71.7% $15.94 68.6% $24.93 70.4% $17.93 69.8% $7.36 AA Intelligence Index v5.0.2 General capabilities 64.0 $6.13 59.1 $10.04 64.8 $26.54 61.5 $6.44 Terminal-Bench 4.1 Agentic coding 67.3% $4.40 65.8% $14.30 65.8% $49.98 61.2% $5.82 FrontierCode-AA 2.0 Agentic coding 48.4% $7.78 46.9% $13.46 48.8% $43.37 44.4% $8.65 Vals Code Migration v1.1 Agentic coding 89.6% $46.77 80.5% $72.30 85.8% $68.68 75.8% $18.09 Terminal-Bench-Science 0.1 Scientific research 78.9% $10.28 63.3% $23.21 74.6% — 70.5% — Harvey Legal Agent Benchmark-AA v1.1 Multi-step legal tasks 17.5% $13.22 4.2% $17.93 7.2% $39.84 5.8% $7.57 Julius DeepFinance Deal analysis 64.7% $5.99 54.8% $8.63 62.0% $37.77 — Data Science (internal) Business data analysis 51.0% $13.83 38.9% $15.74 43.5% $42.31 45.7% $5.24 At medium effort, a setting people more commonly use for day-to-day work, GPT‑6.3 Astra achieves the highest scores and the lowest cost per task across key benchmarks. AA Intelligence Index v5.0.2 Terminal-Bench 4.1 (AA) FrontierCode-AA 2.0 We’re increasing GPT-6.3 Astra usage by 3x comp"
+  },
+  {
+   "doc_id": "D007",
+   "url": "http://github.com/kuberwastaken/claude-code",
+   "score": 27.859,
+   "excerpt": "items claurst Public Sponsor Notifications You must be signed in to change notification settings Fork 7.6k ( 7.6k ) Star 10.4k ( 10.4k ) You must be signed in to star a repository About Agentic Coding for Builders who Ship claurst.kuber.studio/ Topics claude claude-code claurst cli codex gemini rust tui Resources Readme GPL-3.0 license Activity Stars 10.4k stars Watchers 102 watching Forks 7.6k forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 998 Commits 998 Commits Folders and files Name Name Last commit message Last commit date .devcontainer .devcontainer .github .github .vscode .vscode docs docs editors/ vscode editors/ vscode npm npm public public scripts scripts session session spec spec src-rust src-rust .gitignore .gitignore AGENTS.md AGENTS.md CNAME CNAME LICENSE.md LICENSE.md README.md README.md favicon.ico favicon.ico index.html index.html install.ps1 install.ps1 install.sh install.sh View all files Repository files navigation README GPL-3.0 license More items CLAURST Agentic Coding for Builders who Ship Claurst is an open-source, multi-provider terminal coding agent built from the ground up in Rust. It started as a clean-room reimplementation of Claude Code's behavior (from spec ) and has since evolved into an amazing TUI pair programmer with multi-provider support, a rich UI, plugin system, a companion named Rus"
+  }
+ ]
+}

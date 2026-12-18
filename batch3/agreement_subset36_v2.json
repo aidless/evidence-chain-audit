@@ -1,0 +1,105 @@
+{
+ "n": 36,
+ "accuracy": 0.8056,
+ "cohen_kappa": 0.7093,
+ "confusion": {
+  "supported->supported": 15,
+  "qualified->supported": 3,
+  "unverifiable->qualified": 2,
+  "qualified->qualified": 7,
+  "unverifiable->unverifiable": 6,
+  "unsupported->unsupported": 1,
+  "unsupported->unverifiable": 1,
+  "qualified->unsupported": 1
+ },
+ "per_gold_class": {
+  "supported": {
+   "n": 15,
+   "agree": 1.0
+  },
+  "qualified": {
+   "n": 11,
+   "agree": 0.636
+  },
+  "unsupported": {
+   "n": 2,
+   "agree": 0.5
+  },
+  "unverifiable": {
+   "n": 8,
+   "agree": 0.75
+  }
+ },
+ "condition_hits": "16/20",
+ "disagreements": [
+  {
+   "id": "B3012",
+   "tweet_no": 2,
+   "gold": "qualified",
+   "b": "supported",
+   "claim": "每次创作都先看积分报价，再确认提交（不会直接扣点生成）。",
+   "b_reason": "README 说明先 Check credits 查看 exact credit quote、再 Confirm generation（两分钟内一次）才提交扣点。",
+   "gold_note": "生图/生视频有明确查价-确认流程；但音乐（Flow Music）路径单次扣点与出歌数量未知、无法先看报价，故'每次'不成立。"
+  },
+  {
+   "id": "B3016",
+   "tweet_no": 3,
+   "gold": "unverifiable",
+   "b": "qualified",
+   "claim": "Rust 版比 Claude Code 占用更少内存（Less RAM Usage）。",
+   "b_reason": "该项目 README 只自称 memory-efficient，没有给对比基准；证据里带实测对比数字的是另一仓库 claude-jr，不能算在 claurst 头上。",
+   "gold_note": "只有项目自述式形容词，没有对比数据/测法；搜索结果里的 claude-jr 是另一个项目，不能张冠李戴，故无法证实。"
+  },
+  {
+   "id": "B3031",
+   "tweet_no": 6,
+   "gold": "qualified",
+   "b": "supported",
+   "claim": "作者一直在用 SOTA（state-of-the-art）模型不断优化 aleph-tx。",
+   "b_reason": "提交元数据：790 次提交中 155 次作者为 “Aleph (AI Agent)”，137 条 commit message 提及 Claude。",
+   "gold_note": "补抓后：仓库确有 AI agent/Claude 参与优化开发的记录（Aleph (AI Agent) 155 次提交；CLAUDE.md/.claude hooks；137 条提交信息含 Claude），核心事实有据；但未说明「SOTA」是哪个模型、AI 参与范围为部分提交，「一直」「不断」为自述，故判 qualified。"
+  },
+  {
+   "id": "B3064",
+   "tweet_no": 11,
+   "gold": "qualified",
+   "b": "supported",
+   "claim": "把自己的内容生成模块嵌进去，一整套自媒体运营体系就凑成了。",
+   "b_reason": "原文：开源三块中“发布 skill（给 Claude Code 这类 Agent 用）负责看片、写文案、生成发布工程”，即内容生成模块可自行接入，配合发布/监控构成运营体系。",
+   "gold_note": "内容生成可接（本地 Agent/发布 skill 写文案），但整套体系依赖常开电脑+专用 Chrome 登录+飞书机器人等部署条件，国内四家还要手动发布；把它说成嵌一块就齐活会低估门槛。"
+  },
+  {
+   "id": "B3069",
+   "tweet_no": 12,
+   "gold": "unverifiable",
+   "b": "qualified",
+   "claim": "这个开源项目能抓取 Reddit 的帖子和高赞评论。",
+   "b_reason": "Reddit 帖子和高赞评论的抓取在博客的第三方 API 教程里成立，但『这个开源项目能抓 Reddit』在证据里找不到对应仓库。",
+   "gold_note": "题中项目未指名；在已抓证据里找不到能抓 Reddit 的开源项目，含 Reddit 的只是第三方博客的 Monid 方案，故无法证实。"
+  },
+  {
+   "id": "B3083",
+   "tweet_no": 14,
+   "gold": "unsupported",
+   "b": "unverifiable",
+   "claim": "在线模型再强，根本就不会干这种事情。",
+   "b_reason": "对在线模型的绝对否定没有任何证据支撑。",
+   "gold_note": "这是没有证据的绝对化断言；同一流程说明额度不足时可切 OpenRouter，且工具链本身与是否离线无关。"
+  },
+  {
+   "id": "B3115",
+   "tweet_no": 20,
+   "gold": "qualified",
+   "b": "unsupported",
+   "claim": "由此可以断定：AI 幻觉问题永远无法彻底解决（再多数据、再大参数也不济）。",
+   "b_reason": "推文把『无限输入集上不可完全消除』推成『再多数据也没用』，而论文明确证明可通过数据与算法把概率降至可忽略。",
+   "gold_note": "「必然」成立只限无限输入集上的小概率事件；论文自己的正面结果给出概率可任意接近零，并把失败归因于算法/数据，故「无法彻底解决/绝望」的读法误导。"
+  }
+ ],
+ "blind_verdict_counts": {
+  "supported": 18,
+  "qualified": 9,
+  "unverifiable": 7,
+  "unsupported": 2
+ }
+}

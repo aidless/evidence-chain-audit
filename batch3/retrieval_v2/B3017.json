@@ -1,0 +1,25 @@
+{
+ "id": "B3017",
+ "query": "Rust 版比 Claude Code 运行更快（faster）。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D014",
+   "url": "https://github.com/AlephTX/aleph-tx",
+   "score": 35.675,
+   "excerpt": "ity Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} AlephTX aleph-tx Repository navigation Code Issues Pull requests Actions Projects Security and quality Insights More items aleph-tx Public Notifications You must be signed in to change notification settings Fork 29 ( 29 ) Star 76 ( 76 ) You must be signed in to star a repository About Perpetual futures trading software by AlphaWink: multi-venue order book capture, arrival-ordered replay and supervised execution in Rust and Go. alphawink.com/products/#aleph-tx Topics defi golang market-data perpetual-futures rust trading Resources Readme MIT license Activity Custom properties Stars 76 stars Watchers 0 watching Forks 29 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 790 Commits 790 Commits Folders and files Name Name Last commit message Last commit date .claude .claude .github .github "
+  },
+  {
+   "doc_id": "D011",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "score": 30.087,
+   "excerpt": "Introducing GPT‑6.3 Astra | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI GPT-6.3 Astra Expanding what you can build with AI. Try GPT‑6.3 Astra (opens in a new window) Software and hardware engineering Software and hardware engineering Visual and audio intelligence Professional work Persistent mode Safety and alignment Pricing and availability We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work. It’s smarter, faster, and a better collaborator. GPT‑6.3 Astra sets a new frontier across coding, visual design, and professional work. Together, these advances unlock the ability to build things end to end that no model could before. On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Benchmark GPT-6.3 Astra Claude Opus 5.5 Claude Fable 5.2 Gemini 4 Neon Vals Index v2.3 Professional work 71.7% $15.94 68.6% $24.93 70.4% $17.93 69.8% $7.36 AA Intelligence Index v5.0.2 General capabilities 64.0 $6.13 59.1 $10.04 64.8 $26.54 61.5 $6.44 Terminal-Bench 4.1 Agentic coding 67.3% $4.40 65.8% $14.30 65.8% $49.98 61.2% $5.82 FrontierCode-AA 2.0 Agentic codi"
+  },
+  {
+   "doc_id": "D010",
+   "url": "https://alphasignal.ai/repo/popost-turns-any-tiktok-link-into-an-editable-ai-video-project",
+   "score": 28.892,
+   "excerpt": "Popost Remakes Viral Videos in Codex and Claude Code Skip to main content Feed Topics Companies Editorial Newsletter Search ⌘K Sign in Sign up Back Menu Popost Turns Any TikTok Link Into an Editable AI Video Project Popost is an open-source Skill that lets AI agents like Codex and Claude Code reverse-engineer viral videos and carousels from a link, delivering editable projects. AlphaSignal · Dec 15, 2026 Upvote 182 · Details By AlphaSignal newsroom Author By AlphaSignal newsroom Type Repo Topics Video Agents Subtopics Video generation Agent frameworks Tool use Set AI source Copy page Repo , Full Access Takeaways Popost is an open-source Skill that lets AI agents remake viral videos and carousels from a link. Works with 20+ agents including Codex, Claude Code, DSH, and WorkBuddy via a one-line npm install. Supports links from TikTok, Instagram, YouTube, X, Xiaohongshu, and Douyin, plus local files. Delivers editable projects, not baked MP4s: canvas editor for carousels, Studio for videos. Ships 200+ viral templates and exports to MP4, PNG, HTML, or CapCut/Jianying . Free to run locally; you pay only for image and video model usage through your provider. Popost is a new open-source project that packages social-content production as a Skill for coding agents. After installing it in Codex, Claude Code, DSH, WorkBuddy, or another compatible host, users can paste a TikTok or Instagra"
+  }
+ ]
+}

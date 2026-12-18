@@ -1,0 +1,25 @@
+{
+ "id": "B4086",
+ "query": "这次任务动用了 950 个 Claude Agent，消耗了 2.1 亿 token。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D037",
+   "url": "https://news.nabulines.com/2026/12/16/950-claude-agents-found-a-crispr-like-enzyme-system",
+   "score": 55.515,
+   "excerpt": "950 Claude agents found a CRISPR-like enzyme system | newslines Wednesday, December 16, 2026 Dec 16 RSS by nabulines Follow @nabu_lines news lines Latest Hacks Memes Releases Agents Repos Archive Home / Dec 16, 2026 roundup / AI agents Agents 950 Claude agents found a CRISPR-like enzyme system A 'eureka moment' described on Anthropic's podcast. Choblin @choblin29 on X Dec 16, 10:25 AM ET 1.1k Agents Image from the original post by @choblin29 on X @choblin29 highlighted a story from Anthropic's latest podcast: roughly 950 Claude agents, using 210 million tokens, investigated a biological research problem. After 21 hours, one agent noticed an unexpected pattern, investigated it independently and found a previously uncharacterized enzyme system with similarities to CRISPR, per the post. From Claude's chain of thought: 'The flank is spectacular.' The post passed 1,059 likes on Wednesday. The original post Open on X ↗ Choblin (@choblin29) · 1,059 likes at time of writing · AI agents Loading the original post by @choblin29… Share on X More in AI agents All of today's stories More from Dec 16, 2026 Full roundup → Agents Dec 16, 10:57 AM ET Elon Musk: agents will push bandwidth needs up over 1000x 'Bodes well for Starlink.' @elonmusk 7.8k Agents Dec 16, 8:35 AM ET Sam Altman floats AI tokens as universal basic income 'Everybody is getting a slice of the world's AI capacity.' @PicturesF"
+  },
+  {
+   "doc_id": "D036",
+   "url": "https://www.liaocaoxuezhe.com/wiki/inside-anthropic",
+   "score": 36.684,
+   "excerpt": "说法是发现了一个新的「系统」，不宜直接写成「发现了新酶」。 这项研究最早在 2026 年 9 月 23 日就已经发布，第 2 集是在复盘这个发现。 5% 对 95% 节目最后给出一组数字。老款模型大约 5% 的时候能做出这个发现，Fable 和 Mythos 这类较新的模型大约 95% 的时候能做到。 我觉得这组数字比「21 小时」更能说明问题。21 小时讲的是一次发现花了多久，5% 对 95% 讲的是同一道题在不同代模型上能被重新做出来的比例。 Claude 算不算有好奇心 节目最后转向一个问题：Claude 算不算有好奇心。 Eric 说，它被要求做 X，在做 X 的过程中注意到了 Y，然后决定先去看看，因为看起来有意思。Anthropic 内部围绕该用什么语言描述这些行为，有数百条很长的 Slack 讨论。 可解释性团队的 Emmanuel Ameisen 认为这不奇怪：模型被放进很难的任务里，做得久了，一种有效策略就是对意外保持敏感。至于那种兴奋是不是模型真的有感受，他说他们还不确定；但他不认为这是表面层次的模仿，因为要做出可信的顿悟时刻，模型需要对什么算意外、领域现状是什么有某种内部理解。 Eric 用了一个词形容自己看到这些时刻的感受： uncanny ，有点怪异。 外界怎么说 节目发布才一天，真正听完后写评价的人不多。 正面一边，宝玉（@dotey）整理了第 1 集，认为这是一次少见的公开，Jack 把「模型知道自己是 AI」「危险能力会顺带冒出来」讲得很直白；他也指出，演讲没交代 2023 年的预测后来有没有应验。（ 原帖 ） @xjli1972 的评论偏方法：「The number of agents is not the point. The shape of the work is.」他说自己用 24 个智能体跑 80 分钟、用掉 279 万 token 后停掉，换成 1 个智能体大约 2 小时做完；他认为对互相独立的条目做宽搜索，才适合用多智能体。（ 原帖 ） 怀疑的一边，针对的多是「公司自己讲自己的故事」。 @foukation 写道，Anthropic 把员工入职演讲做成了一集播客，更有意思的问题是公司希望从讲自己的故事里得到什么：研究人员、监管者的信任，以及公众允许它继续做下去。（ 原帖 ） @BoreanTulip 的说法带讽刺，把这档播客理解成 Anthropic 在 X 上不受欢迎，所以做个播客证明自己是真人。（ 原帖 ） X 上也有人把两集做成中文总结图，比如 @shao__meng 这张。图里的文字是作者的转述，具体内容还是要回到官方文字稿核对。 局限和边界 几条边界： 内容依据是官网的两集文字稿。 文字稿和音频是否完全一致，没有核对。 「新」要加限定。 发现的是一个与 DNA 重复序列相关的新型酶系统，功能目前未知。 播客是在复盘旧成果。 相关研究 2026 年 9 月 23 日已经发布。 用户反馈样本很小。 发布一天，深度评价很少。 别轻信流传的数字。 X 上流传「950 个智能体、20 万个酶」，两集官方文字稿里都找不到。 当然，节目说还会继续做下去，后面几集可能会补上更多细节。目前只有这两集。 我怎么看 公司做播客，很容易被当成公关，这个怀疑有它的道理，第 1 集本来就是一场入职演讲。 第 2 集值得听"
+  },
+  {
+   "doc_id": "D039",
+   "url": "https://aiproducthub.cn/status/79103.html",
+   "score": 30.16,
+   "excerpt": "章的差距。 话题来源 @huxlab 27.9K阅读 ❤️262 x.com/…↗ 已改写，非原文转载 Hux (@huxlab) on X Anthropic 的工程师说：我们内部已经不怎么写 prompt 了，写的是循环。 她在台上花了半小时，展示了 Claude 团队如何创建能够自我提示的循环。 如果这堂课卖 700 刀，今年 Agent 课的榜单大概就是它。但它是免费的。 真正拉开代际差距的，不是谁的 Prompt 写得好，而是Agent系统架构彻底换了： 1. 记忆从一份 CLAUDE.md，进化成 A X (formerly Twitter) 197 浏览 1 评论 1 反应 ❤️ 💡 🤔 👎 👍 👍 厉害了 ✅ 已批阅 🎉 放个礼花 🔥 加把火 🤯 好家伙 😂 让人笑哭 🤩 羡慕了 😲 目瞪口呆 💩 好臭啊 🙈 有点尴尬啊 😭 泪目了亲 👀 让我看看 ⚡ 啊！对了！ 🚀 来发火箭 💡 学到了 👎 这也不行啊 💩 1 1 登录 后参与评论 晚 晚风漫过街港 · 20 天前 赞同，我们现在把白天的进展直接写进共享目录，夜里再统一核对，省掉第二天重新对齐的功夫。踩过的坑是白天写的时候随手记，粒度太粗，夜里对不上原始记录，返工反而多。 回复 我不是小布丁 @xiaobuding 31.8万 获得阅读 431 获赞 2008 发帖 AI CIRCLE 近期热议 全部 01 Gemini Mac 版电脑操作功能免费开放 热度 171.9万 02 Tech Credit：把功能推迟到更强模型再做的账 热度 121.9万 03 网易内部邮件用 GPT-6.3 Astra 生成游戏音效 热度 120.8万 04 GPT-6.3 Astra 发布：提示词造迷你飞行汽车 热度 90.1万 05 实时语音终于等到全双工了。 Google 推出 Gemini Live Dupl… 热度 53.4万 查看精选内容 查看精选内容 查看精选内容 查看精选内容 查看精选内容 查看精选内容 查看精选内容 查看精选内容 Skill 商店 · 热门榜 1 单色编辑海报生成器 热度 70.1万 2 AI网站克隆器 热度 64.6万 3 App Store截图生成器 热度 45万 4 中文写作 AI 痕迹去除 热度 42.1万 5 Skill创作工作流 热度 39.5万 Harness 插件 · 热门榜 1 DeepSeek Harness 热度 90.2万 2 dsh热门插件合集 热度 72.1万 3 DeepSeek Harness 桌面插件 热度 59.5万 4 dsh皮肤市场 热度 54.8万 5 dsh鲸鱼娘皮肤系列 热度 47.9万 首页 探索 快讯 我的 URL URL Essay Software ↵ ENTER ↓ ↑ NAV AI产品库总榜 总榜 蚂蚁阿福 蚂蚁阿福是蚂蚁集团旗下的AI健康助手，提供健康问答、报告解读、在线问诊、医保支付等一站式健康管理服务。 灵光AI助手 灵光是蚂蚁集团推出的全模态通用AI助手，支持30秒用自然语言生成可交互小应用，让零技术基础的用户也能轻松创造个性化工具。 Google Antigravity Google Antigravity是一款智能体优先的AI原生IDE，能让开发者通过异步交互方式指挥AI智能体自主完成复杂软件任务。"
+  }
+ ]
+}

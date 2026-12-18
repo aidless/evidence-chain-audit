@@ -1,0 +1,25 @@
+{
+ "id": "B3087",
+ "query": "给 Antigravity 配上这两个 MCP 后，整个过程都在本机跑。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D031",
+   "url": "https://cobrain.space/blog/antigravity-long-term-memory",
+   "score": 37.655,
+   "excerpt": "How to give Google Antigravity long-term memory — Cobrain cobrain Shared memory Guides Pricing Blog What's new About Dark Light Create your brain Go to your brain Open the menu Shared memory Guides Pricing Blog What's new About Contact Dark Light Create your brain, free Go to your brain Free. We do not ask for a card, and it does not expire. Blog · 25 November 2026 · 6 min How to give Google Antigravity long-term memory What Google Antigravity remembers between sessions, where rules, skills and /learn stop, and how to give it long-term memory over MCP that other AIs can read. In this article What Antigravity keeps between sessions Where it stops MCP: the way in for a real memory How Cobrain fits Quick answers Start a new conversation in Google Antigravity and the agent knows your code, because it can read it. It doesn't know what you settled yesterday: that the staging database is off limits, that the client wants dates written the European way, that the obvious fix was tried last week and broke the build. Google's own documentation says it plainly: \"Agents don't remember conversations.\" This article covers what Antigravity does keep between sessions, where that stops, and how to give it a long-term memory over MCP that you can read and correct. Everything about Antigravity here was checked against its official documentation on 25 November 2026. What Antigravity keeps between s"
+  },
+  {
+   "doc_id": "D030",
+   "url": "https://qiita.com/WiseYaroslav28/items/c0e8ebf7df78a58d574b",
+   "score": 33.178,
+   "excerpt": "Google AntiGravity 2.0でエージェントが過去の記憶を掘り起こすたびに自動コンパクションが走っていた件（と、38msのローカル検索でそれを解決した話） #MCP - Qiita Go to Qiita Advent Calendar Top search search Search Login Signup search Trend Advent Calendar Stock List Question Official Event Qiita Zine open_in_new Organization Qiita Careers open_in_new AI x Dev x Team open_in_new 0 Go to list of users who liked 0 Share on X(Twitter) Share on Facebook Add to Hatena Bookmark more_horiz Delete article close Deleted articles cannot be recovered. Draft of this article would be also deleted. Are you sure you want to delete this article? Cancel Delete delete @ WiseYaroslav28 Google AntiGravity 2.0でエージェントが過去の記憶を掘り起こすたびに自動コンパクションが走っていた件（と、38msのローカル検索でそれを解決した話） MCP SQLite ONNX OpenSource Antigravity 0 Last updated at 2026-12-06 Posted at 2026-12-05 ある深夜、Google AntiGravity 2.0を使ったプロジェクトの2週目に、私はエージェントにごく普通の質問を投げかけました。「先週対応したクロスボーダーの税務エッジケース、どう処理したか覚えてる？同じ修正をここにも適用して」。 その直後に起きたことは、まるでスペアキーを1本見つけるために、誰かが3つの書類棚の引き出しをまるごと床にぶちまける光景を見ているようでした。 エージェントは迷わず、生データの transcript.jsonl を直接読み込み、800行ずつデータを漁り始めました。1〜800行目：該当なし（+11kトークン）。801〜1600行目：まだ見つからない（+12kトークン）。さらに広範な grep が過去のツールログやシステムラッパーまで引っ張り込んできます。わずか2分で約48,000トークンを焼き尽くし、コンテキストバーは89%に達し、自動コンパクションが発動。結果としてエージェントは、今まさに取り組んでいた実際のタスクの半分を綺麗さっぱり忘れてしまいました。 ちょうどその頃、もう一つの小さなフラストレーションも積み重なっていました。実際の開発におけるエージェントのワークフローでは、決定事項の半分はクリエイティブな文章作成でもコーディングでもありません。それは単なるバイナリの判定やルーティングの分岐です。「このdiffにAPIキーが漏洩していないか？」「このチケットはPostgre"
+  },
+  {
+   "doc_id": "D005",
+   "url": "https://github.com/ZSeven-W/craft-flow/blob/main/docs/FLOW_QUICKSTART.md",
+   "score": 29.328,
+   "excerpt": "选择文件夹」，选择 Chrome 实际下载目录。图片、视频和音乐共用这一设置。插件不修改 Chrome。需要重置时点「恢复默认」。 后台检查 有本地工程且面板提示可以关闭时，关闭面板后仍会查收，最长到提交后 30 分钟。保留 Antigravity 插件服务和选中的 Chrome 项目页。图片和视频可点「暂停检查」。服务重启后回原工程继续，别重复生成。 进入音乐工作室 在「配音乐」点「打开 Flow Music」，或在常用 Chrome 打开 Flow Music 工作室 。看到原对话就直接点「连接当前音乐对话」。只有官网要求时才登录。若打开了其他账号，请先在正确的 Chrome 个人资料中选中原对话。 免 Key 音乐 核对账号、模型和余额，准备草稿。接受单次扣点和出歌数量未知后，点「发送一次」。保持原对话选中。只取回唯一匹配的 MP3，已有配乐时新曲存到工程音轨。中断后回原工程检查作品。 在 Antigravity 里用自己的 Google Flow 积分生图、生视频。首次在常用 Chrome 登录，之后在插件里查价、确认生成和取回作品。这条路径无需 API Key、Chrome 扩展或单独安装 Node.js。官网改版或权限受限时，可从 Google Flow 下载原件，拖入插件。 English instructions are in the “English · Mac quick start” section below. 准备好 Mac 上的 Antigravity App 2.34.0 或更新版本、普通 Google Chrome 和 可使用 Google Flow 的个人 Google 账号 。Google 要求年满 18 岁、完成年龄验证且所在地区受支持。部分功能还需 Google AI 订阅。 安装一次 下载 Mac 正式版 0.5.3 ，选择文件名以 -Mac.zip 结尾的安装包。 升级前请等正在下载的文件完成，把旧的 craft-flow 文件夹移到插件目录外备份，保留数据和本机恢复记录。请勿合并两个版本。 双击 Mac 版 ZIP 解压。找到包含 plugin.json 的 craft-flow 文件夹，保留这个访达窗口。 在访达按 ⌘N 新开窗口，再按 ⇧⌘G 打开「前往文件夹」。复制下面这一行，粘贴并按回车。 ~/.gemini/config/plugins/ 若找不到目录，先前往 ~/.gemini/，按 ⇧⌘N 依次新建缺少的 config 和 plugins 文件夹。将整个 craft-flow 文件夹拖入 plugins。安装后检查文件位置。 ~/.gemini/config/plugins/craft-flow/plugin.json 打开 Antigravity 左侧的 Plugins，选择 Craft Flow。点顶部的「登录 Google Flow」。识别到已连接或已保存的项目后，按钮显示「Google Flow」。找不到插件时，先确认没有多套一层文件夹。仍未显示时，保存工作，等其他任务完成后再重新打开 Antigravity。 升级后，请等当前任务结束，在 Customizations → Installed → Craft Flow → MCP 中重启 studio ，关闭旧面板再打开。无需重启其"
+  }
+ ]
+}

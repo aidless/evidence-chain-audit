@@ -1,0 +1,51 @@
+{
+ "id": "G018",
+ "query": "tokenizers v1.0.0 轻 2 倍。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T17:55:13+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+   "url": "https://huggingface.co/blog/tokenizers-v1-release",
+   "snippet": "The title tokenizers v1.0.0 cut into its Llama 3 tokens, glitching between the text, the token ids and the token strings"
+  },
+  {
+   "title": "huggingface/blog/tokenizers-v1-release.md",
+   "url": "https://github.com/huggingface/blog/blob/main/tokenizers-v1-release.md",
+   "snippet": "*Figure 2: Share of encodes where tokenizers v1 gives the same ids as 0.23.3. [Code](https://huggingface.co/spaces/tokenizers-community/tokenizers-parity), [results](https://huggingface.co/datasets/tokenizers-community/tokenizers-parity-results).*"
+  },
+  {
+   "title": "tokenizers v1: encode, decode and scaling, measured",
+   "url": "https://huggingface.co/blog/tokenizers-v1",
+   "snippet": "+ [1\\.0.0](#100)"
+  },
+  {
+   "title": "tokenizers 1.0.0 from Python: 31× to 69× faster on GPT-2 and Qwen3 in our run, but `pip install -U tokenizers` breaks transformers 5.27.1 — sysnote",
+   "url": "https://sysnote.net/news/tokenizers-1-0-0-from-python-31-to-69-faster-on-gpt-2-and-qwen3-in-our-run-but-p",
+   "snippet": "[Analysis](https://sysnote.net/topic/analysis) Dec 17, 05:25"
+  },
+  {
+   "title": "tokenizers v1.0.0：更快、更准、随处可用 | AI News Hub",
+   "url": "https://news.chathome.org/news/tokenizers-v100-faster-correct-everywhere-7CxkBvVz?locale=zh-CN",
+   "snippet": "[首页](https://news.chathome.org/?locale=zh-CN) / [Agent](https://news.chathome.org/topics/agents?locale=zh-CN) / tokenizers v1.0.0：更快、更准、随处可用"
+  },
+  {
+   "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+   "url": "https://voicevox.ai/news/tokenizers-v100-faster-correct-everywhere-2026-12-16",
+   "snippet": "-   **new: WebAssembly** bindings ([`tokenizers-wasm`](https://npmjs.com/package/tokenizers-wasm) on npm) for browsers and edge runtimes, under 2 MB unpacked."
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://huggingface.co/blog/tokenizers-v1-release",
+   "status": 200,
+   "text": "tokenizers v1.0.0: Faster. Correct. Everywhere. Hugging Face Search models, datasets, users... Ctrl K Models Datasets Spaces Buckets Docs Enterprise Pricing More Website Tasks HuggingChat Container Repos Kernels Collections Organizations Community Blog Posts Daily Papers Hardware Learn Discord Forum GitHub Solutions Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> tokenizers v1.0.0: Faster. Correct. Everywhere. Published December 16, 2026 Update on GitHub Upvote 55 +49 Simon Brandeis sbrandeis Follow Arthur Zucker ArthurZ Follow Luc Georges mcpotato Follow Lysandre lysandre Follow :last-child]:mb-0\"> bitcannon</code>) &amp; dropping the Unicode dependency\",\"children\":[],\"isValid\":true,\"title\":\"1. SIMD bitstreams (<code>bitcannon</code>) &amp; dropping the Unicode dependency\"},{\"id\":\"2-compact-vocabulary-lookups-perfect-hashing-ptrhash\",\"label\":\"2. Compact vocabulary lookups: perfect hashing (<code>PtrHash</code>)\",\"children\":[],\"isValid\":true,\"title\":\"2. Compact vocabulary lookups: perfect hashing (<code>PtrHash</code>)\"},{\"id\":\"3-fast-added-token-matching-a-simd-first-byte-scan\",\"label\":\"3. Fast added-token matching: a SIMD first-byte scan\",\"children\":[],\"isValid\":true,\"title\":\"3. Fast added-token matching: a SIMD first-byte scan\"},{\"id\":\"4-caching-in-front-of-the-bpe-merge\",\"label\":\"4. Caching in front of the BPE merge\",\"children\":[],\"isValid\":true,\"title\":\"4. Caching in front of the BPE merge\"},{\"id\":\"5-faster-bpe-merges-internal-renumbering-a-512×512-hot-grid-and-hybrid-engines\",\"label\":\"5. Faster BPE merges: internal renumbering, a 512×512 hot grid, and hybrid engines\",\"children\":[],\"isValid\":true,\"title\":\"5. Faster BPE merges: internal renumbering, a 512×512 hot grid, and hybrid engines\"},{\"id\":\"6-zero-memory-allocations-on-the-hot-path-reusable-scratch-buffers\",\"label\":\"6. Zero memory allocations on the hot path (reusable scratch buffers)\",\"children\":[],\"isValid\":true,\"title\":\"6. Zero memory allocations on the hot path (reusable scratch buffers)\"},{\"id\":\"7-multi-threading-model\",\"label\":\"7. Multi-threading model\",\"children\":[],\"isValid\":true,\"title\":\"7. Multi-threading model\"},{\"id\":\"other-under-the-hood-optimizations\",\"label\":\"Other under-the-hood optimizations\",\"children\":[],\"isValid\":true,\"title\":\"Other under-the-hood optimizations\"}],\"isValid\":true,\"title\":\"Technical deep dive\"},{\"id\":\"wrapping-up\",\"label\":\"Wrapping up\",\"children\":[],\"isValid\":true,\"title\":\"Wrapping up\"},{\"id\":\"appendix-reproducing-the-numbers\",\"label\":\"Appendix: reproducing the numbers\",\"children\":[{\"id\":\"throughput-figures-1-and-3\",\"label\":\"Throughput (figures 1 and 3)\",\"children\":[],\"isValid\":true,\"title\":\"Throughput (figures 1 and 3)\"},{\"id\":\"parity-check\",\"label\":\"Parity check\",\"children\":[],\"isValid\":true,\"title\":\"Parity check\"}],\"isValid\":true,\"title\":\"Appendix: reproducing the numbers\"}],\"classNames\":\"not-prose hidden lg:block\"}\"> Quick start Faster: a year "
+  },
+  {
+   "url": "https://github.com/huggingface/blog/blob/main/tokenizers-v1-release.md",
+   "status": 200,
+   "text": "blog/tokenizers-v1-release.md at main · huggingface/blog · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} huggingface blog Repository navigation Code Issues 165 ( 165 ) Pull requests 103 ( 103 ) Actions Projects Security and quality Insights More items Files Expand file tree main Breadcrumbs blog / tokenizers-v1-release.md Copy path Blame More file actions Blame More file actions Latest commit History History History 414 lines (250 loc) · 52.8 KB main Breadcrumbs blog / tokenizers-v1-release.md Copy path Top File metadata and controls Preview Code Blame 414 lines (250 loc) · 52.8 KB Raw Copy raw file Download raw file Outline Edit and raw actions title tokenizers v1.0.0: Faster. Correct. Everywhere. thumbnail /blog/assets/tokenizers-v1-release/thumbnail.gif authors user sbrandeis user ArthurZ user mcpotato user lysandre tokenizers v1.0.0: Faster. Correct. Everywhere. Tip This post looks best in dark mode: switch the theme at the bottom of the page. Three months after the first release candidate, we're excited to announce we have released version 1.0.0 of the tokenizers library: up to 50× faster than 0.23 , with the same token ids in 99.99% of encodes. Our pledge: making huggingface tokenizers the open reference for tokenization, fast enough for product"
+  }
+ ]
+}

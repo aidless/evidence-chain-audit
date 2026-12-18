@@ -1,0 +1,25 @@
+{
+ "id": "E02",
+ "query": "他一个人借助 AI，15 天左右出一款；单款成本 1000–1500 元（传统 10 人团队 2–4 个月）。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D043",
+   "url": "https://www.jiemian.com/article/14513633.html",
+   "score": 61.062,
+   "excerpt": "视频 界面Vnews 直播 箭厂 品牌创酷 番茄社 商业微史记 胡说财经 专题 新闻专题 活动专题 Global 登录 消息 我的面点 我的关注 我的文章 投稿 报料 账号设置 退出账号 旧版搜索 新版搜索 旧版搜索 历史搜索 全部删除 热门搜索 正在阅读: “一人公司”爆火：有人年赚百万，有人收入缩水90% 0 0 扫一扫下载界面新闻APP 其他途径关注界面… “一人公司”爆火：有人年赚百万，有人收入缩水90% AI降低了创业门槛，降本增效，但并不保证成功率。 Tech星球 · 文 | Tech星球 翟元元 “一人公司”，即 AI 时代单人借助工具独立创业的模式（OPC）火了。 2026年被称为“一人公司元年”，AI加持下，普通个体迎来创业黄金时代。一个人+AI 便能实现最低成本创业，用大模型写代码，用GPT 生成内容，用AI变现。AI不再停留在一个科技概念阶段，开始真正为个体创造商业价值。 “一人公司”造富故事此起彼伏。全国各地数十个城市推出鼓励扶持“一人公司”创业的政策，根据公开数据，截至2025年中，全国“一人公司”存量已突破1600万家，占全国企业总量的27.4%。 当然，热潮背后也引发了很多争议。有报道称，“第一批一人公司创业的老板已经退场了”。有人吐槽“一人公司”与此前的“个体户”“主理人”创业模式并没有本质区别。甚至有统计数据称，OPC一人公司狂潮之下的真相是，52.7%月入不足7000元。 事实上，任何时候创业都有风险，创业成功的人永远只是少数。AI降低了创业门槛，降本增效，但并不保证成功率。“一人公司”真实生存境况如何，哪些人吃到了红利？我们跟几位创业者聊了聊。 开发6款弹幕游戏，年赚100万 创业者：张sir，游戏研发领域 自2025年3月离职创业至今，一年时间我一共开发了6款弹幕游戏，总流水接近2000万元，个人到手收入约80-100万元。其中，最成功的一款游戏累计流水达800多万元。 抖音等平台抽成比例较高，平台抽成50%，主播分成42%，最终开发者仅获得约8%的流水收益。 游戏行业普遍存在“高成本、长周期”的痛点，“一人公司”完美解决了这些痛点。单款游戏制作成本可以控制在1000-1500元，主要涵盖AI工具订阅及资产包购买费用。相比传统团队动辄200万的研发成本，实现了极致的成本压缩。 相比传统手游或Steam游戏，弹幕互动游戏依托平台流量，几乎无需额外的宣发投入，零宣发优势，降低了创业门槛。 AI工具替代传统美术与程序团队，实现了高效生产。游戏开发过程中，AI帮我承担了约70%的美术工作量。构建了“豆包（关键词）-> Banana（原画）-> Triple3D/会员3D（建模）-> Blender（减面优化）-> Mixamo（骨骼绑定）”的完整链路。 AI还实现了代码辅助开发，利用AI编写Java代码，正确率可达99%，大幅降低了程序开发门槛。AI之外，我个人主要负责最终的拼装、UI界面调整及引擎适配工作。 游戏开发周期方面，AI有效压缩了制作周期，传统团队（10人左右）开发同类游戏需耗时2-4个月，而利用AI工具链，单人开发周期缩短至15天左右。而且，最终成品质量几乎可以对标大厂，与传统游戏公司团队产出无异，普通玩家及主播几乎无法辨别是否由AI制作。 当然，一人公司的游戏开发创业，对创业者核心能力有一定要求：一人公"
+  },
+  {
+   "doc_id": "D047",
+   "url": "https://developers.weixin.qq.com/minigame/introduction/commercialization/guide/virtual-payment.html",
+   "score": 30.857,
+   "excerpt": "付激励政策 复制给 LLM 查看 Markdown 最后一次编辑于 2026-11-05 （安卓鸿蒙PC端） 为持续鼓励开发者更好的内容创作及优质内容发展，微信小游戏升级26年<首发新游激励金>。升级内容如下： ① 首发新游阶段二激励开放每月结算申领，无需累计5kw再一次性结算\u0005 ② 自2026年9月22日起，首发新游激励金（阶段一和阶段二）仅支持转给当前小游戏的广告主账户投放使用 能力详情可前往「微信公众平台MP-虚拟支付-广告金管理」查看。细则汇总如下： 1. 现金激励 获得流水60%的现金激励。 2. 激励政策 所有游戏可享受 【基础激励金】 通用激励规则 每款游戏可获得月净流水10%的基础激励金。 以投放方式解锁，消耗达标后获得投放额50%的激励金。 老游限时激励规则 针对部分老游在基础激励金通用申领规则的基础上，限时新增一个申领选项。 生效游戏：首次日流水达10万元的日期距今3年以上，且游戏评级为S级或A级。 发放条件：需满足上述条件的老游完成现金投放消耗达到 1 倍申领额后，即可解锁激励金发放至对应的广告账户。 使用范围：仅允许转出到当前主体和关联主体下的广告账户，转出广告账户后不允许二次转移。 生效时间：2026年12月31日前 【成长激励金】 近30天安卓现金投放每满200万元，可获得5%的成长激励金。多次投放达标可多次申领。 首发期游戏可享受 首发期定义：采用微信小游戏平台技术开发并在微信小游戏平台首发上线、持续运营的小游戏。 自2026年1月1日至12月31日，实行26年IAP激励计划，若符合“首发期”条件，额外享受「首发新游激励金」「首发成长激励金」。 【首发新游激励金】 激励规则 若为首发新游可享激励： ①阶段一 任一首发游戏于新游期可享“首1千万流水不分成”，按月获得月净流水40%的激励金（单款激励上限400万） ②阶段二 若游戏在新游期月流水达到1千万，解锁阶段二激励“5千万流水不分成”。阶段二自月流水>1kw起为期6个月，针对月流水>1kw后的1kw~5kw部分，按月获得月净流水40%的激励金，单款激励上限1600万。（结合阶段一，单款享受5kw流水不分成，激励金总上限2000万） 注-相关周期与判定说明： 【阶段一】：首发游戏于累计流水>10万的12个月内为新游期。在新游期内，0~1千万累计流水期间，40%激励金随月流水结算。若期间判定为非首发，则从该月起不享受首发新游激励，已结算月份不影响； 【阶段二】：在新游期内、月流水达到1千万起的6个月内。在阶段二对月流水>1kw后的1kw~5kw部分，按月结算月净流水40%的激励金。若期间判定为非首发，则从该月起不享受阶段二权益，已结算月份不影响。 案例说明 案例①： 第1个月内购净流水 500万→ 激励200万阶段一首发新游激励金 第2个月内购净流水 500万→激励200万阶段一首发新游激励金 此时阶段一400万激励封顶 第3个月内购净流水 2000万→解锁阶段二，激励阶段二400万激励金，（2000万-1000万）*40% 第4个月内购净流水 3000万→激励阶段二 1200万激励金，3000万*40% 此时阶段二 1600万激励金封顶 共激励 2000万首发新游激励金（阶段一400万+阶段二1600万） 案例②： 第1个月内购净流水 1000万→激励400 万阶段一首发"
+  },
+  {
+   "doc_id": "D003",
+   "url": "https://github.com/zju3dv/SADL/pulls",
+   "score": 25.84,
+   "excerpt": "Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} zju3dv SADL Repository navigation Code Issues 2 ( 2 ) Pull requests 6 ( 6 ) Actions Projects Security and quality Insights More items All pull requests Labels 9 ( 9 ) Milestones 0 ( 0 ) New pull request Search pull requests is : pr state : open is:pr state:open Clear filter Search Pull requests Open 6 ( 6 ) Closed 2 ( 2 ) Author Label Projects Milestones Reviews Assignee Sort by Newest descending Sort… Sort by Newest descending More items Comfortable display density Compact display density Reduce task counts and metric sums in one all-reduce per step # 15 · MemoryWorld opened Dec 16, 2026 · · Fix missing effective rank and variance in training logs # 14 · MemoryWorld opened Dec 16, 2026 · · Pair each latent with its own action in the Direct planner rollout # 12 · ShayChen817 opened Dec 15, 2026 · · 1 evaluate.py: relink the checkpoint and datasets on every run # 11 · ShayChen817 opened Dec 15, 2026 · · 1 Export task weights through a relative symlink # 10 · ShayChen817 opened Dec "
+  }
+ ]
+}

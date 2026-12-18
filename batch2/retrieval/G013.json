@@ -1,0 +1,25 @@
+{
+ "id": "G013",
+ "query": "给 geo-sleuth 一张照片，它就能推断出拍摄地点（相机位置、朝向与卫星证据图）。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D003",
+   "url": "https://github.com/Oldcircle/geo-sleuth",
+   "score": 36.821,
+   "excerpt": "GitHub - Oldcircle/geo-sleuth: An agent skill that finds where a photo was taken — OpenStreetMap geometry, elevation skylines, satellite imagery and street view — and shows its work. Works with Claude Code, Codex, Cursor, Gemini CLI, OpenCode and GitHub Copilot. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 su"
+  },
+  {
+   "doc_id": "D019",
+   "url": "https://github.com/Azhi-ss/academic-figure-skills",
+   "score": 10.205,
+   "excerpt": "ADME_EN.md README_EN.md manifest.json manifest.json View all files Repository files navigation README Contributing MIT license More items Academic Figure Skills 简体中文 | English Academic paper figure skills for Claude Code, Cursor, Codex & Gemini CLI. AI 驱动的学术论文配图技能包：看材料 → 第一次出图前选定风格 → 设计并生图 → 对照原图检查。图交出去之后，会问你要不要把这张示意图做成可编辑 PPT。你同意之后， fig-pptx 才做：干净背景、一张完整的透明框架，文字是真文本框。不把图切成格子再拼回去。 是什么？ 3 个可独立安装的 agent skill。 fig-analyze 看仓库、论文、草稿和参考图。 fig-draw 定风格、写规格、生图、检查。交付后会问要不要做成可编辑 PPT，你同意之后 fig-pptx 才做。第一次出图若还没点名风格、也没有要跟随的参考图，会先展示 6 张预览并停下。「直接画」只跳过提示词展示，不代替选风格。三个画面是 classic-technical 、 pastel-airy-ui 、 illustrated-modular ； reference-led 是照着你给的参考图走，不会自动变成手绘风。互不相关的来源或互不相关的图可以分开做；一张图从设计画到检查仍由同一次流程做完。 3 skills · 3 core style profiles · native Codex rendering · reference-aware revision · Install: npx skills add Azhi-ss/academic-figure-skills -g --all 快速开始（30 秒） # 全局安装全部技能（推荐） npx skills add Azhi-ss/academic-figure-skills -g --all 然后对 agent 说： \"分析这个仓库再出图。还没定风格就先给我看预览，选定后再画，不用展示 prompt\" \"参考这篇论文 Figure 2 的画法重画我的框架；保留风格，不复制内容\" 先看有哪些 skill（不安装）： npx skills add Azhi-ss/academic-figure-skills -l 构造、诊断与修订画图提示词 直接调用 fig-draw ，不另建第二套 prompt 编译器： 你可以这样说 交付 “根据这些机制构造英文画图 prompt，先不要生图” 设计简报、完整 prompt、待核实项 “诊断这个 prompt 为什么容易画乱，不改文件” 问题位置、影响和最小修正建议 “颜色丰富一些，但节点、文字、连线不动，修改 prompt” 改动与保留清单、完整新 prompt “按照这个 prompt 直接画图，不用返回提示词” 校验后的内部 prompt、图片和逐版本审核 设计顺序是：读者要看懂什么 → 有证据的结构 → 选定风格或参考图 → 再定布局、锚点和文字 → 把每条边写死 → 出图"
+  },
+  {
+   "doc_id": "D021",
+   "url": "https://www.alphaxiv.org/zh/abs/2611.35517",
+   "score": 9.601,
+   "excerpt": "放能够保持不同尺度间的坍缩。 [p 4 ] Qwen3-MoE 验证损失（Muon-NSGD，TPP=20），采用四组参考学习率/权重衰减设置，模型规模为 0.43B 至 2.64B。原始曲线（上）经拟合进度偏移量归一化后（中）变得对齐；与不使用偏移量的情况（下）相比，对齐效果更好，且这一点在作者所述最优设置之外的其他设置中也成立。使用偏移量时，报告的偏差为 {4.2, 1.6, 0.31, 0.82}×10⁻⁵；偏移量为零时则为 {113, 82, 68, 91}×10⁻⁵。 [p 4 ] 预测拟合运行之外的结果 偏移量和共享轨迹根据拟合运行估计；终点定律的系数则利用中间检查点而非仅利用最终值拟合，因此较小规模的训练运行可以约束更大计算量下的预测。 [p 6 ] 此处的计算量为 C = 6 B N T C=6BNT C = 6 B N T ，其中 B B B 表示每次迭代的词元数， N N N 表示模型规模， T T T 表示训练迭代次数。 [p 1 ] 受控测试将参数量为 1.18B、1.58B、2.06B、2.64B 和 4.16B 的 Qwen3-MoE 模型用作拟合运行，并将 7B 模型的轨迹留出。沿该轨迹，预测验证损失与观测值的差异低于 0.5%，拟合得到的进度偏移量为 372。 [p 6 ] 偏移量确实重要：保留拟合的损失偏移量，但将进度偏移量设为零（Bergsma 等人的设置），平均误差为 0.71%。 [p 6 ] 这表明进度偏移量能改善这项预测，而非证明它单独解释了预测的准确性。 左：五个较小拟合运行的训练损失曲线。右：留出的 7B 运行，其中显示了训练观测值（蓝色圆点，噪声较大）、验证损失（红线）和预测值（黑色虚线）；预测值紧密追踪验证损失。 [p 6 ] MAI-Base-2 的结果将这一方法拓展到了约 130 倍计算量的外推。在 95 个检查点中，三个用于拟合，其余检查点（包括最终检查点）均留出；留出数据的最大相对偏差为 0.68%，平均偏差为 0.34%。 [p 10 ] 终点定律由 Microsoft AI 提供，而轨迹仅覆盖其计算量的最后约 80%。 [p 10 ] 一套方法，更多可观测量 该框架也应用于损失之外的指标：连续的 LAMBADA 困惑度、离散的 HellaSwag 准确率（通过拟合准确率的 logit，而非对原始准确率拟合幂律），以及模型、模块和矩阵层级的参数范数。 [p 8 ] 不同类型参数的范数轨迹各不相同，且 MoE 路由器是终点幂律拟合中的一个离群值。 [p 8 ] 多模态证据来自稠密型和分离 FFN 的 Transfusion 模型，活跃参数量为 1.5B 至 8B；其中总损失、文本损失、图像损失以及若干评估指标均出现坍缩。 [p 9 ] 这只是经过测试的一个模型系列（活跃参数的 TPP=100），采用特定架构和目标函数。通用方法要求固定 TPP、优化器和计划形状，并且模型规模足够大；此外还建议固定纵横比。 [p 16 ] 一种可迁移的形状 终点定律给出目的地；共享的归一化轨迹则提供一条可跨尺度复用的路径。因此，在同一匹配系列中，基于较小规模训练的拟合结果和少量早期检查点，就能推断后续训练的情况。这里的证据是对留出轨迹的预测准确性，而非已证明能节省词元、训练尝试次数或时间。 音频 0:00 --"
+  }
+ ]
+}

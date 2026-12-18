@@ -1,0 +1,51 @@
+{
+ "id": "B3036",
+ "query": "一个中国开发者在 GitHub 上开源了名为 MoneyPrinterTurbo 的视频生成工具。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:22:13+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GitHub - harry0703/MoneyPrinterTurbo: 利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow. · GitHub",
+   "url": "https://github.com/harry0703/MoneyPrinterTurbo?utm=ofox_ai",
+   "snippet": "# harry0703/MoneyPrinterTurbo"
+  },
+  {
+   "title": "GitHub - harry0703/MoneyPrinterTurbo: 利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow. · GitHub",
+   "url": "https://github.com/harry0703/MoneyPrinterTurbo",
+   "snippet": "# harry0703/MoneyPrinterTurbo"
+  },
+  {
+   "title": "MoneyPrinterTurbo 💸",
+   "url": "https://moneyprinterturbo.cc/",
+   "snippet": "# MoneyPrinterTurbo 💸"
+  },
+  {
+   "title": "GitHub - harry0703/MoneyPrinterTurbo: 利用AI大模型，一键生成高清短视频 Generate short videos with one click using AI LLM. · GitHub",
+   "url": "https://github.com/harry0703/MoneyPrinterTurbo?tab=readme-ov-file",
+   "snippet": "# harry0703/MoneyPrinterTurbo"
+  },
+  {
+   "title": "GitHub 热榜分享：MoneyPrinterTurbo 为什么冲到周榜第 2",
+   "url": "https://news.qiniu.com/archives/1787542937382",
+   "snippet": "> 发布日期：2026-08-24  "
+  },
+  {
+   "title": "每天一个开源项目#72 MoneyPrinterTurbo：10.7万星的AI短视频工厂MoneyPrinterTurb - 掘金",
+   "url": "https://juejin.cn/post/7675340767078957097",
+   "snippet": "# 每天一个开源项目#72 MoneyPrinterTurbo：10.7万星的AI短视频工厂"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/harry0703/MoneyPrinterTurbo?utm=ofox_ai",
+   "status": 200,
+   "text": "GitHub - harry0703/MoneyPrinterTurbo: 利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} harry0703 MoneyPrinterTurbo Repository navigation Code Issues 18 ( 18 ) Pull requests 87 ( 87 ) Actions Projects Security and quality Insights More items MoneyPrinterTurbo Public Notifications You must be signed in to change notification settings Fork 24.2k ( 24.2k ) Star 150k ( 150k ) You must be signed in to star a repository About 利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow. Topics ai-video-generator content-creation ffmpeg instagram-reels llm python short-video subtitles text-to-speech tiktok video-automation video-workflow workflow-automation youtube-shorts Resources Readme MIT license Security policy Security policy Activity Stars 149.5k stars Watchers 854 watching Forks 24.2k forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 1,348 Commits 1,348 Commits Folders and files Name Name Last commit message Last commit date .github .github app app desktop desktop docs docs resource resource scripts scripts test test webui webui .dock"
+  },
+  {
+   "url": "https://github.com/harry0703/MoneyPrinterTurbo",
+   "status": 200,
+   "text": "GitHub - harry0703/MoneyPrinterTurbo: 利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} harry0703 MoneyPrinterTurbo Repository navigation Code Issues 18 ( 18 ) Pull requests 87 ( 87 ) Actions Projects Security and quality Insights More items MoneyPrinterTurbo Public Notifications You must be signed in to change notification settings Fork 24.2k ( 24.2k ) Star 150k ( 150k ) You must be signed in to star a repository About 利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow. Topics ai-video-generator content-creation ffmpeg instagram-reels llm python short-video subtitles text-to-speech tiktok video-automation video-workflow workflow-automation youtube-shorts Resources Readme MIT license Security policy Security policy Activity Stars 149.5k stars Watchers 854 watching Forks 24.2k forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 1,348 Commits 1,348 Commits Folders and files Name Name Last commit message Last commit date .github .github app app desktop desktop docs docs resource resource scripts scripts test test webui webui .dock"
+  }
+ ]
+}

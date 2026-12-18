@@ -1,0 +1,25 @@
+{
+ "id": "G005",
+ "query": "该仓库目前约 23,907 Star。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D026",
+   "url": "https://gittrend.io/repo/yisubox/gamge",
+   "score": 20.052,
+   "excerpt": "yisubox/gamge — GitHub Star History & Stats | GitTrend Built something? Get a paid video reel about it on Instagram, YouTube and more. Promote your project → GitTrend Explore News Developers Topics Languages Best Rising Hidden Gems Insights ⌘K Promote your project Home / Curated List / yisubox/gamge Sponsored by Domain Tracker LinkPls - Instagram DM Automation yisubox / gamge 黄油网址整理 Curated List View on GitHub 2.9k Stars 171 Forks 1 Issues #22,512 Global rank 112 Days trending Overview Badges Star History Image Embed Share Stars on GitHub Momentum +1.0k stars · last 30 days 34 per day +188 best day · Dec 3 #22,512 across all languages Daily stars · last 30 days Nov 18 Dec 2 Dec 17 7 days + 445 64 a day · + 21 forks 30 days + 1.0k 34 a day · + 62 forks 90 days + 2.0k 23 a day · + 123 forks gamge gained 1.0k stars in the last 30 days, about 34 a day , and now has 2.9k . It is about 2 years old and has averaged roughly 1.6k stars a year. It ranks # 22,512 by stars across all repositories on GitTrend. It crossed 1.0k stars on Oct 12, 2026 and crossed 2.5k stars on Dec 13, 2026 . GitTrend daily lists Trending Record Trending today 112 days on trending #77 best · Dec 3, 2026 Jun 6, 2026 first appearance Today on the list today gamge has appeared on GitTrend's daily trending lists on 112 days since Jun 6, 2026, peaking at #77 on Dec 3, 2026. It is on the list today (exploding). Last 3"
+  },
+  {
+   "doc_id": "D003",
+   "url": "https://github.com/Oldcircle/geo-sleuth",
+   "score": 18.143,
+   "excerpt": "s Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} Oldcircle geo-sleuth Repository navigation Code Issues 7 ( 7 ) Pull requests 18 ( 18 ) Actions Projects Security and quality Insights More items geo-sleuth Public Notifications You must be signed in to change notification settings Fork 1k ( 1k ) Star 8.7k ( 8.7k ) You must be signed in to star a repository About An agent skill that finds where a photo was taken — OpenStreetMap geometry, elevation skylines, satellite imagery and street view — and shows its work. Works with Claude Code, Codex, Cursor, Gemini CLI, OpenCode and GitHub Copilot. Topics agent-skills ai-agents claude-code codex computer-vision cursor gemini-cli geoguessr geoint geolocation github-copilot image-geolocation opencode openstreetmap osint photo-geolocation reverse-image-search satellite-imagery Resources Readme MIT license Contributing Contributing Activity Stars 8.7k stars Watchers 23 watching Forks 1.0k forks Report repository main Branches Tags Go to file Code Open more ac"
+  },
+  {
+   "doc_id": "D036",
+   "url": "https://github.com/gyf2026/zhao-yang-mao",
+   "score": 11.779,
+   "excerpt": "不高于历史最低价 历史最优 ：明确标注\"历史低价 / 绝对值 / 新低\"且省得够（省 ≥50% 或单件 ≥100 元），或核对过历史价格曲线确认是最低 大幅让利 ：券后比常卖价省 ≥50%，且不靠凑单、拉人、开会员才成立 错价 / bug 价 ：标价与商品明显不符——罕见，但遇到必抓 凑单才省几十块的、纸巾零食小额捡漏的、券后 1–10 元的、票数 <20 的新爆料—— 一律不推 。 \"最佳\"要经得起追问 ：报的时候得说清比什么价最优（历史最低？全网最低？比常卖价低多少）、凭什么这么说（页面标注 / 历史价格曲线 / 台账里记的价）。 说不出比较基准的\"便宜\"，不算好价。 即使有好几条都过了门槛，也不是全推： 一轮最多 3 条、单品类最多 2 条 ，按「关注清单 > 确证最低价 > 错价 > 省额 > 新低标注 > 值率」排序，发布超过 12 小时的不进候选。这部分由 scripts/pick.py 执行，同输入必得同输出。 它扫的不是一个频道 很多人以为看「精选」就够了。实测不是： 精选只是全部好价的人工子集 。同一时刻对比，首页 65%、排行榜 78% 的条目在精选里根本找不到，商城页和海淘页更是 100% 不重合。 所以主力源是 faxian.smzdm.com （全部好价，默认最新、可翻页、可按品类筛），精选用来看值 / 不值票数做质量旁证，白菜、优惠券、海淘、商城页按需补。 盯着一个子集，等于漏掉三分之二。 定时巡检前，先满足这三个条件 开着定时任务却什么都没收到？九成是下面三条里断了一条。 任务不会报错，它会静默跳过。 1. 电脑不能关机、不能睡眠 一旦休眠，这一轮扫描就不会执行 ——睡眠时进程冻结、网络断开，浏览器和脚本都起不来，而且 不会醒来补跑 ，只是白白错过这一轮。不是\"晚点再扫\"，是这一轮直接没了。 系统 必做设置 macOS 插电源、别合盖（ 笔记本合盖默认必睡 ）；需要长时间守候可挂 caffeinate -dimsu Windows 电源计划「接通电源时进入睡眠」设为 从不 ；「关闭盖子时」设为 不采取任何操作 ；网卡电源管理里取消「允许计算机关闭此设备以节约电源」 2. 代理软件要保持运行 （Clash / v2rayN 等），否则 X、Slickdeals、DealMoon 全部拉不到；建议设开机自启。 3. 登录态会过期，但你的密码不经手 。登录是你在浏览器窗口里自己扫码/输验证码完成的；技能只在登录成功后导出 cookie 存在本机，下次用 cookie 免登。识别到登录墙会跳过本轮、不推半成品，并在下次成功运行时提醒你重新登录。 排班建议 ：每 2 小时一轮、只跑 08:00–23:00。好价通常几小时就被抢完，过密只增加风控风险；夜间没有新爆料。大促日可临时调到 1 小时。 但 不同源更新速度差很多，别用一个频率套所有站 ：什么值得买是分钟级、几小时抢光，2 小时合理；LINUX DO 是小时级，一天 2–3 次够；V2EX 优惠信息是 天级 （实测最新一条在 49 小时前），一天扫一次就行，拿 2 小时去轮纯属浪费，还白耗 API 限流额度。 连续 3 轮以上被跳过，说明是系统性问题（登录过期 / 代理挂了 / 浏览器被占），技能会主动提醒你，不会一直装死。 安装 不绑定任何客户端。 这个仓库就是一个「技能」"
+  }
+ ]
+}

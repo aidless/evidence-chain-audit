@@ -1,0 +1,51 @@
+{
+ "id": "G008",
+ "query": "TotalSegmentator 是一个开源项目。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T17:53:36+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GitHub - wasserth/TotalSegmentator: Tool for robust segmentation of >100 important anatomical structures in CT and MR images · GitHub",
+   "url": "https://github.com/wasserth/TotalSegmentator?tab=readme-ov-file",
+   "snippet": "# wasserth/TotalSegmentator"
+  },
+  {
+   "title": "TotalSegmentator · PyPI",
+   "url": "https://pypi.org/project/TotalSegmentator",
+   "snippet": "# TotalSegmentator 2.18.0"
+  },
+  {
+   "title": "TotalSegmentator MRI dataset: 1296 MRI images with segmentations for 50 anatomical regions | Zenodo",
+   "url": "https://zenodo.org/records/22688334",
+   "snippet": "Published September 10, 2026 | Version 3.0.0"
+  },
+  {
+   "title": "Awesome-Medical-Dataset/resources/TotalSegmentator.md at main · openmedlab/Awesome-Medical-Dataset · GitHub",
+   "url": "https://github.com/openmedlab/Awesome-Medical-Dataset/blob/main/resources/TotalSegmentator.md",
+   "snippet": "# openmedlab/Awesome-Medical-Dataset — resources/TotalSegmentator.md"
+  },
+  {
+   "title": "Releases · wasserth/TotalSegmentator · GitHub",
+   "url": "https://github.com/wasserth/TotalSegmentator/releases",
+   "snippet": "# Releases"
+  },
+  {
+   "title": "TotalSegmentator: CT and MRI segmentation via pip",
+   "url": "https://hysenlabs.com/en/projects/wasserth-totalsegmentator",
+   "snippet": "Open-source project"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/wasserth/TotalSegmentator?tab=readme-ov-file",
+   "status": 200,
+   "text": "GitHub - wasserth/TotalSegmentator: Tool for robust segmentation of >100 important anatomical structures in CT and MR images · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} wasserth TotalSegmentator Repository navigation Code Issues 78 ( 78 ) Pull requests 20 ( 20 ) Actions Projects Security and quality Insights More items TotalSegmentator Public Notifications You must be signed in to change notification settings Fork 528 ( 528 ) Star 3.3k ( 3.3k ) You must be signed in to star a repository About Tool for robust segmentation of >100 important anatomical structures in CT and MR images Resources Readme Apache-2.0 license Contributing Contributing Activity Stars 3.3k stars Watchers 39 watching Forks 528 forks Report repository master Branches Tags Go to file Code Open more actions menu Latest commit History 1,147 Commits 1,147 Commits Folders and files Name Name Last commit message Last commit date .github .github resources resources skills/ totalsegmentator skills/ totalsegmentator tests tests totalsegmentator totalsegmentator totalsegmentator_mcp totalsegmentator_mcp .dockerignore .dockerignore .gitignore .gitignore .pre-commit-config.yaml .pre-commit-config.yaml AGENTS.md AGENTS.md CHANGELOG.md CHANGELOG.md CONTRIBUTING.md CONTRIBUTING.md Dockerfile D"
+  },
+  {
+   "url": "https://pypi.org/project/TotalSegmentator",
+   "status": 200,
+   "text": "Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser."
+  }
+ ]
+}

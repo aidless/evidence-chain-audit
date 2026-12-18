@@ -1,0 +1,25 @@
+{
+ "id": "B3012",
+ "query": "每次创作都先看积分报价，再确认提交（不会直接扣点生成）。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D005",
+   "url": "https://github.com/ZSeven-W/craft-flow/blob/main/docs/FLOW_QUICKSTART.md",
+   "score": 31.084,
+   "excerpt": "编辑官网项目。 保持 Chrome 项目页选中。看到后台查收提示后即可关闭面板。默认从系统「下载」取回，也可选择 Chrome 实际使用的其他目录。系统若询问下载或文件访问权限，请自行确认。面板约每 6 秒检查一次进度，最多检查 30 分钟。插件会尝试把原图加入图层，把 MP4 加入时间线。 哪些功能另收费？ Google Flow 面板使用当前连接账号的积分。自动拆层、Omni API 和部分工作流使用另行配置的服务，按该服务计费。聊天里的视频工具不使用 Flow 积分。剪辑和导出可能需要 FFmpeg。 给短片配乐 · Mac 0.5.3 以下 Lyria 4 功能适用于 Mac 0.5.3。通过 Chrome 连接 Flow Music 是实验功能。 在左侧点 配音乐 打开 音轨工坊 ，任选一种方式。 Flow Music · 免 Key Mac 已在独立工程中实测一次音乐生成、取回和自动入轨。关闭面板后的查收仍待实测。音乐积分与图片、视频分开计算，单次扣点和出歌数量未知，余额可能延迟更新。 在 Flow Music 点 打开 Flow Music 。按官网提示登录，自行决定是否授权 Google One 权益。在制作人设置里选 Lyria 4 ，保持对话标签页选中、窗口未最小化。 确认 Antigravity 已有 Mac 辅助功能权限。回插件点 连接当前音乐对话 ，核对账号、模型和音乐积分余额。 写下配乐描述，点 准备官网草稿 。这一步只填写官网输入框。核对无误且接受未知扣点时，点 发送一次 · 扣点未知 。 等面板提示后台检查已启动再关闭。插件尝试下载唯一匹配的 MP3，在所选下载目录中最多用 60 秒匹配本次文件。空配乐轨会自动加入新曲。已有配乐时，新曲只存入 工程音轨 。 没收到时先检查原对话和所选下载目录。回原工程重新连接同一账号与对话，点 检查作品 。插件不会自动重发。 结束本机跟踪 只清除本机的待取回记录，不会取消官网任务。也可用 导入本地音乐 选择 MP3 或 WAV（最大 64 MiB）。 Lyria API · 单独计费 使用已开通付费服务的 Gemini API Key，选 Lyria 4 ，写下配乐风格，按需 添加器乐参考 ，再点生成。对显示 修改 · API 的音轨，可指定要改的时间段，生成新版本。每次生成或修改都单独计费。 选择配乐段落 若要切换配乐，试听后点 挂入时间线 。在 剪成片 里播放原曲，听到想用的段落时点 设为入点 ，再填 淡入淡出各（秒） 。 换一个 Gmail 先处理待取回的作品。点「切换账号」选择目标邮箱。可将两个账号的项目分别放在两个 Chrome 窗口，各自选中项目标签页，然后点「刷新列表」。 记住的项目若已关窗，点「在 Chrome 打开」，等插件重新核对账号。列表里没有目标账号时，点「添加账号」，在 Chrome 里切换或登录，再按首次连接的步骤连接项目。 切换后请核对邮箱和项目，重新查价。无法核实时，先在官网核对头像，再重新连接。切换 Flow 账号不会更改可选的 Craft Flow 个人资料或 API 设置。 排队太久或没收到作品 以下步骤适用于生图、生视频。配乐请用音轨工坊的 检查作品 。请先看原工程、官网项目和所选下载目录文件夹。 不要为了取回作品重复生成。 提交后 30 分钟内"
+  },
+  {
+   "doc_id": "D014",
+   "url": "https://github.com/harry0703/MoneyPrinterTurbo",
+   "score": 10.92,
+   "excerpt": "Dockerfile.gpu LICENSE LICENSE README-en.md README-en.md README-ja.md README-ja.md README.md README.md cli.py cli.py config.example.toml config.example.toml docker-compose.claude.yml docker-compose.claude.yml docker-compose.gpu.yml docker-compose.gpu.yml docker-compose.release.yml docker-compose.release.yml docker-compose.yml docker-compose.yml main.py main.py pyproject.toml pyproject.toml requirements-security.txt requirements-security.txt requirements.txt requirements.txt uv.lock uv.lock webui.bat webui.bat webui.sh webui.sh View all files Repository files navigation README MIT license Security More items MoneyPrinterTurbo 💸 一站式 AI 短视频生成工具 只需提供视频 主题 或 关键词 ，即可自动生成视频脚本、匹配素材、生成字幕和背景音乐，并合成高清短视频。 简体中文 | English | 日本語 | 版本发布 | 问题反馈 界面预览 🖥️ WebUI API 特别感谢 ❤️ 感谢 Kimi 赞助本项目！ Kimi K3.1 Pro 是 Moonshot AI 迄今能力最强的 3T 级开放权重模型，拥有原生视觉能力与 100 万 Token 上下文，在知识工作、推理和长周期任务中展现前沿性能。在 MoneyPrinterTurbo 中，K3.1 Pro 能直接驱动视频创作，不仅撰写视频文案，还会提炼素材搜索关键词、决定成片画面；对内容理解越准确，匹配到的素材就越贴题。 MoneyPrinterTurbo 用户专属优惠：新用户通过专属链接注册，首次成功充值可获充值金额 10% 的 API 额度。活动截至 2026 年 12 月 31 日。前往 Kimi 开放平台（ 中文站 ｜ Global ）体验 API。 火山引擎 感谢字节火山引擎赞助本项目！火山方舟 Agent/Coding Plan 国模套餐 首购 9.9 ，支持 GLM-5.3、Kimi-K3、DeepSeek、MiniMax、Doubao 等，注册免费领 2500w Token ，统一 API，适配编码与智能体开发。 立即前往 感谢 APIMart 赞助了本项目！APIMart 是专注 AI 图片/视频生成的低价 API 平台， GPT-Image-2 低至 $0.006/张，1 美元可出图 160+ 张 。 图片、视频一套异步 API 通吃，换模型不改代码 ；提交任务拿 ID，通过轮询或回调获取结果，支持万张级批量生成。按量付费、无月费，通过 此注册链接 注册即可"
+  },
+  {
+   "doc_id": "D021",
+   "url": "https://x.com/czzzzzzJ_/article/2122266042491642027",
+   "score": 8.793,
+   "excerpt": "哪一步、哪个平台出错，每一步都往飞书群里推一张卡片。同一条视频每个平台只传一次，已经到位的平台绝对不会再跑第二遍。 插件仓库： https://github.com/CzzzzzzJ/mdldm-maitian-publisher 四、国内平台的风险，我必须讲清楚 这一段大家一定要认真看。 国内平台对自动化发布管得是真的严，监管也重。所以我这套东西做的事情很有限，就是把你在本地整理好的内容，填到各个平台的发布页面，帮你把素材传上去。 也就是说，它只管上传素材。 所有内容的调整，包括最后点「发布」的那一下，全都要你自己手动来。 千万千万，不要为了图省事把它改成全自动。我这里最多就是给你一个快捷上传的办法，别的不碰。 在我这儿，X、YouTube 和我自己的知识站，麦田核对完定时会自己提交。B站、抖音、小红书、视频号这四家，它填好就停，状态就挂在「待你发布」，老老实实等我自己去点。 五、数据是怎么拿到的 分析页面这些数据怎么来的，我就不讲太细了。讲得太透，我怕平台针对，到时候大家都不好用。 简单说一句，它不是那种模拟点鼠标的 RPA。像小红书这种风控特别严的平台，我用的是最保守的办法，频率也压得很低。 真想细了解这一块的，可以来我的私域找我聊，或者来我的知识站，课程和每周直播里我会讲得更细一点。 https://www.mdldm.club/ai-course-promotion?utm_source=x&utm_medium=article&utm_campaign=maitian-open-39 六、它跑在什么上面 基础设施其实很简单。 一台常开的 Mac mini，里面开一个专用的 Chrome，各个平台都在这个浏览器里登录好。麦田本身不存任何密码。 成片放在 NAS 上，NAS 偶尔掉线，麦田会自己把它重新挂回来。通知走飞书群机器人，全是卡片，手机上看着也舒服。想在外面用手机看大屏，就开一个隧道，出门在外也能随时瞄一眼。 那没有常开的电脑，用云端行不行？其实也有办法，找一台带桌面的云服务器，一样能跑起来。但我自己不这么用：国内平台对登录环境很敏感，账号突然换了设备、换了 IP，很容易触发风控。所以登录平台、填发布页这部分，我建议还是放在你平时自己用的电脑和网络上。 七、开源了，怎么用起来 好，接下来就是大家最关心的部分。 开源的一共三块，配合着用： 发布 skill，给 Claude Code 这类 Agent 用，负责看片、写文案、生成发布工程 麦田发布助手，就是前面那个 Chrome 插件，负责在各平台里填。已经提交 Chrome 应用商店了，审核期间先从 GitHub 下载 麦田本体，负责调度、监管、数据和复盘 安装我尽量做成了一行。打开终端，把这句贴进去就行。 bash -c \"$(curl -fsSL https://raw.githubusercontent.com/CzzzzzzJ/mdldm-maitian/main/scripts/install.sh )\" 它会把麦田和插件下载到你电脑上，把发布 skill 接进 Claude Code，然后打开一个安装向导。向导问你几个问题：插件放在哪、视频放在哪、飞书机器人的地址是什么。问完它帮你生成配置、装好开机自启，再把各个平台打开，你挨个登录一次就好。 只想先看看长什么样，不想接任何"
+  }
+ ]
+}

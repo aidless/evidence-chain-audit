@@ -1,0 +1,57 @@
+{
+ "tweet_id": "2133394385912086794",
+ "screen": "OLDPANN",
+ "query": "Google 刚放出安全模型 Gemini Titanium，48 小时帮 5 组研究员挖出 100 多个零日漏洞，扫 Chromium 底层又翻出 140 个未知隐患 ....  卧槽。。。  能力越猛锁得越死，转身只给少数核心机构和获批关键基础设施团队开白名单，普通开发者连门都摸不到。  攻击者早拿 AI",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-18T09:22:17+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Google unveils Gemini Titanium cybersecurity AI model ",
+   "url": "http://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
+   "snippet": "VIDEO 3:08 03:08"
+  },
+  {
+   "title": "Google's Gemini Titanium finds Chrome bugs, but few can use it — AI Insiders",
+   "url": "https://aiinsiders.net/article/googles-gemini-titanium-finds-chrome-bugs-but-few-can-use-it",
+   "snippet": "THU, 17 DEC 2026"
+  },
+  {
+   "title": "Google limits its Gemini Titanium hacking model to vetted defenders",
+   "url": "http://thenextweb.com/news/google-gemini-titanium-cyber-model-fairwind-beacon",
+   "snippet": "# Google limits its Gemini Titanium hacking model to vetted defenders"
+  },
+  {
+   "title": "Google's Gemini Titanium cyber model: 100+ zero-days",
+   "url": "https://aivio.news/news/google-gemini-titanium-cyber-model-hundred-zero-days/",
+   "snippet": "December 16, 2026"
+  },
+  {
+   "title": "Google bars the public from Gemini Titanium and says testers found 100+ zero-days - MACCUS",
+   "url": "https://maccus.fr/en/google-gemini-titanium-cyber/",
+   "snippet": "News Security"
+  },
+  {
+   "title": "Google's Gemini Titanium found 140 unknown Chromium bugs · Littlewolf Labs News",
+   "url": "https://news.littlewolflabs.com/posts/2026-12-16-google-gemini-titanium",
+   "snippet": "News"
+  }
+ ],
+ "pages": [
+  {
+   "url": "http://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
+   "status": 200,
+   "text": "Google unveils Gemini Titanium cybersecurity AI model Skip Navigation Markets Pre-Markets U.S. Markets Europe Markets China Markets Asia Markets World Markets Currencies Prediction Markets Cryptocurrency Futures & Commodities Bonds Funds & ETFs Business Economy Finance Health & Science Media Real Estate Energy Climate Transportation Investigations Industrials Retail Wealth Sports Life Small Business Investing Personal Finance Fintech Financial Advisors Options Action ETF Street Buffett Archive Earnings Trader Talk Tech Cybersecurity AI Enterprise Internet Media Mobile Social Media CNBC Disruptor 50 Tech Guide Politics & Policy White House Policy Defense Congress Expanding Opportunity Europe Politics China Politics Asia Politics World Politics Video Latest Video Full Episodes Livestream Top Video Live Audio Europe TV Asia TV CNBC Podcasts CEO Interviews Digital Originals Watchlist Investing Club Trust Portfolio Analysis Trade Alerts Meeting Videos Homestretch Jim's Columns Education Subscribe PRO Pro News Josh Brown Mike Santoli Calls of the Day My Portfolio Livestream Full Episodes Stock Screener Market Forecast Options Investing Chart Investing Subscribe Livestream Menu Make It select USA INTL Livestream Search quotes, news & videos Livestream Watchlist SIGN IN Create free account Markets Business Investing Tech Politics & Policy Video Watchlist Investing Club PRO Livestream Menu Tech Google launches its most powerful cyber AI model as rival labs weigh hacking risks Published Wed, Dec 16 2026 11:00 AM EST Updated Wed, Dec 16 2026 11:39 AM EST MacKenzie Sigalos @KENZIESIGALOS WATCH LIVE Key Points Google's new Gemini Titanium model is built to find software vulnerabilities, test whether they can be exploited and write patches to fix them. Wiz, Google's largest-ever acquisition, used Titanium to find flaws in 10 hours that Google's general purpose model missed after more than 400 hours of scanning. The release comes as AI labs wrestle with how widely to distribute models that could help hackers as well as defenders. In this article GOOGL Follow your favorite stocks CREATE FREE ACCOUNT watch now VIDEO 4:24 04:24 Google debuts Gemini Titanium model for cybersecurity Squawk on the Street Alphabet on Wednesday launched Gemini Titanium, its most advanced artificial intelligence model for cybersecurity , and it's using Wiz — the security company it bought for $32 billion — to help get the technology to customers. Titanium is designed to find software vulnerabilities, test whether they can be exploited and write patches to fix them. Google DeepMind executives told CNBC the model won't be generally available. Instead, direct access will be limited to a small group of partners through Fairwind Beacon, a new tier of Google's cyber defense program with stricter vetting requirements and additional security controls. Wider enterprise access will come through products built on the model, including Wiz's Red Agent, an AI testing tool now in private preview. Goog"
+  },
+  {
+   "url": "https://aiinsiders.net/article/googles-gemini-titanium-finds-chrome-bugs-but-few-can-use-it",
+   "status": 200,
+   "text": "Google's Gemini Titanium finds Chrome bugs, but few can use it — AI Insiders . --> THU, 17 DEC 2026 Live · Daily AI brief from inside the industry 15:06:29 UTC Models Agents Tools Funding Policy Opinion Research Guides The Wire ◐ ⌕ Subscribe → ≡ CLOSE × Models Agents Tools Funding Policy Opinion The Wire Research Guides About Search Home / Models / Google's Gemini Titanium finds Chrome bugs, but … MODELS Google's Gemini Titanium finds Chrome bugs, but few can use it Google says its new cybersecurity model beat rival models on Chrome's code and Wiz's pentesting, yet access is limited to vetted partners, and every result is Google's own. AI Insiders Staff EDITED BY ALESSANDRO BENIGNI PUBLISHED DEC 17, 2026 3 MIN READ Follow on Google 6 MIN AGO Google has released Gemini Titanium, a cybersecurity model it says leads on cyber defense, and it is handing the model only to vetted partners. Raluca Ada Popa, a Distinguished Research Scientist at Google DeepMind, announced it on the Google blog on 16 December 2026. Every number below comes from that post, and Google ran or helped run the tests. The headline claim concerns Chrome. Google’s Chrome security team pointed Titanium at the Chromium codebase using CodeMender, Google’s automated agent for finding and patching vulnerabilities. Google says Titanium found five times as many verified vulnerabilities as competing models in its class, including 140 previously unknown ones. It also says Titanium wrote better patches than other leading models in more than 97 percent of cases. The post does not name the rival models. Partners report similar gains, again as described by Google. Wiz tested Titanium inside Red Agent, its AI penetration tester. Google says the model chained an overlooked route in a JavaScript file with a proxy allowlist bypass to reach cloud systems without authentication, going from first clue to full bypass in 15 minutes. By the post’s account, more than 370 earlier agent-hours had produced no critical findings on that target. Mandiant Consulting ran simulated exercises in an isolated environment. Google says Titanium reconstructed roughly 99 percent of one self-contained program exactly, down to each byte, where the previous Google cyber model managed less than 1 percent. On a custom 9-computer test network with 37 vulnerabilities, it reportedly reached every known privilege escalation path in under two hours, which Google compares to senior red-team benchmarks. Google also lists benchmark scores: 92.2 percent pass@1 on SEC-bench Pro, 63.5 percent on ExploitBench PLUS, and a 14.6 point gain over Gemini 4 Neon on penetration testing. Several of these are Google’s internal benchmarks, and the post offers no independent replication. The gain over its own earlier model is the cleanest comparison available. The access rules matter as much as the scores. Titanium sits in a new tier called Fairwind Beacon, part of Google’s Fairwind Program for trusted cyber defenders. Google says Beacon admits only"
+  },
+  {
+   "url": "http://thenextweb.com/news/google-gemini-titanium-cyber-model-fairwind-beacon",
+   "status": 200,
+   "text": "Google limits its Gemini Titanium hacking model to vetted defenders Skip to content Toggle Navigation News Events TNW Conference All Events Newsletters Advertise with us Jobs Contact --> News News News News Latest Deep tech Sustainability Ecosystems Data and security Fintech and ecommerce Future of work More Startups and technology Investors and funding Government and policy Corporates and innovation Artificial Intelligence Google limits its Gemini Titanium hacking model to vetted defenders Five outside testers used the cybersecurity model to report more than 100 zero-day flaws in 48 hours, Google says. December 16, 2026 - 6:15 pm GMT Add as a preferred source Read more TNW news Credit: Google Google has launched Gemini Titanium, a cybersecurity model that finds, exploits and patches software flaws, through a new vetted tier called Fairwind Beacon. Testers given 48 hours reported more than 100 zero-days, and Chrome’s team found 140 unknown bugs, Google says. It costs $6 per million input tokens and is not planned as a mainstream model. Google has released Gemini Titanium, an AI model built for cybersecurity work, but only to vetted defenders. It is available through Fairwind Beacon, a new and more tightly controlled tier of Google’s cyber defence programme, the company said on Wednesday . Beacon is open to approved critical infrastructure operators, allied governments, red teams and security researchers. Google has no current plans to make Titanium a mainstream Gemini model, 9to5Google reported. API access costs $6 per million input tokens and $30 per million output tokens. Google says Titanium can find software flaws, test whether they can be exploited and write patches. It is also the first Gemini model trained to take apart malware, run security operations and attack other AI systems to test them, the company said. Five outside researchers and research groups given 48 hours with the model found and reported more than 100 zero-day flaws on critical systems across the internet, Google said. The findings are going through responsible disclosure. Chrome’s security team used Titanium to find 140 new bugs in Chromium, according to Google. Its fixes beat those of other leading models in more than 97% of cases. On SEC-bench Pro, a test of finding real flaws, Google says Titanium scored 92.2%, up from 90.5% for Gemini 4 Neon . Wiz, the security firm Google bought for $32B, says Titanium went from a clue in a JavaScript file to unauthenticated cloud access in 15 minutes. More than 370 earlier agent-hours had found nothing critical. Partners testing it include CrowdStrike, Palo Alto Networks, SentinelOne, Zscaler, Fortinet and Snowflake. Titanium will reach CodeMender, Google’s bug-fixing agent, in the coming weeks. It will also power Red Agent , a Wiz tool that tests systems by attacking them. Google says its core safeguards against severe harms stay on. Its limits on hacking help can be loosened for approved testing. On Gray Swan’s prompt injection ben"
+  }
+ ]
+}

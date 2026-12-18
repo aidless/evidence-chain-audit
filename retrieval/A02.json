@@ -1,0 +1,25 @@
+{
+ "id": "A02",
+ "query": "open_solved_jepa 是「民间看图逆向」的第三方复现，不是孙俊涵官方代码。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D001",
+   "url": "https://github.com/vanwayplus/open_solved_jepa",
+   "score": 64.995,
+   "excerpt": " Name Last commit message Last commit date assets assets benchmarks benchmarks docs docs results results scripts scripts src src .gitignore .gitignore .nojekyll .nojekyll LICENSE LICENSE README.md README.md index.html index.html requirements.txt requirements.txt View all files Repository files navigation README MIT license More items open_solved_jepa Unofficial Reproduction & Empirical Audit of \"I Have Solved JEPA / Platonic INTACT\" (Zero-Template Centered CKA + Δz ) Important Unofficial Reproduction Disclaimer (非官方复现声明) : EN : This repository is NOT the original author's official code release and is unaffiliated with Junhan Sun ( @DavidSunok47 on X ). Following the viral Dec 13, 2026 X post ( \"I have completely solved JEPA. A new era—the multimodal era—is coming. I will open-source it.\" — see @DavidSunok47 and quote thread @HaoZhang623 ), for which official code/paper have not yet been published, this repository is strictly an independent community reproduction and stress-test version built with zero hand-written antonym templates on top of the author's prior open-source SADL / INTACT-JEPA primitives. 中文 ：本仓库 不是原作者官方开源版本 ，仅为 第三方独立复现与压力测试版本 。针对 X 热帖（ @DavidSunok47 与转述帖 @HaoZhang623 ），因官方尚未发布论文与代码，本项目基于作者过往开源的 SADL / INTACT-JEPA 组件与 零手写模板的纯居中 CKA + Cosine 物理位移 $\\Delta z$ 对齐 进行端到端重建与实测审计。 Contents / 目录 Spec-by-Spec Replication Table ( Leaked Original vs. Our V0 Reproduction ) Sta"
+  },
+  {
+   "doc_id": "D000",
+   "url": "https://jepasolved.com/",
+   "score": 18.96,
+   "excerpt": "Is JEPA Solved? Junhan Sun's Claim & Open-Source Status Skip to content Is JEPA Solved ? Status The claim Open source? JEPA vs LLM JEPA models Is JEPA Solved? Not yet, as far as the public record shows. On December 13, 2026, Zhejiang University PhD student Junhan Sun posted on X : “I’ve completely solved JEPA. A new era—the multimodal era—is coming. I will open-source it.” Since then, we have found no paper, code, model weights or independent reproduction tied to the claim. This page records the evidence, links every source and shows when we last checked. We don’t judge the claim. Not yet, as far as the public record shows. On Dec 13, 2026, Junhan Sun claimed he had “completely solved JEPA”; since then, no paper, code or independent replication tied to it has appeared. Last checked 1 hr ago Last updated 2026-12-16 Current status On December 13, 2026, Junhan Sun, a PhD student at Zhejiang University, posted on X that he had “completely solved JEPA” and would open-source it. Since then, the “solved JEPA” claim, also searched as “JEPA solved”, has drawn wide attention, and the open_solved_jepa repository on GitHub appeared the next day. As of our latest check (checked 1 hr ago ), we found no paper, code or model weights tied to the claim, and no independent reproduction of it. This site is an independent tracker: it records what is public and does not judge the claim. Advertisemen"
+  },
+  {
+   "doc_id": "D072",
+   "url": "https://github.com/ccch1mneyyy/dsh-Go",
+   "score": 10.623,
+   "excerpt": " AGENTS.md ASSETS.md ASSETS.md CLAUDE.md CLAUDE.md CONTRIBUTING.en.md CONTRIBUTING.en.md CONTRIBUTING.md CONTRIBUTING.md LICENSE LICENSE README.en.md README.en.md README.md README.md SECURITY.en.md SECURITY.en.md SECURITY.md SECURITY.md THIRD_PARTY_NOTICES.md THIRD_PARTY_NOTICES.md View all files Repository files navigation README Contributing AGPL-3.0 license Security More items 简体中文 · English DeepSeek Harness 的移动客户端，支持 Android · iOS · 鸿蒙（HarmonyOS） （ 使用指南 · 架构 ）。 Trendshift 全语言日榜 #1 · 2026-10-30 Deepy 和鲸娘，陪你干活 干活时敲代码，做完来个空翻，等你确认会举手。打开「App 外显示」，它们还会跟你到桌面。 互动动画： 淡定吃糖 下载 DSH Go Android、iOS、鸿蒙三端现已全部就绪！ 在 GitHub Releases 获取各平台安装包，Android 也可通过官网加速下载。 Android 提供 arm64 APK（支持应用内更新）；iOS（未签名 IPA）与鸿蒙（未签名 HAP）从 Releases 下载后自签安装。 第一次用请看 使用指南 （ 鸿蒙版 ），有问题欢迎来 论坛和 QQ 群 。 本机运行，也能遥控电脑 内置本机引擎，免 Root、免折腾。电脑上的 DSH，也能一键切过去接着用。 插话、打断，过程自动收好 回复中途也能插话，排队的消息随时「立即发送」。做完的过程折叠成一行。 原生界面，也有网页版 和官方网页版一键切换，停在同一段对话，下次打开还是你上次用的那个。 分享卡、对话回放和链接 回复一键做成分享卡。整段对话生成链接，对方在浏览器里回放，链接端到端加密。 横屏与平板 横屏手机和平板重新排版：侧栏常驻，内容居中，弹出键盘也不挤。 主题配色与桌面图标 六套主题色，也能跟随壁纸或自选颜色。四款桌面图标，三种功能图标风格。 中文，也说 English 全部界面支持英文，在设置里切换，默认跟随系统。 手机操控 看屏幕、帮你点，三档确认随你选，密码和支付等敏感操作默认交还给你。 可以做什么 DSH Go 是基于 DeepSeek Harness 构建的社区非官方移动客户端，完整支持 Android、iOS 与鸿蒙 （内置 DSH 0.3.0-rc.2 引擎；模型请求由你配置的提供方处理）。 本机运行与远程遥控 ：三端均内置本机引擎（Android 含 Ubuntu 环境，iOS / 鸿蒙支持可选 Linux），也可通过 SSH 或李国宝老师开发的 DSHarness Remote 随时切到电脑、服务器上的 DSH。 聊天、交互卡片与语音 ：支持多模型与第三方渠道、语音输入与语音通话、时间线任务干预、流式交互卡片（计算器/图表/表"
+  }
+ ]
+}

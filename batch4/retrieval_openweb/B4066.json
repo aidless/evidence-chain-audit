@@ -1,0 +1,51 @@
+{
+ "id": "B4066",
+ "query": "论文自报：在 400M–2B 参数规模上，Ark 与 Transformer 及混合模型的质量相当，同时比 Transformer 少约 90% 存储；64K 上下文下 2B 模型解码比 FlashAttention-4 快 3.8 倍。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-18T09:34:53+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Not Every Token Deserves Softmax",
+   "url": "https://arxiv.org/html/2612.06276v1",
+   "snippet": "The routing split governs cost: training combines a linear-time recurrent pass with pairwise attention over retained keys, while inference carries a fixed-size recurrent state plus the retained entries in the KV cache."
+  },
+  {
+   "title": " Ark Part-2: Results | Goomba Lab ",
+   "url": "https://goombalab.github.io/blog/2026/ark-part2",
+   "snippet": "# Ark Part-2: Results [Paper (arXiv)](https://arxiv.org/abs/2612.06276) · [Code (GitHub)](https://github.com/goombalab/ark)"
+  },
+  {
+   "title": "[2612.06276] Not Every Token Deserves Softmax - arXiv.org",
+   "url": "https://arxiv.org/abs/2612.06276",
+   "snippet": "> Abstract: Softmax and linear attention sit at opposite ends of a memory tradeoff because they compare tokens with different kernels. The former uses an exponential kernel and caches every token, growing memory linearly with length; the latter uses a linear kernel, which factorizes so that the past"
+  },
+  {
+   "title": "Not Every Token Deserves Softmax: Token-Level Attention Routing with Ark / 挑词留缓存，九成压成状态 | Alan Hou",
+   "url": "https://alanhou.org/blog/arxiv-not-every-token-deserves-softmax-ark",
+   "snippet": "and 1 layer hybrids (Section 5, Tables 1–6):"
+  },
+  {
+   "title": "LLMpedia: ask the LLM research literature",
+   "url": "https://llmpedia.ai/papers/2612.06276",
+   "snippet": "* At 64K context, the 2B model decoded 1\\.8 times faster than a GLA hybrid and 3\\.8 times faster than FlashAttention-4. Tests also showed that learned routing matters: at similar cache sizes, it scored 70–75% on a difficult retrieval task, while random or periodic retention stayed below 7% ."
+  },
+  {
+   "title": " Ark Part-1: Not Every Token Deserves Softmax | Goomba Lab ",
+   "url": "https://goombalab.github.io/blog/2026/ark-part1",
+   "snippet": "🚢 An ark can’t carry everything through the flood, so it has to choose what comes aboard. A language model reading a long context faces its own flood of tokens: caching every one makes memory grow with the context, while compressing all of them into a fixed-size state blurs the details it may later"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://arxiv.org/html/2612.06276v1",
+   "status": 200,
+   "text": "Not Every Token Deserves Softmax Skip to main content Report GitHub Issue × Title: Content selection saved. Describe the issue below: Description: Submit without GitHub Submit in GitHub Why HTML? Report Issue Back to Abstract Download PDF Contents Reading mode Colour theme Abstract 1 Introduction Contributions. 2 Background 2.1 Causal Attention Heads and KV groups. Temporal Decay. 2.2 Computing Causal Attention Softmax attention. Linear attention. 3 Attention Routing Kernels (Ark) 3.1 Token-Level Routing 3.2 Router Training Objective 3.3 Block Design Branch-specific query and key adapters. Per-branch query–key normalization. 4 Efficient Computation of Ark 4.1 Exponential Branch: Packed Attention 4.2 Linear Branch: Log-Space Chunkwise Recurrence 1. Local attention and chunk summaries. 2. State scan. 3. Query readout. 4.3 Merging the Branches 4.4 Decoding 4.5 Cost and Memory Prefill and training work. Decode memory accesses. 5 Empirical Validation Setup. Table conventions. 5.1 Quality–Memory Trade-off Recall across scales ( ). Synthetic long-context tasks ( and ). Document QA ( ). Language modeling ( ). Learned routing vs. inference-time eviction ( ). 5.2 Throughput Comparison 6 Design Ablations Linear feature map ( ). Projections, normalization, and convolution ( ). Positional information ( ). Sampled-query supervision ( ). Learned vs. content-agnostic routing ( ). 7 How Ark Uses Its Two Memories 7.1 Retrieval Needs the Exponential Kernel Retrieval needs the exponential kernel, but only for a few entries. Ark relies on both memories. 7.2 Retrieval Needs the Answer Tokens in the KV Cache 8 Related Work The Retrieval Problem of SSMs. Approximating Attention. Sparse Attention. Recurrent Memory Models. Recurrent and KV Memory Hybrids. KV-Cache Eviction. KV-Cache Reduction. 9 Conclusion Limitations and future directions. References A Experimental Details A.1 Training Recipe A.2 Evaluation Protocol RULER variants. Language-modeling and open-book QA tasks. A.3 Model Configurations A.4 Memory-Size Calculation Details Hybrid models. Fully recurrent baselines. A.5 Training-Free KV Eviction Baselines A.6 Details for Answer-Token Rerouting A.7 Throughput Benchmark B Additional Evaluation & Ablation Tables B.1 Additional Evaluation Tables B.2 Additional Ablation Details Number of sampled query positions. Block architecture. C Extended Implementation Details C.1 Exponential Branch: Packed Causal Attention Mathematical formulation. Implementation. Forgetting matrix. C.2 Linear Branch: Log-Space Chunkwise Recurrence Mathematical formulation. No metadata. Forgetting matrix. Implementation. C.3 Branch Combination C.4 Packed Softmax Prefill Algorithms C.5 Log-Space Linear Prefill Algorithms C.6 Log-Space Decode Algorithms KV-cache append and exponential-branch attention. Merging the branches. C.7 Decode Memory-Access Model License: CC BY 4.0 arXiv:2612.06276v1 [cs.LG] 03 Dec 2026 Not Every Token Deserves Softmax Aviv Bick 1,3 Arshia Afzal 2 Roger Waleffe 3 Aakash La"
+  },
+  {
+   "url": "https://goombalab.github.io/blog/2026/ark-part2",
+   "status": 200,
+   "text": "Ark Part-2: Results | Goomba Lab Goomba Lab Toggle navigation people blog repositories Ark Part-2: Results Contents Setup Language Modeling Recall with Less Memory Learning What to Keep Ablations How many teacher queries? Architecture choices How Ark Uses Its Two Memories What Does the Router Keep? Up Next Paper (arXiv) · Code (GitHub) Ark Series — ← Part 1: Not Every Token Deserves Softmax | Part 2: Results | Part 3: Kernels and Systems → In Part 1 we built Ark: a single block in which a learned router sends each entry (one token, in one KV group, of one layer) either to a KV cache read with the exponential kernel, or to a fixed-size recurrent state read with the linear kernel. Ark retains only about 10% of entries in the KV cache, so the central question is simple: Does storing so little cost quality? Short answer: not much. At every scale from 400M to 2B, Ark is competitive with Transformers and with strong hybrids on recall while storing about a tenth of a Transformer’s memory and 25–53% less than the hybrids. Setup We train Ark at ~400M, ~800M and ~2B parameters (on 15B, 32B and 200B tokens), keeping about 10% of entries in the KV cache. We compare it with Transformers (RoPE and FoX at every scale, NoPE at 2B, and MLA at 400M and 800M) and with hybrids that interleave NoPE softmax layers with GLA or Gated DeltaNet (GDN) layers, where \\(1{:}x\\) means one softmax block per \\(x\\) recurrent blocks. Memory is counted as stored elements, recurrent state plus KV cache, at 8K context, so very different architectures share one axis. Language Modeling Before recall, the basics. On zero-shot language-modeling and commonsense benchmarks at 2B, Ark averages 53.4 on the five commonsense tasks (PIQA, HellaSwag, WinoGrande, ARC-e, ARC-c), inside the range of both the Transformers (49.7–53.9) and the hybrids (51.5–54.4). The clearest gap is LAMBADA, which predicts the last word of a passage from its context: Ark reaches a perplexity of 11.1 and an accuracy of 51.3, against 9.4 and 54.5 for the RoPE Transformer. Recall with Less Memory Single-fact recall. We start at all three scales: extracting a value from a document (SWDE, FDA), answering reading-comprehension questions (SQuAD), and finding a needle in a haystack at 2K–8K context (NIAH-1 to NIAH-3, the hardest with a UUID as the needle). Ark keeps pace with the best hybrids while storing 25–53% less. At 2B it ties GDN 1:6 on FDA (79.5 each) and leads on SQuAD (51.9 vs. 50.4), but trails on SWDE (78.0 vs. 81.2); at 800M it beats GDN 1:6 on all three. It is also the model to beat on the hardest needle, a UUID hidden at 4K context: at both 400M and 800M Ark finds it best, while several baselines collapse. Ark’s main gap is on long-context needles. At 2B it trails GDN 1:6 on the UUID needle at every length (92.2 / 88.4 / 71.4 vs. 100 / 99.2 / 94.0 at 2K / 4K / 8K), and at 800M the 8K gaps are larger (NIAH-2: 17.8 vs. 81.6; NIAH-3: 10.2 vs. 39.2). Our hypothesis, which we have not tested, is that the recurrence"
+  }
+ ]
+}

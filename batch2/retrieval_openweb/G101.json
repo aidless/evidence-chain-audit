@@ -1,0 +1,51 @@
+{
+ "id": "G101",
+ "query": "GitHub 上有一个开源 skill 叫 zhao-yang-mao。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T18:04:20+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GitHub - wwwaapplleecu-source/mao-skill: “如果是毛主席的话，他会怎么做呢？“ · GitHub",
+   "url": "https://github.com/wwwaapplleecu-source/mao-skill",
+   "snippet": "# wwwaapplleecu-source/mao-skill"
+  },
+  {
+   "title": "GitHub - whishi47/yangmou-skill: 阳谋师 Skill · Agent skill for turning open-board strategy into a visual, transferable case atlas: 88 sourced cases, bilingual gallery, and user workflows. · GitHub",
+   "url": "https://github.com/whishi47/yangmou-skill",
+   "snippet": "# whishi47/yangmou-skill"
+  },
+  {
+   "title": "GitHub - accesaver-byte/ai-yangmao: 收录可核实的 AI 免费额度与福利：每条都追到官方出处，附原文、截止时间和领取条件。 · GitHub",
+   "url": "https://github.com/accesaver-byte/ai-yangmao",
+   "snippet": "# accesaver-byte/ai-yangmao"
+  },
+  {
+   "title": "GitHub - tocekuma/maoxuan-skill: 毛选思维操作系统 — AI Skill for Cursor & Claude Code · GitHub",
+   "url": "https://github.com/tocekuma/maoxuan-skill",
+   "snippet": "# tocekuma/maoxuan-skill"
+  },
+  {
+   "title": "GitHub 可用 Skills 一览 | PhoenixM",
+   "url": "https://lifengming.cn/pages/github-skills-list",
+   "snippet": "[GitHub (opens new window)](https://github.com/fengmingli)"
+  },
+  {
+   "title": "GitHub - kangarooking/mao-selected-works-skill: An AI skill pack distilling Selected Works of Mao Zedong into reusable cognition, strategy, organization, and execution modules. · GitHub",
+   "url": "https://github.com/kangarooking/mao-selected-works-skill",
+   "snippet": "# kangarooking/mao-selected-works-skill"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/wwwaapplleecu-source/mao-skill",
+   "status": 200,
+   "text": "GitHub - wwwaapplleecu-source/mao-skill: “如果是毛主席的话，他会怎么做呢？“ · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} wwwaapplleecu-source mao-skill Repository navigation Code Issues Pull requests Discussions Actions Projects Security and quality Insights More items mao-skill Public Notifications You must be signed in to change notification settings Fork 8 ( 8 ) Star 113 ( 113 ) You must be signed in to star a repository About “如果是毛主席的话，他会怎么做呢？“ Topics agent ai claudecode openclaw skills workflow Resources Readme MIT license Contributing Contributing Activity Stars 113 stars Watchers 0 watching Forks 8 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 45 Commits 45 Commits Folders and files Name Name Last commit message Last commit date colleagues/ mao colleagues/ mao data data docs docs internal internal knowledge knowledge prompts prompts tools tools .gitignore .gitignore CHANGELOG.md CHANGELOG.md CONTRIBUTING.md CONTRIBUTING.md LICENSE LICENSE README.de.md README.de.md README.en.md README.en.md README.es.md README.es.md README.ja.md README.ja.md README.ko.md README.ko.md README.md README.md SKILL.md SKILL.md mao_skill.py mao_skill.py requirements.txt requirements.txt View all files Repository files naviga"
+  },
+  {
+   "url": "https://github.com/whishi47/yangmou-skill",
+   "status": 200,
+   "text": "GitHub - whishi47/yangmou-skill: 阳谋师 Skill · Agent skill for turning open-board strategy into a visual, transferable case atlas: 88 sourced cases, bilingual gallery, and user workflows. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} whishi47 yangmou-skill Repository navigation Code Issues Pull requests Actions Projects Security and quality Insights More items yangmou-skill Public Notifications You must be signed in to change notification settings Fork 0 ( 0 ) Star 3 ( 3 ) You must be signed in to star a repository About 阳谋师 Skill · Agent skill for turning open-board strategy into a visual, transferable case atlas: 88 sourced cases, bilingual gallery, and user workflows. whishi47.github.io/yangmou-skill/ Topics agent-skills bilingual business-strategy case-gallery docs open-strategy skill strategy visualization yangmou Resources Readme MIT license Activity Stars 3 stars Watchers 0 watching Forks 0 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 89 Commits 89 Commits Folders and files Name Name Last commit message Last commit date docs docs images images references references scripts scripts LICENSE LICENSE README.en.md README.en.md README.md README.md README.zh-CN.md README.zh-CN.md README_EN.md "
+  }
+ ]
+}

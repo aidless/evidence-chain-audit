@@ -1,0 +1,25 @@
+{
+ "id": "A17",
+ "query": "109M 小模型用少 42 倍数据、650 倍小参数打败 72B 巨模型。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D011",
+   "url": "https://github.com/galilai-group/prh-proof",
+   "score": 68.437,
+   "excerpt": " world state ( good views : two captions of one image, two photos of one scene). The theorem holds for any modality and any number of them. When the positives are corruptions of one observation ( bad views : masked spans, crops), alignment is bounded by how much the modalities' positive-pair kernels differ; next-token prediction is such a bad-view JEPA. Captions by a captioner for which no network was ever trained on an image–caption pair: frozen DINOv2 and DINOv3 image encoders, one rotation, and a language model fine-tuned on text alone, with a new caption each time the scene changes ( try it on your own photos and videos ). Videos from Wikimedia Commons, public domain or CC0. This repository holds the theory as executable checks, every training run (all on stable-pretraining ), the evaluation, and an image and video captioner for which no network is ever trained on an image–caption pair. Results Good views vs next-token prediction, same 109M encoder and corpus the same alignment with DINOv2 with 42× fewer samples (21.6M against 900M) 109M text JEPA on the alt-texts and LLaVA recaptions of 940M web images, the PRH paper's own benchmark (WIT-1024) .184 with DINOv2-B (three seeds; a fourth seed at twice the SIGReg weight reaches .121, see the paper), above every language model we tested up to 72B (Qwen2.5-72B .154, Llama-3-70B .151) and CLIP's text encoder (.124) Same encoder a"
+  },
+  {
+   "doc_id": "D010",
+   "url": "https://arxiv.org/abs/2610.39302",
+   "score": 38.132,
+   "excerpt": "dels trained on different modalities converge to the same representation of the world is central to AI. The Platonic Representation Hypothesis (PRH) conjectures that they do as they scale, but without a proof it offers neither a guarantee nor a recipe. We turn the hypothesis into a theorem. First, we prove a \\emph{Platonic Representation Theorem}: Joint-Embedding Predictive Architectures (JEPAs) trained separately on any number of modalities learn the same representation up to one rotation whenever their positive pairs are two observations of one scene--\\emph{good views}--and their misalignment is bounded otherwise. Second, we show that next-token prediction is a JEPA with \\emph{bad views}, parts of a single document, which explains why language models align with vision only through scale. Third, we validate the theory from 145k captions to the texts of 940M web images, and uncover a scaling law of alignment that predicts unseen runs within seed noise. Good views need 42 times fewer training samples than next-token prediction on the same corpus to reach the same alignment, and a 109M-parameter text JEPA aligns with DINOv2 and CLIP's image encoders better than every language model we evaluated, up to 72B parameters, and than CLIP's text encoder: next-token prediction is a remarkably inefficient route to platonic representations. As a showcase, one rotation turns separately train"
+  },
+  {
+   "doc_id": "D023",
+   "url": "https://www.leiphone.com/category/academic/BXjWOUI66AzwatGz.html",
+   "score": 15.012,
+   "excerpt": "国立大学助理教授、NVIDIA研究科学家Jiafei Duan提出“Physical Turing Test”（物理图灵测试）。在他看来， 如果AI控制机器人足够自然，让人分不清是AI还是人在远程操控，就算达到了这个标准。 Skydive第一次让他有了这种感觉。 加州大学伯克利分校博士生薛浩儒等人发布ROMA及首个模型Ora。他们提到，Skydive让自回归模型实时操作电脑成为现实，而团队过去一年的工作，就是把类似能力带进物理世界。Ora把推理Token和机器人动作Token放进同一序列，支持以30Hz输出动作。 不过，模型响应快只是控制链路中的一环。机器人公司Dexmate联合创始人兼CTO秦誉哲提醒，如果摄像头画面和机器人关节状态差10毫秒，在机械臂每秒移动1米时，就可能产生约1厘米的位置偏差。 模型算得快，传感器信息和动作执行还得准确同步。 关于Skydive全双工交互背后的实现方式，RobotWorld项目开发者Greg Hu提出一个技术猜想。 他认为，Skydive可能采用 Single Model + Multiple Streams架构。 外部视频和音频流持续输入，新的观察片段不断加入模型正在生成的Token序列。他把这种方式概括为 “宏观并行，微观串行” 。 一位做机械臂和人形机器人研发的开发者向我们介绍，团队已经采用大模型调度原子技能的Agent架构。他认为，目前机器人系统的主要延迟来自感知和决策，Skydive也让团队考虑优化现有框架。 从这些讨论看，实时交互要迁移到机器人，需要同时解决 模型速度、动作输出频率、传感器同步和系统调度 。 ▎ 第三，通用大模型会取代VLA、WAM吗？ 再往下，争论的焦点变成机器人到底该由通用大模型来操作，还是继续依赖 VLA、WAM。 Agility Robotics首席AI科学家Chris Paxton看好Skydive展现的 通用 3D 推理模型价值 ，认为它有望降低机器人开发门槛，尤其是抓取、放置等任务。 德国达姆施塔特工业大学教授 Georgia Chalvatzaki，主要研究机器人学习、感知与操作。她强调， 电脑操作与真实机器人控制不能简单等同 ，后者还涉及物理动力学、接触关系和动作反馈。 加州大学伯克利分校教授 Pieter Abbeel，长期研究机器人学习与强化学习，也是机器人公司Covariant联合创始人。他的看法是，将Agent与VLA划分为两条对立路线过于粗略。感知、推理和动作可以成为同一模型中的原生能力，通过文本、图像和动作Token统一表示，同时 利用大模型的基础设施和多模态推理能力 。 国内小红书上的讨论进一步触及技术路线的差异。 一篇讨论VLA、WAM与RUA路线之争的长文提到，两类技术的核心分歧在于模型结构和数据规模。VLA、WAM更重视模型结构设计，希望用较少数据获得动作能力，通用大模型路线更依赖参数规模和训练数据。作者还指出，机器人需要的触觉和力反馈能力，很难仅靠文本、视频数据获得，目前相关数据和传感器仍不成熟。 格灵深瞳算法研究院负责人冯子勇向我们表示， VLA未来可能成为通用大模型调用的一种技能 。对于单一、重复的任务，专用VLA仍有优势，通用Agent负责整体任务理解和决策。 Zeno AI合伙人谢宇森告诉我们，V LA和世界模型在复杂场景中的操作精度、成"
+  }
+ ]
+}

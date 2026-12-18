@@ -1,0 +1,51 @@
+{
+ "id": "B02",
+ "query": "π₁ 物理任务碾压了 Fable 5.2、GPT-6.2 Astra。",
+ "engine": "exa",
+ "retrieved_at": "2026-12-17T14:15:56+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "震惊！Physical Intelligence 刚发布新一代机器人模型 π₁，长程干活直接从 39 秒暴涨到 7 分钟！ 同场评测下，GPT-6.2 Astra 只能撑 32 秒、Fable 5.2 只有 20 秒，π₁ 直接把长程自主任务拉到接近 7 分钟，每小时成功次数干… · DSH HOT",
+   "url": "https://dshhot.com/items/xfpm93fdzx3xyn33prr0uvojf",
+   "snippet": "震惊！Physical Intelligence 刚发布新一代机器人模型 π₁，长程干活直接从 39 秒暴涨到 7 分钟！ 同场评测下，GPT-6.2 Astra 只能撑 32 秒、Fable 5.2 只有 20 秒，π₁ 直接把长程自主任务拉到接近 7 分钟，每小时成功次数干… · DSH HOT 震惊！Physical Intelligence 刚发布新一代机器人模型 π₁，长程干活直接从 39 秒暴涨到 7 分钟！ 同场评测下，GPT-6.2 Astra 只能撑 32 秒、Fable 5.2 只有 20 秒，π₁ 直接把长程自主任务拉到接近 7 分钟，每小时成功次数干… ## 来源"
+  },
+  {
+   "title": "GPT-6.2 Astra登顶AA-Robotics榜，Codex控臂通过6/8物理任务 · 新闻 | 具身开发者社区",
+   "url": "https://robotics.hellobike.com/news/2026-11-18-gpt-6-2-astra-is-the-new-leader-in-aa-robotics-v0-1-scoring-79-up-10-points-on-g",
+   "snippet": "GPT-6.2 Astra在AA-Robotics v0.1评测中以79分登顶，较前代提升10分。该模型通过Codex控制真实机械臂完成8项物理任务中的6项，验证了大模型在具身操作场景的代码生成与执行能力。 > 本文由 AI 根据公开内容整理，可能有误，请以原文为准： GPT-6.2 Astra is the new leader in AA-Robotics v0.1, scoring 79, up 10 points on GPT-6 Astra and ahead of GPT-6.2 Sol (78), Claude Fable ...（X：Artificial Analysis (@"
+  },
+  {
+   "title": "GPT-6.2 Astra takes first place on DROID: Everyday tasks — Positronic Robotics",
+   "url": "https://positronic.ro/gpt-6-2-astra-first-on-droid",
+   "snippet": "← Blog • Wed 02 December 2026 • Dmitry Matov  # GPT-6.2 Astra takes first place on DROID: Everyday tasks ### TL;DR"
+  },
+  {
+   "title": "GPT-6 Astra只改14.4%，留給中國具身智能的時間不多了 | 科技 | 鉅亨號 | Anue鉅亨",
+   "url": "https://hao.cnyes.com/post/268751",
+   "snippet": "RexAA 2026/09/19 9月12日，一份三十頁的技術報告掛上github平台，標題起得很直白——《GPT-6 Astra 作為具身策略》。"
+  },
+  {
+   "title": "OpenAI印证了梁文锋的“预言”-虎嗅网",
+   "url": "https://www.huxiu.com/article/4906918.html",
+   "snippet": "2026-11-19 21:07 字母AI 本文来自微信公众号：字母AI，作者：薛亚萍，编辑：苗正，题图来自：AI生成"
+  },
+  {
+   "title": "OpenAI解散独立机器人团队，通用模型直驱机械臂登顶评测 · 读懂AI时代",
+   "url": "https://www.readaitime.com/news/2026-11-19/2p99214q",
+   "snippet": "据AA-Robotics v0.1榜单，GPT-6.2 Astra得79分、完成8项物理任务中的6项，GPT-6.2 Sol得78分。 来源:虎嗅· 2026-11-19 21:07 北京·#模型#应用 字号 A A A A 据独立评测机构 Artificial Analysis发布的 AA-Robotics v0.1榜单，OpenAI的 GPT-6.2 Astra在真实机械臂测试中得分 79，完成 8项物理任务中的6项；能力相对较弱的 GPT-6.2 Sol也得到 78分。测试全程采用零样本设定，模型不允许进行专项训练，以写代码的方式直接控制一台 6轴机械臂移动真实物体。此外，独立评测机构 "
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://dshhot.com/items/xfpm93fdzx3xyn33prr0uvojf",
+   "status": 200,
+   "text": "[truncated to 8000 characters]"
+  },
+  {
+   "url": "https://robotics.hellobike.com/news/2026-11-18-gpt-6-2-astra-is-the-new-leader-in-aa-robotics-v0-1-scoring-79-up-10-points-on-g",
+   "status": 200,
+   "text": "GPT-6.2 Astra登顶AA-Robotics榜，Codex控臂通过6/8物理任务 · 新闻 | 具身开发者社区 Skip to content 具身开发者社区 搜索 K Main Navigation 解读与情报 专题与路线 机型与供应链 开发者 Hub 榜单与评测 场景与产业 周报 + 投稿/纠错 简体中文 English <button type=\"button\" class=\"button\" aria-haspopup=\"true\" aria-expan [truncated to 8000 characters]"
+  }
+ ]
+}

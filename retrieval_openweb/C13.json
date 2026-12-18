@@ -1,0 +1,51 @@
+{
+ "id": "C13",
+ "query": "漏洞修复的速度可能已经赶不上漏洞利用的速度，补丁还没写完，利用已经开始大规模自动化。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T14:21:04+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "AI is finding software flaws faster than defenders can patch them: what one week in December shows",
+   "url": "https://aisecuritytimes.com/cybersecurity/ai-finding-flaws-faster-than-patching-december-2026",
+   "snippet": "[Cybersecurity](https://aisecuritytimes.com/cybersecurity) Analysis"
+  },
+  {
+   "title": "Patching Vulnerabilities Is Easier Said Than Done After The Rollout of Anthropic's Mythos | IBTimes",
+   "url": "http://www.ibtimes.com/ai-assisted-hackers-exploit-vulnerabilities-faster-3810864",
+   "snippet": "# Patching Vulnerabilities Is Easier Said Than Done After The Rollout of Anthropic’s Mythos"
+  },
+  {
+   "title": "Patchpocalypse: humans can't fix bugs as fast as AI finds them | The Strategist",
+   "url": "https://www.aspistrategist.org.au/patchpocalypse-humans-cant-fix-bugs-as-fast-as-ai-finds-them",
+   "snippet": "Patching is hard – how do you fix the dodgy part of a network you don’t fully understand without breaking some other part? It’s like repairing an aeroplane mid-air – there’s a good chance you’ll crash it. And until AI can patch vulnerabilities as quickly as it can find them, much of the patching wil"
+  },
+  {
+   "title": "The Outages Are Just Getting Started | WIRED",
+   "url": "https://www.wired.com/story/brace-yourself-for-years-of-outage-chaos",
+   "snippet": "Attackers are then using AI tools to exploit those vulnerabilities faster, which puts more pressure than ever on organizations to quickly patch their systems. This leaves often under-resourced IT teams scrambling to evaluate a massive number of patches and push the updates to systems on which countl"
+  },
+  {
+   "title": "How fast are new vulnerabilities exploited after a patch? Patched Tuesday, attacked Wednesday - Two Minute Warning",
+   "url": "https://2mw.io/research/patch-to-exploit",
+   "snippet": "Numbers as of **2026-12-13** (UTC). Data: [`patch-to-exploit.csv`](https://2mw.io/research/patch-to-exploit.csv) (one row per year) and [`patch-to-exploit.json`](https://2mw.io/research/patch-to-exploit.json) (every figure on this page, with the query behind it). Method: [below](#method) ."
+  },
+  {
+   "title": "Published vulnerabilities doubled in 2026 and the clock barely moved | José Ramón Palanco",
+   "url": "https://www.jpalanco.com/en/2026-12-01-cve-disclosure-doubled-clock-unchanged",
+   "snippet": "# Published vulnerabilities doubled in 2026 and the clock barely moved"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://aisecuritytimes.com/cybersecurity/ai-finding-flaws-faster-than-patching-december-2026",
+   "status": 200,
+   "text": "AI is finding software flaws faster than defenders can patch them: what one week in December shows Skip to content AI & security news Search AI Security Times Latest AI Cybersecurity Tech Guides Analysis Vulnerabilities AI Agents Wednesday , December 16, 2026 Advertisement Advertisement Home › Cybersecurity › Faster flaws, slower patches Cybersecurity Analysis AI is finding software flaws faster than defenders can patch them: what one week in December shows In one week, an AI-found IIS flaw went from fix to thousands of hacked servers, and an open-weight model matched a frontier model at hacking. Here is what the evidence shows, and what it does not. AS By AI Security Times · Newsroom Published Dec 10, 2026, 05:49 UTC · 4 min read Share LinkedIn X Email Copy link Illustration: AI Security Times On Dec 2, a researcher reported a flaw in Microsoft’s IIS web server and ASP.NET Framework that their team had found with the help of OpenAI’s models. Microsoft fixed it on Dec 8. Within hours, attackers were using it, and by 02:30 UTC on Dec 10 one security company alone had seen 2,261 hacked hosts. The same week, a UK government lab reported that a freely downloadable AI model now hacks as well as a closed frontier model from June. Short answer: this week’s evidence points one way. AI is helping both researchers and attackers find flaws faster, the time between a fix and its use in attacks is now measured in hours for the most attractive bugs, and the volume of fixes is growing faster than most organizations can install them. But not every measure has moved yet, and the noise from AI-generated reports is real. From report to mass exploitation in eight days The NemesIIS flaw, CVE-2026-142748 , shows the new timeline in one table. “Adam Kues of Searchlight Cyber reported it to Microsoft on December 2, and Microsoft shipped the fix on December 8,” Huntress writes. The NemesIIS timeline, from the researchers’ and agencies’ own reports When (UTC) What happened Dec 2 Flaw reported to Microsoft Dec 8 Microsoft releases the .NET Framework fix Dec 8, 23:22 Wiz sees the first exploitation attempts Dec 9 CISA adds the flaw to its Known Exploited Vulnerabilities catalog, with a deadline of Dec 12 Dec 9, 21:00 Huntress counts more than 1,579 affected servers in about 1,437 organizations Dec 10, 02:30 Huntress: 2,261 hosts affected “The first exploitation attempts we observed began at 23:22 UTC on December 8, within hours of disclosure,” Wiz says. Palo Alto Networks’ Unit 42 reports the same: “Palo Alto Networks detected exploitation attempts in-the-wild within hours of public disclosure.” The pool of targets was large: in the week before the patch, Unit 42 counted “more than 1.2 million internet-exposed ASP.NET instances” on an affected .NET Framework line. Our report on the exploitation has the details and what to do . NemesIIS was not alone. On Dec 9, CISA added six actively exploited flaws to its catalog, including a Cisco email gateway flaw that gives attackers r"
+  },
+  {
+   "url": "http://www.ibtimes.com/ai-assisted-hackers-exploit-vulnerabilities-faster-3810864",
+   "status": 200,
+   "text": "Patching Vulnerabilities Is Easier Said Than Done After The Rollout of Anthropic's Mythos | IBTimes INTERNATIONAL BUSINESS TIMES NEWSLETTER SIGNUP My account Log Out Dec 17, 12:53 AM EST U.S. World Politics Economy & Markets Business Crypto Technology Opinion Deals & Reviews NEWSLETTER My account Log Out US Edition U.S. World Politics Economy & Markets Business Crypto Technology Opinion Deals & Reviews Listings & More Spotlight Glossary SMB Forum CEO Spotlight Editions Australia Edition Korea Edition Japan Edition India Edition Singapore Edition United Kingdom United States NEWSLETTER Follow Us Editions Australia Edition Korea Edition Japan Edition India Edition Singapore Edition United Kingdom United States Technology Computers Patching Vulnerabilities Is Easier Said Than Done After The Rollout of Anthropic’s Mythos AI-assisted hackers are finding and exploiting vulnerabilities at unprecedented speed, while cybersecurity teams struggle with rising attack volumes, inconsistent AI scans, and increasingly narrow response windows. By Tim Keary / Espacio Media Incubator Published 12/15/26 AT 6:02 PM EST Share on Facebook Share on Twitter Share on LinkedIn Share on Reddit Share on Flipboard Share on Pocket The deluge of attacks is exhausting cyber defenders. AFP FBI Deputy Assistant Director of Cyber Operations, Jason Bilnoski, recently told news outlets that the speed and capability of AI-assisted hackers is keeping the agency on its toes. He went on to say that historically it could take weeks or months for a hacker to get into an environment. \"We're seeing attacks in under three hours with exfiltration,\" he said. The deluge of attacks is exhausting cyber defenders. In August, Contrast Security released a report finding that attackers touch the average application 11,382 times per month, roughly once every four minutes. At the same time, the average application carries 106 vulnerabilities, 22 of which are rated high or critical. When Anthropic announced Mythos frontier AI model back in April, the startup warned it had found thousands of high-severity vulnerabilities, including some in every major operating system and web browser, and launched Project Glasswing to help organizations use the tool as part of legitimate defensive work. However, using tools like Mythos to scan for vulnerabilities is easier said than done. Contrast Security's report found that three AI scanners analyzing the same codebase only agreed on just 5% of findings, while a single scanner run three times against the same code reproduced only 17% of its own results. In this sense, even AI scanning can result in visibility gaps that threat actors can exploit. Read more AI Use Has Allowed Hedge Funds to Reduce Staff But Not Much More, Goldman Sachs' Data Says AI-Linked Decline in Entry-Level Jobs Could Cost U.S. Economy Over $10 Billion a Year There is an asymmetry in the threat landscape, where AI is making it easier for attackers to find and exploit vulnerabilities, and while it ca"
+  }
+ ]
+}

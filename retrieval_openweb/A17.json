@@ -1,0 +1,51 @@
+{
+ "id": "A17",
+ "query": "109M 小模型用少 42 倍数据、650 倍小参数打败 72B 巨模型。",
+ "engine": "exa",
+ "retrieved_at": "2026-12-17T14:14:26+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "66 岁 Yann LeCun 发新论文挑战 Scaling Law：1.09 亿参数胜过 720 亿，模型越大不一定越懂世界 - InfoQ",
+   "url": "https://www.infoq.cn/article/pWwkDpoFHIsfw9aCRkij",
+   "snippet": "- 李冬梅 - 2026-11-02 北京"
+  },
+  {
+   "title": "LeCun Paper: 109M Model Out-Aligns 72B Qwen, 660x Its Size - FourWeekMBA",
+   "url": "https://fourweekmba.com/ai-lecun-paper-109m-model-out-aligns-72b-qwen-660x-its-size/",
+   "snippet": "AI Business Brief / By Gennaro Cuofano / November 3, 2026  A text model with 109 million parameters, trained by Randall Balestriero and Yann LeCun, agreed with image models more closely than every language model they tested, up to Qwen2.5-72B, on the benchmark of the original Platonic Representation"
+  },
+  {
+   "title": "Yann LeCun Challenges the LLM Scaling Paradigm With a 109-Million-Parameter AI Model",
+   "url": "https://www.rebellionresearch.com/yann-lecun-challenges-the-llm-scaling-paradigm-with-a-109-million-parameter-ai-model",
+   "snippet": "The JEPA model achieved an alignment score approximately 19.5% higher than Qwen2.5-72B despite containing roughly 660 times fewer However, this does not establish superiority in mathematics, coding, reasoning or conversational intelligence. ---"
+  },
+  {
+   "title": "El JEPA de 109M parámetros supera a Qwen2.5-72B usando 42 veces menos datos · El Forum",
+   "url": "https://el-forum.es/noticias/un-pequeno-modelo-de-109m-parametros-supera-a-otros-de-72b-cc1bc",
+   "snippet": "No existe hasta la fecha Los resultados dados son auto-reportados por los propios autores y no han sido reproducidos o validados independientemente, lo que es habitual en avances preliminares pero limita el grado de confirmación científica. ---"
+  },
+  {
+   "title": "1.09 亿参数的小模型，怎么在「懂世界」上赢过 720 亿的大模型？_人工智能_liukanghao647-北京朝阳AI社区",
+   "url": "https://devpress.csdn.net/aibjcy/6ae89386e5f4ca4eff8df51d.html",
+   "snippet": "### 展开分析：660 倍的差距是怎么被抹平的 论文里有两个数字最扎眼。 第一个是「660 倍」。他们训练了一个 1.09 亿参数的文本 JEPA 模型，拿它去和一堆大语言模型比「跨模态表征对齐」——也就是看它内部形成的、对世界的表示，和视觉模型（比如 DINOv2、CLIP）内部的表示有多接近。结果是，这个小模型拿了 0.184 分，高于 Qwen2.5-72B 的 0.154、Llama-3-70B 的 0.151。参数差了约 660 倍，分数反而更高。"
+  },
+  {
+   "title": "LeCun's JEPA Paper: How a 109M Model Beat 72B LLMs · The AI Spotlight",
+   "url": "https://theaispotlight.com/a/lecun-jepa-small-model-beats-72b/",
+   "snippet": "By Sean Ideozu, Founder & Editor Published Nov 13, 2026 · Updated Nov 13, 2026 · 15 min read - The paper: \"Proving and Improving the Platonic Representation Hypothesis with JEPAs\" by Randall Balestriero (Brown University and AMI Labs) and Yann LeCun (NYU and AMI Labs). - The headline result: a 109-m"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.infoq.cn/article/pWwkDpoFHIsfw9aCRkij",
+   "status": 200,
+   "text": "[truncated to 20000 characters]"
+  },
+  {
+   "url": "https://fourweekmba.com/ai-lecun-paper-109m-model-out-aligns-72b-qwen-660x-its-size/",
+   "status": 0,
+   "text": ""
+  }
+ ]
+}

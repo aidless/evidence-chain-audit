@@ -1,0 +1,51 @@
+{
+ "id": "G022",
+ "query": "给 Codex 或 Claude Code 配上对应的 Skill，就能辅助完成 PCB 设计和检查。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T17:55:46+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GitHub - studio-edul/pcb-layout-skill: PCB layout skill for AI coding agents: deterministic placement checker, power-path calculators, post-route audit, Gerber-level netlist check (Agent Skills / Clau",
+   "url": "https://github.com/studio-edul/pcb-layout-skill",
+   "snippet": "## README.md"
+  },
+  {
+   "title": "GitHub - SPREsxm/claude-pcb-designer: Open Agent Skill for PCB design, review, deterministic calculations, DFM, and fabrication release. Works with Codex, Claude Code, KiCad, and EasyEDA/嘉立创EDA. · Git",
+   "url": "https://github.com/SPREsxm/claude-pcb-designer",
+   "snippet": "## README.md"
+  },
+  {
+   "title": "GitHub - xutianq999/pcb-design-skill: KiCad PCB full-flow design & review skill for AI coding agents — schematic, placement, routing, SI/PI, DRC, JLCPCB fab export · GitHub",
+   "url": "https://github.com/xutianq999/pcb-design-skill",
+   "snippet": "## README.md"
+  },
+  {
+   "title": "GitHub - M-R-Abedini/Electronics_AI: Local hardware engineering suite for KiCad 10, Altium Designer, and SPICE: deterministic PCB placement & routing, 20-rule EMC/SI/PI/HV lint, visual QA, and one MCP",
+   "url": "https://github.com/M-R-Abedini/Electronics_AI",
+   "snippet": "**Electronics AI** is a local hardware engineering suite for **KiCad 10** , **Altium Designer** , and **SPICE circuit design** . It connects your AI coding client to deterministic PCB placement, multi-layer routing, physics and DFM auditing, wires-first schematic generation, component sourcing (glob"
+  },
+  {
+   "title": "GitHub - ChengminLi/AI-PCB-layout: AI agent skill for designing and reviewing power-electronics PCBs, with a human review gate after every step · GitHub",
+   "url": "https://github.com/ChengminLi/AI-PCB-layout",
+   "snippet": "## README.md"
+  },
+  {
+   "title": "GitHub - haohao-0725/PCB_Layout_with_AGENT_in_KiCAD: Agent Skill for Claude Code & Codex: KiCad PCB workflow with human checkpoints: design presets, yes/no decision checklist, 1:1 placement check befo",
+   "url": "https://github.com/haohao-0725/PCB_Layout_with_AGENT_in_KiCAD",
+   "snippet": "See a complete board generated end to end with the bundled tools, from wiring plan to fab zip: [examples/stepper-carrier-2axis](https://github.com/haohao-0725/PCB_Layout_with_AGENT_in_KiCAD/blob/main/examples/stepper-carrier-2axis) (NUCLEO-F446ZE + 2 × TMC2209,"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/studio-edul/pcb-layout-skill",
+   "status": 200,
+   "text": "GitHub - studio-edul/pcb-layout-skill: PCB layout skill for AI coding agents: deterministic placement checker, power-path calculators, post-route audit, Gerber-level netlist check (Agent Skills / Claude Code plugin) · GitHub"
+  },
+  {
+   "url": "https://github.com/SPREsxm/claude-pcb-designer",
+   "status": 200,
+   "text": "GitHub - SPREsxm/claude-pcb-designer: Open Agent Skill for PCB design, review, deterministic calculations, DFM, and fabrication release. Works with Codex, Claude Code, KiCad, and EasyEDA/嘉立创EDA. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} SPREsxm claude-pcb-designer Repository navigation Code Issues Pull requests Discussions Actions Projects Security and quality Insights More items claude-pcb-designer Public Notifications You must be signed in to change notification settings Fork 1 ( 1 ) Star 30 ( 30 ) You must be signed in to star a repository About Open Agent Skill for PCB design, review, deterministic calculations, DFM, and fabrication release. Works with Codex, Claude Code, KiCad, and EasyEDA/嘉立创EDA. Topics agent-skills ai-agent claude-code claude-skill codex dfm easyeda electronics embedded-hardware emc esp32 gerber hardware-design jlcpcb kicad lceda manufacturing pcb pcb-design signal-integrity Resources Readme MIT license Code of conduct Code of conduct Contributing Contributing Security policy Security policy Cite this repository Activity Stars 30 stars Watchers 0 watching Forks 1 fork Report repository master Branches Tags Go to file Code Open more actions menu Latest commit History 7 Commits 7 Commits Folders and files Name Name Last com"
+  }
+ ]
+}

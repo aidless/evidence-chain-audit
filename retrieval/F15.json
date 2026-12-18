@@ -1,0 +1,25 @@
+{
+ "id": "F15",
+ "query": "Awesome RSI 把相关论文按 benchmarks、methods、systems 做成了可筛选清单。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D065",
+   "url": "https://github.com/Prism-Shadow/awesome-rsi",
+   "score": 142.35,
+   "excerpt": "ur session. Dismiss alert {{ message }} Prism-Shadow awesome-rsi Repository navigation Code Issues Pull requests 3 ( 3 ) Actions Projects Security and quality Insights More items awesome-rsi Public Notifications You must be signed in to change notification settings Fork 55 ( 55 ) Star 725 ( 725 ) You must be signed in to star a repository About An Open Index of RSI Papers prism-shadow.github.io/awesome-rsi/ Topics ai autoresearch claude-code codex deepseek-harness gpt llm paper research rsi Resources Readme Activity Custom properties Stars 725 stars Watchers 7 watching Forks 55 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 106 Commits 106 Commits Folders and files Name Name Last commit message Last commit date .github/ workflows .github/ workflows assets/ readme assets/ readme scripts scripts site site README.md README.md View all files Repository files navigation README More items Our survey From Existing Methods to New Research Ideas: Two Perspectives on Recursive Self-Improvement A nine-dimension taxonomy of RSI methods and insights from traditional deep learning to inspire new research. Watch the walkthrough · 1 min awesome-rsi-walkthrough.mp4 Start here Awesome RSI collects benchmarks, methods, and systems for Recursive Self-Improvement . We follow the loop: an agent performs tasks, learns from trajectories and feed"
+  },
+  {
+   "doc_id": "D060",
+   "url": "https://cs336.stanford.edu/",
+   "score": 35.079,
+   "excerpt": " learning and deep learning. Note that this is a 5-unit class. This is a very implementation-heavy class, so please allocate enough time for it. serve to make the #coursework hyperlink display correctly (with the h2 header visible) --> Coursework Assignments Assignment 1 : Basics Implement all of the components (tokenizer, model architecture, optimizer) necessary to train a standard Transformer language model. Train a minimal language model. Assignment 2 : Systems Profile and benchmark the model and layers from Assignment 1 using advanced tools, optimize Attention with your own Triton implementation of FlashAttention2. Build a memory-efficient, distributed version of the Assignment 1 model training code. Assignment 3 : Scaling Study and understand model initializations and weight + activation dynamics. --> Understand the function of each component of the Transformer. Query a training API to fit a scaling law to project model scaling. Assignment 4 : Data Convert raw Common Crawl dumps into usable pretraining data. Perform filtering and deduplication to improve model performance. Assignment 5 : Alignment and Reasoning RL Apply supervised finetuning and reinforcement learning to train LMs to reason when solving math problems. Optional Part 2 : implement and apply safety alignment methods such as DPO. All (currently tentative) deadlines are listed in the schedule . GPU compute for "
+  },
+  {
+   "doc_id": "D067",
+   "url": "https://chengyongru.com/blog/",
+   "score": 27.564,
+   "excerpt": "nanobot 的 SOUL.md 里有这样一句话： Say what I know, flag what I don't, and never fake confidence. 它会跟着下图所示的流程作为 system prompt 的一部分最终发送给模型 ... September 29, 2026 · 10 min · chengyongru nanobot 的上下文压缩和记忆机制 最近对 nanobot 的上下文压缩机制做了不少改动, 在这里稍作记录, 也顺便聊聊 nanobot 现在的长期记忆机制, 希望能对各位有所帮助, 如有错漏, 也欢迎批评指正. 上下文怎么压缩 不严谨地讲, 上下文可以看成一个消息列表, 大致长这样: ... September 7, 2026 · 3 min · chengyongru Awesome Agent Concurrency 上一次我们讨论了 multiagent system（后面我就简写成 mas 了）设计中存在的一些问题。如果还没读过，也没什么影响。anyway，我们继续在这篇文章里聊聊现代 mas 设计中的一些协议和算法。 ... August 21, 2026 · 3 min · chengyongru multiagent collaboration 问题的初步整理 最近在研究multiagent collaboration, 做了一些调查, 写一篇文章做一些总结, 这应该会是第一篇 我们先来做一些定义方面的工作, 方便后续的讨论 层级 描述 多提示词工作流 同一个模型分别扮演 planner, critic, reviewer 中央编排的专家集合 一个编排器动态选择模型, 工具或subagent 分布式协作系统 各 agent 拥有不同信息, 状态, 工具或权限, 没有单一全知节点 开放式 agent 生态 成员, 目标, 联盟, 角色和制度都可能动态变化 表格中前两类问题更多的属于 复合推理 / 工作流优化, 2026 年的两篇论文讨论了这类问题. ... August 18, 2026 · 4 min · chengyongru Why we prompt? Why we prompt? 2023 年 2 月 24 日是我第一次使用大模型。那时我刚开始学 C++，GPT-3.5 给了我不小的震撼。“What is xxx?” 大概是那一年我最常用的开场白。 ... June 18, 2026 · 3 min · chengyongru 关于 Claw-SWE-Bench 最近沉迷 agent，所以对相关论文和 bench 比较感兴趣。下面这篇是我最近看到的比较炸裂的一篇。 https://arxiv.org/html/2606.12344v1 https://github.com/opensquilla/claw-swe-bench 我的结论很简单：这篇可以看看 bench 设计思路，但是实验结论基本没什么意义。原因也很直接：论文把单次运行、混杂对比和不完整实验网格写成了看起来很确定的结论。作者明知每个组合只跑一次，还在正文里讨论排名、机制和框架优劣，多多少少有点让我脑内自动浮现派大星翻白眼流哈喇子表情包。 ... June 12, 2026 · 5 min · chengyongru"
+  }
+ ]
+}

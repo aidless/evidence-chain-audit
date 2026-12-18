@@ -1,0 +1,51 @@
+{
+ "id": "B3084",
+ "query": "Sequential Thinking MCP 是深度推理引擎，装上后 Antigravity 会在后台把多步逻辑推演连同边界自检走完。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:27:37+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "servers/src/sequentialthinking/README.md at main · modelcontextprotocol/servers · GitHub",
+   "url": "https://github.com/modelcontextprotocol/servers/blob/main/src/sequentialthinking/README.md",
+   "snippet": "# Sequential Thinking MCP Server"
+  },
+  {
+   "title": "Sequential Thinking MCP 是什么 - KeepClaude",
+   "url": "https://www.keepclaude.com/guides/mcp-server-sequential-thinking",
+   "snippet": "GUIDE"
+  },
+  {
+   "title": "Sequential Thinking MCP server: npx and Docker setup",
+   "url": "https://aftergradient.com/mcp-servers/sequential-thinking",
+   "snippet": "Codex"
+  },
+  {
+   "title": "Sequential Thinking MCP Server: Setup, Config, and Security Scope | AgentsUse",
+   "url": "https://agentsuse.com/mcp/sequential-thinking",
+   "snippet": "## What it does"
+  },
+  {
+   "title": "Sequential Thinking MCP 是什么、还有必要装吗：官方参考服务器用法与模型原生思考模式的区别（2026-11 更新）- 贝果科技",
+   "url": "http://bigolab.com/guides/3645-sequential-thinking-mcp-what-is-still-needed",
+   "snippet": "# Sequential Thinking MCP 是什么、还有必要装吗：官方参考服务器用法与模型原生思考模式的区别"
+  },
+  {
+   "title": "Sequential Thinking MCP: what it does, do you need it",
+   "url": "https://fenbs.ai/blog/sequential-thinking-mcp",
+   "snippet": "The Sequential Thinking MCP server gives a model one tool, `sequentialthinking` , that it calls once per step of its reasoning: it writes a thought, numbers it, says how many it expects in total, and marks a thought as a revision or a branch when it changes course. The server itself does no thinking"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/modelcontextprotocol/servers/blob/main/src/sequentialthinking/README.md",
+   "status": 200,
+   "text": "servers/src/sequentialthinking/README.md at main · modelcontextprotocol/servers · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} modelcontextprotocol servers Repository navigation Code Issues 11 ( 11 ) Pull requests 1 ( 1 ) Only collaborators can create PRs Actions Projects Security and quality 70 ( 70 ) Insights More items Files Expand file tree main Breadcrumbs servers / src / sequentialthinking / README.md Copy path Blame More file actions Blame More file actions Latest commit History History History 264 lines (198 loc) · 10.5 KB main Breadcrumbs servers / src / sequentialthinking / README.md Copy path Top File metadata and controls Preview Code Blame 264 lines (198 loc) · 10.5 KB Raw Copy raw file Download raw file Outline Edit and raw actions Sequential Thinking MCP Server An MCP server implementation that provides a tool for dynamic and reflective problem-solving through a structured thinking process. Published on npm as @modelcontextprotocol/server-sequential-thinking . Features Break down complex problems into manageable steps Revise and refine thoughts as understanding deepens Branch into alternative paths of reasoning Adjust the total number of thoughts dynamically Generate and verify solution hypotheses Serves both protocol eras on stdio: 20"
+  },
+  {
+   "url": "https://www.keepclaude.com/guides/mcp-server-sequential-thinking",
+   "status": 200,
+   "text": "Sequential Thinking MCP 是什么 - KeepClaude K KeepClaude 产品功能 在线工具 套餐与价格 登录与购买 支持 免费下载 简体中文 简体中文 繁體中文 English Русский 产品功能 在线工具 套餐与价格 登录与购买 支持 首页 / 使用指南 / Sequential Thinking MCP 是什么 GUIDE Sequential Thinking MCP 是什么 它只提供一个 sequentialthinking 工具，让模型把复杂问题拆成可以修订、可以分支的多步思考，并逐步记录下来，装好后由 Claude 决定何时调用。 发布： 2026 年 12 月 8 日 · 更新： 2026 年 12 月 8 日 简短回答 Sequential Thinking 是 MCP 官方仓库里的一个参考服务器，只提供一个工具 sequentialthinking [1] 。模型每想一步就调用一次，把这一步的文字、第几步、预计共几步一起交给服务器，需要时还能标记修订或分支 [1] 。服务器本身只记录这些步骤，从参数表看，思考内容由调用方提供，README 没有说明服务器自己生成推理（这是对参数的推断）。客户端里的模型决定何时调用它，需要 Node.js 24 或更新 [1] 。仓库把它定位为教学用的参考实现，不是生产方案 [2] 。 九个参数各管什么 README 列出的输入共九个。必填的四个是： thought （当前这一步的文字）、 nextThoughtNeeded （是否还需要下一步）、 thoughtNumber （当前是第几步）、 totalThoughts （预计总共几步） [1] 。 其余五个是可选的，只在思路转向时才出现： isRevision 与 revisesThought 表示“这一步在修正第几步”； branchFromThought 与 branchId 表示“从第几步分出一条平行路线，叫什么名字”； needsMoreThoughts 表示原先估计的步数不够 [1] 。README 的特性列表还写到可以动态调整总步数，所以 totalThoughts 只是估计，不是上限 [1] 。 由此可以读出这个工具的实质：它是一张由模型自己填写的结构化表单。表单的价值在于把“第几步、是否推翻前面的结论、是否另开一条路”变成可以被客户端显示、被日志记录的字段。README 没有给出它能提高答案质量的测量数据，本文也不下这个结论。 为什么一次对话里会出现一串调用 README 的使用说明写得很直接：除非客户端提供手动调用工具的入口，你一般不会亲手调用它，而是把服务器接到支持 MCP 的客户端上，让模型一步一步思考，客户端再决定调用一次还是多次 [1] 。它给出的示例提示有三类：规划一次数据库迁移并在停机超出阈值时修订计划；调试只在生产环境出现的部署失败；比较几种架构方案并在某个假设不成立时分支 [1] 。共同点是范围一开始不清楚，需要中途改口。 多次调用之所以有意义，是因为服务器在连接期间保存思考历史。README 说，历史的生命周期与客户端连接一致 [1] 。以 stdio 方式运行时，客户端把服务器作为子进程启动，通过标准输入输出交换消息 [3] ，所以一个连接就对应一个进程和一份历史。 Claude Code 的做法还有一个细节。工具搜索是默认行为：会话开始时只加载工具名称和服务器说明，完整的工具定义在 Claude 需要时才加载 [4] 。因此 Claude 要先搜到这个工具才会用它，装好后你在开头看不到工具定义，是正常的。 在 Claude Code 里添加并确认它在工作 README 只给了 Claude Desktop、VS Code 和 Codex CLI 的写法，其中 Windows 上的 npx 配置要用 cmd /c 启动 [1] 。Claude Code 官方文档的规则是：本地服务器默认走 stdio，不需要 --transport ，要运行的命令放在 -- 之后 [5] 。按这个规则改写出下面的命令，它不是 README 的原文： claude mcp add sequential-thinking -- npx -y @modelcontextprotocol/server-sequential-thinking README 给出的手动验证有四步：重启或重新加载客户端；确认工具列表里出现 sequentialthinking ；让模型按步骤解决一个不简单的问题；看它是否多次调用该工具，而不是一次性给出答案 [1] 。如果客户端或检查器显示工具活动，会看到重复的调用，字段包括 thought 、 thoughtNumber 、 totalThoughts 和 nextThoughtNeeded ；思路转向时还会出现修订或分支字段 [1] 。 第一次运行 npx 要下载包，Claude Code 文档说 stdio 服务器的启动超时默认是 30 秒，下载慢时可用环境变量 MCP_TIMEOUT （毫秒）调大 [5] 。下载卡住时，可用 Claude Code 网络检查 的终端脚本看 npm 仓库的域名能否连通，或在 服务状态 查看 npm 的官方状态。这两个工具测的是当前网络，不能代你安装包，也不测别的故障。工具没有出现时见 MCP 工具没有显示 。 日志和内存上限是怎么处理的 每一步思考默认会被记录到 stderr，画成一个方框，每行最宽 100 个字符，连同标题最多画 1000 行，超出的部分以一行说明省略了多少行；README 强调这只影响日志，服务器保留完整的思考，工具返回的结果也不变 [1] 。把环境变量 DISABLE_THOUGHT_LOGGING 设为 true 可以关闭这个日志 [1] 。stdio 规范允许服务器把任意 UTF-8 文本写进 stderr 作日志，客户端可以收集、转发或忽略，但不应据此判断出错 [3] 。所以日志里出现很多方框，不代表服务器有故障。 为了限制内存，服务器每个连接最多保留 MAX_THOUGHT_HISTORY 条思考，默认 1000，超出后丢弃最旧的一条，同时从所属分支里移除；某个分支的思考全被丢掉后，它就不再出现在 branches 里 [1] 。这意味着极长的推理链会被截掉开头，结果里的 thoughtHistoryLength 到上限就停止增长 [1] 。 改用 HTTP 运行时，历史会被共享 默认是 stdio。加上 --transport streamable-http 后，服务器作为独立的 HTTP 服务运行，只提供 /mcp 这一个端点，默认监听 127.0.0.1:3001 ，可用 HOST 与 PORT 修改；设成 0.0.0.0 会让所有能访问这台机器的设备都能连上，README 要求慎重设置 [1] 。来自非 localhost 来源的浏览器页面请求会被 403 拒绝，且不发送 CORS 头 [1] 。 差别在历史归属。README 说，HTTP 模式下每个请求由新的服务器实例处理，思考历史和分支属于服务器进程，被它服务的所有客户端"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "B4010",
+ "query": "作者在 NeurIPS 期间与多位 VC、基础模型公司和高校 AP 交流后才形成上述判断。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D005",
+   "url": "https://www.qbitai.com/2026/11/508466.html",
+   "score": 42.363,
+   "excerpt": "资本正在撤离“世界模型” – 量子位 首页 资讯 智能车 智库 活动 MEET大会 AIGC 扫码关注量子位 --> 资本正在撤离“世界模型” 衡宇 2026-11-08 12:09:55 来源： 量子位 没有永远的夏天 衡宇 发自 凹非寺 量子位 | 公众号 QbitAI 轰动一时的 田柯宇创业事件 ，可能只是年度风口“世界模型”急转直下的注脚。 在舆论的热议中，VC资本对于创业者职业道德的要求，成了业内业外持续闲谈深思的一题。 但水下，田柯宇所押注的“世界模型”赛道，正在从上半年热钱汹涌，转向了下半年一TS难求——资本确实在抬高世界模型投资意向书发出的门槛，热钱变少，拿得到钱的世界模型创业者也在变少——田柯宇如果不是“NeurIPS最佳论文”，或许会是另一种结果。 因为今夏开始， “不投世界模型了”。 这种变化在量子位近期与多位一线投资人、世界模型公司投融资负责人的交流中感受得尤为明显。 头部基金如今愿意出手的世界模型项目已经是掰着一只手的手指就能数过来。 我们问，“那还能有公司比较顺利地融到钱吗？” 有的，家人们有的。 一位今年频频出手的投资人沉思着告诉了我们 四、五个创始人的名字。 想了想，他又补上一家家底雄厚的具身智能初创公司——由于是大厂子弟，且只做大脑，因而也被归于世界模型这一part。 “还有别的吗？”我问。 “就这些，你就记这几个差不多了。” 神奇的是，其他受访人给出的名字，居然也没有超出这个精悍短小的名单。 几位世界模型公司投融资负责人道出的感受更是出奇一致。 钱越来越难拿了。 没有人一口否定世界模型的技术前景，有些有的投资人仍然在积极寻找下一家值得投资的公司。 但上半年的行情绝对发生了明显改变。 “世界模型”四个字带来的普遍估值溢价，正在迅速缩水，极速缩水。 靠概念和想象空间融资的窗口越来越窄，能够拿出技术证据、研究积累乃至实际应用进展的团队，依然有人抢着投。 至于其他人…… 市场的耐心开始变得有限。大家都免不了有些焦躁。 △图片由AI生成 极速降温 其实 从火热的夏天开始，风向就发生着变化。 直到今年7月中下旬的WAIC上，世界模型无疑还是最热门、最吸睛的当红炸子鸡。 颇有一种大家憋了半年大招，就等着在WAIC上集体孔雀开屏的架势。 大量创业公司发布新模型，展示技术进展和演示demo，一些系统还能让用户像玩游戏一样，在AI创造的环境里自由探索。 对普通观众来说，当然足够新鲜。 但 对已经看过几十个项目的行内人而言，新鲜感正在迅速消退 。 看得越多，问题 （甚至是共同问题） 也越明显。于是WAIC和WRC结束后，原先热闹的项目接洽也开始冷却。 △图片由AI生成 不过说实话，这场降温也不能全怪世界模型公司和世界模型概念挂钩公司。 今年上半年资本本身就有点出手过猛。 不少投资机构担心错过下一家明星公司，在项目还很早期的时候就完成了布局。 为了押注AI，某头部人民币基金上半年出手频率比成立十几年来任何同期项目数量都要多。 某头部美元基金在上半年就已经花光了2026年整年投资AI的“预算”。 短时间内连续投资、老股东接连加注、同时融三轮且一轮比一轮价更高的奇观，进一步推高了市场对整个方向的预期。 此外， 部分美元基金进入新一轮募资周期 （如红杉、高瓴、博裕、启明、Monolith正在募资，星连、线性、晨壹等于下半年宣布新一期美元基金首轮"
+  },
+  {
+   "doc_id": "D025",
+   "url": "https://ai.42how.com/article/sadl-jepa-representation-collapse-interview",
+   "score": 28.729,
+   "excerpt": "在会影响动作的信息上，有机会让模型做得更小、响应更快。 他在采访中也提到，团队正在推进从仿真到真实场景的工作。 这项研究验证的是训练稳定性和仿真控制，System 0 设想还要靠真机上的响应延迟和任务成功率来检验。 发现文章有错？ 告诉我们 大吉 42HOW 科技内容品牌创始人兼总编辑 Daji https://www.youtube.com/@iidaji d@42how.com 有爆料或选题建议？欢迎在 X 、 Youtube 上直接私信我，或发送电子邮件至邮箱。 继续阅读 上一篇 和 DreamZero 一作聊聊 WAM 这一年 下一篇 我国启动具身智能数据国家标准研制，「十五五」期间将形成 20 余项专项标准 热门内容 小米机器人的模型、工厂与未来｜独家专访 群核科技眼中的仿真回潮：需求量变化不大，数据要求变了 不靠真机演示训练机械臂，InSpatio-R2S2R 如何弥合仿真现实差 相关内容 文章 2026年12月9日 大晓机器人发布开悟世界模型 3.2，真机验证八项未见任务 12 月 9 日消息，大晓机器人发布开悟世界模型 3.2（Kairos 3.2），并开放模型权重与代码。 Kairos 3.2 是一套面向机器人控制的世界动作模型，可以根据相机画面、机器人状态和指令生成动作，并利用对短时未来的预测辅助执行。… 世界模型 机器人控制 文章 2026年12月4日 机器心智，清华刘华平组为何重访具身思维链？｜NeurIPS 2026 12 月 6 12 日，NeurIPS 2026 神经信息处理系统大会（Conference on Neural Information Processing Systems，简称 NeurIPS）将分别在澳大利亚悉尼、法国巴黎、美国亚特兰… 具身智能 思维链 文章 2026年11月22日 和 DreamZero 一作聊聊 WAM 这一年 11 月 9 日，英伟达在奥斯汀的机器人学习大会 CoRL 发布 GR00T 2。在它公布的一组测试中，双手机器人面对 50 项没有提供过目标机器人示范的任务，仅凭预训练能力，平均成功率达到 40%；每项任务补充五次示范，再做微调，成功率提… WAM DreamZero 文章 2026年11月15日 Chelsea Finn：不必显式世界模型，端到端策略也能做长任务 ｜CoRL 2026 11 月 12 日上午，机器人学习会议（CoRL）在奥斯汀 JW Marriott 的 Brazos 房间举行半日工作坊「机器人需要世界模型吗？」（Do Robots Need World Models?）按照工作坊的官方说明，世界模型（w… 世界模型 端到端策略 文章 2026年12月15日 清华韩军功组提出 PhaseLoRA，下游任务适配更灵活了｜NeurIPS 2026 给一台机械臂换个任务，标准流程是拿预训练的视觉 语言 动作模型（VLA）做一次微调。不过现实执行中，经常会发生这样的现象：动作整体是对的，越接近目标，误差越明显。工程师通常归因于数据不够，或者基座不够强。问题有没有可能出现在 LoRA 调参… 参数高效微调 视觉语言动作模型 文章 2026年12月9日 从八个月到一天，机器人基础模型的预训练发生了什么？ 12 月 8 日，美国具身智能公司 Generalist 发布了"
+  },
+  {
+   "doc_id": "D006",
+   "url": "https://www.theverge.com/column/841207/ai-neurips-2025",
+   "score": 28.195,
+   "excerpt": "eviews Science Space Energy Environment Health See all science Entertainment TV Shows Movies Audio See all entertainment AI OpenAI Anthropic See all AI Policy Antitrust Politics Law Security See all policy Gadgets Laptops Phones TVs Headphones Speakers Wearables See all gadgets Verge Shopping Buying Guides Deals Gift Guides See all shopping Gaming Xbox PlayStation Nintendo See all gaming Streaming Disney HBO Netflix YouTube Creators See all streaming Transportation Electric Cars Autonomous Cars Ride-sharing Scooters See all transportation Features Verge Video TikTok YouTube Instagram Podcasts Decoder The Vergecast Version History Newsletters Archives Store Verge Product Updates Subscribe The AI industry’s biggest week: Google’s rise, RL mania, and a party boat Comments Drawer Comments Loading comments Getting the conversation ready... Column Column Posts from this topic will be added to your daily email digest and your homepage feed. Follow See All Column AI AI Posts from this topic will be added to your daily email digest and your homepage feed. Follow See All AI Tech Tech Posts from this topic will be added to your daily email digest and your homepage feed. Follow See All Tech The AI industry’s biggest week: Google’s rise, RL mania, and a party boat I asked attendees for their takeaways from this year’s NeurIPS in San Diego. I asked attendees for their takeaways from this yea"
+  }
+ ]
+}

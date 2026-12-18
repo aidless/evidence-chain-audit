@@ -1,0 +1,122 @@
+{
+ "n": 131,
+ "accuracy": 0.9313,
+ "cohen_kappa": 0.8822,
+ "confusion": {
+  "supported->supported": 73,
+  "qualified->qualified": 20,
+  "qualified->supported": 5,
+  "unsupported->unsupported": 5,
+  "unverifiable->unverifiable": 24,
+  "unverifiable->qualified": 1,
+  "supported->qualified": 3
+ },
+ "per_gold_class": {
+  "supported": {
+   "n": 76,
+   "agree": 0.961
+  },
+  "qualified": {
+   "n": 25,
+   "agree": 0.8
+  },
+  "unsupported": {
+   "n": 5,
+   "agree": 1.0
+  },
+  "unverifiable": {
+   "n": 25,
+   "agree": 0.96
+  }
+ },
+ "condition_hits": "39/46",
+ "disagreements": [
+  {
+   "id": "B3010",
+   "tweet_no": 2,
+   "gold": "qualified",
+   "b": "supported",
+   "claim": "只用自己的 Google Flow 会员积分创作（无需额外付费或 API key）。",
+   "b_reason": "README：用你自己的 Google Flow credits 生图/视频，无需 API key 或 Chrome 扩展；插件 MIT 免费，但需可访问 Flow 的 Google 账号、Chrome、Antigravity 2.34+。",
+   "gold_note": "Flow 生图/生视频走自己的积分、无需 API Key 属实；但插件其它功能（自动拆层/Omni API/部分工作流、Lyria API）和聊天视频工具另行计费或不用 Flow 积分，另有年龄/地区/订阅条件，不能读成'全程只花 Flow 会员积分'。"
+  },
+  {
+   "id": "B3012",
+   "tweet_no": 2,
+   "gold": "qualified",
+   "b": "supported",
+   "claim": "每次创作都先看积分报价，再确认提交（不会直接扣点生成）。",
+   "b_reason": "README 说明先 Check credits 查看 exact credit quote、再 Confirm generation（两分钟内一次）才提交扣点。",
+   "gold_note": "生图/生视频有明确查价-确认流程；但音乐（Flow Music）路径单次扣点与出歌数量未知、无法先看报价，故'每次'不成立。"
+  },
+  {
+   "id": "B3031",
+   "tweet_no": 6,
+   "gold": "qualified",
+   "b": "supported",
+   "claim": "作者一直在用 SOTA（state-of-the-art）模型不断优化 aleph-tx。",
+   "b_reason": "提交元数据：790 次提交中 155 次作者为 “Aleph (AI Agent)”，137 条 commit message 提及 Claude。",
+   "gold_note": "补抓后：仓库确有 AI agent/Claude 参与优化开发的记录（Aleph (AI Agent) 155 次提交；CLAUDE.md/.claude hooks；137 条提交信息含 Claude），核心事实有据；但未说明「SOTA」是哪个模型、AI 参与范围为部分提交，「一直」「不断」为自述，故判 qualified。"
+  },
+  {
+   "id": "B3069",
+   "tweet_no": 12,
+   "gold": "unverifiable",
+   "b": "qualified",
+   "claim": "这个开源项目能抓取 Reddit 的帖子和高赞评论。",
+   "b_reason": "Reddit 帖子和高赞评论的抓取在博客的第三方 API 教程里成立，但『这个开源项目能抓 Reddit』在证据里找不到对应仓库。",
+   "gold_note": "题中项目未指名；在已抓证据里找不到能抓 Reddit 的开源项目，含 Reddit 的只是第三方博客的 Monid 方案，故无法证实。"
+  },
+  {
+   "id": "B3071",
+   "tweet_no": 12,
+   "gold": "supported",
+   "b": "qualified",
+   "claim": "做同行对标时，不用再挨个翻主页、抄数据、整理评论。",
+   "b_reason": "博客确实把翻主页/抄数据/整理评论大幅自动化，但『不用再』是绝对化表述，前期配置、额度与复扫仍是必要条件。",
+   "gold_note": "把竞品内容/评论的抓取与汇总自动化，确实是这些工具的核心卖点；前提是完成 API key 配置（见第 1 条）。"
+  },
+  {
+   "id": "B3104",
+   "tweet_no": 18,
+   "gold": "qualified",
+   "b": "supported",
+   "claim": "论文的核心结论是：现在大模型用的「预测下一个词（Next-token）」，在数学上本质就是用「劣质视角」（单篇文档切片）来训练。",
+   "b_reason": "两篇报道均称论文把 next-token prediction 刻画为在 bad views（同一文档的两段切片）上训练的 JEPA。",
+   "gold_note": "这一「核心结论」是作者在自定义好/坏视角定义下的论证框架：定理只证好视角 JEPA 在理想化条件下的收敛，next-token 归为坏视角是定义性论断；推文用「在数学上本质就是」把它说成已证明的数学事实，需限定。原文此句在「在训」处被截断（见第 6 条）。"
+  },
+  {
+   "id": "B3105",
+   "tweet_no": 18,
+   "gold": "supported",
+   "b": "qualified",
+   "claim": "论文给出定理：在「好视角」（同一场景的两个独立观测）上训练的 JEPA 会收敛到同一表征（至多差一个旋转），与训练模态无关。",
+   "b_reason": "定理内容（收敛到同一表征、至多差一个旋转、与模态无关）与报道一致，但省略了其理想化成立条件。",
+   "gold_note": "定理陈述与两篇二手报道一致；其适用前提（population optima、理想化假设）已在第 2 条条件中说明，属定理的适用范围。"
+  },
+  {
+   "id": "B3116",
+   "tweet_no": 20,
+   "gold": "supported",
+   "b": "qualified",
+   "claim": "这是大语言模型 inherent 的计算能力限制。",
+   "b_reason": "论文确有『innate computability limitation』的表述，但同时强调它不解释现实问题，claim 省略了这一限定。",
+   "gold_note": "「inherent」对应 computability 层面（任意确定性 LM 是可计算映射），论文摘要与 Remark 3/Theorem 8 都这么写。该文同时认为这在实践中不构成不可解问题：它自己证明概率可任意接近 0，因此这条应和上条分开读。"
+  },
+  {
+   "id": "B3129",
+   "tweet_no": 22,
+   "gold": "qualified",
+   "b": "supported",
+   "claim": "这是目前公开的首个经典 L[1/2] 亚指数方法。",
+   "b_reason": "论文自称 to the best of our knowledge 是公开描述的第一个达到 L[1/2] 时间界的经典方法。",
+   "gold_note": "「首个」只是论文自称的最佳知识范围表述（to the best of our knowledge），尚未经独立审查，公开先前成果问题有争议（见博客评论）；推文把它当确定事实，属证据替代。"
+  }
+ ],
+ "blind_verdict_counts": {
+  "supported": 78,
+  "qualified": 24,
+  "unsupported": 5,
+  "unverifiable": 24
+ }
+}

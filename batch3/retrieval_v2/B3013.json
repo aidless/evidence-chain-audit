@@ -1,0 +1,25 @@
+{
+ "id": "B3013",
+ "query": "推文链接的是一个「Claude Code 被用 Rust 重写」的项目（Claude Code 的 Rust 版）。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D014",
+   "url": "https://github.com/AlephTX/aleph-tx",
+   "score": 71.35,
+   "excerpt": "ity Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} AlephTX aleph-tx Repository navigation Code Issues Pull requests Actions Projects Security and quality Insights More items aleph-tx Public Notifications You must be signed in to change notification settings Fork 29 ( 29 ) Star 76 ( 76 ) You must be signed in to star a repository About Perpetual futures trading software by AlphaWink: multi-venue order book capture, arrival-ordered replay and supervised execution in Rust and Go. alphawink.com/products/#aleph-tx Topics defi golang market-data perpetual-futures rust trading Resources Readme MIT license Activity Custom properties Stars 76 stars Watchers 0 watching Forks 29 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 790 Commits 790 Commits Folders and files Name Name Last commit message Last commit date .claude .claude .github .github "
+  },
+  {
+   "doc_id": "D007",
+   "url": "http://github.com/kuberwastaken/claude-code",
+   "score": 53.387,
+   "excerpt": "Hub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} Kuberwastaken claurst Repository navigation Code Issues 29 ( 29 ) Pull requests 14 ( 14 ) Discussions Actions Projects Security and quality Insights More items claurst Public Sponsor Notifications You must be signed in to change notification settings Fork 7.6k ( 7.6k ) Star 10.4k ( 10.4k ) You must be signed in to star a repository About Agentic Coding for Builders who Ship claurst.kuber.studio/ Topics claude claude-code claurst cli codex gemini rust tui Resources Readme GPL-3.0 license Activity Stars 10.4k stars Watchers 102 watching Forks 7.6k fo"
+  },
+  {
+   "doc_id": "D006",
+   "url": "https://github.com/Kuberwastaken/claurst",
+   "score": 53.387,
+   "excerpt": "Hub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} Kuberwastaken claurst Repository navigation Code Issues 29 ( 29 ) Pull requests 14 ( 14 ) Discussions Actions Projects Security and quality Insights More items claurst Public Sponsor Notifications You must be signed in to change notification settings Fork 7.6k ( 7.6k ) Star 10.4k ( 10.4k ) You must be signed in to star a repository About Agentic Coding for Builders who Ship claurst.kuber.studio/ Topics claude claude-code claurst cli codex gemini rust tui Resources Readme GPL-3.0 license Activity Stars 10.4k stars Watchers 102 watching Forks 7.6k fo"
+  }
+ ]
+}

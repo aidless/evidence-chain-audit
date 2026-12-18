@@ -1,0 +1,51 @@
+{
+ "id": "B3081",
+ "query": "本次使用的是 DeepSeek 1214 本地模型（512G 显存、8280T 算力）。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:28:09+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "DeepSeek-V4.1-Flash-1214-2x-DGX-Spark/results/RESULTS.md at main · lucataco/DeepSeek-V4.1-Flash-1214-2x-DGX-Spark · GitHub",
+   "url": "https://github.com/lucataco/DeepSeek-V4.1-Flash-1214-2x-DGX-Spark/blob/main/results/RESULTS.md",
+   "snippet": "# lucataco/DeepSeek-V4.1-Flash-1214-2x-DGX-Spark — results/RESULTS.md"
+  },
+  {
+   "title": "8×H100 跑通 DeepSeek-V4.1-Flash-1214：GPUStack + vLLM 0.32.0 部署实录 - GPUStack - 博客园",
+   "url": "https://www.cnblogs.com/gpustack/p/23990146",
+   "snippet": "|项目 |本次配置与结果 |"
+  },
+  {
+   "title": "DeepSeek-V4.1-Flash-1214 部署实测，GPUWorks Day 0 支持-云轴科技 ZStack",
+   "url": "https://www.zstack.io/brand-news/news/product-news/7115.html",
+   "snippet": "# DeepSeek-V4.1-Flash-1214 部署实测，GPUWorks Day 0 支持"
+  },
+  {
+   "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214 · Hugging Face",
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "snippet": "#### Quantize for lower memory use"
+  },
+  {
+   "title": "DeepSeek V4.1 Flash 1214 Inference Instructions and Benchmark Results on AMD and NVIDIA GPUs",
+   "url": "https://docs.vultr.com/models/deepseek-v41/deepseek-v4.1-flash-1214",
+   "snippet": "## Deployments on Vultr"
+  },
+  {
+   "title": "DeepSeek V4.1 Flash 1214 552B VRAM Requirements",
+   "url": "https://canitrun.dev/models/deepseek-v4.1-flash-1214",
+   "snippet": "# DeepSeek V4.1 Flash 1214 552B"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/lucataco/DeepSeek-V4.1-Flash-1214-2x-DGX-Spark/blob/main/results/RESULTS.md",
+   "status": 200,
+   "text": "DeepSeek-V4.1-Flash-1214-2x-DGX-Spark/results/RESULTS.md at main · lucataco/DeepSeek-V4.1-Flash-1214-2x-DGX-Spark · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} lucataco DeepSeek-V4.1-Flash-1214-2x-DGX-Spark Repository navigation Code Issues Pull requests Actions Projects Security and quality Insights More items Files Expand file tree main Breadcrumbs DeepSeek-V4.1-Flash-1214-2x-DGX-Spark / results / RESULTS.md Copy path Blame More file actions Blame More file actions Latest commit History History History 91 lines (74 loc) · 5.83 KB main Breadcrumbs DeepSeek-V4.1-Flash-1214-2x-DGX-Spark / results / RESULTS.md Copy path Top File metadata and controls Preview Code Blame 91 lines (74 loc) · 5.83 KB Raw Copy raw file Download raw file Outline Edit and raw actions Results Measured 2026-12-15 on two ASUS Ascent GX10 nodes (NVIDIA GB10, 128 GB unified memory each, DGX OS 7.6.0, kernel 7.0.0-1027-nvidia, driver 580.196.07) joined by one ConnectX-7 cable (two RoCE rails, MTU 9000). Component Version Recipe MiaAI-Lab/DeepSeek-v4.1-Flash-1017-2x-DGX-Sparks @ c7f2b85 , plus patches/ Engine TensorFold's native Zig engine, bertholomus/TensorFold deepseek-v41-zig @ fbbc971 (inputs' tools @ 5940208 , kernel kit @ abe07c7 ), image tensorfold-dsv41:exl3-tp2-8a98ae503d"
+  },
+  {
+   "url": "https://www.cnblogs.com/gpustack/p/23990146",
+   "status": 200,
+   "text": "8×H100 跑通 DeepSeek-V4.1-Flash-1214：GPUStack + vLLM 0.32.0 部署实录 - GPUStack - 博客园 会员 周边 新闻 博问 闪存 赞助商 Chat2DB 所有博客 当前博客 我的博客 我的园子 账号设置 会员中心 简洁模式 ... 退出登录 注册 登录 gpustack 博客园 首页 新随笔 联系 订阅 --> 管理 8×H100 跑通 DeepSeek-V4.1-Flash-1214：GPUStack + vLLM 0.32.0 部署实录 这次用单机 8×H100 PCIe 80GB ，在 GPUStack v2.2.3 中沿用已经跑通 1017 的 vLLM 0.32.0 自定义后端，完成 DeepSeek-V4.1-Flash-1214 的切换。模型从 ModelScope 下载到本地，权重约 475 GiB；从 GPUStack 拉起容器到 OpenAI 兼容接口就绪，冷启动用时 6 分 29 秒 。 先说结论：本次检查发现 1214 与 1017 的 config.json 、 tokenizer.json 和权重张量名称集合一致，因此这套冻结环境可以直接复用镜像与参数。但“同构”只说明加载接口和模型结构没有变化， 不等于输出行为完全一致 。回答质量、工具调用和 DSpark 仍需单独验证。 项目 本次配置与结果 平台与引擎 GPUStack v2.2.3、vLLM 0.32.0 自定义版本 GPU 8×H100 PCIe 80GB，单机 TP8 + EP 模型 DeepSeek-V4.1-Flash-1214，48 个 safetensors 分片，约 475.25 GiB 上下文 配置为 524,288 tokens，模型原生上限为 1,048,576 tokens 单卡显存 模型加载占用 38.36 GiB、CUDA Graph 2.28 GiB、KV cache 22.19 GiB KV cache 合计 6,503,660 tokens；按 524K 静态换算约 12.40 个满长请求， 不是实测并发能力 Engram 每 rank 卸载 11.80 GiB pinned host memory，8 rank 合计约 94 GiB 冷启动 6 分 29 秒；模型加载 137.6～146.0 s，CUDA Graph 捕获 32 s 轻载观测 1～3 路自然流量，生成吞吐中位数 197.1 tok/s；不是压测结果 DSpark 平均接受长度 3.33 tokens/step，draft 接受率均值 46.5% 本文保留完整部署参数、启动时间线和真实日志口径。所有数字均来自这台单机 8×H100 PCIe 环境。 一、背景与模型速览 2026 年 12 月 14 日，DeepSeek 发布 DeepSeek-V4.1-Flash-1214，这是继 1017 之后的更新版本，权重以 MIT 许可证在 Hugging Face 和 ModelScope 开放。官方模型卡称，新版本在输出长度相近的前提下，通过并行工具调用减少往返和等待时间，并提升了 Computer Use 等长流程任务的表现。本文只讨论本地部署， 不评价官方 API 的价格与服务策略 。 官方 README 显示，1214 相比 1017 的成绩分别提升到：Terminal-Bench 4.1 61.1（原 39.2）、Terminal-Bench Science 0.1 46.5（11.3）、SWE-sweep 13.1（4.9）、OSWorld V2.1 83.3（74.9）、THU-ResearchMath 65.7（42.7）。但部署侧先要回答的是： 旧引擎还能不能加载新权重 。 （一）1214 改了什么 把权重拉下来后，我先对比 1017 与 1214： config.json 和 tokenizer.json 逐位一致；权重索引都是 96,085 个张量，名称集合与 total_size 相同。这意味着 模型结构与加载接口没有变化 ，镜像和启动参数可以作为复用起点；生成行为是否一致仍要实测。 （二）规格速览：一份 config 看清模型 表 1 汇总了 1214 的 config.json 、Hugging Face 元数据与 vLLM 官方 Recipe，后文的参数取舍都围绕这些数字展开。 表 1 DeepSeek-V4.1-Flash-1214 关键规格 项目 规格 架构 DeepseekV41ForCausalLM（model_type：deepseek_v41），多模态 MoE（文本 + 视觉） 规模 Hugging Face 元数据显示约 763B 参数；vLLM 官方 Recipe 将文本主干描述为约 552B，prefill 每 token 激活约 8B，decode 约 16B 文本主干 40 层，hidden 5120，64 个注意力头 / 1 个 KV 头（head_dim 512），q_lora 1280，o_lora 1024 MoE 384 个路由专家 + 1 个共享专家，top-6，scoring 用 sqrtsoftplus，路由缩放 1.5 上下文 原生 1,048,576 tokens（YaRN ×16，原始长度 65,536） 词表与 Engram 词表 129,280；Engram 表位于第 1、14 层（两张表合计约 7.68 亿行嵌入） 量化 权重 FP8（32×32 block，ue8m0 scale），专家 FP4（expert_dtype：fp4） 视觉编码器 32 层，hidden 1024，patch 14，单图最多 1024 tokens 投机解码 DSpark：num_nextn_predict_layers=3，block_size=5，target layers 37–39 权重 48 个 safetensors 分片，475.25 GiB，索引共 96,085 个张量 其中最容易被忽略的是量化方式、视觉编码器和 DSpark，它们分别影响 vLLM 的量化内核、多模态 warmup 和投机解码草稿模型加载。本文日志确认，这三条路径在当前 vLLM 0.32.0 镜像中都进入了初始化流程。 二、同构性核对：1017 的 vLLM 后端能不能直接跑 1214 GPUStack 里服务 1017 的 vLLM 0.32.0 后端，能不能直接加载 1214？这次的答案是能。核对分三个层面：配置文件、分词器和权重索引。 （一）三个层面逐位核对 表 2 1017 与 1214 的同构性核对（在 172 节点同一块盘上直接对比） 核对项 DeepSeek-V4.1-Flash-1017 DeepSeek-V4.1-Flash-1214 结论 config.json MD5 e1e4964ca281289b9bc74de57a7ebcf5 e1e4964ca281289b9bc74de57a7ebcf5 逐位一致 tokenizer.json MD5 8a8245dc7f6c6bfcb068"
+  }
+ ]
+}

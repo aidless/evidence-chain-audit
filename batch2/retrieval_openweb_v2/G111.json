@@ -1,0 +1,51 @@
+{
+ "id": "G111",
+ "query": "50 倍加速意味着预处理从推理链路的瓶颈变成几乎感觉不到存在。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T21:11:42+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "扼杀 AI 流水线吞吐量的预处理瓶颈",
+   "url": "https://tianpan.co/zh/blog/2026/05/02/preprocessing-bottleneck-ai-pipeline-throughput",
+   "snippet": "问 AI"
+  },
+  {
+   "title": "LLM 推理服务部署：vLLM、SGLang 与连续批处理各自解决哪一段 - 贺宏磊的个人博客",
+   "url": "https://www.hehonglei.cn/posts/llm-inference-serving-vllm-sglang-continuous-batching",
+   "snippet": "## 一、加机器之前，先看 GPU 在等什么 [\\#](#一加机器之前先看-gpu-在等什么)"
+  },
+  {
+   "title": "大模型推理优化关键技术及 应用实践研究报告",
+   "url": "https://www.caict.ac.cn/kxyj/qwfb/ztbg/202604/P020260415615308750699.pdf",
+   "snippet": "### 的 KV Cache 成为解码（Decode）阶段显存消耗的主要瓶颈。产学界"
+  },
+  {
+   "title": "什么是推理加速 | 推理加速手册",
+   "url": "https://inference.mavenzero.com/guide/what-is-inference",
+   "snippet": "# 什么是推理加速"
+  },
+  {
+   "title": "大模型推理加速到底加速在哪？我把批处理、KV cache 和冷启动算了一遍_mb6ac9f27facf1c的技术博客_51CTO博客",
+   "url": "https://blog.51cto.com/u_17798257/15042530",
+   "snippet": "> 以下数字基于 7B 稠密模型（28 层、隐藏维 3584，FP16）与 A10（24G、HBM 带宽约 600GB/s）的公开规格推算，用来讲清量级关系，不是某张卡的真机跑分；落地请以你的机型与框架版本为准。"
+  },
+  {
+   "title": "The Preprocessing Bottleneck That Kills AI Pipeline Throughput",
+   "url": "https://tianpan.co/blog/2026-05-02-preprocessing-bottleneck-ai-pipeline-throughput",
+   "snippet": "A team builds a RAG-backed feature, measures end-to-end latency, finds it unacceptably slow, and immediately starts optimizing the model call. They try a smaller model, batch requests, tune temperature and token limits. After two sprints of work, latency drops by 15%. The feature is still too slow. "
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://tianpan.co/zh/blog/2026/05/02/preprocessing-bottleneck-ai-pipeline-throughput",
+   "status": 200,
+   "text": "扼杀 AI 流水线吞吐量的预处理瓶颈 跳转到主要内容 TianPan.co 课程 全部课程 浏览全部课程，含免费与 Insider 课程。 系统设计与架构 学习如何设计可扩展的系统，攻克系统设计面试。 产品管理 掌握在科技领域成为优秀产品经理所需的技能。 进军 Web3 学习 Web3 与区块链技术的基础知识。 打磨界面 掌握创建美观且实用用户界面的艺术。 心灵重启 探索技术、正念与个人成长的交集。 博客 产品 论坛 搜索 中文 博客 扼杀 AI 流水线吞吐量的预处理瓶颈 2026年5月2日 阅读需 2 分钟 Tian Pan ai-engineering rag performance mlops 问 AI 某团队构建了一个 RAG 功能，测量端到端延迟后发现慢得无法接受，随即开始优化模型调用。他们尝试了更小的模型、批量请求，并调整了 temperature 和 token 上限。经过两个迭代周期，延迟下降了 15%，但功能依然太慢。他们从未测量过的是：在 LLM 收到任何提示词之前，文本分块和嵌入生成就已经耗费了 600ms。 这种模式在分布式系统中普遍到有了专有名词：优化了错误的组件。在 AI 流水线中，LLM 调用显而易见且易于测量，而其之前的所有环节都是隐形的——除非你主动做埋点，否则根本发现不了——而吞吐量恰恰死在那里。 延迟究竟藏在哪里 ​ 典型的生产级 RAG 流水线是这样的：查询到达，进行嵌入，用于搜索向量库，将相关分块拼装成提示词，最后由 LLM 生成响应。工程师倾向于把这理解为\"检索 + 生成\"，并对生成环节做性能分析。 实际的延迟分布远没那么好看。仅查询嵌入在 CPU 上就需要约 85ms ——这还是向量搜索开始之前。文档摄入流水线更糟：使用标准工具做 PDF 解析，每页耗时 5–30 秒；即便是快速的专用解析器，每页也稳定在约 6 秒。分块又为每份文档额外增加 100–500ms。元数据富化——提取表格、标题、来源信息——还会在此基础上叠加多轮处理。 在埋点完善的生产系统中，延迟分布通常大致如下： 查询嵌入：占查询路径延迟的 15–25% 向量数据库搜索：5–10% 提示词组装：2–5% LLM 推理（首 token 时间）：15–30% LLM 生成：10–40% 网络、编排、序列化：其余部分 模型调用只是诸多因素之一，而且往往不是最大的。然而团队只给模型做埋点，其余部分一片黑暗。 预处理瓶颈的三大类型 ​ 并非所有预处理瓶颈都相同，它们分为三类，各有不同的解法。 摄入路径瓶颈 最为严重，发生在文档解析、分块、嵌入生成和向量库写入阶段。一项针对 800+ 文档的基准测试发现，仅文档类型一项就能导致解析准确率相差 55 个百分点——法律文档用合适的专用工具可达约 95% 的准确率，而布局复杂的学术论文只有 40–60%。性能影响同样戏剧性：基于前沿 LLM 的解析器每秒只能处理 0.03–0.1 页；而像 Uni-Parser 这样的专用工具在现代 GPU 硬件上可达每秒 20 页。选错工具会让摄入瓶颈恶化一到两个数量级。 嵌入生成往往是大规模摄入的限速步骤。实时嵌入 API 有速率限制，而批量处理 API 没有。那些对批量摄入使用实时嵌入端点的团队——因为和查询时用的是同一个端点，图方便——最终付出了比使用批量 API 高 2–3 倍的成本和慢 5–10 倍的摄入速度。 查询路径瓶颈 在查询时出现，直接影响用户侧延迟。查询嵌入和分词在每次请求上都会执行。对大多数西方语言文本，分词快到可以忽略不计。但对于形态丰富的语言或 JSON 等结构化数据格式，分词延迟每次请求可能增加 50–200ms——足以在低延迟 API 中主导整个延迟预算。这一类型最容易让团队猝不及防，因为\"嵌入前的文本归一化\"不像是热路径。 架构错配瓶颈 最为隐蔽，发生在流水线架构是为某种使用模式设计的，却被部署到另一种场景时。最典型的例子：构建了一个同步、阻塞请求的摄入流水线，处理几十份文档没问题，但到了几万份时就成了吞吐量上限。当文档摄入和查询服务争抢同一个计算预算时，任何大型摄入任务都会降低查询延迟。这不是优化问题，而是结构性问题。 先做剖析：找到真正的瓶颈 ​ 识别自己属于哪种类型的唯一方法，是显式地追踪每个阶段。这听起来显而易见，但实践中并不常见。大多数团队对模型调用有可观测性（通过服务商 dashboard 或 SDK 层日志），对 HTTP 层有可观测性（通过应用监控），而中间的预处理流水线却往往是黑暗地带。 正确的做法是使用 OpenTelemetry 的按阶段 span。流水线中的每个主要步骤（摄入：解析→分块→嵌入→写入；查询路径：分词→嵌入→搜索→组装）都有自己的 span 并记录耗时。收集第 95 百分位延迟，而不是均值——预处理瓶颈往往在均值出现之前就先体现在尾部延迟上。 读取追踪数据时，需要注意以下几点： CPU 密集型 vs I/O 密集型阶段 ：如果分块慢，是 CPU 密集型，受益于并行化。如果向量库写入慢，可能是 I/O 密集型，受益于批量处理。 序列化开销 ：将数据转换为向量数据库期望的格式（例如为 Qdrant 构建批量对象）可能比插入 RPC 本身还慢。这是 CPU 密集型操作，受益于多进程，而非 asyncio。 单文档 vs 单批次计时 ：两种方式都要报告延迟。一个在单文档看来可接受的阶段，在单批次维度可能因为无法并行化而成为瓶颈。 在获得阶段级数据之前不要优化。确实存在模型调用本来就是瓶颈的情况——但也存在 600ms 的查询嵌入被归咎于\"推理慢\"的情况。 异步预处理：将摄入与查询服务解耦 ​ 摄入路径瓶颈的结构性修复方案是架构分离。摄入和查询服务应作为独立服务运行，通过队列连接。 在基于队列的摄入流水线中，文档到达时被推送到消息队列（Kafka、RabbitMQ 或云原生替代品）。一个独立的 worker 集群异步消费队列：解析、分块、嵌入、写入——每个步骤都可独立扩展。查询服务只从已填充好的向量库读取，完全不接触摄入流水线，不存在资源竞争。 收益是叠加的。在大量入库或批量导入时，摄入 worker 可以独立扩容，不影响查询延迟。解析步骤的失败不会级联到查询服务。可以重新部署或升级摄入 worker，而无需触碰查询路径。 同样的原则适用于大规模的嵌入生成。处理数百万份文档时，批量嵌入服务（Databricks、SageMaker 及类似平台均提供）比实时嵌入 API 节省 3–5 倍成本，并消除速率限制上限。代价是嵌入可用前会增加延迟，这对大多数摄入工作流是可接受的，对查询路径嵌入（仍实时运行）则无关紧要。 一个不那么显眼的含义：异步摄入要求查询服务能容忍陈旧的嵌入。30 秒前上传的文档可能尚未可搜索。这是否可以接受取决于使用场景。对大多数企业知识库应用而言可以；对实时文档协作则不行。应根据特定产品的延迟需求而非通用场景来设计架构。 多级缓存：最快的预处理是不做预处理 ​ 流水线埋点完成、摄入/查询路径解耦之后，缓存是 ROI 最高的优化手段。通用原则：任何随时间稳定、计算成本高昂的预处理结果都应被缓存。 查询嵌入缓存 是最容易、回报最高的一层。任何"
+  },
+  {
+   "url": "https://www.hehonglei.cn/posts/llm-inference-serving-vllm-sglang-continuous-batching",
+   "status": 200,
+   "text": "LLM 推理服务部署：vLLM、SGLang 与连续批处理各自解决哪一段 - 贺宏磊的个人博客 and some other elements idk why --> 贺宏磊的个人博客 主页 博客 技术 阅读 工具 归档 关于 --> 主页 博客 技术 阅读 工具 归档 关于 主题色 250 Honglei He 兴趣使然的网文作家，前端工程师~ 分类 AI 26 互联网 17 其他 40 前端 30 后端 10 安全 5 示例 7 网站 13 更多 标签 :has() A/B 测试 a11y Agent AgentCore AI AI Agent AI for Science AI IDE AI 编程 Algolia animation-timeline Ant Design X Anycast API Apple ARIA ASR Astro AVIF AWS Bedrock BGP Bug bug修复 C++ Cache Storage Cache-Control CAP CDN CI Claude API Claude Code Cloudflare Workers Code Review commit message Constraint Validation API CORS CoT CSRF CSS CSS Nesting CUPS Custom Elements CVE Declarative Shadow DOM Demo DevOps dialog Diátaxis DKIM DMARC DNS Docker dotfiles E2E Edge Runtime Embedding ETag etcd Evals Flight font-display Function Calling fzf Git GitHub glibc GraphQL Guardrails HTML HTTP HTTP/3 HTTPS i18n IC IndexedDB Intersection Observer Intl Intl.Segmenter IPP JavaScript JEV jq JSON-LD Kafka KV缓存 LCP Linux LLM LLM-as-a-Judge localStorage Loop Engineering Markdown MCP MemGPT mise Monorepo MSW MVCC MySQL Neovim Nginx Node.js npm Nx OAuth2 Ollama Open Graph Open WebUI OpenTelemetry OPFS Pagefind PDF PKM Playwright pnpm Popover API PostgreSQL PostScript Prometheus Prompt Engineering Prompt Injection Pull Request PWA Python QUIC RabbitMQ Raft RAG ReAct React rebase Redis REST ripgrep RPKI RSC Rust Safari SEO Server Components Service Worker SGLang Shadow DOM SharedArrayBuffer Shell Side Project Signal Source Map SPF SQL SQLite SQL注入 squash srcset SRE SSE Stack Overflow Svelte test-time compute TLS top layer Trae Transferable tRPC TTS Turborepo TypeSafe AI TypeScript USB-C VAPID Vision Vite Vitest vLLM WAIC WASI Wasm WasmGC WCAG Web Web Components Web Push Web Worker WebAssembly WebP WebRTC WebSocket Web安全 Web平台 Web开发 Web性能 WWDC XSS 一致性 上下文切换 上下文工程 上下文窗口 不确定性 个人成长 个税 事务 事故复盘 互联网 产品经理 人体工学 人工智能 代码注释 代码质量 优化 供应链安全 依赖管理 倦怠 健康 共识算法 兼容性 内核漏洞 最佳实践 决策模型 几何 出海 分布式系统 分布式锁 前端 前端安全 前端工程化 功能下线 加密 动画 劳动法 协作 单元测试 博客 历史 反向代理 变异测试 可观测性 可访问性 可靠性 后端 向量数据库 向量检索 命令行 命名 咖啡因 响应式设计 回源 团队协作 国际化 图片优化 复数规则 多模态 多线程 大模型 姚期智 字体 学习方法 安全 实时交互 实时通信 客制化 家庭 容器安全 容器查询 工位 工作流 工具开发 工具调用 工程实践 工程思维 工程文化 布局 年度复盘 年终奖 并发控制 幻灯片 幻觉 延迟优化 开发工具 开发环境 开发范式 开源 弃用策略 微调 思维链 性能优化 性能分析 恋爱 懒加载 成本优化 打印机 技术债 技术写作 技术分享 技术管理 技术资产 技术面试 技术黑话 报错信息 招聘 授权 推理优化 推理服务 推理模型 提示工程 摸鱼 故障排查 效率 效率工具 数据库 文档 方法论 无限滚动 时间估算 显示器 曝光统计 期权 本地化 本地大模型 本地提权 本站 术语 构建工具 架构 查询优化 概率 模型选型 正则表达式 沟通 流式渲染 测试 测试生成 浏览器 浏览器兼容 浏览器存储 消息队列 深度工作 源码阅读 滚动驱动动画 漏洞 演讲 焦点管理 版本号 版本控制 特异性 状态管理 独立开发 环境差异 生活 用户沟通 相似度搜索 知识图谱 知识管理 硬件 社交分享 社区 社区治理 离线优先 程序员笑话 站内搜索 笔记 算法 系统设计 索引 组件化 组织设计 结构化克隆 结构化数据 统计 维护成本 维护者 缓存 编程 编程习惯 编程笑话 编程语言 编程趣闻 编译器 网站开发 网络协议 网络安全 职业发展 职业成长 职场 自动化 自治系统 自洽性 英语学习 苹果 薪酬 表单校验 表达 记忆系统 设计 评测 语义化版本 语音 Agent 调试 负载均衡 贡献指南 跨域 路由 转行 软件工程 软件测试 输入延迟 边缘计算 运维 进度汇报 连续批处理 选择器 通知 邮件 邮件送达率 部署 重构 量子AI 错误监控 键盘 隔离级别 集成测试 需求变更 需求沟通 静态站点 面试 项目管理 高可用 高并发 更多 目录 ▼ 一、加机器之前，先看 GPU 在等什么 二、prefill 和 decode 是两种不同的负载 三、静态批处理：GPU 在等最长的那条请求 四、连续批处理：把调度粒度降到每一步 五、PagedAttention：KV cache 的碎片就是吞吐 六、前缀缓存：Agent 场景的隐藏账单 七、chunked prefill 与 PD 分离：别让长 prompt 卡住 de"
+  }
+ ]
+}

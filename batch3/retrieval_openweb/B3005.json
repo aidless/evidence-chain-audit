@@ -1,0 +1,51 @@
+{
+ "id": "B3005",
+ "query": "它支持批量（Batch）抓取任务，可一次提交多个已知 URL / 大规模抓取。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:18:06+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Batch API: scrape a list of URLs in one job",
+   "url": "https://docs.hydrafetch.com/endpoints/batch",
+   "snippet": "# Batch API: scrape a list of URLs in one job"
+  },
+  {
+   "title": "Introduction to Batch",
+   "url": "https://docs.zenrows.com/batch/introduction",
+   "snippet": "# Introduction to Batch"
+  },
+  {
+   "title": "Batch scrape",
+   "url": "https://docs.spidra.io/batch-scrape",
+   "snippet": "# Batch scrape"
+  },
+  {
+   "title": "Batch · Zenrows. An open queue. Drained at your pace.",
+   "url": "https://www.zenrows.com/products/batch",
+   "snippet": "---"
+  },
+  {
+   "title": "Batch Scraping API: scrape thousands of URLs | ScrapeIt Docs",
+   "url": "https://docs.scrapeit.io/products/batch-scraping",
+   "snippet": "# Batch Scraping API [​](#batch-scraping-api)"
+  },
+  {
+   "title": "Batch Web Scraping API: 10,000 URLs per Call | Spicrawl",
+   "url": "https://spicrawl.com/batch-scraping",
+   "snippet": "# Batch web scraping API"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://docs.hydrafetch.com/endpoints/batch",
+   "status": 200,
+   "text": "Batch API: scrape a list of URLs in one job - Hydrafetch Documentation Index Fetch the complete documentation index at: /llms.txt Use this file to discover all available pages before exploring further. Skip to main content Hydrafetch home page Search... ⌘ K Support Start for free Start for free Search... Navigation Web Scraping Batch API: scrape a list of URLs in one job Documentation Blueprints Help Center API Reference Changelog Get started Introduction Quickstart Authentication SDKs Core concepts Formats Extraction quality Untrusted content Credits & billing Brand data Caching Jobs & webhooks Errors Rate a result Web Scraping Scrape Map Crawl Batch Search News Media Logo Web Extraction Extract Data indexes Jobs Companies Investors Monitoring Monitors On this page Back to top Batch or crawl? When to use it Example Options Getting the results Cancelling a batch Cost Next steps Web Scraping Batch API: scrape a list of URLs in one job Copy page Copy page Send a list of URLs you already have and read them all as one background job, with results in the order you sent them. Copy page Copy page POST /v1/web/batch reads a list of URLs you give it, as one background job. There is no discovery: you choose exactly which pages. You get a batchId straight away, then poll it or let a webhook tell you as pages finish. 1 credit per page read. Batch or crawl? Batch You give the URLs. Best when you already know which pages you want. Crawl We find the URLs from a starting page. Best for a whole site or section. When to use it You have a set of URLs, from your own data, a sitemap or a Map call, and want them all read in one job. You want the same options applied to every URL. Example cURL Node Python curl -X POST https://api.hydrafetch.com/v1/web/batch \\ -H \"X-API-Key: hf_your_key_here\" \\ -H \"Content-Type: application/json\" \\ -d '{ \"urls\": [ \"https://example.com/a\", \"https://example.com/b\", \"https://example.com/c\" ], \"scrapeOptions\": { \"formats\": [\"markdown\", \"structured\"] } }' import { Hydrafetch } from \"@hydrafetch/node-sdk\" ; const hf = new Hydrafetch ( process . env . HYDRAFETCH_API_KEY ); const job = await hf . batchAndWait ( [ \"https://example.com/a\" , \"https://example.com/b\" , \"https://example.com/c\" ], { scrapeOptions: { formats: [ \"markdown\" , \"structured\" ] } }, ); job . pages . forEach (( p ) => console . log ( p . url , p . status )); import requests res = requests.post( \"https://api.hydrafetch.com/v1/web/batch\" , headers = { \"X-API-Key\" : \"hf_your_key_here\" }, json = { \"urls\" : [ \"https://example.com/a\" , \"https://example.com/b\" , \"https://example.com/c\" , ], \"scrapeOptions\" : { \"formats\" : [ \"markdown\" , \"structured\" ]}, }, ) batch_id = res.json()[ \"batchId\" ] The batch starts at once: { \"batchId\" : \"019f3c09-6fae-740f-9257-10c2b6af7f43\" , \"status\" : \"queued\" } Entries that are not valid http or https URLs are skipped instead of failing the whole batch. They come back in invalidUrls , which is absent when every URL was valid. A batch with no valid UR"
+  },
+  {
+   "url": "https://docs.zenrows.com/batch/introduction",
+   "status": 200,
+   "text": "Introduction to Batch - Zenrows Documentation Index Fetch the complete documentation index at: /llms.txt Use this file to discover all available pages before exploring further. Skip to main content Assistant Responses are generated using AI and may contain mistakes. Contact support Zenrows is now a native n8n node. Get the node Zenrows home page Search... ⌘ K Ask Assistant ⌘ I Pricing Log In Start free Start free Search... Navigation Batch Introduction to Batch Get Started API API Reference CLI SDK MCP Integrations Academy Documentation Get started with Zenrows' web data infrastructure Get Started Authentication Overview Fetch Introduction Fetch Setup Make Your First Request Common Use Cases and Recipes Features Troubleshooting FAQ Extract Introduction Extract Setup Endpoints Crawl New Introduction Crawl Setup Endpoints Batch Introduction Batch Setup Endpoints Help Browser Introduction Browser Setup Puppeteer: Your First Request Playwright: Your First Request Features Practical Use Cases FAQ Residential Proxies (Legacy) Introduction Residential Proxies Setup Make Your First Request Features FAQ Guides Python Requests Python Requests and BeautifulSoup Integration NodeJS Axios JavaScript, NodeJS and Cheerio Integration On this page Back to top Use It from Any Language Why Use It How It Works Core Concepts Key Features Flexible submission Full control over scraping Results, your way Completion notifications Reruns and run control Scheduled jobs Cost transparency Reliability Security Limits Pricing OpenAPI Spec Next Steps Batch Introduction to Batch Copy page Copy page Scrape large lists of URLs reliably with Zenrows Batch. Submit a job, track its progress, and collect the results without building your own orchestration. Copy page Copy page Batch is available to every Zenrows account. You just need an active Zenrows API key; your existing Fetch key works without any extra setup. Zenrows Batch is a managed service that scrapes large lists of URLs for you. You hand it the URLs and the scraping configuration you want, and the API runs the work reliably: it queues each request, retries transient failures, stores every result, and notifies you when the batch finishes. Whether you scrape a few hundred pages or a few hundred thousand, Batch gives you one consistent way to submit work, track progress, and collect results, without operating the orchestration yourself. Batch Setup Confirm access, find your API key, and submit your first job in minutes. API Reference Every endpoint, with runnable examples in seven languages. Use It from Any Language Every Batch feature is available over a plain HTTPS REST API, so you can integrate from any language with nothing more than an HTTP client. The API reference shows every request in Python, Node.js, Java, PHP, Go, Ruby and cURL. Official Python , Node.js and Go SDKs wrap the same calls. The CLI and the MCP server cover submitting, tracking and recovering jobs; schedules, webhooks, exports, CSV inputs and open jobs ar"
+  }
+ ]
+}

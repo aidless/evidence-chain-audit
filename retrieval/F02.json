@@ -1,0 +1,25 @@
+{
+ "id": "F02",
+ "query": "GitHub 已经拿下 15000 Stars。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D065",
+   "url": "https://github.com/Prism-Shadow/awesome-rsi",
+   "score": 29.623,
+   "excerpt": "stomer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} Prism-Shadow awesome-rsi Repository navigation Code Issues Pull requests 3 ( 3 ) Actions Projects Security and quality Insights More items awesome-rsi Public Notifications You must be signed in to change notification settings Fork 55 ( 55 ) Star 725 ( 725 ) You must be signed in to star a repository About An Open Index of RSI Papers prism-shadow.github.io/awesome-rsi/ Topics ai autoresearch claude-code codex deepseek-harness gpt llm paper research rsi Resources Readme Activity Custom properties Stars 725 stars Watchers 7 watching Forks 55 forks Report re"
+  },
+  {
+   "doc_id": "D040",
+   "url": "https://github.com/shiyu-coder/Kronos",
+   "score": 29.47,
+   "excerpt": "s Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} shiyu-coder Kronos Repository navigation Code Issues 228 ( 228 ) Pull requests 89 ( 89 ) Actions Projects Security and quality Insights More items Kronos Public Notifications You must be signed in to change notification settings Fork 8.2k ( 8.2k ) Star 49.8k ( 49.8k ) You must be signed in to star a repository About Kronos: A Foundation Model for the Language of Financial Markets Resources Readme MIT license Activity Stars 49.8k stars Watchers 429 watching Forks 8.2k forks Report repository master Branches Tags Go to file C"
+  },
+  {
+   "doc_id": "D011",
+   "url": "https://github.com/galilai-group/prh-proof",
+   "score": 29.443,
+   "excerpt": "ts Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} galilai-group prh-proof Repository navigation Code Issues 2 ( 2 ) Pull requests Actions Projects Security and quality Insights More items prh-proof Public Notifications You must be signed in to change notification settings Fork 31 ( 31 ) Star 324 ( 324 ) You must be signed in to star a repository About No description, website, or topics provided. Resources Readme MIT license Activity Custom properties Stars 324 stars Watchers 8 watching Forks 31 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 2 Commits 2 Commits Folders and file"
+  }
+ ]
+}

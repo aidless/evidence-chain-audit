@@ -1,0 +1,51 @@
+{
+ "id": "B4117",
+ "query": "据 Google 披露，其 Chrome 安全团队用 Gemini Titanium 在 Chromium 代码库中发现 140 个此前未知的漏洞。",
+ "engine": "exa",
+ "retrieved_at": "2026-12-18T09:44:24+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Introducing Gemini Titanium for frontier cyber defense",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "snippet": "# Advancing frontier cyber defense with Gemini Titanium Dec 16, 2026 Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense."
+  },
+  {
+   "title": "Google gave researchers 48 hours with Gemini Titanium — they found more than 100 zero-days - The New Stack",
+   "url": "https://thenewstack.io/gemini-titanium-cybersecurity-model/",
+   "snippet": "## Finding bugs in Chrome Google’s Chrome security team ran Titanium through CodeMender, the company’s autonomous security agent, on Chromium’s multi-process C++ codebase. The model uncovered five times as many verified vulnerabilities as comparable models, including 140 previously unknown flaws, so"
+  },
+  {
+   "title": "Gemini Titanium验证漏洞数是同级模型5倍，Chromium发现140个此前未知漏洞 | OO.NEWS",
+   "url": "https://oo.news/zh-CN/news/4ea4385fc145",
+   "snippet": "## DeepMind Blog 单一来源 2026年12月16日星期三"
+  },
+  {
+   "title": "Gemini Titanium: Google’s new cyber AI finds 140 unknown Chromium flaws | heise online",
+   "url": "https://www.heise.de/en/news/Gemini-Titanium-Google-s-new-cyber-AI-finds-140-unknown-Chromium-flaws-11564313.html",
+   "snippet": "Dec 17, 2026 at 12:59 pm CET - Tomislav Bezmalinović ### Google reports more than 100 newly discovered vulnerabilities in 48 hours"
+  },
+  {
+   "title": "谷歌发布网络安全模型，48小时测出超百个零日漏洞，仅限审核通过伙伴使用",
+   "url": "https://jg-static.eeo.com.cn/article/info?id=3e5ed50ccb1c18e680286f15123a8929",
+   "snippet": "2026-12-17 17:13:10 中新经纬12月17日电 如，在Chrome浏览器中发现并修复隐藏漏洞。在Chrome浏览器安全团队的测试中，研究人员将Gemini Titanium接入谷歌自动化漏洞发现与修复智能体CodeMender，对开源浏览器项目Chromium进行测试。Gemini Titanium发现的已验证漏洞数量是同类竞争模型的5倍，并且在Chromium的多进程架构中展现了更深入的根本原因分析能力——发现了早期模型遗漏的跨组件缺陷，其中包括140个此前未知的漏洞。"
+  },
+  {
+   "title": "Gemini Titanium 发现140个未知漏洞，修复压力留给了工程师 - ic.work",
+   "url": "https://www.ic.work/article/gemini-titanium-finds-140-unknown-vulnerabilities-and-tests",
+   "snippet": "安全 2026年12月17日 作者：Evan Neural 版权所有：ic.work Google 新发布的网络安全模型 Gemini Titanium，在 Chromium 测试中找出了 140 个此前未知的漏洞。Google 还说，它发现的已验证漏洞数量达到同类竞争模型的 5 倍。 ## 97% 的补丁更好，不等于修好了 97%"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "status": 200,
+   "text": "Introducing Gemini Titanium for frontier cyber defense Skip to main content Advancing frontier cyber defense with Gemini Titanium Innovation & AI Products & platforms Company news Feed Newsletter Back Innovation & AI See all in Innovation & AI Models & Research Google DeepMind Google Research Google Labs Gemini models Quantum computing See all Products Developer tools Gemini app Gemini Notebook See all Infrastructure & cloud Global network Google Cloud See all Technology Safety & Security Health See all Learn more: Google DeepMind blog Google Research blog Google Developers blog Google Cloud blog Back Products & platforms See all in Products & platforms Products Search Maps Chrome Google Photos Google Workspace Learning & Education Shopping See all Platforms Android Google Play Wear OS See all Devices Pixel Google Nest Fitbit Chromebook Googlebook See all Learn more: Google Ads & Commerce blog Waze blog YouTube blog Back Company news See all in Company news Outreach & initiatives Creating opportunity Safety & security Google.org Public policy Sustainability Health See all Leadership Sundar Pichai, CEO More authors See all Inside Google Around the globe Life at Google See all Learn more: Google Security blog Innovation & AI Innovation & AI See all in Innovation & AI Models & Research Google DeepMind Google Research Google Labs Gemini models Quantum computing See all Products Developer tools Gemini app Gemini Notebook See all Infrastructure & cloud Global network Google Cloud See all Technology Safety & Security Health See all Learn more: Google DeepMind blog Google Research blog Google Developers blog Google Cloud blog Products & platforms Products & platforms See all in Products & platforms Products Search Maps Chrome Google Photos Google Workspace Learning & Education Shopping See all Platforms Android Google Play Wear OS See all Devices Pixel Google Nest Fitbit Chromebook Googlebook See all Learn more: Google Ads & Commerce blog Waze blog YouTube blog Company news Company news See all in Company news Outreach & initiatives Creating opportunity Safety & security Google.org Public policy Sustainability Health See all Leadership Sundar Pichai, CEO More authors See all Inside Google Around the globe Life at Google See all Learn more: Google Security blog Feed Advancing frontier cyber defense with Gemini Titanium Share x.com Facebook LinkedIn Mail Copy link [] Preferences Global (English) Africa (English) Australia (English) Brasil (Português) Canada (English) Canada (Français) Česko (Čeština) Deutschland (Deutsch) España (Español) France (Français) Greece (Ελληνικά) India (English) Indonesia (Bahasa Indonesia) Ireland (English) Italia (Italiano) 日本 (日本語) 대한민국 (한국어) Latinoamérica (Español) Malaysia (English) الشرق الأوسط وشمال أفريقيا (اللغة العربية) MENA (English) Nederlands (Nederland) New Zealand (English) Polska (Polski) Portugal (Português) România (Română) Sverige (Svenska) ประเทศไทย (ไทย) Türkiye (Türkçe) 台灣 (中文) Dark mode Links Images RSS fe"
+  },
+  {
+   "url": "https://thenewstack.io/gemini-titanium-cybersecurity-model/",
+   "status": 0,
+   "text": ""
+  }
+ ]
+}

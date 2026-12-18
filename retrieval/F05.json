@@ -1,0 +1,25 @@
+{
+ "id": "F05",
+ "query": "斯坦福 3 门含金量极高的 AI 公开课：CS336、CS224N、CS229（链接与免费公开）。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D060",
+   "url": "https://cs336.stanford.edu/",
+   "score": 64.483,
+   "excerpt": "eir own. Drawing inspiration from operating systems courses that create an entire operating system from scratch, we will lead students through every aspect of language model creation, including data collection and cleaning for pre-training, transformer model construction, model training, and evaluation before deployment. Prerequisites Proficiency in Python The majority of class assignments will be in Python. Unlike most other AI classes, students will be given minimal scaffolding. The amount of code you will write will be at least an order of magnitude greater than for other classes. Therefore, being proficient in Python and software engineering is paramount. Experience with deep learning and systems optimization A significant part of the course will involve making neural language models run quickly and efficiently on GPUs across multiple machines. We expect students to be able to have a strong familiarity with PyTorch and know basic systems concepts like the memory hierarchy. College Calculus, Linear Algebra (e.g. MATH 51, CME 100) You should be comfortable understanding matrix/vector notation and operations. Basic Probability and Statistics (e.g. CS 109 or equivalent) You should know the basics of probabilities, Gaussian distributions, mean, standard deviation, etc. Machine Learning (e.g. CS221, CS229, CS230, CS124, CS224N) You should be comfortable with the basics of machine"
+  },
+  {
+   "doc_id": "D061",
+   "url": "https://web.stanford.edu/class/cs224n/",
+   "score": 58.693,
+   "excerpt": "eader link above. For external enquiries, emergencies, or personal matters that you don't wish to put in a private Ed post, you can email us at cs224n-staff-win2526@cs.stanford.edu . Please send all emails to this mailing list - do not email the instructors directly. Content What is this course about? Natural language processing (NLP) or computational linguistics is one of the most important technologies of the information age. Applications of NLP are everywhere because people communicate almost everything in language: web search, advertising, emails, customer service, language translation, virtual agents, medical reports, politics, etc. In the 2010s, deep learning (or neural network) approaches obtained very high performance across many different NLP tasks, using single end-to-end neural models that did not require traditional, task-specific feature engineering. In the 2020s amazing further progress was made through the scaling of Large Language Models, such as ChatGPT. In this course, students will gain a thorough introduction to both the basics of Deep Learning for NLP and the latest cutting-edge research on Large Language Models (LLMs). Through lectures, assignments and a final project, students will learn the necessary skills to design, implement, and understand their own neural network models, using the Pytorch framework. “Take it. CS221 taught me algorithms. CS229 taught"
+  },
+  {
+   "doc_id": "D062",
+   "url": "https://see.stanford.edu/Course/CS229",
+   "score": 36.661,
+   "excerpt": "Stanford Engineering Everywhere | CS229 - Machine Learning Stanford University stanford engineering S tanford E ngineering E verywhere S EE Menu Home Courses Using SEE Survey Contact Us CS229 - Machine Learning Course Details Show All Course Description This course provides a broad introduction to machine learning and statistical pattern recognition. Topics include: supervised learning (generative/discriminative learning, parametric/non-parametric learning, neural networks, support vector machines); unsupervised learning (clustering, dimensionality reduction, kernel methods); learning theory (bias/variance tradeoffs; VC theory; large margins); reinforcement learning and adaptive control. The course will also discuss recent applications of machine learning, such as to robotic control, data mining, autonomous navigation, bioinformatics, speech recognition, and text and web data processing. Students are expected to have the following background: Prerequisites: - Knowledge of basic computer science principles and skills, at a level sufficient to write a reasonably non-trivial computer program. - Familiarity with the basic probability theory. (Stat 116 is sufficient but not necessary.) - Familiarity with the basic linear algebra (any one of Math 51, Math 103, Math 113, or CS 205 would be much more than necessary.) Syllabus DOWNLOAD All Course Materials Instructor Ng, Andrew Ng's res"
+  }
+ ]
+}

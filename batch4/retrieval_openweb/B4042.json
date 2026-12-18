@@ -1,0 +1,51 @@
+{
+ "id": "B4042",
+ "query": "沃顿商学院教授 Ethan Mollick 当天分享了这项研究。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-18T09:33:23+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Why AI Shopping Agents Are Problematic - Knowledge at Wharton",
+   "url": "https://knowledge.wharton.upenn.edu/article/why-ai-shopping-agents-are-problematic/",
+   "snippet": "# Why AI Shopping Agents Are Problematic"
+  },
+  {
+   "title": "Ethan Mollick – Management Department",
+   "url": "https://mgmt.wharton.upenn.edu/profile/emollick/",
+   "snippet": "# Ethan Mollick"
+  },
+  {
+   "title": "AI crash projects for public good: Mollick's post and the evidence behind it · Research",
+   "url": "https://nowucca.com/research/ai-crash-projects-public-good/",
+   "snippet": "R012 · AI's effect on people › Learning, advice and public-good deployment"
+  },
+  {
+   "title": "Coexisting With AI at Work and Beyond - Knowledge at Wharton",
+   "url": "https://knowledge.wharton.upenn.edu/podcast/ripple-effect/coexisting-with-ai-at-work-and-beyond",
+   "snippet": "#### [Ripple Effect](https://knowledge.wharton.upenn.edu/shows/ripple-effect/)"
+  },
+  {
+   "title": "Faculty Prediction Series: AI Agents and What Comes Next in 2027 - Knowledge at Wharton",
+   "url": "https://knowledge.wharton.upenn.edu/podcast/this-week-in-business/faculty-prediction-series-ai-agents-and-what-comes-next-in-2027/",
+   "snippet": "# Faculty Prediction Series: AI Agents and What Comes Next in 2027"
+  },
+  {
+   "title": "沃顿商学院教授抢先实测 Anthropic 新模型：几乎就是 AGI，会给自己造出一套官僚体系",
+   "url": "https://techflowpost.com/article/35246",
+   "snippet": "---"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://knowledge.wharton.upenn.edu/article/why-ai-shopping-agents-are-problematic/",
+   "status": 0,
+   "text": ""
+  },
+  {
+   "url": "https://mgmt.wharton.upenn.edu/profile/emollick/",
+   "status": 200,
+   "text": "Ethan Mollick – Management Department Skip to content Skip to main menu Faculty Youth Program Undergrad Jacobs MSQF MBA EMBA PhD Exec Ed Wharton Online Search Wharton Mobile menu toggle Management Department Menu Home Faculty Faculty Awards Faculty Area List Faculty in the News Faculty List Penn Faculty Handbook Wharton MBA Academic Calendar Research Research Papers | Publications Research Centers Participate in Research Programs Undergraduate Program Entrepreneurship & Innovation Concentration Leading Across Differences Concentration Management Concentration & Specializations Course Descriptions Course Schedule Undergraduate Course Videos MBA Program MBA Entrepreneurship & Innovation Major Leading Across Differences Major MBA Management Major MBA Multinational Management Major MBA Organizational Effectiveness Major MBA Strategic Management Major Course Descriptions Course Schedule MBA Course Videos PhD Program Course Schedule Current Students Curriculum Evaluation Guidelines Q&A For PhD Students Postdoctoral Researchers Pre-baccalaureate Program Events and Calendars Department Information Staff Student Jobs Wharton Complex Classroom Capacity Directions / Office Map Administration Site Contact Us Department Committees Department Directory Ethan Mollick Ralph J. Roberts Distinguished Faculty Scholar Associate Professor of Management Faculty Director, Generative AI Labs at Wharton Rowan Fellow Contact Information Primary Email: emollick@wharton.upenn.edu office Address: 2026 SH-DH 3620 Locust Walk Philadelphia, PA 19104 Research Interests: AI, innovation, entrepreneurship, education Links: Twitter , Substack , LinkedIn Overview Research Teaching Awards and Honors In the News Misc Overview Ethan Mollick is the Ralph J. Roberts Distinguished Faculty Scholar, Rowan Fellow, and Associate Professor at the Wharton School of the University of Pennsylvania, where he studies the effects of artificial intelligence on work, entrepreneurship, and education. His academic research has been published in leading journals, and his work on AI is widely applied, leading him to be named one of TIME Magazine’s Most Influential People in Artificial Intelligence. Ethan also writes to a wider audience about AI, including in his book, Co-Intelligence , which was a New York Times bestseller and a best book of the year from The Economist and Financial Times . He has focused on the ways in which AI and simulations can transform classroom education, leading to him being named MBA Professor of the Year in Poets and Quants. In addition to his research and teaching, Ethan is the Faculty Director of the Generative AI Labs at Wharton, which build prototypes and conduct research to discover how AI can help humans thrive while mitigating risks. Prior to his time in academia, Ethan co-founded a startup company, and he advises numerous organizations. Mollick received his PhD and MBA from MIT’s Sloan School of Management and his bachelor’s degree from Harvard University. If you are an A"
+  }
+ ]
+}

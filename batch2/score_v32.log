@@ -1,0 +1,11 @@
+claims: batch2/claims_batch2_v3_2.jsonl -> /home/liuzewen/F:\deepseek/notes/xlinks-20261217/audit/batch2/results_v3_2
+wrote /home/liuzewen/F:\deepseek/notes/xlinks-20261217/audit/batch2/results_v3_2/REPORT.md /home/liuzewen/F:\deepseek/notes/xlinks-20261217/audit/batch2/results_v3_2/metrics.json
+llm_only {'parse_rate': 1.0, 'verdict_accuracy': 0.246, 'condition_recall': 0.581, 'condition_recall_qualified': 0.5, 'evidence_url_valid_rate': 0.889}
+retrieval {'parse_rate': 1.0, 'verdict_accuracy': 0.444, 'condition_recall': 0.677, 'condition_recall_qualified': 0.562, 'evidence_url_valid_rate': 0.945}
+retrieval_openweb {'parse_rate': 1.0, 'verdict_accuracy': 0.373, 'condition_recall': 0.613, 'condition_recall_qualified': 0.562, 'evidence_url_valid_rate': 0.962}
+n=126 majority=supported majority_acc=0.619
+majority         acc=0.619 bal_acc=0.250 recall={'supported': 1.0, 'qualified': 0.0, 'unsupported': 0.0, 'unverifiable': 0.0}
+llm_only         acc=0.246 bal_acc=0.376 recall={'supported': 0.1026, 'qualified': 0.125, 'unsupported': 0.3333, 'unverifiable': 0.9412}
+retrieval        acc=0.444 bal_acc=0.527 recall={'supported': 0.359, 'qualified': 0.375, 'unsupported': 0.6667, 'unverifiable': 0.7059}
+retrieval_openweb acc=0.373 bal_acc=0.363 recall={'supported': 0.3846, 'qualified': 0.375, 'unsupported': 0.4, 'unverifiable': 0.2941}
+wrote /home/liuzewen/F:\deepseek/notes/xlinks-20261217/audit/batch2/results_v3_2/supplement.json

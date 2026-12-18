@@ -1,0 +1,25 @@
+{
+ "id": "G079",
+ "query": "该仓库目前 34.9 万 Star。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D030",
+   "url": "https://juejin.cn/post/7715369397736538121",
+   "score": 8.943,
+   "excerpt": "今日 GitHub 最热开源：mattpocock/skills，33.9 万星的 AI 编程技能包，让 Agent 按真工程师的方法干活 - 掘金 首页 沸点 课程 APP AI用量 作品广场 搜索历史 清空 创作者中心 写文章 发沸点 写笔记 写代码 草稿箱 创作灵感 查看更多 登录 注册 今日 GitHub 最热开源：mattpocock/skills，33.9 万星的 AI 编程技能包，让 Agent 按真工程师的方法干活 Yangpo 2026-12-05 81 阅读6分钟 一句话讲清：mattpocock/skills 是 Matt Pocock 每天真实在用的那套 AI 编程助手技能合集——不是帮你“vibe coding”的魔法提示词，而是把几十年软件工程经验压缩成 27 个小而可组合的技能，让 Claude Code、Codex、Copilot、Gemini CLI 这些 Agent 在动手之前先对齐需求、写代码时有反馈回路、做完之后还能保持架构不腐烂。 项目：mattpocock / skills；仓库： github.com/mattpocock/… ；2026 年 12 月 5 日 GitHub Trending 日榜第 1 位；总 star 339,576，fork 28,706；当日新增 694 star；作者 Matt Pocock（TypeScript 教学作者，aihero.dev），MIT 协议；仓库创建于 2026 年 2 月 3 日，现有 590 次提交、10 个 Release。 先看数字：不到一年冲到 33.9 万星 这个仓库 2026 年 2 月 3 日才创建，到今天不到十个月，总 star 已经 339,576，fork 28,706，watcher 1,716。今天一天又涨了 694 star，登顶 GitHub Trending 日榜第一。 这个量级说明一件事：AI 编程助手已经进了大量开发者的日常工作流，但大家共同的痛点不是“AI 会不会写代码”，而是“AI 写出来的东西能不能用、好不好改”。这个项目火，正是因为它直面了这四个失败模式——作者在 README 里原话说，这些技能就是为了修他在 Claude Code、Codex 等 Agent 上反复看到的毛病。 它解决的四个真问题 第一，Agent 没理解你要什么。 软件开发最常见的失败就是需求错位，你以为对方懂了，做出来才发现完全不是那回事，AI 时代也一样。解法是开工前先“拷问”一轮： /grill-me 会就你的计划追问到底，直到设计树的每个分支都敲定； /grill-with-docs 在此基础上还会顺手帮你建领域模型、写进术语表和架构决策记录（ADR）。作者说，这是他最受欢迎的技能，每次改动前都值得用一次。 第二，Agent 话太多、术语对不上。 刚进项目的 Agent 不懂你们的行话，20 个词才能说清 1 个词的意思。解法是建立一套共享语言：项目里的 GLOSSARY.md 把啰嗦表述统一成术语。好处不只是读起来顺——变量、函数、文件命名随之统一，代码库更好导航，Agent 思考花的 token 也更少。 第三，代码跑不起来。 对齐了需求，写出的代码还是可能是坏的，根源是缺少反馈回路：没有静态类型、浏览器验证和自动化测试，Agent"
+  },
+  {
+   "doc_id": "D019",
+   "url": "https://github.com/Azhi-ss/academic-figure-skills",
+   "score": 6.891,
+   "excerpt": "re-skills www.skills.sh/azhi-ss/academic-figure-skills Topics academic-writing agent-skills claude-code claude-skills codex colorblind-palette cursor cvpr gemini-cli neurips npx-skills paper-figures powerpoint prompt-engineering scientific-visualization Resources Readme MIT license Contributing Contributing Activity Stars 249 stars Watchers 0 watching Forks 14 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 81 Commits 81 Commits Folders and files Name Name Last commit message Last commit date docs docs evals evals examples examples fig-analyze fig-analyze fig-draw fig-draw fig-pptx fig-pptx scripts scripts tests tests .gitignore .gitignore CHANGELOG.md CHANGELOG.md CONTRIBUTING.md CONTRIBUTING.md LICENSE LICENSE README.md README.md README_EN.md README_EN.md manifest.json manifest.json View all files Repository files navigation README Contributing MIT license More items Academic Figure Skills 简体中文 | English Academic paper figure skills for Claude Code, Cursor, Codex & Gemini CLI. AI 驱动的学术论文配图技能包：看材料 → 第一次出图前选定风格 → 设计并生图 → 对照原图检查。图交出去之后，会问你要不要把这张示意图做成可编辑 PPT。你同意之后， fig-pptx 才做：干净背景、一张完整的透明框架，文字是真文本框。不把图切成格子再拼回去。 是什么？ 3 个可独立安装的 agent skill。 fig-analyze 看仓库、论文、草稿和参考图。 fig-draw 定风格、写规格、生图、检查。交付后会问要不要做成可编辑 PPT，你同意之后 fig-pptx 才做。第一次出图若还没点名风格、也没有要跟随的参考图，会先展示 6 张预览并停下。「直接画」只跳过提示词展示，不代替选风格。三个画面是 classic-technical 、 pastel-airy-ui 、 "
+  },
+  {
+   "doc_id": "D025",
+   "url": "https://github.com/yisubox/gamge",
+   "score": 6.498,
+   "excerpt": "次元 – (￣▽￣)~*一个可爱和用爱发电的ACG小圈！ https://wocao.18mcy.org 。 https://18moe.net/up.html 免费 萌萌御所 - ★ACG资源分享社区★ https://www.mmys.one 免费 芯幻 – 次元★一个ACG小圈子ovo! https://xhcyra.com 免费 姬路白雪の资源小站 https://pan.jlbx.xyz 免费 Galgame下载_汉化Galgame_GALXP分享你的XP https://www.galxp.com/ 免费 稻荷ACG · 樱赞繁星 ? 一个Galgame的资源网站 https://sakustar.moe/ 免费 绅仕天堂 - galgame-cosplay-无需踏破铁鞋，在此就能寻到你想要的 https://www.gogalgame.com/ 免费 TouchGAL-一站式Galgame文化社区！ https://www.touchgal.com/ 免费 点点资源 - 免费绅士游戏,免费成人游戏,免费电脑游戏,免费安卓游戏,免费手机游戏,免费ACG游戏,免费动漫 https://ddacg.org 免费 夏轩阁-ACG爱好者的港湾 https://xiayuge.top/ 免费 seexacg - 免费绅士游戏,免费成人游戏,免费电脑游戏,免费安卓游戏,免费手机游戏,免费ACG游戏,免费动漫,免费小说,电子书,成人小说 https://seexacg.com/ 免费 青桔ACG https://acg.qingjuacg.top/ 免费 莫邪ACG资源分享网站 - 分享galgame，SLG，RPG等资源 https://moyegalga.me/ 免费 \"顶峰ACG - 免费绅士游戏,免费成人游戏,免费电脑游戏,免费安卓游戏,免费手机游戏,免费ACG游戏,免费动漫\" http://dfacg.org/ 免费 gal研究部 - galgame分享站 https://www.galccg.com/ 免费 沧水的网盘 https://pan.cangshui.net/ 免费 穹之下 - Galgame资源下载站 https://www.soraacg.com/ 免费 风花雪月 https://api.fh-xy.net/ 免费 飞雪论坛-ACG交流分享论坛 https://fxacg.cc/ 免费 H-GAME - 我為人人 人人為我 https://bbs.zgogc.com/2048/thread.php?fid-66.html 免费 Lolicon-Alist https://alist.nekomoon.cc/ 免费 05的资源小站 https://05fx.glitch.me/ 免费 瓦夫斯 https://wavse.com/magic-game 免费 H-GAME_XGameFan - 极限游戏 - 游戏仓库 - 破解版下载 - 破解补丁 - CODEX - 未加密版 - 绿色版 - 单机游戏下载 - 更新最快的华语游戏站 https://www.xgamefan.com/classify/classify10011001.html 免费 [H GAME分享平台 日本遊戲討論區]( https://hgamefree.inf"
+  }
+ ]
+}

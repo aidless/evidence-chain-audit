@@ -1,0 +1,51 @@
+{
+ "id": "D13",
+ "query": "最小版本仅 410 万参数，普通笔记本就能跑。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T14:22:32+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Smallest Local LLMs for a Low-End Laptop (2026) — Okypbil",
+   "url": "https://okypbil.com/tools/small-local-llm",
+   "snippet": "# The Lightest Local AI Models for a Weak Laptop"
+  },
+  {
+   "title": "笔记本就能运行的最佳小型开源模型 | ai-opensource.com",
+   "url": "https://ai-opensource.com/zh/best/small-models-for-laptops",
+   "snippet": "3. 笔记本就能运行的最佳小型开源模型"
+  },
+  {
+   "title": "Best small open models you can run on a laptop",
+   "url": "https://ai-opensource.com/best/small-models-for-laptops",
+   "snippet": "3. Best small open models you can run on a laptop"
+  },
+  {
+   "title": "Best Local LLM for a Laptop: 8 to 64 GB RAM (2026)",
+   "url": "https://vdf.ai/blog/best-local-llm-for-laptop/",
+   "snippet": "File sizes below are the GGUF downloads on Hugging Face, hardware figures come from Apple, NVIDIA, AMD, Intel, ASUS and HP product pages, and tool behaviour from the Ollama, llama.cpp and Microsoft documentation. We read each of them on 14 and 15 November 2026. If your laptop does have a graphics ca"
+  },
+  {
+   "title": "How to Choose a Small AI Model for Your Laptop — 9to5AI",
+   "url": "https://9to5ai.tech/best-small-models-to-run-on-a-laptop",
+   "snippet": "## Step 1: Work out the memory for the weights"
+  },
+  {
+   "title": "Top 10 Open-Weight Laptop Models in 2026 | explainx.ai Blog",
+   "url": "https://www.explainx.ai/blog/top-10-open-weight-models-laptop-2026",
+   "snippet": "## TL;DR: picks by memory tier"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://okypbil.com/tools/small-local-llm",
+   "status": 200,
+   "text": "Smallest Local LLMs for a Low-End Laptop (2026) — Okypbil Skip to content Okypbil Search Okypbil Search EN RU KK Home AI & Tools The Lightest Local AI Models for a Weak Laptop The Lightest Local AI Models for a Weak Laptop The smallest local LLM that is easy to run on a laptop is Google's Gemma 3 270M, a 292 MB download in Ollama. On a weak laptop with 8 GB of RAM and no GPU, Qwen3.5 2B (1.9 GB) or Microsoft's Phi-4-mini (2.5 GB) is more practical. Models under 1 billion parameters reach dozens of tokens per second on a CPU, but they only suit simple tasks such as summarising, drafting and classifying text. Published : 9 December 2026 Facts verified : 9 December 2026 Okypbil editorial team Contents Key facts: lightweight local models What is the smallest LLM for a laptop? Which model fits 4, 8 or 16 GB of RAM? How fast are small models without a GPU? Do small models understand Russian and Kazakh? How do you run a lightweight model on a laptop? What are small models good and bad at? The smallest LLM you can run on a laptop is Google's Gemma 3 270M : in Ollama it is a 292 MB download and runs without a GPU ( Ollama ). For a weak laptop with 8 GB of RAM, slightly larger models are more practical: Qwen3.5 2B (1.9 GB) or Microsoft's Phi-4-mini (2.5 GB), which lists Russian among its supported languages ( Hugging Face ). All of them are free and work offline once downloaded. Key facts: lightweight local models The smallest is Gemma 3 270M: 0.27 billion parameters, 292 MB, a 32K-token context. Under 1 GB you also get Qwen3 0.6B (523 MB), Gemma 3 1B (806 MB) and 4-bit Llama 3.2 1B (808 MB). The best balance of size and ability for 8 GB of RAM is Qwen3.5 2B or Phi-4-mini (3.8 billion parameters). Languages: only Phi-4-mini names Russian in its language list; Qwen3.5 claims 201 languages and dialects and Gemma 3 over 140, without a list. None of them names Kazakh. CPU-only speed: in an It's FOSS test on an Intel i5 laptop with 12 GB of RAM, Qwen3 0.6B produced 34–36 tokens per second and Phi-4-mini about 7 ( It's FOSS ). Setup is one Ollama command, for example ollama run qwen3.5:2b . What is the smallest LLM for a laptop? The smallest popular model is Gemma 3 270M, but the smaller the model, the simpler the tasks it can handle. Lightweight models compared using official model cards and the Ollama library: Model Developer Parameters Ollama size Context License Gemma 3 270M Google 0.27B 292 MB 32K Gemma Qwen3 0.6B Alibaba 0.6B 523 MB 40K — Gemma 3 1B Google 1B 806 MB 32K Gemma Llama 3.2 1B Meta 1.23B 808 MB (4-bit) 128K Llama 3.2 Community Qwen3.5 0.8B Alibaba 0.8B 1.2–1.3 GB 262K Apache 2.0 Qwen3.5 2B Alibaba 2B 1.9 GB (4-bit) 262K Apache 2.0 Phi-4-mini Microsoft 3.8B 2.5 GB 128K MIT Gemma 4 E2B Google 2.3B effective (5.1B with embeddings) 4.6 GB (4-bit) 128K Apache 2.0 Sources: model cards for Gemma 3 270M , Gemma 3 1B , Qwen3.5 0.8B , Qwen3.5 2B , Llama 3.2 1B , Phi-4-mini and Gemma 4 E2B ; sizes from the Ollama library as of 9 December 2026 ( Qwen3 , Qw"
+  },
+  {
+   "url": "https://ai-opensource.com/zh/best/small-models-for-laptops",
+   "status": 200,
+   "text": "笔记本就能运行的最佳小型开源模型 | ai-opensource.com 跳到正文 ai-opensource .com 模型 精选榜单 基准测试 指南 许可证 工具 术语表 资讯 简体中文 English en 简体中文 zh-CN 日本語 ja 한국어 ko Español es Português pt-BR Français fr Deutsch de Русский ru 首页 精选榜单 笔记本就能运行的最佳小型开源模型 笔记本就能运行的最佳小型开源模型 运行一个不错的开放模型并不需要服务器。这些模型只需 16 到 32 GB 甚至更少的内存，涵盖聊天、推理、编程和视觉。内存数字是我们对最小版本在 4 位精度下的估算；以更低位数发布的模型，则直接给出文件大小。 榜单更新于 2026年11月11日 Gemma 4 Google 的 Apache 2.0 家族几乎覆盖任何机器：手机级的 E2B 和 E4B、12B、激活 3.8B 的 26B 混合专家模型，以及 31B 旗舰。据我们估算，最小的版本在 4 位精度下约需 3.5 GB。 Google DeepMind 30.7B 256K token Apache 2.0 (宽松) 约 3.52 GB 起 gpt-oss OpenAI 的 Apache 2.0 推理模型的 21B 版本，每个 token 只激活 3.6B 参数，因此能放进 16 GB 内存的机器。它发布于 2025 年，但几乎所有本地工具都支持它。 OpenAI 117B (激活 5.1B) 128K token Apache 2.0 (宽松) 约 15 GB 起 Qwen3.5 阿里巴巴的 Apache 2.0 家族除大型号外，还有 0.8B、2B、4B 和 9B 几种小型号，都支持图像和视频输入，上下文 256K。据我们估算，4 位精度下 0.8B 约需 0.6 GB，9B 约需 7 GB。 Alibaba Qwen 403B (激活 17B) 256K token Apache 2.0 (宽松) 约 0.602 GB 起 Qwen3.6 每个 token 只激活 3B 的 35B 混合专家模型，以及 27B 稠密模型，都采用 Apache 2.0，并针对智能体编程做了调优。据我们估算，4 位精度下分别约需 25 GB 和 19 GB，适合 32 GB 内存的机器。 Alibaba Qwen 36B (激活 3B) 256K token Apache 2.0 (宽松) 约 19 GB 起 Laguna XS 2.1 Poolside 的 33B 编程模型，每个 token 只激活 3B 参数。官方 Q4_K_M 文件为 20.3 GB，模型卡说 36 GB 内存的 Mac 可以运行，但它提醒过 llama.cpp、vLLM 和 Ollama 的不完善之处，所以请先确认当前状态。 Poolside 33.4B (激活 3B) 256K token OpenMDW-1.1 (宽松) 约 22 GB 起 GLM-4.7-Flash Z.ai 的 MIT 许可证 30B 混合专家模型，每个 token 激活 3B 参数。官方权重只有 62.5 GB 的 BF16，请在 32 GB 内存的 Mac 或 24 GB 显卡上运行社区的 4 位版本，据我们估算约需 22 GB。 Z.ai (Zhipu AI) 31.2B (激活 3B) 198K token MIT (宽松) 约 22 GB 起 Raon-1 mini preview KRAFTON 的 28.8B 混合专家模型，每个 token 只激活 4.3B 参数，为韩语对话和智能体从零训练。据我们估算，4 位精度下约需 18 GB，17.6 GB 的 NVFP4 版本可放进一块 32 GB GPU。采用 Apache 2.0，模型卡称它是预览版。 KRAFTON 28.8B (激活 4.3B) 256K token Apache 2.0 (宽松) 约 18 GB 起 Nemotron 3 Nano 4B NVIDIA 的 4B Mamba-Transformer 混合模型，由 Nano 9B v2 压缩而来，推理模式可切换，面向 RTX 电脑和 Jetson 开发板。据我们估算，4 位精度下需要不到 3 GB。 NVIDIA 3.97B 256K token NVIDIA Nemotron (宽松) 约 2.74 GB 起 GigaChat 3.1 Lightning Sber 的 MIT 许可证 10B 混合专家模型，激活 1.8B 参数，俄语表现强。FP8 文件为 12.3 GB，Q4_K_M GGUF 为 6.5 GB，但全部 10B 参数仍需放进内存。 Sber (GigaChat) 11.5B (激活 1.8B) 256K token MIT (宽松) 约 7.15 GB 起 Dory 1.0 NVIDIA 的 4B 循环模型：可以选择让它的共享模块运行一到四次，用同一个检查点在速度和质量之间取舍。BF16 约 8 GB，NVFP4 约 3.2 GB，另有 3.7 GB 的 GGUF，OpenMDW-1.1 允许商用。 NVIDIA 4B 256K token OpenMDW-1.1 (宽松) 约 2.76 GB 起 Nanbeige4.2-3B BOSS 直聘的 3B 级智能体模型（含嵌入共 41.7 亿参数），采用 Apache 2.0，上下文 256K。它自己的表格里 SWE-bench Verified 得分 63.6，Qwen3.5-9B 为 53.1，但需要 Nanbeige 自己的 vLLM、SGLang 或 llama.cpp 分支。据我们估算，4 位精度下约需 3 GB。 Nanbeige LLM Lab 4.17B 256K token Apache 2.0 (宽松) 约 2.88 GB 起 S5-nano Maritaca AI 基于 Qwen3.5-4B、面向巴西葡萄牙语的 4B 模型，有 Think 和 Instruct 两种模式，支持工具调用和 256K 上下文，采用 Apache 2.0。Q4_K_M 的 GGUF 为 2.8 GB，基准分数是 Maritaca 自己的。 Maritaca AI 4.66B 256K token Apache 2.0 (宽松) 约 3.08 GB 起 Spark-X2.6 TokenSpark 的 1.7B 和 4B 模型，采用 Apache 2.0，可切换思考模式，位置上限 100 万 token，不过这么长的上下文需要很多内存。4B 的 INT4 版是 3.41 GB，其 GGUF 仓库在截至 2026 年 11 月 11 日的 30 天内约有 66 万次下载。基准测试图表是 TokenSpark 自己发布的。 TokenSpark (SparkLLM) 4.11B 1M token Apache 2.0 (宽松) 约 1.18 GB 起 Raon-1 nano KRAFTON 的 3.1B 端侧模型（有效 1.5B），从它更大的混合专家模型蒸"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": "G088",
+ "query": "53.8GB 的满血 Qwen3.8-27B 被压进 6.16GB。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T18:02:14+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Loyal 6GB: a 27B ternary model in one file",
+   "url": "https://aivio.news/news/loyal-6gb-ternary-model-laptop-tool-calling/",
+   "snippet": "December 16, 2026"
+  },
+  {
+   "title": "27B压到6.16GB：Loyal 6GB三值化开源爆火 · AI CAKE",
+   "url": "https://aiwebcool.com/zh/posts/loyal-6gb-ternary-quantization-opensource",
+   "snippet": "# 27B压到6.16GB：Loyal 6GB三值化开源爆火"
+  },
+  {
+   "title": "Loyal 6GB発表、27Bが6.16GBでもVRAM 6GBには入らない ― 生成AIニュース12月16日｜ゆうき｜PC最適化と生成AIの実測記録",
+   "url": "https://note.com/jooc0z_yuki/n/n83d11dcb9184",
+   "snippet": "# Loyal 6GB発表、27Bが6.16GBでもVRAM 6GBには入らない ― 生成AIニュース12月16日"
+  },
+  {
+   "title": "LoyalAI 发布 6GB 三值量化 27B 模型登 HF 趋势榜· AGI Hunt",
+   "url": "https://agihunt.info/e/1a27d41194d1456fa317e6be0e3",
+   "snippet": "# LoyalAI 发布 6GB 三值量化 27B 模型登 HF 趋势榜"
+  },
+  {
+   "title": "27B 模型压进12GB 显存的量化实践 - 前端面试题与学习路线",
+   "url": "https://feinterview.poetries.top/ai-monitor/news/how-we-fit-a-27b-model-on-a-12-gb-laptop-gpu",
+   "snippet": "技术实践 2026-11-01 16:25"
+  },
+  {
+   "title": "LoyalAI's 6GB Ternary 27B Model Hits Hugging… · AGI Hunt",
+   "url": "https://agihunt.info/en/e/1a27d41194d1456fa317e6be0e3",
+   "snippet": "# LoyalAI's 6GB Ternary 27B Model Hits Hugging Face Trending"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://aivio.news/news/loyal-6gb-ternary-model-laptop-tool-calling/",
+   "status": 200,
+   "text": "Loyal 6GB: a 27B ternary model in one file Skip to main content Dismiss AIVIO NEWS December 17, 2026 Search English — Choose language English Español हिन्दी العربية Français Português Svenska Norsk Dansk Open menu Latest Companies Models Research Benchmarks Policy Business Hardware Safety AIVIO NEWS Close menu Latest Companies Models Research Benchmarks Policy Business Hardware Safety Search About Aivio News Contact Home Models A 27B model squeezed into a 6.16GB file beats the 16-bit original on its maker's own tool tests Models A 27B model squeezed into a 6.16GB file beats the 16-bit original on its maker's own tool tests Almost every weight is -1, 0 or +1, which is how 26.9 billion parameters and a 262K context window fit in a file small enough to sit beside your other apps. By Love Lindberg Published December 16, 2026 at 9:00 PM 2 min read Copy link Loyal 6GB stores almost every weight as -1, 0 or +1. Illustration: stock photograph. Júlio Riccó · pexels · Pexels License One file, eight times smaller Loyal AI has published Loyal 6GB, a 27-billion-parameter model stored almost entirely in ternary weights — each one -1, 0 or +1 — so that the whole thing, tokenizer and chat template included, is a single 6.16GB GGUF. That is 8.7 times smaller than the same model at 16-bit precision, which the company puts at 53.8GB. The weights went up on Hugging Face early on Wednesday, under an Apache 2.0 licence, and the model card calls this the first checkpoint, with training still under way. The model is built on Alibaba’s Qwen 3.8 27B, also Apache 2.0, and keeps that model’s 262,144-token context window and hybrid attention. It thinks before answering and calls tools, which is what the company is aiming at: a local assistant that runs on a laptop, so what you ask it stays on the machine. The model keeps the 262,144-token context window of the Qwen model it is built on. Illustration: stock photograph. Adrien Olichon · pexels · Pexels License The numbers, and whose they are Every score below is Loyal AI’s own, published on its model card, and none has been independently reproduced. Against the 16-bit Qwen 3.8 27B it is built on, and against Bonsai 2.5 27B, another ternary model at the same size, Loyal 6GB is reported ahead on all six benchmarks the card lists: 91.8 against 91.3 and 90.8 on IFEval; 75.9 against 71.0 for both on IFBench; 82.4 on τ²-bench against 80.6 and 82.0; 76.2 on BFCL v3 against 71.2 and 72.6; 75.0 on BFCL v4 against 70.8 and 67.2; and 84.2 on τ³-bench against 72.8 and 73.9. The widest gap is the one worth noting, because τ³-bench measures whether a model can finish a task rather than answer a question. On the detailed BFCL v4 breakdown the card is less flattering to itself: 84.4 on non-live tool calls and 78.2 live, but 53.0 on multi-turn. All of the published benchmark scores are the company's own. Illustration: stock photograph. Willians Huerta · pexels · Pexels License Running it is not quite ordinary The file stores its ternary weight"
+  },
+  {
+   "url": "https://aiwebcool.com/zh/posts/loyal-6gb-ternary-quantization-opensource",
+   "status": 200,
+   "text": "27B压到6.16GB：Loyal 6GB三值化开源爆火 · AI CAKE AI CAKE AI tools, served like cake 前沿热点 硬核横评 开源项目 实战 SOP 搜索 ⌘K 中 / EN 切换主题 开源项目 开源项目 27B压到6.16GB：Loyal 6GB三值化开源爆火 Loyal 6GB 把 27B 模型三值化压到 6.16GB：HF 上线一日点赞从 79 涨到 278（+252%，12 月 17 日时点），量化产物 Apache-2.0；母模型 Underdog-Saluki-27B 为 CC-BY-NC——三段许可厘清后商用边界如实写。 发布于 2026年12月17日 9 分钟阅读 <!-- loyal-6gb-ternary-quantization-opensource | open-source | 27B压到6.16GB：Loyal 6GB三值化开源爆火 --> 一个 27B 的模型，整个权重文件只有 6.16GB，装进一台普通笔记本还能完整跑 26 万 token 的上下文，这在一年前更像营销话术。但 LoyalAI/loyal-6gb 的模型卡写得非常具体：26.90B 参数、262,144 token 上下文，几乎全部权重以 -1、0、+1 三个值存储，最终产物是单个 6,163,839,520 字节的 GGUF 文件，也就是 6.16GB，比同一模型按 16 bit 存储的 53.8GB 小了 8.7 倍。截至 2026 年 12 月 17 日，这个名为 Loyal 6GB 的项目在 Hugging Face 上拿到 278 个 likes，而上一批侦察时点（12 月 16 日）它只有 79 个，单日涨幅约 252%，是本轮开源榜里增速最猛的一个（增速口径，likes 数字仍在持续变动）。模型于 2026 年 12 月 16 日上线，截至 12 月 17 日实测下载量 1,856 次。 数字之外，真正值得展开的是它的许可状态：量化产物本身是 Apache-2.0，但同一家团队的前代权重 Underdog-Saluki-27B 是 CC-BY-NC 非商用许可，两者之间的商用边界必须分层讲清楚。这件事放在本篇核心章节细说，先把技术本身拆开看。 一句话概括它处在什么位置：这是 27B 量级的开源权重模型第一次以 6.16GB 的体积完整交付本地推理，附带 262K 上下文、思考链与工具调用，官方明确目标场景是跑在自己电脑上的个人助理——你问它的内容不出你的机器。 三值化到底压掉了什么 先看常见方案的坐标。16 bit 全精度下，27B 参数大约需要 54GB 存储空间；社区常见的 GGUF Q4 量化把每个权重压到 4 bit 出头，27B 也要 15GB 左右；而三值化走的是更激进的一步，让权重取值本身收敛到 -1、0、+1 三个值。三值只剩三个状态，理论上每个权重承载约 1.58 bit 信息（log2(3) 的数学上限），文件体积因此直接小一个数量级，模型质量则要靠训练过程而不是后处理去保。 Loyal 6GB 的文件构成在模型卡里给得很透明：decoder 主权重用 TQ1_0 三值格式，占 5.13GB；输出头保留 Q3_K 量化，占 0.55GB；token 嵌入用 Q2_K，占 0.42GB。三块加起来就是那个 6.16GB 的单文件 loyal-6gb.gguf，连分词器和对话模板都打包在内，下载一次即可使用。 架构上它沿用的是 Qwen3.8-27B（官方口径），即混合线性注意力与全注意力的设计，262,144 token 的完整上下文窗口原样保留。官方在卡片里强调它是为本地个人助理场景训练的：跟随指令、正确调用工具、把任务做完，回答前会先思考，工具调用格式与 Loyal 系列一致。 需要注意的一个细节是，三值化在这里并非简单的发布后压缩。模型卡明说权重存储在旋转基（rotated basis）里，加载时推理器要施加对应的变换才能还原出可计算的三值权重。这个设计决定了它不能直接扔进任意一个旧版推理器，也解释了为什么官方要随仓库附带一份 llama.cpp 补丁。 把路线背景补一句：用训练侧压低权重精度这条路并非这家团队首创，学界的三值网络与近年的低比特基座模型都在做同一件事，但把 27B 量级、带 262K 上下文和完整工具调用能力的三值模型做成单个 6.16GB 文件直接放出来的，此前还没有先例。这也是它上线一天就在本地部署圈传开的原因：不是概念新，而是第一次有人在消费级硬件的尺寸上把整套东西交齐了。 官方基准：小个子对标全精度基座 模型卡给出了一张三方对照表：全 16 bit 的 Qwen 3.8 27B 基座、另一家走三值路线的 Bonsai 2.5 27B、以及 Loyal 6GB 本尊。要提前说明的是，这组数字全部为官方自报口径，发布时点还没有看到第三方复核，读的时候要带着这个前提。 能力 基准 Qwen 3.8 27B Bonsai 2.5 27B Loyal 6GB 指令遵循 IFEval 91.3 90.8 91.8 指令遵循（新规则） IFBench 71.0 71.0 75.9 解决用户问题 tau2-bench 80.6 82.0 82.4 工具调用 BFCL v3 71.2 72.6 76.2 工具与记忆 BFCL v4 70.8 67.2 75.0 任务完成 tau3-bench 72.8 73.9 84.2 按官方口径，Loyal 6GB 在六项对照里全部领先，其中任务完成的 tau3-bench 拉开 10 分以上。工具调用细项里也有短板：BFCL v4 的多轮对话只有 53.0 分，记忆项 69.3 分，说明长程多轮工具编排仍是三值小模型相对吃力的地方，做智能体选型时要把这组数字当回事。 还有一个容易被忽略的提醒：官方明确写着这是 Loyal 6GB 的第一个 checkpoint，训练仍在进行中。基准数字、行为风格甚至许可条款都可能随后续版本变动，任何基于当前分数的选型结论都自带保质期。 跑起来：一份需要打补丁的 llama.cpp 部署路径只指向 llama.cpp 一条，所有材料都集中在模型卡页面（huggingface.co/LoyalAI/loyal-6gb）的仓库文件里。因为旋转基的存在，官方要求按仓库内 runtime 目录给出的基准 commit 构建 llama.cpp，再套上附带的显式后处理补丁（文件名是 llama-cpp-explicit-post.patch），缺了这一步加载出来的权重就是错的。构建时打开 CUDA 支持，CPU 也能编译，对应把 GPU 层数设为 0。 模型本体一条命令拉下来： bash 复制 hf download LoyalAI/loyal-6gb --local-dir loyal-6gb 服务端启动命令官方给的全参数如下，重点是那组采样设置： bash 复制 llama-server --model loyal-6gb/loyal-6gb.gguf --alias loyal --ctx-size 262144 --gpu-layers"
+  }
+ ]
+}

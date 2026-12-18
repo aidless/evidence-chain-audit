@@ -1,0 +1,51 @@
+{
+ "id": "G023",
+ "query": "该 Skill 能分析 PCB 电流密度分布。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T17:56:53+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GitHub - Hitheshkaranth/PCB_PI_Skill: Claude Code skill: PCB voltage drop, load regulation and heating in 3D, from Gerber files · GitHub",
+   "url": "https://github.com/Hitheshkaranth/PCB_PI_Skill",
+   "snippet": "## README.md"
+  },
+  {
+   "title": "matlab/matlab-agentic-toolkit/skills-catalog/rf-and-mixed-signal/matlab-analyze-pcb-pdn/SKILL.md",
+   "url": "https://github.com/matlab/matlab-agentic-toolkit/blob/main/skills-catalog/rf-and-mixed-signal/matlab-analyze-pcb-pdn/SKILL.md",
+   "snippet": "## powerDistributionNetwork Object"
+  },
+  {
+   "title": "kicad-pcb-workflow/skills/pcb-current-check/SKILL.md at main · hminhphi/kicad-pcb-workflow · GitHub",
+   "url": "https://github.com/hminhphi/kicad-pcb-workflow/blob/main/skills/pcb-current-check/SKILL.md",
+   "snippet": "# PCB current check (KiCad)"
+  },
+  {
+   "title": "Matlab Analyze Pcb Pdn by matlab — AI Skill for Any LLM | TypingMind",
+   "url": "https://www.typingmind.com/skills/matlab-matlab-analyze-pcb-pdn",
+   "snippet": "### Quick Reference"
+  },
+  {
+   "title": "matlab-analyze-pcb-pdn — Claude & Agent Skill | MDSkill",
+   "url": "https://mdskill.dev/matlab/matlab-agentic-toolkit/matlab-analyze-pcb-pdn",
+   "snippet": "```"
+  },
+  {
+   "title": "matlab-analyze-pcb-pdn",
+   "url": "https://skillagent.dev/skill/matlab/matlab-analyze-pcb-pdn",
+   "snippet": "- Discovering and listing power nets on an imported PCB layout"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/Hitheshkaranth/PCB_PI_Skill",
+   "status": 200,
+   "text": "GitHub - Hitheshkaranth/PCB_PI_Skill: Claude Code skill: PCB voltage drop, load regulation and heating in 3D, from Gerber files · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} Hitheshkaranth PCB_PI_Skill Repository navigation Code Issues Pull requests Actions Projects Security and quality Insights More items PCB_PI_Skill Public Notifications You must be signed in to change notification settings Fork 0 ( 0 ) Star 0 ( 0 ) You must be signed in to star a repository About Claude Code skill: PCB voltage drop, load regulation and heating in 3D, from Gerber files Topics claude-code claude-skill electronics gerber pcb power-integrity thermal-simulation Resources Readme MIT license Activity Stars 0 stars Watchers 0 watching Forks 0 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 5 Commits 5 Commits Folders and files Name Name Last commit message Last commit date assets assets docs docs evals/ four-layer-load-switch evals/ four-layer-load-switch references references scripts scripts .gitattributes .gitattributes .gitignore .gitignore LICENSE LICENSE README.md README.md SKILL.md SKILL.md View all files Repository files navigation README MIT license More items PCB_PI Skill Gerbers in. Voltage drop, hot spots"
+  },
+  {
+   "url": "https://github.com/matlab/matlab-agentic-toolkit/blob/main/skills-catalog/rf-and-mixed-signal/matlab-analyze-pcb-pdn/SKILL.md",
+   "status": 200,
+   "text": "matlab-agentic-toolkit/skills-catalog/rf-and-mixed-signal/matlab-analyze-pcb-pdn/SKILL.md at main · matlab/matlab-agentic-toolkit · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} matlab matlab-agentic-toolkit Repository navigation Code Issues 3 ( 3 ) Discussions Actions Security and quality Insights More items Files Expand file tree main Breadcrumbs matlab-agentic-toolkit / skills-catalog / rf-and-mixed-signal / matlab-analyze-pcb-pdn / SKILL.md Copy path Blame More file actions Blame More file actions Latest commit History History History 487 lines (364 loc) · 18.1 KB main Breadcrumbs matlab-agentic-toolkit / skills-catalog / rf-and-mixed-signal / matlab-analyze-pcb-pdn / SKILL.md Copy path Top File metadata and controls Preview Code Blame 487 lines (364 loc) · 18.1 KB Raw Copy raw file Download raw file Outline Edit and raw actions name matlab-analyze-pcb-pdn description PDN DC voltage/current analysis, IR drop, design rule checking, and multi-net batch analysis on imported PCB layouts. TRIGGER: user asks about power integrity, PDN analysis, IR drop, voltage distribution, current density, power nets, or design rule checking on a PCB. Invoke BEFORE writing code — the PDN API chain is specialized and non-obvious. SKIP: importing a PCB file (use matlab-"
+  }
+ ]
+}

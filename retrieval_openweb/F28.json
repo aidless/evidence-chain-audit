@@ -1,0 +1,51 @@
+{
+ "id": "F28",
+ "query": "Claude Opus 5.5 确实存在。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T14:26:34+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Claude Opus 5.5 - Claude Platform Docs",
+   "url": "https://platform.claude.com/docs/models/opus-5-5",
+   "snippet": "[Models & pricing](https://platform.claude.com/docs/en/models/overview)  Models"
+  },
+  {
+   "title": "Claude Opus 5.5",
+   "url": "https://platform.claude.com/docs/en/models/opus-5-5/overview?aidalil_click_id=aidMOBDWGATIAIJ",
+   "snippet": "---"
+  },
+  {
+   "title": "Claude Opus 5.5",
+   "url": "https://platform.claude.com/docs/en/models/opus-5-5/overview?trk=article-ssr-frontend-pulse_little-text-block",
+   "snippet": "| Retirement                                                                    | Not sooner than September 22, 2027                                                                                                                                                                                        "
+  },
+  {
+   "title": "Introducing Claude Opus 5.5 \\ Anthropic",
+   "url": "https://www.anthropic.com/claude-opus-5-5?_cb=1790748510019",
+   "snippet": "# Claude Opus 5.5"
+  },
+  {
+   "title": "Introducing Claude Opus 5.5 \\ Anthropic",
+   "url": "https://www.anthropic.com/claude-opus-5-5?campaign=19995287&trk=public_post_comment-text",
+   "snippet": "## Performance and cost-effectiveness"
+  },
+  {
+   "title": "Models overview",
+   "url": "https://platform.claude.com/docs/en/models/overview?2f226f2c_page=1",
+   "snippet": "## Latest models"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://platform.claude.com/docs/models/opus-5-5",
+   "status": 200,
+   "text": "App unavailable in region | Claude by Anthropic Skip to main content Product Products Claude Claude Code Claude Cowork Claude Duet Claude Platform Claude Tag Specialized Claude Security Claude Science Capabilities Artifacts Connectors Plugins Skills Extensions Claude in Chrome Claude for Google Workspace Claude for Microsoft 365 Models Mythos (including Fable) Opus Sonnet Haiku Import to Claude Download apps Login (opens in new tab) Developers Build with Claude Code Claude Platform Claude Ship Code Review Managed Agents For developers Changelog Claude Academy Community Cookbooks Developer blog Platform Docs Developer docs Console Enterprise Enterprise Overview Claude Code for Enterprise Claude Platform Claude Ship Use Cases AI Agents Coding Commerce Departments Customer support Cybersecurity Legal Sales Industries Financial advisors Financial services Government Healthcare Higher education K-12 teachers Life sciences Manufacturing Nonprofits More for enterprises Claude Partner Network Startup program Browse marketplace Customers Contact sales Resources Insights Resources Articles Webinars Changelog Customer stories Marketplace Anthropic news Learn Claude Academy Courses Tutorials Use cases Connect Events Community Pricing Overview API Login Contact sales Try Claude App unavailable in region Explore here Ask questions about this page Copy as markdown App unavailable Unfortunately, Claude is only available in certain regions right now. Please contact support if you think you’re getting this message in error. View supported countries © 2026 Anthropic PBC Products Claude Claude Code Claude Cowork Claude Duet Claude Tag Claude Science Claude Security Claude Ship Code Review Download app Pricing Log in Capabilities Artifacts Connectors Plugins Skills Extensions Claude in Chrome Claude for Google Workspace Claude for Microsoft 365 Models Mythos (including Fable) Opus Sonnet Haiku Enterprise Overview Claude Code for Enterprise Departments Customer support Cybersecurity Legal Sales Industries Financial advisors Financial services Government Healthcare Higher education K-12 teachers Life sciences Manufacturing Nonprofits Small business Programs Campus Frontier Academy Scientists Startups Developers Developer docs Developer blog Community Console Engineering at Anthropic Platform Overview Marketplace Claude on AWS Google Cloud Microsoft Foundry Managed Agents Resources Overview Articles Webinars Changelog Claude partner network Claude Academy Customer stories Events Powered by Claude Service partners Help and security Availability Check files Regional compliance Report abuse Security and compliance Status Support center Company Anthropic Careers Policy Research Anthropic news Policy on the AI Exponential Responsible Scaling Policy Transparency Terms and policies Privacy choices Privacy policy Responsible disclosure policy Terms of service: Commercial Terms of service: Consumer Terms of Service: US K-12 Data Processing Agreement: US K-12 Usage Policy Product"
+  },
+  {
+   "url": "https://platform.claude.com/docs/en/models/opus-5-5/overview?aidalil_click_id=aidMOBDWGATIAIJ",
+   "status": 200,
+   "text": "App unavailable in region | Claude by Anthropic Skip to main content Product Products Claude Claude Code Claude Cowork Claude Duet Claude Platform Claude Tag Specialized Claude Security Claude Science Capabilities Artifacts Connectors Plugins Skills Extensions Claude in Chrome Claude for Google Workspace Claude for Microsoft 365 Models Mythos (including Fable) Opus Sonnet Haiku Import to Claude Download apps Login (opens in new tab) Developers Build with Claude Code Claude Platform Claude Ship Code Review Managed Agents For developers Changelog Claude Academy Community Cookbooks Developer blog Platform Docs Developer docs Console Enterprise Enterprise Overview Claude Code for Enterprise Claude Platform Claude Ship Use Cases AI Agents Coding Commerce Departments Customer support Cybersecurity Legal Sales Industries Financial advisors Financial services Government Healthcare Higher education K-12 teachers Life sciences Manufacturing Nonprofits More for enterprises Claude Partner Network Startup program Browse marketplace Customers Contact sales Resources Insights Resources Articles Webinars Changelog Customer stories Marketplace Anthropic news Learn Claude Academy Courses Tutorials Use cases Connect Events Community Pricing Overview API Login Contact sales Try Claude App unavailable in region Explore here Ask questions about this page Copy as markdown App unavailable Unfortunately, Claude is only available in certain regions right now. Please contact support if you think you’re getting this message in error. View supported countries © 2026 Anthropic PBC Products Claude Claude Code Claude Cowork Claude Duet Claude Tag Claude Science Claude Security Claude Ship Code Review Download app Pricing Log in Capabilities Artifacts Connectors Plugins Skills Extensions Claude in Chrome Claude for Google Workspace Claude for Microsoft 365 Models Mythos (including Fable) Opus Sonnet Haiku Enterprise Overview Claude Code for Enterprise Departments Customer support Cybersecurity Legal Sales Industries Financial advisors Financial services Government Healthcare Higher education K-12 teachers Life sciences Manufacturing Nonprofits Small business Programs Campus Frontier Academy Scientists Startups Developers Developer docs Developer blog Community Console Engineering at Anthropic Platform Overview Marketplace Claude on AWS Google Cloud Microsoft Foundry Managed Agents Resources Overview Articles Webinars Changelog Claude partner network Claude Academy Customer stories Events Powered by Claude Service partners Help and security Availability Check files Regional compliance Report abuse Security and compliance Status Support center Company Anthropic Careers Policy Research Anthropic news Policy on the AI Exponential Responsible Scaling Policy Transparency Terms and policies Privacy choices Privacy policy Responsible disclosure policy Terms of service: Commercial Terms of service: Consumer Terms of Service: US K-12 Data Processing Agreement: US K-12 Usage Policy Product"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": "G053",
+ "query": "它能用 AI 拍照认食物。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T18:01:01+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Food AI - 拍照识别食物，记录每一餐",
+   "url": "https://food.ai/zh",
+   "snippet": "# 看懂你的食物 记录你的每一餐"
+  },
+  {
+   "title": "Identify Food From an Image With AI | Lens App",
+   "url": "https://lensapp.io/blog/ai-food-recognition",
+   "snippet": "# AI Food Recognition: How It Works"
+  },
+  {
+   "title": "Food Recognizer — free, private, runs on your device | Quietchip",
+   "url": "https://quietchip.com/food-recognizer/",
+   "snippet": "# Food Recognizer"
+  },
+  {
+   "title": "字节Gauth再进化：从拍作业，到拍生活_腾讯新闻",
+   "url": "https://news.qq.com/rain/a/20250528A038MK00",
+   "snippet": "# 字节Gauth再进化：从拍作业，到拍生活"
+  },
+  {
+   "title": "AI 食物识别 App：原理是什么 | Nommie",
+   "url": "https://nommie.ai/zh/ai-food-recognition-app",
+   "snippet": "# 拍张照就能记录卡路里的 AI 食物识别 App。"
+  },
+  {
+   "title": "PixCalo Food Recognition Assistant - AI-Powered Food Identification - PixCalo",
+   "url": "https://pixcalo.com/food-recognition",
+   "snippet": "# PixCalo Free Food Recognition Assistant"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://food.ai/zh",
+   "status": 200,
+   "text": "Food AI - 拍照识别食物，记录每一餐 Food AI 工作方式 你会得到什么 工具 指南 语言 中文 中文 English 下载 App 看懂你的食物 记录你的每一餐 拍下餐盘，Food AI 帮你认出食物，给出卡路里和营养的大致结果。看一眼、改一改，再把这顿饭记下来。 从照片到饮食记录 拍下餐食 认出食物 检查卡路里和营养 保存记录 照片先给你一个方便开始的结果，份量、酱料和做法保存前看一眼。 工作方式 四步，大约十秒。 照片负责打字，剩下的交给你。份量、酱料，还有相机没拍到的部分， 都可以在保存前改掉。 01 把餐盘拍全 让食物填满画面。自然光、一个角度，识别最稳。 02 扫描这顿饭 相机认出看得见的食物，一样一样列出来。 03 核对估算结果 卡路里、蛋白质、碳水、脂肪，对应你看得到的份量。 04 保存到今天 这顿饭进入你的记录。日历和趋势从接着跟上。 对准餐盘，看得见的食物会被一样一样认出来。 你会得到什么 可以核对的结果，不是一个黑箱。 每次扫描都会拆成一份可以逐项查看的估算：食物、份量、宏量营养， 以及数字的来处。改掉一个份量、加上漏掉的酱料，总数会在进入记录之前更新。 每一样食材都能修改，并标出对应份量 数值明确标注为估算，不当作确定事实 照片、营养标签和条形码，最终进入同一份记录 芝士土豆泥 1 碗 · 估算份量 估算值 0 千卡 蛋白质 10g / 150g 碳水 40g / 250g 脂肪 15g / 44g 食材明细 点击即可修改 牛油果 130g 160 千卡 紫洋葱 12g 6 千卡 生菜 20g 30 千卡 保存这一餐 调整份量 融入每一天 扫一次，后面会自动累加。 汇总、日历和趋势读的是同一份记录， 所以你看到的日常始终是一致，不用多做任何事。 每日 日历 趋势 01 看今天还剩多少 保存一餐，剩下的额度立刻更新。 02 按日期回看 日历列出每一天的记录，规律自然浮现。 03 跟着趋势线走 周平均值告诉你，这个节奏到底稳不稳。 真实的一餐 在哪吃，都一样。 餐厅、家里的厨房，或者两个会议之间的十五分钟—— 照片起到的作用不会因为场景而改变。 外出吃饭 餐厅的盘子 不知道的配菜和酱汁，正是照片能帮上忙的地方。 家里做饭 家里的厨房 趁锅还没洗，先拍下来。 忙碌的一天 很忙的时候 不用逐个搜索食材库。 工具 不同的入口，同一份记录。 照片是最快的方式，但不一定总是唯一的办法。 下面每一种输入，最后都进入同一份日常记录。 每种工具对应不同的场景：一盘装好的菜、一个包装食品、 一张营养成分表，或者一道你本来就熟悉的食物。 打开扫描器 AI 食物扫描 认出照片里看得见的食物，给出一份可以核对的估算。 拍照估算卡路里 逐个输入太慢时，一张照片先给你一个能用的起点。 照片营养分析 把一顿饭拆成几部分，看清每一部分背后的营养。 卡路里扫描 App 照片、标签、条形码或手动输入——按当下的情况选一种。 常见问题 开始之前值得知道的几件事。 照片读到的是看得见的东西。它量不出你用了多少油， 猜不到没拍到的酱汁，也不知道做法——所以每一份结果都可以改。 读更多指南 照片估算有多准？ 照片给的是一个起点，不是精确测量。光线足、画面清楚、角度正的时候， 估算会更贴近实际。包装食品则可以直接扫条形码或营养成分表， 读的是包装上印的数字，而不是估出来的。 所有食物和饮料都能认出来吗？ 常见餐食、零食、水果、蔬菜和饮料识别得比较好。 做法特殊或平时不常吃的东西会更难——遇到这种情况， 你可以从列表里自己选对的那一项。 为什么同样的食物，卡路里会不一样？ 食材、份量和做法都会带来差异。同一份食物，煎的比蒸的油多， 份量大一倍，估算自然跟着变。 怎样拍才能得到更好核对的结果？ 用自然光，让食物占满画面，背景里不要放餐具和纸巾。 混合菜式把食材稍微拨开，更容易一样一样认出来。 适合用来做体重管理或健身目标吗？ 可以。每日汇总、餐食记录和趋势视图，都是围绕\"看清一段时间的规律\" 来做的，无论你是减重、保持，还是为训练做准备。 kcal 和 Calories 是同一个单位吗？ 是同一个。1 kcal 等于 1 Calorie，也就是营养成分表上写的那个单位。 App 里统一显示为千卡。 从一张照片开始。 下载 Food AI，拍下眼前这顿饭，核对数字之后再决定要不要留下。 [email protected] Google Play Food AI 描述你的餐食，快速查看卡路里和营养信息。 产品 下载 App 工作方式 工具 指南 支持 常见问题 联系我们 数据来源 使用条款 隐私政策 Copyright © 2026 food.ai. All rights reserved. English 使用条款 隐私政策"
+  },
+  {
+   "url": "https://lensapp.io/blog/ai-food-recognition",
+   "status": 200,
+   "text": "Identify Food From an Image With AI | Lens App Lens App Scan to download Image Search Plants About Download Free Lens App › Blog › AI Food Recognition: How It Works AI Food Recognition: How It Works Identify foods from a photo, understand likely dish names, and use the result as a starting point for nutrition or meal tracking. Try it free on iPhone or Android. Drop an AI food recognition photo here or tap to upload JPG, PNG, WebP, HEIC • Max 50MB Analyzing with AI… Matching visual features and similar results Upload Features Match Done A food recognition app reads visual cues such as shape, color, texture, and plating, then suggests likely dishes or ingredients. The result is a ranked visual match, not a certified nutrition or allergy decision. It works best with clear, well-lit photos of one dish at a time. To rate the food as well, try the is this healthy photo check or the is it vegan checker. What Is AI Food Recognition: How It Works? Food image recognition uses computer vision to compare parts of a meal photo with learned food categories. A mobile scanner analyzes pixels, finds food regions, and returns likely labels such as \"ramen,\" \"grilled salmon,\" \"caesar salad,\" or \"avocado toast.\" AI food recognition uses computer vision to analyze a meal photo and return likely food, dish, or ingredient labels. Lens App supports this kind of visual lookup on iOS and Android, with a free scan flow for checking a food image before using the result for tracking or research. The output is probabilistic. That means the app ranks likely matches based on visual similarity rather than proving what the food is. Lens App can help with quick photo-based lookup because it lets users scan a meal and review suggested matches before acting on the result. This technology is related to computer vision, a field that teaches machines to interpret images (source: Wikipedia – Computer vision ). To protect privacy, food photos are removed once the analysis is complete. How AI Food Recognition Works AI food recognition works by detecting food areas, extracting visual features, and classifying those features against patterns learned from labeled food images. The model reads cues such as shape, color, texture, edge structure, toppings, and plating context. A typical pipeline starts with object detection or segmentation to separate the plate, bowl, or food item from the background. Then a classification model compares the cropped region with known food categories and returns a ranked list of likely matches with confidence scores. Mixed dishes are harder. A burrito bowl, stew, or salad may contain many overlapping ingredients, so the scanner may identify the dish category instead of every component. Lighting also matters because warm bulbs and shadows can change the apparent color of vegetables, sauces, and meats. How to Use a Food Recognition App 1 Photograph the dish clearly Place the food in good light and keep the camera steady. Include the whole item, but avoid distant sho"
+  }
+ ]
+}

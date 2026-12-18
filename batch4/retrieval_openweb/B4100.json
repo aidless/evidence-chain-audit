@@ -1,0 +1,51 @@
+{
+ "id": "B4100",
+ "query": "该方法无需重新训练，也不改动模型的任何一个权重。",
+ "engine": "exa",
+ "retrieved_at": "2026-12-18T09:41:58+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "使用 PEFT 进行 Prompt Tuning。 - Hugging Face 开源 AI 食谱 - Hugging Face 文档",
+   "url": "https://hugging-face.cn/learn/cookbook/prompt_tuning_peft",
+   "snippet": "# 使用 PEFT 进行 Prompt Tuning。 作者： Pere Martra 在本 notebook 中，我们将介绍如何将 Prompt Tuning 与 PEFT 库应用于预训练模型。"
+  },
+  {
+   "title": "模型编辑：无需重新训练即可修正事实 | Ultralytics",
+   "url": "https://www.ultralytics.com/zh/glossary/model-editing",
+   "snippet": "# Model Editing 模型编辑会更改已训练模型中的特定事实或行为，例如修改 LLM 的一条回答，无需重新训练，也不会影响无关输出。 模型编辑是指针对已训练模型中的某一项特定事实或行为进行定向修改，例如改变大型语言模型 (LLM)对“The Space Needle is located in the city of”的回答，同时无需重新训练模型，也不改变模型对无关输入的输出。模型编辑主要用于纠正、更新或添加 LLM 中的事实知识，因为完整重训成本过高，而只针对单个示例进行普通微调往往会导致过拟合或损害其他知识。编辑器要么计算对模型权重进行的小幅局部改动，要么将编辑内容存储在权重之外，"
+  },
+  {
+   "title": "循环回传 | alphaXiv",
+   "url": "https://www.alphaxiv.org/zh/abs/2608.17981",
+   "snippet": "循环回传 | alphaXiv 提交于 2026年9月28日 # 循环回传"
+  },
+  {
+   "title": "Heretic：不重新训练也能重写语言模型行为 | Agientry",
+   "url": "https://agientry.com/zh/opensource/p-e-w%2Fheretic",
+   "snippet": "# Heretic：不重新训练也能重写语言模型行为 以 ARA 或消融修改模型行为，借助 Optuna、可插拔评分器与可复现清单搜索低训练代价的改模方案；同时说明拒答边界与能力评估的局限。 Heretic 是一个面向本地可运行语言模型的“免训练行为修改器”。它不重新训练基座模型，也不要求使用者先掌握内部神经元的功能，而是先用一组正反例提示词建立可接受与不可接受的行为参照，再通过低秩权重修改、评分器和超参数搜索，把模型推向新的输出边界。项目默认配置执行拒答抑制，也就是社区常说的“去审查”；但同一套机制也能用于减少套话、降低说教、削弱谄媚、缩短回答，或者调整情绪表达。理解它的关键，不是把它看成万能"
+  },
+  {
+   "title": "无权重微调：通过Logit空间传输实现LLM个性化",
+   "url": "https://bittide.aicompass.dev/article/26aff2e2-9df7-465a-a0dc-4b3a5ff2a62e?locale=zh",
+   "snippet": "# 无权重微调：通过Logit空间传输实现LLM个性化 摘要 本文介绍了无权重微调（WFT），一种无需训练的解码时方法，通过logit空间传输近似监督微调效果，以不到7%的计算量实现了具有竞争力的个性化性能。"
+  },
+  {
+   "title": "ActAdd方法 - 集智百科 - 复杂系统|人工智能|复杂科学|复杂网络|自组织",
+   "url": "https://wiki.swarma.org/index.php/ActAdd%E6%96%B9%E6%B3%95",
+   "snippet": "# ActAdd方法 ActAdd（ Activation Addition，中文常译“激活加法”）是一种用于在推理时（inference-time）控制大型语言模型（LLM）输出行为的方法，也是研究 AI可解释性的一种手段。ActAdd 属于激活工程（activation engineering）：不改动模型权重，而是在一次前向传播中对模型中间层的残差流激活进行加性干预，从而改变生成文本的高层属性（如主题、情感、风格、去毒等）。该方法由论文《Activation Addition: Steering Language Models Without Optimization》提出<sup>[1"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://hugging-face.cn/learn/cookbook/prompt_tuning_peft",
+   "status": 200,
+   "text": "使用 PEFT 进行 Prompt Tuning · Hugging Face - 抱抱脸文档 Hugging Face 模型 数据集 空间 存储桶 新 文档 企业版 定价 网站 任务 HuggingChat 集合 语言 组织 社区 博客 帖子 每日论文 学习 Discord 论坛 GitHub 解决方案 团队与企业 Hugging Face PRO 企业支持 推理服务提供商 推理端点 存储桶 登录 注册 开源 AI 食谱文档 使用 PEFT 进行 Prompt Tuning。 开源 AI 食谱 🏡 查看所有资源 Agents 课程 音频课程 社区计算机视觉课程 上下文课程 深度强化学习课程 扩散模型课程 LLM 课程 机器学习 3D 课程 游戏机器学习课程 开源 AI 食谱 机器人学课程 一门小课程 搜索文档 英 法 韩 土 简体中文 开源 AI 食谱 概览 MLOps 秘籍 LLM 秘籍 通过 Inference Endpoints 使用 TEI 实现自动嵌入 使用 TGI 的 Messages API 从 OpenAI 迁移到开源 LLM 使用 LangChain 在 HuggingFace 文档上实现高级 RAG 在零样本文本分类中使用 SetFit 进行数据标注的建议 在单块 GPU 上使用自定义代码微调代码 LLM 使用 PEFT 进行提示词调优 (Prompt tuning) 使用 Hugging Face 和 Milvus 实现 RAG RAG 评估 使用 LLM-as-a-judge 进行自动化且多功能的评估 使用 `judges`（开源 LLM-as-a-judge 评估库）评估 AI 搜索引擎 使用 Cleanlab 检测文本数据集中的问题 使用 Cleanlab 通过主动学习标注文本数据 使用 Gemma、Elasticsearch 和开源模型构建 RAG 系统 使用 Gemma、MongoDB 和开源模型构建 RAG 系统 使用 Hugging Face Zephyr 和 LangChain 实现简单 RAG 使用 LlamaIndex 实现 RAG “图书管理员” 实现语义缓存以优化 RAG 系统 使用结构化生成实现带来源高亮的 RAG 使用自定义非结构化数据构建 RAG 微调 LLM 以 JSON 格式生成波斯语产品目录 使用 PEFT 微调 T5 以实现 GitHub 标签自动生成 用于 PII（个人可识别信息）检测的 LLM 网关 使用 Haystack 和 NuExtract 进行信息提取 使用 Qdrant 和向量嵌入进行代码搜索 由 SQL 和 Jina Reranker 支持的 RAG 使用 distilabel 生成偏好数据集 使用 LLM 作为裁判清洗现有的偏好数据集 TGI 基准测试 使用知识图谱增强 RAG 推理 HF Spaces 上的 Phoenix 可观测性仪表盘 扩展测试时计算以增加 LLM 的思考长度 在 TRL 中使用 GRPO 对 LLM 进行推理后训练 使用高级奖励机制的 TRL GRPO 推理 HuatuoGPT-o1 医学 RAG 与推理 使用 Meta Synthetic Data Kit 构建文档聊天机器人 使用 Optuna 和 Transformers 进行超参数优化 使用 xLAM 数据集对 LLM 进行函数调用（Function Calling）微调 使用 DSPy GEPA 优化语言模型 使用 TRL 中的 GRPO 和 vLLM 进行高效在线训练 使用 RapidFire AI 进行并发多配置 SFT 训练 计算机视觉秘籍 扩散模型秘籍 多模态秘籍 搜索秘籍 Agents 秘籍 企业版 Hub 食谱 概览 在 HF Spaces 中进行交互式开发 推理 API (Serverless 无服务器) 推理端点 (Dedicated 专用) 使用 Argilla Spaces 进行数据标注 使用 Spaces 和 Gradio 创建演示 Demo 加入 Hugging Face 社区 并获得增强的文档体验 在模型、数据集和 Spaces 上进行协作 通过加速推理获得更快的示例 切换文档主题 注册 开始使用 复制页面 使用 PEFT 进行 Prompt Tuning。 作者： Pere Martra 在本 Notebook 中，我们将介绍如何使用 PEFT 库对预训练模型进行提示词微调 (Prompt Tuning)。 有关与 PEFT 兼容的完整模型列表，请参阅其 文档 。 可使用 PEFT 进行训练的模型包括 Bloom、Llama、GPT-J、GPT-2、BERT 等。Hugging Face 正在努力向该库中添加更多模型。 Prompt Tuning 简介。 这是一种针对模型的“附加式微调”（Additive Fine-Tuning）技术。这意味着我们【不会修改原始模型的任何权重】。你可能会纳闷，那我们要怎么进行微调呢？其实，我们将训练添加至模型中的附加层。这就是为什么它被称为“附加”技术。 考虑到这是一种附加技术，而且它的名字叫 Prompt-Tuning，很显然，我们要添加和训练的层是与提示词（prompt）相关的。 通过让模型利用其已有的知识来增强提示词的一部分，我们实际上在创建一种“超级提示词”（superprompt）。然而，提示词的那部分特殊区域无法被翻译成自然语言。 这就像是我们已经掌握了如何用嵌入（embeddings）来表达自己，并生成了高效的提示词。 在每个训练周期中，为了最小化损失函数，唯一可以修改的权重是融入到提示词中的那些权重。 该技术最直接的结果是需要训练的参数量微乎其微。然而，它还带来了第二个、或许也更重要的结果，即 由于我们不修改预训练模型的权重，因此它不会改变其原有的行为，也不会遗忘任何之前学到的信息。 这种训练更加快速且更具成本效益。此外，我们可以训练多种不同的模型，而在推理时，由于原始模型的权重并未改变，我们只需在内存中加载一个基础模型，以及这些训练好的小型新模型即可。 我们要在本 Notebook 中做什么？ 我们将使用两个数据集来训练两个不同的模型，而这两个模型都基于同一个来自 Bloom 家族的预训练模型。其中一个模型将使用提示词数据集进行训练，而另一个模型将使用励志句子数据集。我们将对比这两个模型在训练前后对同一个问题的回答结果。 此外，我们还将探索如何仅在内存中保留一份基础模型副本的同时加载这两个模型。 加载 PEFT 库 该库包含了 Hugging Face 对各种微调技术（包括 Prompt Tuning）的实现。 已复制 !pip install -q peft== 0.8 .2 已复制 !pip install -q datasets== 2.14 .5 我们将从 transformers 库中导入实例化模型和分词器（tokenizer）所需的类。 已复制 from transformers import AutoModelForCausalLM, AutoTokenizer 加载模型和分词器。 在使用 PEFT 库通过 Prompt Tuning"
+  },
+  {
+   "url": "https://www.ultralytics.com/zh/glossary/model-editing",
+   "status": 200,
+   "text": "模型编辑：无需重新训练即可修正事实 | Ultralytics 隆重推出 Ultralytics VLM： 立即试用 无需训练数据即可检测目标，速度比前沿视觉语言模型快 12 倍。立即试用 产品 解决方案 资源 公司 定价 许可 产品 解决方案 开发者 资源 定价 许可 菜单 菜单 选择语言 切换应用 获取 YOLO 许可 返回 Ultralytics 术语表 Model Editing 模型编辑会更改已训练模型中的特定事实或行为，例如修改 LLM 的一条回答，无需重新训练，也不会影响无关输出。 模型编辑是指针对已训练模型中的某一项特定事实或行为进行定向修改，例如改变 大型语言模型 (LLM) 对“The Space Needle is located in the city of”的回答，同时无需重新训练模型，也不改变模型对无关输入的输出。模型编辑主要用于纠正、更新或添加 LLM 中的事实知识，因为完整重训成本过高，而只针对单个示例进行普通 微调 往往会导致 过拟合 或损害其他知识。编辑器要么计算对 模型权重 进行的小幅局部改动，要么将编辑内容存储在权重之外，并把相关输入路由到该内容。最知名的方法是 Rank-One Model Editing (ROME)，由 Kevin Meng、David Bau、Alex Andonian 和 Yonatan Belinkov 提出，并发表于 NeurIPS 2022 的 《在 GPT 中定位和编辑事实关联》 。 模型编辑的工作方式 # 编辑请求会指定一个输入（通常是主体和关系）以及新的输出，例如将 Space Needle 所在城市从西雅图改为巴黎。编辑方法大致分为几类： 先定位再编辑： ROME 首先使用因果追踪（一种通过破坏并恢复隐藏状态来定位事实的可解释性技术），找出 GPT 模型回忆事实的位置。决定性计算位于网络中部的前馈 (MLP) 层，具体在主体的最后一个 token 处。ROME 将一个 MLP 的输出投影视为键值记忆，并通过闭式秩一权重更新插入新事实；在 GPT-2 XL 中，它会编辑 48 层中的第 18 层。MEMIT 则将更新分散到多个层中，以便一次插入数千条事实。 学习式编辑器： MEND 会训练一个小型超网络，将编辑示例的梯度转换为低秩权重更新，因此即使模型有数十亿个参数，编辑仍然很快。 基于记忆的编辑器： SERAC 将编辑内容存储在显式记忆中，并使用范围分类器，将涉及某项编辑的输入发送给一个小型反事实模型，而不改动基础权重。GRACE 会在一个层中插入离散键值适配器码本，以支持长序列编辑。像检索增强生成那样把新事实放进提示词，是这类编辑器中最简单的一种。 flowchart TD A[\"Edit request: input and new output\"] --> B{\"Change the weights?\"} B -- \"No\" --> C[\"Store the edit outside the model\"] C --> D[\"Route matching inputs to memory or prompt\"] B -- \"Yes\" --> E{\"Locate the fact first?\"} E -- \"Yes\" --> F[\"Causal tracing finds the layer\"] F --> G[\"Closed-form update, as in ROME and MEMIT\"] E -- \"No\" --> H[\"Learned update from the edit gradient, as in MEND\"] ROME 的更新利用了线性层的一个性质：权重矩阵 W 会将存储的键映射到值，而只需添加一个秩一矩阵，就能让新键 k* 获得新值 v*。ROME 使用键的协方差矩阵 C 的逆矩阵对更新加权；C 根据该层已经接收的键估算，估算所用样本来自维基百科文本。这会让改动避开现有键所使用的方向。下面的 PyTorch 示例将该更新应用到一个存储了 5,000 个键的随机层，并与忽略协方差的普通秩一更新进行比较： import torch torch.manual_seed(0) scales = torch.logspace(0, -2, 256) # key dimensions with very different variances, as in real activations keys = torch.randn(5000, 256) * scales # keys of 5,000 facts the layer already stores W = torch.randn(128, 256) # the layer maps each key to a value C = keys.T @ keys / len(keys) # second-moment statistics of the stored keys k_new = torch.randn(256) * scales # key of the subject to edit v_new = W @ keys[0] # new value: one already stored for another subject, as in \"Seattle\" -> \"Paris\" # Plain rank-one update vs. ROME's update, which steers the change away from directions stored keys use plain = W + torch.outer(v_new - W @ k_new, k_new) / (k_new @ k_new) c_inv_k = torch.linalg.solve(C, k_new) rome = W + torch.outer(v_new - W @ k_new, c_inv_k) / (k_new @ c_inv_k) for name, edited in [(\"Plain rank-one\", plain), (\"ROME\", rome)]: error = (edited @ k_new - v_new).norm() / v_new.norm() drift = ((keys @ (edited - W).T).norm(dim=1) / (keys @ W.T).norm(dim=1)).median() print(f\"{name}: new-fact error {error:.4f}, median change on stored facts {drift:.2%}\") 两种更新都能将新键精确映射到新值，误差为 0.0000 。普通更新会使 5,000 个已存储键对应输出的中位数变化 10.99% ，而 ROME 的协方差加权更新则变化 5.02% ，因此后者对该层已有知识的扰动更小。 评估编辑效果 # 编辑效果需要同时从多个属性进行评估。可靠性关注编辑后的输入是否会得到新答案；泛化能力"
+  }
+ ]
+}

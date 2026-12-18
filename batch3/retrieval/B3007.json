@@ -1,0 +1,25 @@
+{
+ "id": "B3007",
+ "query": "Craft Flow 是开源项目（仓库公开、MIT 许可）。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D004",
+   "url": "https://github.com/ZSeven-W/craft-flow",
+   "score": 62.4,
+   "excerpt": "g GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} ZSeven-W craft-flow Repository navigation Code Issues 4 ( 4 ) Pull requests 2 ( 2 ) Actions Projects Security and quality Insights More items craft-flow Public Notifications You must be signed in to change notification settings Fork 26 ( 26 ) Star 336 ( 336 ) You must be signed in to star a repository About AI-native creative studio for Google Antigravity. Use your Google Flow credits to generate images and videos without an API key or Chrome extension. Edit layers, SVG text and timelines locally. Lyria 4 music is in preview. finiyang.com Topics ai-native ai-video antigravity creative-studio flow-music gemini google-antigravity google-flow image-generation lyria-4 mcp mcp-app mcp-server music-generation open-source svg-editor video-editing video-generation Resources Readme License Activity Custom properties Stars 336 stars Watchers 0 watching Forks 26 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 24"
+  },
+  {
+   "doc_id": "D005",
+   "url": "https://github.com/ZSeven-W/craft-flow/blob/main/docs/FLOW_QUICKSTART.md",
+   "score": 58.495,
+   "excerpt": "e tree main Breadcrumbs craft-flow / docs / FLOW_QUICKSTART.md Copy path Blame More file actions Blame More file actions Latest commit History History History 293 lines (174 loc) · 35.1 KB main Breadcrumbs craft-flow / docs / FLOW_QUICKSTART.md Copy path Top File metadata and controls Preview Code Blame 293 lines (174 loc) · 35.1 KB Raw Copy raw file Download raw file Outline Edit and raw actions Craft Flow · Mac 版快速上手 0.5.3 正式版 第一次使用时，在常用 Chrome 里亲自选账号、处理官网提示，打开项目的「所有媒体」。提交前请核对 Chrome 设置 → 下载内容 → 位置 和插件接收位置，请区分同名的本机和外置卷文件夹。插件只检查目录能否访问，无法自动判断 Chrome 保存在哪个目录。 Chrome 159 和繁体中文界面 查价前请留空输入框。切换模式失败时，可在官网的「指令」列表中手动选择生图或生视频，再回插件查价。不要发送聊天消息。Flow Music 支持官网带 ?t=true 的对话链接。若对话改变，请先回原对话检查作品，切勿重复发送。 本机检查与任务 首次打开面板时，插件会检查 Chrome、访问权限、接收目录、视频导入能力及 FFmpeg / FFprobe。可在设置里点「重新检测」。目录可访问不代表它与 Chrome 下载位置相同。切换账号后，先核对邮箱、积分和项目再查价。 点顶栏「任务」可查看图片、视频和音乐的待取回记录，以及最近 30 条本机导入和异常记录。刷新只读本机数据。点「接管检查」会回到原工程并接手后台检查。 官网提示出错时 提交前看到「重试」和错误提示，插件会先停止发送。图片或视频已提交后，即使官网暂时提示出错，插件仍会在原来的 30 分钟内查收，不会点击重试或重新生成。请保持原项目打开，期间不要在同一项目里另发生成请求。只有核对账号、项目并确认唯一的新作品后，插件才会尝试取回原件。若出现多个候选作品、自动检查到期或旧版已暂停，请在提交后 7 天内点「核对作品」。 音乐请选中原对话，点「前往音乐」后连接并检查作品。本机历史只保存工程标识摘要、类型、状态和时间，不保存提示词、邮箱、文件路径或网页地址。 版本切换 只有支持「切换到正式版」的 Mac 预览版提供这个按钮。在设置中检查正式版，核对目标版本后确认安装。不会降级。旧预览版看不到按钮时，按下方手动升级说明操作。 更新受限 0.5.3 在 GitHub API 限流时会自动改查同一仓库的发布页。缺少校验信息时会停止。请稍后再试，或按下方说明手动安装对应平台的公开版本。 长时间排队 30 分钟自动检查结束后，仍可在提交后 7 天内从原账号、原工程点「查找已生成的作品」。先核对作品和已下载的原件，不要重新提交。 已有配乐 在 Chrome 选中原对话"
+  },
+  {
+   "doc_id": "D026",
+   "url": "https://github.com/hzy1522/tickflow-stock-panel",
+   "score": 26.203,
+   "excerpt": "lysis us-stocks Resources Readme MIT license Contributing Contributing Activity Stars 420 stars Watchers 2 watching Forks 112 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 527 Commits 527 Commits Folders and files Name Name Last commit message Last commit date .github/ workflows .github/ workflows backend backend docs docs frontend frontend gui-test-screenshots gui-test-screenshots packaging packaging screenshots screenshots scripts scripts .dockerignore .dockerignore .env.example .env.example .gitattributes .gitattributes .gitignore .gitignore AGENTS.md AGENTS.md CONTRIBUTING.md CONTRIBUTING.md Dockerfile Dockerfile LICENSE LICENSE NOTICE NOTICE README.md README.md VERSION VERSION dev.ps1 dev.ps1 dev.sh dev.sh docker-compose.yml docker-compose.yml tiers.yaml tiers.yaml 操作说明书.md 操作说明书.md View all files Repository files navigation README Contributing MIT license More items 📈 多市场智能量化工作台 A 股 · 港股 · 美股 —— 自托管、零运维的「选股 + 监控 + 回测」量化工作台 新增功能 · 快速开始 · 预构建镜像 · 港美股初始化 · 已知限制 · 致谢与版权 📌 关于本项目 本仓库是一个衍生作品（fork） ，基于 shy3130/tickflow-stock-panel 二次开发，原项目以 MIT 协议开源。 上游项目是纯 A 股工作台；本 fork 的核心贡献是将其扩展为 A 股 / 港股 / 美股多市场工作台。 本仓库完整保留了上游的 Git 提交历史与原始版权声明。上游作者的贡献远大于本 fork 的增量部分，如果你觉得这个项目有用， 请优先去给 上游仓库 点个 Star 。 详细的衍生关系与修改清单见 NOTICE 。 以下声明沿用自上游项目，本 fork 原样尊重： 本项目个人开源，数据源插件化，可任意接入第三方数据源。仅供学习研究使用，严禁商业用途。 ⚠️ 小白请绕路，本开源项目谨作为本地量化提供解决思路 Demo，不作为投资软件或看盘软件。"
+  }
+ ]
+}

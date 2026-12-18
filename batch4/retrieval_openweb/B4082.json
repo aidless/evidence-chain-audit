@@ -1,0 +1,51 @@
+{
+ "id": "B4082",
+ "query": "Jack Clark 说：“我现在在 Anthropic 全部时间，都在为奇点做准备。”",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-18T09:35:51+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Humans are no longer keeping pace with AI, says British Anthropic boss",
+   "url": "https://www.telegraph.co.uk/business/2026/12/15/humans-cant-keep-pace-with-ai-british-anthropic-exec",
+   "snippet": "“The thing that I’m spending all of my time on at Anthropic now is preparing for the singularity, which we basically think started this summer,” he said."
+  },
+  {
+   "title": "Anthropic’s Jack Clark says the singularity ‘basically’ started this summer",
+   "url": "http://thenextweb.com/news/jack-clark-singularity-anthropic-regulatory-capture-amodei-biology",
+   "snippet": "* [Anthropic](http://thenextweb.com/anthropic)"
+  },
+  {
+   "title": "Anthropic 联合创始人 Jack Clark：“现在，我在 Anthropic 的时间全用来为奇点做准备，奇点从今年夏天就开始了”_大风号_凤凰网",
+   "url": "https://feng.ifeng.com/c/8yva36lunkY",
+   "snippet": "# Anthropic 联合创始人 Jack Clark：“现在，我在 Anthropic 的时间全用来为奇点做准备，奇点从今年夏天就开始了”"
+  },
+  {
+   "title": "Anthropic's leaders weigh AI's risks and promise in nine remarks",
+   "url": "https://qz.com/everything-anthropics-leaders-said-about-ai-risks-and-promise-this",
+   "snippet": "Bloomberg / Getty Images"
+  },
+  {
+   "title": "News Factory: Anthropic’s Jack Clark Says the Singularity ‘Basically’ Started This Summer",
+   "url": "https://news-factory.app/news/anthropics-jack-clark-says-the-singularity-basically-started-this-summer",
+   "snippet": "[← Back to News](https://news-factory.app/news)"
+  },
+  {
+   "title": "Anthropic 联合创始人 Jack Clark：“现在，我在 Anthropic 的时间全用来为奇点做准备，奇点从今年夏天就开始了”提供者FX168",
+   "url": "https://www.fx168news.com/article/1127240",
+   "snippet": "# Anthropic 联合创始人 Jack Clark：“现在，我在 Anthropic 的时间全用来为奇点做准备，奇点从今年夏天就开始了”"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.telegraph.co.uk/business/2026/12/15/humans-cant-keep-pace-with-ai-british-anthropic-exec",
+   "status": 0,
+   "text": ""
+  },
+  {
+   "url": "http://thenextweb.com/news/jack-clark-singularity-anthropic-regulatory-capture-amodei-biology",
+   "status": 200,
+   "text": "Anthropic’s Jack Clark says the singularity ‘basically’ started this summer Skip to content Toggle Navigation News Events TNW Conference All Events Newsletters Advertise with us Jobs Contact --> News News News News Latest Deep tech Sustainability Ecosystems Data and security Fintech and ecommerce Future of work More Startups and technology Investors and funding Government and policy Corporates and innovation Anthropic Anthropic’s Jack Clark says the singularity ‘basically’ started this summer Anthropic’s co-founder told a London roundtable the singularity began this summer. Jack Clark also rejected claims of regulatory capture and said Dario Amodei now spends much of his time on biology. December 17, 2026 - 2:55 pm GMT Add as a preferred source Read more TNW news Jack Clark, Anthropic’s co-founder and head of public benefit. Credit: Anthropic Anthropic co-founder Jack Clark told reporters in London on Tuesday that the singularity has already begun. The point at which humans can no longer keep pace with AI started this summer, he said. He spoke at a media roundtable the company organised. “The thing that I’m spending all of my time on at Anthropic now is preparing for the singularity, which we basically think started this summer,” Clark said, as the BBC’s Zoe Kleinman reported . At the same event, Jack Clark said critics who accuse Anthropic of regulatory capture do not have society’s interests at heart, Fortune reported. He also said chief executive Dario Amodei now spends much of his time on biology, as Bloomberg reported. Maths as the evidence Clark, Anthropic’s head of public benefit, pointed to recent AI-assisted maths breakthroughs as proof. He expects similar discoveries to spread through the other sciences. “Suddenly the science of mathematics is now running far ahead of humans’ ability to understand the advances,” Clark said. Last month a mathematician claimed to have used Claude on the Riemann hypothesis . The problem had stood for 170 years. OpenAI’s Sam Altman has also said the singularity is near . Other experts pushed back. Gina Neff, professor of responsible AI at Queen Mary University of London, told the BBC the term was science fiction. She called instead for transparency, accountability, and democratic control over the technology. Author and broadcaster Stephanie Hare defined the singularity as AI surpassing all humans in all tasks. “We are far from that,” Hare told the BBC. Most definitions also include recursive self-improvement, where AI models build their own successors without humans in the loop. That has not happened, and Anthropic says it opposes it. Regulatory capture Critics have increasingly accused Anthropic of seeking monopoly power since its stock market listing. They include Epic Games chief Tim Sweeney and David Sacks, the Trump administration’s former AI czar. Their charge is that Anthropic backs regulation to stifle rivals, especially open-source AI. “I think the technology industry has a libertarian streak, whic"
+  }
+ ]
+}

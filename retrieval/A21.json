@@ -1,0 +1,25 @@
+{
+ "id": "A21",
+ "query": "JEPA 训练 encoder 和 predictor，predictor 预测被遮住部分的 embedding（I-JEPA、V-JEPA）。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D016",
+   "url": "https://x.com/paradite_/status/2133188431689789472",
+   "score": 195.562,
+   "excerpt": "Zhu Liang on X: \"i've completely explained JEPA. how JEPA works from 0% to 100%: - basically you train an encoder (backbone) that maps inputs to embeddings, and a predictor that predicts a hidden part's embedding (I-JEPA, V-JEPA). - JEPA output is embeddings, not tokens or classes. so you add a… / X Post Log in Sign up Post Log in Sign up Zhu Liang on X: \"i've completely explained JEPA. how JEPA works from 0% to 100%: - basically you train an encoder (backbone) that maps inputs to embeddings, and a predictor that predicts a hidden part's embedding (I-JEPA, V-JEPA). - JEPA output is embeddings, not tokens or classes. so you add a head on the frozen encoder (a linear probe), or use the predictor as a world model and search actions with CEM (V-JEPA 2-AC). - to apply JEPA to llms, add a JEPA auxiliary loss during training (LLM-JEPA), or predict the answer's embedding and decode text separately (VL-JEPA).\" Conversation Log in or sign up for X See what’s happening and join the conversation Continue with phone Continue with Apple Continue with Google or Log in with username or email Relevant people Zhu Liang @ paradite_ Follow building now: frontierlog.ai built in the past: @ai_simulator @16xPrompt @16xEval What’s happening Show more Terms · Privacy · Cookies · Accessibility · Ads Info · More © 2026 X Corp. Zhu Liang @paradite_ i've completely explained JEPA. how JEPA works from 0% to"
+  },
+  {
+   "doc_id": "D002",
+   "url": "https://github.com/teee000/Roll-JEPA",
+   "score": 79.59,
+   "excerpt": "Name Name Last commit message Last commit date assets assets configs configs dataloader dataloader models models scripts scripts utils utils .gitignore .gitignore README.md README.md eval_parallel_roll_jepa.py eval_parallel_roll_jepa.py eval_roll_jepa.py eval_roll_jepa.py train_roll_jepa.py train_roll_jepa.py View all files Repository files navigation README More items Roll-JEPA — Temporally Factorized Latent Prediction for Robot Manipulation Fan Yang 1 , Yuting Su 1 , Yuncheng You 1 , Fugui Fan 1 Peiguang Jing 1 1 Tianjin University Roll-JEPA learns one policy for 40 tasks across LIBERO-Goal, LIBERO-Spatial, LIBERO-Object and LIBERO-Long. Training takes about two hours on a single RTX 5090 . The best checkpoint achieves 96.70% success over 2,000 evaluation trials. Method Roll-JEPA divides a long prediction horizon into shorter transitions. A shared predictor advances the visual representation using consecutive groups of expert actions. Only the final prediction is compared with an encoded future observation. At inference, the action head uses the current wrist-camera image, end-effector pose and task ID. The predictor is used only during training. View the framework as a vector PDF Trainable visual encoder. Both branches of the joint-embedding predictive architecture (JEPA) use the same encoder. Gradients from the prediction loss reach both branches without an EMA target encod"
+  },
+  {
+   "doc_id": "D000",
+   "url": "https://jepasolved.com/",
+   "score": 78.208,
+   "excerpt": "ent reproduction Not yet No third party has published a reproduction or independent evaluation of the claim that we could find. There is nothing public to reproduce yet. AInvest: “The JEPA ‘Breakthrough’ Has No Code” (Dec 14, 2026) checked 1 hr ago Status reflects only what we could verify from public primary sources at the last check. 'Not yet' means we looked and found nothing, not that nothing exists. Is it open source yet? Get notified when the code drops We email you only when a status light changes: when the paper, code, weights or an independent reproduction goes public. No newsletters, no spam. Your email address Notify me By subscribing you agree to receive an email each time the JEPA “solved” status changes. You'll confirm by email first, and every message has a one-click unsubscribe. See our Privacy policy . Milestones: from LeCun's 2022 paper to the “JEPA solved” claim 2022 LeCun's JEPA position paper 2022-06-27 “A Path Towards Autonomous Machine Intelligence” (v0.9.2), posted on OpenReview. LeCun's announcement on X (links the OpenReview paper) Paper on OpenReview 2023 I-JEPA 2023-01-19 First JEPA model for images. Paper on arXiv Jan 19, 2023; Meta open-sourced the code and checkpoints Jun 13, 2023. I-JEPA paper (arXiv 2301.08243) Meta AI blog, Jun 13, 2023 2024 V-JEPA 2024-02-15 JEPA for video, trained on 2 million public videos; released under a Creative Commons "
+  }
+ ]
+}

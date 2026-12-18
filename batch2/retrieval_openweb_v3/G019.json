@@ -1,0 +1,51 @@
+{
+ "id": "G019",
+ "query": "Hugging Face 把 tokenizers 重写了一遍。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T17:55:58+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+   "url": "https://huggingface.co/blog/tokenizers-v1-release",
+   "snippet": "The title tokenizers v1.0.0 cut into its Llama 3 tokens, glitching between the text, the token ids and the token strings"
+  },
+  {
+   "title": "tokenizers v1: encode, decode and scaling, measured",
+   "url": "https://huggingface.co/blog/tokenizers-v1",
+   "snippet": "Before this refactor, tokenizers was nowhere near the performance it could have had, so contributing to it may not have seemed worth it. With this refactor, we hope to make clear that we intend tokenizers to be a library worth contributing to."
+  },
+  {
+   "title": "Releases · huggingface/tokenizers · GitHub",
+   "url": "https://github.com/huggingface/tokenizers/releases",
+   "snippet": "# Releases"
+  },
+  {
+   "title": "Tokenization in Transformers v5: Simpler, Clearer, and More Modular",
+   "url": "https://huggingface.co/blog/tokenizers",
+   "snippet": "[thumbnail](https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/blog/tokenizers/thumbnail.png)"
+  },
+  {
+   "title": "Hugging Face Tokenizers 1.0 Delivers Up to 50x Speedup — Chip Dispatch",
+   "url": "https://chipdispatch.com/articles/50x-faster-hugging-face-hits-1-0-with-tokenizers-rewrite",
+   "snippet": "[AI & Compute](https://chipdispatch.com/categories/ai-compute) · 3min read"
+  },
+  {
+   "title": "Hugging Face releases tokenizers 1.0 with up to 50x faster encoding",
+   "url": "https://www.aidose.in/news/hugging-face-tokenizers-v1-0-0-release",
+   "snippet": "Product Launch 3 min read"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://huggingface.co/blog/tokenizers-v1-release",
+   "status": 200,
+   "text": "tokenizers v1.0.0: Faster. Correct. Everywhere. Hugging Face Search models, datasets, users... Ctrl K Models Datasets Spaces Buckets Docs Enterprise Pricing More Website Tasks HuggingChat Container Repos Kernels Collections Organizations Community Blog Posts Daily Papers Hardware Learn Discord Forum GitHub Solutions Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> tokenizers v1.0.0: Faster. Correct. Everywhere. Published December 16, 2026 Update on GitHub Upvote 55 +49 Simon Brandeis sbrandeis Follow Arthur Zucker ArthurZ Follow Luc Georges mcpotato Follow Lysandre lysandre Follow :last-child]:mb-0\"> bitcannon</code>) &amp; dropping the Unicode dependency\",\"children\":[],\"isValid\":true,\"title\":\"1. SIMD bitstreams (<code>bitcannon</code>) &amp; dropping the Unicode dependency\"},{\"id\":\"2-compact-vocabulary-lookups-perfect-hashing-ptrhash\",\"label\":\"2. Compact vocabulary lookups: perfect hashing (<code>PtrHash</code>)\",\"children\":[],\"isValid\":true,\"title\":\"2. Compact vocabulary lookups: perfect hashing (<code>PtrHash</code>)\"},{\"id\":\"3-fast-added-token-matching-a-simd-first-byte-scan\",\"label\":\"3. Fast added-token matching: a SIMD first-byte scan\",\"children\":[],\"isValid\":true,\"title\":\"3. Fast added-token matching: a SIMD first-byte scan\"},{\"id\":\"4-caching-in-front-of-the-bpe-merge\",\"label\":\"4. Caching in front of the BPE merge\",\"children\":[],\"isValid\":true,\"title\":\"4. Caching in front of the BPE merge\"},{\"id\":\"5-faster-bpe-merges-internal-renumbering-a-512×512-hot-grid-and-hybrid-engines\",\"label\":\"5. Faster BPE merges: internal renumbering, a 512×512 hot grid, and hybrid engines\",\"children\":[],\"isValid\":true,\"title\":\"5. Faster BPE merges: internal renumbering, a 512×512 hot grid, and hybrid engines\"},{\"id\":\"6-zero-memory-allocations-on-the-hot-path-reusable-scratch-buffers\",\"label\":\"6. Zero memory allocations on the hot path (reusable scratch buffers)\",\"children\":[],\"isValid\":true,\"title\":\"6. Zero memory allocations on the hot path (reusable scratch buffers)\"},{\"id\":\"7-multi-threading-model\",\"label\":\"7. Multi-threading model\",\"children\":[],\"isValid\":true,\"title\":\"7. Multi-threading model\"},{\"id\":\"other-under-the-hood-optimizations\",\"label\":\"Other under-the-hood optimizations\",\"children\":[],\"isValid\":true,\"title\":\"Other under-the-hood optimizations\"}],\"isValid\":true,\"title\":\"Technical deep dive\"},{\"id\":\"wrapping-up\",\"label\":\"Wrapping up\",\"children\":[],\"isValid\":true,\"title\":\"Wrapping up\"},{\"id\":\"appendix-reproducing-the-numbers\",\"label\":\"Appendix: reproducing the numbers\",\"children\":[{\"id\":\"throughput-figures-1-and-3\",\"label\":\"Throughput (figures 1 and 3)\",\"children\":[],\"isValid\":true,\"title\":\"Throughput (figures 1 and 3)\"},{\"id\":\"parity-check\",\"label\":\"Parity check\",\"children\":[],\"isValid\":true,\"title\":\"Parity check\"}],\"isValid\":true,\"title\":\"Appendix: reproducing the numbers\"}],\"classNames\":\"not-prose hidden lg:block\"}\"> Quick start Faster: a year "
+  },
+  {
+   "url": "https://huggingface.co/blog/tokenizers-v1",
+   "status": 200,
+   "text": "tokenizers v1: encode, decode and scaling, measured Hugging Face Search models, datasets, users... Ctrl K Models Datasets Spaces Buckets Docs Enterprise Pricing More Website Tasks HuggingChat Container Repos Kernels Collections Organizations Community Blog Posts Daily Papers Hardware Learn Discord Forum GitHub Solutions Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> tokenizers v1: encode, decode and scaling, measured Published September 21, 2026 Update on GitHub Upvote 101 +95 Arthur Zucker ArthurZ Follow Simon Brandeis sbrandeis Follow Luc Georges mcpotato Follow Lysandre lysandre Follow :last-child]:mb-0\"> Results What V1 Is The Split: Bitstreams Instead Of A Regex The Word Cache The Merge Loop Method What This Adds Up To Getting It Progress Towards V1 Release Candidate: Implemented 1.0.0 After 1.0.0 The tokenizer has not historically been the bottleneck within ML workflows. Compute-wise, tokenization is light compared to the heavy modeling happening in the rest of the pipeline. Yet, in some cases, it has rapidly become key to accelerating (or slowing down) your machine learning work. As models become faster and workloads scale, that balance begins to shift. Training on massive datasets, serving many concurrent requests, or repeatedly processing long inputs can put enough pressure on the tokenizer that it starves the model of data. This is why we have chosen to heavily focus on performance for the upcoming version 1 of tokenizers. Tokenization should be light and should scale with your workflow. Your GPUs should never sit idle waiting for the CPU to complete its tokenization. In this article, we look at what makes v1 faster than v0.23, often by tens of times. This work was entirely possible thanks to the rest of the ecosystem. Tokenization is a very active area of open source work, and libraries such as gigatoken , tiktoken , kitoken , tokie , fastokens , wordchipper and ai-tokenizer , as well as many others, have each pushed on what a fast tokenizer can be. We read that work, and several of the ideas below reached us because another project showed they were worth trying. Before this refactor, tokenizers was nowhere near the performance it could have had, so contributing to it may not have seemed worth it. With this refactor, we hope to make clear that we intend tokenizers to be a library worth contributing to. We also thank IBM, NVIDIA, and the ExecuTorch team for contributing patches and helping us test across a wide range of hardware to broaden platform support. Results We showcase results for the release candidate of tokenizers v1 against other widely used alternatives. We go over single-threaded, multi-threaded, scaling across threads, per-model comparison, per-language comparison, latency, decoding throughput, memory heap, as well as crate size. We run this from the tokbench repository, and add a command to rerun the benchmarks on yo"
+  }
+ ]
+}

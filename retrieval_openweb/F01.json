@@ -1,0 +1,46 @@
+{
+ "id": "F01",
+ "query": "香港科技大学（广州）的教授，把自己十年的科研经验做成了 AI Skills。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T14:24:15+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GitHub - HKUSTDial/Supervisor-Skills: 将博导十年科研经验炼化为可直接调用的 AI 技能。从 Idea 构思到论文投稿，你的 AI 科研副导师。 · GitHub",
+   "url": "https://github.com/HKUSTDial/Supervisor-Skills",
+   "snippet": "# HKUSTDial/Supervisor-Skills"
+  },
+  {
+   "title": "蒸馏博导科研经验！港科大骆昱宇老师开源Supervisor-Skills，NeurIPS投稿前一键评审",
+   "url": "https://aiorang.com/article/kOmOhQB.html",
+   "snippet": "# 蒸馏博导科研经验！港科大骆昱宇老师开源Supervisor-Skills，NeurIPS投稿前一键评审"
+  },
+  {
+   "title": "蒸馏博导科研经验！港科大骆昱宇老师开源Supervisor-Skills，NeurIPS投稿前一键评审_腾讯新闻",
+   "url": "https://news.qq.com/rain/a/20260428A02RCU00",
+   "snippet": "# 蒸馏博导科研经验！港科大骆昱宇老师开源Supervisor-Skills，NeurIPS投稿前一键评审"
+  },
+  {
+   "title": "GitHub - laohu-aiskills/HKUSTDial-Supervisor-Skills: 将博导十年科研经验炼化为可直接调用的 AI 技能。从 Idea 构思到论文投稿，你的 AI 科研副导师。 · GitHub",
+   "url": "https://github.com/laohu-aiskills/HKUSTDial-Supervisor-Skills",
+   "snippet": "# laohu-aiskills/HKUSTDial-Supervisor-Skills"
+  },
+  {
+   "title": "https://inspirationworld.ai/zh-cn/skills/supervisor-skills",
+   "url": "https://inspirationworld.ai/zh-cn/skills/supervisor-skills",
+   "snippet": "Supervisor-Skills"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/HKUSTDial/Supervisor-Skills",
+   "status": 200,
+   "text": "GitHub - HKUSTDial/Supervisor-Skills: 将博导十年科研经验炼化为可直接调用的 AI 技能。从 Idea 构思到论文投稿，你的 AI 科研副导师。 · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} HKUSTDial Supervisor-Skills Repository navigation Code Issues 2 ( 2 ) Pull requests 3 ( 3 ) Actions Projects Security and quality Insights More items Supervisor-Skills Public Notifications You must be signed in to change notification settings Fork 894 ( 894 ) Star 15k ( 15k ) You must be signed in to star a repository About 将博导十年科研经验炼化为可直接调用的 AI 技能。从 Idea 构思到论文投稿，你的 AI 科研副导师。 Topics ai-research ai-researcher awesome awesome-list phd-research research-skills skills vibe-research Resources Readme License Contributing Contributing Activity Custom properties Stars 15.0k stars Watchers 38 watching Forks 894 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 89 Commits 89 Commits Folders and files Name Name Last commit message Last commit date .github/ workflows .github/ workflows assets assets handbook-en handbook-en handbook handbook others others scripts scripts skills skills .gitignore .gitignore CHANGELOG.md CHANGELOG.md CONTRIBUTING.md CONTRIBUTING.md LICENSE LICENSE README.en.md README.en.md README.md README.md llms.txt llms.txt requirements-lint.txt requirement"
+  },
+  {
+   "url": "https://aiorang.com/article/kOmOhQB.html",
+   "status": 200,
+   "text": "蒸馏博导科研经验！港科大骆昱宇老师开源Supervisor-Skills，NeurIPS投稿前一键评审 欢迎来智东西 登录 免费注册 关注我们 智东西 车东西 芯东西 智猩猩 智东西 车东西 芯东西 智猩猩 智猩猩 智猩猩官网 智猩猩小程序 线下大会 文章 预告 公开课 讲座 智猩猩 文章 当前页面 蒸馏博导科研经验！港科大骆昱宇老师开源Supervisor-Skills，NeurIPS投稿前一键评审 AI智能体动态 2026-04-28 09:56:00 DIAL投稿智 猩猩AI整理 你的 NeurIPS 论文准备好了吗？ 如果你现在正在做投稿前的最后冲刺，大概正面临这些困境： Introduction 还在改 ：不知道怎么把故事讲得更清楚，导师说\"再改改\"但没给具体建议 图表看起来差点什么 ：数据没问题，但表现形式总是差一点，却说不出差在哪 自己看不出漏洞 ：逻辑觉得没问题，但投稿前还是有点不放心 细节的反复修改 ：Abstract、Section 标题、引用格式，一个又一个小问题在消耗时间 害怕投出去就被拒 ：没有一个有经验的人给你\"投稿前体检\" 距离 NeurIPS 截稿越来越近，你最需要的就是一个顶会审稿人的眼光。 为此，今天给大家介绍的开源项目是港科大骆昱宇助理教授（清华特奖得主，云帆奖得主）发起的开源项目 Supervisor.Skills ，将自己过去十年从博士生成长为博士生导师的经验，包括那些最难以言传的学术直觉和审稿品味，系统性地 \"炼化\" 成 AI 可以精确执行的技能。 它的核心理念是： 把博导的隐性知识，变成随时可用的生产力。 GitHub 仓库地址：https://github.com/HKUSTDial/Supervisor-Skills 01 顶会审稿人的眼光： Pre-Submission Reviewer 最常见的场景 ：论文写完了，自我感觉没问题，投出去，两周后被拒。理由含糊，你也改不了。 而现在，我们把论文草稿丢给这个技能，AI 会用顶会审稿人的视角，逐条给出意见。不是\"改得不错\"这种虚的，而是像真正的审稿人一样，指出具体问题： ❌ Abstract 第 3 句用了\"very important\"，太主观 建议改为：具体数据或事实陈述 ❌ Figure 2 的图例字体过小，影响阅读体验 建议改为：至少 10pt ，测试打印效果 ❌ Section 3.2 第一段逻辑跳跃，缺少过渡句 建议改为：先说 X 的局限，再说我们怎么改进 ❌ Algorithm 1 没有复杂度分析 建议改为：补充时间/空间复杂度 ✅ Related Work 引用充分，主要 baseline 都覆盖了 ✅ Experimental 部分设计严谨，消融实验完整 ⚠️ Conclusion 过于简短，缺乏 Future Work 展望 建议改为：补充 3 - 4 句 Future Work，说明后续探索方向 每一条都对应你能实际操作的改进方向。相当于在投稿前，有一个经验丰富的审稿人坐在旁边，帮你找出所有致命漏洞。 02 Introduction 终极指南： Introduction Drafter 我们写论文最头疼的时刻是： 开始写论文，第一段不知道怎么起笔。查了很多论文，每篇都不一样，更不知道套用哪个逻辑。 Introduction 其实要回答这样一个逻辑链： （1）这个领域/问题为什么重要？（What） （2）现有的方法和研究有什么不足？（Why existing doesn't work） （3）问题的根本原因是什么？（Root cause） （4）你有什么核心洞察？（Insight） （5）基于这个洞察，你的方案是什么？（Solution） （6）你能证明它有效吗？（Evidence） （7）这个工作能推广到什么范围？（Generalization） 这个技能基于一套结构化的 Introduction Flowchart 思考模型。只需输入： 研究背景是什么 你发现的问题是什么 你的核心贡献是什么 AI 就会自动生成 Introduction 的段落骨架、每段的论点、以及段落之间的逻辑衔接。相当于有人把论文的\"思路线索\"给你梳理出来，你只需要根据骨架填充具体内容。 03 你的 Idea 值不值得做？Idea Evaluator 最纠结的时刻 ：想到了一个想法，觉得挺新颖的，但不确定值不值得花 3 个月去做。导师也说不准。浪费 3 个月后，才发现这是个\"死题\"。 这个技能从 5 个维度帮你评估 Idea 的价值： 更高维度 （创新性）- 这个想法相比现有工作，高在哪里？有多少增量？ 更快维度 （效率）- 你的方案能更快地解决问题吗？如果有延迟成本，是否值得？ 更强维度 （鲁棒性）- 你的方案是否更强大？能处理更复杂的情况吗？ 更省维度 （资源）- 需要的资源、算力、数据量相比现有方案如何？ 更广维度 （泛化性）- 这个工作能推广到其他领域/问题吗？ 真实例子 ：\"我想用大模型做数据清洗，现有方法准确率 70%，我打算用检索增强+多轮验证提升到 85%。\" AI 会分析： 更高 ：15% 的准确率提升是有意义的，但需要证明这个提升在实际场景（比如特定行业、特定数据类型）的价值。仅仅是准确率数字提升，不够有说服力。 更快 ：多轮验证可能增加系统延迟，需要权衡实时性 vs 准确率。 更强 ：检索增强是成熟技术，真正的创新点应该在\"多轮验证\"的机制设计上。 更省 ：需要更多的计算资源去支持多轮验证，是否划算需要评估。 更广 ：这个方案能否推广到其他数据清洗场景？还是只能在你这个具体任务上用？ 综合评分 7/10 。建议先做小规模 Pilot Study（100-500 条数据）验证可行性，如果效果好再扩大规模。 vs. 等一周见导师，导师可能也只能说\"先试试\"，而这个工具给了你具体的评估框架和下一步行动建议。 04 其他4 个技能 除了上面说的 3 个外，项目还包括： Tech Paper Template / Benchmark Paper Template 这两个针对不同类型的论文。技术类论文需要讲清楚：为什么这样设计、每一个设计决策的原因、为什么这个方案比现有工作更好。Benchmark 类论文则需要说清楚：评估体系怎么构建的、数据集怎么选的、为什么选这些 baseline、实验设计的逻辑。这两种论文的思维框架完全不同，所以是两个独立的技能。 Figure Design Advisor 科研作图其实有一套隐形的规范： 动机图要在 10 秒内让读者理解你的问题 总览图要清晰展示方法的整体架构，不能太复杂 实验图要让数据说话，不是让颜色说话 告诉 AI 你这张图想表达什么，它会根据对应的设计范式给出具体建议。不是\"看起来不错\"，而是\"这个图例应该改成这样，这个标题应该说这个\"。 Vibe Research Guide Vibe Research 是 2026 年最热的研究范式——让 AI 真正融入科研的全流程。不只是问答，而是： Vibe Coding ：AI 辅助写代码跑实验，一边讨论一边实现 Vibe Figure ：AI 辅助设计和调整图表，实时反馈 Vibe Writing"
+  }
+ ]
+}

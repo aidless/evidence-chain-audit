@@ -1,0 +1,25 @@
+{
+ "id": "D05",
+ "query": "清华团队「居然开源了」Kronos（口吻为刚刚发布）。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D041",
+   "url": "https://github.com/shiyu-coder/Kronos/issues",
+   "score": 35.751,
+   "excerpt": "Issues · shiyu-coder/Kronos · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub "
+  },
+  {
+   "doc_id": "D040",
+   "url": "https://github.com/shiyu-coder/Kronos",
+   "score": 35.291,
+   "excerpt": "GitHub - shiyu-coder/Kronos: Kronos: A Foundation Model for the Language of Financial Markets · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitH"
+  },
+  {
+   "doc_id": "D039",
+   "url": "https://arxiv.org/abs/2508.02739",
+   "score": 33.773,
+   "excerpt": "[2508.02739] Kronos: A Foundation Model for the Language of Financial Markets Skip to main content Search Submit Donate Log in Search arXiv Press Enter to search · Advanced search --> Quantitative Finance > Statistical Finance arXiv:2508.02739 (q-fin) [Submitted on 2 Aug 2025] Title: Kronos: A Foundation Model for the Language of Financial Markets Authors: Yu Shi , Zongliang Fu , Shuo Chen , Bohan Zhao , Wei Xu , Changshui Zhang , Jian Li View a PDF of the paper titled Kronos: A Foundation Model for the Language of Financial Markets, by Yu Shi and 6 other authors View PDF HTML (experimental) Abstract: The success of large-scale pre-training paradigm, exemplified by Large Language Models (LLMs), has inspired the development of Time Series Foundation Models (TSFMs). However, their application to financial candlestick (K-line) data remains limited, often underperforming non-pre-trained architectures. Moreover, existing TSFMs often overlook crucial downstream tasks such as volatility prediction and synthetic data generation. To address these limitations, we propose Kronos, a unified, scalable pre-training framework tailored to financial K-line modeling. Kronos introduces a specialized tokenizer that discretizes continuous market information into token sequences, preserving both price dynamics and trade activity patterns. We pre-train Kronos using an autoregressive objective on a ma"
+  }
+ ]
+}

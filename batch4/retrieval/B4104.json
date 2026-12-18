@@ -1,0 +1,25 @@
+{
+ "id": "B4104",
+ "query": "该指数显示 AI 生成代码的占比已接近七成：2026 年 10 月 AI 撰写代码占合并代码的 69.7%。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D031",
+   "url": "https://www.xbstack.com/ai/jepa-world-model/",
+   "score": 30.186,
+   "excerpt": "验的是他此前参与的 SADL、INTACT 研究，以及今天凌晨 SADL 合并的训练归一化修复。第三方重建项目也在今天更新了评估说明，但不是原作者发布。 JEPA（Joint Embedding Predictive Architecture，联合嵌入预测架构）通过预测抽象表征而不是直接重建全部像素或生成所有 Token 来学习可用于下游任务的信息。对于机器人，它有望减少对候选动作的大规模搜索；对于多模态系统，它提供一种学习视觉、语言与行动关系的路线。但低预测损失、小参数量和漂亮演示都不是通用智能的证明。 本文面向 AI 开发者、机器人研究者及希望弄清热点的读者：先梳理最新事实与各方回应，再比较世界模型技术路线，结合论文和固定源码解释 SADL 与 INTACT，最后给出 XBSTACK 的独立数学、CPU 单元测试及 PyTorch 扰动/梯度对照。本站没有运行尚未公开的新模型，也没有执行真实机器人测试。 阅读路径： 想了解热点，先看最新消息和社区回应；想理解技术，阅读 JEPA 训练、SADL、INTACT 与独立验证；关心未来应用，则看机器人、养老与无人工厂一节。 先看最新消息：孙俊涵到底宣布了什么？ AI 生成示意图。图中 SADL 12 月 15 日合并日期按 UTC 计，北京时间为 12 月 16 日凌晨；截至本文核查时，未找到与新声明对应的官方成果。 孙俊涵在 个人研究主页 自述为浙江大学计算机专业一年级博士生，研究方向包括预测表征、世界模型和具身控制。他是 SADL 与 INTACT 预印本的第一作者；两项工作均由多位合作者共同完成，不能把整个团队的研究成果归为单人发明。论文列出的通讯作者为章国锋与赵浩。 日期（北京时间为主，原始论文按其提交日） 发生的事实 证据与边界 2026-07-28 INTACT 首次提交 直接动作控制研究，非此次新模型 2026-11-16 SADL 首次提交 研究编码器表征坍塌；公开代码和检查点 2026-12-03 INTACT v2 补充评估及局限，需区分不同测试协议 2026-12-13 孙俊涵在 X 称已解决 JEPA，将开源并预告多模态研究 原帖 X 直接访问失败；第三方镜像和多家报道交叉支持 2026-12-14 LeCun 补充回复、社区开始讨论和重建 不是论文验收，也不是新模型发布 2026-12-15 IT之家、南华早报、India Today 等跟进 报道时间不等于事件发生时间；浏览量不是科学证据 2026-12-16 03:27 / 03:29 SADL 合并 PR #7 和 #8 既有仓库的配置兼容与训练时间信息泄漏修复 2026-12-16 10:46 非官方 open_solved_jepa 更新证据与评估口径 独立第三方重建，不是新模型官方代码 IT之家 、 南华早报 与 India Today 均报道了这项声明。India Today 在 12 月 15 日报道当时浏览量约 870 万；本轮另以第三方公开镜像作辅助核查，其中时间显示为 12 月 13 日 14:39 UTC（北京时间 22:39），镜像页面显示 11,099,207 次浏览，约 1,110 万。与 12 月 15 日媒体报道的 870 万属于不同时间和来源的快照；镜像可能缓存，无法独立确认实时 X 计数，也"
+  },
+  {
+   "doc_id": "D007",
+   "url": "https://ffcap.cn/research/20261215a0d0s800",
+   "score": 30.081,
+   "excerpt": "继续拉开：Meshy 的 Web 访问量下降 8.5%、月活下降 11.5%；Rodin 月活增长 36.8%、访问量增长 44.7%；Tripo 月活增长 27.5%、访问量增长 30.0%。 Tripo 的 App 端也有所起色，下载增长 91.7%、月活增长 46.0%，但体量也就从 10 月的 15 万涨到 22.0 万，生意依然在网页上。 产品动作继续往专业工作流里钻。Tripo 11 月 17 日在 Formnext 展会上预热了 H3.5 和 3D 打印 Agent Polipop（H3.5 当时尚未正式开放）；Rodin 更早在 9 月底就把 Agentic Mode、Hyper3D CLI 和 ZBrush 插件接了进来。 传统图像工具压力更重。7 款图片编辑产品的 Web 访问量和 Web 月活全部下滑，合计分别下降 16.1% 和 17.1%；图片生成产品的 App 下载量合计下降 69.7%，App 月活合计下降 33.6%。 同期 OpenArt 和 Dreamina 的 Web 月活仍分别增长 19.8% 和 20.0%，流量还在，只是往少数产品集中。 交易与硬件冒头，教育开始分化 大类之外，还有三个垂类样本冒出了新动向。 金融交易 Agent Minara 的 Web 访问量约 12.0 万，环比增长 104.7%；Web 月活 6.52 万，增长 210.6%。它把市场研究、策略和交易执行串在同一套流程里，覆盖多链现货和 Hyperliquid 永续合约。离交易越近，托管、风控和用户信任的门槛就越高。 穿戴式个人 AI Looki L1 围绕生活记录、记忆检索和个性化洞察展开，Web 访问量增长 83.7%，目前 10.92 万。它和 PLAUD 走的是同一条路：先借硬件进场景，再看软件服务能不能跑出持续收入。 教育工具则从上个月的齐头并进变成了内部换位。10 月还在双双暴涨的 Solvely 和 Gauth，11 月走岔了：Solvely 的 Web 访问量冲到 713.8 万（+57.6%），Web 月活达到 436.0 万（+52.7%）；同期 Gauth 的 Web 月活下降 32.4%。 前两个基数太小，教育里的换位也还需要更长周期印证，眼下都还不到下赛道结论的时候。 同款产品，App 与 Web 反向走 10 月 WorkBuddy 还是网页和手机两头一起涨，到了 11 月，两端突然劈叉了。 App 端一路高走：下载量 439.2 万，环比增长 74.4%；App 月活 335.3 万，增长 73.8%；订阅收入 66.6 万美元，增长 89.3%，三项同向且收入跑得最快。 切到 Web 端，方向完全反过来：Web 访问量下降 27.2%，Web 月活下降 21.8%。单靠榜单看不出背后有没有发生用户迁移，但至少说明，双端走势随时可能分化，不能把一端的增速外推成全盘表现。 Seekee 上个月我们提过，大投放换来的 5000 多万月活能不能留住是个问号。11 月它给出了前半段答案：App 下载量下降 24.4%，但 App 月活反涨 3.4% 到 5480.8 万，订阅收入微涨 4.1%。 获客放缓，存量盘子暂时没散。下载、活跃和收入三张表合在一起看，才接近产品的真实状态。 活跃与收入，不在一张牌桌 把 A"
+  },
+  {
+   "doc_id": "D045",
+   "url": "https://www.atlassian.com/blog/company-news/introducing-the-atlassian-ai-sdlc-index",
+   "score": 27.833,
+   "excerpt": " to a good answer in fewer, cheaper steps. Developers are learning where AI actually works. After months of experimenting, teams are getting smarter about which tasks to automate, which models to use, and when human judgment matters most. The teams doing this well are measuring delivery, not usage. Usage and spend are easy to count, but they’re not outcomes. We look at AI through delivery measures like cycle time, throughput, and quality, because that’s where you see whether it’s helping teams ship.” — Jose Ramirez, Executive Director of Enterprise Agility & Delivery, Kaplan North America What leaders can do: Measure outcomes, not tokens. Cut costs through better context, smarter model choice, and more targeted use of AI. At Atlassian, every employee gets a monthly AI budget they own, and what we’re finding is that the people who hit their limit are often our most inventive AI users. 2. The bottleneck has moved How much code AI authors vs. how much survives Trending percent of AI-authored code and survivorship How much code AI authors vs. how much survives Month AI-authored code AI-authored code that survives 2026-04 49% 79.9% 2026-05 54.7% 79.7% 2026-06 56.4% 75.1% 2026-07 59.4% 66% 2026-08 65.5% 61.8% 2026-09 63.5% 58.9% 2026-10 69.7% 68.2% April–October 2026 (n = 227 companies). Percent AI-authored is self-reported; code survivorship is measured in product as the share of AI"
+  }
+ ]
+}

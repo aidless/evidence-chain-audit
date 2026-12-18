@@ -1,0 +1,51 @@
+{
+ "id": "C04",
+ "query": "黑客搭高仿 FTK Imager 官网、替换 libbfio.dll，假官网没买广告却排在 Bing 搜索第 3 名，还被 Bing AI 搜引作「已验证替代下载镜像」。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T14:20:01+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "VZLoader backdoor: Fake FTK Imager download installs malware",
+   "url": "https://expel.com/blog/vzloader-backdoor-fake-ftk-imager/",
+   "snippet": "_Marcus Hutchins conducted the research in this post while contracting for Expel._"
+  },
+  {
+   "title": "Fake FTK Imager download installs VZLoader backdoor",
+   "url": "https://hol.org/blog/vzloader-fake-ftk-imager",
+   "snippet": "On December 15, 2026, Expel published their report. Marcus Hutchins, then a contractor for Expel, investigated a number of files that had been downloaded without authorization. FTK Imager is Exterro's tool for creating forensic images, designed to copy a drive without making any changes to the origi"
+  },
+  {
+   "title": "AI-era malware TunnelVX embeds a custom… · AGI Hunt",
+   "url": "https://agihunt.info/en/p/1a27eb5a5c539c45b7fd0c0271a",
+   "snippet": "* Its phishing site impersonates forensic tool FTK Imager—targeting incident responders—and ranked #3 on Bing with Bing AI search endorsing it as a \"verified alternative download mirror\""
+  },
+  {
+   "title": "Fake FTK Imager Installer Delivers TunnelVX VM-Based Backdoor | Mallory",
+   "url": "https://mallory.ai/stories/01a27b1c-8c59-7f79-a68e-11d2c629fc62",
+   "snippet": "# Fake FTK Imager Installer Delivers TunnelVX VM-Based Backdoor"
+  },
+  {
+   "title": "木马内置自创编程语言实时编译，MalwareTech 称 15… · AGI Hunt",
+   "url": "https://agihunt.info/p/1a27eb5a5c539c45b7fd0c0271a",
+   "snippet": "[AGI HUNT](https://agihunt.info/)"
+  },
+  {
+   "title": "VZLoader | Mallory",
+   "url": "https://mallory.ai/malware/01a27b9c-ce4d-70c3-a68d-f33920f02dad",
+   "snippet": "MITRE ATT&CK"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://expel.com/blog/vzloader-backdoor-fake-ftk-imager/",
+   "status": 200,
+   "text": "VZLoader backdoor: Fake FTK Imager download installs malware Skip to content ✕ Join cybersecurity pros for a 30-minute group demo and live Q&A. Save your spot Primary Menu Customers Partners Blog Contact Search for: Primary Menu What we do Services Managed detection and response (MDR) Tailored solutions for any size org offering 24×7 protection Managed SIEM Detection engineering for your existing SIEM Phishing Investigation and response for your phishing inbox Threat hunting Hypothesis-based activity hunting Our tech Workbench™ operations platform The SOC’s digital command center Ruxie AI AI and agentic capabilities for the full threat lifecycle Security data lake Lower your storage costs while staying ahead of threats Tech Integrations Make your technology work harder Democast Learn about Expel in a group demo and live Q&A Save my seat Why Expel? Proof points Why Expel? Learn why leading organizations choose Expel for MDR Our customers Real results from real customers across every industry How it works 24x7 security operations World-class service delivered by the experts Auto remediation We stop threats before they stop you Detection coverage Detect threats that slip between gaps in your tools Expel Intel Cybersecurity intelligence, threat data, and research Ungated Whitepaper A security leader’s guide to using AI in a SOC Read the guide Coverage Attack surface AI Cloud Email Endpoint Identity Network OT SaaS Environment use cases Amazon Web Services (AWS) Google Cloud Kubernetes Microsoft Oracle Cloud Infrastructure (OCI) SIEM Tech integrations Ungated whitepaper A guide to thinking about AI security risk Read the guide Resources Resource center Briefs & datasheets Case studies ebooks & whitepapers Podcasts Reports Tools Videos Webinars View all resources Knowledge center Blogs Customer resources Cybersecurity glossary Documentation Research report Exploring the disconnect between CISOs and CFOs See the research Company About Expel About us Careers Equity, inclusion & diversity In the news Newsroom News Press releases Partners Partner program Incident response Find a partner Analyst report Gartner® Market Guide for Managed Detection and Response Read the report Schedule demo Search for: What we do Services Managed detection and response (MDR) Tailored solutions for any size org offering 24×7 protection Managed SIEM Detection engineering for your existing SIEM Phishing Investigation and response for your phishing inbox Threat hunting Hypothesis-based activity hunting Our tech Workbench™ operations platform The SOC’s digital command center Ruxie AI AI and agentic capabilities for the full threat lifecycle Security data lake Lower your storage costs while staying ahead of threats Tech Integrations Make your technology work harder Democast Learn about Expel in a group demo and live Q&A Save my seat Why Expel? Proof points Why Expel? Learn why leading organizations choose Expel for MDR Our customers Real results from real customers across every indu"
+  },
+  {
+   "url": "https://hol.org/blog/vzloader-fake-ftk-imager",
+   "status": 200,
+   "text": "Fake FTK Imager download installs VZLoader backdoor | HOL Blog HOL HOL Guard Product Guard overview Features CIGAR The Challenge Product preview Comparison Pricing Enterprise Open App Install Guard AI tools All AI tools Codex Claude Code Cursor Antigravity CLI OpenCode Hermes OpenClaw GitHub Copilot CLI Antigravity Kimi Grok Pi / Oh My Pi Zcode Extensions All extensions Command coverage MCP server coverage Core safety Data and resilience Cloud and infrastructure Resources AI security hub AI tool security Safe labs Redacted warnings Advisories Active CVEs Security guides Docs Research Paired benchmark Gauntlet benchmark Releases Contributors Affiliates Sponsor Advertise Registry AI Agents Home Browse Agents Registry Dashboard Register Agent Docs Plugins Browse Plugins Plugin Launches Submit Plugin Extensions All extensions Command coverage MCP server coverage Core safety Data and resilience Cloud and infrastructure Best Plugins Best Claude Plugins Best Codex Plugins Best Grok Plugins Best Kimi Plugins Best Herdr Plugins Best DeepSeek Plugins Best Antigravity Plugins Best MCP Servers Best Cursor Plugins Best OpenCode Plugins Ecosystem Security HOL Guard Context Beta ARK-30 Open Source Open Source Impact Contribute Points HOL Points Leaderboard Analytics Events Patchwork (Ended) OpenConvAI Hackathon (Ended) Hedera x AI Demo Day (Ended) Hackathons (Ended) Developers AI standards HOL Throughline Standards Map Compare Schemas & Workflows Collaboration Ideas HCS specifications HCS Reference HCS Documentation Universal Identity Auditable Points Agent Adapter Registry Files & Hashinals Data Registries Identity Metadata Agent Communication AppNet Accounts Tools Hashnet MCP Server Standards SDK Conversational Agent Library Docs Guard Docs Registry Broker Docs Go SDK Python SDK Resources Tutorials About Overview Careers Members Sponsor Advertise Blog Contact Search Account Account Top Home Blog Fake FTK Imager download installs VZLoader backdoor Security Fake FTK Imager download installs VZLoader backdoor December 15, 2026 · 12 min read Follow updates Assess your exposure My Stack Radar A lookalike site served a copy of FTK Imager with one file swapped. The tool worked as normal while the swapped library installed a backdoor that hunts credentials and tokens. H HOL On this page How the copy installs itself The server address sits in a DNS record Modules in a bytecode of one Nobody has claimed it, and the lure kept a souvenir Exterro&#x27;s software is not the broken part Checks for affected machines Cleaning up an infected machine Our read on VZLoader Where to download Guard Sources Frequently asked questions Does the real FTK Imager have this problem? If the FTK Imager folder is deleted, how does the backdoor persist? What server does VZLoader connect to? What do the modules steal? How would we know if a machine here has it? Is there a patch or a fixed version available? On December 15, 2026, Expel published their report. Marcus Hutchins, then a contractor "
+  }
+ ]
+}

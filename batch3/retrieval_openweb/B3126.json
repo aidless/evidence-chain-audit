@@ -1,0 +1,51 @@
+{
+ "id": "B3126",
+ "query": "清华大学研究员 Kaiyi Zhang（张凯毅，博士后）用 OpenAI 的 GPT-6.3 Astra（经 Codex）完成了这项工作。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:33:00+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GPT-6.3 Astra helps Chinese researcher devise theoretical attack on cryptography behind bitcoin",
+   "url": "https://stockanalysis.com/news/openai-model-theoretical-attack-bitcoin-cryptography/",
+   "snippet": "A researcher at China's Tsinghua University [says he used](https://kaiyizhang.com/articles/discrete-logarithms.html) the newest model from [OpenAI](https://stockanalysis.com/private/openai/) to find a new theoretical attack on the cryptography that protects bitcoin and much of the internet."
+  },
+  {
+   "title": "GPT-6.3 Astra reportedly devises a Bitcoin key attack no human fully understands - MACCUS",
+   "url": "https://maccus.fr/en/kaiyi-zhang-elliptic-curve-attack/",
+   "snippet": "# GPT-6.3 Astra reportedly devises a Bitcoin key attack no human fully understands"
+  },
+  {
+   "title": "Chinese researcher uses OpenAI's GPT-6.3 Astra to build a cryptographic attack too slow to use",
+   "url": "https://cryptobriefing.com/researcher-gpt-6-3-astra-cryptographic-attack/",
+   "snippet": "Chinese researcher uses OpenAI’s GPT-6.3 Astra to build a cryptographic attack too slow to use"
+  },
+  {
+   "title": "GPT-6.3 Astra helps researcher develop theoretical elliptic curve attack – GenAI Daily",
+   "url": "https://genaidaily.com/gpt-astra-helps-tsinghua-researcher-build-theoretical-attack-2026-12-17-1dcltiv/",
+   "snippet": "Open padlock and curved wire on a desk"
+  },
+  {
+   "title": "OpenAI's GPT-6.3 Astra drafts new bitcoin-crypto attack in 10 hours | Dealroom News",
+   "url": "https://dealroom.co/news/182856-openai-s-gpt-6-3-astra-drafts-new-bitcoin-crypto-attack-in-10-hours/",
+   "snippet": "News Dec 17, 2026, 12:54 UTC"
+  },
+  {
+   "title": "Kaiyi Zhang Codex Paper: ECDLP in L[1/2] Time",
+   "url": "https://ailerondaily.com/tsinghuas-kaiyi-zhang-posts-a-codex-built-preprint-claiming-l1-2-time-for-elliptic-curve-discrete-logarithms-still-slower-than-pollards-rho-at-256-bits/",
+   "snippet": "# Tsinghua's Kaiyi Zhang Posts a Codex-Built Preprint Claiming L[1/2] Time for Elliptic Curve Discrete Logarithms, Still Slower Than Pollard's Rho at 256 Bits"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://stockanalysis.com/news/openai-model-theoretical-attack-bitcoin-cryptography/",
+   "status": 200,
+   "text": "GPT-6.3 Astra helps Chinese researcher devise theoretical attack on cryptography behind bitcoin Skip to main content Help Log In Sign Up Home Watchlist Stocks Stock Screener Stock Exchanges By Country Comparison Tool Earnings Calendar Earnings Calls New By Industry Stock Lists Top Stocks Corporate Actions IPOs Recent IPOs IPO Calendar IPO Lockups IPO Statistics IPO News IPO Screener ETFs ETF Screener Comparison Tool New Launches ETF Providers Analysts News Trending Private Companies Technical Chart Fundamental Chart Market Movers Top Gainers Top Losers Most Active Premarket After Hours Market Heatmap Market Newsletter Stock Analysis Pro Tools Collapse Sign Up Log In Help Company News GPT-6.3 Astra helps Chinese researcher devise theoretical attack on cryptography behind bitcoin Editor: Kris Gunnars · Dec 16, 2026 2:04 PM ET Share Tsinghua University's main building in Beijing in June 2018. Photo by mpalis / depositphotos.com A researcher at China's Tsinghua University says he used the newest model from OpenAI to find a new theoretical attack on the cryptography that protects bitcoin and much of the internet. The method is too slow to threaten systems in use today. Kaiyi Zhang, a postdoctoral researcher, estimates that breaking a standard 256-bit key would take about 2¹⁵¹ steps. The best existing method needs about 2¹²⁸, or roughly 8 million times fewer. Zhang's paper, dated December 16, targets elliptic curve cryptography. Its security rests on a math problem that is meant to be too hard to solve: working out a private key from the public key that goes with it. Powerful quantum computers could one day solve that problem quickly. Zhang's method would run on ordinary computers, but it would beat the best existing method only on keys longer than 256 bits. The work has not been independently reviewed. Zhang set the goal, and OpenAI's Codex contributed much of the algorithm, the proofs and the writing. The paper's page says, \"As of this version, no part has been both checked and understood by a human.\" Software has checked a proof that an algorithm of this type exists. The specific speed Zhang claims has not been fully verified that way. Zhang ran Codex on GPT-6.3 Astra, which OpenAI released on December 11 . He says he had tried the same problems with several earlier GPT versions without substantial results. He also says his account was banned on December 15, and that he switched to another one to finish. He does not say why it was banned. Chris Peikert, a University of Michigan professor and member of the Cryptography Incident Review Group, told the Financial Times the result was \"not yet a practical attack\" but \"extremely strong\" in theory. He worries that AI could help refine such attacks until they work in practice. Philip Reiner, CEO of the Institute for Security and Technology, told the newspaper , \"Two papers in seven weeks now say there may be one, and AIs did much of the math.\" He was referring to a shortcut for breaking elliptic curve crypt"
+  },
+  {
+   "url": "https://maccus.fr/en/kaiyi-zhang-elliptic-curve-attack/",
+   "status": 200,
+   "text": "GPT-6.3 Astra reportedly devises a Bitcoin key attack no human fully understands - MACCUS Skip to content 100,000 readers a month · As seen in Techmeme and Tagesspiegel English Français English Español Português Menu Menu News AI Tutorials Resources Newsletter Agency English Français English Español Português As seen in Techmeme and Tagesspiegel Home › News › Security News Security GPT-6.3 Astra reportedly devises a Bitcoin key attack no human fully understands A Tsinghua postdoc says OpenAI's newest model wrote most of an elliptic-curve attack in four days, before OpenAI banned his account. Marc Winer Published December 17, 2026, 1:19 PM 7 min read December 17, 2026 by Marc Winer OpenAI’s GPT-6.3 Astra did most of the math behind a new attack on the cryptography that guards Bitcoin’s keys, says Kaiyi Zhang, a postdoctoral researcher at Tsinghua University. His unreviewed 37-page paper, dated December 15, 2026, sets out what would be the first publicly described L[1/2]-time algorithm for ordinary computers to solve the elliptic-curve discrete logarithm problem, the hard math that keeps those keys private. Zhang’s own rough estimate puts the method about 8 million times slower than Pollard’s rho, the best known attack, at Bitcoin’s 256-bit key size, so no key in use is at risk from it today. What changes is how fast the cost grows: Pollard’s rho gets exponentially harder as keys lengthen, which is why elliptic-curve keys could stay short, while the new method’s cost would rise far more slowly. Read also Hackers stole backups Norway’s Research Council says OutSystems should have deleted Zhang says OpenAI banned his account on the morning the paper is dated, hours before he got the go-ahead to publish it. OpenAI has said nothing publicly. The paper lands ten days after OpenAI and Anthropic said their unreleased models had found weaknesses in some cryptography in use today. The fine print The paper’s record on Hexagon , a math preprint site, carries two labels, “Primarily AI-generated text” and “Human understanding: no parts.” Its provenance statement spells them out: Kaiyi Zhang set the research objective. OpenAI Codex contributed substantially to the algorithm design, mathematical derivations, Lean formalization, finite tests and writing. The manuscript is primarily AI-generated. As of this version, no part of the work has been both checked and understood by a human. In an essay on his website , which he says he wrote by hand, Zhang put the result in perspective himself: This is a theoretical result. For a 256-bit elliptic curve, plugging the numbers into L[1/2, √12] gives a very rough estimate of 2^151 operations for an attack. At that size, the algorithm still doesn’t beat Pollard’s rho, which takes about 2^128 operations. That estimate rests on the explicit √12 bound, and the author’s comments on the Hexagon record say that bound “has no end-to-end formal verification.” Lean 4, a proof-checking language, did verify a proof from end to end, but f"
+  }
+ ]
+}

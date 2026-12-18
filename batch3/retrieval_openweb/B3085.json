@@ -1,0 +1,51 @@
+{
+ "id": "B3085",
+ "query": "接上 Memory Knowledge 这类 MCP 记忆服务后，Antigravity 能获得跨会话的长效记忆。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:28:32+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "How to give Google Antigravity long-term memory — Cobrain",
+   "url": "https://cobrain.space/blog/antigravity-long-term-memory",
+   "snippet": "How /learn saves a lesson"
+  },
+  {
+   "title": "Antigravity | Coding assistants | SurrealDB Agent Memory",
+   "url": "https://surrealdb.com/docs/agent-memory/integrations/mcp-server/coding-assistants/antigravity",
+   "snippet": "# Antigravity"
+  },
+  {
+   "title": "Antigravity - Mem0",
+   "url": "https://docs.mem0.ai/integrations/antigravity",
+   "snippet": "# Antigravity"
+  },
+  {
+   "title": "Antigravity, Korely Docs",
+   "url": "https://korely.ai/docs/agent-plugins/antigravity/",
+   "snippet": "Coding agents"
+  },
+  {
+   "title": "Antigravity Memory: Rules and a Memory MCP Server",
+   "url": "https://memro.co/integrations/antigravity-memory.html",
+   "snippet": "Integration"
+  },
+  {
+   "title": "Google Antigravity Memory | MemorySync Docs",
+   "url": "https://docs.memorysync.io/guides/antigravity",
+   "snippet": "# Google Antigravity Memory"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://cobrain.space/blog/antigravity-long-term-memory",
+   "status": 200,
+   "text": "How to give Google Antigravity long-term memory — Cobrain cobrain Shared memory Guides Pricing Blog What's new About Dark Light Create your brain Go to your brain Open the menu Shared memory Guides Pricing Blog What's new About Contact Dark Light Create your brain, free Go to your brain Free. We do not ask for a card, and it does not expire. Blog · 25 November 2026 · 6 min How to give Google Antigravity long-term memory What Google Antigravity remembers between sessions, where rules, skills and /learn stop, and how to give it long-term memory over MCP that other AIs can read. In this article What Antigravity keeps between sessions Where it stops MCP: the way in for a real memory How Cobrain fits Quick answers Start a new conversation in Google Antigravity and the agent knows your code, because it can read it. It doesn't know what you settled yesterday: that the staging database is off limits, that the client wants dates written the European way, that the obvious fix was tried last week and broke the build. Google's own documentation says it plainly: \"Agents don't remember conversations.\" This article covers what Antigravity does keep between sessions, where that stops, and how to give it a long-term memory over MCP that you can read and correct. Everything about Antigravity here was checked against its official documentation on 25 November 2026. What Antigravity keeps between sessions Instructions, mostly. Antigravity reads rules from your filesystem and puts them into the agent's context on every turn where they apply. It looks in two places. In the workspace, it loads an AGENTS.md or GEMINI.md file, or a .agents/rules/ folder, in the workspace folder and in every parent folder up to the repository root. It does not look in subfolders below the workspace, even when the agent is editing files there. Globally, it reads ~/.gemini/GEMINI.md or ~/.gemini/AGENTS.md , which apply to every project on your machine, plus modular rules in ~/.gemini/config/rules/ . AGENTS.md and GEMINI.md are plain Markdown and always active. Files inside a rules/ folder need YAML frontmatter with a trigger : always_on , model_decision (the agent sees only the description and reads the rule when it fits), glob (it switches on for matching files) or manual (only when you @-mention it). Watch out for one thing: a rule file with missing frontmatter, or a misspelled trigger like alwaysOn , is dropped without a warning. Next to rules there are skills: a folder with a SKILL.md file, in .agents/skills/ or globally in ~/.gemini/config/skills/ . The agent sees every skill's name and description on each turn and reads the full instructions only when one looks relevant. Google's rule of thumb is a rule for constraints (\"always use zod for validation\") and a skill for procedures (\"how to run database migrations\"). Then there's /learn , which is the closest Antigravity comes to remembering on purpose. After you've corrected the agent, you type /learn and it looks back over the session, "
+  },
+  {
+   "url": "https://surrealdb.com/docs/agent-memory/integrations/mcp-server/coding-assistants/antigravity",
+   "status": 200,
+   "text": "Antigravity | Agent Memory | SurrealDB Docs Skip to content Docs Docs Database Agent Memory Overview Get started Learn Integrate Operate Reference Topics Integrations MCP server Installing the MCP server MCP tools reference Coding assistants Cursor Claude VS Code Windsurf Codex Antigravity OpenCode JetBrains JetBrains Air Zed Agent frameworks AI SDKs Voice & realtime Automation Observability Surfaces Search Ctrl K Sign in MCP server / Coding assistants Antigravity Install skills Copy page On this page Overview Configure Verify the installation Usage examples Scope per tool call Removing SurrealDB Agent Memory Installing SurrealDB Agent Memory in Google Antigravity gives the agent persistent memory across sessions, so it can recall previous decisions and project context without you repeating them. For integration rules your agent should follow (auth, scope, endpoints, common mistakes), see Agent guide (AGENTS.md) . Configure The install-mcp helper does not cover Antigravity, so configure the server by hand. Antigravity's IDE and CLI share a central MCP configuration at ~/.gemini/config/mcp_config.json . In the IDE you can reach it through Manage MCP servers → View raw config . Note Antigravity uses a stricter schema than most MCP clients: remote Streamable HTTP servers use serverUrl , not url . { \"mcpServers\" : { \"agent-memory\" : { \"serverUrl\" : \"https://<your-context-host>/mcp\" , \"headers\" : { \"Authorization\" : \"Bearer <your-api-key>\" } } } } On SurrealDB Cloud , use your context host from SurrealDB Studio API keys (not a generic shared domain). Note Each API key is bound to one Context, so context_id is optional on every tool call; omit it to use the key's Context. An explicit value that does not match the key still returns 401 . Verify the installation 1. Open Antigravity 2. Open the MCP store and confirm agent-memory appears with a healthy indicator 3. In a chat, ask \"What MCP tools do you have available?\" Antigravity should report the SurrealDB Agent Memory tools If the server is unhealthy, check that serverUrl (your context host + /mcp ) and the API key in mcp_config.json are correct. Usage examples Store project context: \"Remember that this repo uses a monorepo layout with apps in apps/ and shared packages in packages/ .\" Antigravity calls remember with a suitable scope . Recall before answering: \"Where should a new shared utility live in this project?\" Antigravity calls recall before composing its response. Scope per tool call Narrow writes with the per-tool scope argument and reads with lens (slash paths, for example [\"org/acme/project/platform\"] ). Register paths with surreal memory scopes create before first use. For project isolation, use separate contexts or distinct scope paths. Removing SurrealDB Agent Memory Open mcp_config.json and delete the \"agent-memory\" key from mcpServers . Was this page helpful? Yes No Edit page Report an issue Last updated 12 November 2026 Previous Codex Next OpenCode The database and memory for every agent"
+  }
+ ]
+}

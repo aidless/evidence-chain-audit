@@ -1,0 +1,57 @@
+{
+ "tweet_id": "2133213810639143388",
+ "screen": "dandanetha",
+ "query": "做 A 股的朋友可以收藏一下，这个开源项目确实有点料。  一个本地看板把整套流程都包了：全 A 选股 + 实时盯盘 + 策略回测 + AI 复盘。  内置 18 种策略，MA、MACD、RSI、KDJ 一键就能把全市场扫一遍；回测连 T+1、手续费、滑点、止损都算进去了，盘后还能自动扒出连板梯队、概念轮动、炸板翘板。 https://t.co/j4bekCVokw",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T22:55:38+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GitHub - shy3130/tick-stock-panel: TSP自托管、零运维的 A 股「自建策略 + 监控 + 回测」量化工作台引擎 | LLM能力驱使策略定制+个股分析+复盘 | 自由接入第三方数据源与个性化扩展数据 | 能力插件化可自由扩展开发 · GitHub",
+   "url": "https://github.com/shy3130/tick-stock-panel",
+   "snippet": "[x6.ai · 一个 Key 直连 100+ 模型 · ¥33 包月](https://console.x6.ai/register?code=tuSkEebA)  "
+  },
+  {
+   "title": "GitHub - Shadowell/Alpha: 自进化量化选股系统 — Kronos K线预测模型 + Hermes Agent 自进化闭环 + A股三池漏斗选股 · GitHub",
+   "url": "https://github.com/Shadowell/Alpha",
+   "snippet": "|Capability |What you get |"
+  },
+  {
+   "title": "GitHub - hzy1522/tickflow-stock-panel: 多市场智能量化工作台（A股/港股/美股）— 基于 shy3130/tickflow-stock-panel 二次开发，新增港美股多市场支持。自托管选股+监控+回测。MIT。 · GitHub",
+   "url": "https://github.com/hzy1522/tickflow-stock-panel",
+   "snippet": "### 5\\. 强度梯队：港美股版「连板梯队」"
+  },
+  {
+   "title": "GitHub - 1624899/llm_trade: LLM-TRADE 是一个面向 A 股的本地化 AI ...",
+   "url": "https://github.com/1624899/llm_trade",
+   "snippet": "# 1624899/llm_trade"
+  },
+  {
+   "title": "Bala量化 | 全平台智能量化选股、全景复盘与策略回测工作台",
+   "url": "https://balajiang.com/",
+   "snippet": "# Bala量化 (v1.8.8) — 全平台智能量化选股、全景复盘与策略回测工作台"
+  },
+  {
+   "title": "GitHub - sngyai/Sequoia-X: A股自动选股系统 — 多种技术形态自动扫描，收盘后自动运行并推送飞书 · GitHub",
+   "url": "https://github.com/sngyai/Sequoia-X",
+   "snippet": "# sngyai/Sequoia-X"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/shy3130/tick-stock-panel",
+   "status": 200,
+   "text": "GitHub - shy3130/tick-stock-panel: TSP自托管、零运维的 A 股「自建策略 + 监控 + 回测」量化工作台引擎 | LLM能力驱使策略定制+个股分析+复盘 | 自由接入第三方数据源与个性化扩展数据 | 能力插件化可自由扩展开发 · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} shy3130 tick-stock-panel Repository navigation Code Issues 70 ( 70 ) Pull requests 30 ( 30 ) Actions Projects Security and quality 1 ( 1 ) Insights More items tick-stock-panel Public Notifications You must be signed in to change notification settings Fork 2.2k ( 2.2k ) Star 9.1k ( 9.1k ) You must be signed in to star a repository About TSP自托管、零运维的 A 股「自建策略 + 监控 + 回测」量化工作台引擎 | LLM能力驱使策略定制+个股分析+复盘 | 自由接入第三方数据源与个性化扩展数据 | 能力插件化可自由扩展开发 tsp.shy313.com Topics a-stock ai-agent aigc aigc-detection backtesting daily duckdb fastapi llm polars quant quantitative-trading react screener stock stock-analysis tickflow trade training tsp Resources Readme MIT license Contributing Contributing Activity Stars 9.1k stars Watchers 49 watching Forks 2.2k forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 1,447 Commits 1,447 Commits Folders and files Name Name Last commit message Last commit date .github .github assets assets backend backend brand brand docs docs examples examples frontend frontend gui-test-screenshots gui-test-screenshots mcp-se"
+  },
+  {
+   "url": "https://github.com/Shadowell/Alpha",
+   "status": 200,
+   "text": "GitHub - Shadowell/Alpha: 自进化量化选股系统 — Kronos K线预测模型 + Hermes Agent 自进化闭环 + A股三池漏斗选股 · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} Shadowell Alpha Repository navigation Code Issues Pull requests 3 ( 3 ) Projects Security and quality Insights More items Alpha Public Notifications You must be signed in to change notification settings Fork 24 ( 24 ) Star 52 ( 52 ) You must be signed in to star a repository About 自进化量化选股系统 — Kronos K线预测模型 + Hermes Agent 自进化闭环 + A股三池漏斗选股 Topics a-shares fastapi hermes-agent kronos llm-agent mcp opensource paper-trading quantitative-trading stock-screening Resources Readme MIT license Contributing Contributing Security policy Security policy Activity Stars 52 stars Watchers 0 watching Forks 24 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 323 Commits 323 Commits Folders and files Name Name Last commit message Last commit date .cursor/ plans .cursor/ plans .github .github app app data data deploy deploy docs docs legacy/ daban legacy/ daban scripts scripts strategy strategy tests tests .dockerignore .dockerignore .env.example .env.example .gitignore .gitignore AGENTS.md AGENTS.md CHANGELOG.md CHANGELOG.md CONTRIBUTING.md CONTRIBUTING.md Dockerfile Dockerfile LICENSE "
+  },
+  {
+   "url": "https://github.com/hzy1522/tickflow-stock-panel",
+   "status": 200,
+   "text": "GitHub - hzy1522/tickflow-stock-panel: 多市场智能量化工作台（A股/港股/美股）— 基于 shy3130/tickflow-stock-panel 二次开发，新增港美股多市场支持。自托管选股+监控+回测。MIT。 · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} hzy1522 tickflow-stock-panel Repository navigation Code Issues Pull requests 1 ( 1 ) Actions Projects Security and quality Insights More items tickflow-stock-panel Public Notifications You must be signed in to change notification settings Fork 112 ( 112 ) Star 420 ( 420 ) You must be signed in to star a repository About 多市场智能量化工作台（A股/港股/美股）— 基于 shy3130/tickflow-stock-panel 二次开发，新增港美股多市场支持。自托管选股+监控+回测。MIT。 Topics a-shares backtesting fastapi hongkong-stocks quantitative-trading react stock-analysis us-stocks Resources Readme MIT license Contributing Contributing Activity Stars 420 stars Watchers 2 watching Forks 112 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 527 Commits 527 Commits Folders and files Name Name Last commit message Last commit date .github/ workflows .github/ workflows backend backend docs docs frontend frontend gui-test-screenshots gui-test-screenshots packaging packaging screenshots screenshots scripts scripts .dockerignore .dockerignore .env.example .env.example .gitattributes .gitattributes .gitignore .g"
+  }
+ ]
+}

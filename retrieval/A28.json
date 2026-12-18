@@ -1,0 +1,25 @@
+{
+ "id": "A28",
+ "query": "所以冻住 encoder 随便接个头就能用。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D016",
+   "url": "https://x.com/paradite_/status/2133188431689789472",
+   "score": 23.997,
+   "excerpt": "Zhu Liang on X: \"i've completely explained JEPA. how JEPA works from 0% to 100%: - basically you train an encoder (backbone) that maps inputs to embeddings, and a predictor that predicts a hidden part's embedding (I-JEPA, V-JEPA). - JEPA output is embeddings, not tokens or classes. so you add a… / X Post Log in Sign up Post Log in Sign up Zhu Liang on X: \"i've completely explained JEPA. how JEPA works from 0% to 100%: - basically you train an encoder (backbone) that maps inputs to embeddings, and a predictor that predicts a hidden part's embedding (I-JEPA, V-JEPA). - JEPA output is embeddings, not tokens or classes. so you add a head on the frozen encoder (a linear probe), or use the predictor as a world model and search actions with CEM (V-JEPA 2-AC). - to apply JEPA to llms, add a JEPA auxiliary loss during training (LLM-JEPA), or predict the answer's embedding and decode text separately (VL-JEPA).\" Conversation Log in or sign up for X See what’s happening and join the conversation Continue with phone Continue with Apple Continue with Google or Log in with username or email Relevant people Zhu Liang @ paradite_ Follow building now: frontierlog.ai built in the past: @ai_simulator @16xPrompt @16xEval What’s happening Show more Terms · Privacy · Cookies · Accessibility · Ads Info · More © 2026 X Corp. Zhu Liang @paradite_ i've completely explained JEPA. how JEPA works from 0% to"
+  },
+  {
+   "doc_id": "D008",
+   "url": "https://arxiv.org/abs/2611.21596",
+   "score": 23.624,
+   "excerpt": "[2611.21596] SADL: On the Demand-Supply Geometry of Representation Collapse Skip to main content Search Submit Donate Log in Search arXiv Press Enter to search · Advanced search --> Computer Science > Robotics arXiv:2611.21596 (cs) [Submitted on 16 Nov 2026] Title: SADL: On the Demand-Supply Geometry of Representation Collapse Authors: Junhan Sun , Yigui Feng , Mingzhe Liu , Haoyan Xu , Lei Ye , Ziqi Han , Hanru Bai , Yanzhao Zhang , Hao Zhao , Guofeng Zhang View a PDF of the paper titled SADL: On the Demand-Supply Geometry of Representation Collapse, by Junhan Sun and 9 other authors View PDF HTML (experimental) Abstract: In Joint-Embedding Predictive Architectures (JEPAs), a well-constrained projector output does not by itself prevent representation collapse. We find that, from initialization, the encoder representation is dominated by a component shared by different inputs. A batch-normalized projector removes this component, so regularization after the projector cannot correct it, and the differences between representations shrink until they collapse. We propose SADL (Supply And Demand Loss), which keeps the original training objective and constrains the encoder directly when needed. SADL compares the representation differences that the projector output demands with the differences the encoder can retain and pass on to the projector, and adds a constraint on the encoder onl"
+  },
+  {
+   "doc_id": "D011",
+   "url": "https://github.com/galilai-group/prh-proof",
+   "score": 22.747,
+   "excerpt": "essage }} galilai-group prh-proof Repository navigation Code Issues 2 ( 2 ) Pull requests Actions Projects Security and quality Insights More items prh-proof Public Notifications You must be signed in to change notification settings Fork 31 ( 31 ) Star 324 ( 324 ) You must be signed in to star a repository About No description, website, or topics provided. Resources Readme MIT license Activity Custom properties Stars 324 stars Watchers 8 watching Forks 31 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 2 Commits 2 Commits Folders and files Name Name Last commit message Last commit date .github/ workflows .github/ workflows docs docs paper paper prh prh tests tests .gitignore .gitignore .pre-commit-config.yaml .pre-commit-config.yaml AGENTS.md AGENTS.md LICENSE LICENSE README.md README.md caption.py caption.py evaluate.py evaluate.py figures.py figures.py pyproject.toml pyproject.toml submit.sh submit.sh tables.py tables.py train.py train.py View all files Repository files navigation README MIT license More items Proving and Improving the Platonic Representation Hypothesis with JEPAs Randall Balestriero · Yann LeCun Live demo · Reproduce every number Two encoders trained separately , one per modality, with a JEPA objective learn the same embedding up to one rotation when their positive pairs are two observations of the same"
+  }
+ ]
+}

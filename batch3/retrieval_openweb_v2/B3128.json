@@ -1,0 +1,51 @@
+{
+ "id": "B3128",
+ "query": "这是一个针对比特币所用椭圆曲线离散对数（ECDLP）的全新经典攻击算法，无需量子计算机，时间界为 L[1/2]（亚指数）。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:33:19+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "AI Paper Claims New Attack On Bitcoin’s Elliptic Curve",
+   "url": "https://bitcoinmagazine.com/news/ai-built-paper-claims-new-method-bitcoin",
+   "snippet": "Kaiyi Zhang, a postdoc at Tsinghua University, posted a [preprint](https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026) on GitHub on Tuesday claiming a classical algorithm that solves the elliptic curve discrete logarithm problem in w"
+  },
+  {
+   "title": "AI-Assisted Claim to Break Bitcoin Math, Explained — DiffVibe",
+   "url": "https://diffvibe.com/articles/ai-assisted-paper-claims-l-1-2-attack-on-bitcoin-math",
+   "snippet": "Author Daniel Okafor"
+  },
+  {
+   "title": "AI-built proof claims subexponential elliptic-curve attack, though 256-bit crypto keys remain practically unbroken",
+   "url": "https://www.quantumcrypto.dev/news/2026-12-16-kaiyi-zhang-ecdlp-l-half-lean4-ai-preprint/",
+   "snippet": "AI findings 16 Dec 2026"
+  },
+  {
+   "title": "清华学者联合 OpenAI Codex 发布论文：宣称找到更快的椭圆曲线破解算法，但比特币 256 位密钥暂无威胁 -区块周刊BlockWeeks",
+   "url": "https://blockweeks.com/news/355703",
+   "snippet": "# 清华学者联合 OpenAI Codex 发布论文：宣称找到更快的椭圆曲线破解算法，但比特币 256 位密钥暂无威胁"
+  },
+  {
+   "title": "Elliptic Curve Algorithm by Codex: L[1/2] Claim vs P-256 Keys - i10X News",
+   "url": "https://i10x.ai/news/elliptic-curve-discrete-logarithm-l-half-codex-preprint-p-256-pollard-rho",
+   "snippet": "# AI-made elliptic curve algorithm still loses to old attacks on P-256"
+  },
+  {
+   "title": "Codex-built preprint challenges elliptic curve assumptions, but not Bitcoin's 256-bit keys",
+   "url": "https://cipherdesk.co/news/codex-built-preprint-challenges-elliptic-curve-assumptions-but-not-bitcoin-s-256",
+   "snippet": "# Codex-built preprint challenges elliptic curve assumptions, but not Bitcoin's 256-bit keys"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://bitcoinmagazine.com/news/ai-built-paper-claims-new-method-bitcoin",
+   "status": 200,
+   "text": "AI Paper Claims New Attack On Bitcoin’s Elliptic Curve × Bitcoin Magazine News Bitcoin Magazine Portfolio Tracker & Media Get it Facebook Instagram Linkedin Rumble X Youtube BMTV NEWS BUSINESS CULTURE MARKETS POLITICS TAKES TECHNICAL VIDEOS LEARN GUIDES GLOSSARY MAGAZINES STORE BOOKS ABOUT ABOUT BITCOIN MAGAZINE ADVERTISE EDITORIAL POLICY JOBS PRIVACY POLICY TERMS OF USE CONTACT US BTC INC MAGAZINES BOOKS CONFERENCE CORPORATIONS UTXO Search CONFERENCE CORPORATIONS UTXO Facebook Twitter Youtube Rumble Linkedin Instagram BMTV NEWS BUSINESS CULTURE MARKETS POLITICS TAKES TECHNICAL VIDEOS LEARN GUIDES GLOSSARY MAGAZINES BOOKS STORE Search Home NEWS AI-Built Paper Claims New Method for Bitcoin’s Elliptic Curve Keys, Author Sees... NEWS AI-Built Paper Claims New Method for Bitcoin’s Elliptic Curve Keys, Author Sees No Practical Threat By Micah Zimmerman December 16, 2026 Share Facebook X Linkedin ReddIt Email Telegram Copy URL Prefer us on Google Download App Download App Kaiyi Zhang, a postdoc at Tsinghua University, posted a preprint on GitHub on Tuesday claiming a classical algorithm that solves the elliptic curve discrete logarithm problem in what mathematicians call L[1/2] time, drawing responses from Bitcoin developers as the bitcoin price traded near its lowest level since Dec. 5. The problem, known as ECDLP, is the task of working out a private key from its public key. It is the math behind bitcoin’s signatures, which use the secp256k1 curve. The 37-page paper, “ Elliptic Curve Discrete Logarithms in L[1/2] Time ,” says the algorithm is deterministic and works on “arbitrary elliptic curves over finite fields,” including the prime fields that secp256k1 is built on. The paper calls the result, “to the best of our knowledge,” the first classical approach described in public to reach an L[1/2] time bound for the general problem. It adds that “neither time bound predicts a practical crossover,” so the paper makes no claim that the method beats existing attacks at the key sizes in use. The repository’s notes say Zhang “set the research objective” and that OpenAI Codex “contributed to the algorithm design, mathematical arguments, formalization, experiments and writing.” They say no part of the work “has been both checked and understood by a human.” What the paper claims The paper gives two results. The first says some algorithm solves the problem in L[1/2] time for some fixed constant, and points to a separate proof checked in Lean 4 , a language that verifies mathematical proofs by machine. The second gives an explicit constant, the square root of 12, or about 3.464, through a written proof with no end-to-end Lean verification. In L notation, a smaller first number means a faster algorithm as inputs grow. The best general attack on elliptic curves, Pollard’s rho, takes about 2^128 steps on a 256-bit curve. Plugging 256 bits into L[1/2] with the constant 3.464 gives a leading term of about 2^151, more work than 2^128. Zhang made the same comparison in"
+  },
+  {
+   "url": "https://diffvibe.com/articles/ai-assisted-paper-claims-l-1-2-attack-on-bitcoin-math",
+   "status": 0,
+   "text": ""
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "G112",
+ "query": "给 Codex 或 Claude Code 配上对应的 Skill，就能完成 PCB 设计和检查（不需要再装别的工具）。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D006",
+   "url": "https://github.com/hminhphi/kicad-pcb-workflow",
+   "score": 51.234,
+   "excerpt": "GitHub - hminhphi/kicad-pcb-workflow: Agent skills (Claude Code, Codex, OpenCode, Antigravity) for PCB design with KiCad + the KiCad MCP server: workflow, scripts, self-routing, verification, current check, fab export, lessons learned · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Conn"
+  },
+  {
+   "doc_id": "D035",
+   "url": "https://productflo.io/ai-tools?compare=kicanvas,kicad-review,pcb-inspector",
+   "score": 48.461,
+   "excerpt": " start, paid plans 25 Paid 9 Price on request 2 Price not stated 155 Setup Ready to use 77 Inside your CAD or EDA 47 Developer setup 573 Works with any software Allen-Bradley ControlLogix Altium Designer Ansys Arduino Arena PLM AutoCAD Autodesk EAGLE Autodesk Fusion Autodesk Inventor Autodesk PowerShape Bambu Lab Blender BricsCAD CATIA CST Studio Suite CadQuery Cadence Cadence Allegro Cadence OrCAD Cadence Virtuoso Claude Code Codex Cursor ENOVIA EPLAN ERPNext ESP-IDF ESP32 ESPHome EasyEDA Frappe FreeCAD FreeRTOS Freerouting GibbsCAM Grasshopper HyperLynx InvenTree Jama Connect Jira JupyterCAD KLayout KOMPAS-3D Keil KiCad LTspice LabVIEW Manifold3D Mastercam MoI3D NI TestStand Onshape OpenCAD OpenFOAM OpenLane OpenSCAD Oracle Fusion Cloud PLM PADS PTC Creo Plasticity PlatformIO Propel PLM Proteus PrusaSlicer QCAD ROS 2 RP2040 Raspberry Pi Pico Revit Rhino STM32 STM32Cube Salesforce Shapr3D Siemens NX Siemens Xpedition SimScale SketchUp Solid Edge SolidCAM SolidCraft SolidWorks SprutCAM X SpyGlass TIA Portal Teamcenter Tessent VS Code VTK Verilator Vitis HLS Vivado Windchill Yosys ZWCAD Zephyr Zoo Design Studio Zuken build123d jlcpcb ngspice palace tscircuit Any offering Vendor product Open project Research Any delivery Agent API / SDK Standalone app Benchmark MCP server Plugin / add-in Agent skill Library / CLI Any update status Active Maintained Stale Dormant No public repo Ge"
+  },
+  {
+   "doc_id": "D001",
+   "url": "https://github.com/KKKKhazix/khazix-skills",
+   "score": 46.703,
+   "excerpt": "样的。 想直接下压缩包或看历史版本，去 Releases 。有些第三方市场同步慢，或者会漏掉里面的脚本和资料，完整版都以这个仓库和 Release 为准。 顺带说一句，以前老教程里提过的 skill-manage ／自演进管理器三件套不在这里分发，现在维护的就是下面这七个。 ✨ Skills 🎭 agent-cast（多模型协作） \"别让一个模型自己写、自己审、自己拍板。需要时叫另一个模型过来配合，最终决定权还在你正在用的主助手手里。\" 让你正在用的 AI 编程助手，随时调用电脑上装的其他 AI 工具过来配合：一起独立出方案、帮忙挑毛病、接一块活在独立目录里写，或者改完代码审一遍。你只管开口，找谁、怎么交代、回来怎么核实，主助手自己会办妥。 平时怎么用 “这个方案也让 Gemini 独立出一份”：各出各的思路，主助手核对完合出一份给你 “让 GPT 看看我的方案”：帮忙查查漏洞和风险，说说换它会怎么做 “这块交给 Codex 来做”：给它一个干净的独立副本干活，不碰当前文件，验收没问题再合进来 “让 GPT 审一下刚才的改动”：自动带上未提交改动和新建文件，按轻重列出问题，主助手回代码核实后再处理 “问问 Gemini 怎么看”：卡壳或拿不准时听听另一个模型的意见；点两个模型就会并行独立看、互不干扰 开箱即用，随时扩展 只需 Python 3.9+，零外部依赖。首次自动扫描本机已安装的命令行工具，用到谁直接叫就行，无需提前折腾。 内置 15 个工具的自动识别：Codex、Claude Code、Antigravity、智谱 ZCode、OpenClaw，以及通过 ACP 协议接入的 Gemini CLI、Grok Build（原 Cursor）、OpenCode、Hermes Agent、pi、DeepSeek Harness、CodeBuddy、Qwen Code、Kimi Code、MiniMax Code。 默认设置随时能调（换模型、改思考深度、换优先顺序），也支持自定义自己的场景，或者把你自己的 Agent 接进来做二次开发。 几点说明 macOS / Linux / Windows 都能用（需要 Python 3.9+）：15 个工具都在 macOS 上实机跑通过，Windows 和 Linux 已做跨平台适配并过了三端测试；注意要叫来配合的工具必须先装好命令行版并登录，光有网页版不行。 只读场景靠提示约束加事后比对目录，不是系统级的硬隔离， 别拿它去审来历不明的外部代码或陌生仓库 。 配置存在 ~/.config/agent-cast/ ，多个助手共用一份，里面不存任何密钥。 → SKILL.md · 详细说明 · 自定义与二次开发 🧭 leader（领导） \"你说让测试变绿，最省力的办法不是修代码，是把测试删了。\" 它只解决一件事：帮你定义目标。 把你脑子里那句模模糊糊、自己都还没想清楚的需求，变成一份目标任务书——粘进目标模式（Claude Code 和 Codex 都是 /goal ）就能让 AI 独立跑几个小时到完成。你全程只做一次复制粘贴。 为什么是「目标」 人和 AI 的协作单位一直在变大：过去是一轮对话，后来是一个任务，2026 年的今天是一个目标——你给它一个目标，它自己拆任务、自己调工具、自己验证、失败自己重试，跑一整夜"
+  }
+ ]
+}

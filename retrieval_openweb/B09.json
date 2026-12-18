@@ -1,0 +1,51 @@
+{
+ "id": "B09",
+ "query": "Skydive 能做到每秒操作 5 次。",
+ "engine": "exa",
+ "retrieved_at": "2026-12-17T14:15:42+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "OpenAI Skydive 快26倍，机器人延迟就解决了？三把尺子量出三个答案",
+   "url": "https://latestrobotnews.com/zh/openaiskydive%e5%bf%ab26%e5%80%8d%e6%9c%ba%e5%99%a8%e4%ba%ba%e5%bb%b6%e8%bf%9f%e5%b0%b1%e8%a7%a3%e5%86%b3%e4%ba%86%e4%b8%89%e6%8a%8a%e5%b0%ba%e5%ad%90%e9%87%8f%e5%87%ba%e4%b8%89%e4%b8%aa%e7%ad%94/",
+   "snippet": "由 Sarah Xiao 12 月 16, 2026 没有评论 # GPT-6.1 Terra # OpenAI # Skydive # VLA模型 #专用机器人模型 #具身智能 #机器人延迟 #电脑操作 #真机基准 #通用大模型  12 月 14 日 OpenAI 发布 Skydive，一个集成在 ChatGPT macOS 桌面端的电脑操作工具：说一句话，它就看屏幕、移鼠标、点按钮，还能在执行中随时插话改需求。官方给出的招牌数字是默认档响应快 17 倍、最快档快 26 倍，网友随即拿它零样本操控机械臂，有人在 X 上写下「机器人领域的延迟问题几乎解决了」，国内评论区则是一片「震惊」「瘫坐」"
+  },
+  {
+   "title": "OpenAI's Skydive offers high-speed voice-controlled computer use | TechCrunch",
+   "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+   "snippet": "Tim Fernholz  11:38 AM PST · December 14, 2026 Skydive, which launches today, is a feature in the desktop ChatGPT app that allows you to control your computer by speaking to OpenAI’s models, which in theory can perform digital tasks at a far higher speed than you can. OpenAI says this new feature wo"
+  },
+  {
+   "title": "Embodied AI 101 | Transcript: Skydive: Is Zero-Shot Robot Control Enough for a Foundation Model?",
+   "url": "https://embodied.transistor.fm/episodes/skydive-is-zero-shot-robot-control-enough-for-a-foundation-model/transcript",
+   "snippet": "OpenAI's Skydive agent processes video and actions at 5 Hz and zero-shot controls real robots from voice instructions without task-specific training. December 15, 2026 · 12:28 • Josh Gruenstein, Tutor Intelligence, using OpenAI Skydive • X demonstration and OpenAI technical disclosures • 2026."
+  },
+  {
+   "title": "認識 Skydive | OpenAI",
+   "url": "https://openai.com/zh-Hant/index/meet-skydive/",
+   "snippet": "認識 Skydive | OpenAI 2026年12月14日 # 認識 Skydive"
+  },
+  {
+   "title": "Skydive极速体验与昂贵的AI速度解析",
+   "url": "https://eu.36kr.com/zh/p/4114574706067201",
+   "snippet": "36氪的朋友们 2026-12-16 16:28 OpenAI公布的一组测试数据，或许可以解释这种反差。在电脑操作基准测试OSWorld 2.1上，使用同一个GPT-6.1 Terra模型，Skydive与ChatGPT此前的Computer Use功能取得了相近的任务准确率。但完成一项任务所需的时间，从大约11分钟缩短至2分钟。 如果单独测量模型看到屏幕变化并作出点击反应的速度，提升幅度最高达到了26倍。"
+  },
+  {
+   "title": "How live computer use works | OpenSkydive",
+   "url": "https://openskydive.ai/how-it-works/",
+   "snippet": "# Turn-based vs. live control A button moves while the agent decides where to click. Can it keep up? ## Turn-based"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://latestrobotnews.com/zh/openaiskydive%e5%bf%ab26%e5%80%8d%e6%9c%ba%e5%99%a8%e4%ba%ba%e5%bb%b6%e8%bf%9f%e5%b0%b1%e8%a7%a3%e5%86%b3%e4%ba%86%e4%b8%89%e6%8a%8a%e5%b0%ba%e5%ad%90%e9%87%8f%e5%87%ba%e4%b8%89%e4%b8%aa%e7%ad%94/",
+   "status": 200,
+   "text": "OpenAI Skydive 快26倍，机器人延迟就解决了？三把尺子量出三个答案 <body class=\"nb-3-3-8 nimble-no-local-data-skp__post [truncated to 8000 characters]"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+   "status": 200,
+   "text": "OpenAI's Skydive offers high-speed voice-controlled computer use | TechCrunch <meta name=\"parsely-pub-date\" content=\"2026-12-14T19:38:1 [truncated to 8000 characters]"
+  }
+ ]
+}

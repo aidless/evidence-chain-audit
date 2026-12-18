@@ -1,0 +1,57 @@
+{
+ "tweet_id": "2133371097915527538",
+ "screen": "dandanetha",
+ "query": "斯坦福今年开设了一门名为 Thinking with AI 的课程，其中有个着眼点颇有意思：如何借助 AI，同时又不至于在不知不觉中削弱自己思考和吸收知识的能力。  课程的录像和练习资源同样免费向公众开放。 https://t.co/tyWlL9N8ie https://t.co/27BUEJxHcx",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T15:05:21+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "CS193T Thinking with AI",
+   "url": "https://cs193t.stanford.edu/",
+   "snippet": "CS193T Thinking with AI"
+  },
+  {
+   "title": "史丹佛 CS193T《Thinking with AI》怎麼看？零先修 9 部免費影片學提示、代理與成本",
+   "url": "https://www.aiposthub.com/stanford-cs193t-thinking-with-ai-free-course-guide-20261215/",
+   "snippet": "# 史丹佛 CS193T《Thinking with AI》怎麼看？零先修 9 部免費影片學提示、代理與成本"
+  },
+  {
+   "title": "Learn AI at Stanford: Zero Coding, Free Videos and Homework | OakEdu SG",
+   "url": "https://oakedu.sg/en/articles/stanford-thinking-with-ai-course",
+   "snippet": "By [Jerry Z](https://oakedu.sg/en/about) Published December 15, 2026 10 min read"
+  },
+  {
+   "title": "Thinking with AI: Strategies for Effective and Ethical Human-AI Collaboration | Stanford Online",
+   "url": "https://online.stanford.edu/courses/cs193t-thinking-ai-strategies-effective-and-ethical-human-ai-collaboration",
+   "snippet": "# Thinking with AI: Strategies for Effective and Ethical Human-AI Collaboration"
+  },
+  {
+   "title": "AI learning opportunities for Stanford students | Center for Teaching and Learning",
+   "url": "https://ctl.stanford.edu/news/ai-learning-opportunities-stanford-students",
+   "snippet": "# AI learning opportunities for Stanford students"
+  },
+  {
+   "title": "【英文原声｜中英字幕】斯坦福大学 CS193T：与AI思考｜2026 秋季（更新中）_哔哩哔哩_bilibili",
+   "url": "http://www.bilibili.com/video/BV1BbW36xEPn?spm_id_from=333.788.recommend_more_video.14",
+   "snippet": "# 【英文原声｜中英字幕】斯坦福大学 CS193T：与AI思考｜2026 秋季（更新中）"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://cs193t.stanford.edu/",
+   "status": 200,
+   "text": "Toggle navigation CS193T Thinking with AI Course (expand submenu) Syllabus Common Questions Course Placement Getting Help Honor Code Resources (expand submenu) Ethical AI Tools Optional Extra Readings Ed Discussion Forum Lectures (expand submenu) Lecture 1: Introduction to AI Lecture 2: Core Prompting Lecture 3: Managing Sources Lecture 4: Guest Panel Speakers Lecture 5: AI Taking Action Lecture 6: Control Your AI Lecture 7: Count the Cost Lecture 8: Staying Sharp Lecture 9: Standing on Shoulders Assignments (expand submenu) About Assignments Assignment 1: AI Foundations Assignment 2: Models + Prompting Assignment 3: Managing Sources + Context Assignment 4A: Deep Research Assignment 4B: Claude Science Assignment 5A: ChatGPT Work / Claude Cowork Assignment 5B: ChatGPT in Chrome / Claude in Chrome Assignment 6: Claude Code and Codex Assignment 7: Evals: Grading the Graders Assignment 8: APIs and API Keys Assignment 9: Your Voice, Your Skills, and Your Project Final Project (expand submenu) Important Dates Early Advice Rubric Poster Resources Tutorials (expand submenu) About Tutorial 🗓Schedule CS193T Thinking with AI Autumn 2026 Lectures in NVIDIA Aud (Huang Building), Tuesdays 1:30-2:50 Teaching Team Cynthia Bailey Instructor 🕙 Office hours: Mon/Wed 1:30-3:00pm CoDa E116 cbl@stanford.edu Piper Fleming Head TA 🕙 Office hours: During tutorial! Drop into any block and find a floater TA. piperf@stanford.edu Elise Baumgartner CGOE Coordinator elisepb@stanford.edu Teaching Assistants Agam Iheanyi-Igwe agam01@stanford.edu Alice Kim aliceskim@stanford.edu Amari Majuni Porter amarimp@stanford.edu Elanna Yan Kei Mak elanna@stanford.edu Elline Harrison elline@stanford.edu Grace Yan graceyan@stanford.edu Jessica Yauney jyauney@stanford.edu Leon Liangyu Chen liangyuc@stanford.edu Palash Kapoor palashk@stanford.edu Tracy Y Wei tracywei@stanford.edu Yosief Abraham yabraham@stanford.edu Welcome to CS193T! We're so glad you're interested in the course. Below is an overview; you can also browse the syllabus or topics schedule . If you have questions about which AI course(s) offered in CS would be right for you, check our course placement guide . Auditors Updated 11/11/26 Our class is now on YouTube ! All lecture videos are publicly available there, and all assignment materials are publicly available on this website under Assignments . No need to email us to be added to Canvas. Due to space and staffing constraints, auditors do not attend in person or receive support/advice from course staff. For non-Stanford-affiliates, this course will be available for remote study as a credit-bearing course (i.e., you get a real Stanford transcript and transferrable credits for it) for a tuition fee, through Stanford Online. More information here. Course Overview Whether you’re excited, curious, skeptical, or just unsure where to start with AI, this course meets you there. Weekly hands-on tutorials, where you build with a dedicated TA who follows your work all quarter. Assignments"
+  },
+  {
+   "url": "https://www.aiposthub.com/stanford-cs193t-thinking-with-ai-free-course-guide-20261215/",
+   "status": 200,
+   "text": "史丹佛 CS193T《Thinking with AI》怎麼看？零先修 9 部免費影片學提示、代理與成本 AI郵報 首頁 2026讀者調查報告 Claude 實戰指南 ChatGPT 實戰指南 AI Agent 實戰指南 AI 工具實戰指南 Grok Bot 100 個應用模板 AI郵報學院 AI郵報年會 登入 免費訂閱 AI 實作教學 史丹佛 CS193T《Thinking with AI》怎麼看？零先修 9 部免費影片學提示、代理與成本 史丹佛 CS193T《Thinking with AI》2026 秋季課程影片已全數上架 YouTube，共 9 部、約 10 小時，零先修。整理每講主題、依身分排出的學習順序、11 份公開作業怎麼自學，以及台灣讀者要準備的 AI 工具帳號與學分限制。 Philo 2026年12月15日 — 閱讀 16 分鐘 分享 圖片來源：Stanford CS193T 官方課程網第 1 講封面 公司開始要求每個人用 AI 寫報告、整理資料，多數人卻只學過怎麼下指令。什麼時候該懷疑 AI 的答案、一段對話燒掉多少 token、代理拿到信箱權限後最壞會出什麼事，很少有人系統性地教過。 史丹佛電腦科學系 2026 年秋季新開的 CS193T《Thinking with AI》，教的就是這些事，而且沒有任何先修要求。美西時間 12 月 10 日第 9 講〈AI & Copyright〉上架後，Stanford Online 官方 YouTube 頻道上的 9 部課堂影片已經全部公開，課程網也公開了每週作業。 這門課在 X 上被推薦後引起不少討論，適合想把 AI 用在學習、教學與日常工作的上班族、學生與老師。9 部影片合計約 10 小時，工程師可以直接跳到代理、評測與成本三講，從中挑出團隊導入 AI 時最缺的那一塊。 免費訂閱 AI 郵報 收到 AI 科技新知、工具教學與實用工作流程，讓值得關注的更新直接送到你的信箱。 免費訂閱 確認信已寄出！請到信箱點擊連結，完成免費訂閱。 免費訂閱，隨時可以取消。 CS193T《Thinking with AI》是什麼：史丹佛 2026 秋季新課，零先修、2 學分 依官方課程網，CS193T 由史丹佛資工系資深講師 Cynthia Bailey 授課，2026 年秋季每週二下午 1:30 到 2:50 在 Huang 大樓的 NVIDIA Auditorium 上課。課程 2 學分、只評通過與否，沒有期末考，學期末以海報展示自製的 AI 系統作為期末專題。 課程網把定位寫得很清楚：教你怎麼用 AI 工具，也教你何時該信任、何時該質疑，同時保持自己的思考與學習能力。課程也明說不做「無腦吹捧 AI」的宣傳，會認真討論偏見、著作權、勞動衝擊、環境成本，以及情緒操控與學習能力退化等個人風險。 《Stanford Daily》在 10 月 23 日報導，CS193T 是資工系新開、不設先修的 AI 使用課，修課者從大一新生到年長的進修學員都有；同一波還有 Keith Schwarz 授課的 CS193V《Effective Vibecoding》。CS193T 的重點放在把生成式 AI 用進各科系的真實工作，並在每次使用後反思、比較與檢討。 對校外讀者最重要的是這段說明：課程網在 11 月 11 日更新，表示所有講課影片都已公開在 YouTube，作業材料也公開在網站上，不必寫信申請加入。因為場地與人力限制，旁聽者不能到現場，也不會得到助教的協助或回饋。 項目 內容 課號與名稱 CS193T Thinking with AI，2026 年秋季 講師 Cynthia Bailey，史丹佛資工系資深講師 先修要求 無，課程網寫明歡迎各種背景 公開內容 9 部 YouTube 影片、每週作業頁與作業 PDF，各講頁面附投影片連結 不公開的部分 助教小組課、批改、討論區與期末海報展 校外修學分 課程網表示可透過 Stanford Online 付費遠距修讀並取得學分 9 部影片一覽：主題、長度與上架日 YouTube 上的影片是 8 講加 1 場來賓座談，都由 Stanford Online 官方頻道上傳。下表的長度與上架日取自各影片觀看頁的資料，上架日是美西時間，換成台灣時間通常是隔天凌晨。 講次 影片主題 長度 上架日 第 1 講 How AI Chatbots Work：LLM、token 與幻覺 約 73 分鐘 11 月 9 日 第 2 講 How to Prompt AI Well：信任、證據與 context rot 約 76 分鐘 11 月 10 日 第 3 講 AI Memory、RAG 與提示注入 約 63 分鐘 11 月 11 日 第 4 講 來賓座談 Using AI in Research 約 71 分鐘 11 月 12 日 第 5 講 How AI Agents Work：Connectors、MCP 與代理安全 約 59 分鐘 11 月 16 日 第 6 講 Vibe Coding、AI 風險與 AI 評測 約 69 分鐘 11 月 17 日 第 7 講 AI Costs：token、能源、選模型與 API 金鑰 約 49 分鐘 11 月 18 日 第 8 講 Staying Sharp：怎麼用 AI 學習 約 60 分鐘 12 月 9 日 第 9 講 AI & Copyright：訓練資料、合理使用與創作者 約 78 分鐘 12 月 10 日 9 部加起來約 599 分鐘，接近 10 小時。查詢時這些影片的 YouTube 嵌入資訊介面回傳未授權，觀看頁資料也標示不開放外站嵌入，所以要回到 YouTube 或從課程網的連結觀看，例如 第 1 講影片頁 。 每一講在教什麼：從 LLM 原理到代理安全、成本與著作權 第 1 講從零拆解大型語言模型：token、神經網路的權重與層、訓練和推論兩個階段，再帶到 context window、transformer 與注意力機制。這些觀念用來解釋 AI 為何好用，也解釋它為何會自信地答錯，包括幻覺、討好使用者，以及人們容易把它擬人化的傾向。 第 2 講教提示怎麼寫，核心比喻是把 AI 當成能幹但剛到職的新人。課程介紹寫清楚工作範圍的提示、請 AI 反過來訪談你的寫法，以及可以重複使用的「提示檢討」；也談長對話的 context rot 與資訊埋在中間會被忽略的問題，提醒你何時該開新對話。 第 3 講處理跨對話留下來的資訊：設定、記憶、上傳的檔案與抓回來的網頁，介紹用 RAG 讓 AI 根據你的文件回答，並說明把常用提示存成 Skills 或 Gems。最後談提示注入，也就是 AI 不一定分得出你的指令和網路上的惡意文字。 第 4 講是來賓座談，請來英文系的 Mark Algee-Hewitt、法律科技實驗室的 Megan Ma 與生物工程系主任 Markus Covert，分享各自領域怎麼用 AI，以及怎麼避免自己最核心的專業能力退化。 第 5 講從連接器講到代理的權限風險，是工程師最值得先看的一講（圖片來源：Stanford CS193T 官方課程網）。 第 5 講從連接器開始，也"
+  },
+  {
+   "url": "https://oakedu.sg/en/articles/stanford-thinking-with-ai-course",
+   "status": 200,
+   "text": "Learn AI at Stanford: Zero Coding, Free Videos and Homework | OakEdu SG Oak Education Home Services About Resources Articles Contact ZH Login By Jerry Z Published December 15, 2026 10 min read Home Articles Stanford Thinking with AI Learning Learn AI from Stanford: No Experience Needed, Free Videos and Assignments In Autumn 2026 Stanford ran an AI course that needs no coding background: CS193T Thinking with AI. All 9 lecture recordings are free. It teaches how to use the tools, and also when not to hand work to AI. We read the course site, the assignments and the lecture recordings, and pulled out what matters most for parents and secondary students. The Course First Assignment Working with AI Staying Sharp For Parents 9 Lectures Limitations Key Takeaways • CS193T Thinking with AI is a Stanford computer science course from Autumn 2026: no prerequisites, 2 units, pass or no pass, no final exam; it ends with a student-built AI system and a poster showcase. • In week 1, students tell AI to help with homework \"but not too much\", then beg it for the answer to see if it holds; the same week they draft the course's own AI policy. • The methods are concrete: treat AI as a smart new intern, have it ask you at least 10 questions first, and make it report how much it actually read. • Lecture 8's principle: to learn, using AI should make you spend more time, work harder and struggle more, like a good personal trainer. • The teacher suggests listing what you will never hand to AI and keeping an AI dependency log to spot skills that are slipping. • All 9 lectures are free on Stanford Online's YouTube channel, and the assignments are public on the course site. What kind of course is Stanford's CS193T? 0 Prerequisites, no coding needed 9 Lectures, free on YouTube 80 min Weekly hands-on tutorial with the same TA 0 Exams: the course ends with a poster showcase CS193T Thinking with AI is a Stanford computer science course from Autumn 2026, taught by Cynthia Bailey. She says in class that she has taught programming for 30 years and taught more than 10,000 students. The course site is explicit: no prerequisites, 2 units, graded pass or no pass, no textbook and no final exam. Source: CS193T Thinking with AI, course home page and Syllabus, Stanford University, Autumn 2026, web.stanford.edu/class/cs193t; CS193T Lecture 8 recording, Stanford Online, YouTube The course is built differently from a normal lecture course. There is one 80-minute lecture each Tuesday. From week 2 there is also a weekly 80-minute tutorial: 20 minutes on that week's tool, then a full hour building with it while TAs circulate. Each student stays in the same time slot, with the same TA and the same table group, all term. Each week the TA spends 10 minutes one-on-one with each student on the previous week's assignment, based on that student's own major and real use. Most assignments ask students to use AI on work they have to do anyway, with reflection added: what differs when several models do the"
+  }
+ ]
+}

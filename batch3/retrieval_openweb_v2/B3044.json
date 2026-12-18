@@ -1,0 +1,46 @@
+{
+ "id": "B3044",
+ "query": "参数量减少 28.4%。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:23:35+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "身板小，叫声响：用张量网络“瘦身”的“吉娃娃”大语言模型开源--中国科学院理论物理研究所",
+   "url": "https://itp.cas.cn/xw/ttxw/202612/t20261214_8325110.html",
+   "snippet": "#### 身板小，叫声响：用张量网络“瘦身”的“吉娃娃”大语言模型开源"
+  },
+  {
+   "title": "Squeeze-Release Cuts Model Parameters by 39.6x — Data Mining Wire",
+   "url": "https://dataminingwire.com/articles/squeeze-release-cuts-deployable-parameters-by-39-6x",
+   "snippet": "# Squeeze-Release Cuts Deployable Parameters by 39.6x"
+  },
+  {
+   "title": "How IBM's CoFrNets Cut AI Model Parameters While Maintaining Performance - Cyber Sentinel News",
+   "url": "https://cybersentinelnews.com/how-ibms-cofrnets-cut-ai-model-parameters-while-maintaining-performance/",
+   "snippet": "The shift is toward leaner models, and IBM just handed developers a new lever. IBM Research open-sourced CoFrNets on December 4, a PyTorch library of neural-network layers built on continued fractions that can replace standard feed-forward or attention blocks in language models while cutting paramet"
+  },
+  {
+   "title": "IBM open-sources CoFrNets to reduce model parameter counts",
+   "url": "https://completeaitraining.com/news/ibm-open-sources-cofrnets-to-reduce-model-parameter-counts",
+   "snippet": "AI news · December 5, 2026"
+  },
+  {
+   "title": "AI model sizes are SHRINKING. Here's the data. | dataku",
+   "url": "https://dataku.ai/blog/ai-model-sizes-shrinking-data",
+   "snippet": "Data Stories June 2, 2025 4 min read"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://itp.cas.cn/xw/ttxw/202612/t20261214_8325110.html",
+   "status": 200,
+   "text": "身板小，叫声响：用张量网络“瘦身”的“吉娃娃”大语言模型开源--中国科学院理论物理研究所 ARP / 邮箱 / 办公平台 --> 办公平台 / 旧版网站 / English Toggle navigation 首 页 机构概况 机构简介 现任领导 历任所长 战略发展委员会 学术委员会 学位委员会 国际顾问委员会 重点实验室学术委员会 院所风貌 机构设置 科研体系 职能部门 党群机构 院重点实验室 彭桓武创新研究中心 彭桓武科教合作中心 引力波物理与宇宙学研究中心 科学研究 研究方向 学术活动 科研项目 科研成果 科研动态 课题组网站 人才队伍 院士专家 杰出青年 研究人员 荣休研究员 合作交流 来访流程 来访注册登记 来访学者列表 历年来访学者 研究生教育 博士后 流动站简介 手续办理 日常管理 基金申请 博士后活动 历年博士后 党建与科学文化 科学传播 科普视频 科普活动 科普文章 理论物理专款 信息公开 信息公开规定 信息公开指南 依申请公开 信息公开目录 财政经费 信息公开联系方式 新闻动态 Toggle navigation 战略发展委员会 --> 头条新闻 综合新闻 科研动态 媒体报道 头条新闻 身板小，叫声响：用张量网络“瘦身”的“吉娃娃”大语言模型开源 文章来源: 发布时间: 2026-12-14 【字体: 大 中 小 】 源自量子物理的方法把 4.2B 模型压缩至 3B ，数学推理反而更强 大语言模型在复杂数学推理上越来越强，但能力的提升往往伴随着参数规模和训练成本的快速增长。训练前沿模型所需的算力和数据投入，已经超出大多数高校和科研院所的承受范围，学术界正逐渐退出大模型核心技术研发的主战场。在这种情况下，研究团队想回答一个问题：能否借助量子物理中的原理，把现有模型压缩得更小、更省，同时不损失它的推理能力？ 张量网络最早是为描述量子多体系统发展起来的数学工具，擅长用少量参数刻画高维数据中的局域关联。基于这一思路，中国科学院理论物理研究所张潘研究团队近日正式开源发布了 3.01B 参数的纯文本数学推理模型 Jiwawa1.2-3B （“ Jiwawa ”取自“吉娃娃”的拼音。吉娃娃体型小、叫声响亮，寓意模型参数少而推理能力强）。该模型先用张量网络压缩开源模型，再用低成本的多阶段公开数据微调，参数比母模型少 28.4% ，数学推理能力不降反升。 在高难度数学竞赛基准 AIME 2024/2025/2026 与 HMMT Feb 2025/2026 共 153 道题目的统一评测中（ 256K 上下文上限， avg@10 ）， Jiwawa1.2-3B 交出了亮眼的成绩：开启 Python 代码执行辅助时， 153 道题整体准确率达到 87.78% ，其中三届 AIME 全部超过 90% （分别为 91.67%、90.00%、90.33% ）， HMMT 2025 与 2026 分别达到 83.33% 和 83.94% ；即便完全关闭工具、只靠纯文本逐步推导，整体准确率也达到 84.12% 。无论是否借助工具，这只“瘦身”后的 3.01B 模型都全面反超了未压缩的 4.21B 文本母模型，并在多项测试中与体量更大的开源模型表现相当。 图 1 . Jiwawa1.2-3B 在 AIME 2024/2025/2026 与 HMMT Feb 2025/2026 共 153 道竞赛数学题上的实测表现（蓝色实心柱为纯文本推理，斜线延伸段为结合 Python 代码执行）。 更值得关注的是它的综合性价比。从模型压缩到全部训练完成， Jiwawa1.2-3B 全程仅使用公开数据集（总计 41.2B Token ），在曙光 8000 平台累计消耗约 10,800 卡时，按每卡时 5 元估算，算力总成本仅约 5.4 万元人民币（约 8,000 美元）。不仅训练成本低，推理使用门槛也同样亲民：完整 BF16 模型体积只有 6.02 GB ，借助配套开源的推理插件，单张 32 GB 消费级显卡（如 RTX 5090 ）就能在本地以原生精度部署，支持最长 256K 上下文。 图 2. Jiwawa1.2-3B 全流程训练成本与各阶段公开数据占比（曙光 8000 平台，总计 41.2B Token 、约 10,800 卡时、算力开销约 5.4 万元人民币）。 构建小参数推理模型通常面临效率与精度的两难。若每次调整尺寸都从头预训练，模型必须重复学习基础语言结构与常识知识，数据与算力门槛极高；而若对已有大模型直接剪枝或删层，往往移除少数几层前馈网络（ FFN ）就会导致精度断崖式下降：团队实测发现，直接删除 4 层 FFN 后，模型在 GSM8K 数学题上的准确率跌至 43% ，删除 8 层时只剩 2% ；而在参数量几乎相同的条件下，改用团队的 MixT 张量网络压缩 1 到 8 层， GSM8K 准确率始终保持在 75.5% 到 88.0% 之间。另一方面，传统的矩阵乘积算子（ MPO ）虽然能够压缩线性层参数，却受限于一维低秩瓶颈与串行计算开销，难以把纸面上的参数压缩率转化为真实的训练与推理加速。 研究团队在两者之间走出了一条兼顾压缩率与硬件效率的新路径。团队以开源混合架构大模型的 Qwen3.5-4B 模型为起点，剥离视觉等非文本模块，完整保留负责长文本理解与上下文状态传递的 24 层 Gated DeltaNet 和 8 层全注意力层，仅针对稠密 FFN 实施逐层“瘦身”。之所以只压缩 FFN ，一是它占文本骨干参数的 53.9% ，压缩空间最大；二是已有研究表明， FFN 主要承担事实性知识的记忆，注意力层则负责依赖上下文的多步推理，压缩 FFN 相当于削减百科式记忆、保留推理骨架。具体来说，团队采用受量子多体哈密顿量局域性启发的 MixT （ Tensor Mixture ）张量网络算子，把庞大的稠密投影矩阵改写为若干互相重叠的紧凑局部核的动态加权和，并依据每轮动态测算的块影响度（ Block Influence ），依次挑选最不敏感的 18 层 FFN 压缩至原体积的 6.33% ，每压完一层即通过在线前向 KL 蒸馏恢复原模型的输出分布。在压缩完 18 层后，模型在 Gsm8k 数学题上的准确率依然能保持在 68% 以上。这种局域设计既避开了直接删层带来的容量崩盘，又让每个局部窗口都能直接映射为规整的批量稠密矩阵乘，顺畅适配现代图编译与底层计算加速，最终将文本参数缩减 28.4% 至 3.01B 。 获得紧凑的 3.01B 骨架后，团队继续在公开数据上开展五个阶段的渐进式微调，依次补齐数学推导基础、超长上下文思考、 Python 沙盒验算与答题稳定性。为了让学界和开发者真正用起来、改得动，研究团队按 Apache 2.0 协议开放了整条研发链路：除最终模型权重和推理插件外，还以独立分支完整公开了从 Stage 0 （压缩）到 Stage 5 共 7 个中间模型（ Stage 1 分为 1a 、 1b 两步）、后训练数据切片、自采样轨迹以及全量训练曲线，方便社区复现实验，或直接基于中间阶段探索包括强化学习在内的更多方向。 Jiwawa1.2-3B 模型对开头的问题给出了初步的肯定回答：从现有开源模"
+  },
+  {
+   "url": "https://dataminingwire.com/articles/squeeze-release-cuts-deployable-parameters-by-39-6x",
+   "status": 200,
+   "text": "Squeeze-Release Cuts Model Parameters by 39.6x — Data Mining Wire Skip to main content Thursday, December 17, 2026 8 strata Search articles, topics, authors… Data Mining Wire ML Engineering / Data Pipelines / Big Data Infrastructure / MLOps & Serving / Vector & Feature Stores / Data Governance & Privacy / Benchmarks & Costs / Open Source & Tooling ML Engineering Core sample Squeeze-Release Cuts Deployable Parameters by 39.6x Squeeze-Release pairs iterative pruning with an exact structural rewrite, cutting deployable parameters 39.6x on a fully-connected net and 14.8x on ConvNeXt-Tiny at comparable accuracy. Desk ML Engineering Depth December 11, 2026 Words 579 By Marcus Bennett Core findings 01 39.6x deployable parameter reduction on a fully-connected network; 14.8x on ConvNeXt-Tiny 02 Paper by Roman Denkin, v1 submitted June 12, 2026, v2 revised December 9, 2026 03 CompensatedLayerNorm is a function-preserving LayerNorm replacement enabling pre-bottleneck channel reduction 04 Minimization rewrites masked networks into smaller dense ones, exact up to floating-point rounding 05 Post-hoc minimization also demonstrated on a pruned vision transformer Alexandra_Koch / pixabay A June 2026 arXiv paper claims a fully-connected network can shed 39.6 times its deployable parameters, and a ConvNeXt-Tiny 14.8 times, without losing accuracy against an iterative pruning baseline. The catch is in the wording: \"comparable accuracy,\" not identical, and the numbers come from the authors' own experiments. The work, titled \"Squeeze-Release: Iterative Pruning with Exact Structural Minimization,\" is authored by Roman Denkin and was revised on December 9, 2026 (v2, 437 KB; the original v1 landed June 12, 2026). The problem it attacks is one deployment engineers know well. Unstructured pruning (zeroing individual weights rather than whole channels) leaves tensors with their original shapes intact. The deployed artifact is exactly as large as it was before you pruned it — you save nothing at inference unless your runtime exploits sparsity, and most don't. How does the claim actually work? The paper's core move is what Denkin calls minimization: an exact structural rewrite that takes a masked network and rewrites it as a smaller dense network whose forward pass matches the original up to floating-point rounding. That's a function-preservation guarantee, not an approximation — but it holds only under the stated conditions, and the authors don't claim universal coverage. On top of that sits the Squeeze-Release cycle. Prune, minimize, then release: the release step strips pruning constraints from the surviving weights, so previously disabled parameters can rejoin training. The network doesn't grow in size during this, the paper says, because the minimization step already compacted it. Repeated cycles use that recovered capacity to hunt structural redundancy that a single pruning pass misses. Iterative recovery is not new; the novelty here is combining it with a size-reducing"
+  }
+ ]
+}

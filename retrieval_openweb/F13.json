@@ -1,0 +1,51 @@
+{
+ "id": "F13",
+ "query": "横跨 30 多类技术方向：大语言模型/RAG/AI Agent、Redis、数据库、搜索引擎、Docker、Git、操作系统、浏览器、编程语言、游戏引擎。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T14:25:37+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "LLM技术全景图：技术人必备的技术指南，一张图带你掌握从基础设施到AI应用的全面梳理-阿里云开发者社区",
+   "url": "https://developer.aliyun.com/article/1545058",
+   "snippet": "**简介：** LLM技术全景图：技术人必备的技术指南，一张图带你掌握从基础设施到AI应用的全面梳理"
+  },
+  {
+   "title": "LLM技术全景图：技术人必备的技术指南，一张图带你掌握从基础设施到AI应用的全面梳理 - 文章 - 开发者社区 - 火山引擎",
+   "url": "https://developer.volcengine.com/articles/7389518871956291634",
+   "snippet": "# LLM技术全景图：技术人必备的技术指南，一张图带你掌握从基础设施到AI应用的全面梳理"
+  },
+  {
+   "title": "AI 技术全栈知识体系 - aicourse",
+   "url": "https://aicourse.tech/knowledge/ai.html",
+   "snippet": "### 7\\.1 Agent 框架全景"
+  },
+  {
+   "title": "Agentic-AI-and-RAG-Projects/docs/guides/TechStack.md at main · muzammil5539/Agentic-AI-and-RAG-Projects · GitHub",
+   "url": "https://github.com/muzammil5539/Agentic-AI-and-RAG-Projects/blob/main/docs/guides/TechStack.md",
+   "snippet": "## Core Stack (Used in Most Projects)"
+  },
+  {
+   "title": "Awesome-AI/docs/04-engineering.md at main · YSGStudyHards/Awesome-AI · GitHub",
+   "url": "https://github.com/YSGStudyHards/Awesome-AI/blob/main/docs/04-engineering.md",
+   "snippet": "### RAG 框架与引擎"
+  },
+  {
+   "title": "GitHub - redis-developer/redis-ai-resources: ✨ A curated list of awesome community resources, integrations, and examples of Redis in the AI ecosystem. · GitHub",
+   "url": "https://github.com/redis-developer/redis-ai-resources",
+   "snippet": "## Demos"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://developer.aliyun.com/article/1545058",
+   "status": 200,
+   "text": "LLM技术全景图：技术人必备的技术指南，一张图带你掌握从基础设施到AI应用的全面梳理-阿里云开发者社区 大模型 产品 解决方案 权益 定价 AI 应用市场 伙伴 服务 了解阿里云 查看 \"\" 全部搜索结果 AI 助理 文档 备案 控制台 开发者社区 首页 模型体验 探索云世界 探索云世界 热门 百炼大模型 Modelscope模型即服务 弹性计算 通义灵码 云原生 数据库 云效DevOps 龙蜥操作系统 云计算 弹性计算 无影 存储 网络 倚天 大数据 大数据计算 实时数仓Hologres 实时计算Flink E-MapReduce DataWorks Elasticsearch 机器学习平台PAI 智能搜索推荐 数据可视化DataV 云原生 容器 serverless 中间件 微服务 可观测 消息队列 人工智能 机器学习平台PAI 视觉智能开放平台 智能语音交互 自然语言处理 多模态模型 pythonsdk 通用模型 数据库 关系型数据库 NoSQL数据库 数据仓库 数据管理工具 PolarDB开源 向量数据库 开发与运维 云效DevOps 钉钉宜搭 镜像站 问产品 动手实践 官方博客 考认证 TIANCHI大赛 活动广场 活动广场 丰富的线上&线下活动，深入探索云世界 任务中心 做任务，得社区积分和周边 训练营 资深技术专家手把手带教 直播 技术交流，直击现场 乘风者计划 让创作激发创新 下载 下载 海量开发者使用工具、手册，免费下载 镜像站 极速、全面、稳定、安全的开源镜像 技术资料 开发手册、白皮书、案例集等实战精华 探索云世界 热门 百炼大模型 Modelscope模型即服务 弹性计算 通义灵码 云原生 数据库 云效DevOps 龙蜥操作系统 云计算 弹性计算 无影 存储 网络 倚天 云原生 容器 serverless 中间件 微服务 可观测 消息队列 数据库 关系型数据库 NoSQL数据库 数据仓库 数据管理工具 PolarDB开源 向量数据库 大数据 大数据计算 实时数仓Hologres 实时计算Flink E-MapReduce DataWorks Elasticsearch 机器学习平台PAI 智能搜索推荐 数据可视化DataV 人工智能 机器学习平台PAI 视觉智能开放平台 智能语音交互 自然语言处理 多模态模型 pythonsdk 通用模型 开发与运维 云效DevOps 钉钉宜搭 镜像站 开发者社区 数据库 文章 正文 LLM技术全景图：技术人必备的技术指南，一张图带你掌握从基础设施到AI应用的全面梳理 2024-06-23 1671 版权 版权声明： 本文内容由阿里云实名注册用户自发贡献，版权归原作者所有，阿里云开发者社区不拥有其著作权，亦不承担相应法律责任。具体规则请查看《 阿里云开发者社区用户服务协议 》和 《 阿里云开发者社区知识产权保护指引 》。如果您发现本社区中有涉嫌抄袭的内容，填写 侵权投诉表单 进行举报，一经查实，本社区将立刻删除涉嫌侵权内容。 简介： LLM技术全景图：技术人必备的技术指南，一张图带你掌握从基础设施到AI应用的全面梳理 LLM技术全景图：技术人必备的技术指南，一张图带你掌握从基础设施到AI应用的全面梳理 LLM 技术图谱（LLM Tech Map）是将 LLM 相关技术进行系统化和图形化的呈现，此图谱主要特点是“ 专注于技术人视角 ”，不求从 LLM 产业角度汇聚信息，而是希望让从事相关工作或是想了解 LLM 的技术人有一个快速感知。 LLM 技术图谱（LLM Tech Map）从基础设施、大模型、Agent、AI 编程、工具和平台，以及算力几个方面，为开发者整理了当前 LLM 中最为热门和硬核的技术领域以及相关的软件产品和开源项目。 核心价值：帮助技术人快速了解 LLM 的核心技术和关键方向。 1.基础设施 LLM 技术图谱（LLM Tech Map）的基础设施部分主要包括以下几个方面： 向量数据库：向量数据库是专门用于存储和检索向量数据的数据库，它可以为 LLM 提供高效的存储和检索能力。 数据库向量支持：传统数据库通常不支持向量数据的存储和检索，数据库向量支持可以为传统数据库添加向量数据的存储和检索能力。 大模型框架、微调 (Fine Tuning)：针对大模型的开发。 大模型训练平台与工具 1.1向量数据库 Milvus Pinecone Weaviate Chroma Qdrant Vespa Vald Faiss ScaNN Vearch AquilaDB Marqo LanceDB Annoy NucliaDB DeepLake MongoDB 1.2数据库向量支持 pgvector Redis Vector Elastic SingleStoreDB Solr OpenSearch ClickHouse Rockset Cassandra Lucene Neo4j Kinetica Supabase Timescale 1.3大模型框架、微调 (Fine Tuning) OneFlow LMFlow LoRA Alpaca-LoRA PEFT ChatGLM-Efficient-Tuning LLaMA-Efficient-Tuning P-tuning v2 OpenLLM h2o-llmstudio xTuring finetuner YiVal 1.4大模型训练平台与工具 Pytorch BMtrain colossalAI Tensorflow PaddlePaddle MindSpore Deepspeed XGBoost Transformers Apache MXNet Ray 2.大模型 LLM 技术图谱（LLM Tech Map）的大模型部分主要包括以下几个方面： 备案上线的中国大模型：有牌照提供服务的大模型，需要注意的是大模型和相应的产品多半名称不同。 知名大模型：在全球范围内，已经发布了多款知名大模型，这些大模型在各个领域都取得了突破性的进展。 知名大模型应用：LLM 已经在多种应用场景中得到了应用，包括文本生成、机器翻译、问答、自然语言推理等。 2.1中国大模型 文心一言 云雀 GLM 紫东太初 百川 日日新 ABAB 大模型 书生通用大模型 混元大模型 2.2知名大模型 Llama 2 OpenLLaMA 百川 通义大模型 文心一言 StableLM MOSS Dolly BLOOM Falcon LLM ChatGLM PaLM 2 盘古 GPT-4 Stable Diffusion DALL·E 3 2.3 知名大模型应用 ChatGPT Claude Cursor Mochi Diffusion Midjourey DragGAN Bard Bing 3.AI Agent（LLM Agent） AI Agent是一种能够自主运作并完成特定任务的计算实体或程序。它能够通过传感器感知周围环境，并根据感知到的信息做出决策，然后通过执行器采取行动。LLM Agent 是指基于 LLM 技术构建的智能代理，它可以用于各种任务，比如让机器与 ChatGPT 交互，一层一层挖掘信息，自动化完成任务；"
+  },
+  {
+   "url": "https://developer.volcengine.com/articles/7389518871956291634",
+   "status": 200,
+   "text": "LLM技术全景图：技术人必备的技术指南，一张图带你掌握从基础设施到AI应用的全面梳理 - 文章 - 开发者社区 - 火山引擎 登录 注册 首页 AI 大模型体验中心 动手实验室 Agent 评测集 AI 案例广场 火山杯大赛 学习中心 社区 去发布 首页 AI 大模型体验中心 动手实验室 Agent 评测集 AI 案例广场 学习中心 社区 LLM技术全景图：技术人必备的技术指南，一张图带你掌握从基础设施到AI应用的全面梳理 汀丶人工智能 数据库 技术 LLM技术全景图：技术人必备的技术指南，一张图带你掌握从基础设施到AI应用的全面梳理 LLM 技术图谱（LLM Tech Map）是将 LLM 相关技术进行系统化和图形化的呈现，此图谱主要特点是“ 专注于技术人视角 ”，不求从 LLM 产业角度汇聚信息，而是希望让从事相关工作或是想了解 LLM 的技术人有一个快速感知。 LLM 技术图谱（LLM Tech Map）从基础设施、大模型、Agent、AI 编程、工具和平台，以及算力几个方面，为开发者整理了当前 LLM 中最为热门和硬核的技术领域以及相关的软件产品和开源项目。 核心价值：帮助技术人快速了解 LLM 的核心技术和关键方向。 1.基础设施 LLM 技术图谱（LLM Tech Map）的基础设施部分主要包括以下几个方面： 向量数据库：向量数据库是专门用于存储和检索向量数据的数据库，它可以为 LLM 提供高效的存储和检索能力。 数据库向量支持：传统数据库通常不支持向量数据的存储和检索，数据库向量支持可以为传统数据库添加向量数据的存储和检索能力。 大模型框架、微调 (Fine Tuning)：针对大模型的开发。 大模型训练平台与工具 1.1向量数据库 Milvus Pinecone Weaviate Chroma Qdrant Vespa Vald Faiss ScaNN Vearch AquilaDB Marqo LanceDB Annoy NucliaDB DeepLake MongoDB 1.2数据库向量支持 pgvector Redis Vector Elastic SingleStoreDB Solr OpenSearch ClickHouse Rockset Cassandra Lucene Neo4j Kinetica Supabase Timescale 1.3大模型框架、微调 (Fine Tuning) OneFlow LMFlow LoRA Alpaca-LoRA PEFT ChatGLM-Efficient-Tuning LLaMA-Efficient-Tuning P-tuning v2 OpenLLM h2o-llmstudio xTuring finetuner YiVal 1.4大模型训练平台与工具 Pytorch BMtrain colossalAI Tensorflow PaddlePaddle MindSpore Deepspeed XGBoost Transformers Apache MXNet Ray 2.大模型 LLM 技术图谱（LLM Tech Map）的大模型部分主要包括以下几个方面： 备案上线的中国大模型：有牌照提供服务的大模型，需要注意的是大模型和相应的产品多半名称不同。 知名大模型：在全球范围内，已经发布了多款知名大模型，这些大模型在各个领域都取得了突破性的进展。 知名大模型应用：LLM 已经在多种应用场景中得到了应用，包括文本生成、机器翻译、问答、自然语言推理等。 2.1中国大模型 文心一言 云雀 GLM 紫东太初 百川 日日新 ABAB 大模型 书生通用大模型 混元大模型 2.2知名大模型 Llama 2 OpenLLaMA 百川 通义大模型 文心一言 StableLM MOSS Dolly BLOOM Falcon LLM ChatGLM PaLM 2 盘古 GPT-4 Stable Diffusion DALL·E 3 2.3 知名大模型应用 ChatGPT Claude Cursor Mochi Diffusion Midjourey DragGAN Bard Bing 3.AI Agent（LLM Agent） AI Agent是一种能够自主运作并完成特定任务的计算实体或程序。它能够通过传感器感知周围环境，并根据感知到的信息做出决策，然后通过执行器采取行动。LLM Agent 是指基于 LLM 技术构建的智能代理，它可以用于各种任务，比如让机器与 ChatGPT 交互，一层一层挖掘信息，自动化完成任务；比如由机器人构成的虚拟小镇。 核心特点 自主性：AI Agent具有独立思考和行动的能力，能够在没有人类直接指导的情况下完成任务。 交互性：AI Agent能够与环境或其他Agent进行交互，这在游戏、对话系统、推荐系统等场景中尤为重要。 目的性：AI Agent设计有明确的目标或意图，其行为是为了实现这些目标。 适应性：AI Agent能够根据环境的变化调整自己的行为，以适应新的情境。 进化性：随着技术的发展，AI Agent的功能和智能水平也在不断提升。 技术特点 AI Agent与大模型的主要区别在于，大模型与人类之间的交互是基于prompt实现的，而AI Agent仅需给定一个目标，它就能够针对目标独立思考并做出行动。 AI Agent的核心驱动力是大模型，并在此基础上增加了规划（Planning）、记忆（Memory）和工具使用（Tool Use）三个关键组件。 类型从工作模式来看，AI Agent可以分为以下三种类型： 单Agent：侧重于执行单一任务或一系列相关任务，且不需要与其他智能体进行交互。 多Agent：涉及多个智能体之间的协作和交互，以完成更复杂的任务。 混合Agent（人机交互Agent）：结合了人类和智能体的交互，以实现更高效的任务执行。 Rivet JARVIS MetaGPT AutoGPT BabyAGI NexusGPT Generative Agents Voyager GPTeam GPT Researcher Amazon Bedrock Agents 4.AI 编程 AI编程是指利用计算机编程语言和技术来创建、训练和优化人工智能算法的过程。它涵盖了数据的收集、清洗、转换以及算法的选择和应用。AI编程是构建未来智能系统的关键，通过模拟人类智能的能力，使计算机能够执行类似于人类的决策和任务。编程语言如Python因其强大的数据处理库和简洁的语法，成为AI编程的常用工具。 codeium.vim Cursor GitHub Copilot Comate StableCode CodeGeeX TabbyML CodeArts Snap Code Llama CodeFuse 姜子牙 CodeShell 5.工具和平台 LLM 技术图谱（LLM Tech Map）的工具和平台部分主要包括以下几个方面： LLMOps：简单点说（大家当前在说的），就是“快速从大模型到应用”。 大模型聚合平台：汇聚大模型能力，提供服务。 开发工具：其它开发相关的 LLM 工具。 5.1 LLMOps BentoML"
+  }
+ ]
+}

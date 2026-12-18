@@ -1,0 +1,25 @@
+{
+ "id": "A16",
+ "query": "Yann LeCun published a paper that might end the LLM era（刚发论文可能终结 LLM 时代）。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D000",
+   "url": "https://jepasolved.com/",
+   "score": 99.581,
+   "excerpt": "d no paper, code, model weights or independent reproduction tied to the claim. This page records the evidence, links every source and shows when we last checked. We don’t judge the claim. Not yet, as far as the public record shows. On Dec 13, 2026, Junhan Sun claimed he had “completely solved JEPA”; since then, no paper, code or independent replication tied to it has appeared. Last checked 1 hr ago Last updated 2026-12-16 Current status On December 13, 2026, Junhan Sun, a PhD student at Zhejiang University, posted on X that he had “completely solved JEPA” and would open-source it. Since then, the “solved JEPA” claim, also searched as “JEPA solved”, has drawn wide attention, and the open_solved_jepa repository on GitHub appeared the next day. As of our latest check (checked 1 hr ago ), we found no paper, code or model weights tied to the claim, and no independent reproduction of it. This site is an independent tracker: it records what is public and does not judge the claim. Advertisement JEPA solved status board A claim has been made. No paper, code or weights tied to it have been published yet. Claim Made On Dec 13, 2026 ( 3 days ago ) @DavidSunok47 (Junhan Sun) posted: “I’ve completely solved JEPA. A new era—the multimodal era—is coming. I will open-source it.” The post does not link a paper, repo or demo. Original post on X LeCun's reply (👀) checked 1 hr ago Paper Not yet No "
+  },
+  {
+   "doc_id": "D014",
+   "url": "https://arxiv.org/abs/2509.14252",
+   "score": 79.975,
+   "excerpt": "[2509.14252] LLM-JEPA: Large Language Models Meet Joint Embedding Predictive Architectures Skip to main content Search Submit Donate Log in Search arXiv Press Enter to search · Advanced search --> Computer Science > Computation and Language arXiv:2509.14252 (cs) [Submitted on 11 Sep 2025 ( v1 ), last revised 7 Oct 2025 (this version, v2)] Title: LLM-JEPA: Large Language Models Meet Joint Embedding Predictive Architectures Authors: Hai Huang , Yann LeCun , Randall Balestriero View a PDF of the paper titled LLM-JEPA: Large Language Models Meet Joint Embedding Predictive Architectures, by Hai Huang and 2 other authors View PDF HTML (experimental) Abstract: Large Language Model (LLM) pretraining, finetuning, and evaluation rely on input-space reconstruction and generative capabilities. Yet, it has been observed in vision that embedding-space training objectives, e.g., with Joint Embedding Predictive Architectures (JEPAs), are far superior to their input-space counterpart. That mismatch in how training is achieved between language and vision opens up a natural question: {\\em can language training methods learn a few tricks from the vision ones?} The lack of JEPA-style LLM is a testimony of the challenge in designing such objectives for language. In this work, we propose a first step in that direction where we develop LLM-JEPA, a JEPA based solution for LLMs applicable both to finetu"
+  },
+  {
+   "doc_id": "D001",
+   "url": "https://github.com/vanwayplus/open_solved_jepa",
+   "score": 41.47,
+   "excerpt": " Name Last commit message Last commit date assets assets benchmarks benchmarks docs docs results results scripts scripts src src .gitignore .gitignore .nojekyll .nojekyll LICENSE LICENSE README.md README.md index.html index.html requirements.txt requirements.txt View all files Repository files navigation README MIT license More items open_solved_jepa Unofficial Reproduction & Empirical Audit of \"I Have Solved JEPA / Platonic INTACT\" (Zero-Template Centered CKA + Δz ) Important Unofficial Reproduction Disclaimer (非官方复现声明) : EN : This repository is NOT the original author's official code release and is unaffiliated with Junhan Sun ( @DavidSunok47 on X ). Following the viral Dec 13, 2026 X post ( \"I have completely solved JEPA. A new era—the multimodal era—is coming. I will open-source it.\" — see @DavidSunok47 and quote thread @HaoZhang623 ), for which official code/paper have not yet been published, this repository is strictly an independent community reproduction and stress-test version built with zero hand-written antonym templates on top of the author's prior open-source SADL / INTACT-JEPA primitives. 中文 ：本仓库 不是原作者官方开源版本 ，仅为 第三方独立复现与压力测试版本 。针对 X 热帖（ @DavidSunok47 与转述帖 @HaoZhang623 ），因官方尚未发布论文与代码，本项目基于作者过往开源的 SADL / INTACT-JEPA 组件与 零手写模板的纯居中 CKA + Cosine 物理位移 $\\Delta z$ 对齐 进行端到端重建与实测审计。 Contents / 目录 Spec-by-Spec Replication Table ( Leaked Original vs. Our V0 Reproduction ) Sta"
+  }
+ ]
+}

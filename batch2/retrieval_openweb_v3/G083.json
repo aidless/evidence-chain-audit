@@ -1,0 +1,51 @@
+{
+ "id": "G083",
+ "query": "anthropics/knowledge-work-plugins 是开源项目，Apache 2.0 协议。",
+ "engine": "keenable",
+ "retrieved_at": "2026-12-17T18:08:31+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GitHub - anthropics/knowledge-work-plugins: Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork",
+   "url": "https://github.com/anthropics/knowledge-work-plugins",
+   "snippet": "## Repository - Public, Apache License 2.0 - Stars: 37,585 · Watchers: 237 · Forks: 4,191 - Default branch: main · Releases: 0 · Tags: 0 - Created: 2026-01-23 # Knowledge Work Plugins Plugins that turn Claude into a specialist for your role, team, and company. Built for [Claude Cowork](https://claud"
+  },
+  {
+   "title": "knowledge-work-plugins/LICENSE at main · anthropics/knowledge-work-plugins",
+   "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/LICENSE",
+   "snippet": "Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION 1. Definitions. \"License\" shall mean the terms and conditions for use, reproduction, and distribution as defined by Sections 1 through 9 of this document. [...] Licen"
+  },
+  {
+   "title": "Anthropic 开源岗位插件集 — Frontier Now",
+   "url": "https://frontiernow.dev/zh/github/knowledge-work-plugins",
+   "snippet": "knowledge-work-plugins 是 Anthropic 开源的岗位插件集，适合用 Claude Cowork 的销售、客服、法务等团队。 ## 项目资料 GitHub Ecosystem [仓库地址github.com/anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) - **许可证** Apache-2.0 - **主语言** Python - **星标** 30,876 - **核查时间** 2026-10-21 [...] 听。knowledge-"
+  },
+  {
+   "title": "knowledge-work-plugins/legal/LICENSE at main · anthropics/knowledge-work-plugins",
+   "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/legal/LICENSE",
+   "snippet": "Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION 1. Definitions. \"License\" shall mean the terms and conditions for use, reproduction, and distribution as defined by Sections 1 through 9 of this document. [...] Licen"
+  },
+  {
+   "title": "knowledge-work-plugins/LICENSE at 7b2ea8ea53095665fc1dae68602bf64a57faffab · anthropics/knowledge-work-plugins",
+   "url": "https://github.com/anthropics/knowledge-work-plugins/blob/7b2ea8ea53095665fc1dae68602bf64a57faffab/LICENSE",
+   "snippet": "LICENSE Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ [...] \"License\" shall mean the terms and conditions for use, reproduction, and distribution as defined by Sections 1 through 9 of this document."
+  },
+  {
+   "title": "knowledge-work-plugins 实战指南：开源工具与工程实践环境搭建与避坑 - 周若琳博客",
+   "url": "https://zhouruolin.cn/archives/anthropics-knowledge-work-plugins-bu-shu-yu-shi-yong-zhi-nan",
+   "snippet": "> **一句话结论**：`anthropics/knowledge-work-plugins` 是 anthropics 维护的开源工具与工程实践项目，GitHub 上 37306 Stars，主语言 Python，Apache-2.0 许可。本文按真实 README 整理部署路径，不堆砌空话。仓库：[anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) ## 一、这个项目是做什么的 knowledge-work-plugins 是 anthropics 开源的项目，当前"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/anthropics/knowledge-work-plugins",
+   "status": 200,
+   "text": "GitHub - anthropics/knowledge-work-plugins: Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} anthropics knowledge-work-plugins Repository navigation Code Issues 108 ( 108 ) Pull requests 93 ( 93 ) Actions Projects Security and quality Insights More items knowledge-work-plugins Public Notifications You must be signed in to change notification settings Fork 4.3k ( 4.3k ) Star 38.3k ( 38.3k ) You must be signed in to star a repository About Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork Resources Readme Apache-2.0 license Activity Custom properties Stars 38.3k stars Watchers 247 watching Forks 4.3k forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 1,162 Commits 1,162 Commits Folders and files Name Name Last commit message Last commit date .claude-plugin .claude-plugin .github .github bio-research bio-research cowork-plugin-management cowork-plugin-management customer-support customer-support data data design design engineering engineering enterprise-search enterprise-search finance finance human-resources human-resources legal legal marketing marketing o"
+  },
+  {
+   "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/LICENSE",
+   "status": 200,
+   "text": "knowledge-work-plugins/LICENSE at main · anthropics/knowledge-work-plugins · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} anthropics knowledge-work-plugins Repository navigation Code Issues 108 ( 108 ) Pull requests 93 ( 93 ) Actions Projects Security and quality Insights More items Files Expand file tree main Breadcrumbs knowledge-work-plugins / LICENSE Copy path Blame More file actions Blame More file actions Latest commit History History History 212 lines (175 loc) · 11.3 KB main Breadcrumbs knowledge-work-plugins / LICENSE Copy path Top File metadata and controls Code Blame 212 lines (175 loc) · 11.3 KB Raw Copy raw file Download raw file Open symbols panel Edit and raw actions 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 111 112 113 114 115 116 117 118 119 120 121 122 123 124 125 126 127 128 129 130 131 132 133 134 135 136 137 138 139 140 141 142 143 144 145 146 147 148 149 150 151 152 153 154 155 156 157 158 159 160 161 162 163 164 165 166 167 168 169 170 171 172"
+  }
+ ]
+}

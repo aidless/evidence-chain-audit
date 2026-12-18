@@ -1,0 +1,25 @@
+{
+ "id": "G113",
+ "query": "公众可以像斯坦福学生一样免费获得这门课的完整体验（录像、练习、助教支持与学分）。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D001",
+   "url": "https://github.com/KKKKhazix/khazix-skills",
+   "score": 13.048,
+   "excerpt": "后，Agent 用我的口吻和节奏写公众号长文 公众号文章 📦 安装方式 在 Claude Code、Codex 等支持 Agent Skills 的工具里，直接说： 帮我安装这个 skill：https://github.com/KKKKhazix/khazix-skills/tree/main/<skill-name> 把 <skill-name> 换成你想装的那个，比如 agent-cast 、 leader 、 neat-freak 。Agent 会自己 clone 到对应目录，不用你操心路径。 装的时候把整个 Skill 文件夹一起放进去，别只复制单个 SKILL.md ——里面还带着配套脚本和参考资料，光看文字干不了活。另外，扫硬盘、联网调研、生成文件这些能力都需要 Agent 有读写文件和上网权限，纯网页聊天框用不了；具体用哪个模型或搜索工具都行，不挑厂商。 手动安装就把整个目录放进 Agent 读取的 skills 目录： 工具 所有项目可用 只在某个项目里用 Claude Code ~/.claude/skills/<skill-name>/ .claude/skills/<skill-name>/ Codex、Gemini CLI、GitHub Copilot 等 ~/.agents/skills/<skill-name>/ .agents/skills/<skill-name>/ 也可以把全部七个 Skill 当成一个插件装，以后跟着版本更新。Claude Code 里输入： /plugin marketplace add KKKKhazix/khazix-skills /plugin install khazix-skills@khazix-skills 更新：在 /plugin 的 Installed 里选 khazix-skills 点 Update now，或在终端运行 claude plugin update khazix-skills@khazix-skills 。第三方插件目录默认不自动更新，想省心就在 /plugin 的 Marketplaces 里选 khazix-skills，打开 Enable auto-update。 Codex 在终端运行： codex plugin marketplace add KKKKhazix/khazix-skills codex plugin add khazix-skills@khazix-skills 更新： codex plugin marketplace upgrade khazix-skills 。 插件装出来的 Skill 会带 khazix-skills: 前缀（比如 khazix-skills:leader ）。插件和手动复制选一种就行，别两边都装，免得列表里出现两份一样的。 想直接下压缩包或看历史版本，去 Releases 。有些第三方市场同步慢，或者会漏掉里面的脚本和资料，完整版都以这个仓库和 Release 为准。 顺带说一句，以前老教程里提过的 skill-manage ／自演进管理器三件套不在这里分发，现在维护的就是下面这七个。 ✨ Skills 🎭 agent-cast（多模型协作） \"别让一个模型自己写、自己审、自己拍板。需要时叫另一个模型过来配合"
+  },
+  {
+   "doc_id": "D036",
+   "url": "https://github.com/gyf2026/zhao-yang-mao",
+   "score": 12.644,
+   "excerpt": "st be signed in to star a repository About 找羊毛 · 通用 Agent 技能（WorkBuddy / Claude Code / 任意支持 skills 的客户端）：帮你把想要的东西买到最佳优惠，全网比价、核对历史低价、算清券后到手价，顺带捞银行立减金、话费红包、免费试用、AI 免费额度。全程只读不下单，同款只推一次。 Topics agent-skill claude-skill deal-hunter deals python scraping smzdm workbuddy-skill Resources Readme MIT license Activity Stars 58 stars Watchers 0 watching Forks 2 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 33 Commits 33 Commits Folders and files Name Name Last commit message Last commit date assets assets references references scripts scripts .gitignore .gitignore LICENSE LICENSE README.md README.md SKILL.md SKILL.md View all files Repository files navigation README MIT license More items 找羊毛 让你想买的东西，拿到此刻最好的价。 通用 Agent 技能 · WorkBuddy / Claude Code / 任意客户端 · 全程只读 · 同款只推一次 它是干什么的 一句话： 你想买什么，它就去把这东西当下的最佳优惠找出来；你想白拿什么，它就去把能领的都翻一遍。 注意「最佳优惠」这四个字。 这件事的核心不是抓错价 ——错价一年遇不上几回，遇上还常被砍单。真正天天有用的是：同一款东西，今天是不是比上个月便宜、是不是全网最低、券叠完还能不能再低一点。 正常商品 + 真优惠，才是绝大多数好价的样子。 传统比价是「你搜一次，它答一次」，搜完就完了。这个技能不一样：它记住你的关注清单（动态血糖仪、某款奶粉、某档显卡），反复扫、自动去重、只挑真正划算的送上来—— 推过的同一个东西不会再推第二遍，除非这次真的更便宜 。 主要作用 作用 具体做什么 典型例子 找最佳优惠 全网比价、核对历史价格、算清券后到手价，确认\"这一单是不是此刻最优\" 你看中的扫地机器人，比上个月低 620，是这个型号近半年最低 薅羊毛 银行立减金、话费充值、红包抽奖、免费领 建行每周三 60-20 银联券、2.8 元充 10 元话费 盯 AI 免费额度 各家 API 试用额度、免费模型、学生优惠 某家新模型送 5 亿 token、Gemini 学生套餐免费一年 定点守候 按你的关注清单逐品类搜，到价就报 你只想盯动态血糖仪，它就只报这个 错价当然也抓 （标价少一位数、原价现价严重脱节那种），但它只是\"最佳优惠\"里最罕见"
+  },
+  {
+   "doc_id": "D025",
+   "url": "https://github.com/yisubox/gamge",
+   "score": 11.455,
+   "excerpt": "d to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} yisubox gamge Repository navigation Code Issues 1 ( 1 ) Pull requests Actions Projects Security and quality Insights More items gamge Public Notifications You must be signed in to change notification settings Fork 173 ( 173 ) Star 2.9k ( 2.9k ) You must be signed in to star a repository About 黄油网址整理 Resources Readme Activity Stars 2.9k stars Watchers 6 watching Forks 173 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 3 Commits 3 Commits Folders and files Name Name Last commit message Last commit date README.md README.md View all files Repository files navigation README More items 黄油免费网址分享 名称 网站 简介 91绅士资源 https://91xiazai.xyz/ 免费 南+ 免空资源区 https://snow-plus.net/thread.php?fid-6.html 论坛性质 ACGCBK - ACGBUSTER https://www.acgcbk.com/https://www.acgcbk11.vip/ 积分下载 ACG嘤嘤怪 https://acgyyg.ru 免费 失落小站 - galgame资源站 https://www.shinnku.com 免费 量子ACG https://lzacg.org 免费 我的Galgame资源发布站 - 忧郁的loli_忧郁的弟弟 https://www.ttloli.com 免费 ACG资源网 - 带你探索不一样的世界 https://www.acgnzy.com 免费 奇奇资源 https://cenyou.net 免费 小鳥遊暁の会员制餐厅 https://t-satoru.top 免费 ACG资源网 - 带你探索不一样的世界 https://www.acgnzy.com 免费 小鳥遊曉の幻想鄉 https://pan.t-satoru.top/ode5/Galgames 免费 青桔网 h"
+  }
+ ]
+}

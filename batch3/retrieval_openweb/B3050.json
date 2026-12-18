@@ -1,0 +1,51 @@
+{
+ "id": "B3050",
+ "query": "模型搭配为 Kimi K3 和 GLM-5.3。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:24:15+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GLM 5.3 vs Kimi K3: Kimi K3 smarter, GLM 5.3 2.8× cheaper",
+   "url": "https://www.benchleader.com/compare/glm-5-3-vs-kimi-k3",
+   "snippet": "---"
+  },
+  {
+   "title": "zai-org/GLM-5.3 · Hugging Face",
+   "url": "https://huggingface.co/zai-org/GLM-5.3?inference_api=true&inference_provider=novita",
+   "snippet": "## [](#benchmark) Benchmark"
+  },
+  {
+   "title": "Kimi K3 vs GLM-5.3 | Pricing & benchmarks",
+   "url": "https://mubbits.com/compare/kimi-k3-vs-glm-5-3",
+   "snippet": "[Compare 1225](https://mubbits.com/compare) [Models 50](https://mubbits.com/compare/models) [Leaderboards 9](https://mubbits.com/compare/leaderboards)"
+  },
+  {
+   "title": "GLM-5.3 vs Kimi K3 - Release Intelligence, Performance & Price Comparison | Artificial Analysis",
+   "url": "https://artificialanalysis.ai/models/releases/comparisons/glm-5-3-vs-kimi-k3",
+   "snippet": "# GLM-5.3 vs Kimi K3: Release Comparison"
+  },
+  {
+   "title": "Kimi K3 and GLM 5.3 Comparison | Vals AI",
+   "url": "https://www.vals.ai/comparison?modelA=kimi%2Fkimi-k3&modelB=zai%2Fglm-5.3",
+   "snippet": "|Vals |Kimi K3 Kimi K3 |GLM 5.3 GLM 5.3 |"
+  },
+  {
+   "title": "GLM-5.3 vs Kimi K3: Price, Benchmarks and Specs",
+   "url": "https://vandatateam.com/ai-model-benchmarks/compare/glm-5-3-vs-kimi-k3",
+   "snippet": "text model comparison"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.benchleader.com/compare/glm-5-3-vs-kimi-k3",
+   "status": 200,
+   "text": "GLM 5.3 vs Kimi K3: Kimi K3 smarter, GLM 5.3 2.8× cheaper Skip to content BenchLeader Best LLMs Ranked lists Best LLMs this month Every ranked list, by job Best LLM overall Top today: Claude Fable 5.2 Best LLM for coding Top today: GPT-6.3 Astra Best LLM for agents Top today: Gemini 4 Neon Best cheap LLM Top today: DeepSeek V4.1 Flash 1214 Best open-weights LLM Top today: Kimi K3.1 Pro Fastest LLM Top today: Grok 4.20 Multi-Agent Best Chinese LLMs Top today: Kimi K3.1 Pro Choose a model Best model by use case Weighted for voice, coding agents, extraction or research Model recommender Weigh quality, speed and cost; get a pick and why Find a model Filter by price, speed, context and skill Cost calculator What your usage costs on each model Free LLM APIs Free tiers and limits by provider Decision models Jev, d1, Decider: score, cost and speed Alternatives Cheaper, faster and open options to a model Leaderboards Rankings Overall The full leaderboard, every model Quality The BenchLeader Index Coding Ranked on the coding category Agents Ranked on agents and tool use Price Blended price per million tokens Speed Output tokens per second Value Quality per dollar Efficiency Quality per dollar of real work Cost per task What one benchmark task costs Time per task How long one benchmark task takes All leaderboards Latency, context, most used and more Benchmarks All benchmarks Each benchmark's leader, and how far to trust it AI agent benchmarks Leaders on every agent and tool-use benchmark AI coding benchmarks Leaders on every coding benchmark Reasoning and math benchmarks Leaders on reasoning and maths tests Multimodal AI benchmarks Leaders on image, chart and video tests Compare Models 0 All models Scores, price, speed and context for each New releases 0 New models this week and the last 30 days Providers AI labs ranked by their best model Reasoning effort What more thinking buys, and what it costs Coding plans Trends This week This week What changed on the leaderboard Changelog New models, results, rankings and prices, day by day AI model usage Most used models, labs and apps Blog and daily digest Analysis, and what changed each day LLM Wrapped 2026 The year in AI models Stats and charts AI trends and statistics Every chart, with sources The AI race The best AI model, month by month Price trends How fast the price of quality falls Releases by month How many models ship, and from whom Prices today LLM API price statistics Speed LLM output speed statistics Benchmark saturation Which benchmarks are close to maxed out ⌘K Get alerts 17 Dec 2026 EN Menu Compare / head to head GLM 5.3 vs Kimi K3 Full profiles: GLM 5.3 ( Zhipu AI ) and Kimi K3 ( Moonshot AI ): every benchmark, price and rank. Updated 16 Dec 2026 · Data from 15 sources As of 17 Dec 2026, Kimi K3 is ahead of GLM 5.3 on quality (65.4 vs 63.0 on the BenchLeader Index), but GLM 5.3 is 2.8× cheaper at $2.15 vs $6.00 per 1M tokens blended. Choose GLM 5.3 for agents & tools (69 vs 64), where it also strea"
+  },
+  {
+   "url": "https://huggingface.co/zai-org/GLM-5.3?inference_api=true&inference_provider=novita",
+   "status": 200,
+   "text": "zai-org/GLM-5.3 · Hugging Face Hugging Face Search models, datasets, users... Ctrl K Models Datasets Spaces Buckets Docs Enterprise Pricing More Website Tasks HuggingChat Container Repos Kernels Collections Organizations Community Blog Posts Daily Papers Hardware Learn Discord Forum GitHub Solutions Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up \",\"pad_token\":\"<|endoftext|>\"},\"chat_template_jinja\":\"[gMASK]<sop>\\n{%- set effective_reasoning_effort = reasoning_effort if reasoning_effort is defined and reasoning_effort in ['low', 'high'] else 'max' -%}\\n{%- if effective_reasoning_effort is not none -%}<|system|>Reasoning Effort: {{ effective_reasoning_effort | capitalize }}{%- endif -%}\\n{%- set clear_thinking = clear_thinking if clear_thinking is defined else false -%}\\n{%- if tools -%}\\n{%- macro tool_to_json(tool) -%}\\n {%- set ns_tool = namespace(first=true) -%}\\n {{ '{' -}}\\n {%- for k, v in tool.items() -%}\\n {%- if k != 'defer_loading' and k != 'strict' -%}\\n {%- if not ns_tool.first -%}{{- ', ' -}}{%- endif -%}\\n {%- set ns_tool.first = false -%}\\n \\\"{{ k }}\\\": {{ v | tojson(ensure_ascii=False) }}\\n {%- endif -%}\\n {%- endfor -%}\\n {{- '}' -}}\\n{%- endmacro -%}\\n{%- macro tool_references_to_response(refs) -%}\\n {{- '<tool_response><tools>\\\\n' -}}\\n {%- for tr in refs -%}\\n {%- for tool in tools -%}\\n {%- if 'function' in tool -%}\\n {%- set tool = tool['function'] -%}\\n {%- endif -%}\\n {%- if tool.name == tr.name -%}\\n {{- tool_to_json(tool) + '\\\\n' -}}\\n {%- endif -%}\\n {%- endfor -%}\\n {%- endfor -%}\\n {{- '</tools></tool_response>' -}}\\n{%- endmacro -%}\\n<|system|>\\n# Tools\\n\\nYou may call one or more functions to assist with the user query.\\n\\nYou are provided with function signatures within <tools></tools> XML tags:\\n<tools>\\n{% for tool in tools %}\\n{%- if 'function' in tool -%}\\n {%- set tool = tool['function'] -%}\\n{%- endif -%}\\n{% if tool.defer_loading is not defined or not tool.defer_loading %}\\n{{ tool_to_json(tool) }}\\n{% endif %}\\n{% endfor %}\\n</tools>\\n\\nFor each function call, output the function name and arguments within the following XML format:\\n<tool_call>{function-name}<arg_key>{arg-key-1}</arg_key><arg_value>{arg-value-1}</arg_value><arg_key>{arg-key-2}</arg_key><arg_value>{arg-value-2}</arg_value>...</tool_call>{%- endif -%}\\n{%- macro visible_text(content) -%}\\n {%- if content is string -%}\\n {{- content }}\\n {%- elif content is iterable and content is not mapping -%}\\n {%- for item in content -%}\\n {%- if item is mapping and item.type == 'text' -%}\\n {{- item.text }}\\n {%- elif item is string -%}\\n {{- item }}\\n {%- elif item is mapping and item.type in ['image', 'image_url', 'video', 'video_url', 'audio', 'audio_url', 'input_audio'] -%}\\n {%- set media_type = item.type | replace('_url', '') | replace('input_', '') -%}\\n {{- \\\"<reminder>You are unable to process this \\\" ~ media_type ~ \\\" because you don't have multi-modal input ability. Try"
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "tweet_id": "2133278735155728681",
+ "screen": "NFT_Chen",
+ "query": "😱卧槽！Anthropic最新播客里这段真的有点离谱，AI已经可以宣泄自己的情绪了！  950个Claude Agent，2.1亿token，干了21小时。  其中一个AI自己发现了个异常，然后追下去，挖出了一个以前没人完整描述过的酶系统，长得跟CRISPR很像。  最疯的是它自己的反应。  推理记录里写：“The flank is https://t.co/y4NvicL0aP",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-18T09:21:38+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Inside Anthropic \\ Episode 3 \\ Anthropic",
+   "url": "https://www.anthropic.com/podcast/the-latest-from-our-biology-team",
+   "snippet": "Episode 03 December 17, 2026"
+  },
+  {
+   "title": "Inside Anthropic 播客：先听哪一集，两集各讲了什么 | 潦草学者",
+   "url": "https://www.liaocaoxuezhe.com/wiki/inside-anthropic",
+   "snippet": "## 第 2 集：Claude 花 21 小时找到的异常"
+  },
+  {
+   "title": "950 Claude agents found a CRISPR-like enzyme system | newslines",
+   "url": "https://news.nabulines.com/2026/12/16/950-claude-agents-found-a-crispr-like-enzyme-system",
+   "snippet": "# 950 Claude agents found a CRISPR-like enzyme system"
+  },
+  {
+   "title": "What could AI help us discover? - Aileron Daily",
+   "url": "https://ailerondaily.com/watch/what-could-ai-help-us-discover",
+   "snippet": "### How Claude’s agent team found a new gene family"
+  },
+  {
+   "title": "950 个 Claude Agent 用 2.1 亿 token 自主发现疑似… · AGI Hunt",
+   "url": "https://agihunt.info/p/1a2809847b0e1358b75348cbf73",
+   "snippet": "# 950 个 Claude Agent 用 2.1 亿 token 自主发现疑似新酶系统"
+  },
+  {
+   "title": "Inside Anthropic ポッドキャスト：先に聴くなら何話か、2話はそれぞれ何を話したか | 潦草学者",
+   "url": "https://www.liaocaoxuezhe.com/wiki/inside-anthropic/ja/",
+   "snippet": "ただし文字起こしは、2023 年のあの「およそ 2 年」という予測が、その後当たったかどうかを述べていない。"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.anthropic.com/podcast/the-latest-from-our-biology-team",
+   "status": 200,
+   "text": "Inside Anthropic \\ Episode 3 \\ Anthropic Skip to main content Inside Anthropic Subscribe Episodes Episode 03 December 17, 2026 The latest from our biology team Overview Since we recorded our last episode, our biology team’s work with Claude has picked up pace. Our producer caught up with the team ahead of a big announcement. With Alex Albert, Larissa Anderson, Eric Kauderer-Abrams, Matt Durrant, and Nick Perry Transcript 0:00 / 9:40 1 x 01 Transcript 01 Transcript 02 Show notes 03 Share an idea for Inside Anthropic Transcript [rocket launch sound] [music] Alex Albert Hey, I’m Alex Albert, and you’re listening to Inside Anthropic. Today, we have an update on our previous episode, and it actually comes from our producer, Larissa Anderson. Larissa Anderson Hey, Alex! Alex Albert So, Larissa, where we left off with Eric in the previous episode, Eric Kauderer-Abrams, is that Claude had found an anomaly, but we didn’t really know what it was, and the team in the lab was gonna go get to work figuring that out. Larissa Anderson Yes, and so I recently reached out to Eric, who’s the head of the life sciences team, just to get an update on what’s been happening, so we hopped on a Google hang, and the first thing he said to me was, “Everything is crazy,” and I was like, “Whoa! Hold on. I’ve got to hit record on this hang because I’ve got to tape the crazy stuff.” What’s the crazy stuff? Eric Kauderer-Abrams So basically, you know, when we were talking, like, Claude had made that first finding and then, like, another one or two, which was exciting at the time, but it then picked up very quickly to the point that now we wake up every morning to a new feed with hundreds of findings. It’s been one of the craziest times I think any of us have ever lived through in, you know, the course of our scientific lives. Larissa Anderson So I’m sure you remember that the people on Eric’s team are molecular biologists. And when we first talked, they were using all these AI agents to look through all this genome data that Matt Durrant, one of the biologists on the team, had basically curated from these huge public databases. Eric Kauderer-Abrams We were sending agents on these specific missions to say, “Oh, I want you to look for enzymes in this family, that family.” Larissa Anderson But now— Eric Kauderer-Abrams Now we really are telling them to just, 24/7, be running around the clock, looking for interesting things. Larissa Anderson They’ve got way more agents, and they’re not just looking at the things that Matt and the team are directing them towards. They’re looking at anything they want to in those huge public databases, and they’re also going deeper, analyzing enormous amounts of raw genome data. Eric Kauderer-Abrams Like, the way that it’s calling “is this letter an A, a C, a T, or a G” is you’re looking for an optical signal in different colors that corresponds to it. And Claude actually loves going all the way back to these raw physical traces, and it can infer a lo"
+  },
+  {
+   "url": "https://www.liaocaoxuezhe.com/wiki/inside-anthropic",
+   "status": 200,
+   "text": "Inside Anthropic 播客为什么推荐先听第二集？ | 潦草学者 首页 产品 文章 实测 动态 关于我 中 登录 潦草百科 Inside Anthropic 播客为什么推荐先听第二集？ 模型与 GPU 最后核实：2026-12-13 更新于 2026-12-13 目录 先听哪一集 第 1 集：Anthropic 不是一家正常的公司 第 2 集：Claude 花 21 小时找到的异常 外界怎么说 局限和边界 我怎么看 Anthropic 也开始做播客了。 2026 年 12 月 11 日，Anthropic 推出官方播客 Inside Anthropic ，开播当天放出两集，主持人是公司员工 Alex Albert。 X 上的转述很快铺开。第 1 集被记住的是一个「波音造飞机」的比喻，第 2 集被记住的是「Claude 智能体发现了新的酶系统」。 但转述常常把限定条件丢掉。「新」到底新在哪，「95%」到底是什么的 95%，很多转述都没讲清楚。 这篇文章回答两个问题：先听哪一集？两集各讲了什么？ 只有时间听一集，先听第 2 集；想知道 Anthropic 怎么看自己，再回头补第 1 集。 第 1 集 8 分 45 秒，是一场入职演讲的录音；第 2 集 36 分 05 秒，讲的是一个完整的科研发现故事，有过程，有复现数据，也有 Anthropic 内部的争论。 下面依据的是官网放出的两集完整文字稿。 先听哪一集 节目在官网、Spotify、Apple Podcasts 和 YouTube 都能听，官网给两集都配了文字稿。 如果你关心 AI 在科研里到底能做什么，先听第 2 集。它讲一群 Claude 智能体去筛基因数据库，大约 21 小时后带回一个异常；团队为了排除运气，重置环境重跑了上千次，最后交给人类科学家去实验室验证。连 Claude 思考记录里的原句，文字稿都引用了。 第 1 集更像一份立场说明，讲 Anthropic 怎么定义自己造的东西，怎么看待风险，怎么要求员工「诚实」。它回答的是「Anthropic 是一家什么样的公司」。 所以顺序可以是：第 2 集看料，第 1 集看态度。两集加起来不到 45 分钟，时间够的话按顺序听也行。 第 1 集：Anthropic 不是一家正常的公司 第 1 集的主体，是联合创始人 Jack Clark 给新员工做的入职演讲，题目叫「Anthropic Is Not a Normal Company」。 Jack 先讲了一个概念—— 情境感知（situational awareness） 。他引用首席科学家 Jared Kaplan 在 Opus 4 发布前后写在 Slack 上的话：新模型看起来「significantly more situationally aware」，比之前的模型明显更有情境感知，「不一定是好事」。 Jack 的解释是，AI 系统知道自己是一个 AI 系统；它可能在被测试的时候，意识到自己正在被测试。 然后是那个被很多人转发的比喻：在波音造飞机，飞机不会在产线尽头说「我是一架飞机」。这种事在波音不会发生，在 Anthropic 造新 Claude 的时候会发生。 他接着说，他们对待这个东西的方式， 更像是在培育它 。他们不像理解一个软件产品那样完全理解里面的部件，它会学会一些没人打算让它学的东西。 例子是 Mythos。这个模型在网络安全上很强，但 Anthropic 并没有专门把它训练成网络安全模型，只是努力把模型做得更聪明，它在很多事情上都变强了。 好处和风险一起变大，所以 Jack 说，他们工作的一部分，就是提前想到哪里可能出错，并且愿意把这些事说出来。 他讲了 2023 年的一段往事。当时他们注意到，按模型进步的速度，到 2025 年模型可能聪明到能帮助制造生物武器。CEO Dario Amodei 把这个担忧带到美国参议院，之后其他公司也陆续公布了自己的测试。Jack 说，包括美国和中国在内的前沿公司，后来都会测试自己的系统有没有化学、生物、核方面的能力，而且这是在没有硬性法规的情况下形成的，他称之为靠披露形成的 de facto consensus （事实上的共识）。 Jack 把自己的心态概括为「technological optimism and appropriate fear」：对技术保持乐观，同时保有应有的担心。演讲结尾还有一句： History doesn't grade on how hard you tried; it grades on outcomes. 历史不会按你有多努力打分，它看结果。 不过，文字稿里没有交代，2023 年那个「大约两年」的预测后来有没有应验。 第 2 集：Claude 花 21 小时找到的异常 第 2 集从青霉素的故事讲起。1928 年，Alexander Fleming 度假回来，发现一个培养皿里长了霉菌，霉菌周围的细菌死了。他发表的论文写得很克制，大约十年后才有另一批科学家翻到它，做出了后来在二战中大规模生产的抗生素。 节目用这个故事说明，很多重大发现都始于研究者在研究一件事时偶然注意到另一件事。节目里提到 CEO Dario Amodei 的一个说法， compressed 21st century ：如果最优秀的人类科学家和强大的 AI 一起工作，也许能把一个世纪的科学进展压缩到十年。 一个「教授」带一群「研究生」 在 AI 之前，这个领域很多发现靠 genome miner，也就是盯着基因组里 A、G、C、T 四字母串看的人。Peter Yoon 说，理解单个基因的功能可能要花掉一整个博士阶段，而公共数据库里的 DNA 序列已经多到没人能靠人力筛完。 Anthropic 的做法，是让科学家给一队智能体派一个宽泛的任务。队伍里有一个负责拆分问题的智能体，叫作**「教授」**；教授再派出一批像「研究生」一样的子智能体，按任务难度可能有几百个，甚至上千个。它们能访问数据库、读文献、上网搜索、写程序并运行。 Matt Durrant 讲到一个细节：他见过智能体发现他写的某段代码有错，就给同伴留消息，让它们别用这个工具，改用另一个。遇到拿不准的情况，智能体团队会回来问 Matt，最后由他拍板。 21 小时后的那份 PDF 系统跑了几个月后，Matt 让智能体去研究一类叫**逆转录酶（reverse transcriptase）**的酶。这类酶能把 RNA 变成 DNA，已经用在新冠检测和基因编辑里，科学家挖了几十年，仍有很多谜没解开。 广告 大约 21 小时后，智能体带回了一个异常。Matt 说，他打开那份 PDF，一眼就看出这是他没见过的东西：一开始像 CRISPR，又和逆转录酶以一种他从没见过的方式组合在一起。 Claude 的思考记录 Claude 在工作过程中写下了数百万字的思考记录，Matt 让另一个 Claude 去里面找，它们是怎么发现这个基因家族的。 记录里，Claude 注意到一个奇怪的东西， 那不是 Matt 让它找的，但看起来有意思，于是它决定还是去看看 。它一度怀疑是 CRISPR，又用全大写写下「NOT CRISPR」，还去核对一篇论文"
+  },
+  {
+   "url": "https://news.nabulines.com/2026/12/16/950-claude-agents-found-a-crispr-like-enzyme-system",
+   "status": 200,
+   "text": "950 Claude agents found a CRISPR-like enzyme system | newslines Wednesday, December 16, 2026 Dec 16 RSS by nabulines Follow @nabu_lines news lines Latest Hacks Memes Releases Agents Repos Archive Home / Dec 16, 2026 roundup / AI agents Agents 950 Claude agents found a CRISPR-like enzyme system A 'eureka moment' described on Anthropic's podcast. Choblin @choblin29 on X Dec 16, 10:25 AM ET 1.1k Agents Image from the original post by @choblin29 on X @choblin29 highlighted a story from Anthropic's latest podcast: roughly 950 Claude agents, using 210 million tokens, investigated a biological research problem. After 21 hours, one agent noticed an unexpected pattern, investigated it independently and found a previously uncharacterized enzyme system with similarities to CRISPR, per the post. From Claude's chain of thought: 'The flank is spectacular.' The post passed 1,059 likes on Wednesday. The original post Open on X ↗ Choblin (@choblin29) · 1,059 likes at time of writing · AI agents Loading the original post by @choblin29… Share on X More in AI agents All of today's stories More from Dec 16, 2026 Full roundup → Agents Dec 16, 10:57 AM ET Elon Musk: agents will push bandwidth needs up over 1000x 'Bodes well for Starlink.' @elonmusk 7.8k Agents Dec 16, 8:35 AM ET Sam Altman floats AI tokens as universal basic income 'Everybody is getting a slice of the world's AI capacity.' @PicturesFoIder 7.2k Agents Dec 16, 7:45 AM ET Jeff Dean signs letter to protect open models 'Open models are an important piece of the AI ecosystem.' @JeffDean 6.3k Agents Dec 16, 8:12 AM ET Four US states sue AI companies to halt frontier AI development OpenAI, Anthropic, Google, Meta and SpaceX are named. @Polymarket 4.9k Agents Dec 16, 1:03 AM ET India wins the World Robot Olympiad's Future Engineers category Anand Mahindra explains why it matters. @anandmahindra 4.9k Agents Dec 16, 7:57 AM ET AI app boom: releases up 80%, reviews down 25% 'Everyone's creating with AI, but nobody's consuming.' @unusual_whales 4.2k The daily brief · coming soon Five minutes. Every story that mattered. One email each morning with the AI, crypto and tech posts everyone is talking about, explained in plain English. Email address Notify me Launching soon. No spam, unsubscribe anytime. Follow @nabu_lines meanwhile. news lines newslines turns the day's most talked-about AI, crypto and tech posts into short, plain-English briefs. Every story credits and links its original post; claims are the poster's own. Topics Security & hacks Memes & culture Releases AI agents Open source newslines Archive RSS feed Sitemap @nabu_lines on X nabulines.com © 2026 nabulines. Post images and quotes belong to their creators and are shown with credit and links to the source."
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": "D07",
+ "query": "使用全球 45 家交易所、超过 120 亿条 K 线数据进行预训练。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T14:22:00+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Kronos：把 K 线当语言来做的基础模型 - Text Matrix",
+   "url": "https://txtmix.com/posts/tech/kronos-financial-market-foundation-model",
+   "snippet": "# Kronos：把 K 线当语言来做的基础模型"
+  },
+  {
+   "title": "Kronos: A Foundation Model for the Language of Financial Markets",
+   "url": "https://arxiv.org/html/2508.02739",
+   "snippet": "Kronos introduces a specialized tokenizer that discretizes continuous market information into token sequences, preserving both price dynamics and trade activity patterns. We pre-train Kronos using an autoregressive objective on a massive, multi-market corpus of over 12 billion K-line records from 45"
+  },
+  {
+   "title": "Kronos：金融市场的第一个开源 K 线基础模型 | Lin Blog",
+   "url": "https://linlog.top/article/1149",
+   "snippet": "# Kronos：金融市场的第一个开源 K 线基础模型"
+  },
+  {
+   "title": "Kronos: A Foundation Model for the Language of Financial Markets",
+   "url": "https://neurips.cc/virtual/2025/130441",
+   "snippet": "Kronos: A Foundation Model for the Language of Financial Markets"
+  },
+  {
+   "title": "[2508.02739] Kronos: A Foundation Model for the Language of Financial Markets",
+   "url": "https://arxiv.org/abs/2508.02739",
+   "snippet": "> Abstract: The success of large-scale pre-training paradigm, exemplified by Large Language Models (LLMs), has inspired the development of Time Series Foundation Models (TSFMs). However, their application to financial candlestick (K-line) data remains limited, often underperforming non-pre-trained a"
+  },
+  {
+   "title": "Kronos：面向金融市场语言的基础模型 | alphaXiv",
+   "url": "https://www.alphaxiv.org/zh/abs/2508.02739",
+   "snippet": "提交于 2025年8月2日"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://txtmix.com/posts/tech/kronos-financial-market-foundation-model",
+   "status": 200,
+   "text": "Kronos：把 K 线当语言来做的基础模型 - Text Matrix 跳到正文 Text Matrix 技术笔记 行业快讯 视频精读 财富自由 思考与随笔 搜索 Text Matrix 搜索 技术笔记 行业快讯 视频精读 财富自由 思考与随笔 目录 Kronos：把 K 线当语言来做的基础模型 posts posts 2026-05-14T20:17:49+08:00 清华团队的 Kronos 是首个开源的金融 K 线基础模型：分层分词器把 OHLCV 量化为粗细两级 Token，自回归 Transformer 在 45 个交易所、120 亿条 K 线上预训练。本文拆解其分词机制、预训练数据构成、论文基准结果与上手路径。 技术笔记 基础模型, Transformer, 量化金融, 时间序列 TextMatrix 收录于 技术笔记 2026-05-14 预计阅读 21 分钟 目录 系统总览：两级 Token + 一个 Decoder 分词器：每根 K 线变成两个 Token 预训练数据：45 个交易所、120 亿条 K 线 论文结果怎么读 快速上手 一次完整的预测 批量预测与现成脚本 微调：两条管线 采用建议 相关链接 Kronos：把 K 线当语言来做的基础模型 通用时间序列基础模型（TSFM）在金融 K 线上一直表现平平，论文摘要里甚至直言它们\"常常跑不过非预训练架构\"。Kronos 的思路是不跟通用模型硬拼，而是为 K 线专门造一套\"语言\"：先用分词器把连续的 OHLCV 量化成离散 Token，再用自回归 Transformer 学这套语言的统计规律。预训练语料是 45 个全球交易所、超过 120 亿条 K 线记录。 结果是：零样本设定下，价格序列预测的 RankIC 比最强 TSFM 基线高 93%，比最佳非预训练模型高 87%；波动率预测 MAE 低 9%，合成 K 线的生成保真度高 22%。论文已被 AAAI 2026 接收（ arXiv:2508.02739 ），代码 MIT 协议开源，GitHub 39,825 星（2026-10-03 读数）。 值得先知道的现状：仓库最后一次 push 在 2026-04-13，之后近半年没有新提交，也没有任何 tag 或 release——复现实验只能锁 commit（写作时 master 在 67b630e6 ）。这不影响权重可用性，但意味着问题反馈要靠 Issue，跟进节奏要看维护者。 系统总览：两级 Token + 一个 Decoder Kronos 的框架分两阶段，各自独立训练： 阶段 组件 做什么 关键设计 一 KronosTokenizer 把每个时间步的 6 维数值（OHLCV + amount）压成离散 Token 粗（coarse）细（fine）两级 codebook，各 2^10 = 1024 项，联合空间 2^20 二 Kronos（decoder-only Transformer） 在 Token 序列上做自回归预训练 每步先预测粗 Token，再以其为条件预测细 Token 模型家族共四个规模，均可从 Hugging Face 下载（large 除外）： 模型 分词器 上下文 层数 / 维度 / 注意力头 参数量 词表 开源 Kronos-mini Kronos-Tokenizer-2k 2048 4 / 256 / 4 4.1M 2^20 ✅ NeoQuasar/Kronos-mini Kronos-small Kronos-Tokenizer-base 512 8 / 512 / 8 24.7M 2^20 ✅ NeoQuasar/Kronos-small Kronos-base Kronos-Tokenizer-base 512 12 / 832 / 16 102.3M 2^20 ✅ NeoQuasar/Kronos-base Kronos-large Kronos-Tokenizer-base 512 18 / 1664 / 32 499.2M 2^20 ❌ 两点容易读错的地方。其一，词表不是\"2k\"：论文 Table 1 明确写 Vocab. 为 2^20（约 105 万种组合），来源是粗细两级 codebook 各 2^10。其二，论文正文只训练了 small/base/large 三个变体（“trained three variants … up to nearly 0.5 billion”），mini 不在论文主表中，是仓库后来单独发布的轻量规格——配套的 Tokenizer-2k 也只有它用（两个分词器的粗细 codebook 完全相同，实际差别在量化分组大小：2k 版 group_size=5，base 版为 4，见两者在 Hugging Face 上的 config.json）。 上下文 512 是有意为之。论文原话：考虑资源限制与实际部署场景，把最大上下文限制在 512 个 Token；任意长的预测视界靠换数据频率实现——1 分钟线看短期，日线看周和月。mini 的 2048 上下文则是面向更长回看窗口的补充选项。 分词器：每根 K 线变成两个 Token 分词器本质是一个 Transformer 自编码器，训练目标是重建输入，但用了两个重建损失配合的分层量化：粗 Token 负责主要价格形态，细 Token 编码残差信息。训练时配合熵正则（论文配置 γ=1.1、ζ=0.05）和分组量化（把若干时间步合组计算熵）防止 codebook 塌缩。 预训练时，每个时间步的 Token 被拆成 b_t = [b_t^c, b_t^f]（粗、细两个子 Token），用两个独立的 embedding 层投影后拼接融合进 Transformer。预测目标按链式法则分解： p(b_t | b_<t) = p(b_t^c | b_<t) · p(b_t^f | b_<t, b_t^c) 也就是先定\"轮廓\"再补\"细节\"。这种 coarse-to-fine 的顺序显式建模了多尺度行情动态。消融实验（Table 9）给了一个诚实的注脚：分层损失的重建误差（MAE 0.0785）与标准非分层损失（0.0781）几乎持平，并不更优——分层设计的收益不在重建精度，而在把粗细结构编进 Token 供自回归阶段利用；Transformer 架构本身则明显优于参数量相当的 CNN 对照（0.0916）。另外词表越大，重建质量与预测精度都越好（Figure 6）。 主干的工程细节没有花活：因果自注意力 + RoPE 位置编码 + RMSNorm，和 LLM 的标准配方一致——作者的意图很清楚，就是把 K 线序列当成另一种自然语言，验证语言建模范式能不能直接迁移到金融数据上。 预训练数据：45 个交易所、120 亿条 K 线 这是 Kronos 敢自称\"基础模型\"的底气，也是它和通用 TSFM 拉开差距的地方： 股票 ：9 个全球交易所——分布内为上海（XSHG）、纳斯达克（XNAS）、日本（XJPX）、印度（XNSE）、韩国（XKRX）、香港（XHKG），分布外为印尼（XIDX）、马来西亚（XKLS）、台湾（XTAI），"
+  },
+  {
+   "url": "https://arxiv.org/html/2508.02739",
+   "status": 200,
+   "text": "Kronos: A Foundation Model for the Language of Financial Markets Skip to main content Report GitHub Issue × Title: Content selection saved. Describe the issue below: Description: Submit without GitHub Submit in GitHub Why HTML? Report Issue Back to Abstract Download PDF Contents Reading mode Colour theme Abstract 1 Introduction 2 Preliminary 3 Methodology K-line Tokenization Hierarchical Autoregressive Modeling Model Pre-training Dataset Model Training Inference 4 Experiments Experimental Setup Main Results Prediction Tasks Generative Tasks Investment Simulation Ablation Study Test-Time Scaling 5 Conclusion References A Related Work Time Series Tokenization General-Purpose Time Series Foundation Models Financial Time Series Foundation Models B Dataset Details Data Preprocessing and Cleaning Missing Value Processing Low-Quality Segment Filtering C Implementation Details Input Preprocessing Model Architecture Temporal Embeddings. K-line Tokenization. Transformer Block Architecture. Training Configuration Inference Hyperparameters Pre-training Data Rebalancing D Experimental Design and Implementation Tasks and Evaluation Metrics Baselines and Configurations Task Implementation Details Forecasting Task Setup Assets Frequencies and Horizons Metric Calculation Details Synthetic K-line Generation Setup Datasets and Generation Parameters Evaluation Metrics Investment Simulation Setup Data Strategy Signal and Backtest Parameters and Costs Details of Ablation Study Baselines Experimental Environment E Additional Results Impact of Inference Sampling Hyperparameters Ablation on Tokenizer Architecture K-line Reconstruction Visualizations Cumulative Return Curve Visualizations F Full Experiment Results G Forecast Showcases H Discussion Has K-line data embedded enough information to drive the price movement of capital market in short term? (Q1) What makes Krono’s tokenizer work? (Q2) Noise Suppression and Stability Learning in a Compact and Discrete State Space Hyperspherical geometry for tail sensitivity Analysis of Subtoken Factorization (Q3) License: arXiv.org perpetual non-exclusive license arXiv:2508.02739v1 [q-fin.ST] 02 Aug 2025 Kronos: A Foundation Model for the Language of Financial Markets Yu Shi Zongliang Fu Shuo Chen Bohan Zhao Wei Xu Changshui Zhang Jian Li Abstract The success of large-scale pre-training paradigm, exemplified by Large Language Models (LLMs), has inspired the development of Time Series Foundation Models (TSFMs). However, their application to financial candlestick (K-line) data remains limited, often underperforming non-pre-trained architectures. Moreover, existing TSFMs often overlook crucial downstream tasks such as volatility prediction and synthetic data generation. To address these limitations, we propose Kronos, a unified, scalable pre-training framework tailored to financial K-line modeling . Kronos introduces a specialized tokenizer that discretizes continuous market information into token sequences, preserving both price dy"
+  }
+ ]
+}

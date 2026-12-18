@@ -1,0 +1,51 @@
+{
+ "id": "A08",
+ "query": "Roll-JEPA 96.7%「几乎打平 70 亿顶流 97.1%」。",
+ "engine": "exa",
+ "retrieved_at": "2026-12-17T14:14:16+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "teee000/Roll-JEPA",
+   "url": "https://github.com/teee000/Roll-JEPA",
+   "snippet": "# teee000/Roll-JEPA Roll-JEPA achieves 96.7% success across 40 jointly trained LIBERO tasks with a 20M-parameter policy trained in just 2 hours on a single RTX 5090. - Stars: 372"
+  },
+  {
+   "title": "浙大博士的 JEPA 还没发，开源复现版本都有 2 个了 - IT之家",
+   "url": "https://www.ithome.com/1/043/216.htm",
+   "snippet": "量子位 2026/12/17 8:57:11 责编：汪淼 ## Roll-JEPA 开发者 teee000 开源了另一套方案，名叫 Roll-JEPA。"
+  },
+  {
+   "title": "Roll-JEPA: 20M-param robot model trained 2h… · AGI Hunt",
+   "url": "https://agihunt.info/en/p/1a27f913ecbff92c3083dc9f98b",
+   "snippet": "Roll-JEPA: 20M-param robot model trained 2h… · AGI Hunt # Roll-JEPA: 20M-param robot model trained 2h on one RTX 5090 hits 96.7% on LIBERO (unverified) PTrubey · x · 2026-12-16"
+  },
+  {
+   "title": "原版未开源，GitHub 已现两个 JEPA 复现版本｜AI热报",
+   "url": "https://airebao.com/item/75520",
+   "snippet": "模型多源确认 12月17日 09:08 Roll-JEPA 由开发者 teee000 开源，采用时间分解方式处理长时序预测的累积误差，去除防坍缩损失函数和 EMA 目标编码器，推理参数量 19.88M，在单张 RTX 5090 上训练约 2 小时，LIBERO 全部 40 项任务（2000 次评估）成功率为 96.70%，接近 7B 参数 OpenVLA-OFT 的 97.1%，且推理延迟远低于后者的数十毫秒级别。孙俊涵的原版代码则以「权重太危险」为由暂未开源，承诺下周先放实录视频。 原文 · IT之家"
+  },
+  {
+   "title": "Michael Lee (@MichaelLee009): \"还有高手？！刚开源的 Roll-JEPA，一张家用显卡直接打平了 70 亿参数机器人巨兽 🔥",
+   "url": "https://www.teapaw.org/MichaelLee009/status/2133151577254908101",
+   "snippet": "Michael Lee (@MichaelLee009): \"还有高手？！刚开源的 Roll-JEPA，一张家用显卡直接打平了 70 亿参数机器人巨兽 🔥 前两天“我彻底解决了 JEPA”刚刷屏全网、连 LeCun 都下场围观，民间复现版才刚跑出 57.5%；结果转头天津大学研究者又开源了同赛道的 Roll-JEPA，直接把剧本干翻了： - 模型体积比主流 70 亿参数大模型小了 350 倍（不到 2000 万参数） - 机器人身上只装了一个手腕摄像头 - 就用一张家用的 RTX 5090 显卡，只训了 2 个小时 结果去考机器人界最主流的 40 项标准测试（LIBERO），直接考出 96."
+  },
+  {
+   "title": "Roll-JEPA: Temporally Factorized Latent Prediction | Agientry",
+   "url": "https://agientry.com/en/opensource/teee000%2FRoll-JEPA",
+   "snippet": "Roll-JEPA trains one network jointly on all 40 LIBERO tasks and reaches 96.70% success over 2,000 evaluation trials (1,934/2,000) with only 19.88M inference parameters; the author reports about two hours of training on a single RTX 5090. During training, a 16-action horizon is rolled out as four lat"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/teee000/Roll-JEPA",
+   "status": 200,
+   "text": "GitHub - teee000/Roll-JEPA: Roll-JEPA achieves 96.7% success across 40 jointly trained LIBERO tasks with a 20M-parameter policy trained in just 2 hours on a single RTX 5090. · GitHub Skip to content <react-partial partial-name=\"keyboard-shortcut [truncated to 20000 characters]"
+  },
+  {
+   "url": "https://www.ithome.com/1/043/216.htm",
+   "status": 200,
+   "text": "浙大博士的 JEPA 还没发，开源复现版本都有 2 个了 - IT之家 首页 IT圈 最会买 设置 日夜间 随系统 浅色 深色 主题色 黑色 投稿 订阅 RSS订阅 收藏IT之家 软媒应用 App客户端 要知App 软媒魔方 业界 手机 电脑 测评 视频 AI 苹果 iPhone 鸿蒙 软件 智车 数码 学院 游戏 直播 5G 微软 Win10 Win11 专题 搜索 首页 > 智能时代 > 人工智能 浙大博士的 JEPA 还没发，开源复现版本都有 2 个了 量子位 2026/12/17 8:57:11 责编： 汪淼 评论： 好家伙，原版还没露面， 民间已经搞出俩版 JEPA 了？？ 前几天， 浙大博士 孙俊涵 （Junhan Sun）在 X 上的一句豪言 ，引爆了全球 AI 社区： 我已经彻底解决了 JEPA。一个全新的时代 —— 多模态时代即将到来。我会把它开源。 一鸣惊人，甚至连 JEPA 提出者 Yann LeCun 本尊都一线围观，留下一双耐人寻味的「👀」。 谁能想到，原作者的论文和代码迟迟没有等到，网友们倒是先提前交完了作业。 短短两天，GitHub 上杀出两个开源 JEPA 项目 —— open_solved_jepa 和 Roll-JEPA 。 代码、实验数据、模型架构、机器人操作 Demo 一应俱全。 Open Solved JEPA 该项目基于孙俊涵此前公开的视觉动作研究（如 zju3dv / SADL 中的 INTACT 组件）及流出的规格信息，尝试还原其「Solved JEPA」机制。 传统视觉-语言对齐在机器人控制中常面临表征混淆问题。开发者在技术文档中指出：在冻结的 SigLIP 文本空间内，「打开白盒子」与「关上白盒子」两句反义指令的余弦相似度达到 +0.925 至 +0.985 。句子嵌入超过 90% 的能量被「白盒子」等静态名词占据。 若直接将静态视觉画面与句子向量对齐，多物体几何结构容易坍缩，机器人在多物体任务上的成功率降至 6.7%。 open_solved_jepa 采用 无模板中心化切空间对齐（Zero-Template Centered Tangent Alignment） 方案： 模型不将自然语言对齐到静态画面，而是对齐潜在空间中的物理状态变化（）。 该方案在训练语料中减去指令均值，剥离静态名词共享的特征能量。通过双线性切空间头，系统将「拿起杯子」映射到「物体从桌面移动到空中」的状态位移表征。 该复现版本的推理参数量为 10.16M ，训练激活参数量为 15.16M。在 NVIDIA H200 上，模型单步推理延迟为 1.62 毫秒（616 Hz） ，开启 CUDA Graph 后降至 0.44 毫秒 。 相同初始房间画面（像素级差异为 0）下，输入不同自然语言指令，机器人可规划出不同 3D 轨迹： 面对未包含在训练集中的副词速度指令（如缓慢、平稳、快速拉抽屉），模型在无预设规则条件下，将动作速度从 2.07 cm/s 调整至 9.30 cm/s，达到 4.49 倍 的动态范围： 在实时 3D MuJoCo 环境中，测试未见过的反义动作组合（如「推 / 拉」、「打开 / 关上白盒子」），模型展现出 75.0% 的零样本反转成功率： 在包含 40 项任务的 LIBERO 基准测试中（每项任务采用 20 次演示数据训练），该方案宏平均成功率为 46.7% ，静态帧对齐基线为 17.5%。 Roll-JEPA 开发者 teee000 开源了另一套方案，名叫 Roll-JEPA 。 针对潜在空间长时序预测累积误差大的问题，Roll-JEPA 采用 时间分解（Temporal Factorization） 方式处理表征序列。 方案将较长预测跨度分解为多步短转移，通过循环 MLP 预测器结合连续动作块更新表征，并在预测终点与真实编码特征进行约束。 Roll-JEPA 在架构上进行了简化： 去除防坍缩损失函数 ：两个分支共享同一 ResNet-18 视觉编码器，未引入 EMA 目标编码器、stop-gradient 操作或 SIGReg / VICReg 约束，依靠任务动作监督梯度保持表征分布。 解耦推理结构 ：潜空间预测器 仅在训练阶段启用 。在实际部署中移除预测器，动作头仅依据当前手腕相机的 224×224 图像、机械臂末端位姿与任务 ID 输出动作。 模型推理参数量为 19.88M ，包含训练预测器的完整模型为 23.18M。该模型在 单张 RTX 5090 上训练约 2 小时 （第 30 轮解冻主干网络，共训练 44 个 Epoch）。 在 LIBERO 基准全部 40 项联合训练任务（共 2000 次评估）中，模型取得 96.70%（1934/2000） 的任务成功率。 作为对比，7B 参数量的 OpenVLA 在同等 50 次演示设定下的宏平均成功率为 76.5%，经过 OFT 微调的版本（OpenVLA-OFT）为 97.1%，其推理单步延迟通常在数十毫秒级别。 需要说明的是，Roll-JEPA 在评测中使用了每任务 50 次示范数据，并直接接收 固定任务 ID 作为输入，而非开放自然语言指令。 暂不开源？ 不过，最万众瞩目的，还是这一切的开端 —— 来自浙大的 JEPA。 最开始有消息说很快就开源，但后来不知道为啥又反复横跳上了，说是「 过于危险无法展示 」： 我们的代码先不开源，权重太危险了。 好消息是，时间线方面终于有了确定的承诺 —— 下周先放实录视频。 参考链接： [1] https://x.com/DavidSunok47/status/2132123317746499813 [2] https://x.com/lidangzzz/status/2132812212184183286 [3] https://github.com/vanwayplus/open_solved_jepa [4] https://github.com/teee000/Roll-JEPA 投诉水文 我要纠错 下载IT之家APP，签到赚金币兑豪礼 相关文章 关键词： JEPA ， 浙大 ， 孙俊涵 ， AI 开源 浙大博士生孙俊涵号称已“彻底解决 JEPA”引爆 AI 圈：豪言多模态时代正在到来，杨立昆也来围观 吴恩达：警惕以 AI 安全之名打压开源竞争 Docker 首席产品官、纳德拉前顾问维洛索指责微软借 AI 安全计划打压开放权重模型 B站推出 AI 开源先锋计划，将为开发者账号提供快捷官方认证通道 DeepSeek 发布开源 AI 风险管控文件：设三道“防线”，或为未来更强模型设开源门槛 浙江大学团队用脑机接口治疗难治性抑郁症，在重大精神疾病精准治疗赛道实现突破 软媒旗下网站： IT之家 最会买 - 返利返现优惠券 iPhone之家 Win7之家 Win10之家 Win11之家 软媒旗下软件： 软媒手机APP应用 魔方 最会买 要知 关于IT之家 | 联系我们 | 加入软媒 | WAP版 | 网站地图 | Archiver <div id=\"f [truncated to 20000 characters]"
+  }
+ ]
+}

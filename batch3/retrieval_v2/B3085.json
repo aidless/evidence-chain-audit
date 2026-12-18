@@ -1,0 +1,25 @@
+{
+ "id": "B3085",
+ "query": "接上 Memory Knowledge 这类 MCP 记忆服务后，Antigravity 能获得跨会话的长效记忆。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D036",
+   "url": "https://cobrain.space/blog/antigravity-long-term-memory",
+   "score": 74.432,
+   "excerpt": "How to give Google Antigravity long-term memory — Cobrain cobrain Shared memory Guides Pricing Blog What's new About Dark Light Create your brain Go to your brain Open the menu Shared memory Guides Pricing Blog What's new About Contact Dark Light Create your brain, free Go to your brain Free. We do not ask for a card, and it does not expire. Blog · 25 November 2026 · 6 min How to give Google Antigravity long-term memory What Google Antigravity remembers between sessions, where rules, skills and /learn stop, and how to give it long-term memory over MCP that other AIs can read. In this article What Antigravity keeps between sessions Where it stops MCP: the way in for a real memory How Cobrain fits Quick answers Start a new conversation in Google Antigravity and the agent knows your code, because it can read it. It doesn't know what you settled yesterday: that the staging database is off limits, that the client wants dates written the European way, that the obvious fix was tried last week and broke the build. Google's own documentation says it plainly: \"Agents don't remember conversations.\" This article covers what Antigravity does keep between sessions, where that stops, and how to give it a long-term memory over MCP that you can read and correct. Everything about Antigravity here was checked against its official documentation on 25 November 2026. What Antigravity keeps between s"
+  },
+  {
+   "doc_id": "D035",
+   "url": "https://qiita.com/WiseYaroslav28/items/c0e8ebf7df78a58d574b",
+   "score": 34.959,
+   "excerpt": "まさに取り組んでいた実際のタスクの半分を綺麗さっぱり忘れてしまいました。 ちょうどその頃、もう一つの小さなフラストレーションも積み重なっていました。実際の開発におけるエージェントのワークフローでは、決定事項の半分はクリエイティブな文章作成でもコーディングでもありません。それは単なるバイナリの判定やルーティングの分岐です。「このdiffにAPIキーが漏洩していないか？」「このチケットはPostgresエージェント、ドキュメント検索、課金システムのどれに送るべきか？」「今回のレイアウト修正で、スクリーンショットのテキストコントラストが崩れていないか？」。これらを処理するために、わざわざフラグシップの生成AIモデルを呼び出すのは、5〜10秒の待ち時間を強いられ、貴重な出力クォータを消費し、JSONパーサーがエッジケースで音を上げないことを祈るだけの無駄な作業でした。 もともと、** AntiGravity Features (Toolkit) **を作り始めたのは、私と息子のためだけの小さなオープンソースのサイドプロジェクトでした。主にネイティブUIのローカライズと、コンパクションが走る前の穏やかなコンテキストモニターが目的でした。しかしこの1ヶ月でプロジェクトは大きく成長し（Windows、macOS、Linuxを合わせて v3.9.1 の初日だけで500人以上のユーザーがアップデートしてくれました）、クラウドに依存せず、完全ローカルでこの2つのエージェントのボトルネックをきちんとした形で解決することにしました。 🎬 デモ動画（4:38・日本語を含む12言語の音声＆字幕対応）: ▶ YouTubeで視聴する 履歴をクラウドに送信せず、エージェントにローカルの脳を与える まず私の中で譲れなかった1つ目の鉄則は、クラウドへのデータ送信を完全にゼロにすることでした。IDEのチャット履歴には、プライベートなコード、アーキテクチャのトレードオフ、未完成のアイデアが詰まっています。昨日の修正を思い出すためだけに、それらをサードパーティのベクトルDBに預けるというのは、どうにも腑に落ちませんでした。 2つ目の制約は、ベースのインストールサイズをコンパクトに保つことでした。軽量なIDEツールキットの中に200MBもあるニューラルネットワークを同梱してしまうと、単に高速なキーワード検索やUIの微調整だけを求めているすべてのユーザーに負担をかけてしまいます。 そこで私たちは、 node:sqlite をベースにして、ローカルMCPメモリエンジンをレイヤー構造で構築しました。 瞬時の語彙ベース検索（約15ms）： SQLiteの FTS5 BM25+ が常時稼働し、ステミング、ストップワードの処理、 AND → OR のソフトフォールバック、ワークスペースや直近アクセスのブースト、そして32MBを超える巨大なチャット履歴の処理を、何事もなかったかのように軽々とこなします。 3msで動く会話リレーション・グラフ（ memory_graph.js ）： 「何を」言ったかではなく、「どのファイル」を触ったかだけ覚えているということはよくあります。このわずか約1.2MBのローカルSQLiteグラフは、2,000件以上の会話をコンマ数秒でスキャンし、編集されたファイルの共有や、バックテ"
+  },
+  {
+   "doc_id": "D004",
+   "url": "https://github.com/ZSeven-W/craft-flow",
+   "score": 28.14,
+   "excerpt": "urces Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} ZSeven-W craft-flow Repository navigation Code Issues 4 ( 4 ) Pull requests 2 ( 2 ) Actions Projects Security and quality Insights More items craft-flow Public Notifications You must be signed in to change notification settings Fork 26 ( 26 ) Star 336 ( 336 ) You must be signed in to star a repository About AI-native creative studio for Google Antigravity. Use your Google Flow credits to generate images and videos without an API key or Chrome extension. Edit layers, SVG text and timelines locally. Lyria 4 music is in preview. finiyang.com Topics ai-native ai-video antigravity creative-studio flow-music gemini google-antigravity google-flow image-generation lyria-4 mcp mcp-app mcp-server music-generation open-source svg-editor video-editing video-generation Res"
+  }
+ ]
+}

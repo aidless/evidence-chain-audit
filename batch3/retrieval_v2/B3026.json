@@ -1,0 +1,25 @@
+{
+ "id": "B3026",
+ "query": "全网都在疯玩它的 3D（3D 玩法已成全网现象）。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D012",
+   "url": "https://www.tripo3d.ai/blog/gpt-6-3-astra-3d-models",
+   "score": 49.733,
+   "excerpt": "How to Make 3D Models with GPT-6.3 Astra in Blender Research Products Features Solution Pricing Creator Hub Resources Shop Try Tripo Studio Try Tripo Studio Blog Guides How to Make 3D Models with GPT-6.3 Astra How to Make 3D Models with GPT-6.3 Astra T Tripo Team Updated on December 17, 2026 14 min read Contents Contents What Is GPT-6.3 Astra? Can GPT-6.3 Astra Make 3D Models? 3D Geometry Comparison: Tripo vs. GPT-6.3 Astra & Top LLMs 1. Camping backpack 2. Realistic character 3. Stylized courier 4. Anime character 5. Delivery scooter 6. Saddled bighorn ram Key takeaways from the six comparisons Walkthrough: Rigging and Animating a 3D Rider with GPT-6.3 Astra and Tripo Step 1. Prepare and fit the three Tripo meshes Step 2. Rig the character and test the joints Step 3. Make the eyes and mouth work in motion Step 4. Animate the throttle, launch, and sudden stop Step 5. Render the loop and check the export Conclusion Frequently Asked Questions Can GPT-6.3 Astra make 3D models from a single image? How did GPT-6.3 Astra help build and animate the rider in Blender? Do I need Blender to use GPT-6.3 Astra with Tripo? Can GPT-6.3 Astra generate STL files for 3D printing? What 3D file formats can GPT-6.3 Astra and Tripo output? How does Persistent Mode help with 3D modeling? Where can I access GPT-6.3 Astra, and what does it cost? How do GPT-6.3 Astra and Tripo work together for 3D model"
+  },
+  {
+   "doc_id": "D004",
+   "url": "https://github.com/ZSeven-W/craft-flow",
+   "score": 44.213,
+   "excerpt": "aft Flow You and your AI assistant edit the same project. Once you have a paper boat image and a video, try asking Antigravity for a rough cut. In Craft Flow, show the paper boat image for two seconds, then play the video with its original sound. Open the timeline for me and hold off on exporting. In Scene Builder , rearrange the shots and adjust the crossfade yourself, or ask the assistant to “skip the first second of the video.” Editing existing clips this way uses no Flow credits. To create new images or videos with Google Flow credits , sign in through regular Chrome. Check the price and confirm generation in the Google Flow panel. Imported images become layers and videos become timeline clips. Feature What you can do 💬 Edit a design in chat Open an SVG poster with editable text and ask, “Change the headline to Paper Boat at Sea. Keep its size and position.” Double-click the headline on the canvas to keep editing. 🧾 Check price first, recover safely Click Check credits to inspect the exact model, aspect ratio and credit quote before spending anything. Resume queued checks within 30 minutes or look for completed work for up to 7 days without resubmitting. 👤 Multi-Gmail switching with isolated drafts Switch between Gmail accounts right inside the panel (remembers up to 10 recent accounts via masked address and hash). Each account keeps its own prompt draft. 🧊 4-Layer RGBA 3D "
+  },
+  {
+   "doc_id": "D013",
+   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+   "score": 41.486,
+   "excerpt": "GPT-6.3 Astra is a beast at video creation and 3D modeling Simon Willison’s Weblog Newsletter Sponsored by: Fireworks — Your next big idea. Seven days. $100K in prizes. Join the Fireworks Ultra-fast Buildathon GPT-6.3 Astra is a beast at video creation and 3D modeling 13th December 2026 It’s only been generally available for about 48 hours, but it’s quickly becoming apparent that one of the most impressive capabilities of OpenAI’s new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I’ll share some of my own experiments and dig into how it achieved these results. 2D animated AI mega-slop Matthew Berman shared his result for the prompt “Make the most AI-slop video you possibly can”. I couldn’t resist trying that exact prompt myself. I ran it using the ChatGPT iOS app, in a fresh “Work” session using GPT-6.3 Astra Ultra. Here’s the resulting abomination: Astra evidently has a masterful understanding of the slop aesthetic. From the reasoning trace: The kitten got zero likes on his birthday and cried hard enough to flood Dubai. I’ve got the opening shots, and I’m bringing in a pelican on a bicycle for the rescue. OpenAI retired their video generation model, Sora, earlier this year . So how did Astra create this animated video? Unsurprisingly, the answer is code, combined with their static image generation model. Astra started out by using the image_gen tool to crea"
+  }
+ ]
+}

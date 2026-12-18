@@ -1,0 +1,51 @@
+{
+ "id": "G099",
+ "query": "这是一个持续更新的硬件工程工具库，从机械建模、原理图到 PCB。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T18:04:13+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "CompileCAD: 3D CAD, PCB Design and FEA That Update Together",
+   "url": "https://compilecad.com/",
+   "snippet": "[Compile connected parts, assemblies, boards, circuits and physics using EML. Read the post →](https://compilecad.com/blog/engineering-model-language)"
+  },
+  {
+   "title": "next.BREP.io — Unified 3D Mechanical & Electronics CAD",
+   "url": "https://next.brep.io/",
+   "snippet": "MECHANICAL solids · sheet metal · assemblies"
+  },
+  {
+   "title": "next.BREP.io — Unified 3D Mechanical & Electronics CAD",
+   "url": "https://brep.io/",
+   "snippet": "Unified MCAD / ECAD Exact B-rep solids Free to use"
+  },
+  {
+   "title": "GitHub - cforcomputer/build-hardware-with-ai: AI hardware design toolkit for Claude Code and MCP: 3D-print DFM checks, part fit and screw lengths, KiCad PCB checks against JLCPCB design rules, solder-",
+   "url": "https://github.com/cforcomputer/build-hardware-with-ai",
+   "snippet": "## README.md"
+  },
+  {
+   "title": "GitHub - piyushbag/awesome-pcb-workflow: Open-source tools for the complete PCB design workflow: AI-assisted EDA, schematic capture, SPICE simulation, signal integrity, layout automation, DFM & fabric",
+   "url": "https://github.com/piyushbag/awesome-pcb-workflow",
+   "snippet": "# piyushbag/awesome-pcb-workflow"
+  },
+  {
+   "title": "GitHub - DAmesberger/sparksmith: Parametric PCB design with deep integrated 3D: schematic, routing and production files in one app, built for designers and AI agents alike. · GitHub",
+   "url": "https://github.com/DAmesberger/sparksmith",
+   "snippet": "## README.md"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://compilecad.com/",
+   "status": 200,
+   "text": "CompileCAD: 3D CAD, PCB Design and FEA That Update Together Compile CAD Run Math Run Physics Examples Docs Pricing Compile CAD Run Math Run Physics Dystr Inc. GitHub Toggle theme Download Toggle menu GitHub Toggle theme Download Sign in Try in browser Compile connected parts, assemblies, boards, circuits and physics using EML. Read the post → Compile and simulate CAD models fast Model parts, circuits and assemblies with constrained sketches, feature trees and schematics. Use any tool by hand, or via Claude Code, Codex and other AI agents over MCP. Download Open in browser View CLI source on GitHub → v0.7.4 , released Dec 2026 · Changelog 0:00 / 0:00 Create and modify parts, assemblies and drawings with AI agents or by hand. Your drawings and simulations update as connected changes. Create and modify connected schematics, board layouts and simulations with AI agents or by hand, with errors flagged as you edit. Simulate stress, heat, vibration and flow in your designs, and results update as you make changes. Mechanical CAD Electrical CAD Simulation Used by engineers around the world 10,000+ users 10,000+ users 130+ countries 130+ countries Model by hand or compile parts, circuits and assemblies from code Sketch, extrude and fillet in the feature tree, as in any parametric CAD tool. Your parts are saved as text files with your construction steps, allowing you to connect simulations, requirements and geometry features in a format that lets AI reason about and edit your parts quickly. Create quickly using Claude Code, Codex or other AI agents over MCP. The compiler checks units and references on every edit, so invalid changes are provided as real time feedback. AI integrations → Agent docs → File format (EML) → bracket.part 1 import { aluminum } from \"./materials.module\" 2 3 part bracket { 4 input width : length = 80 mm 5 input depth : length = 50 mm 6 input thickness : length = 10 mm 7 8 sketch s1 on origin .xy { 9 l1 = line ( start = [ 0 mm , 0 mm ], end = [ input .width, 0 mm ]) 10 l2 = line ( start = [ input .width, 0 mm ], end = [ input .width, input .depth]) 11 l3 = line ( start = [ input .width, input .depth], end = [ 0 mm , input .depth]) 12 l4 = line ( start = [ 0 mm , input .depth], end = [ 0 mm , 0 mm ]) 13 } 14 feature body = extrude ( profile = sketch .s1, distance = input .thickness) 15 16 sketch s_cut on origin .xy { 17 c1 = line ( start = [ 20 mm , 20 mm ], end = [ 40 mm , 20 mm ]) 18 c2 = line ( start = [ 40 mm , 20 mm ], end = [ 40 mm , 30 mm ]) 19 c3 = line ( start = [ 40 mm , 30 mm ], end = [ 20 mm , 30 mm ]) 20 c4 = line ( start = [ 20 mm , 30 mm ], end = [ 20 mm , 20 mm ]) 21 } 22 feature cut = extrude ( profile = sketch .s_cut, through_all = true , mode = cut) 23 24 feature h = hole ( 25 face = feature .body.face.end, 26 at = { a = point ( 60 mm , 10 mm , input .thickness) }, 27 diameter = 4 mm , 28 through_all = true , 29 ) 30 feature round = fillet ( 31 edges = [ edges_between ( feature .body.face.side(s1.l1), feature .body.fa"
+  },
+  {
+   "url": "https://next.brep.io/",
+   "status": 200,
+   "text": "next.BREP.io — Unified 3D Mechanical & Electronics CAD next. BREP.io Home Downloads Models Docs PLM Developers Capabilities STL to STEP Blog Problems Sponsor Unified MCAD / ECAD Exact B-rep solids Free to use Unified 3D mechanical & electronics CAD. Design parametric solids, sheet metal and assemblies alongside schematics, PCB layouts and wire harnesses in one document with one undo stack. Built in Rust, next.BREP.io combines history-based modelling with an exact boundary-representation (B-rep) kernel supporting analytic and NURBS surfaces, face healing and STEP export. Run natively on Windows or Linux, or launch instantly in your browser. Automate CAD with MCP : let AI assistants create and edit features, inspect geometry and export models through a native server that also runs headlessly. ▶ Launch in browser ⭳ Desktop downloads Sponsor the project Sample models Read the docs Kernel source on GitHub ↗ Use it from Rust No sign-up, no install. The first load fetches a WebAssembly module of about 20 MB. Rendering uses WebGPU where the browser offers it and falls back to WebGL2. Models are saved in your browser's own storage; nothing is uploaded. Made in next.BREP.io Assembly / 01 Explore a sample model 8-inch gate valve Open in CAD ↗ MECHANICAL solids · sheet metal · assemblies ONE DOCUMENT one undo stack ELECTRONICS schematic · board · harness Placement is pose Move a footprint on the board and the part moves in the 3D assembly. The board editor and the model share one undo step. A wire is a wire Draw a connection on the wiring diagram and it becomes a real harness in the model, with cut lengths and its own BOM line. One file Schematic, board, harness and solids are blocks in the same .BREP.json — not linked files that drift apart. What is next.BREP.io? next.BREP.io is a unified mechanical and electronics CAD (MCAD and ECAD) platform built in Rust, with an exact analytic and NURBS B-rep kernel, that runs in the browser and on Windows and Linux desktops. Constrained sketches, parametric features, assemblies and electronics workbenches share one document. The user interface, 3D viewer and geometry kernel form one codebase for native desktop and browser use. Explore kernel capabilities and supporting evidence. Sketch, then build Draw constrained 2D sketches on planes or model faces, then turn them into solids with Extrude, Revolve, Sweep, Path Sweep, Loft, Rib, Tube and Thicken. Primitives are there too when a cube or cylinder is all you need. Edit and repair solids Fillet and chamfer edges, drill countersunk, counterbored or threaded holes, shell a body, push or delete faces and let the neighbours heal, split with a plane, and combine bodies with Boolean union, subtract and intersect. Parametric history Every feature is a row in the History panel: edit its parameters, reorder it, or roll the model back to any step. Drive dimensions with named expressions such as width - wall * 2 and expose them through a configurator. Sheet metal Start from a flat t"
+  }
+ ]
+}

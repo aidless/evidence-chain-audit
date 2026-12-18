@@ -1,0 +1,51 @@
+{
+ "id": "G104",
+ "query": "它支持 Muse。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T18:03:54+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GitHub - 7yedeng/muse2api: Muse HTTP API adapter with encrypted sessions, local and server SOPs, relay integration guides, and portable AI skills · GitHub",
+   "url": "https://github.com/7yedeng/muse2api",
+   "snippet": "## README.md"
+  },
+  {
+   "title": "GitHub - Aenvo/MuseLink: MuseLink securely connects Muse to Windows, Linux & macOS via Muse's official custom connector — no Muse account credentials. Per-Muse tokens, folder-scoped access, sandboxed ",
+   "url": "https://github.com/Aenvo/MuseLink",
+   "snippet": "# Aenvo/MuseLink"
+  },
+  {
+   "title": "与 Muse 配合使用 | Seeed Studio Wiki",
+   "url": "https://wiki.seeedstudio.com/cn/epaper_work_with_muse",
+   "snippet": "On this page"
+  },
+  {
+   "title": "Muse Code - Meta Model API",
+   "url": "https://dev.meta.ai/docs/muse-code",
+   "snippet": "# [Muse Code](#muse-code)"
+  },
+  {
+   "title": "GitHub - ahao430/muse-skill: 利用muse官方的linux sdk, 实现skill，将muse接入其他agent调用 · GitHub",
+   "url": "https://github.com/ahao430/muse-skill",
+   "snippet": "## README.md"
+  },
+  {
+   "title": "Muse 微信接入：托管助理与消息回复 | 微伴 Wechatai",
+   "url": "https://wechatai.app/developers/muse",
+   "snippet": "本接入复用微伴已有的微信连接，不要让 Muse 再运行其他 iLink 机器人连接同一个微信 bot。重新配对会替换旧凭据和旧返回路由，请先等待当前任务完成且结果回传。安装程序会阻止替换仍有处理中任务或待回传结果的有效连接；网络、权限或额度暂停时，先恢复原 hook 完成回传。若你已在网页主动断开旧连接，旧队列不再回传，可重新配对。"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/7yedeng/muse2api",
+   "status": 200,
+   "text": "GitHub - Anagnoraxis/muse2api: Muse HTTP API adapter with encrypted sessions, local and server SOPs, relay integration guides, and portable AI skills · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} Anagnoraxis muse2api Repository navigation Code Issues Pull requests 1 ( 1 ) Actions Security and quality Insights More items muse2api Public Notifications You must be signed in to change notification settings Fork 0 ( 0 ) Star 0 ( 0 ) You must be signed in to star a repository About Muse HTTP API adapter with encrypted sessions, local and server SOPs, relay integration guides, and portable AI skills Resources Readme MIT license Contributing Contributing Activity Stars 0 stars Watchers 0 watching Forks 0 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 10 Commits 10 Commits Folders and files Name Name Last commit message Last commit date .github .github LICENSES LICENSES advanced advanced browser-extension browser-extension cmd/ muse2api cmd/ muse2api deploy deploy docs docs internal/ gateway internal/ gateway scripts scripts skills skills tests tests .dockerignore .dockerignore .env.example .env.example .gitattributes .gitattributes .gitignore .gitignore CONTRIBUTING.md CONTRIBUTING.md Dockerfile Docke"
+  },
+  {
+   "url": "https://github.com/Aenvo/MuseLink",
+   "status": 200,
+   "text": "GitHub - Aenvo/MuseLink: MuseLink extends what Muse can do on your own computers: dispatch tasks to local coding agents with approval and Git-evidence review, run sandboxed commands, and manage multiple devices — through Muse's official connector, without ever touching your account. UI & docs in 简体中文 · English · 日本語 · 한국어. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} Aenvo MuseLink Repository navigation Code Issues 5 ( 5 ) Pull requests Discussions Actions Projects Security and quality Insights More items MuseLink Public Notifications You must be signed in to change notification settings Fork 145 ( 145 ) Star 768 ( 768 ) You must be signed in to star a repository About MuseLink extends what Muse can do on your own computers: dispatch tasks to local coding agents with approval and Git-evidence review, run sandboxed commands, and manage multiple devices — through Muse's official connector, without ever touching your account. UI & docs in 简体中文 · English · 日本語 · 한국어. github.com/Aenvo/MuseLink/releases/latest Topics access-control agent-orchestration cloudflare-tunnel command-execution desktop-app file-access linux macos mcp multi-agent multi-device muse remote-approval rust sandbox security self-hosted tailscale tauri windows Resources Readme MIT licen"
+  }
+ ]
+}

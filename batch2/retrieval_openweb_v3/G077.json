@@ -1,0 +1,51 @@
+{
+ "id": "G077",
+ "query": "mattpocock/skills 是 Matt Pocock 把自己每天在用的 agent skills 放出来的仓库。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T18:02:27+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GitHub - mattpocock/skills: Skills for Real Engineers. Straight from my .agents directory. · GitHub",
+   "url": "https://github.com/mattpocock/skills?research=20261203",
+   "snippet": "# mattpocock/skills"
+  },
+  {
+   "title": "GitHub - mattpocock/skills: Skills for Real Engineers. Straight from my .agents directory. · GitHub",
+   "url": "https://github.com/mattpocock/skills?ck_subscriber_id=3312975854",
+   "snippet": "# mattpocock/skills"
+  },
+  {
+   "title": "GitHub - matpocock/skills · GitHub",
+   "url": "https://github.com/matpocock/skills",
+   "snippet": "# matpocock/skills"
+  },
+  {
+   "title": "Releases · mattpocock/skills · GitHub",
+   "url": "https://github.com/mattpocock/skills/releases",
+   "snippet": "# Releases"
+  },
+  {
+   "title": "skills/skills/engineering/README.md at main · mattpocock/skills · GitHub",
+   "url": "https://github.com/mattpocock/skills/blob/main/skills/engineering/README.md",
+   "snippet": "- **[ask-matt](https://github.com/mattpocock/skills/blob/main/skills/engineering/./ask-matt/SKILL.md)**: Ask which skill or flow fits your situation. A router over the user-invoked skills in this repo."
+  },
+  {
+   "title": "skills/CHANGELOG.md at main · mattpocock/skills",
+   "url": "https://github.com/mattpocock/skills/blob/main/CHANGELOG.md",
+   "snippet": "# mattpocock-skills"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/mattpocock/skills?research=20261203",
+   "status": 200,
+   "text": "GitHub - mattpocock/skills: Skills for Real Engineers. Straight from my .agents directory. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} mattpocock skills Repository navigation Code Issues 190 ( 190 ) Pull requests 36 ( 36 ) Only collaborators can create PRs Discussions Actions Projects Security and quality Insights More items skills Public Notifications You must be signed in to change notification settings Fork 29.7k ( 29.7k ) Star 350k ( 350k ) You must be signed in to star a repository About Skills for Real Engineers. Straight from my .agents directory. aihero.dev/skills Resources Readme MIT license Contributing Contributing Activity Stars 350.2k stars Watchers 1.8k watching Forks 29.7k forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 618 Commits 618 Commits Folders and files Name Name Last commit message Last commit date .agents .agents .changeset .changeset .claude-plugin .claude-plugin .github .github .out-of-scope .out-of-scope docs docs scripts scripts skills skills .gitignore .gitignore AGENTS.md AGENTS.md CHANGELOG.md CHANGELOG.md CONTRIBUTING.md CONTRIBUTING.md GLOSSARY.md GLOSSARY.md LICENSE LICENSE README.md README.md SCOPE.md SCOPE.md package-lock.json package-lock.json package.jso"
+  },
+  {
+   "url": "https://github.com/mattpocock/skills?ck_subscriber_id=3312975854",
+   "status": 200,
+   "text": "GitHub - mattpocock/skills: Skills for Real Engineers. Straight from my .agents directory. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} mattpocock skills Repository navigation Code Issues 190 ( 190 ) Pull requests 36 ( 36 ) Only collaborators can create PRs Discussions Actions Projects Security and quality Insights More items skills Public Notifications You must be signed in to change notification settings Fork 29.7k ( 29.7k ) Star 350k ( 350k ) You must be signed in to star a repository About Skills for Real Engineers. Straight from my .agents directory. aihero.dev/skills Resources Readme MIT license Contributing Contributing Activity Stars 350.2k stars Watchers 1.8k watching Forks 29.7k forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 618 Commits 618 Commits Folders and files Name Name Last commit message Last commit date .agents .agents .changeset .changeset .claude-plugin .claude-plugin .github .github .out-of-scope .out-of-scope docs docs scripts scripts skills skills .gitignore .gitignore AGENTS.md AGENTS.md CHANGELOG.md CHANGELOG.md CONTRIBUTING.md CONTRIBUTING.md GLOSSARY.md GLOSSARY.md LICENSE LICENSE README.md README.md SCOPE.md SCOPE.md package-lock.json package-lock.json package.jso"
+  }
+ ]
+}

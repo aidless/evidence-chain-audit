@@ -1,0 +1,25 @@
+{
+ "id": "G080",
+ "query": "该仓库是 MIT 许可。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D014",
+   "url": "https://github.com/janestreet/agent_skills",
+   "score": 10.504,
+   "excerpt": "sses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} janestreet agent_skills Repository navigation Code Issues 3 ( 3 ) Pull requests 2 ( 2 ) Actions Security and quality Insights More items agent_skills Public Notifications You must be signed in to change notification settings Fork 1.4k ( 1.4k ) Star 19.9k ( 19.9k ) You must be signed in to star a repository About Agent skills Resources Readme MIT license Contributing Contrib"
+  },
+  {
+   "doc_id": "D019",
+   "url": "https://github.com/Azhi-ss/academic-figure-skills",
+   "score": 9.374,
+   "excerpt": "re-skills www.skills.sh/azhi-ss/academic-figure-skills Topics academic-writing agent-skills claude-code claude-skills codex colorblind-palette cursor cvpr gemini-cli neurips npx-skills paper-figures powerpoint prompt-engineering scientific-visualization Resources Readme MIT license Contributing Contributing Activity Stars 249 stars Watchers 0 watching Forks 14 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 81 Commits 81 Commits Folders and files Name Name Last commit message Last commit date docs docs evals evals examples examples fig-analyze fig-analyze fig-draw fig-draw fig-pptx fig-pptx scripts scripts tests tests .gitignore .gitignore CHANGELOG.md CHANGELOG.md CONTRIBUTING.md CONTRIBUTING.md LICENSE LICENSE README.md README.md README_EN.md README_EN.md manifest.json manifest.json View all files Repository files navigation README Contributing MIT license More items Academic Figure Skills 简体中文 | English Academic paper figure skills for Claude Code, Cursor, Codex & Gemini CLI. AI 驱动的学术论文配图技能包：看材料 → 第一次出图前选定风格 → 设计并生图 → 对照原图检查。图交出去之后，会问你要不要把这张示意图做成可编辑 PPT。你同意之后， fig-pptx 才做：干净背景、一张完整的透明框架，文字是真文本框。不把图切成格子再拼回去。 是什么？ 3 个可独立安装的 agent skill。 fig-analyze 看仓库、论文、草稿和参考图。 fig-draw 定风格、写规格、生图、检查。交付后会问要不要做成可编辑 PPT，你同意之后 fig-pptx 才做。第一次出图若还没点名风格、也没有要跟随的参考图，会先展示 6 张预览并停下。「直接画」只跳过提示词展示，不代替选风格。三个画面是 classic-technical 、 pastel-airy-ui 、 "
+  },
+  {
+   "doc_id": "D010",
+   "url": "https://github.com/findscripter/everything-skills/blob/main/01-documents/citation-management/SKILL.md",
+   "score": 9.288,
+   "excerpt": "fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} findscripter everything-skills Repository navigation Code Issues Pull requests Actions Projects Security and quality Insights More items Files Expand file tree main Breadcrumbs everything-skills / 01-documents / citation-management / SKILL.md Copy path Blame More file actions Blame More file actions Latest commit History"
+  }
+ ]
+}

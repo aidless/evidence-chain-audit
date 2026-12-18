@@ -1,0 +1,57 @@
+{
+ "tweet_id": "2133124985657131279",
+ "screen": "TommyLin777",
+ "query": "不是哥们，现在连 PCB 上哪段走线容易成为瓶颈，都能让 AI 帮忙检查了？😂  刚在 GitHub 上挖到一个开源项目 kicad-pcb-workflow。  给 Codex 或 Claude Code 配上对应的 Skill，就能辅助完成 PCB 设计和检查👇  · 分析 PCB 电流密度分布 · 找出局部走线过窄的位置 · 对比不同供电方案 · https://t.co/FaEp2mPa89",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T15:05:31+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GitHub - hminhphi/kicad-pcb-workflow: Agent skills (Claude Code, Codex, OpenCode, Antigravity) for PCB design with KiCad + the KiCad MCP server: workflow, scripts, self-routing, verification, current ",
+   "url": "https://github.com/hminhphi/kicad-pcb-workflow",
+   "snippet": "## Skills"
+  },
+  {
+   "title": "GitHub - Hitheshkaranth/PCB_PI_Skill: Claude Code skill: PCB voltage drop, load regulation and heating in 3D, from Gerber files · GitHub",
+   "url": "https://github.com/Hitheshkaranth/PCB_PI_Skill",
+   "snippet": "# PCB\\_PI Skill"
+  },
+  {
+   "title": "kicad-pcb-workflow/skills/pcb-current-check/SKILL.md at main · hminhphi/kicad-pcb-workflow · GitHub",
+   "url": "https://github.com/hminhphi/kicad-pcb-workflow/blob/main/skills/pcb-current-check/SKILL.md",
+   "snippet": "# PCB current check (KiCad)"
+  },
+  {
+   "title": "GitHub - Pratham7767/Boardwright: Design PCBs in KiCad by talking to Claude Code: idea to fab files in 8 gated stages (spec, parts, power, schematic, layout, EMC, BOM, release), with ERC/DRC checks at",
+   "url": "https://github.com/Pratham7767/Boardwright",
+   "snippet": "**Boardwright helps you design a circuit board in KiCad by chatting with an AI.** You describe the board you want. The AI chooses the parts, draws the circuit, lays out the board and makes the files a factory needs to build it. At every stage Boardwright checks the work, and if a check fails the wor"
+  },
+  {
+   "title": "GitHub - studio-edul/pcb-layout-skill: PCB layout skill for AI coding agents: deterministic placement checker, power-path calculators, post-route audit, Gerber-level netlist check (Agent Skills / Clau",
+   "url": "https://github.com/studio-edul/pcb-layout-skill",
+   "snippet": "## README.md"
+  },
+  {
+   "title": "GitHub - Seeed-Studio/kicad-mcp-server: 🔌 MCP server for KiCad EDA - Analyze schematics & PCBs, trace pin-level connections, automate design editing. Works with any MCP-compatible AI tool · GitHub",
+   "url": "https://github.com/Seeed-Studio/kicad-mcp-server",
+   "snippet": "## README.md"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/hminhphi/kicad-pcb-workflow",
+   "status": 200,
+   "text": "GitHub - hminhphi/kicad-pcb-workflow: Agent skills (Claude Code, Codex, OpenCode, Antigravity) for PCB design with KiCad + the KiCad MCP server: workflow, scripts, self-routing, verification, current check, fab export, lessons learned · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} hminhphi kicad-pcb-workflow Repository navigation Code Issues Pull requests Actions Projects Security and quality Insights More items kicad-pcb-workflow Public Notifications You must be signed in to change notification settings Fork 5 ( 5 ) Star 47 ( 47 ) You must be signed in to star a repository About Agent skills (Claude Code, Codex, OpenCode, Antigravity) for PCB design with KiCad + the KiCad MCP server: workflow, scripts, self-routing, verification, current check, fab export, lessons learned Topics agent-skills antigravity claude-code codex kicad mcp opencode pcb Resources Readme MIT license Activity Stars 47 stars Watchers 0 watching Forks 5 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 2 Commits 2 Commits Folders and files Name Name Last commit message Last commit date .claude-plugin .claude-plugin docs docs examples/ sm3_hat examples/ sm3_hat skills skills .gitignore .gitignore LICENSE LICENSE README.md READM"
+  },
+  {
+   "url": "https://github.com/Hitheshkaranth/PCB_PI_Skill",
+   "status": 200,
+   "text": "GitHub - Hitheshkaranth/PCB_PI_Skill: Claude Code skill: PCB voltage drop, load regulation and heating in 3D, from Gerber files · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} Hitheshkaranth PCB_PI_Skill Repository navigation Code Issues Pull requests Actions Projects Security and quality Insights More items PCB_PI_Skill Public Notifications You must be signed in to change notification settings Fork 0 ( 0 ) Star 0 ( 0 ) You must be signed in to star a repository About Claude Code skill: PCB voltage drop, load regulation and heating in 3D, from Gerber files Topics claude-code claude-skill electronics gerber pcb power-integrity thermal-simulation Resources Readme MIT license Activity Stars 0 stars Watchers 0 watching Forks 0 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 5 Commits 5 Commits Folders and files Name Name Last commit message Last commit date assets assets docs docs evals/ four-layer-load-switch evals/ four-layer-load-switch references references scripts scripts .gitattributes .gitattributes .gitignore .gitignore LICENSE LICENSE README.md README.md SKILL.md SKILL.md View all files Repository files navigation README MIT license More items PCB_PI Skill Gerbers in. Voltage drop, hot spots"
+  },
+  {
+   "url": "https://github.com/hminhphi/kicad-pcb-workflow/blob/main/skills/pcb-current-check/SKILL.md",
+   "status": 0,
+   "text": ""
+  }
+ ]
+}

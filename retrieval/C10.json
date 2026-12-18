@@ -1,0 +1,25 @@
+{
+ "id": "C10",
+ "query": "在 NGINX 的 HTTP/2 漏洞测试里，写死的脚本跑一次卡一次，换上 GPT-6 Cyber 智能体后每次都能成功打进去。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D031",
+   "url": "https://openai.com/index/dynamic-weird-machine-programming/",
+   "score": 76.206,
+   "excerpt": "Dynamic Weird Machine Programming | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI December 15, 2026 Research Security Dynamic Weird Machine Programming Driving a live heap corruption exploit with a reasoning model. By: Dave Aitel, Member of Technical Staff at OpenAI Share Exploit primitives and (very) weird machines Exploit primitives and (very) weird machines “Programming” the live target The frontier is composition Helping address the vulnerability What we’re doing and what defenders can do Conclusion Summary Some vulnerabilities that security teams considered too difficult to exploit may now be reliably exploitable with AI. Defenders should revisit how they assess exploitability and prioritize fixes. We describe a new exploitation technique, dynamic weird machine programming , in which a model can dynamically customize its payload and exploit techniques for the current live target, for example, by taking different actions based on disclosed heap memory contents. In our tests against an NGINX HTTP/2 vulnerability, GPT‑6 Cyber achieved code execution in every trial under conditions where a conventional exploit consistently failed. Historically, "
+  },
+  {
+   "doc_id": "D032",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "score": 32.052,
+   "excerpt": "Introducing Gemini Titanium for frontier cyber defense Skip to main content Advancing frontier cyber defense with Gemini Titanium Innovation & AI Products & platforms Company news Feed Newsletter Back Innovation & AI See all in Innovation & AI Models & Research Google DeepMind Google Research Google Labs Gemini models Quantum computing See all Products Developer tools Gemini app Gemini Notebook See all Infrastructure & cloud Global network Google Cloud See all Technology Safety & Security Health See all Learn more: Google DeepMind blog Google Research blog Google Developers blog Google Cloud blog Back Products & platforms See all in Products & platforms Products Search Maps Chrome Google Photos Google Workspace Learning & Education Shopping See all Platforms Android Google Play Wear OS See all Devices Pixel Google Nest Fitbit Chromebook Googlebook See all Learn more: Google Ads & Commerce blog Waze blog YouTube blog Back Company news See all in Company news Outreach & initiatives Creating opportunity Safety & security Google.org Public policy Sustainability Health See all Leadership Sundar Pichai, CEO More authors See all Inside Google Around the globe Life at Google See all Learn more: Google Security blog Innovation & AI Innovation & AI See all in Innovation & AI Models & Research Google DeepMind Google Research Google Labs Gemini models Quantum computing See all Products Dev"
+  },
+  {
+   "doc_id": "D045",
+   "url": "http://www.chinanews.com.cn/cj/2026/12-11/10746908.shtml",
+   "score": 28.493,
+   "excerpt": "。 新手适合以副业模式轻资产试水，通过小批量内容测试市场数据，验证流量转化与变现逻辑，规避盲目重仓投入的风险。同时需搭建多元化变现体系，摆脱单一平台流量依赖。 文/广州日报全媒体记者：赵婉彤 【编辑:田博群】 更多精彩内容请进入财经频道 发表评论 文明上网理性发言，请遵守新闻评论服务协议 经济新闻精选： 西北首条高速公路零碳运输通道投运 2026年12月16日 16:45:17 从“批发集散地”到“消费目的地”：濮院毛衫年末零售升温 2026年12月16日 15:56:28 前11个月北京服务机器人产量同比增长两倍 2026年12月16日 15:33:05 业内探讨推动消费纠纷处置从被动接诉转向前置化解 2026年12月16日 14:26:23 粤见先进制造：从“三来一补”到领航级工厂 广东家电四十年跃迁 2026年12月16日 14:01:14 华北工业重镇布局氢能新赛道 “钢城”长出“氢”链条 2026年12月16日 13:41:47 （经济观察）外国游客“深度游”中国 解锁消费新场景 2026年12月15日 11:32:23 从单兵作战到抱团共赢：浙商全球化如何跑稳下一程？ 2026年12月14日 14:41:55 冰雪热带火“冷装备” 国产滑雪手套订单已排至2027年 2026年12月14日 06:46:29 福州新增一条至新加坡往返定期直飞航线 2026年12月12日 14:09:50 --> 换一批 --> 推荐阅读 1/6 2/6 3/6 4/6 5/6 6/6 黑客盯上AI，网络安全防线须前移 “甲醛焦虑”催生的高价检测治理服务靠谱吗？一文看懂 “雪龙兄弟”协同作业 南极考察为什么总会提及卸货？ 封关一年，越来越多外国人深度游海南 一块芯片，带动香港经济跑出新速度 消费税征收环节调整释放消费潜能 “限定经济”打开消费新空间 爸妈每天一把药 真的吃对了吗？ 跑完马拉松到底要休息多久再跑步，请记住这些原则 封关一年，海南以侨为桥链世界 外国游客“深度游”中国 解锁消费新场景 “涨”潮来袭！电脑、手机、游戏机，全球大涨价！ 超强厄尔尼诺来了，如何接招？ 中国黄金储备站上新台阶 一展三区，中国航展已远不止是航展 为什么一到冬天，就想吃点甜的？ 从街头小吃到漂洋过海！谁悄悄占领了中国人的早餐桌？ 第十六届中国航展参展装备透露出三重信号 --> --> 热点视频 奇闻趣事 哈尔滨冰雪奇缘来了海量“艾莎公主” 从湘沪到世界最高乡：两名藏族大学生返乡记 六小龄童：每个人都是小天才 但要选准努力方向 湖南岳阳：洞庭湖畔迎来“追鸟”季 奶龙和奶蛙真要打官司了 济南首次发现旧石器时代遗址 雪韵崇礼 冬奥小城开启冰雪文旅新篇章 封关一年看海南：企业向全球市场“加速跑” --> “卡皮巴拉”一家赏雪 熊猫冷到不想动 辣条争霸赛深圳举行 河南选手夺冠斩获十万大奖 雪落哈尔滨 “糖霜”大熊猫上线撒欢 以为是仿真面包装饰 没想到全是真列巴！麻雀天天来干饭 马斯克回应外星人是否存在 给香皂穿上“会呼吸”的毛衣？ “梅西”都来了？具身智能机器人在高交会现场开运动会 --> 精彩直播 走进《冰雪奇缘》、打卡中外地标……冰雪大世界给你“整”个世界 人文清华讲坛 | 五代十国：中华文明的一次大考 甘肃会宁5.8级地震新闻发布会 --> 新闻热图 中新画报 数万只赤麻鸭越冬 湿"
+  }
+ ]
+}

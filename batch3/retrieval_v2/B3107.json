@@ -1,0 +1,25 @@
+{
+ "id": "B3107",
+ "query": "推文结尾句「…在数学上本质就是用劣质视角（单篇文档切片）在训」在「在训」处被截断（tweets.jsonl 文本长度 155 字符），完整结论无法核对。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D016",
+   "url": "https://api.github.com/repos/AlephTX/aleph-tx/commits?per_page=100",
+   "score": 22.141,
+   "excerpt": "GitHub API: GET https://api.github.com/repos/AlephTX/aleph-tx/commits?per_page=100 (paginated, 790 commits)\ntotal_commits=790\nauthor_counts={'vimday': 634, 'Aleph (AI Agent)': 155, 'Neo': 1}\ndate_range=2026-02-13T14:31:54Z .. 2026-12-17T23:28:40Z\nmessages_mentioning_claude=137 by_month={'2026-12': 4, '2026-11': 59, '2026-03': 74}\ncolumns: sha8, author_date, author_name, commit_message\n3373b853\t2026-12-17T23:28:40Z\tvimday\tfix(pair-basis): gate pending imbalance confirmation and prioritize confirmed ADL slots  Close both Codex 6e0d2bee review findings with zero frozen diffs: - Persist pending_position_confirmation on PairBasisCoordinator whenever a sudden single-snapshot imbalance confirmation fails (e.g. HTTP 500 or non-authoritative read), blocking new entries and scale-ins on both the affected slot and sibling portfolio slots (via SiblingBudgetSnapshot and open_valuation_valid_window) without triggering false ADL while preserving trusted reduce-only exits until a subsequent uncached fetch_account_since succeeds. - Rank slots with confirmed unplanned single-leg residuals (earliest unplanned_residual_since_ms first, then config order) strictly ahead of balanced open slots and flat slots in prioritize_slot_indices, and clear prior transient step-error retry backoff upon confirmed residual detection so emergency reductions execute inside the 200 ms ADL SLA.\n6e0d2bee\t2026-12-17T22:"
+  },
+  {
+   "doc_id": "D020",
+   "url": "https://itp.cas.cn/xw/ttxw/202612/t20261214_8325110.html",
+   "score": 18.083,
+   "excerpt": "xT 张量网络压缩 1 到 8 层， GSM8K 准确率始终保持在 75.5% 到 88.0% 之间。另一方面，传统的矩阵乘积算子（ MPO ）虽然能够压缩线性层参数，却受限于一维低秩瓶颈与串行计算开销，难以把纸面上的参数压缩率转化为真实的训练与推理加速。 研究团队在两者之间走出了一条兼顾压缩率与硬件效率的新路径。团队以开源混合架构大模型的 Qwen3.5-4B 模型为起点，剥离视觉等非文本模块，完整保留负责长文本理解与上下文状态传递的 24 层 Gated DeltaNet 和 8 层全注意力层，仅针对稠密 FFN 实施逐层“瘦身”。之所以只压缩 FFN ，一是它占文本骨干参数的 53.9% ，压缩空间最大；二是已有研究表明， FFN 主要承担事实性知识的记忆，注意力层则负责依赖上下文的多步推理，压缩 FFN 相当于削减百科式记忆、保留推理骨架。具体来说，团队采用受量子多体哈密顿量局域性启发的 MixT （ Tensor Mixture ）张量网络算子，把庞大的稠密投影矩阵改写为若干互相重叠的紧凑局部核的动态加权和，并依据每轮动态测算的块影响度（ Block Influence ），依次挑选最不敏感的 18 层 FFN 压缩至原体积的 6.33% ，每压完一层即通过在线前向 KL 蒸馏恢复原模型的输出分布。在压缩完 18 层后，模型在 Gsm8k 数学题上的准确率依然能保持在 68% 以上。这种局域设计既避开了直接删层带来的容量崩盘，又让每个局部窗口都能直接映射为规整的批量稠密矩阵乘，顺畅适配现代图编译与底层计算加速，最终将文本参数缩减 28.4% 至 3.01B 。 获得紧凑的 3.01B 骨架后，团队继续在公开数据上开展五个阶段的渐进式微调，依次补齐数学推导基础、超长上下文思考、 Python 沙盒验算与答题稳定性。为了让学界和开发者真正用起来、改得动，研究团队按 Apache 2.0 协议开放了整条研发链路：除最终模型权重和推理插件外，还以独立分支完整公开了从 Stage 0 （压缩）到 Stage 5 共 7 个中间模型（ Stage 1 分为 1a 、 1b 两步）、后训练数据切片、自采样轨迹以及全量训练曲线，方便社区复现实验，或直接基于中间阶段探索包括强化学习在内的更多方向。 Jiwawa1.2-3B 模型对开头的问题给出了初步的肯定回答：从现有开源模型出发，借助张量网络压缩，用约 5.4 万元的算力，就能得到参数更少、数学推理更强的模型。这样一来，高校和科研院所研究者不必从头预训练，也能参与大模型核心技术的研究。这条路线还可以继续拓展。压缩时可以自由选择压哪些层、压多少，因此同一个母模型可以派生出不同尺寸的模型，不必为每个尺寸重复预训练。压缩也为研究模型的“专精化”提供了手段：保留推理所需的基础能力，进一步削减与数学和科学推理关系不大的知识。下一步，团队计划把这一方法推广到更多模型尺寸和更广泛的科学推理任务。更长远地看，这项工作说明，量子物理中发展起来的思想和工具不仅可以用来理解自然，也可以用来理解和改造人工智能模型。用物理的视角拆解大模型，有望帮助人们弄清推理能力究竟依托于模型中的哪些结构。这也说明，在算力之外，原理上的创新同样能推动大模型能力的提升。团队希望通过完整开放模型、数据和训练过程，让更多算力有限的研究者参与进来，共同探索"
+  },
+  {
+   "doc_id": "D042",
+   "url": "https://txtmix.com/posts/tech/dive-into-llms-sjtu-tutorial",
+   "score": 14.813,
+   "excerpt": "《动手学大模型》：上海交大 3 万+ Star 的 LLM 编程实践教程——微调/提示工程/知识编辑/RLHF 全覆盖 - Text Matrix 跳到正文 Text Matrix 技术笔记 行业快讯 视频精读 财富自由 思考与随笔 搜索 Text Matrix 搜索 技术笔记 行业快讯 视频精读 财富自由 思考与随笔 目录 《动手学大模型》：上海交大 3 万+ Star 的 LLM 编程实践教程——微调/提示工程/知识编辑/RLHF 全覆盖 posts posts 2026-04-16T01:30:00+08:00 dive-into-llms 是上海交通大学出品的 3 万+ Star 大模型教程，用 Jupyter Notebook 覆盖微调部署、提示学习、思维链、知识编辑、数学推理、文本水印、越狱攻击、隐写术、多模态、GUI Agent、RLHF 对齐等 11 个主题，并与华为昇腾联合推出国产化教程。 技术笔记 LLM, RLHF TextMatrix 收录于 技术笔记 2026-04-16 预计阅读 22 分钟 目录 1. 项目概览 2. 教程内容详解 完整课程地图 三条学习线 3. 主题一：微调与部署 4. 主题二：提示学习与思维链 5. 主题三：知识编辑 6. 主题四：数学推理 7. 主题五：模型水印 8. 主题六：越狱攻击 9. 主题七：大模型隐写 10. 主题八：多模态模型 11. 主题九：GUI 智能体 12. 主题十：智能体安全 13. 主题十一：RLHF 安全对齐 14. 一次任务如何穿过这套教程 15. 国产化：华为昇腾《大模型开发全流程》 16. 谁该用、怎么用、从哪开始 17. 常见问题 相关资源 《动手学大模型》：不教你看懂论文，教你把模型跑通 《动手学大模型》的价值不在任何单章的深度，而在于把「让模型干活」和「约束模型」这两件事放进了同一个仓库，并且全部以可运行的 Notebook 交付。 前一条主线由微调、提示学习、知识编辑、数学推理构成，解决「怎么让模型完成任务」；后一条主线由水印、越狱、隐写、RLHF（基于人类反馈的强化学习，Reinforcement Learning from Human Feedback）对齐构成，解决「模型会被怎样操纵、又该如何约束」。多数大模型课程只覆盖其中一面，这套教程两面都做，这一点就把它和同类教程区分开了。 另一个区别落在交付上：它不教「看懂论文」，教「跑通代码」。每个主题配课件、中文教程文档和可运行脚本，读者在一台机器上就能把流程走一遍，从微调一个模型，一直走到给模型做安全对齐。 项目 信息 GitHub Lordog/dive-into-llms Stars 30,000+ 类型 编程实践教程（Jupyter Notebook） 来源 上海交通大学 教师 张倬胜 语言 中文 读完后，你能判断自己该从哪条学习线入手、每章要花多少算力、哪些技术点值得上手复现，而不是只能转述「这是个 3 万 Star 的教程」。要做到这一步，下面先给课程地图和三条学习线，再逐章拆开 11 个主题的机制、代价与运行配置，用一个跨章节任务把链路串起来，最后落到国产化路线和分人群的起点建议。 1. 项目概览 教程完全免费，属公益项目，重实践。课程源自交大《自然语言处理前沿技术》（NIS8021）和《人工智"
+  }
+ ]
+}

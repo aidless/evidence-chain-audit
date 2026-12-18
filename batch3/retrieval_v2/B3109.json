@@ -1,0 +1,25 @@
+{
+ "id": "B3109",
+ "query": "学完还能拿官方认证徽章。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D033",
+   "url": "https://www.bilibili.com/video/BV1itWu6EEy9/",
+   "score": 6.124,
+   "excerpt": "三个 Agent 分工做设计 12:03 让 Claude 改 100 次网站，它彻底崩了 13:51 Grok Bot 功能怎么做：最实用的功能一次讲清 13:04 Claude Code 数据分析怎么做：不用上传真实数据 17:14 Claude Code 进阶怎么做：六级从入门到精通 19:59 设计师的 Claude Skills：7 个告别 AI 味 08:21 DeepSeek Harness 创作者模式：几分钟搭出 AI 工具 08:35 世界顶级工程师 Karpathy 到底怎么用 AI 05:24 OpenAI 和 Anthropic 的共识：循环之后是什么 22:55 Claude Office 全家桶：一个入口顶掉四个订阅 24:53 Grok Bot 的 Pages 功能 04:06 AI 编程代理常犯的 7 个错，其实是你惯出来的 13:56 学Claude Code别只会上手，20年老程序员教你审代码 21:56 用 Opus 5.5 做疯狂视频剪辑（Claude Motion） 15:22 这个 Claude Skill 我是真喜欢｜Taste Skill 10:00 Claude Opus 5.5：如何制作 Motion Graphics 17:59 一个 Skill 把 Claude 配置彻底清理 15:27 Claude 品牌设计 Skills｜5 款 Skill 拆解 06:38 Grok Bot 入门：从零搭你的 AI Agent 12:07 11 分钟用 Claude Code 搭你的首个 AI Agent 10:55 谷歌官方课：设计智能体系统的三种方式 09:05 2027 年 31 个改变生活的 Claude 用法 14:26 DeepSeek 接上 REA，逆向重建应用太猛了 06:50 AI建站教程｜5个关键模式，廉价感全消 11:19 Anthropic 给 Fable 5.2 的十条提示词新规 10:42 别再为 AI 付订阅了：5 个更强的开源替代 14:56 CapCut 插件进 ChatGPT：用提示词剪视频 08:22 重度用户如何让 Claude 额度撑过一周 10:10 Grok Bot 能做什么：30种用法盘点 14:03 Meta Muse 更新：Spaces 把聊天收成仪表盘 17:44 ChatGPT 在 Word 里怎么用？看完你就能知道 05:03 Anthropic 给 Claude 新加了 Whiteboard、Sheets 和 Data 09:49 这次 Claude 更新全变了（手机上的 Claude Code） 12:32 删掉 25 万行后 AI 跑得更顺 45:21 让你的 Claude Code 实时上网取数据 11:55 Anthropic 公布 Fable 5.2 的提示词写法 13:21 DeepSeek + REA：43 美分复刻 3D 网站 07:51 Grokbot：零代码做 App，还能替我砍价 48:34 Fable 5.2 做游戏实测：成本、提示词与画质技巧 16:17 Taste Skill 作者公开完整 AI 设计工作流 15:23 Matt Pocock 主仓库模式：让 Agent 跨所有仓库工作 08:56 AI 编程必会的 Gi"
+  },
+  {
+   "doc_id": "D019",
+   "url": "https://github.com/harry0703/MoneyPrinterTurbo",
+   "score": 4.91,
+   "excerpt": "elflare 由美国 Havenbyte LLC 运营，提供稳定、低成本的 AI API 服务，支持 GPT、Claude、Gemini、Grok 等主流模型及常用兼容协议，并提供 40 多种图像与视频模型，支持中国大陆商务合作。 缓存命中保障 ：指定的 OpenAI 价格优先、稳定和高级分组，每日缓存命中率保障分别为 65%、75% 和 85% 。符合条件的请求若未达到目标，平台会补偿差额，结算后可在用量看板查看。 充值优惠 ：单笔充值满 20 美元 可解锁 GPT 特惠分组（计费倍率 0.015），单笔充值满 50 美元 可解锁 Claude 特惠分组（计费倍率 0.03）。 通过专属链接注册 即可参与。 Infistar.cc 无限星河 感谢 Infistar.cc 无限星河 赞助本项目！Infistar.cc 提供高性价比的大模型 API 服务：大模型低至 官方 0.1 折 ，AI 生图低至 ¥0.06/张 。 一个 API Key，覆盖文案、图片与视频创作 ，支持 GPT、Claude、Gemini、DeepSeek、通义千问、可灵等主流模型，无需分组。 全模型支持验真 ，价格透明，正规备案，人民币实时计费， 支持对公发票 。 🎁 MPT 专属福利：通过 专属链接注册 即送 $5 体验额度 ，并享首充特惠。 感谢 OfoxAI 赞助本项目！MoneyPrinterTurbo 已集成 Ofox 多模型文生视频，配置 API Key 即可使用。Seedance、MiniMax H3、Wan 生成视频素材，GPT Image 2.5、Seedream 制作封面配图，GPT、Claude、Gemini、DeepSeek 打磨脚本、辅助开发。 一个 Key，文本、图像、视频共用余额 ；提供 OpenAI 兼容接口及 Anthropic、Gemini 原生接口。 按量付费、价格公开、官方渠道接入，稳定高速不限量 ，前往 OfoxAI 查看模型与价格 。 用 GPT 写视频脚本？12 月 31 日前， 查看 GPT-6.2 Sol 的适用优惠价 。 胜算云 感谢 胜算云 对本项目的赞助！胜算云是面向 AI 原生团队的模型 API 聚合平台，汇集 Claude、ChatGPT、Gemini 等海内外大语言模型及多媒体模型，支持统一接入与按量调用。 平台坚持合规 API 服务，杜绝逆向工程和资源稀释。此外平台提供企业级定制网关，包括团队成本与权限管理、智能路由、安全防护及 BYOK 密钥托管，并提供发票服务。 🎁新用户通过 此链接 注册，即可领取 10 元 Token 体验额度。 星图 AstraFlow 感谢 星图 AstraFlow 赞助本项目！ 点击领取 50 元算力金 🎬 视频模型一站式调用 ：聚合 MiniMax-H3，Seedance-2.5 等主流视频生成模型，文案生成 + 视频生成一个平台全搞定，无需多端注册、多处对接 🚀 200+ 大模型一键调用，新模型当日上架 ：聚合 DeepSeek V4.1、Kimi K3、Qwen 3.8 Max、GLM 5.3 等 200+ 主流大模型，新模型上线当天即可接入 ✅ 企业接入 ：完成企业认证后，如有前沿模型的需求接入需求，可联系平台咨询具体事项 💰 UCloud 上市公司出品，调用计费透明可控 ："
+  },
+  {
+   "doc_id": "D041",
+   "url": "https://sjtullm.gitbook.io/dive-into-llms",
+   "score": 3.542,
+   "excerpt": "前言 | 动手学大模型 Dive into LLMs For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending .md to page URLs. Skip to content 动手学大模型 Dive into LLMs ⌘ Ctrl k 动手学大模型 Dive into LLMs 前言 1. 预训练语言模型微调与部署 2. 提示学习&思维链 3. 大模型知识编辑 4. 模型水印 Powered by GitBook On this page Copy On this page 前言 《动手学大模型》系列编程实践教程 项目动机 《动手学大模型》系列编程实践教程，由上海交通大学《人工智能安全技术》课程讲义拓展而来（教师： 张倬胜 ），旨在提供大模型相关的入门编程参考。通过简单实践，帮助同学快速入门大模型，更好地开展课程设计或学术研究。如果对您有帮助，欢迎 star 。 教程目录 教程内容 简介 地址 微调与部署 预训练模型微调与部署指南：想提升预训练模型在指定任务上的性能？让我们选择合适的预训练模型，在特定任务上进行微调，并将微调后的模型部署成方便使用的Demo！ [ Slides ] [ Tutorial ] 提示学习与思维链 大模型的API调用与推理指南：“AI在线求鼓励？大模型对一些问题的回答令人大跌眼镜，但它可能只是想要一句「鼓励」 [ Slides ] [ Tutorial ] 知识编辑 语言模型的编辑方法和工具：想操控语言模型在对指定知识的记忆？让我们选择合适的编辑方法，对特定知识进行编辑，并将对编辑后的模型进行验证！ [ Slides ] [ Tutorial ] 模型水印 语言模型的文本水印：在语言模型生成的内容中嵌入人类不可见的水印 [ Slides ] [ Tutorial ] 多模态模型 TBD TBD 后门攻击 TBD TBD 免责声明 本教程所有内容仅仅来自于贡献者的个人经验、互联网数据、日常科研工作中的相关积累。所有技巧仅供参考，不保证百分百正确。若有任何问题，欢迎提交 Issue 或 PR。另本项目所用徽章来自互联网，如侵犯了您的图片版权请联系我们删除，谢谢。 欢迎贡献 本教程目前是一个正在进行中的项目，如有疏漏在所难免，欢迎任何的PR及issue讨论。 贡献者列表 感谢以下同学对本项目的支持与贡献: 上海交通大学 袁童鑫 上海交通大学 马欣贝 上海交通大学 何志威 Next 1. 预训练语言模型微调与部署 Last updated 2 years ago 《动手学大模型》系列编程实践教程 项目动机 教程目录 免责声明 欢迎贡献 贡献者列表"
+  }
+ ]
+}

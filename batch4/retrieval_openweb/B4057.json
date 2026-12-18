@@ -1,0 +1,51 @@
+{
+ "id": "B4057",
+ "query": "该学生（孙俊涵）已有公开的 JEPA 相关论文，例如 SADL（其为第一作者）。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-18T09:34:49+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Junhan Sun (孙俊涵) · World Models & Embodied AI",
+   "url": "https://davidsunok.github.io/",
+   "snippet": "Zhejiang University · Computer Science"
+  },
+  {
+   "title": "GitHub - zju3dv/SADL: Official SADL GitHub repository for the paper \"SADL: On the Demand-Supply Geometry of Representation Collapse\". PyTorch code for Supply And Demand Loss in JEPA world models. · Gi",
+   "url": "https://github.com/zju3dv/SADL",
+   "snippet": "# zju3dv/SADL"
+  },
+  {
+   "title": "[2611.21596] SADL: On the Demand-Supply Geometry of Representation Collapse",
+   "url": "https://arxiv.org/abs/2611.21596",
+   "snippet": "# Computer Science > Robotics"
+  },
+  {
+   "title": "Junhan Sun's JEPA claim: what he said and what is public",
+   "url": "https://jepasolved.com/junhan-sun-jepa-claim",
+   "snippet": "## What he has already published on JEPA"
+  },
+  {
+   "title": "SADL: On the Demand-Supply Geometry of Representation Collapse",
+   "url": "http://zju3dv.github.io/SADL",
+   "snippet": "**Self-supervised representation learning** · JEPA · World models"
+  },
+  {
+   "title": "和 SADL 作者孙俊涵聊聊：JEPA 的表征塌缩从哪里开始？ | 42号电波",
+   "url": "https://ai.42how.com/article/sadl-jepa-representation-collapse-interview",
+   "snippet": "如果两张有差异的图像经过编码后，得到的表征几乎一样，模型就很难通过表征作出正确判断。 **当许多原本不同的画面都被编码得难以区分，就会出现「表征塌缩」。**"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://davidsunok.github.io/",
+   "status": 200,
+   "text": "Junhan Sun (孙俊涵) · World Models & Embodied AI Skip to content Junhan Sun About Publications Software Contact Zhejiang University · Computer Science Junhan Sun 孙俊涵 I am a first-year Ph.D. student at Zhejiang University, working with Prof. Guofeng Zhang at Zhejiang University and Prof. Hao Zhao at Tsinghua University. My research connects predictive representations , world models , and embodied control . I am interested in how learned models turn visual goals into efficient, purposeful action. Previously: Chu Kochen Honors College, Zhejiang University. Email Google Scholar GitHub X CAD&CG · Hangzhou, China Research Representation → Intent → Action · Learning the world to act in it. Explore INTACT ↗ Publications Public preprints · * Equal contribution Representation collapse arXiv preprint · 2026 SADL: On the Demand-Supply Geometry of Representation Collapse Junhan Sun , Yigui Feng, Mingzhe Liu, Haoyan Xu, Lei Ye, Ziqi Han, Hanru Bai, Yanzhao Zhang, Hao Zhao, Guofeng Zhang Constraining the encoder only when its supply of representation differences falls short of the projector's demand prevents JEPA collapse without extra networks or parameters. Paper ↗ Project ↗ SADL on GitHub ↗ Perceptive humanoid control arXiv preprint · 2026 P-BFM: Perceptive Behavioral Foundation Models for Humanoid Control via Unsupervised Reinforcement Learning Xue Wang, Yitang Li, Yiming Zhang, Siqin Wang, Junhan Sun , Zhihao Liu, Yaojie Shen, Jingbo Yuan, Hao Zhao, Qingdu Li A perceptive behavioral foundation model separates terrain-invariant intent from terrain-conditioned realization, so one intent yields terrain-appropriate whole-body motion. Paper ↗ Project ↗ Real-world game · 3.5× playback arXiv preprint · 2026 From Hitter to Player: Separating Motor Execution and Strategy in Competitive Humanoid Table Tennis Fanrong Dong, Ziyi Sun, Ziqi Han, Junhan Sun , Lei Ye, Zetong Jing, Hao Zhao, Shaoxun Liu, Rongrong Wang A landing-target interface separates humanoid stroke execution from a self-play strategy policy, supporting complete 11-point games against a human. Paper ↗ Project ↗ Real-world interaction arXiv preprint · 2026 I-BFM: Reward-Conditioned Robust Humanoid Interaction via Unsupervised Reinforcement Learning Ziqi Han*, Yitang Li*, Junhan Sun* , Fanrong Dong, Yaojie Shen, Lei Ye, Zetong Jing, Yongqi Zhang, Yiming Zhang, Xue Wang, Hao Zhao A reward-conditioned humanoid policy learns reusable object interaction and recovery skills through unsupervised reinforcement learning. Paper ↗ Project ↗ Co-first author ▶ Play demo Simulation · 8 s arXiv preprint · 2026 FlexiWorld: Learning and Planning via Flexible Action Chunks Across Multiple Time Scales Shidu Ren*, Qilin Gu*, Zhenghao Ni*, Junhan Sun , Jiaqi Wang, Damien Scieur, Yunze Liu A JEPA world model combines variable-length action chunks and goal-conditioned action generation for planning across time scales. Paper ↗ Project ↗ Code ↗ Models ↗ Onboard humanoid control arXiv preprint · 2026 PredActor: Predictive Action Di"
+  },
+  {
+   "url": "https://github.com/zju3dv/SADL",
+   "status": 200,
+   "text": "GitHub - zju3dv/SADL: Official SADL GitHub repository for the paper \"SADL: On the Demand-Supply Geometry of Representation Collapse\". PyTorch code for Supply And Demand Loss in JEPA world models. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} zju3dv SADL Repository navigation Code Issues 2 ( 2 ) Pull requests 6 ( 6 ) Actions Projects Security and quality Insights More items SADL Public Notifications You must be signed in to change notification settings Fork 60 ( 60 ) Star 356 ( 356 ) You must be signed in to star a repository About Official SADL GitHub repository for the paper \"SADL: On the Demand-Supply Geometry of Representation Collapse\". PyTorch code for Supply And Demand Loss in JEPA world models. zju3dv.github.io/SADL/ Topics jepa pytorch representation-collapse representation-learning sadl self-supervised-learning supply-and-demand-loss world-models Resources Readme MIT license Activity Custom properties Stars 356 stars Watchers 2 watching Forks 60 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 7 Commits 7 Commits Folders and files Name Name Last commit message Last commit date assets assets docs docs eval eval src src tests tests third_party third_party tools tools .gitignore .gitignore"
+  }
+ ]
+}

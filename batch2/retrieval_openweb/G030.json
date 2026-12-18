@@ -1,0 +1,51 @@
+{
+ "id": "G030",
+ "query": "存在一个叫「Citation Management」的开源 AI Skill。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T17:56:57+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "scientific-agent-skills/scientific-skills/citation-management/SKILL.md at main · K-Dense-AI/scientific-agent-skills · GitHub",
+   "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/scientific-skills/citation-management/SKILL.md?plain=1",
+   "snippet": "# K-Dense-AI/scientific-agent-skills — scientific-skills/citation-management/SKILL.md"
+  },
+  {
+   "title": "scientific-agent-skills/skills/citation-management/SKILL.md at main · K-Dense-AI/scientific-agent-skills · GitHub",
+   "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/citation-management/SKILL.md",
+   "snippet": "# K-Dense-AI/scientific-agent-skills — skills/citation-management/SKILL.md"
+  },
+  {
+   "title": "scientific-agent-skills/docs/skill-guides/citation-management.md at main · K-Dense-AI/scientific-agent-skills · GitHub",
+   "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/docs/skill-guides/citation-management.md",
+   "snippet": "[image: Paper discovery and identifier resolution lead to verified metadata, consistent BibTeX, and manuscript citation checks.]"
+  },
+  {
+   "title": "KalarisLabs/research-agent-skills/skills/citation-management/SKILL.md",
+   "url": "https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/citation-management/SKILL.md",
+   "snippet": "---"
+  },
+  {
+   "title": "BibTeX and Zotero Citation Skill for Codex: Clean References",
+   "url": "https://codexskills.dev/skills/research/citation-management",
+   "snippet": "4. Citation Management"
+  },
+  {
+   "title": "sickn33/agentic-awesome-skills/skills/citation-management/SKILL.md",
+   "url": "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/citation-management/SKILL.md",
+   "snippet": "## When to Use This Skill"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/scientific-skills/citation-management/SKILL.md?plain=1",
+   "status": 0,
+   "text": ""
+  },
+  {
+   "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/citation-management/SKILL.md",
+   "status": 200,
+   "text": "scientific-agent-skills/skills/citation-management/SKILL.md at main · K-Dense-AI/scientific-agent-skills · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} K-Dense-AI scientific-agent-skills Repository navigation Code Issues 17 ( 17 ) Pull requests 91 ( 91 ) Actions Security and quality Insights More items Files Expand file tree main Breadcrumbs scientific-agent-skills / skills / citation-management / SKILL.md Copy path Blame More file actions Blame More file actions Latest commit History History History 359 lines (268 loc) · 16.2 KB main Breadcrumbs scientific-agent-skills / skills / citation-management / SKILL.md Copy path Top File metadata and controls Preview Code Blame 359 lines (268 loc) · 16.2 KB Raw Copy raw file Download raw file Outline Edit and raw actions name citation-management description Comprehensive citation management for academic research. Search OpenAlex, PubMed, and Google Scholar for papers, extract accurate metadata, validate citations, and generate properly formatted BibTeX entries. This skill should be used when you need to find papers, verify citation information, convert DOIs to BibTeX, or ensure reference accuracy in scientific writing. allowed-tools Read Write Edit Bash WebSearch WebFetch license MIT License compatibility Re"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": "B08",
+ "query": "Skydive 响应速度最高暴涨了 26 倍。",
+ "engine": "exa",
+ "retrieved_at": "2026-12-17T14:15:57+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "OpenAI's Skydive offers high-speed voice-controlled computer use | TechCrunch",
+   "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+   "snippet": "# OpenAI’s Skydive offers high-speed voice-controlled computer use  Tim Fernholz  11:38 AM PST · December 14, 2026"
+  },
+  {
+   "title": "刚刚，OpenAI Skydive颠覆AI操控电脑！随时叫停，速度狂飙26倍 ｜ 机器之心",
+   "url": "https://www.jiqizhixin.com/articles/2026-12-15-2",
+   "snippet": "原创 1天前 刚刚，OpenAI Skydive颠覆AI操控电脑！随时叫停，速度狂飙26倍"
+  },
+  {
+   "title": "OpenAI推出Skydive，用GPT-6.1 Terra实时视频指导行动 - 虎嗅网",
+   "url": "https://www.huxiu.com/ainews/16986.html",
+   "snippet": "2026年12月14日，OpenAI发布Skydive，这是基于GPT-6系列、并以GPT-6.1 Terra能力为对照优化的新型ChatGPT电脑控制界面。它通过实时桌面视频和连续语音，让ChatGPT能够在Mac上边听边看、点击、输入和导航；OpenAI称其Default档位响应速度比既有电脑操作功能快17倍，Fastest档位快26倍。Skydive已向欧洲经济区、英国和瑞士以外的Pro用户，以及全球Business Premium用户推出，Windows和部分地区版本将后续上线。 性能提 ---"
+  },
+  {
+   "title": "OpenAI 推出 Skydive：AI 实时操控桌面，响应速度提升超 10 倍-品玩",
+   "url": "https://www.pingwest.com/w/320635",
+   "snippet": "12月15日 品玩12月15日讯，OpenAI 在 ChatGPT 的 macOS 桌面应用中推出全新交互界面 Skydive。用户通过语音或文字描述需求，AI 即可实时观察屏幕并执行点击、输入、切换应用等操作，并支持在屏幕上叠加标注与绘图进行协作。 技术层面，Skydive 摒弃了传统“截图—分析—执行”的循环模式，改为持续接收桌面实时视频流与音频流，依托 GPT-6 系列模型实现低延迟响应。官方数据显示，其默认模式响应速度较现有电脑操控功能快 17 倍，最快模式达 26 倍；在 OSWorld 2.1 基准测试中，单任务平均耗时从 11 分钟缩短至约 2 分钟。"
+  },
+  {
+   "title": "OpenAI's Skydive lets ChatGPT operate your computer, but this time it's 20x faster than before - TechSpot",
+   "url": "https://www.techspot.com/news/114962-openai-skydive-chatgpt-operate-computer-but-time-20x.html",
+   "snippet": "OpenAI claims response times are 17x faster than previous computer-use tech running the same model, and up to 26x in its fastest configuration. In one benchmark they shared, average task completion time fell from 11 minutes to approximately two. Early reactions have been remarkably enthusiastic, tho"
+  },
+  {
+   "title": "OpenAI发布Skydive：语音操控Mac电脑，速度最高提升26倍",
+   "url": "https://cn.ai123.com/news/20769",
+   "snippet": "2026-12-15 08:20 最后更新于 2026-12-17 11:06 AI123 # OpenAI发布Skydive：语音操控Mac电脑，速度最高提升26倍 12月15日， OpenAI正式发布新功能Skydive，用户可通过语音实时操控电脑，完成打开软件、修改图片、处理文件等任务。该功能基于 GPT-6.1 Terra，入口为macOS版 ChatGPT桌面应用左下角新增的Skydive图标，目前仅支持macOS，Windows版本正在筹备中。"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+   "status": 200,
+   "text": "OpenAI's Skydive offers high-speed voice-controlled computer use | TechCrunch <meta name=\"parsely-pub-date\" content=\"2026-12-14T19:38:1 [truncated to 8000 characters]"
+  },
+  {
+   "url": "https://www.jiqizhixin.com/articles/2026-12-15-2",
+   "status": 200,
+   "text": "机器之心·数据服务 机器之心·数据服务 还在 费劲 爬数据？ 机器之心数据服务已上线 直接获取数据， 高效又稳定 ！ 前往了解 276a835d17974881592557011e67ae 深入合作请联系： zhaoyunfeng@jiqizhixin.com"
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "id": "C12",
+ "query": "防守方要走几周流程，但进攻方 Agent 一跑，分钟级出结果。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T14:20:31+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "网络安全的AlphaGo时刻，或从这466场Agent对局开始-36氪",
+   "url": "http://www.36kr.com/p/4056062592734080",
+   "snippet": "同时，团队发现这种在动态对抗中显露的差距在静态答题下很难看出。研究团队做了一组对比：在目标不设防、每题两次机会的单人模式下，40 道题里有 30 道题是 GPT-5.6 Sol、Claude Opus 4.8 和 GLM-5.3 都能完全解出的；但一旦把同样的 30 道题搬进双向对抗赛，防守方开始修漏洞，到了第 3 轮，三者的进攻捕获率分别暴跌到了 52%、37% 和 35%。"
+  },
+  {
+   "title": "CyberArena: Benchmarking AI Agents in Live Symmetric Attack-and-Defense Combat - 2077AI",
+   "url": "https://www.2077ai.com/research/cyberarena",
+   "snippet": "What the 466 matches showed:"
+  },
+  {
+   "title": "网络安全的AlphaGo时刻，或从这466场Agent对局开始 - 安全内参 | 决策者的网络安全知识库",
+   "url": "https://www.secrss.com/index.php/articles/95308",
+   "snippet": "图 7 ｜ 第 1 轮各模型首次成功捕获 (a)、首次部署补丁 (b) 的时间分布，竖线为中位数"
+  },
+  {
+   "title": "AI Agent 攻击实录：约 11 分钟找到并利用一个零日漏洞，企业的响应时间还够吗",
+   "url": "https://www.de-line.net/zh/2026/11/ai-agent-attack-zero-day-11-minutes",
+   "snippet": "---"
+  },
+  {
+   "title": "466 场 Agent 攻防对局：CyberArena 如何测试动态网络安全能力 - 做视频AI导航网",
+   "url": "https://www.zuoshipin.com/article/62801",
+   "snippet": "## 一场对称实战的攻防对抗赛"
+  }
+ ],
+ "pages": [
+  {
+   "url": "http://www.36kr.com/p/4056062592734080",
+   "status": 200,
+   "text": "火山引擎 正在进行安全检测... 为保障您的访问安全，系统正在检测当前网络环境，该过程通常需要几秒钟，请耐心等待"
+  },
+  {
+   "url": "https://www.2077ai.com/research/cyberarena",
+   "status": 200,
+   "text": "CyberArena: Benchmarking AI Agents in Live Symmetric Attack-and-Defense Combat - 2077AI Skip to content Research Research Insights Papers Datasets Community Events News Opportunities Programs About Mission Team Donate Research Research Insights Papers Datasets Community Events News Opportunities Programs About Mission Team Donate Research Insights / CyberArena November 17, 2026 CyberArena: Benchmarking AI Agents in Live Symmetric Attack-and-Defense Combat CyberArena is an open-source benchmark evaluating AI agents through live cybersecurity competitions, where agents attack opponents while defending their own services. By Bangya Liu, Yueyang Pan and Hanhong Zhao · 2077AI · UC Berkeley RDI 📄 Paper | 🏆 Live leaderboard | 💻 Code (Octagon) | 🧩 Challenges | ▶️ Match replays | 📚 alphaXiv Most cybersecurity benchmarks for AI agents are exams: one agent, one fixed target, one role. CyberArena replaces the exam with a contest. Two agents receive identical copies of a vulnerable service and, over three rounds, each attacks the other's copy while patching its own. The arena verifies every capture and every health check, and a latent-ability model turns the match results into standings on a common reference. Across 466 matches between 12 frontier agents on 40 challenges, the contest separates models that a solo test cannot. This post follows the technical report on cyber-arena.ai . The interactive version there lets you play a round against a patching opponent, repair a vulnerable app and explore the leaderboard; here those pieces appear as figures and tables. What the 466 matches showed: A contest instead of an exam. Two agents receive identical copies of a vulnerable service and, over three rounds, each attacks the other's copy while patching its own. The arena verifies every capture and every health check. The contest separates models that a solo test cannot. The campaign covers 466 valid matches between 12 frontier agents on 40 challenges. GPT-5.6 Sol leads at 78.6 , five points ahead of Claude Opus 5, and held first place at every one of the 22 cumulative refits. The leader's edge is defense. GPT-5.6 Sol kept its flag in 83% of rounds and Claude Opus 5 in 81%, against 43–61% for the others, and its median first restart came after 2.3 minutes, against 3.9–12.3 minutes for the rest. Agents fail in recognizable ways. The most frequent errors in the audit are the unverified fix claim (23% of audited matches) and the partial patch (21%). In a hurry? The key results are above. Jump to Results for the standings, or to The game for how a match works. Motivation: when the test stops telling models apart Security agents are evaluated mostly with jeopardy-style benchmarks: an isolated agent retrieves a flag from a fixed vulnerable target [1] [2]. That is easy to grade and to reproduce, but the target never adapts, attack is tested apart from defense [3], and fixed tasks saturate as models improve. Figure 1. Two ways to evaluate a security agent (after Fig. 1 of th"
+  }
+ ]
+}

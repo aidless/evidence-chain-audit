@@ -1,0 +1,51 @@
+{
+ "id": "B3011",
+ "query": "支持多账号（Gmail/Google 账号）切换与草稿隔离。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:18:33+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Manage multiple accounts",
+   "url": "http://shortwave.com/docs/how-tos/multi-account",
+   "snippet": "# Manage multiple accounts"
+  },
+  {
+   "title": "How to Link Multiple Gmail Accounts (2026) | Slashy",
+   "url": "https://www.slashy.com/blog/how-to-link-multiple-gmail-accounts-2026",
+   "snippet": "## How do you link two Gmail accounts?"
+  },
+  {
+   "title": "Multiple Gmail accounts: how to manage them, with and without AI",
+   "url": "https://upsy.ai/guides/multiple-gmail-accounts",
+   "snippet": "# Multiple Gmail accounts: how to manage them, with and without AI"
+  },
+  {
+   "title": "优化 Gmail 收件箱的妙招 - Google Workspace 学习中心",
+   "url": "https://support.google.com/a/users/answer/9282734?hl=zh-Hans",
+   "snippet": "## 按类别整理电子邮件"
+  },
+  {
+   "title": "How to Manage Multiple Gmail Accounts Without Signing Out",
+   "url": "https://sekin.in/how-to-manage-multiple-accounts-in-google-gmail",
+   "snippet": "## Choose the method that matches your goal"
+  },
+  {
+   "title": "如何管理多个 Google 账号 - WebCatalog",
+   "url": "https://webcatalog.io/zh-CN/blog/how-to-manage-multiple-google-accounts",
+   "snippet": "---"
+  }
+ ],
+ "pages": [
+  {
+   "url": "http://shortwave.com/docs/how-tos/multi-account",
+   "status": 0,
+   "text": ""
+  },
+  {
+   "url": "https://www.slashy.com/blog/how-to-link-multiple-gmail-accounts-2026",
+   "status": 200,
+   "text": "How to Link Multiple Gmail Accounts (2026) | Slashy Product Enterprise Pricing Security Log in Get started Blog → Intelligent Inbox How to Link Multiple Gmail Accounts (2026) Google has four ways to link multiple Gmail accounts: the switcher, forwarding, Send as and delegation. What each does, where it stops, and what else works. Harsha Gaddipati Oct 6, 2026 · 7 min read On this page How do you link two Gmail accounts? How do you switch between Gmail accounts without signing out? Can you forward one Gmail account into another? Can you send from another address in Gmail? What about pulling other accounts into Gmail? How does Gmail delegation work? When is a unified client the better answer? What to choose if Frequently asked questions Related reading TL;DR To link two Gmail accounts, forward the second account's mail into the first, then add the second address under Send mail as so you can reply from it. Google's other two tools are the account switcher and delegation. None of them gives you one inbox with one search box; a unified client does. \"Link\" means different things to different people, and Gmail has a separate feature for each meaning. Some people want to switch between accounts faster. Others want mail from a second address to land in the first, or want to reply as an address they own. A smaller group wants an assistant or a teammate to handle an inbox for them. This guide matches each goal to the Google feature built for it, using Google's own help pages read on October 6, 2026, and says where each one stops. If your second account is on Outlook rather than Gmail, our Gmail and Outlook guide covers that pairing instead. How do you link two Gmail accounts? Most people asking this want to read and answer a second Gmail address from their main one. Google's own tools do that in two steps, both on the web, using the help pages cited in the sections below: Forward the second account into the main one. Sign in to the second account, open Settings, then the Forwarding and POP/IMAP tab, add your main address, confirm it from the email Google sends there, and choose \"Forward a copy of incoming mail to.\" Reply as the second address. In the main account, open Settings, then Accounts and Import, add the second address under \"Send mail as,\" verify it, and pick it on the From line when you write. Forwarding only moves new mail, so old messages stay in the second account. Send as keeps working for Gmail and Google Workspace addresses after January 2027, when Google drops it for third-party addresses. Here is how the four built-in methods compare: Method What it links Old mail included? Reply as the other address? Limit to know Account switcher Nothing; two signed-in accounts, one at a time Yes, in each account Yes, by switching Separate search and notifications per account Forwarding New mail from one account into another No, new mail only, spam skipped Only with Send as Replies come from the receiving account by default Send mail as Your From address"
+  }
+ ]
+}

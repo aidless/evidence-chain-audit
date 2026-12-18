@@ -1,0 +1,51 @@
+{
+ "id": "G040",
+ "query": "动作搜索：9,000 条候选序列→0 条（Direct 模式）。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T17:58:21+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "humanoid-motion-intelligence/技术与研究/论文逐篇解读/P408.md at main · RealXiaoze/humanoid-motion-intelligence · GitHub",
+   "url": "https://github.com/RealXiaoze/humanoid-motion-intelligence/blob/main/%E6%8A%80%E6%9C%AF%E4%B8%8E%E7%A0%94%E7%A9%B6/%E8%AE%BA%E6%96%87%E9%80%90%E7%AF%87%E8%A7%A3%E8%AF%BB/P408.md",
+   "snippet": "---"
+  },
+  {
+   "title": "世界模型不再「盲搜」9000次：浙大、清华等团队提出INTACT，直接从意图生成动作_腾讯新闻",
+   "url": "https://news.qq.com/rain/a/20260731A0ATG000",
+   "snippet": "**背景**"
+  },
+  {
+   "title": "世界模型不再「盲搜」9000次：浙大、清华等团队提出INTACT，直接从意图生成动作- 五度易链",
+   "url": "https://info.datadowell.com/rgzn/0-1786593639953.html",
+   "snippet": "* 项目主页：https://zju3dv.github.io/INTACT-JEPA/"
+  },
+  {
+   "title": "INTACT: Isomorphic Intent-to-Action Learning for Search-Free World Models - Research Summary - Developers Digest",
+   "url": "https://www.developersdigest.tech/papers/intact-isomorphic-intent-to-action-learning-for-search-free-world-models",
+   "snippet": "July 28, 2026 [arXiv:2607.26056](https://arxiv.org/abs/2607.26056) 71 upvotes"
+  },
+  {
+   "title": "从匹配到生成：学习用于生成式文本到动作检索的层级语义动作 ID | alphaXiv",
+   "url": "https://www.alphaxiv.org/zh/abs/2611.36827",
+   "snippet": "[摘要](https://alphaxiv.org/zh/abs/2611.36827) [论文](https://alphaxiv.org/zh/pdf/2611.36827)"
+  },
+  {
+   "title": "llm-from-zero-to-interview/book-16-reasoning-models/chapters/06-search与tree-of-thought.md at main · ChanChiChoi/llm-from-zero-to-interview · GitHub",
+   "url": "https://github.com/ChanChiChoi/llm-from-zero-to-interview/blob/main/book-16-reasoning-models/chapters/06-search%E4%B8%8Etree-of-thought.md",
+   "snippet": "## 0.1 一个具体问题：同一目标，几条不同的路"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/RealXiaoze/humanoid-motion-intelligence/blob/main/%E6%8A%80%E6%9C%AF%E4%B8%8E%E7%A0%94%E7%A9%B6/%E8%AE%BA%E6%96%87%E9%80%90%E7%AF%87%E8%A7%A3%E8%AF%BB/P408.md",
+   "status": 200,
+   "text": "humanoid-motion-intelligence/技术与研究/论文逐篇解读/P408.md at main · RealXiaoze/humanoid-motion-intelligence · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} RealXiaoze humanoid-motion-intelligence Repository navigation Code Issues 1 ( 1 ) Pull requests Actions Projects Security and quality Insights More items Files Expand file tree main Breadcrumbs humanoid-motion-intelligence / 技术与研究 / 论文逐篇解读 / P408.md Copy path Blame More file actions Blame More file actions Latest commit History History History 54 lines (34 loc) · 5.09 KB main Breadcrumbs humanoid-motion-intelligence / 技术与研究 / 论文逐篇解读 / P408.md Copy path Top File metadata and controls Preview Code Blame 54 lines (34 loc) · 5.09 KB Raw Copy raw file Download raw file Outline Edit and raw actions title INTACT: Isomorphic Intent-to-Action Learning for Search-Free World Models track 世界模型、VLA与Agent INTACT：从当前画面和目标画面直接求出动作 论文 · 论文 v2 正文 · RoboParty 项目页 · 代码 · 复评记录 给机器人一张按下桌铃的目标图，常见的做法是先采样许多段手臂动作，用世界模型逐一预测结果，再挑选最接近目标的一段。INTACT 把“从目标反推动作”放进世界模型的训练过程。执行时，策略读入当前画面、目标画面和上一段动作，直接给出下一段控制量。机械臂走完这一小段，再看一眼桌铃，重新决定往哪儿动。 一段示范为什么能教两次 相机记录了手臂从桌边伸向桌铃的过程。对其中一次移动，训练数据给出了三个画面：移动前、移动后，以及这段示范的终点。它们经过同一个编码器，得到当前表征、后继表征和目标表征。论文 §III-A 至 §III-C 把每五个底层控制步组成一个动作块，每个八帧窗口提供七次相邻转移。 训练信号 模型看到什么 需要学会什么 前向预测 近期画面表征与实际动作块 预测执行后的下一帧表征，最长回看三组状态与动作 "
+  },
+  {
+   "url": "https://news.qq.com/rain/a/20260731A0ATG000",
+   "status": 200,
+   "text": "世界模型不再「盲搜」9000次：浙大、清华等团队提出INTACT，直接从意图生成动作_腾讯新闻 世界模型不再「盲搜」9000次：浙大、清华等团队提出INTACT，直接从意图生成动作 机器之心 2026-07-31 18:38 发布于 天津 机器之心官方账号 问AI · 世界模型从预测者变行动者，关键突破了什么？ 浙大清华新作 INTACT ，同构算子学习意图动作映射新范式 Junhan Sun・Hao Zhao・Guofeng Zhang｜浙江大学・清华 AIR・InSpatio・RoboParty Lab 只训练 1 个 epoch，不采样任何候选动作序列，INTACT 在四项 LeWM 官方任务上取得 95.33% 的平均成功率；需要时，小规模局部验证还能进一步提升到 96.86% ，同比相关模型耗时降至 1/300 。 世界模型 已经能够预测 “执行一个动作后，世界会发生什么”，但真正部署时，它往往仍然无法直接回答另一个更关键的问题： 现在应该怎么做？ 传统 方法通常依赖 CEM 或 MPPI，从大量随机生成的候选动作中反复预测、筛选答案。也就是说，世界模型虽然会预测未来，却仍然需要通过大规模搜索才能决定下一步行动。 浙江大学、清华大学智能产业研究院、影溯 InSpatio、RoboParty Lab 等团队提出的 INTACT（INtent-To-ACTion） ，一种基于端到端 JEPA 的无搜索世界模型控制方法，试图改变这一范式：直接利用离线轨迹中已有的状态、动作与未来 结果，将运动意图转化为动作模型可以读取的语义接口，使模型无需搜索候选动作序列，就能直接生成动作计划；只有在精细接触或局部修正等复杂场景中，才引入小规模搜索进行验证。 论文标题：Isomorphic Intent-to-Action Learning for Search-Free World Models 论文地址： https://arxiv.org/abs/2607.26056 项目主页：https://zju3dv.github.io/INTACT-JEPA/ Github 主页：https://github.com/zju3dv/INTACT-JEPA 影溯 InSpatio： https://www.inspatio.com/ RoboParty Lab ：https://lab.roboparty.com/ 视频链接：https://mp.weixin.qq.com/s/KXonT9iTcrT-2b8K2BNY7w 背景 传统方案通常前向只是做了未来预测器亦或者是 mask 中间 latent 的还原器，把这个反问题交给 CEM 或 MPPI：随机生成大量动作序列，让世界模型逐条预测，再从中选出最接近目标的一条。 以 LeWM 的典型设置为例，CEM 在一次规划中最多评估 300×30，即 9000 条候选序列。搜索本身并没有错，但它会带来额外延迟，也让世界模型学到的动作信息在部署时无法被直接读取。 与此同时，VLA 训练过程冻结 Encoder 去训练 Actor 的方式，只是将多模态过滤去进行动作生成，却并没有考虑到编码后的潜空间和动作空间的语义信息对齐。这种没有进行明确意图族和动作族正确映射关系的训练方式，会让模型在生成意图和意图完整生成动作上存在明显 GAP。 相关工作 潜在世界模型与搜索式控制 LeWM 一类方法首先训练视觉编码器与 Forward Predictor，让模型在潜在空间中预测动作后的未来状态。部署时，世界模型主要充当 “候选动作的裁判”：CEM 或 MPPI 提议动作，Forward Predictor 展开未来，目标代价再对候选进行排序。 逆动力学与目标条件策略 局部逆动力学可以从真实相邻状态恢复动作，目标条件策略则可以根据当前状态和未来目标直接输出控制。前者具有物理锚点却无法在行动前获得下一状态，后者可部署却容易退化成单独的目标条件行为克隆。INTACT 关注的正是这两类条件如何 通过同一个动作算子建立一致语义 。 从搜索先验到直接动作接口 已有工作也会训练动作先验来辅助采样，但搜索仍然承担寻找主方向的职责。INTACT 的区别在于，它让目标 意图本身处在训练支持上 ，并将同一个 INTACT Predictor 直接保留为部署接口，使搜索从必选项变成可选验证器。 方法 系统概述 如图 1 所示，INTACT 在原有 Forward Predictor 之外增加一个共享的条件动作算子。训练时，真实局部变化和未来目标变化被巧妙地以相同的输入结构和不同的梯度传播策略进行 INTACT Predict；推理时，目标分支直接生成动作块，Forward Predictor 继续负责未来展开、重规划与可选验证。 图 1. INTACT 的共享编码器、双意图分支与 Search-Free Direct 控制框架 两种运动意图 INTACT 的关键观察很朴素：离线机器人轨迹里已经同时存在状态、动作和未来结果。每一段真实转移都告诉模型，某个动作在当前状态下造成了什么局部变化；同一条轨迹中的未来帧，又可以描述机器人最终想实现的目标变化。也就是说， 让模型站在当前状态下有一个想要去未来明确目标的意图，以序列里面下一帧的各种实际动作为参考，给出最合适的贴近意图的动作。 第一类条件是局部意图：它来自真实相邻状态之间的变化，为模型提供动作与物理可达性的锚点。第二类条件是目标意图：它来自当前状态与未来目标之间的完整位移，在执行动作之前即可获得，因此能够成为直接控制条件。 同构 Backbone 与同构 Input 两类条件进入同一个 INTACT Predictor，并共享相同的输入结构和参数。这种同构模型架构并 不强迫局部变化与未来目标在潜在空间中数值相等 ，而是让它们在需要相近的控制行为时， 映射到相容的动作分布 。与此同时，Forward Predictor 继续保留接触、障碍和后续预测所需的信息。 INTACT 不要求两种意图 “长得一样”，只要求：当它们需要相近的控制行为时，模型能够读出相容的动作。 Search-Free Direct 与可选 Guarded Verification INTACT 的目标不是 “彻底取消规划”，而是让世界模型先给出一个具有 intact 任务信息的意图，再将意图 intact 转换成动作，直接执行动作查看是否成功，再决定是否需要额外搜索。 图 2. 上：LeWM 从随机动作开始搜索；下：INTACT 先生成 Direct plan，搜索只负责可选的局部验证 损失函数设计 INTACT 的训练目标由世界模型预测、真实局部逆动力学和目标意图动作似然三部分组成。它们不是简单堆在一起的辅助项，而是共同塑造 Encoder、Forward Predictor 与共享动作算子的端到端目标。 1. 世界模型损失 Forward Predictor 预测动作后的潜在状态；SIGReg 用于维持潜在表示的健康分布，避免塌缩。 2. 真实局部逆动力学损失 利用真实相邻状态的位移预测当前动作。终点由动作真实到达，因此这一分支把物理可达性和动作可恢复信息写入视觉表示。 3. "
+  }
+ ]
+}

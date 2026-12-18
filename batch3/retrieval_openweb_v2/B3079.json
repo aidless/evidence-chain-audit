@@ -1,0 +1,51 @@
+{
+ "id": "B3079",
+ "query": "REA 是本地开源的逆向工具，答案带证据，也会写清读不到的部分。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:27:24+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GitHub - morluto/rea: Reverse engineer anything with agents, from app behavior down to native binaries. · GitHub",
+   "url": "https://github.com/Morluto/rea",
+   "snippet": "Review the setup changes and restart your agent. For one-off CLI commands,"
+  },
+  {
+   "title": "GitHub - morluto/rea: Reverse engineer anything with agents, from app behavior down to native binaries. · GitHub",
+   "url": "https://github.com/MORLUTO/REA",
+   "snippet": "# REA: Reverse Engineer Anything"
+  },
+  {
+   "title": "morluto/rea/docs/rea-guide.md",
+   "url": "https://github.com/morluto/rea/blob/main/docs/rea-guide.md",
+   "snippet": "# REA (Reverse Engineer Anything) — Guide"
+  },
+  {
+   "title": "Reverse Engineering with AI: How It Works — REA - rea.tools",
+   "url": "https://rea.tools/guides/reverse-engineering-with-ai/",
+   "snippet": "# Reverse engineering with AI."
+  },
+  {
+   "title": "REA 深度解析 从软件逆向到 Agent 工作流 - Naifan Li's Blog",
+   "url": "https://blog.omagiclee.com/posts/agent-ai/rea",
+   "snippet": "一个桌面软件没有公开源码，但你想弄清楚它怎样导出文件、处理剪贴板，或者计算某个数值。过去，这通常意味着打开反编译器，查字符串、追调用、读汇编，再写一段程序验证判断。 **REA 把这套调查过程接进了编程 Agent：让模型调用专业工具取得证据，再继续追问、解释和实现。**"
+  },
+  {
+   "title": "GitHub - morluto/rea: Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools · GitHub",
+   "url": "https://github.com/morluto/rea",
+   "snippet": "## README.md"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/Morluto/rea",
+   "status": 200,
+   "text": "GitHub - morluto/rea: Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} morluto rea Repository navigation Code Issues 587 ( 587 ) Pull requests 421 ( 421 ) Discussions Actions Projects Security and quality Insights More items rea Public Notifications You must be signed in to change notification settings Fork 120k ( 120k ) Star 503k ( 503k ) You must be signed in to star a repository About Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools rea.tools Topics agent-skills ai android claude-code cli cpp dsh-plugin html java javascript linux mcp nodejs python rea react rust security touhou typescript Resources Readme MIT license Contributing Contributing Security policy Security policy Activity Stars 502.6k stars Watchers 1.9k watching Forks 120.4k forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 15,528 Commits 15,528 Commits Folders and files Name Name Last commit message Last commit date .agents .agents .claude-plugin .claude-plugin .codex-plugin .codex-plugin .cursor-plugin ."
+  },
+  {
+   "url": "https://github.com/MORLUTO/REA",
+   "status": 0,
+   "text": ""
+  }
+ ]
+}

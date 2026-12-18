@@ -1,0 +1,25 @@
+{
+ "id": "G057",
+ "query": "它沉淀了作者半年来与 AI 交互完成论文作图的经验（尤其是最近赶 ICML 的经验）。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D010",
+   "url": "https://github.com/findscripter/everything-skills/blob/main/01-documents/citation-management/SKILL.md",
+   "score": 21.97,
+   "excerpt": "物医学，3500 万+ 条目）按主题、作者、年份、刊物检索，导出 JSON/BibTeX。 元数据提取：把论文标识符转为完整准确元数据。优先用 DOI（最可靠），经 CrossRef / PubMed E-utilities / arXiv / DataCite 等 API 拉取。 BibTeX 格式化：生成干净、字段顺序统一、标题大小写用 {} 保护、页码用 -- 的条目。 引文校验：核验 DOI 可解析、必填字段齐全、数据一致（年份 4 位、卷期为数字、页码格式正确）、无重复、语法合规。 写作集成：合并、去重、排序、校验后导出最终 .bib，在 LaTeX 中 \\bibliography{final_references} 引用。 指令 原生检索、导出与核验 六个源项目脚本未在固定参考版本中分发，本条改用数据库原生导出、DOI协商及文献管理器；不会承诺不存在的批量自动修复器。 在 PubMed Advanced Search 输入明确查询与日期/文献类型过滤，记录查询、检索日、结果数；用界面的引用导出/Send to Citation manager导出所选条目。Scholar使用界面检索与Cite导出BibTeX；受限时停止，不绕过反爬，不假定能按引用量自动排序。 DOI优先通过出版商页面核对，再用 DOI内容协商 取BibTeX。例如： curl --fail --location --max-time 30 --header ' Accept: application/x-bibtex ' ' https://doi.org/10.1038/s41586-021-03819-2 ' --output citation.bib 先写独立新文件，确认响应是BibTeX而非HTML/错误页后再导入；DOI解析成功只证明标识符存在，不证明它支持正文论断。批量时保留每个标识符的成功/失败状态，勿把失败响应拼入.bib。 3. 在 Zotero 新建本次集合，将 DOI/PMID/arXiv ID 用“Add Item by Identifier”导入，或导入数据库导出的引用文件；逐条核对题名、作者顺序、年份、期刊、卷期页码/文章号、DOI、版本。预印本与正式版关联但不要无条件合并。 4. 在 Duplicate Items 逐组比较题名、作者与DOI，选择正确字段后合并；不同文献不得只因标题相近合并。缺DOI的记录用题名/作者/年份人工判重。 5. 导出所选集合为BibTeX，保存新文件 final_references.bib ；如需阅读顺序，在管理器按年份排序输出清单。BibTeX最终引用排序由文档样式决定，不能承诺文件顺序决定排版顺序。 6. 建 citation-validation.csv ： key,identifier,metadata_source,checked_at,issue,action,status ，区分字段错误、疑似重复、无法解析和引文不支持论断。卷期可含补刊字母，页码也可为文章号，不能强制纯数字。 7. 在目标LaTeX最小稿件中引用所有key，运行其实际BibTeX/Biber构建链，检查未定义引用、重复key、转义与编码错误；编译成功仍不证明论断正确。缺工具时记录未完成的编译验收。 Google Scholar 高"
+  },
+  {
+   "doc_id": "D019",
+   "url": "https://github.com/Azhi-ss/academic-figure-skills",
+   "score": 18.725,
+   "excerpt": "ills for Claude Code, Cursor, Codex & Gemini CLI. AI 驱动的学术论文配图技能包：看材料 → 第一次出图前选定风格 → 设计并生图 → 对照原图检查。图交出去之后，会问你要不要把这张示意图做成可编辑 PPT。你同意之后， fig-pptx 才做：干净背景、一张完整的透明框架，文字是真文本框。不把图切成格子再拼回去。 是什么？ 3 个可独立安装的 agent skill。 fig-analyze 看仓库、论文、草稿和参考图。 fig-draw 定风格、写规格、生图、检查。交付后会问要不要做成可编辑 PPT，你同意之后 fig-pptx 才做。第一次出图若还没点名风格、也没有要跟随的参考图，会先展示 6 张预览并停下。「直接画」只跳过提示词展示，不代替选风格。三个画面是 classic-technical 、 pastel-airy-ui 、 illustrated-modular ； reference-led 是照着你给的参考图走，不会自动变成手绘风。互不相关的来源或互不相关的图可以分开做；一张图从设计画到检查仍由同一次流程做完。 3 skills · 3 core style profiles · native Codex rendering · reference-aware revision · Install: npx skills add Azhi-ss/academic-figure-skills -g --all 快速开始（30 秒） # 全局安装全部技能（推荐） npx skills add Azhi-ss/academic-figure-skills -g --all 然后对 agent 说： \"分析这个仓库再出图。还没定风格就先给我看预览，选定后再画，不用展示 prompt\" \"参考这篇论文 Figure 2 的画法重画我的框架；保留风格，不复制内容\" 先看有哪些 skill（不安装）： npx skills add Azhi-ss/academic-figure-skills -l 构造、诊断与修订画图提示词 直接调用 fig-draw ，不另建第二套 prompt 编译器： 你可以这样说 交付 “根据这些机制构造英文画图 prompt，先不要生图” 设计简报、完整 prompt、待核实项 “诊断这个 prompt 为什么容易画乱，不改文件” 问题位置、影响和最小修正建议 “颜色丰富一些，但节点、文字、连线不动，修改 prompt” 改动与保留清单、完整新 prompt “按照这个 prompt 直接画图，不用返回提示词” 校验后的内部 prompt、图片和逐版本审核 设计顺序是：读者要看懂什么 → 有证据的结构 → 选定风格或参考图 → 再定布局、锚点和文字 → 把每条边写死 → 出图 → 对照原图检查。风格在布局定稿前就定下，不是写完提示词后补一句形容词。已经选过的风格直接沿用，改图时不再弹菜单。箭头画错时只改端点，不把已定的主区和机制行收成一排等大图标。手绘角色、公式卡和微型图都可以用，但不是每个格子都必须有。多 agent 讨论必须来自材料里的真实交互。 具体见 提示词设计逻辑 、 规范编译器与可填充样板 和 矢量后端 。本次提炼参考 Nuwa 的主题框架方法；成品技能没"
+  },
+  {
+   "doc_id": "D030",
+   "url": "https://juejin.cn/post/7715369397736538121",
+   "score": 17.194,
+   "excerpt": "ocs 、 /triage （按状态机流转 issue）、 /implement 、 /implement-spec 、 /wayfinder （把超大块工作拆成决策票据地图）、 /code-review 等 11 个；Agent 按需自动调用的有 /tdd 、 /diagnosing-bugs 、 /research 、 /domain-modeling 、 /code-review 等 9 个。效率组（Productivity）不针对代码： /grill-me 、 /handoff （把当前对话压缩成交接文档）、 /teach （多会话教学）、 /to-questionnaire （把答不上来的决策变成问卷）、 /wait-what （一句话没听懂就地重讲）等 7 个。 作者反复强调一个设计原则：这些技能要小、易改、可组合。GSD、BMAD、Spec-Kit 这类流程框架的问题是接管了整个过程，一旦过程出 bug 就很难修；而这套技能不替你做决定，只把工程基本功变成可重复的实践，并且“适用于任何模型”。 怎么上手：30 秒装好 README 给的安装方式按 Agent 分流，命令均引自 README 原文： Claude Code（插件，自动更新）： claude plugin install mattpocock-skills@claude-plugins-official Codex： 先 codex plugin marketplace add mattpocock/skills ，再 codex plugin add mattpocock-skills@mattpocock ，启动时自动更新 GitHub Copilot（CLI 与 VS Code）： copilot plugin marketplace add mattpocock/skills 后 copilot plugin install mattpocock-skills@mattpocock ；VS Code 里用 Chat: Install Plugin From Source，填仓库地址即可 Gemini CLI： 分别安装 skills/engineering 与 skills/productivity 两个路径，更新时重跑一遍命令 其他 Agent（Cursor、OpenCode、Windsurf 等）： npx skills@latest add mattpocock/skills -a <agent> ，安装时记得勾上 setup-matt-pocock-skills 装好后，在每个仓库里跑一次 /setup-matt-pocock-skills ：它会问你用哪个 issue 跟踪器（GitHub、GitLab 或本地文件）、triage 时打什么标签、文档存在哪里。配一次，之后这个仓库的技能就按你的规矩工作。作者还留了个订阅入口：想跟进技能更新，可以加入他的 newsletter，README 称已有约 6 万名开发者订阅。 适合谁 每天用 Claude Code、Codex、Copilot 或 Gemini CLI 写真实项目的人最适合——尤其是已经被 Agent“写了一堆能跑但没法改的代码”折磨过的人；带团队做 AI 辅助开发的技术负责人，可以直接把这套技能"
+  }
+ ]
+}

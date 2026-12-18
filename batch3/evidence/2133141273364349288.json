@@ -1,0 +1,57 @@
+{
+ "tweet_id": "2133141273364349288",
+ "screen": "sayodotfun",
+ "query": "Claude code, re-written in rust.  Zero telemetry. Less RAM Usage and faster.  https://t.co/XE6v228A16",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T22:52:12+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GitHub - Kuberwastaken/claurst: Your favorite Terminal Coding Agent, now in Rust · GitHub",
+   "url": "http://github.com/kuberwastaken/claude-code",
+   "snippet": "# kuberwastaken/claude-code"
+  },
+  {
+   "title": "GitHub - Kuberwastaken/claurst: Agentic Coding for Builders who Ship · GitHub",
+   "url": "https://github.com/Kuberwastaken/claurst",
+   "snippet": "## README.md"
+  },
+  {
+   "title": "GitHub - IWhitebird/claude-jr: Claude Junior (claude-jr): a small, fast alternative to Claude Code. A full coding agent for the terminal in one 2 MB Rust binary. 0.7 MB idle, 93.4% on SWE-bench Verifi",
+   "url": "https://github.com/IWhitebird/claude-jr",
+   "snippet": "# IWhitebird/claude-jr"
+  },
+  {
+   "title": "GitHub - haoadad/claude-code: Claude Code in Rust & a Breakdown of How it Works · GitHub",
+   "url": "https://github.com/haoadad/claude-code",
+   "snippet": "## README.md"
+  },
+  {
+   "title": "Rewriting Claude Code in Rust, With Claude - Jake Goldsborough",
+   "url": "https://jakegoldsborough.com/blog/2026/rewriting-claude-code-in-rust-with-claude",
+   "snippet": "## The Source"
+  },
+  {
+   "title": "Migrating our Messages API to Rust \\ Anthropic",
+   "url": "https://www.anthropic.com/research/migrating-api-to-rust",
+   "snippet": "We ran into this problem when we migrated our [Messages API](https://platform.claude.com/docs/en/build-with-claude/working-with-messages) from Python to Rust. This API is the primary way that customers—as well as our own apps, like Claude Code and Cowork—reach Claude. From early 2024 to fall 2026, A"
+  }
+ ],
+ "pages": [
+  {
+   "url": "http://github.com/kuberwastaken/claude-code",
+   "status": 200,
+   "text": "GitHub - Kuberwastaken/claurst: Agentic Coding for Builders who Ship · GitHub"
+  },
+  {
+   "url": "https://github.com/Kuberwastaken/claurst",
+   "status": 0,
+   "text": ""
+  },
+  {
+   "url": "https://github.com/IWhitebird/claude-jr",
+   "status": 200,
+   "text": "GitHub - IWhitebird/claude-jr: Claude Junior (claude-jr): a small, fast alternative to Claude Code. A full coding agent for the terminal in one 2 MB Rust binary. 0.7 MB idle, 93.4% on SWE-bench Verified. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} IWhitebird claude-jr Repository navigation Code Issues Pull requests Actions Projects Security and quality Insights More items claude-jr Public Notifications You must be signed in to change notification settings Fork 0 ( 0 ) Star 3 ( 3 ) You must be signed in to star a repository About Claude Junior (claude-jr): a small, fast alternative to Claude Code. A full coding agent for the terminal in one 2 MB Rust binary. 0.7 MB idle, 93.4% on SWE-bench Verified. claudejr.iwhitebird.com Topics agentic-ai ai-agent ai-coding-assistant anthropic claude claude-code claude-code-alternative claude-junior cli coding-agent developer-tools lightweight llm minimal rust sandbox terminal tui Resources Readme MIT license Activity Stars 3 stars Watchers 0 watching Forks 0 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 387 Commits 387 Commits Folders and files Name Name Last commit message Last commit date .github/ workflows .github/ workflows Formula Formula assets asse"
+  }
+ ]
+}

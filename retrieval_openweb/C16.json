@@ -1,0 +1,51 @@
+{
+ "id": "C16",
+ "query": "基准测试全面领跑 Gemini 4 Neon、GPT-6.3/6.2/6 Astra 与 Claude Fable/Mythos 5.2。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T14:20:53+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Compare models | Benchmark Almanac",
+   "url": "https://www.benchmarkalmanac.com/compare/",
+   "snippet": "## Who comes out ahead?"
+  },
+  {
+   "title": "GPT-6.3 Astra vs Claude Fable 5.2 vs Gemini 4 Neon: benchmarks compared test by test",
+   "url": "https://www.siliconreport.com/gpt-6-3-astra-vs-claude-fable-5-2-gemini-4",
+   "snippet": "|Benchmark |Model |Score |"
+  },
+  {
+   "title": "GPT-6.3 Astra vs Claude Fable 5.2 vs Gemini 4 Neon",
+   "url": "https://vandatateam.com/blog/gpt-6-3-astra-vs-claude-fable-5-2-vs-gemini-4-neon",
+   "snippet": "## Key Takeaways"
+  },
+  {
+   "title": "Introducing GPT‑6.3 Astra | OpenAI",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "snippet": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work. It’s smarter, faster, and a better collaborator."
+  },
+  {
+   "title": "OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost per Task | Artificial Analysis",
+   "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+   "snippet": "December 11, 2026"
+  },
+  {
+   "title": "Claude Fable 5.2 vs Gemini 4 Neon vs GPT-6.3 Astra vs GPT-6 Astra vs Muse Wonder — сравнение | ATLABYTE",
+   "url": "https://atlabyte.com/en/ai/compare/claude-fable-5-2-vs-gemini-4-neon-vs-gpt-6-3-astra-vs-gpt-6-astra-vs-muse-wonder-1-0",
+   "snippet": "[Home](https://atlabyte.com/en) / [AI model benchmarks and comparisons](https://atlabyte.com/en/ai) / Claude Fable 5.2 vs Gemini 4 Neon vs GPT-6.3 Astra vs GPT-6 Astra vs Muse Wonder"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.benchmarkalmanac.com/compare/",
+   "status": 200,
+   "text": "Compare models | Benchmark Almanac Benchmark Almanac Benchmarks What we track All benchmarks The full catalog, with filters Arenas Head-to-head human preference boards Indexes Composite scores across benchmarks Harnesses Agent harnesses and same-model lifts Products Hosted AI products and API lifts RL gyms Interactive RL gyms and simulators Arenas Indexes Harnesses Products RL gyms Leaders Models Labs Model cards Insights How AI evaluation is changing What labs report Benchmarks in launch posts How are evals changing? New tests and how fast they fill How fast is the frontier moving? Best models over time How do new models get tested? Claims against independent runs Claims vs. official scores Lab numbers beside leaderboards Playground Tools to explore the data Compare models Up to four, side by side Build your own index Your benchmarks, your weights Open vs. closed models Open and closed models over time Progress over time Best scores by release date Perplexity estimates Estimated loss for other labs Time machine Any day since 2023 Query with SQL Every score, in your browser More About the catalog Model cards Launch posts and system cards Insights How AI evaluation is changing Playground Tools to explore the data New this month Recent benchmarks and boards What we left out Finds checked and rejected Views Curated slices of the catalog Audits Data checks and known issues Sources Where every score comes from Contribute Add a benchmark or fix data Submit / Cite this page This page Benchmark Almanac Text Copy Zhou, B. (2026). Compare models. Benchmark Almanac. Retrieved December 17, 2026, from https://www.benchmarkalmanac.com/compare/ BibTeX Copy Compare models Pick up to four models to see how they stack up on every benchmark they've all been scored on. Models GPT-6.3 Astra × Claude Fable 5.2 × Gemini 4 Neon × Muse Wonder × Scores from Independent runs Labs' own numbers Both Who comes out ahead? GPT-6.3 Astra leads on 49 of the 101 benchmarks all four share. We use independent runs where they exist and fill the gaps with labs’ own numbers. 4 benchmarks are a tie for first. Table Bars GPT-6.3 Astra Best on 49, tied for best on 2 Claude Fable 5.2 Best on 24, tied for best on 3 Gemini 4 Neon Best on 22, tied for best on 3 Muse Wonder Best on 2 Sources: Official leaderboards, Epoch AI (CC BY 4.0) and labs’ model cards Download graph PNG SVG Cited by Any 101 At least one of them 9 All of them 0 Labs Any 101 2+ 19 5+ 10 10+ 3 Area All 101 11 7 21 14 32 7 4 5 No shared benchmark matches these filters. Clear the filters Benchmark GPT-6.3 Astra Claude Fable 5.2 Gemini 4 Neon Muse Wonder Labs ? Cited by ? Gap ? BrowseComp 86.8 86.3 86.4 71.4 28 0 of 4 15.4 GDP.pdf 55.3 51.8 53.4 54.8 13 1 of 4 3.50 FrontierCode 2.0 44.1 50.2 46.2 25.3 11 3 of 4 24.9 Terminal-Bench 4.1 68.2 65.8 61.2 47.0 9 2 of 4 21.2 HealthBench Professional 63.0 68.0 63.6 60.5 (the lab’s own number) 8 3 of 4 7.55 LMArena (Elo) Elo 1,549 1,507 1,511 1,513 8 0 of 4 43 Artificial Analysis Intel"
+  },
+  {
+   "url": "https://www.siliconreport.com/gpt-6-3-astra-vs-claude-fable-5-2-gemini-4",
+   "status": 200,
+   "text": "GPT-6.3 Astra vs Claude Fable 5.2 vs Gemini 4 Neon: benchmarks compared test by test Skip to content Skip to sections Skip to site index Wednesday, December 16, 2026 Wed, Dec 16, 2026 The Daily Briefing of Silicon Valley Silicon Report The Wire Silicon Report S Today Benchmarks AI & Models AI Foundation Labs Labs Silicon Hardware Datacenters Startups Capital Policy Markets The Wire ☰ Menu Sections × ● The Wire → Desks Today’s front page AI & Models Foundation Labs Silicon Hardware Datacenters Startups Capital Policy Data Benchmarks Compare AI models Prediction markets Live odds board Search the archive Data & tools Topics Companies, technologies and themes SiliconReport About Ownership & funding Masthead Methodology Corrections Contact Follow Silicon Report Appearance Light Dark Labs GPT-6.3 Astra vs Claude Fable 5.2 vs Gemini 4 Neon: benchmarks compared test by test OpenAI's launch table puts GPT-6.3 Astra ahead on seven of nine tests, four of them at a third or less of Claude Fable 5.2's cost per task. Fable holds the other two by under a point each. Here is how the top models compare, test by test. By PJ Simon Dec 11, 2026 · 10:58 a.m. PT Updated Dec 11, 2026 · 11:50 a.m. PT OpenAI released GPT-6.3 Astra on Dec. 11, 2026. Image: OpenAI OpenAI released GPT-6.3 Astra on Friday, Dec. 11, with a nine-test table that lines it up against the three models it most needs to beat: Anthropic's Claude Fable 5.2 and Claude Opus 5.5, and Google's Gemini 4 Neon. GPT-6.3 Astra posts the top score on seven of the nine. Fable 5.2 holds the other two, a general intelligence index and the FrontierCode 2.0 coding test, by less than a point on each. The wider gap is in what each run costs. On Terminal-Bench 4.1, a test of coding work carried out in a command-line terminal, OpenAI's figures put GPT-6.3 Astra at $4.40 per task against $49.98 for Fable 5.2, roughly a tenth. Both models list at $8 per million input tokens and $40 per million output tokens, so a gap that size comes down to how many tokens each model spends on a task. Datadog's Matt Lee said in OpenAI's announcement that the new model was \"using almost half the tokens and less time to get to the same or even better results\" than comparable frontier models. What else OpenAI announced is in our launch story . The nine tests, model by model GPT-6.3 Astra vs Claude Fable 5.2, Gemini 4 Neon and Claude Opus 5.5 GPT-6.3 Astra Claude Fable 5.2 Gemini 4 Neon Claude Opus 5.5 Benchmark Model Score Vals Index v2.3 Professional work GPT-6.3 Astra 71.7% Claude Fable 5.2 70.4% Gemini 4 Neon 69.8% Claude Opus 5.5 68.6% General intelligence index General capabilities GPT-6.3 Astra 64.0 Claude Fable 5.2 64.8 Gemini 4 Neon 61.5 Claude Opus 5.5 59.1 Terminal-Bench 4.1 Agentic coding GPT-6.3 Astra 67.3% Claude Fable 5.2 65.8% Gemini 4 Neon 61.2% Claude Opus 5.5 65.8% FrontierCode 2.0 Agentic coding GPT-6.3 Astra 48.4% Claude Fable 5.2 48.8% Gemini 4 Neon 44.4% Claude Opus 5.5 46.9% Vals Code Migration v1.1 Agentic coding GPT"
+  }
+ ]
+}

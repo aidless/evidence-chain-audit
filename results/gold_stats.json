@@ -1,0 +1,35 @@
+{
+ "n_claims": 141,
+ "n_tweets": 34,
+ "verdict_counts": {
+  "supported": 47,
+  "qualified": 52,
+  "unsupported": 25,
+  "unverifiable": 17
+ },
+ "amplification_counts": {
+  "condition_omission": 35,
+  "temporal_misrepresentation": 5,
+  "protocol_mismatch": 3,
+  "absolute_overclaim": 12,
+  "attribution_mismatch": 8,
+  "definition_stretch": 9,
+  "base_rate_neglect": 2,
+  "evidence_substitution": 19,
+  "unsourced": 21,
+  "feasibility_omission": 4,
+  "anecdote_generalization": 1
+ },
+ "conditions_total": 94,
+ "claims_with_evidence_urls": 122,
+ "evidence_urls_unique": 73,
+ "theme_counts": {
+  "JEPA": 29,
+  "具身": 18,
+  "安全": 21,
+  "科学金融": 13,
+  "副业变现": 24,
+  "资源职业": 36
+ },
+ "sha256_claims_jsonl": "22f0054cb3d96daa0662ec59569b25734e23d674b3bb31776174c5cec59d4e04"
+}

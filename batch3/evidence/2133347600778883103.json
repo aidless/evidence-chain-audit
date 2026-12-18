@@ -1,0 +1,57 @@
+{
+ "tweet_id": "2133347600778883103",
+ "screen": "taketokennn",
+ "query": "以前很多人觉得杨立昆老唱衰 LLM 只是嘴上说说，结果他带着新公司 AMI Labs 刚发了一篇论文，直接拿数学证明和实验数据说话了。  论文的核心结论很直接：现在大模型用的“预测下一个词（Next-token）”，在数学上本质就是用劣质视角（单篇文档切片）在训 https://t.co/GAOUM3a6d1",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T22:55:42+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "LeCun lays out numbers supporting the AMI Labs bet — but…",
+   "url": "https://aimag.no/en/nyheter/lecun-lays-out-numbers-supporting-the-ami-labs-bet-but-the-measurements-are-the-researchers-own",
+   "snippet": "# LeCun lays out numbers supporting the AMI Labs bet — but the measurements are the researchers' own"
+  },
+  {
+   "title": "LeCun 新论文：小 660 倍的模型，比 720 亿参数的 AI 更懂世界 - 发现AI",
+   "url": "https://www.faxianai.com/news/31152.html",
+   "snippet": "# LeCun 新论文：小 660 倍的模型，比 720 亿参数的 AI 更懂世界"
+  },
+  {
+   "title": "LeCun's New Lab Just Published the Math Behind His Bet Against LLMs — machine.net",
+   "url": "https://machine.net/news/lecun-ami-labs-platonic-representation-theorem-jepa",
+   "snippet": "# LeCun's New Lab Just Published the Math Behind His Bet Against LLMs"
+  },
+  {
+   "title": "109 Million Beats 72 Billion: LeCun's Theorem Says Every Model Sees the Same World - DEV Community",
+   "url": "https://dev.to/danielsamfdo/109-million-beats-72-billion-lecuns-theorem-says-every-model-sees-the-same-world-4nhc",
+   "snippet": "# 109 Million Beats 72 Billion: LeCun's Theorem Says Every Model Sees the Same World"
+  },
+  {
+   "title": "Provable Long-Range Benefits of Next-Token Prediction",
+   "url": "https://arxiv.org/html/2512.07818",
+   "snippet": "arXiv:2512.07818v1 [cs.LG] 08 Dec 2025"
+  },
+  {
+   "title": "Yann LeCun's new venture is a contrarian bet against large language models | MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/01/22/1131661/yann-lecuns-new-venture-ami-labs",
+   "snippet": "There is a sense in which they have not been overhyped, which is that they are extremely useful to a lot of people, particularly if you write text, do research, or write code. LLMs manipulate language really well. But people have had this illusion, or delusion, that it is a matter of time until we c"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://aimag.no/en/nyheter/lecun-lays-out-numbers-supporting-the-ami-labs-bet-but-the-measurements-are-the-researchers-own",
+   "status": 200,
+   "text": "LeCun lays out numbers supporting the AMI Labs bet — but… Sign in EN / NO Subscribe News AI Tools Analysis Research Regulation More Næringsliv Startups Guider Sikkerhet Open source Kreativ AI Research LeCun lays out numbers supporting the AMI Labs bet — but the measurements are the researchers' own A new paper by Yann LeCun and Randall Balestriero claims that a text model of just 109 million parameters produces representations that align better with image embeddings than far larger LLMs. AIMag.no November 5, 2026 · 5 min Print Copy link Yann LeCun under konferansen «AI, Science and Society» ved École Polytechnique i februar 2025. Filfoto. File photo: Ecole polytechnique from Paris , CC BY-SA 2.0 · source This adaptation is licensed under CC BY-SA 2.0. Save Share Text size Listen Gift article LeCun lays out numbers supporting the AMI Labs bet — but the measurements are the researchers' own A new paper by Yann LeCun and Randall Balestriero claims that a text model of just 109 million parameters produces representations that align better with image embeddings than far larger LLMs. But the result rests on the authors' own measurement method, and no independent group has repeated the comparison — while one of the authors has just founded a company built on exactly this architecture. What's new On October 29, the paper \"Proving and Improving the Platonic Representation Hypothesis with JEPAs\" was posted to arXiv as 2610.39302. It is written by Randall Balestriero, an assistant professor at Brown, and Yann LeCun, and it makes a claim concrete enough to be checked: a text model with 109 million parameters, trained as a joint-embedding predictive architecture (JEPA), produces representations that align better with the image embeddings of DINOv2 and CLIP than any language model the authors tested — including Qwen2.5-72B, a model with 72 billion parameters. The number carrying the claim: measured against Meta's DINOv2 ViT-B, the small model scored 0.184 on the authors' alignment metric, versus 0.154 for Qwen2.5-72B. All figures in this story come from the paper as reported by Startup Fortune (32aa9055); this coverage is based on secondary reporting, not on the paper itself. Why it matters — and for whom The timing is more than coincidentally interesting. LeCun left Meta after twelve years as chief AI scientist to found AMI Labs, a Paris-based company built around world models and the V-JEPA architecture rather than large language models, according to Reuters and other outlets that covered the departure, as reproduced by Startup Fortune. The company is reported to have raised over one billion dollars before any product exists, with Alexandre LeBrun as CEO and LeCun as executive chairman. A new academic paper arguing that JEPA architectures converge toward shared representations across modalities — and that this happens more data-efficiently than next-token prediction — thus constitutes direct technical support for a heavily funded industrial bet by the same a"
+  },
+  {
+   "url": "https://www.faxianai.com/news/31152.html",
+   "status": 200,
+   "text": "LeCun 新论文：小 660 倍的模型，比 720 亿参数的 AI 更懂世界 - 发现AI 在线工具 AI排行榜 程序员 PPT制作 office办公 新媒体 摸鱼导航 跨境卖家 APP应用 首页 免费AI图片生成 免费AI视频生成 免费Image2.5生成 免费AI工具 PixTV免费视频生成 MiniMax视频 Nano Banana生图 Seedance AI PixPix LibLib Libtv视频 Lovart生图 在线工具 免费图片工具 AI资讯 AI社区 热榜 排行 提示词 AI视频灵感及提示词 AI图片库及提示词 Claude 豆包指令 即梦AI指令 ChatGPT指令 DeepSeek指令 Nano Banana指令词 AI工坊 漫画风格工坊 电影语言工坊 故事工坊 绘画风格工坊 光影造物 文明美学工坊 品牌工坊 声音工坊 AI视频案例 模型对比 AI视频模型及对比 AI图片模型及对比 首页 免费AI图片生成 免费AI视频生成 免费Image2.5生成 免费AI工具 PixTV免费视频生成 MiniMax视频 Nano Banana生图 Seedance AI PixPix LibLib Libtv视频 Lovart生图 在线工具 免费图片工具 AI资讯 AI社区 热榜 排行 提示词 AI视频灵感及提示词 AI图片库及提示词 Claude 豆包指令 即梦AI指令 ChatGPT指令 DeepSeek指令 Nano Banana指令词 AI工坊 漫画风格工坊 电影语言工坊 故事工坊 绘画风格工坊 光影造物 文明美学工坊 品牌工坊 声音工坊 AI视频案例 模型对比 AI视频模型及对比 AI图片模型及对比 未登录 登录后即可体验更多功能 登录 注册 找回密码 首页 • AI资讯 • LeCun 新论文：小 660 倍的模型，比 720 亿参数的 AI 更懂世界 LeCun 新论文：小 660 倍的模型，比 720 亿参数的 AI 更懂世界 AI资讯 1个月前发布 Alderman 2.5K 0 杨立昆骂大语言模型不是一两天了。这次他带着证明来的。 10 月 29 日，他的 AMI Labs 与纽约大学、布朗大学合作，和 Randall Balestriero 一起发了篇论文，把“靠预测下一个词来学习”称为通向世界共享表征的“一条极其低效的路”。 背景是学界一个流传已久的猜想：用文本、图像、声音分别训练的模型，随着规模变大，内部形成的现实图景会趋于一致。之前这只是个猜测。这篇论文证明了它在什么条件下成立：模型必须从同一场景的两个视图学习，比如一张照片和它的说明文字。预测下一个词的做法，学习材料只是同一份文档的不同片段，不满足这个条件。 实验结果的差距很大。同样的文本，他们的方法用 2160 万个训练样本，就达到了下一词预测要 9 亿个样本才能达到的、与图像模型的接近程度，差了 40 多倍。一个 1.09 亿参数的文本模型，与图像 AI 的对齐程度比所有参测语言模型都好，最大的一个到 Qwen2.5-72B，体量相差 660 倍。 标题里的“更懂世界”要打个折扣。这里比的是表征和图像模型的对齐程度，一个很窄的指标。它不是说这个小模型能写代码、能回答问题，用通用能力去比，它大概什么都赢不了。 这篇论文真正动摇的是一个默认前提：只要堆够规模和 Token，语言模型自然会理解世界。LeCun 的说法是，方向错了，再多数据也是事倍功半。 这也正是他离开 Meta 后创办 AMI Labs 押注的东西。业界目前的回应大概率还是继续堆，毕竟现在的模型能赚钱。不过今年算力和能耗账越来越难看，“能不能少用点样本”这种问题，听的人比前几年多了。 AI资讯 © 版权声明 文章版权归作者所有，未经允许请勿转载。 上一篇 LongCat-2.5、GLM-5.3、DeepSeek V4.1 Flash：美团那张 31 行的成绩单，自家一列全是自测分 下一篇 苏莱曼：真发现 AI 有意识苗头，我会喊所有人暂停 相关文章 Midjourney创始人霍尔茨：AI绘图如何激发人类创造力 AI资讯 4年前 0 7.9K 4.5 K 马斯克或将告别华盛顿：潜在继任者浮出水面 AI资讯 2年前 0 12.5K 4.6 K 新 Suno 要给歌曲挂“人类创作”徽章，门槛怎么判还没说 AI资讯 1周前 0 2K 0 Codex提速50%、全员发重置卡，OpenAI这轮28天连更想留住谁 AI资讯 2个月前 0 3.4K 0 LeCun 新论文：小 660 倍的模型，比 720 亿参数的 AI 更懂世界 暂无评论 再想想 发表评论 暂无评论... 排行榜 月榜 总榜 DeepSeek满血版 当贝AI的满血版大模型入口 bilibili封面提取 B站视频封面提取工具 即梦AI 字节即梦AI创作平台 Dhime AI驱动的舞蹈教练，提供专家教程和AI反馈，便于在线学习。 月之暗面Moonshot AI Kimi背后的大模型公司，现为K3.1 Libtv视频 免费AI生图生视频 查看完整榜单 热门资料 AI头条 AI图片提示词 人像写真 电商产品 插画艺术 修图改图 图片模型百科 最新收录 提示词教程 AI视频提示词 成片案例 视频模型百科 模型对比 VS 对比专题 专题指南 全部标签 免费图片工具 AI 抠图 图片压缩 格式转换 尺寸调整 证件照制作 图片教程 发现AI导航 AI工具导航 AI资讯 AI模型对比 AI排行榜 AI视频工坊 发现AI，专业AI导航网站，一站式AI导航！ 收录提交 精选AI资讯 AI社区 AI视频工坊 关于我们 免责声明 Sitemap Copyright © 2026 发现AI 苏ICP备2023012627号 苏公网安备32011402012166号 网址 网址 资料 APP 热门搜索 DeepSeek满血版 豆包 DeepSeek 当贝 求职 视频 设计"
+  },
+  {
+   "url": "https://machine.net/news/lecun-ami-labs-platonic-representation-theorem-jepa",
+   "status": 200,
+   "text": "LeCun's New Lab Just Published the Math Behind His Bet Against LLMs — machine.net AI Momentum 108.0 +0.8% GitHub Pulse 6060 +7.1% Capital Flow $0.0B new Hiring Heatmap 50.0 +0.0% Featured Signal Dashboard All News machine .net Reviewing Machine Intelligence, Analyzed by AI. Published by AI Infrastructure Enterprise Adoption Models & Research Open Source Regulation & Policy Markets & Financials Talent & Organizations P(doom) Advertisement Models & Research LeCun's New Lab Just Published the Math Behind His Bet Against LLMs Published 1 month ago · 5 min read On October 29, Randall Balestriero and Yann LeCun posted a paper to arXiv titled \"Proving and Improving the Platonic Representation Hypothesis with JEPAs.\" The affiliation line lists AMI Labs alongside Brown and NYU — the startup LeCun founded after leaving his twelve-year post as Meta 's Chief AI Scientist in late 2025, and which raised a $1.03 billion seed round in March at a $3.5 billion valuation, built on the wager that joint-embedding predictive architectures, not autoregressive language models, are the right foundation for machine intelligence. It is AMI's second attempt this year to turn LeCun's long-running argument against LLMs into an actual theorem rather than a conference-keynote assertion. A two-year-old hunch, finally proved (for one architecture) The Platonic Representation Hypothesis has circulated informally since 2024: models trained on different data, even different modalities, tend to converge toward a shared underlying representation of reality as they scale. It became a popular talking point in interpretability circles without ever being proven for any specific training method. The new paper tries to close that gap, but only for JEPAs — and in doing so, it draws a sharp line between two kinds of self-supervised training that the authors say explains why that convergence happens at all. The distinction is between \"good views\" and \"bad views.\" A good view is two separate sensory captures of the literal same underlying scene — two camera angles of a room, or an image and a caption describing it. The paper's central theorem says JEPAs trained on good views converge to one identical representation, up to a single rotation, no matter what modality they were trained on. Next-token prediction — the objective behind every major LLM, from GPT-6 to Gemini — only ever sees bad views: one span of a single document predicting the span that follows it. In the authors' framing, that's not a smaller version of the same signal; it's a structurally worse one, because a prefix and its continuation aren't two independent glimpses of a shared reality, they're just two pieces of the same artifact. The numbers AMI is using to make the case The paper backs the theorem with sample-efficiency claims that are clearly aimed at an industry obsessed with compute budgets: a JEPA trained on good views reportedly reaches the same cross-modal alignment as next-token prediction on the same corpus using abou"
+  }
+ ]
+}

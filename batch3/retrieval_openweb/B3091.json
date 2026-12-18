@@ -1,0 +1,51 @@
+{
+ "id": "B3091",
+ "query": "这本书从大模型内部原理一路铺到生产环境落地。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:29:22+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "清华大学出版社--图书详情",
+   "url": "http://www.tup.tsinghua.edu.cn/booksCenter/book_11002501.html",
+   "snippet": ""
+  },
+  {
+   "title": "LLMs in Production - Christopher Brousseau and Matthew Sharp",
+   "url": "https://www.manning.com/books/llms-in-production?a_aid=softnshare",
+   "snippet": "# LLMs in Production"
+  },
+  {
+   "title": "Large Language Models: A Deep Dive: Bridging Theory and Practice | Springer Nature Link",
+   "url": "https://link.springer.com/book/10.1007/978-3-031-65647-7",
+   "snippet": "Readers will gain insights into operationalizing and deploying LLMs, from implementing modern tools and libraries to addressing challenges like bias and ethical implications. The book also introduces the cutting-edge realm of multimodal LLMs that can process audio, images, video, and robotic inputs."
+  },
+  {
+   "title": "深入理解 AI Infra：量化分析与系统设计",
+   "url": "https://bojieli.github.io/ai-infra-book/",
+   "snippet": "# 深入理解 AI Infra：量化分析与系统设计 [¶](#深入理解-ai-infra量化分析与系统设计)"
+  },
+  {
+   "title": "LLMs in Production [Book]",
+   "url": "https://www.oreilly.com/library/view/llms-in-production/9781633437203",
+   "snippet": "stores 3\\.4.5 Vector databases 3\\.4.6 Monitoring system 3\\.4.7 GPU-enabled workstations 3\\.4.8 Deployment service Summary"
+  },
+  {
+   "title": "LLM Infra 工程实战 · 前言 · InferLoop",
+   "url": "https://inferloop.dev/llm-infra",
+   "snippet": "LLM Infra 工程实战 封面"
+  }
+ ],
+ "pages": [
+  {
+   "url": "http://www.tup.tsinghua.edu.cn/booksCenter/book_11002501.html",
+   "status": 200,
+   "text": "清华大学出版社--图书详情 本站不再支持您的浏览器，请升级您的浏览器到 更高的版本 ！以获得更好的观看效果。 您的浏览器版本过低，请升级到ie10以上或更换Chrome浏览器获得流畅的浏览效果！ 首 页 图 书 期 刊 数字出版 海外合作 关于我们 关于我们 董事长致辞 出版社简介 企业荣誉 人才招聘 联系我们 新闻资讯 党建风采 企业活动 服务支持 授权书查询 招标公告 产品矩阵 EN 教师申领样书 水木书荟 计算机与电子信息图书综合服务平台 清华社英语在线 以个性化课程为中心， 支持全场景教学的智慧教学平台 文泉智造 智能制造方向教学、科研、 人才培养的一站式综合服务平台 智能制造知识服务平台 为智能制造领域提供一站式服务的 专业知识库和智能体 Sciopen 科技期刊国际化数字出版平台 水木书荟 计算机与电子信息图书综合服务平台 清华社英语在线 以个性化课程为中心， 支持全场景教学的智慧教学平台 文泉智造 智能制造方向教学、科研、 人才培养的一站式综合服务平台 智能制造知识服务平台 为智能制造领域提供一站式服务的 专业知识库和智能体 Sciopen 科技期刊国际化数字出版平台 首 页 图 书 期 刊 数字出版 海外合作 关于我们 产品矩阵 EN 关于我们 董事长致辞 出版社简介 企业荣誉 人才招聘 联系我们 新闻资讯 党建风采 企业活动 服务支持 授权书查询 招标公告 + 教师申领样书 首页 > 图书 > 图书详情 --> --> 大模型核心原理与企业落地实践 \"华为、腾讯实战专家、清华学者联合呈现； 企业大模型落地必读指南； 曾志刚、刘杨、沈琳琳等学者联袂推荐\" 作者：林学森、吴锋、王劲涛、代声馨 定价：99元 印次：1-1 ISBN：9787302687948 出版日期：2025.05.01 印刷日期：2025.05.12 图书责编：文怡 图书分类：零售 电子书 在线购买 京东 天猫 电子书 分享 内容简介 作者简介 前言序言 资源下载 查看详情 查看详情 查看详情 \"全书分两大篇。第 1 篇原理篇（第 1、2 章），尝试引导读者共同探索和揭秘研发领域大模型背后的核心原理，以使读者“既知其然，又知其所以然”，并为后续章节的学习打下坚实的基础。从概率、**化等基础理论入手，进而深入浅出地阐述 Transformer、神经元等大模型的核心组成元素，以及评估方法、数据工程建设等通用能力的建设。针对技术细节，采用通俗易懂的行文风格，并辅以大量的图表和数据，“零基础”的读者也可以高效地学习。第 2 篇应用实践篇（第3 ~ 8章），是产业界**实践成果的总结。选取代码生成、代码转换、知识问答、推理加速、运维运营等研发大模型领域的高频业务作为剖析对象，详细展示作者在针对这些问题时的端到端思考，包括设计理念、关键技术瓶颈、解决方案及落地结果等。 无论你是初学者还是行业专家，都能在本书中找到宝贵的知识和实用的技巧，本书将帮助你在大模型技术的浪潮中乘风破浪。\" \"林学森，清华大学领军博士研究生，香港中文大学硕士研究生。具有20+年人工智能、操作系统、软件工程等领域的研究与创新经验。先后在多家世界500强企业担任首席架构师、首席技术规划、研发部长、软件LAB主任等研发和管理一线岗位，目前在华为公司承担某核心领域首席技术专家，AI辅助研发总体技术组副组长等工作。著有《深入理解Android内核设计思想》、《机器学习观止-核心原理与实践》等畅销作品。已被翻译出版到多个国家和地区，曾获工信部出版集团**图书等奖项。吴锋，本科毕业于华中科技大学自动化与人工智能学院，博士毕业于华中科技大学自动化与人工智能学院，在南洋理工大学 Cyber Security Lab 从事博士后访问工作。分别在华为2012实验室、蚂蚁国际事业群、腾讯平台与内容事业群担任高级工程师和技术专家，从事软件成分分析、微服务架构与设计、软件治理、数据治理、人工智能与大模型在研发流程、内容审核等领域的应用落地，有着丰富的理论研究与工程实践经验。发表论文20余篇，google 引用量 500+，申请和授权中国发明专利10余项。王劲涛，清华大学电子工程系教授，中国电子学会会士，中国通信学会会士。主要研究领域为宽带无线通信、无线光通信、智能频谱感知、网络融合等。获国家科技进步奖一等奖、北京市科学技术奖一等奖、中国通信学会青年科技奖、国际电联信息社会世界峰会(WSIS)冠军奖等多项科研奖励。代声馨，于四川大学计算机学院获得工学博士学位。曾在华为2012实验室担任高级工程师，从事人工智能、计算机视觉等相关研发工作。现为四川大学计算机学院讲师，主要研究方向为人工智能、嵌入式系统与软件工程。主持国家自然科学基金项目1项，四川省自然科学基金项目1项，四川省科学基金项目课题2项。获得吴文俊人工智能科学技术奖三等奖一项。\" 序言二 Preface 在一次与学森吃饭时，他提出撰写大模型题材书籍的想法。此前，我在腾讯内部技术论坛上分享了一系列关于LLM实践的文章，积累了不少素材；更重要的是，我注意到许多LLM的开发者和技术传播者在概念、思想上存在偏差，经验分享和技术博文往往以传统软件开发的模式和视角来推广布道，大部分只关注方案能否运行，而忽略了运行效果、如何迭代优化、如何进行持续运营运维等问题。这种思维容易误导初学者，并形成浮躁的技术氛围，导致 LLM 的应用开发很多都浮于表面。因此，我希望借助写书的机会，客观地展示LLM从0到100应用开发全过程中的种种挑战，特别是如何应对实际场景中非技术因素的挑战，以及如何持续迭代和运维。基于这两个动机，我满怀热情地答应了这个提议。 自从GPT-3引发本轮人工智能热潮，通用AI凭借其潜在的变革力量登上了舞台。基座模型为形态多样的应用场景提供了无限想象空间，基于OpenAI等大模型基座赋能各种行业的应用产品层出不穷、百花齐放。许多企业纷纷构建私有基座模型，借此树立技术壁垒；初创企业如雨后春笋，广受投资者青睐。然而，尽管声势浩大，但近年来LLM的应用落地和深度赋能在国内仍显不足，缺少引爆市场、令人惊艳的商业产品，许多团队和企业尚未推出具有广泛用户群体甚至吸引用户付费的明星产品，孵化的产品未能实现商业闭环，后续难以支撑技术的持续迭代发展。我认为主要有两个原因：首先，从事基础研究（模型训练、推理优化、框架开发）与从事行业深度赋能团队在资源投入（团队规模、专业能力）上不均衡，应用开发者普遍缺乏专业知识和系统性理论知识，很多都是复现他人的经验，缺乏深入的独立思考，在落地... 暂无课件 样章下载 暂无网络资源 版权信息 扫描二维码 下载APP了解更多 目录 荐语 查看详情 查看详情 目录 CONTENTS 第1篇 原理篇 第1章 人工智能概述 002 1.1 人工智能的定义 002 1.2 人工智能发展简史 003 1.2.1 史前文明，曙光初现（1956年之前） 004 1.2.2 初出茅庐，一战成名（1956—1974年） 008 1.2.3 寒风凛冽，首次入冬（1974—1980年） 011 1.2.4 卷土重来，威震八方（1980—1987年） 012 1.2.5 失望弥漫，再度入冬（1987—1993年） 014 1.2.6 重出"
+  },
+  {
+   "url": "https://www.manning.com/books/llms-in-production?a_aid=softnshare",
+   "status": 200,
+   "text": "LLMs in Production - Christopher Brousseau and Matthew Sharp | Manning browse home browse cart log in catalog Software Development Software Engineering Application Development Code Quality and Testing Concurrency and Parallel Computing Distributed Systems Database Development Game Development Security and Privacy Software Architecture and Design Technology and Computing Version Control Software Engineering Management Web API AWS Frontend Frameworks Backend Frameworks Web Design Mobile App Development Cross-platform Development Data Visualization Web Security Languages Microservices Web Performance Static Web Sites Web Servers Node.js MEAN stack Meteor Enterprise Development Application Development Frameworks Enterprise Architecture Technical Leadership Databases Database Platforms Data Processing and Analytics Data Persistence Security and Infrastructure Cloud Cloud Providers AWS Containerization Data Engineering Microservices Security Networking Log Monitoring Machine Learning Messaging Systems Programming Languages and Styles Python Microsoft Technologies .NET .NET Core .NET MAUI C# Other Java Java Certification System Programming C++ Clojure Fortran Go Groovy Nim Object-Oriented Programming Parallel Computing PowerShell Rust Scala Scalatra Scripting Scripting Languages JavaScript Functional Programming Clojure Scala Elixir Elm F# Haskell Idris Data Science and Machine Learning Julia R AI Coding Mobile App Development Mobile Development iOS Development Other Computer Science Domain-Specific Languages Programming Languages Programming for Beginners Programming for Kids Data Science Data Analysis Causal Inference Data Analysis and Business Intelligence Data Analytics Data Manipulation and Analysis Data Presentations and Visualizations Feature Engineering Optimization and Experimentation Performance Optimization Time Series Analysis Machine Learning Computer Vision Distributed Machine Learning Fraud Detection Natural Language Processing Automated Machine Learning Evolutionary Computation Interpretable Machine Learning Knowledge Graphs Machine Learning Algorithms Machine Learning Optimization Probabilistic Programming Quantum Computing/Programming Embedded Machine Learning Large Language Models Deep Learning Deep Reinforcement Learning Generative Adversarial Networks (GANs) Generative AI Probabilistic Deep Learning Big Data Apache Spark Big Data Processing Distributed Data Processing Distributed Machine Learning Graph Analysis Stream Processing Streaming Data Processing Data Engineering Data Management and Organization Data Science Infrastructure Data Science with Python Data Visualization Recommender Systems Software Engineering in Data Science Miscellaneous Interview Preparation Leadership in Data Science AI AI Agents Leadership and Careers Leadership Career Development Entrepreneurship Technical Skills Cybersecurity Data Analysis Data Visualization Software Engineering Design Other Computer Science Artificial Intelligence Cryptography Mathematic"
+  }
+ ]
+}

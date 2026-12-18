@@ -1,0 +1,25 @@
+{
+ "id": "F04",
+ "query": "同一项目里还有研究选题、论文构思、投稿前审查等一系列 Skill。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D063",
+   "url": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills",
+   "score": 47.798,
+   "excerpt": "demo-StatsPAI-skill demo-notebooks demo-notebooks docs docs ecosystem ecosystem eval-harness eval-harness evals evals images images plugins plugins scripts scripts skills skills tests tests tools tools .gitignore .gitignore .gitmodules .gitmodules .nojekyll .nojekyll .pre-commit-config.yaml .pre-commit-config.yaml CHANGELOG.md CHANGELOG.md CITATION.cff CITATION.cff CODE_OF_CONDUCT.md CODE_OF_CONDUCT.md CONTRIBUTING.md CONTRIBUTING.md INSTALL.md INSTALL.md LICENSE LICENSE Makefile Makefile README-en.md README-en.md README-ja.md README-ja.md README-ko.md README-ko.md README-zh-CN.md README-zh-CN.md README-zh-TW.md README-zh-TW.md README.md README.md SECURITY-SCAN-REPORT.md SECURITY-SCAN-REPORT.md SECURITY.md SECURITY.md SKILL.md SKILL.md index.html index.html pyproject.toml pyproject.toml requirements.txt requirements.txt View all files Repository files navigation README Code of conduct Contributing License Security More items Auto-Empirical Research Skills (AERS) 面向实证社会科学研究的 AI 智能体技能库 语言： English · 简体中文（默认） · 繁體中文 · 日本語 · 한국어 Stanford REAP × StatsPAI 由斯坦福大学 REAP 实证研究方法团队开发与维护 摘要 AERS 是一个面向实证社会科学研究的 AI 智能体技能（agent skills）库，目前收录 78 个合集、共 1,151 个 skill（以 catalog/skills.json 为准），覆盖选题、文献综述、数据获取、识别策略、估计、稳健性检验、表格与图形、论文写作、同行评审与投稿等研究环节。 本库由两部分构成：其一，由 Stanford REAP × StatsPAI 团队开发的少量自研旗舰 skill，用于执行从数据清洗到投稿初稿的完整实证分析流程；其二，经过安全审计、按研究阶段组织的社区 skill 合集，均以上游快照形式收录，并保留来源与许可证信息。与单纯的数量汇编不同，本库旗舰流程的行"
+  },
+  {
+   "doc_id": "D059",
+   "url": "https://github.com/HKUSTDial/Supervisor-Skills",
+   "score": 40.188,
+   "excerpt": "s-lint.txt View all files Repository files navigation README Contributing License More items Supervisor-Skills: 将博导十年科研经验，炼化为你的 AI 副导师。 English · 中文 想让日常用的 Agent 带着 Supervisor-Skills 干活，还把每一步背后的科研判断讲给你？欢迎使用 Ducktor / DeepSeek-Ducktor 。 📰 News [2026-11-05] 🚀 Supervisor-Skills 的 Agent 原生完全体来了！ Ducktor （Claude Code / Codex）与 DeepSeek-Ducktor 正式发布！它以 Supervisor-Skills 为底座，从“手动调单个 Skill”升级为全程陪伴的原生插件：只需敲一次 /duck on ，Agent 不仅能带着博导的科研方法论替你干活，还会把每一步背后的科研判断讲给你听——既让 Agent 更好用，又让你不沦为“只点确认的工具人”。 [2026-09-21] 🤝 Supervisor-Skills 与 百度 达成合作，作为专家深度嵌入 库库AI 平台，以「 计算机科研专家 骆教授 」的形象呈现。 [2026-07-15] 🤝 团队与 豆包 达成合作，Supervisor-Skills 正式作为 豆包·办公模式 的核心科研技能完成部署，驱动「 科研评估 」与「 学术创作 」两大官方能力，将本项目沉淀的科研方法论带给亿级用户。 [2026-07-10] 🚀 v2.1 ：新增 paper-writer （证据门控的论文正文写作）、 paper-polish （忠于原意的语言润色）、 deep-research （综述级文献调研）三个技能； intro-drafter 升级为正文输出；评估与评审技能引入学科范式路由。详见 CHANGELOG 。 [2026-07-03] 🎤 受邀在 2026 中国智能体大会 Skill 会场进行分享。 [2026-07-03] 🧩 新增 drawio-reconstruction 技能：参考图一键重建为可编辑 Draw.io。 [2026-05-21] ⭐ GitHub Star 突破 1,000 （发布第 32 天）。 [2026-04-19] 🎉 项目发布：七个锚点技能覆盖论文全生命周期，配套 handbook 系统课程。 为什么做这个项目？ 大家好，我是 骆昱宇 ，香港科技大学（广州）的助理教授。从自己读博到指导学生，我反复看到一个场景：许多才华横溢的研究生，在踏入科研大门时，常常被相似的困境所困扰： 理论与实践脱节 ：读了再多\"科研指南\"，面对自己的课题时，依旧不知如何下笔。 指导资源稀缺 ：导师日程繁忙，无法对你萌生的每一个想法进行及时、细致的评估。 投稿前的迷茫 ：论文写完，却不确定逻辑是否严密、图表是否符合顶会审美、行文是否暗含\"低级错误\"。 AI时代的\"能力鸿沟\" ：大模型很强大，但若缺乏判断力与学术品味，AI也只是\"高级玩具\"。 卓越的科研成果，无法仅靠“万能 Prompt”催生。 这些挑战，共同构成了科研的 \"最后一公里问题\" (The Last-Mile Problem) 。"
+  },
+  {
+   "doc_id": "D065",
+   "url": "https://github.com/Prism-Shadow/awesome-rsi",
+   "score": 18.016,
+   "excerpt": "tifications You must be signed in to change notification settings Fork 55 ( 55 ) Star 725 ( 725 ) You must be signed in to star a repository About An Open Index of RSI Papers prism-shadow.github.io/awesome-rsi/ Topics ai autoresearch claude-code codex deepseek-harness gpt llm paper research rsi Resources Readme Activity Custom properties Stars 725 stars Watchers 7 watching Forks 55 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 106 Commits 106 Commits Folders and files Name Name Last commit message Last commit date .github/ workflows .github/ workflows assets/ readme assets/ readme scripts scripts site site README.md README.md View all files Repository files navigation README More items Our survey From Existing Methods to New Research Ideas: Two Perspectives on Recursive Self-Improvement A nine-dimension taxonomy of RSI methods and insights from traditional deep learning to inspire new research. Watch the walkthrough · 1 min awesome-rsi-walkthrough.mp4 Start here Awesome RSI collects benchmarks, methods, and systems for Recursive Self-Improvement . We follow the loop: an agent performs tasks, learns from trajectories and feedback, updates its own state, and uses that updated state in later work. That state can be model parameters, harness code, context, memory, or skills. 171 method papers · 34 benchmark papers · 3 system"
+  }
+ ]
+}

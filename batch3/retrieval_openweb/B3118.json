@@ -1,0 +1,51 @@
+{
+ "id": "B3118",
+ "query": "论文（抓取到的对应页）是 arXiv:2502.12187《Hallucinations are inevitable but can be made statistically negligible》，作者为 Atsushi Suzuki、Yulan He、Feng Tian、Zhongyuan Wang。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:31:56+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Hallucinations are inevitable but can be made statistically negligible.",
+   "url": "https://arxiv.org/html/2502.12187",
+   "snippet": "[Why HTML?](https://info.arxiv.org/about/accessible_HTML.html) Report Issue [Back to Abstract](https://arxiv.org/abs/2502.12187v3) [Download PDF](https://arxiv.org/pdf/2502.12187v3) Contents Reading mode Colour theme"
+  },
+  {
+   "title": "[2502.12187] Hallucinations are inevitable but can be made statistically negligible",
+   "url": "https://arxiv.org/abs/2502.12187",
+   "snippet": "# Computer Science > Computation and Language"
+  },
+  {
+   "title": "Hallucinations are inevitable but can be made statistically negligible.",
+   "url": "https://arxiv.org/html/2502.12187v3",
+   "snippet": "Therefore, we can conclude that, although infinite hallucinations are inevitable in the sense of Theorem [8](#Thmtheorem8) , they can be practically negligible in the application domains where information theory does not cause a practical issue."
+  },
+  {
+   "title": "[PDF] Hallucinations are inevitable but can be made statistically negligible | Semantic Scholar",
+   "url": "https://www.semanticscholar.org/paper/Hallucinations-are-inevitable-but-can-be-made-Suzuki-He/de8db404f3867e311f9d53293a761a568ed6162b",
+   "snippet": "# Hallucinations are inevitable but can be made statistically negligible"
+  },
+  {
+   "title": "[2502.12187v2] Hallucinations are inevitable but can be made statistically negligible. The \"innate\" inevitability of hallucinations cannot explain practical LLM issues",
+   "url": "https://arxiv.org/abs/2502.12187v2",
+   "snippet": "# Computer Science > Computation and Language"
+  },
+  {
+   "title": "Hallucinations are inevitable but can be made statistically negligible | alphaXiv",
+   "url": "https://www.alphaxiv.org/abs/2502.12187",
+   "snippet": "[Abstract](https://alphaxiv.org/abs/2502.12187) [Paper](https://alphaxiv.org/pdf/2502.12187)"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://arxiv.org/html/2502.12187",
+   "status": 200,
+   "text": "Hallucinations are inevitable but can be made statistically negligible. Skip to main content Report GitHub Issue × Title: Content selection saved. Describe the issue below: Description: Submit without GitHub Submit in GitHub Why HTML? Report Issue Back to Abstract Download PDF Contents Reading mode Colour theme Abstract 1 Introduction 1.1 Related work 1.2 Notation 2 Preliminaries 3 Innate computability limitation of LMs 4 Hallucinations can be made statistically negligible 5 Paradox and solution: infinite input instances causing hallucinations but with arbitrarily small probability 5.1 Why can those seemingly contradicting results coexist? 5.2 Infinite set, but with arbitrarily small probability. Which matters in practice? 6 Conclusion acknowledgments-disclosure-of-funding A Proof and optimality of Theorem A.1 Proof strategy for Definition A.2 The input length CDF lower bound is necessary for uniform statistical negligibility A.3 Discussion on training data size B Regarding the proof of Theorem B.1 Proof of Theorem B.2 Motivation of avoiding depending on the axiom of choice (AC) B.3 The dependency of the previous work’s proof on the AC and how we avoided it B.4 Other parts of this paper and the AC C Proof of Proposition D Proof strategy for LM limitations and no-free-lunch-theorem References License: arXiv.org perpetual non-exclusive license arXiv:2502.12187v3 [cs.CL] 15 May 2026 Atsushi Suzuki, Yulan He, Feng Tian, and Zhongyuan Wang Hallucinations are inevitable but can be made statistically negligible. Atsushi Suzuki suzuki@hku.hk Affiliation: Department of Mathematics Affiliation: The University of Hong Kong Affiliation: Pokfulam Road, Hong Kong Yulan He yulan.he@kcl.ac.uk Affiliation: Department of Informatics Affiliation: King’s College London Affiliation: 30 Aldwych, London, WC2B 4BG, United Kingdom Feng Tian feng.tian978@dukekunshan.edu.cn Affiliation: Division of Natural and Applied Sciences Affiliation: Duke Kunshan University Affiliation: No. 8 Duke Avenue, Kunshan City, Jiangsu Province, 215316, China Zhongyuan Wang wzy_hope@163.com Affiliation: School of Computer Science Affiliation: Wuhan University Affiliation: No. 299 Bayi Road, Wuchang District, Wuhan City, Hubei Province, China Abstract Hallucinations, a phenomenon where a language model (LM) generates nonfactual content, pose a significant challenge to the practical deployment of LMs. While many empirical methods have been proposed to mitigate hallucinations, recent studies established a computability-theoretic result showing that any LM will inevitably generate hallucinations on an infinite set of inputs, regardless of the quality and quantity of training datasets and the choice of the language model architecture and training and inference algorithms. Although the computability-theoretic result may seem pessimistic, its significance in practical viewpoints has remained unclear. This paper claims that those ”innate” inevitability results from computability theory and diagonal a"
+  },
+  {
+   "url": "https://arxiv.org/abs/2502.12187",
+   "status": 200,
+   "text": "[2502.12187] Hallucinations are inevitable but can be made statistically negligible Skip to main content Search Submit Donate Log in Search arXiv Press Enter to search · Advanced search --> Computer Science > Computation and Language arXiv:2502.12187 (cs) [Submitted on 15 Feb 2025 ( v1 ), last revised 15 May 2026 (this version, v3)] Title: Hallucinations are inevitable but can be made statistically negligible Authors: Atsushi Suzuki , Yulan He , Feng Tian , Zhongyuan Wang View a PDF of the paper titled Hallucinations are inevitable but can be made statistically negligible, by Atsushi Suzuki and 3 other authors View PDF HTML (experimental) Abstract: Hallucinations, a phenomenon where a language model (LM) generates nonfactual content, pose a significant challenge to the practical deployment of LMs. While many empirical methods have been proposed to mitigate hallucinations, recent studies established a computability-theoretic result showing that any LM will inevitably generate hallucinations on an infinite set of inputs, regardless of the quality and quantity of training datasets and the choice of the language model architecture and training and inference algorithms. Although the computability-theoretic result may seem pessimistic, its significance in practical viewpoints has remained unclear. This paper claims that those \"innate\" inevitability results from computability theory and diagonal argument, in principle, cannot explain practical issues of LLMs. We demonstrate this claim by presenting a positive theoretical result from a probabilistic perspective. Specifically, we prove that hallucinations can be made statistically negligible, provided that the quality and quantity of the training data are sufficient. Interestingly, our positive result coexists with the computability-theoretic result, implying that while hallucinations on an infinite set of inputs cannot be entirely eliminated, their probability can always be reduced by improving algorithms and training data. By evaluating the two seemingly contradictory results through the lens of information theory, we argue that our probability-theoretic positive result better reflects practical considerations than the computability-theoretic negative result. Subjects: Computation and Language (cs.CL) ; Formal Languages and Automata Theory (cs.FL); Machine Learning (cs.LG); Statistics Theory (math.ST); Machine Learning (stat.ML) Cite as: arXiv:2502.12187 [cs.CL] (or arXiv:2502.12187v3 [cs.CL] for this version) https://doi.org/10.48550/arXiv.2502.12187 Focus to learn more arXiv-issued DOI via DataCite Submission history From: Atsushi Suzuki [ view email ] [v1] Sat, 15 Feb 2025 07:28:40 UTC (316 KB) [v2] Tue, 27 May 2025 12:53:34 UTC (299 KB) [v3] Fri, 15 May 2026 05:33:04 UTC (36 KB) Full-text links: Access Paper: View a PDF of the paper titled Hallucinations are inevitable but can be made statistically negligible, by Atsushi Suzuki and 3 other authors View PDF HTML (experimental) TeX Source view license"
+  }
+ ]
+}

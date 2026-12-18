@@ -1,0 +1,51 @@
+{
+ "id": "F03",
+ "query": "Figure Designer 解决 Figure 1/方法框架/实验结果三类图：设计布局、规划逻辑、指导标注配色、选图表类型、审查现有图片、建议用 PPT/Figma/Matplotlib/TikZ。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T14:24:20+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Skill/skills/figure-designer/SKILL.md at main · MMMCCY/Skill · GitHub",
+   "url": "https://github.com/MMMCCY/Skill/blob/main/skills/figure-designer/SKILL.md",
+   "snippet": "# Figure Designer"
+  },
+  {
+   "title": "Figure Designer — Agent Skill for Supervisor-Skills",
+   "url": "https://agskills.dev/HKUSTDial/Supervisor-Skills/figure-designer?file=references%2Ftools.md",
+   "snippet": "### 1\\. Decision heuristic"
+  },
+  {
+   "title": "figure-designer · Skills · MCP Field",
+   "url": "https://mcpfield.com/skills/figure-designer",
+   "snippet": "##### 步骤 2：推荐范式"
+  },
+  {
+   "title": "HKUSTDial/Supervisor-Skills/skills/figure-designer/references/tools.md",
+   "url": "https://github.com/HKUSTDial/Supervisor-Skills/blob/main/skills/figure-designer/references/tools.md",
+   "snippet": "# Figure tool matrix"
+  },
+  {
+   "title": "figure-designer — OAIS Skills",
+   "url": "https://openaisuite.com/hkustdial/supervisor-skills/figure-designer",
+   "snippet": "Updated **Oct 05, 2026** normalized snapshot"
+  },
+  {
+   "title": "HKUSTDial/Supervisor-Skills/skills/figure-designer/SKILL.md",
+   "url": "https://github.com/HKUSTDial/Supervisor-Skills/blob/main/skills/figure-designer/SKILL.md",
+   "snippet": "### 3. Layout sketch"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/MMMCCY/Skill/blob/main/skills/figure-designer/SKILL.md",
+   "status": 200,
+   "text": "Skill/skills/figure-designer/SKILL.md at main · MMMCCY/Skill · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} MMMCCY Skill Repository navigation Code Issues Pull requests 1 ( 1 ) Actions Projects Security and quality Insights More items Files Expand file tree main Breadcrumbs Skill / skills / figure-designer / SKILL.md Copy path Blame More file actions Blame More file actions Latest commit History History History 207 lines (161 loc) · 7.28 KB main Breadcrumbs Skill / skills / figure-designer / SKILL.md Copy path Top File metadata and controls Preview Code Blame 207 lines (161 loc) · 7.28 KB Raw Copy raw file Download raw file Outline Edit and raw actions name figure-designer description Advises on the design of the three core figures in a technical paper: the Motivated Example (Figure 1), the Solution Overview (Methodology), and the Experimental Results figures. Recommends the right design paradigm, layout, labelling, and tool for each figure type, then runs a quality-control audit. Use when the user asks to 'design a figure', 'draw Figure 1', 'plot experiment results', 'choose the right chart type', 'which figure tool to use', or 'figure looks unprofessional'. license CC-BY-4.0 Figure Designer Overview A top-venue paper typically carries six to eight "
+  },
+  {
+   "url": "https://agskills.dev/HKUSTDial/Supervisor-Skills/figure-designer?file=references%2Ftools.md",
+   "status": 200,
+   "text": "Figure Designer — Agent Skill for Supervisor-Skills Agent Skills Skills Repositories Creators GenLume AI ⌘K Switch language Toggle theme Sign in Home HKUSTDial / Supervisor-Skills figure-designer Figure Designer Advises on the design of the three core figures in a technical paper: the Motivated Example (Figure 1), the Solution Overview (Methodology), and the Experimental Results figures. Recommends the right design paradigm, layout, labelling, and tool for each figure type, then runs a quality-control audit. Use when the user asks to 'design a figure', 'draw Figure 1', 'plot experiment results', 'choose the right chart type', 'which figure tool to use', or 'figure looks unprofessional'. Jump to install Review files Repository HKUSTDial / Supervisor-Skills Updated 3 weeks ago Stars 15K Forks 891 Install Run this in your project; the skills CLI asks which agents to install to. $ npx skills add HKUSTDial/Supervisor-Skills --skill figure-designer Review the source files Read SKILL.md and its companion files before installing. Files 6 files references design-rules.md 3.9 kB experimental-results.md 5 kB motivated-example.md 4.5 kB solution-overview.md 4.8 kB tools.md 3.9 kB SKILL.md 7.3 kB references/tools.md 3.9 kB · text/markdown Open on GitHub Figure tool matrix Table of contents Decision heuristic PowerPoint and Keynote Figma draw.io ( diagrams.net ) Matplotlib and Seaborn TikZ and PGFPlots Plotly OmniGraffle What to avoid 1. Decision heuristic Figure type Primary tool Alternative Reason Motivated Example (Figure 1) PowerPoint Figma Mixed content: text, icons, code, arrows Solution Overview (pipeline, architecture, multi-layer) draw.io PowerPoint, TikZ Need clear modular layout, aligned grids Experimental Results (bar, line, heatmap, scatter, etc.) Matplotlib + Seaborn TikZ + PGFPlots Reproducible, scriptable, versioned Schema or relation diagrams draw.io TikZ Standard database diagram conventions Icons and logos Figma Iconfont, Flaticon Clean vector editing Decide the figure type first; each tool shines on a specific type. Do not try to make one tool do all jobs. 2. PowerPoint and Keynote Fast iteration on layout. Export as PDF preserves vector. Font and alignment controls are reasonable. Free on most institutional licenses. Best for early drafts, Figure 1 designs, and any figure with mixed content (text blocks, icons, arrows, embedded code snippets). Weakness: not reproducible from data; every edit is manual. 3. Figma Component-based; build reusable elements across figures. Collaboration on a shared canvas. Cleanest output for polished camera-ready Figure 1. Web-based; no local install required. Best for polishing a Motivated Example or Solution Overview after the layout is stable. Weakness: browser-only; offline editing is limited. 4. draw.io ( diagrams.net ) Free, cross-platform, offline-capable. Grid snapping keeps pipeline and architecture diagrams aligned. Shape libraries cover typical computer-science diagramming needs. Export as PDF or SVG"
+  }
+ ]
+}

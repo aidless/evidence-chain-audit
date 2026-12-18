@@ -1,0 +1,25 @@
+{
+ "id": "B4061",
+ "query": "《Not Every Token Deserves Softmax》是 Albert Gu 团队的新论文，作者包括 Aviv Bick、Arshia Afzal、Roger Waleffe、Eric P. Xing、Albert Gu 等。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D026",
+   "url": "https://arxiv.org/html/2612.06276v1",
+   "score": 362.394,
+   "excerpt": " Conclusion Limitations and future directions. References A Experimental Details A.1 Training Recipe A.2 Evaluation Protocol RULER variants. Language-modeling and open-book QA tasks. A.3 Model Configurations A.4 Memory-Size Calculation Details Hybrid models. Fully recurrent baselines. A.5 Training-Free KV Eviction Baselines A.6 Details for Answer-Token Rerouting A.7 Throughput Benchmark B Additional Evaluation & Ablation Tables B.1 Additional Evaluation Tables B.2 Additional Ablation Details Number of sampled query positions. Block architecture. C Extended Implementation Details C.1 Exponential Branch: Packed Causal Attention Mathematical formulation. Implementation. Forgetting matrix. C.2 Linear Branch: Log-Space Chunkwise Recurrence Mathematical formulation. No metadata. Forgetting matrix. Implementation. C.3 Branch Combination C.4 Packed Softmax Prefill Algorithms C.5 Log-Space Linear Prefill Algorithms C.6 Log-Space Decode Algorithms KV-cache append and exponential-branch attention. Merging the branches. C.7 Decode Memory-Access Model License: CC BY 4.0 arXiv:2612.06276v1 [cs.LG] 03 Dec 2026 Not Every Token Deserves Softmax Aviv Bick 1,3 Arshia Afzal 2 Roger Waleffe 3 Aakash Lahoti 1 Mostofa Patwary 3 Mohammad Shoeybi 3 Bryan Catanzaro 3 Eric P. Xing 1,4 Albert Gu 1,5 1 2 3 4 5 Correspondence: abick@cs.cmu.edu † † thanks: This work was partly done during internship at NVIDI"
+  },
+  {
+   "doc_id": "D028",
+   "url": "https://www.zhongzhuzhou.org/blog/2026-12-13-ark-technical-review-en/",
+   "score": 345.158,
+   "excerpt": "Ark: Choosing Which Tokens Deserve Softmax — Technical Review | Zhongzhu (Charlie) Zhou Zhongzhu (Charlie) Zhou Home Research Publication Experience Recent News Blog CV ↗ ☰ Outline On this page Zhongzhu (Charlie) Zhou Keep Follow me on X ↗ 478 Posts 27 Tags Main Tags © 2019 - 2026 Zhongzhu Zhou December 13, 2026 EN #Attention & MLA #KV Cache #Transformer Ark: Choosing Which Tokens Deserve Softmax — Technical Review Review date: 2026-12-13 Author: Zhongzhu Zhou Paper reviewed: Not Every Token Deserves Softmax Paper authors: Aviv Bick, Arshia Afzal, Roger Waleffe, Aakash Lahoti, Mostofa Patwary, Mohammad Shoeybi, Bryan Catanzaro, Eric P. Xing, Albert Gu arXiv: 2612.06276v1 Version and date: v1, 2026-12-03 1. What I take from this paper I read Ark as an attempt to learn the unit of explicit memory . A conventional Transformer keeps a key and value for every token in every attention layer. A recurrent model merges history into a bounded state. A layerwise hybrid chooses between these mechanisms at a coarse architectural level. Ark makes that choice separately for one token, in one KV group, in one layer. A token can therefore remain explicit in one part of the network while entering a recurrent summary elsewhere. The important distinction is between writing and reading. The router decides the destination when the key is created, before future queries arrive. Every later query reads"
+  },
+  {
+   "doc_id": "D035",
+   "url": "https://www.anthropic.com/podcast/the-latest-from-our-biology-team",
+   "score": 106.668,
+   "excerpt": "Inside Anthropic \\ Episode 3 \\ Anthropic Skip to main content Inside Anthropic Subscribe Episodes Episode 03 December 17, 2026 The latest from our biology team Overview Since we recorded our last episode, our biology team’s work with Claude has picked up pace. Our producer caught up with the team ahead of a big announcement. With Alex Albert, Larissa Anderson, Eric Kauderer-Abrams, Matt Durrant, and Nick Perry Transcript 0:00 / 9:40 1 x 01 Transcript 01 Transcript 02 Show notes 03 Share an idea for Inside Anthropic Transcript [rocket launch sound] [music] Alex Albert Hey, I’m Alex Albert, and you’re listening to Inside Anthropic. Today, we have an update on our previous episode, and it actually comes from our producer, Larissa Anderson. Larissa Anderson Hey, Alex! Alex Albert So, Larissa, where we left off with Eric in the previous episode, Eric Kauderer-Abrams, is that Claude had found an anomaly, but we didn’t really know what it was, and the team in the lab was gonna go get to work figuring that out. Larissa Anderson Yes, and so I recently reached out to Eric, who’s the head of the life sciences team, just to get an update on what’s been happening, so we hopped on a Google hang, and the first thing he said to me was, “Everything is crazy,” and I was like, “Whoa! Hold on. I’ve got to hit record on this hang because I’ve got to tape the crazy stuff.” What’s the crazy stuff? Er"
+  }
+ ]
+}

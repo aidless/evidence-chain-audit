@@ -1,0 +1,25 @@
+{
+ "id": "A22",
+ "query": "JEPA 输出是 embedding 不是 token/类别，所以在冻结 encoder 上加 linear probe 即可用。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D016",
+   "url": "https://x.com/paradite_/status/2133188431689789472",
+   "score": 133.688,
+   "excerpt": "Zhu Liang on X: \"i've completely explained JEPA. how JEPA works from 0% to 100%: - basically you train an encoder (backbone) that maps inputs to embeddings, and a predictor that predicts a hidden part's embedding (I-JEPA, V-JEPA). - JEPA output is embeddings, not tokens or classes. so you add a… / X Post Log in Sign up Post Log in Sign up Zhu Liang on X: \"i've completely explained JEPA. how JEPA works from 0% to 100%: - basically you train an encoder (backbone) that maps inputs to embeddings, and a predictor that predicts a hidden part's embedding (I-JEPA, V-JEPA). - JEPA output is embeddings, not tokens or classes. so you add a head on the frozen encoder (a linear probe), or use the predictor as a world model and search actions with CEM (V-JEPA 2-AC). - to apply JEPA to llms, add a JEPA auxiliary loss during training (LLM-JEPA), or predict the answer's embedding and decode text separately (VL-JEPA).\" Conversation Log in or sign up for X See what’s happening and join the conversation Continue with phone Continue with Apple Continue with Google or Log in with username or email Relevant people Zhu Liang @ paradite_ Follow building now: frontierlog.ai built in the past: @ai_simulator @16xPrompt @16xEval What’s happening Show more Terms · Privacy · Cookies · Accessibility · Ads Info · More © 2026 X Corp. Zhu Liang @paradite_ i've completely explained JEPA. how JEPA works from 0% to"
+  },
+  {
+   "doc_id": "D011",
+   "url": "https://github.com/galilai-group/prh-proof",
+   "score": 53.724,
+   "excerpt": "tom properties Stars 324 stars Watchers 8 watching Forks 31 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 2 Commits 2 Commits Folders and files Name Name Last commit message Last commit date .github/ workflows .github/ workflows docs docs paper paper prh prh tests tests .gitignore .gitignore .pre-commit-config.yaml .pre-commit-config.yaml AGENTS.md AGENTS.md LICENSE LICENSE README.md README.md caption.py caption.py evaluate.py evaluate.py figures.py figures.py pyproject.toml pyproject.toml submit.sh submit.sh tables.py tables.py train.py train.py View all files Repository files navigation README MIT license More items Proving and Improving the Platonic Representation Hypothesis with JEPAs Randall Balestriero · Yann LeCun Live demo · Reproduce every number Two encoders trained separately , one per modality, with a JEPA objective learn the same embedding up to one rotation when their positive pairs are two observations of the same world state ( good views : two captions of one image, two photos of one scene). The theorem holds for any modality and any number of them. When the positives are corruptions of one observation ( bad views : masked spans, crops), alignment is bounded by how much the modalities' positive-pair kernels differ; next-token prediction is such a bad-view JEPA. Captions by a captioner for which no network"
+  },
+  {
+   "doc_id": "D015",
+   "url": "https://arxiv.org/abs/2512.10942",
+   "score": 51.366,
+   "excerpt": "[2512.10942] VL-JEPA: Joint Embedding Predictive Architecture for Vision-language Skip to main content Search Submit Donate Log in Search arXiv Press Enter to search · Advanced search --> Computer Science > Computer Vision and Pattern Recognition arXiv:2512.10942 (cs) [Submitted on 11 Dec 2025 ( v1 ), last revised 2 Feb 2026 (this version, v2)] Title: VL-JEPA: Joint Embedding Predictive Architecture for Vision-language Authors: Delong Chen , Mustafa Shukor , Theo Moutakanni , Willy Chung , Jade Yu , Tejaswi Kasarla , Yejin Bang , Allen Bolourchi , Yann LeCun , Pascale Fung View a PDF of the paper titled VL-JEPA: Joint Embedding Predictive Architecture for Vision-language, by Delong Chen and 9 other authors View PDF HTML (experimental) Abstract: We introduce VL-JEPA, a vision-language model built on a Joint Embedding Predictive Architecture (JEPA). Instead of autoregressively generating tokens as in classical VLMs, VL-JEPA predicts continuous embeddings of the target texts. By learning in an abstract representation space, the model focuses on task-relevant semantics while abstracting away surface-level linguistic variability. In a strictly controlled comparison against standard token-space VLM training with the same vision encoder and training data, VL-JEPA achieves stronger performance while having 50% fewer trainable parameters. At inference time, a lightweight text decoder is"
+  }
+ ]
+}

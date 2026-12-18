@@ -1,0 +1,25 @@
+{
+ "id": "G073",
+ "query": "《强化学习的数学基础》这本书现已开源。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D021",
+   "url": "https://www.alphaxiv.org/zh/abs/2611.35517",
+   "score": 6.123,
+   "excerpt": "律是基础模型训练的基石，但标准缩放定律在很大程度上仅限于评估终止检查点处的交叉熵损失，因而对一般可观测量的连续动态缺乏探索。在这项工作中，我们为大型语言模型（LLM）和多模态语言模型（MMLM）建立了通用缩放定律，能够准确刻画损失、评估指标和参数范数在任意时刻、任意规模下的变化轨迹。为建立这一统一框架，我们整合了三个关键支柱：传统的终点缩放定律、凸优化理论，以及改进的坍缩变换。我们在多种模型架构、优化器、训练超参数、计算量区间和模态上系统验证了这一框架，并提供了一套有理论依据的通用缩放方法。 查看论文 109 保存 codahale/usl4j 引用 AI 概述 复制 编辑 假设你即将启动一次规模庞大的训练，并想在训练结束很久之前就知道验证损失会如何变化。传统缩放定律无法告诉你：它只能预测终止检查点处的损失。 [p 1 ] 论文的做法是将预测拆成两部分。单独已知的终点定律提供损失的绝对尺度，而从较小规模训练中学到的归一化轨迹则给出训练过程中损失相对于终点的变化方式。 [p 1 ] 最引人注目的演示是对 MAI-Base-2（一个拥有 2.8 万亿参数的模型）进行回溯预测：利用一系列规模递增的较小训练，以及目标模型最初的三个检查点，最终加权验证损失与预测值的误差仅为 0.3%。 [p 10 ] 这项工作分析的是已发布的检查点，并非声称作者训练了 MAI-Base-2 或缩短了它的训练时间。 MAI-Base-2（L102，总参数量为 2.8T）的预测。左：虚线为预测值，与观测到的加权验证损失随计算量的变化对比。中：L18–L42 阶梯式训练运行的归一化损失与归一化步数，以及用于拟合的三个 L102 检查点（叉号）和留出的 L102 检查点（圆点）。右：终点定律由 Microsoft AI 提供，并非由作者拟合。 从终点到轨迹 核心方法是缩放坍缩：将训练进度和损失归一化后，不同模型规模和训练预算下的损失曲线会彼此对齐。坍缩现象本身并非本文首创。Shikai Qiu 等人（ Scaling Collapse Reveals Universal Dynamics in Compute-Optimally Trained Neural Networks ）在计算量最优训练的模型中展示了这一现象，主要是在规模较小的实验中；Shane Bergsma 等人（ Scaling with Collapse ）则将其拓展到实际的 LLM 系列，这些系列采用固定的每参数词元数（TPP），并将该方法用于提前停止和诊断。本文的新增之处在于将相对轨迹与绝对终点定律结合起来，使二者互为补充：在归一化进度的每一个固定位置，都适用相同的计算量指数，因此可以预测任意时刻、任意规模下的损失。 [p 5 ] 为使曲线更紧密地对齐，作者通过最小化归一化曲线之间的差异，拟合训练进度偏移量和损失偏移量。其动机来自凸优化分析：该分析表明，在初始预热期之后会出现类似凸优化的行为；但这一拟合并未证明预热期是对齐效果改善的唯一原因。 [p 4 ] 不同尺度下的坍缩也取决于超参数。对于符合条件的衰减学习率计划（不包括恒定学习率），将峰值学习率和权重衰减按训练时长的平方根倒数进行缩放，可以保持优化时间尺度。 [p 3 ] 形式化结果针对的是梯度和参数有界的凸随机优化，并非关于神经网络的证明；实验发现，这种缩"
+  },
+  {
+   "doc_id": "D030",
+   "url": "https://juejin.cn/post/7715369397736538121",
+   "score": 5.147,
+   "excerpt": "今日 GitHub 最热开源：mattpocock/skills，33.9 万星的 AI 编程技能包，让 Agent 按真工程师的方法干活 - 掘金 首页 沸点 课程 APP AI用量 作品广场 搜索历史 清空 创作者中心 写文章 发沸点 写笔记 写代码 草稿箱 创作灵感 查看更多 登录 注册 今日 GitHub 最热开源：mattpocock/skills，33.9 万星的 AI 编程技能包，让 Agent 按真工程师的方法干活 Yangpo 2026-12-05 81 阅读6分钟 一句话讲清：mattpocock/skills 是 Matt Pocock 每天真实在用的那套 AI 编程助手技能合集——不是帮你“vibe coding”的魔法提示词，而是把几十年软件工程经验压缩成 27 个小而可组合的技能，让 Claude Code、Codex、Copilot、Gemini CLI 这些 Agent 在动手之前先对齐需求、写代码时有反馈回路、做完之后还能保持架构不腐烂。 项目：mattpocock / skills；仓库： github.com/mattpocock/… ；2026 年 12 月 5 日 GitHub Trending 日榜第 1 位；总 star 339,576，fork 28,706；当日新增 694 star；作者 Matt Pocock（TypeScript 教学作者，aihero.dev），MIT 协议；仓库创建于 2026 年 2 月 3 日，现有 590 次提交、10 个 Release。 先看数字：不到一年冲到 33.9 万星 这个仓库 2026 年 2 月 3 日才创建，到今天不到十个月，总 star 已经 339,576，fork 28,706，watcher 1,716。今天一天又涨了 694 star，登顶 GitHub Trending 日榜第一。 这个量级说明一件事：AI 编程助手已经进了大量开发者的日常工作流，但大家共同的痛点不是“AI 会不会写代码”，而是“AI 写出来的东西能不能用、好不好改”。这个项目火，正是因为它直面了这四个失败模式——作者在 README 里原话说，这些技能就是为了修他在 Claude Code、Codex 等 Agent 上反复看到的毛病。 它解决的四个真问题 第一，Agent 没理解你要什么。 软件开发最常见的失败就是需求错位，你以为对方懂了，做出来才发现完全不是那回事，AI 时代也一样。解法是开工前先“拷问”一轮： /grill-me 会就你的计划追问到底，直到设计树的每个分支都敲定； /grill-with-docs 在此基础上还会顺手帮你建领域模型、写进术语表和架构决策记录（ADR）。作者说，这是他最受欢迎的技能，每次改动前都值得用一次。 第二，Agent 话太多、术语对不上。 刚进项目的 Agent 不懂你们的行话，20 个词才能说清 1 个词的意思。解法是建立一套共享语言：项目里的 GLOSSARY.md 把啰嗦表述统一成术语。好处不只是读起来顺——变量、函数、文件命名随之统一，代码库更好导航，Agent 思考花的 token 也更少。 第三，代码跑不起来。 对齐了需求，写出的代码还是可能是坏的，根源是缺少反馈回路：没有静态类型、浏览器验证和自动化测试，Agent"
+  },
+  {
+   "doc_id": "D019",
+   "url": "https://github.com/Azhi-ss/academic-figure-skills",
+   "score": 4.202,
+   "excerpt": "/scripts/init_render_audit.py \\ --spec figure.spec.json --image figure.png --out figure.audit.json --clean-metadata python3 fig-draw/scripts/validate_render_audit.py \\ --spec figure.spec.json --image figure.png figure.audit.json 返回码：0 是记录完整且全部断言通过；1 是记录有效但未通过验收；2 是记录缺项、版本绑定不符或状态矛盾。它不能看图，不能证明审核者的断言真实；FigureSpec 校验与记录校验都不能代替实际图片目检。旧 v1 审核只保留为历史，新图重新生成 v2 审核。 顶会级配图风格全景展示 (Style Showcase Gallery) 本技能包内置多种面向学术论文的标准化配图风格。所有提示词均归一化为 结构化紧凑段落（Compact Prose） ，严禁 Markdown 字符泄漏。默认不在画布顶部重复论文 caption；当用户或参考图明确要求时，可保留一个短小、非横幅式的总标题： 现代前沿技术框线风 (Modern Technical Vector) 对标论文： DeepSeek-V3 (arXiv:2412.19437) Fig 2 MLA & MoE 核心特征： 彩色张量维度条 ( $h_t, c_t^{KV}$ )、Attention 多层热力图矩阵、Top-K 门控概率柱状图、微米级正交走线 📄 查看实测 FigureSpec 与提示词 编辑手绘模块风 (Illustrated Modular) 对标论文： Agentic-MatriBO (arXiv:2610.17832) Fig 1（分区参考： MLEvolve Fig 1–2） 核心特征： 左一右二柔雾粉彩语义区、≥60% 无边框悬浮微场景（漏斗筛球、效用置信曲线、多维热力矩阵、图谱记录本）、深靛蓝墨线与硬边确定性关卡、端正无衬线三级字重与单一白脸策略机器人气泡 📄 查看实测 FigureSpec 与提示词 现代柔彩空气风 (Pastel Airy UI / Modern Pastel Airy) 对标论文： Brunzema et al. (arXiv:2608.00316) Fig 1 / SWE-agent (ICML 2024) Fig 2 核心特征： 纯白高留白画布、柔杏数学代理卡片、柔雾冰蓝 Agent 中枢、深灰高对比评估锚点、虚线作用域容器与叠层演进上下文 📄 查看实测 FigureSpec 与提示词 对比消融实验风 (Purple-Green Contrast & Ablation) 对标论文： KAN (arXiv:2404.19756) Fig 1 / SimPO (arXiv:2405.14734) Fig 1 核心特征： 左右高对比分栏、Baseline 固定权重 vs Ours 边上可学习 B-样条非线性曲线 $\\phi(x)$ 与节点纯求和 $\\sum$ 📄 查看实测 FigureSpec 与提示词 有色语义分区图示风 (Paired Semantic Zones) 对标论文： DASH (arXiv:26"
+  }
+ ]
+}

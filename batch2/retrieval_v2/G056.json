@@ -1,0 +1,25 @@
+{
+ "id": "G056",
+ "query": "这套 academic-figure-skills 是作者把经验沉淀成的开源 Harness。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D019",
+   "url": "https://github.com/Azhi-ss/academic-figure-skills",
+   "score": 35.078,
+   "excerpt": "GitHub - Azhi-ss/academic-figure-skills: Academic paper figure skills for Claude Code, Codex, Cursor & Gemini CLI: fig-analyze (repo/paper) -> fig-draw (style previews, FigureSpec, RenderAudit) -> fig-pptx (editable PPTX). 论文配图技能包 | npx skills add Azhi-ss/academic-figure-skills · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterpri"
+  },
+  {
+   "doc_id": "D023",
+   "url": "http://export.arxiv.org/api/query?search_query=all:%22The+End+of+Harness+Engineering%22&max_results=10",
+   "score": 18.229,
+   "excerpt": "<?xml version='1.0' encoding='UTF-8'?>\n<feed xmlns:opensearch=\"http://a9.com/-/spec/opensearch/1.1/\" xmlns:arxiv=\"http://arxiv.org/schemas/atom\" xmlns=\"http://www.w3.org/2005/Atom\">\n  <id>https://arxiv.org/api/zfnGq2uzqu7SVQlePkr40d5REvI</id>\n  <title>arXiv Query: search_query=all:\"The End of Harness Engineering\"&amp;id_list=&amp;start=0&amp;max_results=10</title>\n  <updated>2026-12-17T09:29:55Z</updated>\n  <link href=\"https://arxiv.org/api/query?search_query=all:%22The+End+of+Harness+Engineering%22&amp;start=0&amp;max_results=10&amp;id_list=\" type=\"application/atom+xml\"/>\n  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>\n  <opensearch:totalResults>1</opensearch:totalResults>\n  <opensearch:startIndex>0</opensearch:startIndex>\n  <entry>\n    <id>http://arxiv.org/abs/2607.14707v2</id>\n    <title>Harnessing LLMs for Reliable Academic Supervision: A Comparative Study</title>\n    <updated>2026-07-20T12:40:07Z</updated>\n    <link href=\"https://arxiv.org/abs/2607.14707v2\" rel=\"alternate\" type=\"text/html\"/>\n    <link href=\"https://arxiv.org/pdf/2607.14707v2\" rel=\"related\" type=\"application/pdf\" title=\"pdf\"/>\n    <summary>Large language models routinely produce fluent answers to single-shot prompts, yet deploying them as reliable components of a domain decision system is substantially harder. Closing this gap is the work of harness engineering: the deliberate composition of determi"
+  },
+  {
+   "doc_id": "D022",
+   "url": "https://theindependentai.com/hype-or-fact/end-of-harness-engineering-paper-claim",
+   "score": 18.035,
+   "excerpt": "Viral post: Chinese researchers published a paper titled… Skip to content 17 December 2026 A clearer view of AI. Submit for review Subscribe WEEKLY NEWSLETTER The AI Insider A weekly round-up of the AI tools worth your time, and the hype to ignore. Email address Subscribe I agree to receive The AI Insider newsletter from The Independent AI by email. Unsubscribe at any time using the link in each newsletter. Calm mode THE INDEPENDENT AI . The Brief AI Tools Agents News Hype or Fact? Worth testing AI Radar About Hype or Fact? / Viral post: Chinese researchers published a paper titled 'The End of Harness Engineering' HYPE OR FACT? · CHECKED 2 DECEMBER 2026 Viral post: Chinese researchers published a paper titled 'The End of Harness Engineering' OUR VERDICT Hype The Independent AI ’s verdict on this claim: Hype . Our original verdict: “ Hype. No paper has that title. The research being shared, 'Harness Learning Enables Generalizable Test-Time Adaptation' (arXiv:2609.35738), trains a small proposer model with reinforcement learning to revise an agent's executable harness from execution feedback, without changing the main model's weights. That automates harness engineering; it doesn't end it. ” How we judge THE CLAIM “ Chinese researchers just dropped a paper with a title that should make every agent framework nervous: 'The End of Harness Engineering'. ” @hanakoxbt · Original post ↗ "
+  }
+ ]
+}

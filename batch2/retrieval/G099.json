@@ -1,0 +1,25 @@
+{
+ "id": "G099",
+ "query": "这是一个持续更新的硬件工程工具库，从机械建模、原理图到 PCB。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D035",
+   "url": "https://productflo.io/ai-tools?compare=kicanvas,kicad-review,pcb-inspector",
+   "score": 26.024,
+   "excerpt": "Engineering Tools for Hardware Teams: AI agents, MCP servers and plugins, ranked | ProductFlo Product Flo .io Product Agents Plugins Compliance ROI Pricing Tools Engineering Tools AI agents, MCP servers, plugins and toolchains for hardware engineering, ranked by evidence Error Index Recurring CAD, ECAD, firmware and PLM failures, ranked by impact Manufacturers Vetted PCB, machining, molding and harness vendors Engineering Review AI review of your design files for engineering issues Procurement Spec Draft engineering procurement specifications from product links CAD Studio Inspect 3D CAD and replay design and assembly steps Electronics Studio Open KiCad schematics and boards, and inspect Gerber layers Book a demo → Directory · Engineering tools Engineering tools for hardware teams Find tools by the job your team needs done, in the CAD, EDA and PLM software you already run. Each tool is ranked against tools of its own kind by public evidence you can check: adoption, maintenance, field reports and a verified profile. Suggest or update a listing Engineering tools 697 Vendor products 101 Verified profiles 699 Updated Dec 16, 2026 Engineering tools · 697 Benchmarks & evals · 107 Host platforms · 39 Adjacent industries · 11 All domains 697 Electronics & PCB 289 Mechanical 347 Embedded & firmware 58 Chip & FPGA 30 Manufacturing 98 PLM & requirements 36 What do you need to do? Generate "
+  },
+  {
+   "doc_id": "D006",
+   "url": "https://github.com/hminhphi/kicad-pcb-workflow",
+   "score": 22.618,
+   "excerpt": "GitHub - hminhphi/kicad-pcb-workflow: Agent skills (Claude Code, Codex, OpenCode, Antigravity) for PCB design with KiCad + the KiCad MCP server: workflow, scripts, self-routing, verification, current check, fab export, lessons learned · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Conn"
+  },
+  {
+   "doc_id": "D030",
+   "url": "https://juejin.cn/post/7715369397736538121",
+   "score": 21.143,
+   "excerpt": "么。 软件开发最常见的失败就是需求错位，你以为对方懂了，做出来才发现完全不是那回事，AI 时代也一样。解法是开工前先“拷问”一轮： /grill-me 会就你的计划追问到底，直到设计树的每个分支都敲定； /grill-with-docs 在此基础上还会顺手帮你建领域模型、写进术语表和架构决策记录（ADR）。作者说，这是他最受欢迎的技能，每次改动前都值得用一次。 第二，Agent 话太多、术语对不上。 刚进项目的 Agent 不懂你们的行话，20 个词才能说清 1 个词的意思。解法是建立一套共享语言：项目里的 GLOSSARY.md 把啰嗦表述统一成术语。好处不只是读起来顺——变量、函数、文件命名随之统一，代码库更好导航，Agent 思考花的 token 也更少。 第三，代码跑不起来。 对齐了需求，写出的代码还是可能是坏的，根源是缺少反馈回路：没有静态类型、浏览器验证和自动化测试，Agent 就是在盲飞。解法是 /tdd 技能，把红-绿-重构循环钉死：先写一个失败的测试，再让测试通过，一次只做一个垂直切片；调试则有 /diagnosing-bugs ，按“复现—缩小范围—假设—插桩—修复—回归测试”的步骤分阶段推进。 第四，攒出一团乱麻。 Agent 写代码越快，软件熵增得越快，应用很快变得复杂难改。解法是把“关心设计”做到每一层： /to-spec 在动代码前先问清你要碰哪些模块、再出 spec； /improve-codebase-architecture 定期扫描代码库，找出值得加深的模块候选，以可视化报告呈现，再逐个过一遍。作者特别提醒，这是一个调查工具，不是救援工具——老代码库它能找到真问题，但不会替你把烂摊子收拾干净。 27 个技能，怎么分 README 把技能分成两组。工程组（Engineering）是每天写代码用的：用户主动调用的有 /grill-with-docs 、 /triage （按状态机流转 issue）、 /implement 、 /implement-spec 、 /wayfinder （把超大块工作拆成决策票据地图）、 /code-review 等 11 个；Agent 按需自动调用的有 /tdd 、 /diagnosing-bugs 、 /research 、 /domain-modeling 、 /code-review 等 9 个。效率组（Productivity）不针对代码： /grill-me 、 /handoff （把当前对话压缩成交接文档）、 /teach （多会话教学）、 /to-questionnaire （把答不上来的决策变成问卷）、 /wait-what （一句话没听懂就地重讲）等 7 个。 作者反复强调一个设计原则：这些技能要小、易改、可组合。GSD、BMAD、Spec-Kit 这类流程框架的问题是接管了整个过程，一旦过程出 bug 就很难修；而这套技能不替你做决定，只把工程基本功变成可重复的实践，并且“适用于任何模型”。 怎么上手：30 秒装好 README 给的安装方式按 Agent 分流，命令均引自 README 原文： Claude Code（插件，自动更新）： claude plugin install mattpocock-skills@claude-plugins-official "
+  }
+ ]
+}

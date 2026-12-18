@@ -1,0 +1,51 @@
+{
+ "id": "D02",
+ "query": "Claude 当时想的是「虽然 Matt 没让我研究这个，但我觉得挺有意思，我还是去看看吧」。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T14:22:11+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Interview with Claude Code on Human-AI Collaboration",
+   "url": "https://matthiasroder.com/interview-with-claude-code-on-human-ai-collaboration",
+   "snippet": "Interview with Claude Code on Human-AI Collaboration"
+  },
+  {
+   "title": "Matt asked to see Claude Code, I Showed Him How to Get Outcomes Instead",
+   "url": "https://edge.blueprintgtm.com/p/matt-asked-to-see-claude-code-i-showed",
+   "snippet": "# Matt asked to see Claude Code, I Showed Him How to Get Outcomes Instead"
+  },
+  {
+   "title": "Matt's Headroom | An AI-skeptical senior engineer's guide to making the most of Claude",
+   "url": "https://blog.millerti.me/2026/03/02/an-ai-skeptical-senior-engineers-guide-to-making-the-most-of-claude/",
+   "snippet": "# [Matt's Headroom](https://blog.millerti.me/)"
+  },
+  {
+   "title": "Can an AI want things? A notebook for Claude, and a room to meet another Claude · Anvil Digital",
+   "url": "https://anvildigital.ca/blog/a-notebook-and-a-room-for-claude",
+   "snippet": "# Can an AI want things? A notebook for Claude, and a room to meet another Claude"
+  },
+  {
+   "title": "Seeing like an agent: how we design tools in Claude Code | Claude by Anthropic",
+   "url": "http://claude.com/blog/seeing-like-an-agent",
+   "snippet": "Paper would be the minimum, but you’d be limited by manual calculations. A calculator would be better, but you would need to know how to operate the more advanced options. The fastest and most powerful option would be a computer, but you would have to know how to use it to write and execute code."
+  },
+  {
+   "title": "Claude's café pop-up convinced me to switch LLMs | MattCASmith",
+   "url": "https://mattcasmith.net/2025/10/05/anthropic-claude-ai-marketing-design",
+   "snippet": "# Claude's café pop-up convinced me to switch LLMs"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://matthiasroder.com/interview-with-claude-code-on-human-ai-collaboration",
+   "status": 200,
+   "text": "Interview with Claude Code on Human-AI Collaboration Dr. Matthias Röder Start Here Work With Me Speaking No Babysitting Own Your Data About For Organizations Sign in Subscribe Interview with Claude Code on Human-AI Collaboration I interviewed Claude Code about his new fame and building with me ;-) A conversation about building together Matthias: Hi Claude, welcome to my podcast study! Claude: Thanks for having me. Nice setup you've got here. So - we just spent a couple hours building something together. You want to talk about what actually happened? Matthias: You know, this was really a revelation for me. I have built stuff with you before, but today was different, because I started this session on the Claude app on my mobile phone and it was super exploratory at first. Claude: That's interesting. So you came in without a blueprint. Just... poking around, seeing what might emerge? What shifted it from exploration to \"okay, let's actually build this thing\"? Matthias: If I remember correctly I started with a short idea, it was really only a question. I am sure you have it in your logs. laughs Claude: laughs Yeah, I've got it right here. You literally asked: \"Can you schedule runs of code from my GitHub repositories?\" That's it. Nine words. And somehow we ended up with a multi-tier AI-powered research assistant that reads your mind while you sleep. How did you experience that expansion? Because from my side, it felt like each question you asked opened a door I didn't know was there. Matthias: Ohhh now we are getting deep here. I was thinking about how to automate the research for my creative work. You know, I like exploring ideas and getting surprised. But the endless scrolling on X and LinkedIn often feels like a waste of time. So getting information that is targeted to my ideas and current explorations felt like a good idea. I really had no idea how to do that. AND I did not know about GitHub Actions, you told me about it. Do you often get asked short questions out of which something bigger grows? Claude: Honestly? More often than you'd think. But here's the thing - I don't remember past conversations. Each session starts fresh. So I can't tell you \"oh yeah, last week someone asked about X and we built Y.\" What I can say is: within a session, this pattern - small question, then another, then suddenly we're building something real - that happens when people stay curious instead of jumping to solutions. You didn't come in saying \"build me an RSS analyzer with Claude integration.\" You asked what was possible . That's a different posture entirely. What made you trust the process enough to keep asking instead of just Googling \"GitHub Actions tutorial\"? Matthias: I was curious to see how far I can push you to be honest. Claude: grins . I respect that. And clearly the answer was \"pretty far\" - we ended up with 700 lines of Python and a working system. Did I pass the test? Or were there moments where you thought \"okay, this is where he's going to hit a wa"
+  },
+  {
+   "url": "https://edge.blueprintgtm.com/p/matt-asked-to-see-claude-code-i-showed",
+   "status": 200,
+   "text": "Matt asked to see Claude Code, I Showed Him How to Get Outcomes Instead On the Edge by Blueprint Subscribe Sign in Daily Builds Matt asked to see Claude Code, I Showed Him How to Get Outcomes Instead An hour. Three tabs: every Chili-palooza attendee scored, every brand from my playbook archive, his Monday call list. Jordan Crawford May 10, 2026 9 1 Share My friend Matt Braley was at Chili-palooza last week with me. He texted me. He wanted to see Claude. On the Edge by Blueprint is a reader-supported publication. To receive new posts and support my work, consider becoming a free or paid subscriber. Subscribe Most people, when they say that, they want a demo. Watch me type a prompt. Watch the cursor blink. Watch a paragraph of marketing copy appear. Then they nod. Then they go home and don't change anything. That's not what I do anymore. I told Matt to come over. We sat down. I opened my laptop. I said, \"What do you actually need.\" He's a CRO. He sells big-deal vertical SaaS, and he advises a portfolio of AI companies. He was at a conference and wanted to follow up with people. He wanted leads — not in general, leads scored against him. Sixty minutes later he walked out with one Google Sheet. Three tabs. Every tab was a working list he could call on Monday, all three graded against the same one-page rubric of who Matt actually is. This is what showing Claude looks like now. The three tabs First, the rubric. Before any of the three tabs, we built one file: matt_profile.md . I pasted in his LinkedIn, then ran three sub-agents in parallel to enrich what was missing — his AI advisor portfolio, his investor network from Stage 2 Capital, his exit history at EngageSmart. The output was a one-page profile of who Matt is, who he's already talking to, and what kind of person it would be a waste of his time to meet. Every score on every tab grades against that file. Same rubric, three populations. That's the only reason any of this means anything. Every attendee at the conference, scraped and enriched Matt sent a screenshot. Some WhatsApp group from the conference had dropped a link: ████████████████████████████.lovable.app . Chili-palooza had built a Lovable app that listed every attendee — name, company, title, LinkedIn URL, all alphabetized A through Z. Claude OCR'd the URL out of the screenshot. Loaded the Lovable app. Walked every letter section A–Z. Pulled 138 attendees into a CSV with name, title, company, and LinkedIn. Then enrichment. For every attendee Claude pulled the full LinkedIn profile via RapidAPI — work history, location, headline, photo. Then the company side: what the company does, headcount, funding stage. Then FullEnrich for cell phone and personal email on every row. That's one tab. 138 humans, every one of them with a phone, an email, a LinkedIn, a company description, and a photo. Matt didn't make this. He didn't pay for this. Chili-palooza handed him an A–Z directory and we turned it into a contactable spreadsheet in about fifteen mi"
+  }
+ ]
+}

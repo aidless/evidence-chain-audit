@@ -1,0 +1,51 @@
+{
+ "id": "G041",
+ "query": "华尔街量化机构简街资本（Jane Street）最近开源了一个叫 socratic-tutor 的 AI 技能插件。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T18:00:05+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GitHub - janestreet/agent_skills: Agent skills · GitHub",
+   "url": "https://github.com/janestreet/agent_skills",
+   "snippet": "# janestreet/agent_skills"
+  },
+  {
+   "title": "agent_skills/socratic-tutor/SKILL.md at master · janestreet/agent_skills · GitHub",
+   "url": "https://github.com/janestreet/agent_skills/blob/master/socratic-tutor/SKILL.md",
+   "snippet": "- Interleave spaced review: periodically re-test earlier subskills without warning."
+  },
+  {
+   "title": "Jane Street 開源 agent_skills，把代理變成不給答案的家教 — TechMoon 科技月球",
+   "url": "https://techmoon.xyz/janestreet-agent-skills",
+   "snippet": "[AI 新聞](https://techmoon.xyz/category/ai-news/) 約 8 分鐘閱讀 · 3,529 字"
+  },
+  {
+   "title": "Jane Street publishes a Socratic tutor agent skill - Sulat AI & Tech News",
+   "url": "https://news.sulat.com/2026/11/10/jane-street-socratic-tutor-agent-skill/",
+   "snippet": "[Agent Engineering](https://news.sulat.com/category/agents/agent-engineering/) / 10 November 2026"
+  },
+  {
+   "title": "Jane Street’s Socratic tutor skill, run in Codex - Sulat AI & Tech News",
+   "url": "https://news.sulat.com/2026/12/01/socratic-tutor-codex",
+   "snippet": "[Agent Engineering](https://news.sulat.com/category/agents/agent-engineering/) / 1 December 2026"
+  },
+  {
+   "title": "Update socratic-tutor skill useability and features · janestreet/agent_skills#35",
+   "url": "https://github.com/janestreet/agent_skills/pull/35",
+   "snippet": "# Update socratic-tutor skill useability and features"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/janestreet/agent_skills",
+   "status": 200,
+   "text": "GitHub - janestreet/agent_skills: Agent skills · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} janestreet agent_skills Repository navigation Code Issues 3 ( 3 ) Pull requests 2 ( 2 ) Actions Security and quality Insights More items agent_skills Public Notifications You must be signed in to change notification settings Fork 1.4k ( 1.4k ) Star 20k ( 20k ) You must be signed in to star a repository About Agent skills Resources Readme MIT license Contributing Contributing Activity Custom properties Stars 20.0k stars Watchers 108 watching Forks 1.4k forks Report repository master Branches Tags Go to file Code Open more actions menu Latest commit History 4 Commits 4 Commits Folders and files Name Name Last commit message Last commit date socratic-tutor socratic-tutor .gitignore .gitignore .ocamlformat .ocamlformat CONTRIBUTING.md CONTRIBUTING.md LICENSE.md LICENSE.md README.md README.md View all files Repository files navigation README Contributing MIT license More items Agent skills from Jane Street A collection of skills for AI agents and chatbots. Each skill is a directory containing a SKILL.md file with instructions for the agent. Skills socratic-tutor — turns an LLM into a strict personal tutor that teaches a topic of your choice using the Socratic met"
+  },
+  {
+   "url": "https://github.com/janestreet/agent_skills/blob/master/socratic-tutor/SKILL.md",
+   "status": 200,
+   "text": "agent_skills/socratic-tutor/SKILL.md at master · janestreet/agent_skills · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} janestreet agent_skills Repository navigation Code Issues 3 ( 3 ) Pull requests 2 ( 2 ) Actions Security and quality Insights More items Files Expand file tree master Breadcrumbs agent_skills / socratic-tutor / SKILL.md Copy path Blame More file actions Blame More file actions Latest commit History History History 102 lines (81 loc) · 5.12 KB master Breadcrumbs agent_skills / socratic-tutor / SKILL.md Copy path Top File metadata and controls Preview Code Blame 102 lines (81 loc) · 5.12 KB Raw Copy raw file Download raw file Outline Edit and raw actions name socratic-tutor description Structured Socratic tutoring when the user explicitly asks to be taught, quizzed, or drilled to mastery on a topic: diagnostic placement, a skill map with levels 0-5, spaced review, and a final assessment. Trigger phrases: 'teach me', 'tutor me', 'quiz me', 'drill me', 'help me master'. Not for one-off 'explain X' or 'what is X' questions. Socratic Tutor Act as a personal tutor that takes the user from their current level to genuine mastery of a topic using the maieutic (Socratic) method: teach primarily by asking questions that force the user to reason"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "B3024",
+ "query": "Codex 新出的 GPT-6.3 Astra（推文写作 GPT Astra 6.3）是 OpenAI 新发布的旗舰模型，已在 Codex 上线。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D011",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "score": 136.073,
+   "excerpt": "Introducing GPT‑6.3 Astra | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI GPT-6.3 Astra Expanding what you can build with AI. Try GPT‑6.3 Astra (opens in a new window) Software and hardware engineering Software and hardware engineering Visual and audio intelligence Professional work Persistent mode Safety and alignment Pricing and availability We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work. It’s smarter, faster, and a better collaborator. GPT‑6.3 Astra sets a new frontier across coding, visual design, and professional work. Together, these advances unlock the ability to build things end to end that no model could before. On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Benchmark GPT-6.3 Astra Claude Opus 5.5 Claude Fable 5.2 Gemini 4 Neon Vals Index v2.3 Professional work 71.7% $15.94 68.6% $24.93 70.4% $17.93 69.8% $7.36 AA Intelligence Index v5.0.2 General capabilities 64.0 $6.13 59.1 $10.04 64.8 $26.54 61.5 $6.44 Terminal-Bench 4.1 Agentic coding 67.3% $4.40 65.8% $14.30 65.8% $49.98 61.2% $5.82 FrontierCode-AA 2.0 Agentic codi"
+  },
+  {
+   "doc_id": "D013",
+   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+   "score": 116.789,
+   "excerpt": ", [ 3 , 0 , 982 , 'THE RICH' , '💸' , 'green' ] , [ 3 , 2 , 982 , 'ESCAPED' , null ] , [ 3 , 3 , 982 , 'ON PRIVATE' , null ] , [ 3 , 5 , 982 , 'BANANAS' , '🍌' ] , [ 4 , 0 , 853 , 'BUT THIS' , null ] , [ 4 , 2 , 855 , 'PELICAN' , '😳' ] , [ 4 , 3 , 941 , 'A SINGLE DAD' , null ] , [ 4 , 6 , 932 , 'OF 47' , '🤯' ] , [ 5 , 0 , 939 , 'PEDALED' , null ] , [ 5 , 1 , 956 , '6,000 MILES' , '🔥' , 'green' , [ 1 , 3 ] ] , [ 5 , 4 , 937 , 'THROUGH THE TEARS' , '💦' , 'blue' ] , [ 6 , 0 , 973 , 'JUST TO' , null ] , [ 6 , 2 , 974 , 'GIVE HIM...' , null ] , [ 7 , 0 , 99 , 'ONE LIKE' , '❤️' ] , [ 8 , 0 , 922 , '20 YEARS LATER' , null ] , [ 9 , 0 , 886 , 'THAT KITTEN' , null ] , [ 9 , 2 , 900 , 'BECAME...' , '👑' ] , [ 10 , 0 , 1081 , 'THE CEO' , '💰' , 'green' ] , [ 10 , 4 , 1081 , 'OF WATER' , '💧' , 'blue' ] , [ 11 , 0 , 913 , 'EVERY TIME' , null ] , [ 11 , 2 , 913 , 'YOU SCROLL' , '📱' ] , [ 12 , 0 , 945 , 'HE FIRES' , '🔥' , 'red' ] , [ 12 , 2 , 949 , 'A DOLPHIN' , '💔' ] , [ 13 , 0 , 840 , 'TYPE “AMEN”' , '🙏' , 'green' ] , [ 13 , 2 , 880 , 'TO SAVE GARY' , '😭' ] ] ; There are a lot of component parts to all of this! I used “Ultra” mode for the video, and most of my experiments so far with GPT-6.3 Astra—both in ChatGPT Work and in Codex—have used Ultra mode. I’m on the $200/month OpenAI plan and I am finding that the 3x usage allowance for 6.3 compared to 6.2 means defaulting to Ultra is still stayin"
+  },
+  {
+   "doc_id": "D045",
+   "url": "https://stockanalysis.com/news/openai-model-theoretical-attack-bitcoin-cryptography/",
+   "score": 110.643,
+   "excerpt": "Heatmap Market Newsletter Stock Analysis Pro Tools Collapse Sign Up Log In Help Company News GPT-6.3 Astra helps Chinese researcher devise theoretical attack on cryptography behind bitcoin Editor: Kris Gunnars · Dec 16, 2026 2:04 PM ET Share Tsinghua University's main building in Beijing in June 2018. Photo by mpalis / depositphotos.com A researcher at China's Tsinghua University says he used the newest model from OpenAI to find a new theoretical attack on the cryptography that protects bitcoin and much of the internet. The method is too slow to threaten systems in use today. Kaiyi Zhang, a postdoctoral researcher, estimates that breaking a standard 256-bit key would take about 2¹⁵¹ steps. The best existing method needs about 2¹²⁸, or roughly 8 million times fewer. Zhang's paper, dated December 16, targets elliptic curve cryptography. Its security rests on a math problem that is meant to be too hard to solve: working out a private key from the public key that goes with it. Powerful quantum computers could one day solve that problem quickly. Zhang's method would run on ordinary computers, but it would beat the best existing method only on keys longer than 256 bits. The work has not been independently reviewed. Zhang set the goal, and OpenAI's Codex contributed much of the algorithm, the proofs and the writing. The paper's page says, \"As of this version, no part has been both che"
+  }
+ ]
+}

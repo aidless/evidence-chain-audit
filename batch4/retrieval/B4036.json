@@ -1,0 +1,25 @@
+{
+ "id": "B4036",
+ "query": "Anthropic 内部模型「已经飙到 Model 7」了。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D015",
+   "url": "https://digg.com/science/yj7xu45x",
+   "score": 25.865,
+   "excerpt": "ximately 100%, responding to an unverified social-media research summary. digg it 86 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 LG DE NC 8 Sources , , TLDR Elon Musk replied “The probability is ~100%” to a post claiming Anthropic research gives artificial superintelligence a greater-than-50% chance by the end of 2028. His reply offered no calculation, and the paper behind the post's claim wasn't available for inspection. Combined views 1.8M 8 Sources , first seen 7d ago Combined views 1.8M 8 Sources , first seen 7d ago 21.9K likes Image: @_NathanCalvin on X 7d ago first seen 7d ago 21.9K likes 988 comments 3K saves 1.4K reposts 988 comments 3K saves 1.4K reposts Elon Musk put the probability of artificial superintelligence arriving by the end of 2028 at approximately 100% in a December 11, 2026, reply on X. His entire response: “The probability is ~100%.” The reply supplies the confidence, not the calculation. Source Source Featured Source Musk was answering @scaling01, whose December 10 post claimed: “Anthropic research says there is a >50% chance of ASI by the end of 2028.” Source @XFreeze quote-posted Musk and retained the “~100%” qualification; @davidpattersonx described his position as “a 100% probability.” Source Source In a separate December 11 post, @ChadJonesEcon announced a working paper studying “an economic model of recursive self-improvement, in which AI speeds up the"
+  },
+  {
+   "doc_id": "D052",
+   "url": "http://thenextweb.com/news/google-gemini-titanium-cyber-model-fairwind-beacon",
+   "score": 24.277,
+   "excerpt": "the internet, Google said. The findings are going through responsible disclosure. Chrome’s security team used Titanium to find 140 new bugs in Chromium, according to Google. Its fixes beat those of other leading models in more than 97% of cases. On SEC-bench Pro, a test of finding real flaws, Google says Titanium scored 92.2%, up from 90.5% for Gemini 4 Neon . Wiz, the security firm Google bought for $32B, says Titanium went from a clue in a JavaScript file to unauthenticated cloud access in 15 minutes. More than 370 earlier agent-hours had found nothing critical. Partners testing it include CrowdStrike, Palo Alto Networks, SentinelOne, Zscaler, Fortinet and Snowflake. Titanium will reach CodeMender, Google’s bug-fixing agent, in the coming weeks. It will also power Red Agent , a Wiz tool that tests systems by attacking them. Google says its core safeguards against severe harms stay on. Its limits on hacking help can be loosened for approved testing. On Gray Swan’s prompt injection benchmark, attacks succeeded 0.3% of the time, against 2.3% for Neon, Google said. Google has kept its strongest cyber skills for defenders all autumn. Gemini 4 Carbon also went to cyber defenders first, in October. Its first answer to Anthropic’s restricted Mythos, Gemini 3.5 Flash Cyber , arrived in July. Story by Ana Maria Constantin With expertise in digital marketing, product management, and bra"
+  },
+  {
+   "doc_id": "D050",
+   "url": "http://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
+   "score": 24.128,
+   "excerpt": "dels that could help hackers as well as defenders. In this article GOOGL Follow your favorite stocks CREATE FREE ACCOUNT watch now VIDEO 4:24 04:24 Google debuts Gemini Titanium model for cybersecurity Squawk on the Street Alphabet on Wednesday launched Gemini Titanium, its most advanced artificial intelligence model for cybersecurity , and it's using Wiz — the security company it bought for $32 billion — to help get the technology to customers. Titanium is designed to find software vulnerabilities, test whether they can be exploited and write patches to fix them. Google DeepMind executives told CNBC the model won't be generally available. Instead, direct access will be limited to a small group of partners through Fairwind Beacon, a new tier of Google's cyber defense program with stricter vetting requirements and additional security controls. Wider enterprise access will come through products built on the model, including Wiz's Red Agent, an AI testing tool now in private preview. Google didn't disclose pricing. \"Our adversaries are using agents to chain complex exploits,\" Raluca Ada Popa, who leads Gemini security at Google DeepMind, said in a briefing with reporters on Tuesday. Defenders, she said, \"have to cover every hole, every weakness, whereas attackers have to only find one.\" (L-R) Co-founder and CEO of Anthropic Dario Amodei and Google CEO Sundar Pichai speak to the pr"
+  }
+ ]
+}

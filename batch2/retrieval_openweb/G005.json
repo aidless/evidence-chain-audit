@@ -1,0 +1,51 @@
+{
+ "id": "G005",
+ "query": "该仓库目前约 23,907 Star。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T17:53:41+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GitHub Star Count: Live Stars for Any Repository",
+   "url": "https://livecounts.nl/github-star-count/",
+   "snippet": "[Star count](https://livecounts.nl/github-star-count/) [Most starred](https://livecounts.nl/github-star-count/#repos) [Developers](https://livecounts.nl/github-star-count/#people)"
+  },
+  {
+   "title": "GitHub Star History — Track & Compare Open Source Star Growth",
+   "url": "https://www.star-history.com/?repos=File-New-Project/EarTrumpet",
+   "snippet": "Updated Dec 8, 2026 – Dec 14, 2026"
+  },
+  {
+   "title": "GitHub statistics today: most-starred repos, fastest growing, top languages (Dec 13, 2026) | Repocharts",
+   "url": "https://repocharts.com/stats",
+   "snippet": "GitHub statistics · December 13, 2026"
+  },
+  {
+   "title": "GitHub - jianxuanbing/awesome-stars-jianxuanbing: 🤩 我的star列表，每天凌晨自动更新 · GitHub",
+   "url": "https://github.com/jianxuanbing/awesome-stars-jianxuanbing",
+   "snippet": "# jianxuanbing/awesome-stars-jianxuanbing"
+  },
+  {
+   "title": "GitHub 开源 AI Agent 项目 Star 榜 · topcharts.is",
+   "url": "https://topcharts.is/ai-github-agent",
+   "snippet": "**数据榜** 开源项目 总榜 更新于 2026-12-14 20:30"
+  },
+  {
+   "title": "新仓库 Star 榜 · 近30天创建 · topcharts.is",
+   "url": "https://topcharts.is/repo-stars",
+   "snippet": "**数据榜** 开源项目 总榜 更新于 2026-12-15 02:52"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://livecounts.nl/github-star-count/",
+   "status": 200,
+   "text": "GitHub Star Count: Live Stars for Any Repository Skip to content Livecounts .nl Star count Most starred Developers Home / GitHub GitHub Star Count How many stars a GitHub repository has right now, and how many it gains per day. You can also look up how many followers a GitHub account has. Repositories People Find a repository by name or link Show count Most starred repository we track codecrafters-io/build-your-own-x Master programming by recreating your favorite technologies from scratch. 551,849 stars on GitHub, exact Updated every 5 minutes. Open the live counter Most starred repositories Well known repositories we track, checked every 6 hours 1 codecrafters-io/build-your-own-x Master programming by recreating your favorite technologies from scratch. 551,849 2 sindresorhus/awesome Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones] 515,480 3 public-apis/public-apis A collective list of free APIs. 486,504 4 freeCodeCamp/freeCodeCamp freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free. 456,840 5 EbookFoundation/free-programming-books Freely available programming books. 398,605 6 donnemartin/system-design-primer Learn how to design large-scale systems. Prep for the system design interview. Includes Anki flashcards. 373,368 7 nilbuild/developer-roadmap Interactive roadmaps, guides and other educational content to help developers grow in their careers. 369,021 8 jwasham/coding-interview-university A complete computer science study plan to become a software engineer. 362,450 9 vinta/awesome-python The definitive list that answers \"I want to do X in Python, which tool should I use?\" 325,560 10 practical-tutorials/project-based-learning Curated list of project-based tutorials. 286,021 11 torvalds/linux Linux kernel source tree. 251,287 12 react/react The library for web and native user interfaces. 250,911 13 TheAlgorithms/Python All Algorithms implemented in Python. 225,268 14 vuejs/vue This is the repo for Vue 2. For Vue 3, go to https://github.com/vuejs/core 212,819 15 n8n-io/n8n Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. 206,766 16 tensorflow/tensorflow An Open Source Machine Learning Framework for Everyone 200,717 17 trekhleb/javascript-algorithms Algorithms and data structures implemented in JavaScript with explanations and links to further readings 196,859 18 yt-dlp/yt-dlp A feature-rich command-line audio/video downloader 195,948 19 microsoft/vscode Visual Studio Code. 193,600 20 ohmyzsh/ohmyzsh A delightful community-driven (with 2,500+ contributors) framework for managing your zsh configuration. Includes 300+ optional plugins (rails, git, macOS, hub, docker, homebrew, node, php, pyth... 190,188 21 Significant-Gravitas/AutoGPT AutoGPT is the vision of accessible AI for everyone, "
+  },
+  {
+   "url": "https://www.star-history.com/?repos=File-New-Project/EarTrumpet",
+   "status": 200,
+   "text": "GitHub Star History — Track & Compare Open Source Star Growth How to Use Star Map · Star Compare Star Map Star Compare How to use this site Top AI · Top Human Weekly All-time Random Pyramid 1 – orca +19.8k stablyai/orca +19,819 2 ▲ Hentai-Park +12.3k twobirdsfly/Hentai-Park +12,327 3 ▼ Argus +12k Ray-lea/Argus +12,014 4 ▲ hyperframes +9.9k heygen-com/hyperframes +9,895 5 ▲ rscode +9.7k rokartur/rscode +9,668 6 ▼ t3code +8.5k pingdotgg/t3code +8,525 7 ▲ ARTEX +8.2k BaaRai/ARTEX +8,246 8 ▲ Decepticon +7.5k BitterSecurity/Decepticon +7,457 9 ▲ rea +7.4k morluto/rea +7,420 10 ▼ hindsight +7.2k hindsightai/hindsight +7,203 11 ▼ magnitude +7.1k magnitudedev/magnitude +7,087 12 – ponytail +7k DietrichGebert/ponytail +6,967 13 ▼ Strata +6.4k Niko1221/Strata +6,405 14 ▼ context-mode +6.3k mksglu/context-mode +6,332 15 – skills +5.9k mattpocock/skills +5,853 16 ▲ LangBot +5k langbot-app/LangBot +4,991 17 ▲ archify +4.8k tt-a1i/archify +4,815 18 ▲ security-audit-skill +4.7k cloudflare/security-audit-skill +4,742 19 ▲ ECC +4.2k affaan-m/ECC +4,199 20 N hermes-agent +4.1k NousResearch/hermes-agent +4,135 Updated Dec 9, 2026 – Dec 15, 2026 Subscribe Get Chrome Extension Star History Monthly December 2026 | The Year in AI Code Review View star history ☝️ Enter a GitHub repo name to get started Clear all Featured Products Promote your product The de facto GitHub star history graph DBHub Maintained by Bytebase , originally built by @tim_qian"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": "B3007",
+ "query": "Craft Flow 是开源项目（仓库公开、MIT 许可）。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:18:17+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Craft Flow: An Open-Source Antigravity Plugin That Runs Google Flow Image and Video Generation from the Sidebar (December 2026) | CloudNavi",
+   "url": "https://cldnavi.com/en/blog/craft-flow-antigravity-google-flow-2026/",
+   "snippet": "# Craft Flow: An Open-Source Antigravity Plugin That Runs Google Flow Image and Video Generation from the Sidebar (December 2026)"
+  },
+  {
+   "title": "GitHub - ZSeven-W/craft-flow: AI-native creative studio for Google Antigravity. Use your Google Flow credits to generate images and videos without an API key or Chrome extension. Edit layers, SVG text",
+   "url": "https://github.com/ZSeven-W/craft-flow",
+   "snippet": "# ZSeven-W/craft-flow"
+  },
+  {
+   "title": "GitHub - aicraft-sdk/craftflow · GitHub",
+   "url": "https://github.com/aicraft-sdk/craftflow",
+   "snippet": "# aicraft-sdk/craftflow"
+  },
+  {
+   "title": "craft-flow/docs/README.zh-CN.md at main · ZSeven-W/craft-flow · GitHub",
+   "url": "https://github.com/ZSeven-W/craft-flow/blob/main/docs/README.zh-CN.md",
+   "snippet": "# ZSeven-W/craft-flow — docs/README.zh-CN.md"
+  },
+  {
+   "title": "GitHub - scholarlords/CraftFlow: A powerful workflow orchestration framework designed for building complex processing pipelines, including RAG systems, multi-agent collaborations, and data processing ",
+   "url": "https://github.com/scholarlords/CraftFlow",
+   "snippet": "# scholarlords/CraftFlow"
+  },
+  {
+   "title": "craftflow/plugins/craftflow/README.md at main · aicraft-sdk/craftflow · GitHub",
+   "url": "https://github.com/aicraft-sdk/craftflow/blob/main/plugins/craftflow/README.md",
+   "snippet": "# aicraft-sdk/craftflow — plugins/craftflow/README.md"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://cldnavi.com/en/blog/craft-flow-antigravity-google-flow-2026/",
+   "status": 200,
+   "text": "Craft Flow: An Open-Source Antigravity Plugin That Runs Google Flow Image and Video Generation from the Sidebar (December 2026) | CloudNavi C CloudNavi LAB AI Agents AI Tools Local AI Compare DB Security Search ⌘K JP EN 中文 EN 1 / 21 The short version 0 % The short version What Craft Flow is, and what is new How the workflow runs Four core features Pricing: what spends credits and what does not Installation (Mac and Windows) Who it fits and who should wait Limits and honest caveats Pros and cons FAQ Sources Home / Reviews / AI Tools Lab Verified LAB META Category AI Tools Published Dec 16, 2026 Read time 5 min On this page 1 / 21 · 0 % The short version What Craft Flow is, and what is new How the workflow runs Four core features 1. Check credits, then generate an image or video 2. Switch Gmail accounts without mixing drafts 3. Edit what you imported locally 4. Try Lyria 4 music in preview Pricing: what spends credits and what does not Installation (Mac and Windows) Mac vs. Windows Who it fits and who should wait Limits and honest caveats Pros and cons FAQ Q1. Is it free? Q2. Do I need an API key? Q3. Does it work on Windows? Q4. Is this an official Google tool? Q5. What can I make? Sources Copy URL Lab Verified AI Tools Dec 16, 2026 · 5 min read # Craft Flow # Google Flow # Antigravity # open source # video generation # AI agents Key Takeaways TL;DR “ In short: Craft Flow is an open-source plugin that puts Google Flow image and video generation inside the Google Antigravity sidebar. You can see a credit quote before confirming, and the finished image or video lands in your local project. No special API key is required — you just need a Google account that can use Google Flow and regular Chrome. Table of Contents ( 21 ) The short version What Craft Flow is, and what is new How the workflow runs Four core features 1. Check credits, then generate an image or video 2. Switch Gmail accounts without mixing drafts 3. Edit what you imported locally 4. Try Lyria 4 music in preview Pricing: what spends credits and what does not Installation (Mac and Windows) Mac vs. Windows Who it fits and who should wait Limits and honest caveats Pros and cons FAQ Q1. Is it free? Q2. Do I need an API key? Q3. Does it work on Windows? Q4. Is this an official Google tool? Q5. What can I make? Sources Craft Flow: An Open-Source Antigravity Plugin That Runs Google Flow Image and Video Generation from the Sidebar (December 2026) “ In short: Craft Flow is an open-source plugin that puts Google Flow image and video generation inside the Google Antigravity sidebar. You can see a credit quote before confirming, and the finished image or video lands in your local project. No special API key is required — you just need a Google account that can use Google Flow and regular Chrome. ” On 16 December 2026, X user Fini.Yang (@FiniYang) announced Craft Flow. It was published the same day as an MIT-licensed GitHub repository, built for Google Antigravity's plugin format. Google Flow generat"
+  },
+  {
+   "url": "https://github.com/ZSeven-W/craft-flow",
+   "status": 200,
+   "text": "GitHub - ZSeven-W/craft-flow: AI-native creative studio for Google Antigravity. Use your Google Flow credits to generate images and videos without an API key or Chrome extension. Edit layers, SVG text and timelines locally. Lyria 4 music is in preview. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} ZSeven-W craft-flow Repository navigation Code Issues 4 ( 4 ) Pull requests 2 ( 2 ) Actions Projects Security and quality Insights More items craft-flow Public Notifications You must be signed in to change notification settings Fork 26 ( 26 ) Star 339 ( 339 ) You must be signed in to star a repository About AI-native creative studio for Google Antigravity. Use your Google Flow credits to generate images and videos without an API key or Chrome extension. Edit layers, SVG text and timelines locally. Lyria 4 music is in preview. finiyang.com Topics ai-native ai-video antigravity creative-studio flow-music gemini google-antigravity google-flow image-generation lyria-4 mcp mcp-app mcp-server music-generation open-source svg-editor video-editing video-generation Resources Readme License Activity Custom properties Stars 339 stars Watchers 0 watching Forks 26 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 24"
+  }
+ ]
+}

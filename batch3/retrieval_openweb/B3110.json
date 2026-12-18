@@ -1,0 +1,51 @@
+{
+ "id": "B3110",
+ "query": "其中包括「Codex Certified Developer」这项认证/徽章。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:30:49+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Is there an OpenAI Codex certification? Here's what actually exists ...",
+   "url": "https://sthuthi-tech.com/blog/codex-certification",
+   "snippet": "# Is There an OpenAI Codex Certification? What Exists in 2026"
+  },
+  {
+   "title": "Codex Certification Question - Codex - OpenAI Developer Community",
+   "url": "https://community.openai.com/t/codex-certification-question/1381017",
+   "snippet": "# [Codex Certification Question](https://community.openai.com/t/codex-certification-question/1381017)"
+  },
+  {
+   "title": "OpenAI Get Started with Codex | LUNARTECH Academy",
+   "url": "https://academy.lunartech.ai/certifications/openai/get-started-with-codex",
+   "snippet": "[Certifications](https://academy.lunartech.ai/certifications) / [OpenAI](https://academy.lunartech.ai/certifications/openai) / Get Started with Codex"
+  },
+  {
+   "title": "AI-Assisted Developer: Codex Certification - DevCerts",
+   "url": "https://devcerts.org/certifications/codex-developer",
+   "snippet": "Certification"
+  },
+  {
+   "title": "OpenAI Codex Certification Training for Teams",
+   "url": "https://sthuthi-tech.com/certifications/codex",
+   "snippet": "OpenAI's coding agent in CI and local flows"
+  },
+  {
+   "title": "Codédex | Introducing: Codédex Certificates",
+   "url": "https://www.codedex.io/blog/certificates",
+   "snippet": "Introducing: Codédex Certificates image"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://sthuthi-tech.com/blog/codex-certification",
+   "status": 200,
+   "text": "Is There an OpenAI Codex Certification? What Exists in 2026 Sthuthi Technologies Certification tracks Custom programs Clients Blog About Book a program review Tool-Specific Playbooks Is There an OpenAI Codex Certification? What Exists in 2026 OpenAI has no proctored Codex certification, only webinars and quiz badges. What's on offer, and how teams test Codex skill in CI before they trust it. September 18, 2026 · 5 min read Facts checked: 9 October 2026 No — as of October 2026, OpenAI does not have an official, proctored certification for Codex, its coding agent. There's free official training (live bootcamps and self-paced courses with quizzes), and there's a brand-new \"OpenAI Certification\" program — but that program isn't about Codex or coding at all, and it isn't open to the public yet either. If you've seen a \"Codex certification\" being sold anywhere, it's coming from a third party with no connection to OpenAI. What OpenAI actually offers OpenAI announced its first OpenAI Certifications on December 9, 2025, starting with a course called AI Foundations. It's a hands-on credential completed entirely inside ChatGPT — learners work through scenario-based tasks and get feedback in the product itself, not a timed, question-bank exam. OpenAI built the psychometrics behind it with Coursera, ETS (the organization behind the GRE and TOEFL), and Credly by Pearson , which is a real credentialing pedigree — but two things matter more for anyone evaluating it against Codex specifically. First, AI Foundations is scoped to general ChatGPT and office-productivity AI use, not coding or Codex. Second, it isn't self-enrollment: access currently runs through employer and public-sector pilots — Walmart, John Deere, Lowe's, Boston Consulting Group, Accenture, and the Office of the Governor of Delaware among them — with OpenAI stating broader public access will expand \"through 2026\" as it incorporates pilot feedback. An individual engineer, or a company that isn't one of those pilot partners, can't sit this exam today at any price. Codex has free training — but nothing that certifies you Separately from the AI Foundations program, OpenAI Academy runs actual Codex-specific training, and it's worth knowing what shape that takes because none of it produces a certification either. Codex Bootcamp — a free, three-part live webinar series (101: Agentic Coding, 201: Team Workflows, 301: Advanced Automation) with live demos and Q&A. There's no quiz, no assessment, and no credential attached — you show up, you watch, you leave. Self-paced Academy pathways — courses like \"Build with AI,\" which covers Codex alongside the OpenAI API , do include a scored quiz, and passin"
+  },
+  {
+   "url": "https://community.openai.com/t/codex-certification-question/1381017",
+   "status": 200,
+   "text": "Codex Certification Question - Codex - OpenAI Developer Community = 40rem)\" rel=\"stylesheet\" data-target=\"chat_desktop\" /> = 40rem)\" rel=\"stylesheet\" data-target=\"discourse-ai_desktop\" /> = 40rem)\" rel=\"stylesheet\" data-target=\"discourse-gamification_desktop\" /> = 40rem)\" rel=\"stylesheet\" data-target=\"discourse-reactions_desktop\" /> = 40rem)\" rel=\"stylesheet\" data-target=\"poll_desktop\" />"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": "B3026",
+ "query": "全网都在疯玩它的 3D（3D 玩法已成全网现象）。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:20:57+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "AI3D，给世界加个“Z轴”-虎嗅网",
+   "url": "https://m.huxiu.com/article/4913408.html?type=text",
+   "snippet": "虎嗅logo"
+  },
+  {
+   "title": "新“解压三件套”，爽翻年轻人-36氪",
+   "url": "https://36kr.com/p/3750501643141640",
+   "snippet": "# 新“解压三件套”，爽翻年轻人"
+  },
+  {
+   "title": "AI 3D，给世界加个“Z轴” - AI资讯 | aidb.live",
+   "url": "https://aidb.live/news/detail?id=84054",
+   "snippet": "# AI 3D，给世界加个“Z轴”"
+  },
+  {
+   "title": "AI 3D，给世界加个“Z轴”-钛媒体官方网站",
+   "url": "https://www.tmtpost.com/8240176.html",
+   "snippet": "tmt_menu"
+  },
+  {
+   "title": "AI 3D，给世界加个“Z轴” · 资讯",
+   "url": "https://www.ai-club.cn/news-article/81728",
+   "snippet": "# AI 3D，给世界加个“Z轴”"
+  },
+  {
+   "title": "AI3D，给世界加个“Z轴”-虎嗅网",
+   "url": "https://www.huxiu.com/article/4913408.html",
+   "snippet": "身份"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://m.huxiu.com/article/4913408.html?type=text",
+   "status": 200,
+   "text": "appkey: \"CF_APP_WAF\", // 应用标识var AC_Opt = {userUserId: requestInfo.userUserId TraceID: 2f5e3b8017975208593465864e5f48 --> var requestInfo = {\"data\":\"\",\"region\":\"cn\",\"sceneId\":\"19x5u7lo\",\"token\":\"7a8084b62cda68a8ee33378426ae74cc\",\"traceid\":\"2f5e3b8017975208593465864e5f48\",\"type\":\"GET\",\"userId\":\"HpadJlQnz2zSKcSmjXBaqQvjYUvP4jMJIk/ZwGNDNiM=\",\"userUserId\":\"z2sSI1lCSPT4LVQYDAFLOSh5Pu7mTIHsG0EpLm16bEw=\"};"
+  },
+  {
+   "url": "https://36kr.com/p/3750501643141640",
+   "status": 200,
+   "text": "火山引擎 正在进行安全检测... 为保障您的访问安全，系统正在检测当前网络环境，该过程通常需要几秒钟，请耐心等待"
+  }
+ ]
+}

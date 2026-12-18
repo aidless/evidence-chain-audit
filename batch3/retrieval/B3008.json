@@ -1,0 +1,25 @@
+{
+ "id": "B3008",
+ "query": "这是一个 Antigravity 插件：装好后在 AGY 侧栏即可操作 Google Flow 生图、生视频，成品自动落回本地工程。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D005",
+   "url": "https://github.com/ZSeven-W/craft-flow/blob/main/docs/FLOW_QUICKSTART.md",
+   "score": 99.87,
+   "excerpt": "作流使用另行配置的服务，按该服务计费。聊天里的视频工具不使用 Flow 积分。剪辑和导出可能需要 FFmpeg。 给短片配乐 · Mac 0.5.3 以下 Lyria 4 功能适用于 Mac 0.5.3。通过 Chrome 连接 Flow Music 是实验功能。 在左侧点 配音乐 打开 音轨工坊 ，任选一种方式。 Flow Music · 免 Key Mac 已在独立工程中实测一次音乐生成、取回和自动入轨。关闭面板后的查收仍待实测。音乐积分与图片、视频分开计算，单次扣点和出歌数量未知，余额可能延迟更新。 在 Flow Music 点 打开 Flow Music 。按官网提示登录，自行决定是否授权 Google One 权益。在制作人设置里选 Lyria 4 ，保持对话标签页选中、窗口未最小化。 确认 Antigravity 已有 Mac 辅助功能权限。回插件点 连接当前音乐对话 ，核对账号、模型和音乐积分余额。 写下配乐描述，点 准备官网草稿 。这一步只填写官网输入框。核对无误且接受未知扣点时，点 发送一次 · 扣点未知 。 等面板提示后台检查已启动再关闭。插件尝试下载唯一匹配的 MP3，在所选下载目录中最多用 60 秒匹配本次文件。空配乐轨会自动加入新曲。已有配乐时，新曲只存入 工程音轨 。 没收到时先检查原对话和所选下载目录。回原工程重新连接同一账号与对话，点 检查作品 。插件不会自动重发。 结束本机跟踪 只清除本机的待取回记录，不会取消官网任务。也可用 导入本地音乐 选择 MP3 或 WAV（最大 64 MiB）。 Lyria API · 单独计费 使用已开通付费服务的 Gemini API Key，选 Lyria 4 ，写下配乐风格，按需 添加器乐参考 ，再点生成。对显示 修改 · API 的音轨，可指定要改的时间段，生成新版本。每次生成或修改都单独计费。 选择配乐段落 若要切换配乐，试听后点 挂入时间线 。在 剪成片 里播放原曲，听到想用的段落时点 设为入点 ，再填 淡入淡出各（秒） 。 换一个 Gmail 先处理待取回的作品。点「切换账号」选择目标邮箱。可将两个账号的项目分别放在两个 Chrome 窗口，各自选中项目标签页，然后点「刷新列表」。 记住的项目若已关窗，点「在 Chrome 打开」，等插件重新核对账号。列表里没有目标账号时，点「添加账号」，在 Chrome 里切换或登录，再按首次连接的步骤连接项目。 切换后请核对邮箱和项目，重新查价。无法核实时，先在官网核对头像，再重新连接。切换 Flow 账号不会更改可选的 Craft Flow 个人资料或 API 设置。 排队太久或没收到作品 以下步骤适用于生图、生视频。配乐请用音轨工坊的 检查作品 。请先看原工程、官网项目和所选下载目录文件夹。 不要为了取回作品重复生成。 提交后 30 分钟内 点「暂停检查」可暂停查收。看到后台查收提示后，关闭面板也会继续检查。回到同一个本地工程，打开 Google Flow。若看到「继续检查并自动取回」，点它即可继续。 0.5.3 正式版 若旧版漏掉了带「。」等标点的作品，保留本机记录，升级后在原工程点「查找已生成的作品」。若提示同名，请点「打开原项目」，按画面核对后下载原件，再点「导入作品」。无需重新生成。 提交后 7 天内 暂停、自动检查到期、插"
+  },
+  {
+   "doc_id": "D004",
+   "url": "https://github.com/ZSeven-W/craft-flow",
+   "score": 66.212,
+   "excerpt": "GitHub - ZSeven-W/craft-flow: AI-native creative studio for Google Antigravity. Use your Google Flow credits to generate images and videos without an API key or Chrome extension. Edit layers, SVG text and timelines locally. Lyria 4 music is in preview. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Reso"
+  },
+  {
+   "doc_id": "D031",
+   "url": "https://cobrain.space/blog/antigravity-long-term-memory",
+   "score": 59.328,
+   "excerpt": " is dropped without a warning. Next to rules there are skills: a folder with a SKILL.md file, in .agents/skills/ or globally in ~/.gemini/config/skills/ . The agent sees every skill's name and description on each turn and reads the full instructions only when one looks relevant. Google's rule of thumb is a rule for constraints (\"always use zod for validation\") and a skill for procedures (\"how to run database migrations\"). Then there's /learn , which is the closest Antigravity comes to remembering on purpose. After you've corrected the agent, you type /learn and it looks back over the session, finds the lesson and decides whether it's a rule or a skill. It writes a learning_proposal.md for you to review, and it only changes files after you approve. If nothing in the session is worth keeping, it says so. How /learn saves a lesson 1 You correct the agent in the session 2 You type /learn with or without a focus 3 It writes a proposal learning_proposal.md 4 You approve then it writes the rule or skill Nothing changes until you say yes. Past conversations aren't lost either. In the Antigravity App you can type @ and pick a conversation, and the agent reads its saved transcript when it needs the details. The CLI keeps conversation history per working directory, and you pick it back up with /resume or agy --continue . Both help, but you have to remember which conversation to point at. "
+  }
+ ]
+}

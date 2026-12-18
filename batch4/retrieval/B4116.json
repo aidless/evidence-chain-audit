@@ -1,0 +1,25 @@
+{
+ "id": "B4116",
+ "query": "在 48 小时测试中，5 组外部研究人员用 Gemini Titanium 挖出并报告了 100 多个零日漏洞。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D052",
+   "url": "http://thenextweb.com/news/google-gemini-titanium-cyber-model-fairwind-beacon",
+   "score": 80.476,
+   "excerpt": "Google limits its Gemini Titanium hacking model to vetted defenders Skip to content Toggle Navigation News Events TNW Conference All Events Newsletters Advertise with us Jobs Contact --> News News News News Latest Deep tech Sustainability Ecosystems Data and security Fintech and ecommerce Future of work More Startups and technology Investors and funding Government and policy Corporates and innovation Artificial Intelligence Google limits its Gemini Titanium hacking model to vetted defenders Five outside testers used the cybersecurity model to report more than 100 zero-day flaws in 48 hours, Google says. December 16, 2026 - 6:15 pm GMT Add as a preferred source Read more TNW news Credit: Google Google has launched Gemini Titanium, a cybersecurity model that finds, exploits and patches software flaws, through a new vetted tier called Fairwind Beacon. Testers given 48 hours reported more than 100 zero-days, and Chrome’s team found 140 unknown bugs, Google says. It costs $6 per million input tokens and is not planned as a mainstream model. Google has released Gemini Titanium, an AI model built for cybersecurity work, but only to vetted defenders. It is available through Fairwind Beacon, a new and more tightly controlled tier of Google’s cyber defence programme, the company said on Wednesday . Beacon is open to approved critical infrastructure operators, allied governments, red team"
+  },
+  {
+   "doc_id": "D051",
+   "url": "https://aiinsiders.net/article/googles-gemini-titanium-finds-chrome-bugs-but-few-can-use-it",
+   "score": 53.565,
+   "excerpt": " hours, which Google compares to senior red-team benchmarks. Google also lists benchmark scores: 92.2 percent pass@1 on SEC-bench Pro, 63.5 percent on ExploitBench PLUS, and a 14.6 point gain over Gemini 4 Neon on penetration testing. Several of these are Google’s internal benchmarks, and the post offers no independent replication. The gain over its own earlier model is the cleanest comparison available. The access rules matter as much as the scores. Titanium sits in a new tier called Fairwind Beacon, part of Google’s Fairwind Program for trusted cyber defenders. Google says Beacon admits only operators of critical infrastructure that it has approved, governments allied with it, and red-team or security research firms that pass its extra review. A named group of security firms, including CrowdStrike, Palo Alto Networks, SentinelOne, and Zscaler, has tested it. Additional select partners, agencies, and infrastructure providers will get API access as the rollout continues, priced at $6 for every million tokens sent in and $30 for every million tokens generated. Google is also open about the dual-use problem. A model that writes exploits can serve attackers as easily as defenders. Google says its protections against chemical, biological, radiological, and nuclear misuse stay on, while cyber-misuse controls can be loosened for authorized testing inside Beacon. In a 48-hour early-ac"
+  },
+  {
+   "doc_id": "D050",
+   "url": "http://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
+   "score": 53.42,
+   "excerpt": "Selling Titanium through Wiz gives Google a way to generate revenue from two of its costliest investments: its push into AI and its largest-ever acquisition, which closed in March. Wiz offers Google an established security business that stand-alone AI labs such as OpenAI and Anthropic lack. It's also another way to show investors how its AI spending can pay off beyond growth in its cloud infrastructure business. Wall Street is increasingly looking to cybersecurity as the next big commercial opportunity for AI after coding. Wells Fargo analysts said in a Monday research note that they expect cyber-related AI spending to increase sixfold by 2031, as the technology itself creates new security threats that businesses will need to defend against. Wiz was among more than 10 internal Google teams that tested Titanium before launch. Popa said Wiz had spent more than 400 hours scanning a critical codebase with Gemini 4 Neon, Google's latest general purpose model, until it stopped turning up new flaws. Titanium surfaced additional vulnerabilities in the same code within 10 hours. watch now VIDEO 3:08 03:08 Google overhauls its Gemini AI agent to better compete with Muse and Dots TechCheck In a separate 48-hour test, five outside security researchers used the model to uncover more than 100 previously unknown critical vulnerabilities in open-source software, web frameworks and other system"
+  }
+ ]
+}

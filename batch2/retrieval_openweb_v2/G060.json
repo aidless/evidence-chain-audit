@@ -1,0 +1,51 @@
+{
+ "id": "G060",
+ "query": "Meta FAIR 最近发了一篇论文《Universal Scaling Law》。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T18:00:31+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "刚刚，Meta爆改升级Scaling Law-36氪",
+   "url": "https://www.36kr.com/p/4093601858536197",
+   "snippet": "# 刚刚，Meta爆改升级Scaling Law"
+  },
+  {
+   "title": "Universal scaling law",
+   "url": "https://arxiv.org/pdf/2611.35517",
+   "snippet": "# Universal scaling law"
+  },
+  {
+   "title": "刚刚Meta重磅升级Scaling Law 大模型缩放法则迎来颠覆性革新",
+   "url": "https://eu.36kr.com/zh/p/4093601858536197",
+   "snippet": "# 刚刚，Meta爆改升级Scaling Law"
+  },
+  {
+   "title": "Meta's Universal Scaling Law Predicts Full Training Curves for 2.8T-Parameter Models | Today for AI",
+   "url": "https://todayforai.com/en/items/art-102b1f71-e67",
+   "snippet": "Meta's FAIR team released the Universal Scaling Law, extending conventional endpoint-only scaling laws into a framework that predicts the entire training trajectory. Using public endpoint laws, training data from five small models, and three checkpoints from the first 23% of a large run, it reconstr"
+  },
+  {
+   "title": "刚刚，Meta爆改升级Scaling Law - AiTest123",
+   "url": "https://aitest123.com/news/as9vrt",
+   "snippet": "嚯，一片基模狂卷里，Meta悄么声把Scaling Law给爆改升级了。 刚刚，Meta超级智能实验室旗下FAIR团队甩出了一篇重磅研究《Universal Scaling Law》: 原版Scaling Law不是主要预测模型最终能训练到什么水平吗？现在，Meta版Scaling Law，可以预测模型训练的整个过程了"
+  },
+  {
+   "title": "刚刚，Meta爆改升级Scaling Law_大风号_凤凰网",
+   "url": "https://feng.ifeng.com/c/8yVL1zMWXaH",
+   "snippet": "# 刚刚，Meta爆改升级Scaling Law"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.36kr.com/p/4093601858536197",
+   "status": 200,
+   "text": "火山引擎 正在进行安全检测... 为保障您的访问安全，系统正在检测当前网络环境，该过程通常需要几秒钟，请耐心等待"
+  },
+  {
+   "url": "https://arxiv.org/pdf/2611.35517",
+   "status": 200,
+   "text": "%PDF-1.7 % 1 0 obj > stream xYKs8 qs؄L3^98تcL\u0017 )H'{ \u0001$\b'\b #(\"3 \u0012C\u0018X¤\u0011%\u0003 a\u0016,\u0019#:\u0001& \u000e6Fi- \u0014\u0014\u0011T M\u000470\u0010!5Dh\u0006 \u0011(pB\u0013\u0004 Pk Dr rA\u0004?\\\u0012\u0014VD\u001a zMq( \u0004# \u0002\u0002\u0007$\u0011(C!8#a0N45\bA ,%\u0002h &\u001a \u0000\u00185-\u0006; $%:\u0000\u0005iq[rb(\u0014W ^\"wt\u000fy ݹ \u0003\\ O[}{\u0013UC^ֻ\u000e;Ss؀#yhq \u0019Mͱ= zN7\u000fͦ!41O]㽜ڡ\u000e\u001b\u0002~]@uJ\u0013o } \u0001zwkDU: 2f ץ\u0014 \u0011_w~L~ڀ/} f(e6 )6v}t\u0019\u0000h\\3|޲[Y_\u001acRwgd\u0011P\u0001uk\u0017b\u000ebG\u0017bq\u0003]G,\u0012UJq2 ճ@ >\u0011-_V6\u0011\u0003ZN PY\u0012\u0002A 69Ih\u0016VD\u0012WF!\u0012$\u0019Z\bL\u0015\u0006\u001b;\u0004 N1K.{ 5Lbg\u0012 \u0011\u0012\u001bb\u0004\\Ƌ1.C rax8\u000f |\u0004yM+!'97Њj\u00169\u0007,L/c\u0016H,Da` \u00127x n |{/+\"\u0017xe\u0005\b`WENMĹ\u0013Pp > endobj 45 0 obj > stream xZko6\u0016 \u0013S$\"@\u0012'mMlm\u000fXg\u0019M{\u000eEM Ȟ,\u0002C}^j\\-pAZ(\u0016. mkQ 1\u0019a\u0002zVX\u0013V{\u0017 ob\u0007^Ĭ$ -2|Cܗ)\u000e\bѝf0Uz\\C T\u0018n2{! p\u0013W\u00060\u0010\u0003\" 頳:y~.0ܮC&j)\u0002 B;Yh ?\u0013 6Ӫ\u0016s\u0000\u000eW@VϘV!cQ}'\u0018\u0015vp\u00001~f6X5Z5\u0013!b1Q g9ފTTgX \u0000\u0001:'k\u0015`=pӰ c\u001bԝ^16|\"? y f3zk \u0016{Nٮf߮g95 \u000f\u0006\bYcR:\u0016^}ޔ ̶9kG\u0005{p8\u000e{=y~؝ो 7=a{8p.\u0004] \"e1 \be\u0003˺.vYa;c{vYeo\u0019\u0011sv6\"+KB 8f (扁\u0002cv\u0002\u0002\u0002#[ d\u0013&\u0016\u0014K e 8g :0.\u0006cAS o\u00193\u000f\u0001P\u0011\u0004{$?\u00011%K\u0006b\"$XmR\u001brGM8r7 kE;͆\u001aur/ Jq\u001b?'R~V\u0019ݍIf[ t /f#z12Xxg\u001b7{]洕~Ia}|l2|4\u0006\u0001eH21P*;\u0019K]iu4?X}\u0000w\u0000tN&F^\u001b?y[ L`o\u0007lf\u0017. \u0010!9\u0000\u0019VZ:'EĨ]`$S t\bU \u0018\u0015\u0011rZ\u00130%\u0018d23 6wD4w|ӮgQƯg)ITF\u0012\u0012\\+? ;~$H8_]\u0003m3\u0005 σ\u001agde@`k'x// ~ C6b zwhUn\"\"\u0015b %䯁Nk/ O\u0001\u0007|8\b\u0019i _w.W;\u0011x\u0011jQA\u0017TJ\u0002v?. iT¹\u0010RQ\"L\u000fb}\u0012]\u0018_H\u0004\u0006P8iyp'PW\u00130$92_$\u0011W\u0005W @ \u0005W*b; \u0011H\u0006H*Ay\b;s~5\u000e^!\u00190 Z\u0011\u0011!/*Y\u0019c\u0001q\"G\u0017I9M\u0004G} J K݇ \u0011OצԶԮԅ-lWwv+\\zzWR`C\u001b?ǊΘ\u0001H\u0018 endstream endobj 146 0 obj > stream x[r\u001b\u0011}W-v \u0004qJ,V7M~\u0018Sc+iF4\b-\u000e]\u0012\u00063\u0018+uQ\u0019e]R.FQhrђɢe\u0015Ne#-}PI8ɝ$d F\u0019,R \\XE t\bpjp\\\u0002ɘ(\u0019L\u00166$Vh\u0001!^2bGx\u000e\u0004\u0012\u0014G\u0016ʬ8\u001bL\u0018rFx [59V=ht\u0002\u001b.pnqq^ﾻ845OJ~T^M~pt֣fv1r6⏗i\u0018\u0013ɓ~~Aєtt&E; \u0004ONI:s\u000e6iF CAYwFu1ch:\u001bZ}\\]4 \\OYw\u0004 (|\u0011.\u0012!m;fz6k.\u0001O\u0011 5.8\u0019lqρ-_ @\u0015 ۃGb\u0017ck> onht&\u0005VV ۨ= :F%+\u001ac\u00040tGE?yL[ԼP? Anާ}7\u0014>Z#[lU/;^vs=9kOvYdܸڋeT së^y/H9*vށlE Od~\u0010EPE\u0007 go\u0005\\Y^\u0011Jo=jd;>M\u001b\u0012ףlھxD\u0014:\u0017m1 Mw}nag~qu7!\u001b\u0001\b#\u0004j\u000f>{\u000f@d>\u0015\u0013 \u0004xáf\u0016ټmX7( |\u001b\u000e9B5 7ɬ>Ǐ,PCDl\u0005F:l6^vynj0ń\u0010\u0014[嵃&98㚹 ͬU|N/FR~E \u0014\u0017\u00105R\u0018\u0013 kK\b\u0004l\b\u0013 Δ\u000f8F>T$\u00157o\u0001Ő)y ҰF\u0002\u0013y7j4'\u000fF7jـ* ,ʡ 9ؗ\u0004\u0007v\u0012nmzA\b$u`)\u0016 |A\u0012 Im/G` EK̥AȚG{& \u0019\u0014(z!e,~w\u0012\u0012jm\u0002g{''9C#I}Z9 eux \u0006{پI쉋-$ > stream x\\ks\u001b\u0015_ɴtƲ&3QF 'm' JC I9N~}\u0002Kʒ QT*O\u0000b^\u0017@k\u001b\u0014&aNP(L@\u0006%.PZ\u00039a {F\u0019D3\u0017G\u0011\u0003y)9b« C:GF 1ĳR3.\u00150 \u001a |\u0004\bw ^\u000fhH \u0011.:ޱK;NxůL^xC \u0005\u0016 \u0001 \u0004F*\u0011$7젭Dň`0V\u0004xǉ$;{T ; Ã~\"*$\"!\u0018%E\u0011\u0003E\"F\u0019\u0011\u00137 G\u000e8\u0010Ѩ RT|\u0004шH- ِ\u0003J*5k\u000e$PT\u0005+Q kpCIY \u001451F\u0016?J^\u00062 S\u0003t\u0004 P\u0006s+\u00188 =aM \u0005sX'\u0014sXO|\u0006sL{\u0010YلbuwXJ9WY{\u000fyp) V^qQy '>\u0013\u0016\\6R|-o/𴡴:e\u001av~5ğX\u0006o(\u0018ǆ\u0004[o1Xw\u000fl@zA&w~\"w>L7}sޝz( 7WyhOD?\u0016xAGi\u00042NOsC Eh'\u001b q\u0010W]4eJe//E\\2/6>:e!v# \u001a\u0004?cG]F|$ x?^dl Maqq&; \u000f\u0018\u0005\u0016l\u0014\u0003bQ\u0007(\u000f\u0006MńE\u0013\u0016(_T L\b]\u0017 \u0015\u0016 ĩYx\u0007j (\u0011r\u0006\u00104*{\" ,nu>D%Ċq\u0001 1\bY@c^yp\u0010N\u0002b^v\u0003Yc\u0011 \u0006u >`\u000e>\u0002! `%8$\u0002\"\u0018gsG(oE\u0005\u0001oBHől1*Ǆ\u00124\u001b7s \u0000m=eָW a\u0010xb^@4prA{h\u001bf;*@\u0003H{\" C\u0003ոCB\u0003is0 n\"R[\u0012A٬\u0004bX,I/ \"+vדM-7zo2 QJr_1vm:& ]iشc3ij3䧪4|u\\fieJTuTfWSzY\u00133CYQSEΗ [ $ j\u000e ǋbrғgA\u0003)r'x\u0004E|е\u000e O^X\u001b>\u000f& @s\u0012\\\u0018\u0017ʉR \u0014\"-g]?\u00182R\u001b2\u0007\u0006\\Sp&#dKk0\u0007+\u0013\u0010B$fTwY+ \u0014' i` F0 M\u001a\u001bN C\u0018yE=fo`\u000fk$,\u0007+A@5yU:;!˜3L逸` P}>\u00043\\\"&58\u0016¹K~]0R~O:v3@J˱lJc3OT#fPTȶktRٮw-0 R22XRUKY^I3%wV~\u0016=\u0016W퓋l >=z(u=DE['\u0003\u0013S7>׸kҭ׮\u0010 NwI] -\u0017 /S~\u0001 $H.* ܹs,)E 3Q\u0013*?2R| ݑ3Ǌ\u0016xh񼦪nj~hcU1_ZTu٨0\u0002\u001b\u0015EdHlo{?}Eh' 2D\u001avT f;vynF T\u0019x.oQ1z7ƌ 햟\u000ft\u0007\u0011)|.|x\u000f}//6l:y2?{ :=/ ߎRE\u0015%5 \u0016OX/~zQN߰^TbzS֋BY/pZqc?\u0010YϒL(\b\u0017\u00043 K 9\u0005RVd`. ܋;V\u0005\\(hJBZ\u0010[,xǂgX?C\u001bbVA5,Z 2N\u0011 aE]qUPz\u0001ײ2i GYS\u0012\u0006! \u000f)O0?\u000f%rJ\u000eٟ\u0012K }yqz9iI \u00079=\u0000X`\u000e\u0007^N,jE\u0016\u0006 !\u0001ʑvb熿R\"}]| {,\u0010H\u001a> 'uN15=ԍ?S8L\u0010V?lg>NX\u0006 ̋ \u0012|i7\u0012e&6& #83& zegaC?~\u000e yz\u0015C \u0015 g>\u0018S6\u0011,2?;˂Wסf\u0016&\\~\u001bGQ\u00032@\u0017\u0005aW5rG\\U&eĻ\u0017q:wpv,\u0017|)2p˕ \\(w2QA\u0016Lse^;K\u0003WY~7񲥐xVz > stream x\\]sF}b 7\u0000\u001bUuqUx-'w@SŬDjIʱs\u0006\u0004)6eJb`40\u0003Ls"
+  }
+ ]
+}

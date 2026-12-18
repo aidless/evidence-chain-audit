@@ -1,0 +1,51 @@
+{
+ "id": "A15",
+ "query": "这些只是他 7 月到 11 月挂出来的旧代码。",
+ "engine": "exa",
+ "retrieved_at": "2026-12-17T14:15:40+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "陈大黄",
+   "url": "https://teapawt.org/realchendahuang/status/2125416210120765799",
+   "snippet": "一个多小时后，Theo 自己提并自己合入了 PR #29922 和 #29987，把这套要星机制再升了一级。 ... 第二，点按钮不再跳转 GitHub 网页，而是走新增的 https://t.co/r8037jbYm7 接口，后台直接调用服务端本机登录的 GitHub 凭据，发一条 PUT user/starred/pingdotgg/t3code 把星点上，再在界面放一轮礼花。 ... 11月6日，开发者 zhilsinger 在 PR #29922 ... 他列出了两个具体问题。 ---"
+  },
+  {
+   "title": "Tmail · Searchable Public Archive for T3 Code (pingdotgg/t3code)",
+   "url": "https://temu3code.com/mail/",
+   "snippet": "t3code → ingest.t3.codes  Code 10s telemetry batches route via closed-source ingest.t3.codes Line 1 of AnalyticsService.ts confirms T3's ingest server retains events before forwarding to PostHog, and still writes a local ID even when disabled.  Oct 2026"
+  },
+  {
+   "title": "陈大黄",
+   "url": "https://teapawt.net/realchendahuang/status/2125153472450527440",
+   "snippet": "6 月 23 日，有开发者在 Issue #1397 里客客气气提议，能不能在设置页加一个关闭遥测的开关。 ... 7 月有人翻出官网存档截图，开 Issue #4123 质问他们为什么一边承诺零遥测一边默认偷跑。拖到 10 月 21 日，@theo 的账号拿一个毫不相干的修复草草把帖关了，被评论区群嘲之后第二天勉强重开，到了 11 月 4 日干脆一声不吭再次关死。 社区里不信邪的程序员，从 9 月到 11 月前前后后白送了四个加设置开关的 PR，分别是 #13458、#16763、#21248 和 #27077，结果无一例外全被拒之门外。 7 月有人翻出官网存档截图，开 Issue #412"
+  },
+  {
+   "title": "Exposing T3 Code and Theo: 18 Parts of Code and Public Records That Show Who He Really Is｜沿作者整理的源码与公开记录阅读T3 Code争议 · 好文集",
+   "url": "https://haowenji.com/articles/x-2125434009694113792",
+   "snippet": "2026年11月25日 11月25日 本站整理 · 2026年11月29日 保留归属：将指控、维护者回应及后续补丁按时间区分，判断仍需回到具体记录。"
+  },
+  {
+   "title": "中文开发者是粪坑？中外开发者X大战 - 信息安全知识库",
+   "url": "https://wx.secv.cc/archives/88504",
+   "snippet": "源码里翻出来的东西 THE EVIDENCE 我按仓库行号一条条核过，下面这些都是原件。"
+  },
+  {
+   "title": "T3 Code 遥测风波：默认开启上报、官网承诺悄悄删了，正在用的先自查  Townlet",
+   "url": "https://townlet.eu.org/t3-code-telemetry-default-on-block-guide/",
+   "snippet": "## 时间线：从一句承诺，到四次拒掉开关 事情得从今年 3 月说起。3 月 6 日，T3 Code 合并了 PR #174，直接塞进了默认开启的 PostHog 遥测。那时候仓库里没文档、软件里没弹窗、设置里没开关，关闭用的环境变量就那么藏在代码深处，普通用户装上运行，数据就开始往外传。 而就在默认遥测偷跑的这整整三个多月里，T3 Code 官网首页还一直挂着两行大字承诺：“No telemetry / Unless you opt in. Full stop.”，意思很明确，除非你主动同意，否则零遥测，没有例外。靠着这块金字招牌，项目收割了一波讲究隐私的开发者口碑。直到 6 月 18 日，T"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://teapawt.org/realchendahuang/status/2125416210120765799",
+   "status": 200,
+   "text": "T3 Code 建仓 8 个多月才涨到 3 万星，结果过去二十多天一路冲到 7.7 万星，但仓库的 watcher 只有 129 人。 这多出来的 4 万多颗星是怎么来的？ 今年 4 月底，Theo 专门发过一期 36 分钟的视频聊 GitHub 假星，配文说 GitHub Star 早就不再反映真实热度，大多成了公司拿去骗 VC 投资的工具。 到了 10 月底，T3 Code 停在 3 万星左右。他在推文里提到，看到有人拿 GitHub Star 数量质疑项目的流行度。 10月30日，Theo 自己提并自己合入了 PR #27832，往客户端塞了一个右上角弹窗：用户发满 5 条 prompt 就弹窗讨星，弹窗前还会先调本机 GitHub 接口查这个账号点过没有。 11月2日，他发推贴出一张星标增长曲线图，在标着 Star prompt 的虚线之后，原本平缓的折线几乎垂直拉起。 他配文说加了这个提示框后，每天新增的 Star 立刻翻了 10 倍。几小时后他又晒出一张 GitHub Trending 榜单截图，用红箭头指着单日新增 3094 颗星的 T3 Code，说这招太管用了。 11月3日，评论区有用户留言说正在干活时弹窗会顺手关掉，要是空闲时弹就会点。 一个多小时后，Theo 自己提并自己合入了 PR #29922 和 #29987，把这套要星机制再升了一级。 第一，改成监测窗口 30 秒无操作再弹，专门挑用户等 agent 干活发呆的空档。 第二，点按钮不再跳转 GitHub 网页，而是走新增的 https://t.co/r8037jbYm7 接口，后台直接调用服务端本机登录的 GitHub 凭据，发一条 PUT user/starred/pingdotgg/t3code 把星点上，再在界面放一轮礼花。 PR #29922 提出来时，仓库自带的审核机器人 Macroscope 标了需要人工审批，原因就是点星用的是服务端的 GitHub 账号，和点击按钮的用户未必是同一个人。 Theo 没等其他人审批，自己把代码合进了主干。 11月6日，开发者 zhilsinger 在 PR #29922 下留了一段审查意见，要求撤回服务端代点星，改回打开用户自己的浏览器。 他列出了两个具体问题。 一是在远程或共享服务器上，服务端并不知道是谁点了按钮，直接拿这台机器上的 GitHub 凭据替人执行点星，弹窗全程不显示实际动用了哪个账号，连源码自己的注释里都承认共享服务器上这个账号未必属于当前用户。 二是看 packages/source-control-github/src/server/driver.ts 的代码，starredPath 只校验路径是两段且不含点号，服务端根本没把目标仓库锁死成 pingdotgg/t3code，任何带 source-control:write 权限的客户端都能借服务端凭据给任意仓库点星。 这条审查意见挂了 19 天，没有回复，代码也没有改。 靠这套发满 5 条 prompt 触发、等发呆 30 秒弹窗、再拿本机凭据直接发 API 点星的流程，T3 Code 在 25 天里从 3 万星冲到了 7.7 万星。 11月7日 Theo 还发推招呼粉丝帮忙冲 5 万星。到了 11月24日，他又贴出 7.46 万星的截图发推，说几天前破了 7 万星他居然完全没注意到。 这个项目 7 万多颗星的来龙去脉，基本就是这样。 原始链接 4 月底发视频称 GitHub Star 成了骗 VC 的工具：https://t.co/pShuCsBnFn 11月2日晒垂直拉升曲线并自曝日增星翻 10 倍：https://t.co/PPG40IpoQF 11月2日晒单日 +3094 星冲上 GitHub Trending：https://t.co/cG6DGeaPMm 11月24日称完全没注意到破 7 万星：https://t.co/lHlBIUYK06 PR #29922 及 Macroscope 提示、zhilsinger 审查意见：https://t.co/cBzeYdn8pi 服务端点星源码 driver.ts（L60-L99）：https://t.co/fblaiO9W39\" | teapawt <meta p [truncated to 8000 characters]"
+  },
+  {
+   "url": "https://temu3code.com/mail/",
+   "status": 200,
+   "text": "Tmail · Searchable Public Archive for T3 Code (pingdotgg/t3code) Tmail From To ⌘K Support ✦ 1,151 Posts <circle cx=\"5\" cy=\"19\" r=\"1.5\" fill=\" [truncated to 8000 characters]"
+  }
+ ]
+}

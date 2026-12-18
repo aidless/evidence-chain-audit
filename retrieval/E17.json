@@ -1,0 +1,25 @@
+{
+ "id": "E17",
+ "query": "Glasser 是 Super Intent 公司的数据 API 聚合产品，2000+ 端点，背后接 Ahrefs、DataForSEO、Serper、Exa 等。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D052",
+   "url": "https://glasser.ai/",
+   "score": 171.337,
+   "excerpt": "edIn Email Finder Bulk Email Verification Find Business Owners Bulk Phone Number Validation B2B Data Enrichment AI Lead Generation Search & SEO Bulk Rank Checker Website Traffic Lookup Bulk Domain Authority Checker Bulk Backlink Checker AI SEO Audit Competitor Keyword Analysis Backlink Gap Analysis SEO Competitor Analysis SERP Analysis AI Visibility Tracker Local Business Google Maps Scraper Social & Reviews TikTok Transcript Generator TikTok Comments Exporter Instagram Comment Exporter YouTube Comments Export Amazon Reviews Scraper Instagram Reels Scraper Instagram Transcript Generator YouTube Comment Finder Amazon Review Analyzer Jobs & Careers Software Engineering Job Finder Product Research Amazon ASIN Lookup eBay Sold Listings Search View all tools → Learn Blog Tutorial Compare Alternative Use Cases Docs Competitor Intel EN Sign in Start free EN Sign in Start free Give One prompt gives your agent the real data it needs . 2,000+ API endpoints for SEO, people, company, social data, and more. No subscriptions. Pay per call. Send your agent this prompt to get started. set up https://glasser.ai/SKILL.md Quick send to Claude Code Codex Cursor Claude.ai ChatGPT Ahrefs Similarweb DataForSEO Serper Exa Serpstat Apollo People Data Labs Hunter BuiltWith Crustdata Akta TikTok Instagram YouTube Reddit X LinkedIn Amazon Keepa Google Maps Financial Datasets RentCast TinyFish Explore 2,00"
+  },
+  {
+   "doc_id": "D053",
+   "url": "https://glasser.ai/skills/keywords/SKILL.md",
+   "score": 70.482,
+   "excerpt": " Also for \"what does X rank for\", \"steal their SEO\", \"keyword gap\", \"low-competition keywords my competitor ranks for\". --- # Competitor keywords One competitor in, a report out: where its Google traffic comes from (its top pages and page types), how it picks keywords (its formula), the low-competition searches it already wins, up to three facts it would rather you didn't read, and three pages to build first: its keywords minus the ones you rank for, sorted by searches and difficulty. If the user also gives their own site, the pages to build leave out what they already rank for. About 2 to 3 minutes and $0.08 ($0.17 with the user's site). Run each command block as written, from the folder you start in, and do not explore the raw files beyond what the blocks print. Runs on Glasser. If it isn't set up (`glasser balance` fails), follow https://glasser.ai/SKILL.md, then come back here. ## 1 · Ask In one message, ask for what is missing: - THEIRS: the competitor's domain. - What the user sells, in a few words. This decides which of the competitor's searches fit. - YOURS: the user's own domain. Optional: go on without it if they skip. Country defaults to the US (location 2840, English); for another country, look up its DataForSEO location code and language. Tell the user the cost. If the user's message already gives these, start the next step at once; don't restate them or ask the us"
+  },
+  {
+   "doc_id": "D043",
+   "url": "https://www.jiemian.com/article/14513633.html",
+   "score": 29.229,
+   "excerpt": "视频 界面Vnews 直播 箭厂 品牌创酷 番茄社 商业微史记 胡说财经 专题 新闻专题 活动专题 Global 登录 消息 我的面点 我的关注 我的文章 投稿 报料 账号设置 退出账号 旧版搜索 新版搜索 旧版搜索 历史搜索 全部删除 热门搜索 正在阅读: “一人公司”爆火：有人年赚百万，有人收入缩水90% 0 0 扫一扫下载界面新闻APP 其他途径关注界面… “一人公司”爆火：有人年赚百万，有人收入缩水90% AI降低了创业门槛，降本增效，但并不保证成功率。 Tech星球 · 文 | Tech星球 翟元元 “一人公司”，即 AI 时代单人借助工具独立创业的模式（OPC）火了。 2026年被称为“一人公司元年”，AI加持下，普通个体迎来创业黄金时代。一个人+AI 便能实现最低成本创业，用大模型写代码，用GPT 生成内容，用AI变现。AI不再停留在一个科技概念阶段，开始真正为个体创造商业价值。 “一人公司”造富故事此起彼伏。全国各地数十个城市推出鼓励扶持“一人公司”创业的政策，根据公开数据，截至2025年中，全国“一人公司”存量已突破1600万家，占全国企业总量的27.4%。 当然，热潮背后也引发了很多争议。有报道称，“第一批一人公司创业的老板已经退场了”。有人吐槽“一人公司”与此前的“个体户”“主理人”创业模式并没有本质区别。甚至有统计数据称，OPC一人公司狂潮之下的真相是，52.7%月入不足7000元。 事实上，任何时候创业都有风险，创业成功的人永远只是少数。AI降低了创业门槛，降本增效，但并不保证成功率。“一人公司”真实生存境况如何，哪些人吃到了红利？我们跟几位创业者聊了聊。 开发6款弹幕游戏，年赚100万 创业者：张sir，游戏研发领域 自2025年3月离职创业至今，一年时间我一共开发了6款弹幕游戏，总流水接近2000万元，个人到手收入约80-100万元。其中，最成功的一款游戏累计流水达800多万元。 抖音等平台抽成比例较高，平台抽成50%，主播分成42%，最终开发者仅获得约8%的流水收益。 游戏行业普遍存在“高成本、长周期”的痛点，“一人公司”完美解决了这些痛点。单款游戏制作成本可以控制在1000-1500元，主要涵盖AI工具订阅及资产包购买费用。相比传统团队动辄200万的研发成本，实现了极致的成本压缩。 相比传统手游或Steam游戏，弹幕互动游戏依托平台流量，几乎无需额外的宣发投入，零宣发优势，降低了创业门槛。 AI工具替代传统美术与程序团队，实现了高效生产。游戏开发过程中，AI帮我承担了约70%的美术工作量。构建了“豆包（关键词）-> Banana（原画）-> Triple3D/会员3D（建模）-> Blender（减面优化）-> Mixamo（骨骼绑定）”的完整链路。 AI还实现了代码辅助开发，利用AI编写Java代码，正确率可达99%，大幅降低了程序开发门槛。AI之外，我个人主要负责最终的拼装、UI界面调整及引擎适配工作。 游戏开发周期方面，AI有效压缩了制作周期，传统团队（10人左右）开发同类游戏需耗时2-4个月，而利用AI工具链，单人开发周期缩短至15天左右。而且，最终成品质量几乎可以对标大厂，与传统游戏公司团队产出无异，普通玩家及主播几乎无法辨别是否由AI制作。 当然，一人公司的游戏开发创业，对创业者核心能力有一定要求：一人公"
+  }
+ ]
+}

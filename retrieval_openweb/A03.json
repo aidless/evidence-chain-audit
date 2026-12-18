@@ -1,0 +1,51 @@
+{
+ "id": "A03",
+ "query": "open_solved_jepa 仅 1528 万参数、延迟压到 0.48ms、只给 10 次示范，40 任务直接干到 57.5%。",
+ "engine": "exa",
+ "retrieved_at": "2026-12-17T14:13:34+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "vanwayplus/open_solved_jepa",
+   "url": "https://github.com/vanwayplus/open_solved_jepa",
+   "snippet": "> [!IMPORTANT] > **Unofficial Reproduction Disclaimer (非官方复现声明)**: > - **EN**: This repository is **NOT the original author's official code release** and is unaffiliated with Junhan Sun (@DavidSunok47 on X). Following the viral Dec 13, 2026 X post (*\"I have completely solved JEPA. A new era—the mult"
+  },
+  {
+   "title": "vanwayplus/open_solved_jepa | DeepWiki",
+   "url": "https://deepwiki.com/vanwayplus/open_solved_jepa",
+   "snippet": "## Headline Results Copy link to header Evaluated across all 4 official `LIBERO` suites (40 3D manipulation tasks), the reproduction achieves competitive zero-search inference performance while maintaining millisecond-level execution latencies README.md 53-70 | Model / Configuration | Parameters | L"
+  },
+  {
+   "title": "docs/TECHNICAL_REPORT.md",
+   "url": "https://github.com/vanwayplus/open_solved_jepa/blob/main/docs/TECHNICAL_REPORT.md",
+   "snippet": "# Unofficial Reproduction & Technical Audit of \"Platonic INTACT\" (Zero-Template Centered `CKA + Δz`) > [!NOTE] > **Unofficial Reproduction Disclaimer**: This work is **NOT the original author's official release** and has no affiliation with Junhan Sun (@DavidSunok47 on X). It is strictly an **indepe"
+  },
+  {
+   "title": "open_solved_jepa — Empirical Audit & 3D MuJoCo Reproduction of Tangent-Bundle JEPA",
+   "url": "https://whoisevan.com/open_solved_jepa/",
+   "snippet": "## 0. Spec-by-Spec Replication & Official 40-Task `LIBERO` Leaderboard 0. 原版规格 1:1 对齐表 & 公认 40 任务 `LIBERO` 学术界总榜   Our zero-template reproduction matches the leaked lightweight budget (`15.16M` trainable / `1.62 ms` eager, `0.44 ms` CUDA Graph) and is benchmarked across all 4 official `LIBERO` suite"
+  },
+  {
+   "title": "docs/FAQ_CN.md",
+   "url": "https://github.com/vanwayplus/open_solved_jepa/blob/main/docs/FAQ_CN.md",
+   "snippet": "> **⚠️ 非官方复现声明**：本项目**不是原作者官方版本**，仅为第三方独立复现版本，与原作者（Junhan Sun，X @DavidSunok47）无任何关联。原讨论参见 X 热帖 @DavidSunok47（*\"I have completely solved JEPA...\"*）及转述帖 @HaoZhang623。 1. **同房间像素 100% 相同起点（`L1 = 0.000`）→ 3 条轨迹**：我们在 40 任务 LIBERO 上复现出 **`val_cos = ---"
+  },
+  {
+   "title": "Benchmarks and Results | vanwayplus/open_solved_jepa | DeepWiki",
+   "url": "https://deepwiki.com/vanwayplus/open_solved_jepa/5-benchmarks-and-results",
+   "snippet": "## LIBERO-40 Suite Results and Baselines Copy link to header Our `V0` architecture achieves competitive closed-loop success rates on the official 40-task `LIBERO` benchmark suite using a compact `15.29M` parameter footprint (`10.28M` active at inference) compared to massive 7B foundational models `b"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/vanwayplus/open_solved_jepa",
+   "status": 200,
+   "text": "GitHub - vanwayplus/open_solved_jepa: Open 'Solved JEPA' · GitHub Skip to content <link crossorigin=\"anonymous\" media=\"all\" rel=\"s [truncated to 20000 characters]"
+  },
+  {
+   "url": "https://deepwiki.com/vanwayplus/open_solved_jepa",
+   "status": 200,
+   "text": "[truncated to 20000 characters]"
+  }
+ ]
+}

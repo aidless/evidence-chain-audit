@@ -1,0 +1,25 @@
+{
+ "id": "B3002",
+ "query": "它能把网站内容转成 LLM-ready 的干净数据（如 Markdown 等结构化格式）。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D002",
+   "url": "https://anycrawl.dev/",
+   "score": 40.697,
+   "excerpt": "AnyCrawl - Turn Web into AI | AI Web Crawler/Scraping API AnyCrawl Templates Playground Monitoring Blog Pricing FAQ Docs Toggle theme Log in GitHub Toggle theme Free plan: 1,000 credits every month, no card required 🚀 Turn Web into AI Built for AI Models Transform any website into clean, structured data that AI models love. 🤖 LLM-Ready ⚡ Real-time 🔧 Multi-Engine Powerful Features for Modern Web Crawling AnyCrawl delivers high-performance web crawling with features designed specifically for LLM integration and data processing. Born for LLMs Purpose-built crawler that delivers clean, structured data perfectly optimized for Large Language Models. Extract meaningful content from any website. <div class=\"product\"> <h1>iPhone 14 Pro</h1> <p>$999</p> <span>In stock</span> </div> Clean Format Markdown # iPhone 14 Pro Price: $999 Status: **In stock** <!-- LLM-ready --> High Performance Multi-threaded architecture ensures blazing-fast crawling speeds. Handle complex websites and large-scale data extraction with ease. Input URLs Processing 8 Threads Output Clean Data High Performance Developer-Friendly API Comprehensive OpenAPI specification with well-documented endpoints. Seamlessly integrate web crawling capabilities into your applications. Terminal $ curl --location 'https://api.anycrawl.dev/v1/scrape' \\\\ --header 'Content-Type: application/json' \\\\ --header 'Authorization: Bearer 84eb"
+  },
+  {
+   "doc_id": "D001",
+   "url": "https://github.com/any4ai/AnyCrawl",
+   "score": 24.902,
+   "excerpt": "dd-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} any4ai AnyCrawl Repository navigation Code Issues 6 ( 6 ) Pull requests Actions Projects Security and quality Insights More items AnyCrawl Public Sponsor Notifications You must be signed in to change notification settings Fork 378 ( 378 ) Star 3.6k ( 3.6k ) You must be signed in to star a repository About AnyCrawl 🚀: A Node.js/TypeScript crawler that turns websites into LLM-ready data and extracts structured SERP results from Google/Bing/Baidu/etc. Native multi-threading for bulk processing. anycrawl.dev Topics ai-scraping aitools crawl data html-to-markdown rag scrape scraping serp webscraper Resour"
+  },
+  {
+   "doc_id": "D027",
+   "url": "https://xtracticle.com/czzzzzzJ_/status/2122266042491642027",
+   "score": 24.534,
+   "excerpt": "有没有带来额外涨粉，哪个平台互动率最高。不用我自己去算。 这一期到底行不行？ 点进任何一期，能看到它在每个平台的状态、链接和播放走势。 这里最有用的是复盘。发布后第 1、3、7 天，麦田各给我推一次，而且是拿同一天比同一天。 为什么要这么比？新视频才发了一天，你拿它去跟老视频攒了好几天的播放比，那永远是输的。同一天对同一天，才看得出这一期到底行不行。我上一期发出去一天两万两千多播放，是上一期同一天的六倍，看到的时候还挺开心的。 哪个平台值得我花力气？ 转化页，哪个渠道带来了多少注册、会员、收入，每一期从播放到注册、到会员、到收入，一层一层的漏斗。这一块为什么对我这么重要，下一节细说。 除了这三块，还有几个页面是日常用的：日历，看上周到未来两周排了哪些内容；流量，看每一期在每个平台的播放和互动；档案和系统，存文案、看登录状态。用到的时候点开就行，这里就不一一展开了。 二、为什么我要把知识站接进来 这部分我是拿我自己举例子。 现在大家的变现方式多种多样，我的链路其实很简单：把公域上的用户引到我的知识站，对我的内容感兴趣、想持续学的，来开 VIP。公域引流，私域转化，这就是我完整的商业链路。 所以我把知识站也接到了麦田后面。我最想看的就是，各个平台到底给知识站带来了多少人，最后多少人注册、多少人付费。哪个平台给我的价值最高，哪个平台的粉丝付费意愿就是不强，我得心里有数，才知道接下来往哪儿使劲。 给你们看一个我自己的真实数字。从小红书来注册的人，有 8.8% 最后成了会员。X 带来的注册其实更多，六百多个，但转成会员的只有 1%。 这个差距说实话有点扎心，但它直接决定了我以后每个平台花多少力气。 这一块我也是开放的。你有自己的中转站、独立站，或者个人产品、个人项目、个人 SaaS，都可以接进来，看看公域流量给你带来的转化到底是什么样子。怎么接，后面第八节说。 三、发布是怎么跑起来的 接下来讲一下发布是怎么完成的。 我本地的 Agent 负责想和写：剪完的片子丢给它，它看一遍，把各个平台的标题、正文、标签写好，连同成片和封面打包成一个发布工程。 麦田发布助手负责填。这是一个 Chrome 插件，挨个打开各平台的上传页，把视频、封面传上去，文案填好，定时设好。 麦田负责管：什么时候开跑、跑到哪一步、哪个平台出错，每一步都往飞书群里推一张卡片。同一条视频每个平台只传一次，已经到位的平台绝对不会再跑第二遍。 插件仓库： https://github.com/CzzzzzzJ/mdldm-maitian-publisher 四、国内平台的风险，我必须讲清楚 这一段大家一定要认真看。 国内平台对自动化发布管得是真的严，监管也重。所以我这套东西做的事情很有限，就是把你在本地整理好的内容，填到各个平台的发布页面，帮你把素材传上去。 也就是说，它只管上传素材。 所有内容的调整，包括最后点「发布」的那一下，全都要你自己手动来。 千万千万，不要为了图省事把它改成全自动。我这里最多就是给你一个快捷上传的办法，别的不碰。 在我这儿，X、YouTube 和我自己的知识站，麦田核对完定时会自己提交。B站、抖音、小红书、视频号这四家，它填好就停，状态就挂在「待你发布」，老老实实等我自己去点。 五、数据是怎么拿到的 分析页面这些数据怎么来的，我就不讲太细了。讲得太透，我怕平台针对，到时候大家"
+  }
+ ]
+}

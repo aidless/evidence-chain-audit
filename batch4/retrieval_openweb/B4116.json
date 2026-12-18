@@ -1,0 +1,51 @@
+{
+ "id": "B4116",
+ "query": "在 48 小时测试中，5 组外部研究人员用 Gemini Titanium 挖出并报告了 100 多个零日漏洞。",
+ "engine": "exa",
+ "retrieved_at": "2026-12-18T09:44:20+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Introducing Gemini Titanium for frontier cyber defense",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "snippet": "# Advancing frontier cyber defense with Gemini Titanium Dec 16, 2026 Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense."
+  },
+  {
+   "title": "Google gave researchers 48 hours with Gemini Titanium — they found more than 100 zero-days - The New Stack",
+   "url": "https://thenewstack.io/gemini-titanium-cybersecurity-model/",
+   "snippet": "Five security researchers and research groups discovered and reported more than 100 zero-day vulnerabilities during 48 hours of early access to Gemini Titanium, Google’s new frontier cybersecurity model, which the company introduced Wednesday. Google says the researchers are working through the resp"
+  },
+  {
+   "title": "Google unveils Gemini Titanium, a cybersecurity AI model that found more than 100 critical vulnerabilities in 48 hours | VentureBeat",
+   "url": "https://venturebeat.com/security/google-unveils-gemini-titanium-a-cybersecurity-ai-model-that-found-more-than-100-critical-vulnerabilities-in-48-hours",
+   "snippet": "Carl Franzen  8:00 am, PT, December 16, 2026 Google today unveiled Gemini Titanium, a specialized cybersecurity AI that it says helped five security researchers discover more than 100 previously unknown critical vulnerabilities in widely used software in just 48 hours."
+  },
+  {
+   "title": "谷歌发布网络安全模型，48小时测出超百个零日漏洞，仅限审核通过伙伴使用_新浪财经_新浪网",
+   "url": "http://finance.sina.com.cn/roll/2026-12-17/doc-inkemupz0384784.shtml",
+   "snippet": "2026年12月17日 16:09 中新经纬  中新经纬12月17日电 北京时间12月17日，谷歌宣布推出网络安全模型Gemini 此外，谷歌披露，为收集反馈，早期测试项目中与五家领先的网络安全研究人员和研究团队共享了Gemini Titanium 48小时，原本只是一次例行测试，结果他们利用Gemini Titanium在互联网上的关键系统中发现了100多个零日漏洞(即发现时尚无官方修复补丁的安全漏洞)并进行了报告。所有发现都将按照负责任的方式公开披露。"
+  },
+  {
+   "title": "Gemini Titanium Uncovers 100 Zero-Day Vulnerabilities in Just 48 Hours",
+   "url": "https://cybersecuritynews.com/gemini-titanium-uncover-100-zero-day/",
+   "snippet": "By Abinaya December 17, 2026 Google says five security researchers and research groups used Gemini Titanium, its new cybersecurity AI model, to find and report more than 100 zero-day vulnerabilities in 48 hours."
+  },
+  {
+   "title": "谷歌全新 Gemini Titanium 网络安全模型在 48 小时内发现 100 多个零日漏洞",
+   "url": "https://longbridge.com/zh-CN/news/308960653.md",
+   "snippet": "谷歌于周三推出了 Gemini Titanium，这是一款仅通过名为 Fairwind Beacon 的新增、管理更严格的访问层级向经过审查的组织提供的网络安全模型。谷歌在公告中表示，五家外部研究小组在使用该模型 48 小时后，发现并报告了互联网关键系统中的 100 多个零日漏洞；此外，Chrome 安全团队利用该模型在 Chromium 中发现了 140 个此前未知的缺陷。 谷歌公布的早期测试合作伙伴包括六家在美国上市的安全和数据公司：CrowdStrike、Fortinet、Palo Alto Networks、SentinelOne、Snowflake 和 Zscaler。 以下所有结果"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "status": 200,
+   "text": "Introducing Gemini Titanium for frontier cyber defense Skip to main content Advancing frontier cyber defense with Gemini Titanium Innovation & AI Products & platforms Company news Feed Newsletter Back Innovation & AI See all in Innovation & AI Models & Research Google DeepMind Google Research Google Labs Gemini models Quantum computing See all Products Developer tools Gemini app Gemini Notebook See all Infrastructure & cloud Global network Google Cloud See all Technology Safety & Security Health See all Learn more: Google DeepMind blog Google Research blog Google Developers blog Google Cloud blog Back Products & platforms See all in Products & platforms Products Search Maps Chrome Google Photos Google Workspace Learning & Education Shopping See all Platforms Android Google Play Wear OS See all Devices Pixel Google Nest Fitbit Chromebook Googlebook See all Learn more: Google Ads & Commerce blog Waze blog YouTube blog Back Company news See all in Company news Outreach & initiatives Creating opportunity Safety & security Google.org Public policy Sustainability Health See all Leadership Sundar Pichai, CEO More authors See all Inside Google Around the globe Life at Google See all Learn more: Google Security blog Innovation & AI Innovation & AI See all in Innovation & AI Models & Research Google DeepMind Google Research Google Labs Gemini models Quantum computing See all Products Developer tools Gemini app Gemini Notebook See all Infrastructure & cloud Global network Google Cloud See all Technology Safety & Security Health See all Learn more: Google DeepMind blog Google Research blog Google Developers blog Google Cloud blog Products & platforms Products & platforms See all in Products & platforms Products Search Maps Chrome Google Photos Google Workspace Learning & Education Shopping See all Platforms Android Google Play Wear OS See all Devices Pixel Google Nest Fitbit Chromebook Googlebook See all Learn more: Google Ads & Commerce blog Waze blog YouTube blog Company news Company news See all in Company news Outreach & initiatives Creating opportunity Safety & security Google.org Public policy Sustainability Health See all Leadership Sundar Pichai, CEO More authors See all Inside Google Around the globe Life at Google See all Learn more: Google Security blog Feed Advancing frontier cyber defense with Gemini Titanium Share x.com Facebook LinkedIn Mail Copy link [] Preferences Global (English) Africa (English) Australia (English) Brasil (Português) Canada (English) Canada (Français) Česko (Čeština) Deutschland (Deutsch) España (Español) France (Français) Greece (Ελληνικά) India (English) Indonesia (Bahasa Indonesia) Ireland (English) Italia (Italiano) 日本 (日本語) 대한민국 (한국어) Latinoamérica (Español) Malaysia (English) الشرق الأوسط وشمال أفريقيا (اللغة العربية) MENA (English) Nederlands (Nederland) New Zealand (English) Polska (Polski) Portugal (Português) România (Română) Sverige (Svenska) ประเทศไทย (ไทย) Türkiye (Türkçe) 台灣 (中文) Dark mode Links Images RSS fe"
+  },
+  {
+   "url": "https://thenewstack.io/gemini-titanium-cybersecurity-model/",
+   "status": 0,
+   "text": ""
+  }
+ ]
+}

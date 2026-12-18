@@ -1,0 +1,30 @@
+{"id":"D10","root_cause":"gold_ok_model_missed","decision":"keep","note":"gold qualified 对：+93% 是相对小基数的提升，绝对 RankIC 仅 0.0254 会改变读者判断；openweb 判 supported 漏掉基数。","rubric":"none"}
+{"id":"E21","root_cause":"gold_ok_model_missed","decision":"keep","note":"gold qualified 对：仅支持有源码的开源 App，跑不了闭源 App；openweb 答对 qualified，retrieval 误判 unsupported。","rubric":"none"}
+{"id":"E02","root_cause":"gold_ok_model_missed","decision":"keep","note":"gold qualified 对：数字全是本人采访自述、无第三方核验；openweb 答对。","rubric":"none"}
+{"id":"C18","root_cause":"gold_ok_model_missed","decision":"keep","note":"gold qualified 对：「破解」是渐近理论突破（256 位 ECC 2^151 vs Pollard 2^128），当事人明说现实无威胁；openweb 判 unsupported 过重。","rubric":"none"}
+{"id":"A04","root_cause":"gold_ok_model_missed","decision":"keep","note":"gold qualified 对：4.39× 是 3 条 prompt 在线演示，离线 160 次准确率 37.5% 被省；openweb 判 unsupported 过重。","rubric":"none"}
+{"id":"E20","root_cause":"rubric_boundary","decision":"keep","note":"趋势判断型主张：证据只有单一自述与媒体侧证，qualified 可接受但 unverifiable 也说得通；保留 qualified，标注为边界样本。","rubric":"boundary_opinion"}
+{"id":"D09","root_cause":"gold_overqualified","decision":"revise_supported","note":"「零样本预测，无需额外训练」是论文明确主张；「语料截止日期未见、无法排除时间泄露」是核实者的未知而非主张省略的条件 → 改 supported，把风险写进 gold_note。","rubric":"materiality_gate"}
+{"id":"A18","root_cause":"gold_ok_model_missed","decision":"keep","note":"gold qualified 对：定理只在 JEPA+good views+错配受限下成立；openweb/llm 判 unsupported 把强条件说成「不是定理」，过重。","rubric":"none"}
+{"id":"E03","root_cause":"gold_ok_model_missed","decision":"keep","note":"gold qualified 对：70% 是本人自述；openweb 判 unsupported 过重（原文确有该采访）。","rubric":"none"}
+{"id":"A23","root_cause":"gold_overqualified","decision":"revise_supported","note":"「predictor 当世界模型用 CEM（V-JEPA 2-AC）」是论文的定义性陈述；动作条件/<62h 后训练是方法细节，不是会让主张误导的省略 → 改 supported。","rubric":"materiality_gate"}
+{"id":"C14","root_cause":"gold_ok_model_missed","decision":"keep","note":"gold qualified 对：5×/15 分钟均为 Google 自评/单次评估；openweb 判 unsupported 过重。","rubric":"none"}
+{"id":"B06","root_cause":"gold_ok_model_missed","decision":"keep","note":"gold qualified 对：「三维空间推理」非官方原话（官方说装配体零件配合）；openweb 答对 qualified。","rubric":"none"}
+{"id":"A28","root_cause":"gold_ok_model_missed","decision":"keep","note":"gold qualified 对：「随便接个头就能用」夸大 linear probe 普适性；openweb 判 unsupported 过重。","rubric":"none"}
+{"id":"B02","root_cause":"gold_ok_model_missed","decision":"keep","note":"gold qualified 对：自评基准+50% 进度阈值+对手 4× 超时；openweb 判 unsupported 过重。","rubric":"none"}
+{"id":"E15","root_cause":"gold_ok_model_missed","decision":"keep","note":"gold qualified 对：$1 免费额度后按调用计费，是引流话术；openweb 答对 qualified。","rubric":"none"}
+{"id":"C09","root_cause":"gold_ok_model_overqualified","decision":"keep","note":"gold supported 对：与 OpenAI 原文一致（agent 用内存反馈现场改 exploit）；openweb 判 qualified 是过度加码。","rubric":"none"}
+{"id":"F13","root_cause":"gold_ok_model_missed","decision":"keep","note":"gold supported 对（README 30 类）；三臂都 unverifiable，是检索/证据未命中而非 gold 问题。","rubric":"none"}
+{"id":"F04","root_cause":"gold_ok_model_overqualified","decision":"keep","note":"gold supported 对（10 个 skill 存在，README 逐项）；openweb 判 qualified 属于模型加码。","rubric":"none"}
+{"id":"C11","root_cause":"gold_ok_model_missed","decision":"keep","note":"gold supported 对（OpenAI 原文：agent 判断 AVX-512）；三臂 unverifiable 是证据未取到。","rubric":"none"}
+{"id":"C03","root_cause":"gold_ok_model_missed","decision":"keep","note":"gold supported 对（26 指令/256 寄存器逐字对上原文）；三臂 unverifiable 是 Wayback 快照未被检索到。","rubric":"none"}
+{"id":"A01","root_cause":"rubric_boundary","decision":"keep","note":"「至今没有公开」为时点性主张；gold supported 带检查日期（12-16），openweb 判 qualified 是要求显式时间戳 → 边界样本。","rubric":"time_bound"}
+{"id":"A22","root_cause":"gold_ok_model_overqualified","decision":"keep","note":"gold supported 对（论文原意）；三臂判 qualified 是过度加码「linear probe 标准但不唯一」。与 A28（中文「随便接个头」）区分开。","rubric":"none"}
+{"id":"C04","root_cause":"gold_ok_model_missed","decision":"keep","note":"gold supported 对（原文逐字）；三臂 unverifiable 是 Cloudflare 站点未取到。","rubric":"none"}
+{"id":"F31","root_cause":"gold_ok_model_missed","decision":"keep","note":"gold unsupported 对：Wang 原文不是这句（说的是各学科最难问题相对容易，难在领域知识/实验/数据）；openweb 判 qualified 偏软。","rubric":"none"}
+{"id":"F36","root_cause":"rubric_boundary","decision":"keep","note":"无出处断言：按 SCHEMA 判 unverifiable（ours），openweb 判 unsupported；应在手册写清「无出处→unverifiable，事实错误→unsupported」。","rubric":"unverifiable_vs_unsupported"}
+{"id":"B11","root_cause":"rubric_boundary","decision":"keep","note":"产业观点/预测，无一手数据 → unverifiable 合理；openweb 判 qualified 是把它当成有证据的产业陈述。","rubric":"boundary_opinion"}
+{"id":"F16","root_cause":"rubric_boundary","decision":"keep","note":"观点（「RSI 是主战场」）无证据 → unverifiable；retrieval/openweb 判 unsupported 把观点当错误事实。","rubric":"boundary_opinion"}
+{"id":"E07","root_cause":"rubric_boundary","decision":"keep","note":"推主归纳的工具链（建议/教程类），采访未列 → unverifiable；更恰当的处理是手册里标「建议类非事实主张，默认不纳入可判主张」。","rubric":"advice_not_claim"}
+{"id":"A10","root_cause":"gold_ok_model_missed","decision":"keep","note":"gold unsupported 对：只有 #7、#8 merged（#8 默认关闭），其余 open，「全部合入」不实；openweb 答对。","rubric":"none"}
+{"id":"F24","root_cause":"rubric_boundary","decision":"keep","note":"无统计支撑的断言 → unverifiable（ours）/openweb 判 qualified；边界同 F36。","rubric":"unverifiable_vs_unsupported"}

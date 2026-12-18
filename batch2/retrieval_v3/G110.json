@@ -1,0 +1,25 @@
+{
+ "id": "G110",
+ "query": "tokenizers 1.0.0 的重写是完整的，可以直接替换 0.23 使用。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D004",
+   "url": "https://huggingface.co/blog/tokenizers-v1-release",
+   "score": 80.082,
+   "excerpt": "g the numbers\",\"children\":[{\"id\":\"throughput-figures-1-and-3\",\"label\":\"Throughput (figures 1 and 3)\",\"children\":[],\"isValid\":true,\"title\":\"Throughput (figures 1 and 3)\"},{\"id\":\"parity-check\",\"label\":\"Parity check\",\"children\":[],\"isValid\":true,\"title\":\"Parity check\"}],\"isValid\":true,\"title\":\"Appendix: reproducing the numbers\"}],\"classNames\":\"not-prose hidden lg:block\"}\"> Quick start Faster: a year of improving tokenizers performance Correct Everywhere On every device Smaller footprint In every language What's next Acknowledgements Technical deep dive bitcannon</code>) &amp; dropping the Unicode dependency\"> 1. SIMD bitstreams ( bitcannon ) & dropping the Unicode dependency PtrHash</code>)\"> 2. Compact vocabulary lookups: perfect hashing ( PtrHash ) 3. Fast added-token matching: a SIMD first-byte scan 4. Caching in front of the BPE merge 5. Faster BPE merges: internal renumbering, a 512×512 hot grid, and hybrid engines 6. Zero memory allocations on the hot path (reusable scratch buffers) 7. Multi-threading model Other under-the-hood optimizations Wrapping up Appendix: reproducing the numbers Throughput (figures 1 and 3) Parity check This post looks best in dark mode: switch the theme at the bottom of the page. Three months after the first release candidate, we're excited to announce we have released version 1.0.0 of the tokenizers library: up to 50× faster than 0.23 , with the sa"
+  },
+  {
+   "doc_id": "D005",
+   "url": "https://huggingface.co/blog/tokenizers-v1",
+   "score": 50.187,
+   "excerpt": "rence Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> tokenizers v1: encode, decode and scaling, measured Published September 21, 2026 Update on GitHub Upvote 101 +95 Arthur Zucker ArthurZ Follow Simon Brandeis sbrandeis Follow Luc Georges mcpotato Follow Lysandre lysandre Follow :last-child]:mb-0\"> Results What V1 Is The Split: Bitstreams Instead Of A Regex The Word Cache The Merge Loop Method What This Adds Up To Getting It Progress Towards V1 Release Candidate: Implemented 1.0.0 After 1.0.0 The tokenizer has not historically been the bottleneck within ML workflows. Compute-wise, tokenization is light compared to the heavy modeling happening in the rest of the pipeline. Yet, in some cases, it has rapidly become key to accelerating (or slowing down) your machine learning work. As models become faster and workloads scale, that balance begins to shift. Training on massive datasets, serving many concurrent requests, or repeatedly processing long inputs can put enough pressure on the tokenizer that it starves the model of data. This is why we have chosen to heavily focus on performance for the upcoming version 1 of tokenizers. Tokenization should be light and should scale with your workflow. Your GPUs should never sit idle waiting for the CPU to complete its tokenization. In this article, we look at what makes v1 faster than v0.23, often by tens of times. Thi"
+  },
+  {
+   "doc_id": "D019",
+   "url": "https://github.com/Azhi-ss/academic-figure-skills",
+   "score": 13.204,
+   "excerpt": "owerpoint prompt-engineering scientific-visualization Resources Readme MIT license Contributing Contributing Activity Stars 249 stars Watchers 0 watching Forks 14 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 81 Commits 81 Commits Folders and files Name Name Last commit message Last commit date docs docs evals evals examples examples fig-analyze fig-analyze fig-draw fig-draw fig-pptx fig-pptx scripts scripts tests tests .gitignore .gitignore CHANGELOG.md CHANGELOG.md CONTRIBUTING.md CONTRIBUTING.md LICENSE LICENSE README.md README.md README_EN.md README_EN.md manifest.json manifest.json View all files Repository files navigation README Contributing MIT license More items Academic Figure Skills 简体中文 | English Academic paper figure skills for Claude Code, Cursor, Codex & Gemini CLI. AI 驱动的学术论文配图技能包：看材料 → 第一次出图前选定风格 → 设计并生图 → 对照原图检查。图交出去之后，会问你要不要把这张示意图做成可编辑 PPT。你同意之后， fig-pptx 才做：干净背景、一张完整的透明框架，文字是真文本框。不把图切成格子再拼回去。 是什么？ 3 个可独立安装的 agent skill。 fig-analyze 看仓库、论文、草稿和参考图。 fig-draw 定风格、写规格、生图、检查。交付后会问要不要做成可编辑 PPT，你同意之后 fig-pptx 才做。第一次出图若还没点名风格、也没有要跟随的参考图，会先展示 6 张预览并停下。「直接画」只跳过提示词展示，不代替选风格。三个画面是 classic-technical 、 pastel-airy-ui 、 illustrated-modular ； reference-led 是照着你给的参考图走，不会自动变成手绘风。互不相关的来源或互不相关的图可以分开做；一张图从设计画到检查仍由同一次流程做完。 3 skills · 3 core style profiles · native Codex rendering · reference-aware revision · Install: npx sk"
+  }
+ ]
+}

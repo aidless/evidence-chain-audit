@@ -1,0 +1,51 @@
+{
+ "id": "B3094",
+ "query": "光看目录，就是一份完整的 AI 工程专业路线图。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:28:55+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "AI engineer roadmap: how to become an AI engineer",
+   "url": "https://theaiengineering.com/articles/ai-engineer-roadmap",
+   "snippet": "An AI engineer roadmap is a sequenced plan for learning to build production software on top of [foundation models](https://theaiengineering.com/glossary/foundation-model) . This roadmap has seven stages, from programming foundations to production systems, and each stage lists the skills to learn, a "
+  },
+  {
+   "title": "The AI Engineer Roadmap (2026 Skills Map) - aiarch.dev",
+   "url": "https://aiarch.dev/ai-engineer-roadmap",
+   "snippet": "The skills map, in order"
+  },
+  {
+   "title": "AI Engineer Roadmap 2026: AI Engineering Roadmap + PDF",
+   "url": "https://aiengineerinsights.com/ai-engineering-roadmap",
+   "snippet": "# AI Engineer Roadmap 2026: The Complete AI Engineering Roadmap, Step by Step (Free PDF)"
+  },
+  {
+   "title": "GitHub - AdilShamim8/AI-Engineering: Research into AI engineering interview assignments, take-home challenges, and hiring practices from Q4 2025 / Q1 2026 / Q2 2026 / Q3 2026 / Q4 2026 · GitHub",
+   "url": "https://github.com/AdilShamim8/AI-Engineering",
+   "snippet": "## README.md"
+  },
+  {
+   "title": "AI Agent Engineer 学习路线 · 从零构建、评测与部署 AI Agent",
+   "url": "https://gaos6e.github.io/AI-Agent-Engineer/zh-CN/All-of-AI",
+   "snippet": "# AI Agent Engineer 学习路线"
+  },
+  {
+   "title": "AI-Engineering/roadmap/README.md at main · AdilShamim8/AI-Engineering · GitHub",
+   "url": "https://github.com/AdilShamim8/AI-Engineering/blob/main/roadmap/README.md",
+   "snippet": "## Which roadmap should you follow?"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://theaiengineering.com/articles/ai-engineer-roadmap",
+   "status": 200,
+   "text": "AI engineer roadmap: how to become an AI engineer Skip to content The AI Engineering Topics 01 AI engineering What AI engineers build, the stack they build it on, and how to learn it. 02 AI agents Models that plan, call tools and act, and the frameworks used to build them. 03 Model Context Protocol The open protocol that connects models to tools and data, and how it fits with A2A. 04 RAG and vector search Grounding model output in your own data: pipelines, vector search and trade-offs. 05 LLM evaluation and observability Measuring whether LLM systems work, before and after they ship. 06 AI gateways and LLM routing The control layer between applications and models: routing, keys, caching and policy. 07 LLM inference and serving Serving models fast and cheaply: engines, memory, batching and hardware. 08 LLM models and benchmarks What new models change, how to read benchmarks, and a dated release record. 09 AI coding agents Agents that read, write and test code, and how teams put them to work. 10 Prompt and context engineering Deciding what the model sees: prompts, context, tools and structured output. Live AI model release tracker → Guides Releases Platforms Glossary About Read Guides Releases Platforms Glossary Topics AI engineering AI agents Model Context Protocol RAG and vector search LLM evaluation and observability AI gateways and LLM routing LLM inference and serving LLM models and benchmarks AI coding agents Prompt and context engineering Site About Home AI engineering AI engineer roadmap: skills, projects, and resources by stage The AI Engineering Editors · Updated Nov 11, 2026 · 9 min read Guide · Fundamentals On this page How to become an AI engineer: the roadmap at a glance Stage 0: Python and programming foundations Stage 1: LLM fundamentals and model APIs Stage 2: Prompt engineering, context, and tool calling Stage 3: Retrieval-augmented generation (RAG) Stage 4: LLM evaluation and observability Stage 5: AI agents and MCP Stage 6: LLMs in production How long does it take to become an AI engineer? Where to go next FAQ Cite this guide TL;DR The most direct route into AI engineering runs through software engineering: programming, HTTP APIs, and testing come before models. A practical AI engineer roadmap has seven stages: programming foundations, LLM fundamentals, prompts and tool calling, retrieval, evals and observability, agents and MCP, and production systems. Each stage should end with a shipped project, and later stages should extend one growing project instead of starting a new toy each time. Evaluation belongs in the middle of the roadmap, before agents, because every later stage depends on measuring whether a change helped. Model training and deep ML math are optional depth for application-focused AI engineering, useful later for fine-tuning and inference work. An AI engineer roadmap is a sequenced plan for learning to build production software on top of foundation models . This roadmap has seven stages, from programming foundatio"
+  },
+  {
+   "url": "https://aiarch.dev/ai-engineer-roadmap",
+   "status": 200,
+   "text": "The AI Engineer Roadmap (2026 Skills Map) Skip to main content aiArch Home Guides AI engineer roadmap The skills map, in order The AI engineer roadmap: a stage-by-stage skills map By Wibo · Amsterdam Published 26 Jun 2026 Last updated 1 Aug 2026 ~8 min read Short answer The AI engineer roadmap is a sequence of nine stages — foundations and probabilistic thinking, prompting and context, RAG and retrieval, agents and tool use, evals, cost and routing, safety and guardrails, deployment and ops, and a portfolio — each with a concrete skill to learn and an artifact to produce. Learn them roughly in order: each stage assumes the one before it, and every stage ends in something runnable. You do not need a degree or machine learning; this is systems engineering on top of models that already exist. This page is the structured map — the checklist of what to learn and what to ship at each stage. If you want the narrative version (what transfers, how long it takes, the mindset shift), read how to become an AI engineer . Use them together: that one is the story, this one is the route. Subscribe to the Brief — free. This is the newsletter, not the membership — see membership here → Notify me How to use this roadmap This is a map for engineers who already ship software, not a beginner syllabus. Three rules make it work: Skip what you already know. If you live in production observability, the deployment-and-ops stage is revision, not new ground — spend the time you save on evals, which almost nobody arrives with. Which stages you can compress depends on your background , and the order matters more than the duration of any single stage. Don't read your way through it — build. Every stage names an outcome: an artifact you can run and show. Reading about agents teaches you nothing the first broken tool-call won't teach you faster. Treat each stage as a thing to ship. Carry one project the whole way. The fastest route is a single agent you grow stage by stage — add retrieval to it, add evals to it, cost-model it, harden it, deploy it. By the end the project is your portfolio, and the layers prove you understand how they fit. The stages cluster into three arcs: foundations (stages 1–3), building agents (stage 4), and production (stages 5–8), with the portfolio (stage 9) as the proof that ties them together. The table is the whole map at a glance; the sections after it go a level deeper. The roadmap, stage by stage Read it top to bottom. The middle column is the skill to learn; the right column is the artifact that proves you learned it — the thing a hiring engineer can actually look at. Stage What to learn What you produce 1. Foundations & probabilistic thinking How a token-metered, non-deterministic model differs from the deterministic systems you know; prompts as spec. A working mental model and a first scripted model call you can reason about. 2. Prompting & context Structured prompting, context windows, system vs user roles, and prompt caching to control cost. A "
+  }
+ ]
+}

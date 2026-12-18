@@ -1,0 +1,51 @@
+{
+ "id": "B4033",
+ "query": "该测算称 2028 年底 AI 会在绝大多数领域「全面碾压」人类顶尖专家。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-18T09:32:51+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Anthropic未公开模型，已经排到Model 7了-36氪",
+   "url": "http://www.36kr.com/p/4107446956181252",
+   "snippet": "Anthropic 自家经济学家还做了大胆预测， **到 2028 年底，AI 在大多数认知任务上的能力有超过一半的概率将远超人类顶尖水平。** 在算力持续增长的情景下，这一概率更是达到 94%。"
+  },
+  {
+   "title": "Anthropic最新预测:2028年底AI将超越顶尖人类专家",
+   "url": "https://www.yicai.com/news/103478137.html",
+   "snippet": "# Anthropic最新预测:2028年底AI将超越顶尖人类专家"
+  },
+  {
+   "title": "L'IA pourrait dépasser les \"capacités\" des \"meilleurs humains pour des tâches intellectuelles\" d'ici fin 2028, préviennent des économistes d'Anthropic – franceinfo",
+   "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/l-ia-pourrait-depasser-les-capacites-des-meilleurs-humains-pour-des-taches-intellectuelles-d-ici-fin-2028-previennent-des-economistes-d-anthropic_8324886.html",
+   "snippet": "activer"
+  },
+  {
+   "title": "Anthropic AI 2028 odds of beating the best humans",
+   "url": "https://trendandticker.com/news/technology/2026-12-12/anthropic-ant-economists-odds-ai-beats-top-humans",
+   "snippet": "AI research"
+  },
+  {
+   "title": "Anthropic paper: AI past top humans by end of 2028",
+   "url": "https://aivio.news/news/anthropic-institute-aeci-300-by-end-2028-forecast/",
+   "snippet": "## A paper that disowns itself in its first line"
+  },
+  {
+   "title": "Anthropic report says AI could exceed human cognitive abilities by 2028 in most rising-compute scenarios",
+   "url": "https://cryptobriefing.com/anthropic-report-ai-exceed-human-abilities-2028",
+   "snippet": "A [working paper](https://anthropic.com/research/working-papers/2026-04) published by The Anthropic Institute projects that AI could become vastly more capable than the best humans at most cognitive tasks by the end of 2028, absent efforts to pace AI progress. [TestingCatalog](https://x.com/testingc"
+  }
+ ],
+ "pages": [
+  {
+   "url": "http://www.36kr.com/p/4107446956181252",
+   "status": 200,
+   "text": "火山引擎 正在进行安全检测... 为保障您的访问安全，系统正在检测当前网络环境，该过程通常需要几秒钟，请耐心等待"
+  },
+  {
+   "url": "https://www.yicai.com/news/103478137.html",
+   "status": 200,
+   "text": "Anthropic最新预测:2028年底AI将超越顶尖人类专家 首页 > 新闻 > 科技 分享到： 微信 微博 QQ 分享到微信 打开微信，点击底部的“发现”， 使用“扫一扫”即可将网页分享至朋友圈。 Anthropic最新预测:2028年底AI将超越顶尖人类专家 第一财经 2026-12-11 11:41:15 听新闻 作者：吕倩 责编：李娜 AI帮你提炼, 10秒 看完要点 智能挖掘 相关板块, 定位投资机会 AI速读 节省 {{readTime}}分钟 阅读时间 {{aisd}} AI生成 免责声明 免责声明 前述内容由第一财经“星翼大模型”智能生成，相关AI内容力求但不保证准确性、时效性、完整性等。请用户注意甄别，第一财经不承担由此产生的任何责任。 如您有疑问或需要更多信息，可以联系我们 yonghu@yicai.com AI正在从辅助人类研发转向参与下一代AI的研发。 “人类正处于奇点的山麓。”谷歌母公司Alphabet首席科学家德米斯·哈萨比斯（Demis Hassabis）此前判断，能够匹配人类全部认知能力的通用人工智能（AGI）可能只需几年时间。AnthropicCEO达里奥·阿莫迪（Dario Amodei）也多次警告，AI能力提升速度可能变得惊人，行业需要主动控制前沿模型的发展节奏。 当地时间12月10日，Anthropic研究人员发表工作论文《递归式自我改进与AI进步的速度》，试图解释这种加速可能如何发生。 论文估算，在不采取额外减速措施的情景下，约69%的模型参数情景显示，Anthropic的AI综合能力指数将在2028年底前超过300，模型中位到达时间约为2028年6月。研究人员据此判断，届时AI有可能在绝大多数认知任务上大幅超过顶尖人类专家。 不过，69%并非经过校准的事件发生概率，而是研究所考察的参数情景中达到目标的比例，能力指数与现实世界表现之间仍存在不确定性。 这项研究的核心判断是：AI正在从辅助人类研发，转向参与下一代AI的研发，并可能由此形成加速循环。 随着模型能力提升，AI可以承担更多编程、数学、实验设计等研究任务，帮助研究人员提高效率。研发效率提高又推动新一代模型进步，更强的模型随后能够承担更多研发工作。如此循环，可能使AI进步速度进一步加快。 研究人员称，随着容易取得的技术突破逐渐被实现，创新本身可能越来越难。AI自动化带来的效率提升，能否抵消创新难度上升，是决定进步速度的关键。编程和数学等任务相对容易被AI提升，但判断哪些研究方向值得投入、哪些想法真正有突破价值，仍可能成为瓶颈。 这一判断并非完全建立在理论推演之上。AI安全评估机构METR今年11月发布的独立评估报告显示，截至10月，Anthropic模型在明确、可验证任务上的能力提升速度，约为2024年3月至2025年10月的两倍。 METR据此认为，AI参与研发很可能是加速的重要原因，但这一估计仍存在较大不确定性，Anthropic目前也尚未实现AI完全自主研发下一代模型。 模型进展和安全评估也出现了新的变化。Anthropic在12月10日同步更新风险报告，将自动化AI研发可能造成的灾难性风险等级从此前的“低”调整为“未确定”，理由包括模型能力增强，以及模型权重等关键资产面临的安全风险上升。 作为应对，Anthropic将下一代前沿模型的预训练至少推迟六周，从原计划的2026年11月推迟至2027年1月，以加强模型权重安全和对齐工作。同时探索在新前沿模型用于能力研究前设置14天等待期。同时，Anthropic也未暂停小规模研发、实验性预训练和现有模型的后训练。 举报 第一财经广告合作， 请点击这里 此内容为第一财经原创，著作权归第一财经所有。未经第一财经书面授权，不得以任何方式加以使用，包括转载、摘编、复制或建立镜像。第一财经保留追究侵权者法律责任的权利。 如需获得授权请联系第一财经版权部： banquan@yicai.com 文章作者 吕倩 原创精选 相关阅读 美国四州起诉Anthropic等AI巨头，指控高风险技术或威胁公共安全 根据各州检察长的联合声明，他们在提起诉讼的同时，还提交了一份初步禁令动议，旨在阻止相关美国公司训练或发布尖端模型。 7461 昨天 13:22 全球经济面临哪些AI风险？OECD这么估算｜全球贸易观察 斯卡佩塔表示：“如果这些因素叠加在一起，将构成一场巨大的冲击，全球经济增长将会出现显著放缓。” 10964 12-07 17:38 八家科技巨头联合声明，事关后量子密码学 AI辅助研究正在触及新一代后量子密码标准所依赖的数学问题。 9 31145 12-03 20:44 黄仁勋意外现身华盛顿GTC：没穿皮衣，称有机会实现太空工业化 黄仁勋表示，可以把工厂建在太空中，把数据中心部署到太空中。 9 29223 12-03 10:05 上市四日跌破发行价：Anthropic给美国AI热潮泼了盆冷水 Anthropic正在成为AI资本市场的一块压力测试器。 6 15242 11-25 12:04 一财最热 点击关闭"
+  }
+ ]
+}

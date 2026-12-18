@@ -1,0 +1,25 @@
+{
+ "id": "B3123",
+ "query": "把你脑子里还没成型的科研 Idea 丢给它，它就能帮你做选题评估。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D049",
+   "url": "https://github.com/HKUSTDial/Supervisor-Skills",
+   "score": 37.066,
+   "excerpt": "第 32 天）。 [2026-04-19] 🎉 项目发布：七个锚点技能覆盖论文全生命周期，配套 handbook 系统课程。 为什么做这个项目？ 大家好，我是 骆昱宇 ，香港科技大学（广州）的助理教授。从自己读博到指导学生，我反复看到一个场景：许多才华横溢的研究生，在踏入科研大门时，常常被相似的困境所困扰： 理论与实践脱节 ：读了再多\"科研指南\"，面对自己的课题时，依旧不知如何下笔。 指导资源稀缺 ：导师日程繁忙，无法对你萌生的每一个想法进行及时、细致的评估。 投稿前的迷茫 ：论文写完，却不确定逻辑是否严密、图表是否符合顶会审美、行文是否暗含\"低级错误\"。 AI时代的\"能力鸿沟\" ：大模型很强大，但若缺乏判断力与学术品味，AI也只是\"高级玩具\"。 卓越的科研成果，无法仅靠“万能 Prompt”催生。 这些挑战，共同构成了科研的 \"最后一公里问题\" (The Last-Mile Problem) 。它不仅是方法论的缺失，更是经验、品味与判断力的综合考验。 为此，我发起了 Supervisor-Skills 项目。我们将过去十年在数据科学与人工智能顶级会议（如 SIGMOD, VLDB, ICML, NeurIPS）中积累的发表、审稿经验与学术直觉，进行\"蒸馏\"与\"锻造\"，最终封装成一套结构化的、可被大语言模型（如 Claude, GPT-4）精确执行的 AI技能 (AI Skills) 。 我们的愿景很简单： 将资深科研者的隐性知识，转化为人人可用的 AI 工具，让 AI 成为你真正的、全天候在线的科研副导师 这个项目仍处在早期阶段，我们正努力将自己能力范围内的认知与见解毫无保留地呈现出来，希望能为初入科研领域的探索者提供一份实用的操作指南。我们更热切地期待，能与各位同行者一起，共同建设、完善这个知识库，让科研之路不再孤单。如果你觉得这个项目对你有帮助，请点亮右上角的⭐️Star⭐️！谢谢！ 社区与交流 微信交流群 群已超过 200 人，无法通过二维码直接入群。请扫码添加管理员微信 xyp619 ，备注 \"Supervisor-Skills + 姓名\" ，由管理员邀请入群。 您也可以关注 数据智能与分析实验室 DIAL 官方公众号 与 蟹哥聊科研 ，获取科研资讯、论文写作经验、AI 前沿动态与科研工具分享。 加入后您可以： 🔔 第一时间获取 Skills 与 Handbook 的最新更新通知 💬 与同路人交流论文写作、AI 辅助科研心得 🎙️ 参与不定期的线上答疑与经验分享活动 微信交流群 官方公众号 科研分享号 添加管理员 xyp619，邀请入群交流 数据智能与分析实验室 DIAL 官方公众号 蟹哥聊科研：AI 前沿、论文与科研工具分享 教程结构 本教程采用 Guide（理论指南） + Skills（可执行AI技能） 的双轨制架构： Supervisor-Skills/ ├── README.md # 本文件 │ ├── handbook/ # 📖 科研与写作系统指南 │ ├── 01_Preliminary/ # 第一章：宏观认识与评价 │ │ ├── 1.1_如何评价一篇论文的质量.md │ │ └── 博士生科研入门辅导.pdf # 📄 配套讲义（可下载） │ ├── 02_Idea_Generation/ # 第二章：Idea的诞生与升华 │"
+  },
+  {
+   "doc_id": "D048",
+   "url": "https://github.com/HKUSTDial/Supervisor-Skills/blob/main/skills/idea-evaluator/SKILL.md",
+   "score": 26.666,
+   "excerpt": "Supervisor-Skills/skills/idea-evaluator/SKILL.md at main · HKUSTDial/Supervisor-Skills · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Stat"
+  },
+  {
+   "doc_id": "D029",
+   "url": "https://github.com/bradautomates/content-ideas",
+   "score": 23.938,
+   "excerpt": "GitHub - bradautomates/content-ideas: Track competitors across X, Instagram, TikTok, and YouTube, see what they post, what performs, and get content ideas backed by real engagement data. Cross-host plugin for Claude Code & Codex. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect D"
+  }
+ ]
+}

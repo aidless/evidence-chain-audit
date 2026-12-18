@@ -1,0 +1,51 @@
+{
+ "id": "G085",
+ "query": "它专为 Claude Cowork 打造，且原生兼容 Claude Code。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T18:03:19+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GitHub - abhinaykrupa/cowork-to-code-bridge: Let Claude run code on your real machine — safely — from any Claude chat. Bridges Claude Cowork to Claude Code on your Mac/Linux box. One command, idempote",
+   "url": "https://github.com/abhinaykrupa/cowork-to-code-bridge",
+   "snippet": "# abhinaykrupa/cowork-to-code-bridge"
+  },
+  {
+   "title": "Get started with Claude Cowork | Claude Help Center Claude Help Center https://support.claude.com › ... › Claude Cowork",
+   "url": "https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork",
+   "snippet": "[All Collections](https://support.claude.com/en/) [Claude Cowork](https://support.claude.com/en/collections/19667525-claude-cowork) Get started with Claude Cowork"
+  },
+  {
+   "title": "Claude Cowork | Anthropic's agentic AI for knowledge work",
+   "url": "https://www.anthropic.com/product/claude-cowork",
+   "snippet": "# Claude Cowork"
+  },
+  {
+   "title": "GitHub - caiqinghua/Open-Claude-Cowork: OpenSource Claude Code Cowork lets you can use Claude Cowork with GLM4.7 or MinMax2.1. Claude Code for the rest of your work. Cowork lets you complete non-techn",
+   "url": "https://github.com/caiqinghua/open-claude-cowork",
+   "snippet": "# caiqinghua/open-claude-cowork"
+  },
+  {
+   "title": "Claude Cowork | Claude by Anthropic",
+   "url": "https://claude.com/product/cowork?fcdaa149_sort_Plus%2Bancien=asc&fcdaa149_sort_date=desc",
+   "snippet": "### Claude Cowork takes on your tasks"
+  },
+  {
+   "title": "Claude Cowork: Claude Code power for knowledge work | Claude by Anthropic",
+   "url": "https://claude.com/product/cowork?campaignId=17371625",
+   "snippet": "2. Claude Cowork"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/abhinaykrupa/cowork-to-code-bridge",
+   "status": 200,
+   "text": "GitHub - abhinaykrupa/cowork-to-code-bridge: Let Claude run code on your real machine — safely — from any Claude chat. Bridges Claude Cowork to Claude Code on your Mac/Linux box. One command, idempotent, no open ports. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} abhinaykrupa cowork-to-code-bridge Repository navigation Code Issues 1 ( 1 ) Pull requests Discussions Actions Projects Security and quality Insights More items cowork-to-code-bridge Public Notifications You must be signed in to change notification settings Fork 7 ( 7 ) Star 16 ( 16 ) You must be signed in to star a repository About Let Claude run code on your real machine — safely — from any Claude chat. Bridges Claude Cowork to Claude Code on your Mac/Linux box. One command, idempotent, no open ports. github.com/abhinaykrupa/cowork-to-code-bridge#install--two-pastes-total Topics ai-agents anthropic async autogen automation bridge claude claude-code claude-cowork cli code-execution crewai developer-tools langchain linux llm-agents local-llm macos mcp mcp-server Resources Readme MIT license Code of conduct Code of conduct Contributing Contributing Security policy Security policy Activity Stars 16 stars Watchers 1 watching Forks 7 forks Report repository main Branches Tags Go to file Code O"
+  },
+  {
+   "url": "https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork",
+   "status": 200,
+   "text": "Get started with Claude Cowork | Claude Help Center Skip to main content API docs Release notes How to get support English Français Deutsch Bahasa Indonesia Italiano 日本語 한국어 Português Pусский 简体中文 Español 繁體中文 English Search ⌘ K Claude Pro, Max, and Ultra plans Team and Enterprise plans Identity management (SSO, JIT, SCIM) Claude Cowork Claude Code Claude Desktop Claude Mobile apps Claude API and Console Connectors Claude in Chrome Claude for Education Privacy and legal Safeguards Amazon Bedrock All Collections Claude Cowork Get started with Claude Cowork Get started with Claude Cowork Updated this week Copy for LLM This article explains how to use Claude Cowork , which brings Claude Code's agentic capabilities to knowledge work beyond coding. Availability Claude Cowork is available on paid plans (Pro, Max, Ultra, Team, and Enterprise): Claude Desktop for macOS, Windows, and Linux (beta) : Available on all paid plans. Download or update at claude.com/download . Web and Claude Mobile: Pro, Max, Ultra, and Team plans (in beta on Team), and Enterprise plans when an owner enables it. Claude in Chrome side panel: All paid plans. On Enterprise plans, an owner needs to enable Claude in Chrome and Cowork in the cloud. See Get started with Claude in Chrome for more information. The new Claude experience, which combines chat and Cowork, is available on Pro, Max, and Ultra plans. On Team and Enterprise plans, it's available where Chat and Cowork unified is turned on. If your message box no longer shows \"Chat\" and \"Cowork\" options, you have the new experience, and some steps in this article may look different. Learn more in Claude Cowork and chat are one Claude . On desktop, web, and mobile, chat and Cowork share one home, so you start both from the same place. Find the message box and select \"Cowork,\" then describe your task. To go back to a regular conversation, select \"Chat.\" In the Chrome side panel, opening the panel starts a Cowork session directly. What is Claude Cowork? Claude Cowork uses the same agentic architecture that powers Claude Code, with no terminal required. Instead of responding to prompts one at a time, Claude can take on complex, multi-step tasks and execute them on your behalf. With Cowork, you can describe an outcome, step away, and come back to finished work—formatted documents, organized files, synthesized research, and more. Cowork runs your sessions remotely in the cloud, so your sessions and files live with your Claude account and follow you across desktop, web, and mobile. Chat and Cowork now share one home, so handing Claude a task starts from the same message box as a conversation. With scheduled tasks, Claude can complete work for you automatically. With projects, you can organize related tasks into persistent workspaces with their own files, links, instructions, and memory. Important: Cowork has unique risks due to its agentic nature and internet access. Cowork respects your current network egress permissions. Important: Net"
+  }
+ ]
+}

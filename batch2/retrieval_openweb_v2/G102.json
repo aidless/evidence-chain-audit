@@ -1,0 +1,51 @@
+{
+ "id": "G102",
+ "query": "它免 API Key。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T18:03:35+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Free AI API Without an API Key: 2 That Need No Sign-Up (2026)",
+   "url": "https://www.aiblogly.com/how-to-use-free-ai-api-without-api-key",
+   "snippet": "[](https://aiblogly.com/) [Free AI API keys](https://aiblogly.com/how-to-get-ai-api-keys-for-free) Free AI API without a key"
+  },
+  {
+   "title": "LLM API without signup or API key (2026) | FreeLLMAPI",
+   "url": "https://freellmapi.co/free-llm-api-no-signup",
+   "snippet": "[Home](https://freellmapi.co/) / [Blog](https://freellmapi.co/blog) / LLM API without signup"
+  },
+  {
+   "title": "免费 AI 服务汇总（长期更新）：国内直连 + 海外免费层 + 无 Key 编程工具，2026-12-16 版 - NodeLoc",
+   "url": "https://www.nodeloc.com/t/122254",
+   "snippet": "[n/ai](https://nodeloc.com/n/ai) · 2 天前 · 已编辑 · 1284 次浏览"
+  },
+  {
+   "title": "免费 AI 服务汇总（长期更新）：国内直连 + 海外免费层 + 无 Key 编程工具，2026-12-14 版 - NodeLoc",
+   "url": "https://www.nodeloc.com/t/122254?view=flat",
+   "snippet": "# 免费 AI 服务汇总（长期更新）：国内直连 + 海外免费层 + 无 Key 编程工具，2026-12-14 版"
+  },
+  {
+   "title": "Free AI API Key: 13 Providers Sorted by Card or No Card - Swapnil Biswas",
+   "url": "https://swapbiswas.com/blog/free-ai-api-key/",
+   "snippet": "**The four groups, as of 10 December 2026:**"
+  },
+  {
+   "title": "Free LLM API Keys and Providers: Every Free AI API Tier (2026)",
+   "url": "https://www.aiblogly.com/how-to-get-ai-api-keys-for-free",
+   "snippet": "## Free AI APIs compared"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.aiblogly.com/how-to-use-free-ai-api-without-api-key",
+   "status": 200,
+   "text": "Free AI API Without an API Key: 2 That Need No Sign-Up (2026) Skip to content Home Rankings Leaderboards Overall leaderboard Open-source leaderboard Price vs performance API pricing index Q4 2026 By task Coding Math Image generation Video generation Models Browse All models By company Chinese AI models Trackers Context windows Knowledge cutoffs Deprecations For teams API rate limits Enterprise API privacy Pricing By vendor OpenAI Claude Gemini Grok DeepSeek Mistral AI subscriptions Inference providers By type Image generation Video generation Text-to-speech Speech-to-text Embeddings Vector databases GPU cloud Calculators Token cost calculator Token counter Agent cost Chatbot cost Self-hosting vs API Compare Models Compare two models All comparisons Tools Coding, app and automation tools Infrastructure Runners, engines and observability OpenRouter vs direct API Free AI Free API keys All free API keys Gemini OpenRouter Groq Claude OpenAI DeepSeek Is there an unlimited one? Free plans and coding Free AI plans For students Claude Max free Free courses Free AI API for coding No API key needed Claude Code with free models Kilo Code free models Run locally Run an LLM locally Hardware requirements Low-end hardware Install Ollama Install LM Studio Install llama.cpp Install AirLLM Self-host n8n Learn Read Latest AI news Guides Free courses Build with AI MCP servers MCP servers for coding MCP servers for databases Agent skills Add connectors to Claude AIblogly MCP server Reference What is an API key Resources RSS feed Home Rankings Leaderboards Overall leaderboard Open-source leaderboard Price vs performance API pricing index Q4 2026 By task Coding Math Image generation Video generation Models Browse All models By company Chinese AI models Trackers Context windows Knowledge cutoffs Deprecations For teams API rate limits Enterprise API privacy Pricing By vendor OpenAI Claude Gemini Grok DeepSeek Mistral AI subscriptions Inference providers By type Image generation Video generation Text-to-speech Speech-to-text Embeddings Vector databases GPU cloud Calculators Token cost calculator Token counter Agent cost Chatbot cost Self-hosting vs API Compare Models Compare two models All comparisons Tools Coding, app and automation tools Infrastructure Runners, engines and observability OpenRouter vs direct API Free AI Free API keys All free API keys Gemini OpenRouter Groq Claude OpenAI DeepSeek Is there an unlimited one? Free plans and coding Free AI plans For students Claude Max free Free courses Free AI API for coding No API key needed Claude Code with free models Kilo Code free models Run locally Run an LLM locally Hardware requirements Low-end hardware Install Ollama Install LM Studio Install llama.cpp Install AirLLM Self-host n8n Learn Read Latest AI news Guides Free courses Build with AI MCP servers MCP servers for coding MCP servers for databases Agent skills Add connectors to Claude AIblogly MCP server Reference What is an API key Resources RSS feed Free AI API "
+  },
+  {
+   "url": "https://freellmapi.co/free-llm-api-no-signup",
+   "status": 200,
+   "text": "LLM API without signup or API key (2026) | FreeLLMAPI FreeLLMAPI Models Pricing GitHub Go live Models Pricing GitHub Home / Blog / LLM API without signup Guide LLM API without signup A few providers let you call an LLM with no account and no API key. The limits are low, and you share capacity with other anonymous users. This page lists the anonymous options, their exact limits, and what they do with your prompts. FreeLLMAPI team 14 Dec 2026 · 6 min read Anonymous LLM APIs at a glance Checked on provider documentation Provider Anonymous limit Base URL Notes OVHcloud AI Endpoints 2 requests per minute, for each IP and each model https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 Hosted in the EU. OVHcloud says that data is not stored. Kilo Gateway 200 requests per hour, for each IP https://ai-gateway.kilo.ai/api/v1 Free models only. Some routes go to providers that log prompts. AI Horde No fixed rate. Anonymous users have the lowest queue priority. https://oai.aihorde.net/v1 Volunteers run the models. Use the key 0000000000 . Note: LLM7.io was often listed as a keyless API. On 20 November 2026, its quickstart says that the OpenAI SDK needs an API token from its dashboard. We do not list it as anonymous. OVHcloud AI Endpoints OVHcloud documents two limits. Anonymous use allows 2 requests per minute, for each IP address and each model. Use with an API key allows 400 requests per minute, for each Public Cloud project and each model. A key needs a Public Cloud project with a payment method. If you go over a limit, OVHcloud returns error 429. Anonymous request to OVHcloud curl https://oai.endpoints.kepler.ai.cloud.ovh.net/v1/chat/completions \\ -H \"Content-Type: application/json\" \\ -d '{\"model\": \"gpt-oss-120b\", \"messages\": [{\"role\": \"user\", \"content\": \"hi\"}], \"max_tokens\": 300}' OVHcloud says that the service runs in the European Union. Its documentation says that data is not stored or shared during or after model use. The product page says that your data is never used to train its models. OVHcloud models in the free catalog today Model Free on Context Free limits (best offer) Tools Vision Qwen3.8 27B OVH AI Endpoints 262K 2 req/min 2/min per IP Yes No Qwen3.6 27B OVH AI Endpoints 131K 2 req/min 2/min per IP Yes No Qwen3.5 397B OVH AI Endpoints 262K 2 req/min 2/min per IP Yes No Qwen3.5 9B OVH AI Endpoints 262K 2 req/min 2/min per IP Yes No GPT-OSS 120B OVH AI Endpoints 131K 2 req/min 2/min per IP Yes No GPT-OSS 20B OVH AI Endpoints 131K 2 req/min 2/min per IP Yes No Llama 3.3 70B OVH AI Endpoints 131K 2 req/min 2/min per IP Yes No Mistral Small 3.2 24B OVH AI Endpoints 131K 2 req/min 2/min per IP Yes No Showing 8 of 15 matching free models. See all models . Live data from the FreeLLMAPI catalog (version 2026.12.13.8ac8ac, checked 13 December 2026). Free limits change often. The catalog is checked every day. Kilo Gateway Kilo Gateway allows calls to free models without authentication. Free model ids contain :free . Kilo identifies anonymous requests by IP "
+  }
+ ]
+}

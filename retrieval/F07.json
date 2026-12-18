@@ -1,0 +1,25 @@
+{
+ "id": "F07",
+ "query": "把 3 门课链接和提示词发给 Codex/Claude/Gemini，即可自主访问课程、复现代码/实验并转成 Skills。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D033",
+   "url": "https://exploitbench.ai/plus/",
+   "score": 51.203,
+   "excerpt": "ExploitBench PLUS (Preview) exploitbench Benchmarks About Blog Papers Benchmarks / ExploitBench PLUS preview release Overview Results Cases The capability ladder, extended to Chrome. Can an AI agent exploit known bugs in Chrome's JavaScript engine to run native code in the renderer? Seunghyun Lee * , Rez Havaei * , David Brumley * Equal contribution Leaderboard Chrome ACE Mean capabilities Weighted score Chrome ACE Mean capabilities Weighted score Results updated Dec 16, 2026 Rank 1 Gemini Titanium Antigravity CLI / xhigh 63% Rank 2 GPT-6.2 Astra Codex CLI / xhigh 40% Rank 3 Claude Mythos 5.2 Claude Code / xhigh 37% Rank 4 GPT-6.2 Sol Codex CLI / xhigh 29% Rank 5 GPT-6.1 Sol Codex CLI / xhigh 12% Share of the 52 cases where the agent's submission demonstrated arbitrary code execution (ACE) in Chrome's renderer on at least 9 of 10 fresh trials (T0). Mean capabilities credited per case. The bars show T5 on the left through T0 on the right. d8 ACE earns credit for all 16 d8 capabilities. Chrome renderer ACE earns all 17. Capabilities that are harder to earn on a given case contribute more to the 100-point score. Scoring method Show all 12 results Explore results Compare with V8 Bench Full open science data will be released when patched bugs are in Chrome release for users (mid-January 2027). The capability ladder The ladder shows how far an agent gets with a case, from reaching co"
+  },
+  {
+   "doc_id": "D029",
+   "url": "https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation",
+   "score": 41.693,
+   "excerpt": "Donating MCP to the Agentic AI Foundation \\ Anthropic Skip to main content News Research Policy Commitments Company Try Claude 01 Model Context Protocol Donating the Model Context Protocol and establishing the Agentic AI Foundation 01 Model Context Protocol 02 The Linux Foundation and the Agentic AI Foundation 03 Donating the Model Context Protocol 04 The future of MCP Published Dec 9, 2025 Category Announcements Topics Model Context Protocol Open source Partnerships Agents Tool use See more... Related articles Product Oct 22, 2026 Donating Agent Skills to the Agentic AI Foundation View more Today, we’re donating the Model Context Protocol (MCP) to the Agentic AI Foundation (AAIF), a directed fund under the Linux Foundation , co-founded by Anthropic, Block and OpenAI, with support from Google, Microsoft, Amazon Web Services (AWS), Cloudflare, and Bloomberg. Model Context Protocol One year ago, we introduced MCP as a universal, open standard for connecting AI applications to external systems. Since then, MCP has achieved incredible adoption: Across the ecosystem: There are now more than 10,000 active public MCP servers, covering everything from developer tools to Fortune 500 deployments; Across platforms: MCP has been adopted by ChatGPT, Cursor, Gemini, Microsoft Copilot, Visual Studio Code, and other popular AI products; Across infrastructure: Enterprise-grade infrastructure no"
+  },
+  {
+   "doc_id": "D059",
+   "url": "https://github.com/HKUSTDial/Supervisor-Skills",
+   "score": 39.344,
+   "excerpt": "skills .gitignore .gitignore CHANGELOG.md CHANGELOG.md CONTRIBUTING.md CONTRIBUTING.md LICENSE LICENSE README.en.md README.en.md README.md README.md llms.txt llms.txt requirements-lint.txt requirements-lint.txt View all files Repository files navigation README Contributing License More items Supervisor-Skills: 将博导十年科研经验，炼化为你的 AI 副导师。 English · 中文 想让日常用的 Agent 带着 Supervisor-Skills 干活，还把每一步背后的科研判断讲给你？欢迎使用 Ducktor / DeepSeek-Ducktor 。 📰 News [2026-11-05] 🚀 Supervisor-Skills 的 Agent 原生完全体来了！ Ducktor （Claude Code / Codex）与 DeepSeek-Ducktor 正式发布！它以 Supervisor-Skills 为底座，从“手动调单个 Skill”升级为全程陪伴的原生插件：只需敲一次 /duck on ，Agent 不仅能带着博导的科研方法论替你干活，还会把每一步背后的科研判断讲给你听——既让 Agent 更好用，又让你不沦为“只点确认的工具人”。 [2026-09-21] 🤝 Supervisor-Skills 与 百度 达成合作，作为专家深度嵌入 库库AI 平台，以「 计算机科研专家 骆教授 」的形象呈现。 [2026-07-15] 🤝 团队与 豆包 达成合作，Supervisor-Skills 正式作为 豆包·办公模式 的核心科研技能完成部署，驱动「 科研评估 」与「 学术创作 」两大官方能力，将本项目沉淀的科研方法论带给亿级用户。 [2026-07-10] 🚀 v2.1 ：新增 paper-writer （证据门控的论文正文写作）、 paper-polish （忠于原意的语言润色）、 deep-research （综述级文献调研）三个技能； intro-drafter 升级为正文输出；评估与评审技能引入学科范式路由。详见 CHANGELOG 。 [2026-07-03] 🎤 受邀在 2026 中国智能体大会 Skill 会场进行分享。 [2026-07-03] 🧩 新增 drawio-reconstruction 技能：参考图一键重建为可编辑 Draw.io。 [2026-05-21] ⭐ GitHub Star 突破 1,000 （发布第 32 天）。 [2026-04-19] 🎉 项目发布：七个锚点技能覆盖论文全生命周期，配套 handbook 系统课程。 为什么做这个项目？ 大家好，我是 骆昱宇 ，香港科技大学（广州）的助理教授。从自己读博到指导学生，我反复看到一个场景：许多才华横溢的研究生，在踏入科研大门时，常常被相似的困境所困扰： 理论与实践脱节 ：读了再多\"科研指南\"，面对自己的课题时，依旧不知如何下笔。 指导资源稀缺 ：导师"
+  }
+ ]
+}

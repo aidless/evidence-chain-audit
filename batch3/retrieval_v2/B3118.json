@@ -1,0 +1,25 @@
+{
+ "id": "B3118",
+ "query": "论文（抓取到的对应页）是 arXiv:2502.12187《Hallucinations are inevitable but can be made statistically negligible》，作者为 Atsushi Suzuki、Yulan He、Feng Tian、",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D047",
+   "url": "https://arxiv.org/html/2502.12187",
+   "score": 478.982,
+   "excerpt": " GitHub Submit in GitHub Why HTML? Report Issue Back to Abstract Download PDF Contents Reading mode Colour theme Abstract 1 Introduction 1.1 Related work 1.2 Notation 2 Preliminaries 3 Innate computability limitation of LMs 4 Hallucinations can be made statistically negligible 5 Paradox and solution: infinite input instances causing hallucinations but with arbitrarily small probability 5.1 Why can those seemingly contradicting results coexist? 5.2 Infinite set, but with arbitrarily small probability. Which matters in practice? 6 Conclusion acknowledgments-disclosure-of-funding A Proof and optimality of Theorem A.1 Proof strategy for Definition A.2 The input length CDF lower bound is necessary for uniform statistical negligibility A.3 Discussion on training data size B Regarding the proof of Theorem B.1 Proof of Theorem B.2 Motivation of avoiding depending on the axiom of choice (AC) B.3 The dependency of the previous work’s proof on the AC and how we avoided it B.4 Other parts of this paper and the AC C Proof of Proposition D Proof strategy for LM limitations and no-free-lunch-theorem References License: arXiv.org perpetual non-exclusive license arXiv:2502.12187v3 [cs.CL] 15 May 2026 Atsushi Suzuki, Yulan He, Feng Tian, and Zhongyuan Wang Hallucinations are inevitable but can be made statistically negligible. Atsushi Suzuki suzuki@hku.hk Affiliation: Department of Mathematics A"
+  },
+  {
+   "doc_id": "D051",
+   "url": "https://scottaaronson.blog/?p=10496",
+   "score": 56.917,
+   "excerpt": "rrified by all these bombshells, and motivated by them to get involved in AI safety research? If so, you might want to attend a Berkeley Simons Laufer Winter School on Mechanistic Interpretation in Neural Nets , February 16-19. Or you might want to read How Scientists Can Work on AI Safety . Thanks to my friend Mike Winer for the heads-ups.] Hopefully this time no one will scream at me for “irresponsible rumor-mongering.” While I’d already heard the news from colleagues yesterday afternoon, I waited until today, when it was already on Hacker News and other public forums, to blog about it, and I won’t say anything here that you couldn’t find elsewhere (although, given the implications, the news still seems to have gotten astonishingly little attention). Kaiyi Zhang , a postdoc in theoretical computer science at Tsinghua University, used the new GPT 6.3 Astra to look for better classical algorithms for calculating discrete logarithms, including over elliptic curve groups such as the ones used by Bitcoin. At some point, OpenAI banned his account, in line with the apparent new policy of blocking the use of frontier AIs for cryptanalytic research. But it didn’t do so before Kaiyi/GPT apparently made some major new discoveries of cryptanalytic significance, likely comprising part (though perhaps only part) of what the frontier labs and intelligence agencies have known about but withh"
+  },
+  {
+   "doc_id": "D052",
+   "url": "https://bitcoinmagazine.com/news/ai-built-paper-claims-new-method-bitcoin",
+   "score": 49.037,
+   "excerpt": "rd’s rho, takes about 2^128 steps on a 256-bit curve. Plugging 256 bits into L[1/2] with the constant 3.464 gives a leading term of about 2^151, more work than 2^128. Zhang made the same comparison in an article on his website , writing that the formula gives a rough estimate of 2^151 operations for an attack on a 256-bit curve, and that at that size the algorithm does not beat Pollard’s rho at “about 2^128 operations.” The leading term leaves out smaller factors that the notation hides. Blockstream researcher Tim Ruffing wrote on X that the proof’s own bounds at 256 bits give “time above 2^2000 and memory above 2^1400,” and that the best attack on 256-bit curves remains Pollard’s rho at 2^128. Cryptographer Paul Miller wrote that he had checked the Lean proof and that it “seems real.” He added that a property of secp256k1 called the GLV endomorphism could lower the constant to the square root of 6. Reactions from Bitcoin developers Bitcoin developer Matt Corallo wrote on X on Tuesday evening that the result is not a direct concern, since “it takes more work than the existing best-known attack against 256-bit ECDLP,” but called it a substantial “theoretical chink in the armor of elliptic curve cryptography.” Corallo wrote that a reduction in algorithmic complexity of this kind can be “a first pass at much worse attacks.” He added that there is “no reason to think this is relate"
+  }
+ ]
+}

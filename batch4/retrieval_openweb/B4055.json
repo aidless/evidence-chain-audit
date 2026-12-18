@@ -1,0 +1,51 @@
+{
+ "id": "B4055",
+ "query": "宣称「彻底解决 JEPA、LLM 走错了路」的是一位浙江大学计算机学院一年级博士生（孙俊涵）。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-18T09:34:33+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "浙大博士生孙俊涵号称已“彻底解决 JEPA”引爆 AI 圈：豪言多模态时代正在到来，杨立昆也来围观 - IT之家",
+   "url": "https://www.ithome.com/1/042/206.htm",
+   "snippet": "# 浙大博士生孙俊涵号称已“彻底解决 JEPA”引爆 AI 圈：豪言多模态时代正在到来，杨立昆也来围观"
+  },
+  {
+   "title": "“Completely Solved JEPA” Viral Claim: Fact-Check, Advisor Statements & Sources — JEPA.fyi",
+   "url": "https://jepa.fyi/pulse/solved-jepa-tracker/",
+   "snippet": "Live Fact-Check · Dec 2026 Updated 2026-12-16 · 6 min read"
+  },
+  {
+   "title": "「彻底解决JEPA」刷屏 24 小时后：流量引爆还是中国 AI 的 GPT 时刻？ | 雷峰网",
+   "url": "https://m.leiphone.com/category/ai/zQAjSeeo6gglippn.html",
+   "snippet": "此为临时链接，仅用于文章预览，将在 时失效"
+  },
+  {
+   "title": "浙大博士生孙俊涵号称已“彻底解决 JEPA”引爆 AI 圈：豪言多模态时代正在到来，杨立昆也来围观 - IT之家",
+   "url": "https://m.ithome.com/html/1042206.htm",
+   "snippet": "# 浙大博士生孙俊涵号称已“彻底解决 JEPA”引爆 AI 圈：豪言多模态时代正在到来，杨立昆也来围观"
+  },
+  {
+   "title": "杨立昆称对JEPA进展拭目以待 浙大博士自称彻底解决JEPA 【浙大_凤凰网",
+   "url": "https://news.ifeng.com/c/8yuTP61xTYi",
+   "snippet": "杨立昆称对JEPA进展拭目以待 浙大博士自称彻底解决JEPA 【浙大"
+  },
+  {
+   "title": "浙大博士生称“彻底解决JEPA”，杨立昆围观，真突破还是半场开香槟？",
+   "url": "http://m.cyol.com/gb/keji/articles/2026-12/17/content_enM7wKIBa2.html",
+   "snippet": "# 浙大博士生称“彻底解决JEPA”，杨立昆围观，真突破还是半场开香槟？"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.ithome.com/1/042/206.htm",
+   "status": 200,
+   "text": "浙大博士生孙俊涵号称已“彻底解决 JEPA”引爆 AI 圈：豪言多模态时代正在到来，杨立昆也来围观 - IT之家 首页 IT圈 最会买 设置 日夜间 随系统 浅色 深色 主题色 黑色 投稿 订阅 RSS订阅 收藏IT之家 软媒应用 App客户端 要知App 软媒魔方 业界 手机 电脑 测评 视频 AI 苹果 iPhone 鸿蒙 软件 智车 数码 学院 游戏 直播 5G 微软 Win10 Win11 专题 搜索 首页 > IT资讯 > 业界 浙大博士生孙俊涵号称已“彻底解决 JEPA”引爆 AI 圈：豪言多模态时代正在到来，杨立昆也来围观 2026/12/15 16:34:51 来源： IT之家 作者： 汪淼 责编： 汪淼 评论： 感谢IT之家网友 刺客 、 阵雨 的线索投递！ IT之家 12 月 15 日消息，浙江大学计算机科学与技术学院一年级博士生孙俊涵于 12 月 13 日晚在 X 平台发帖， 宣称他已经彻底解决了 JEPA （IT之家注：联合嵌入预测架构），并表示“一个新的时代 —— 多模态时代 —— 正在到来”。 消息发布后迅速引发了行业热议， 孙俊涵表示会将相关研究成果开源 ，但截至IT之家发文，孙俊涵还没有公布后续消息。 消息公布后， AI 研究者、图灵奖得主杨立昆（Yann LeCun） 现身评论区，发了一个围观的表情。 值得一提的是， JEPA（联合嵌入预测架构）正是杨立昆提出的 AI 架构 ，其核心思想是在抽象的表征空间中预测未来或缺失的信息，而非重建原始像素或细节。比如看到杯子被推下了桌子，JEPA 架构的 AI 只会关注“杯子要掉下去了”这一个关键信息，更类似人脑的思考方式。 杨立昆曾在 Meta 担任首席人工智能科学家， 当时就主导推出了 I-JEPA、V-JEPA 架构 ，分别可以预测图片和视频中的下一步。 从个人介绍页面来看，孙俊涵确实是进行相关研究工作的。“我的研究将预测表征、世界模型与具身控制联系起来。我感兴趣的是，学习到的模型如何将视觉目标转化为高效且富有目的性的行动。” 目前尚不清楚孙俊涵所说的“ 彻底解决 JEPA ”是进行到了哪一步，我们让子弹再飞一会儿。 投诉水文 我要纠错 下载IT之家APP，签到赚金币兑豪礼 相关文章 关键词： AI ， JEPA ， 浙大 ， 孙俊涵 ， 杨立昆 SK 海力士提出 STCO 框架：带来最高 15% 存储 I/O 速度提升，AI 辅助设计可缩短 35% 流程时间 第三方厂商竟真做出了“iPod 手机”设计：Lagenio Lumi 1 AI“数字排毒”手机亮相 Unsloth 成功量化 DeepSeek V4.1-Flash-1214 模型：64GB 内存以上配置可部署 日本企业票选 2026 年度汉字：变、耐、高、忍，凸显 AI 改变工作方式、经营环境严峻 Cloudflare CEO 普林斯：AI 持续暴露安全漏洞，银行每天都面临“千年虫”危机 海光深算四号（DCU-4G）加速器正式发布，搭载 7.2TB/s 288GB 显存 软媒旗下网站： IT之家 最会买 - 返利返现优惠券 iPhone之家 Win7之家 Win10之家 Win11之家 软媒旗下软件： 软媒手机APP应用 魔方 最会买 要知 关于IT之家 | 联系我们 | 加入软媒 | WAP版 | 网站地图 | Archiver IT之家，软媒旗下科技门户网站 - 爱科技，爱这里。 Copyright © RuanMei.com , All Rights Reserved. 青岛软媒网络科技有限公司 版权所有"
+  },
+  {
+   "url": "https://jepa.fyi/pulse/solved-jepa-tracker/",
+   "status": 200,
+   "text": "Did Junhan Sun Solve JEPA? Code and Replication Status — JEPA.fyi jepa .fyi What is JEPA Models Compare Collapse Lab Build Timeline JEPA News llms.txt What is JEPA Models Compare Collapse Lab Build Timeline JEPA News Home / JEPA News / Solved JEPA Tracker Live Fact-Check · Dec 2026 Updated 2026-12-17 · 6 min read Copy for LLM Did Junhan Sun Solve JEPA? Code and Replication Status We found no public paper, code or weights tied to Junhan Sun’s December 13 claim. INTACT and SADL predate the announcement. Two independent robotics projects have published separate results. Status · Unverified Checked Dec 17, 2026 Original Claim Post (@DavidSunok47) ↗ Yann LeCun Reply (@ylecun) ↗ Author Homepage ↗ Viral Claim (Dec 13, 2026) “I've completely solved JEPA. A new era—the multimodal era—is coming. I will open-source it.” Author & Advisors Junhan Sun ( @DavidSunok47 , ZJU PhD) · Advised by Prof. Guofeng Zhang (ZJU) & Prof. Hao Zhao (Tsinghua AIR) Paper ↗ No matching preprint Checked Dec 17, 2026 Code ↗ No matching release Checked Dec 17, 2026 Weights ↗ Only earlier SADL listed Checked Dec 17, 2026 Latest evidence We checked Sun’s website and the public repositories of Sun and ZJU 3DV . The latest addition here is a Roll-JEPA guide with a CPU check and LIBERO analysis . Its authors identify themselves as a Tianjin University team. Which JEPA project did you find? Junhan Sun’s original announcement The December 13 post promises an open release. It gives no task definition or test protocol. We would need an author-linked artifact and a reproducible test before we could assess the claim. INTACT and SADL Earlier work on intent-to-action learning and representation collapse. The SADL checkpoints belong to that project. open_solved_jepa An independent simulation. Its reversal metric asks whether a simulated gripper follows pairs of opposing instructions. See the 64-trial breakdown . Roll-JEPA A separate policy trained across 40 LIBERO tasks. Its 96.7% measures task completion in simulation. The two projects count different outcomes, so ranking them by percentage would be misleading. Follow JEPA news for dated changes or choose a public JEPA repository to try today. What does the 75% reversal score measure? December 17 update. Ask a simulated gripper to raise a block, reset the scene, then ask it to lower the block. In the published results for the centered linear head, the two movements pointed more than 90° apart in 16 of 16 trials. Both movements matched their requested directions in 0 of 16 . Moving left and right would pass the first test even if both commands asked for vertical motion. The scoring code compares each 14-step gripper displacement with its target direction. Both cosine scores must exceed 0.35. The reported 75% averages four command pairs with 16 trials each. The linear head passed 16 open/close, 16 push/pull, 11 pick/put and 5 slide left/right trials (48/64). The authors report raise/lower separately as a boundary test. The bilinear head also scor"
+  }
+ ]
+}

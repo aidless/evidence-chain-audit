@@ -1,0 +1,25 @@
+{
+ "id": "G017",
+ "query": "tokenizers v1.0.0 比 0.23 快 50 倍。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D004",
+   "url": "https://huggingface.co/blog/tokenizers-v1-release",
+   "score": 105.784,
+   "excerpt": " 7. Multi-threading model Other under-the-hood optimizations Wrapping up Appendix: reproducing the numbers Throughput (figures 1 and 3) Parity check This post looks best in dark mode: switch the theme at the bottom of the page. Three months after the first release candidate, we're excited to announce we have released version 1.0.0 of the tokenizers library: up to 50× faster than 0.23 , with the same token ids in 99.99% of encodes. Our pledge: making huggingface tokenizers the open reference for tokenization, fast enough for production and most flexible for research. We are committed to pushing the boundaries of performance for both inference and training of tokenizers. This release is the materialization of a year of innovation and improvement in the tokenization ecosystem, done in the open alongside the projects that empowered the field. Quick start Get started in Python , Rust or JavaScript . Upgrading from 0.x? See the migration guide . Faster: a year of improving tokenizers performance 2026 has seen an epic push towards making open-source tokenizers fast and efficient. Inspired by each other, the whole ecosystem got better and faster. Figure 1: Single-thread encode throughput of each library's releases, by release date. Code and command , results . With the v1.0.0 release, huggingface tokenizers got up to 50x faster than the previous stable release (0.23). Dive into the det"
+  },
+  {
+   "doc_id": "D005",
+   "url": "https://huggingface.co/blog/tokenizers-v1",
+   "score": 28.748,
+   "excerpt": "rence Endpoints Storage Buckets Log In Sign Up Back to Articles a]:hidden\"> tokenizers v1: encode, decode and scaling, measured Published September 21, 2026 Update on GitHub Upvote 101 +95 Arthur Zucker ArthurZ Follow Simon Brandeis sbrandeis Follow Luc Georges mcpotato Follow Lysandre lysandre Follow :last-child]:mb-0\"> Results What V1 Is The Split: Bitstreams Instead Of A Regex The Word Cache The Merge Loop Method What This Adds Up To Getting It Progress Towards V1 Release Candidate: Implemented 1.0.0 After 1.0.0 The tokenizer has not historically been the bottleneck within ML workflows. Compute-wise, tokenization is light compared to the heavy modeling happening in the rest of the pipeline. Yet, in some cases, it has rapidly become key to accelerating (or slowing down) your machine learning work. As models become faster and workloads scale, that balance begins to shift. Training on massive datasets, serving many concurrent requests, or repeatedly processing long inputs can put enough pressure on the tokenizer that it starves the model of data. This is why we have chosen to heavily focus on performance for the upcoming version 1 of tokenizers. Tokenization should be light and should scale with your workflow. Your GPUs should never sit idle waiting for the CPU to complete its tokenization. In this article, we look at what makes v1 faster than v0.23, often by tens of times. Thi"
+  },
+  {
+   "doc_id": "D002",
+   "url": "https://github.com/wasserth/TotalSegmentator",
+   "score": 9.133,
+   "excerpt": "on >= 3.10 PyTorch >= 2.0.0 Optionally: if you use the option --preview you have to install fury ( pip install fury ). FURY <2 additionally requires xvfb ( apt-get install xvfb ). Install Totalsegmentator pip install TotalSegmentator Usage For CT images: TotalSegmentator -i ct.nii.gz -o segmentations For MR images: TotalSegmentator -i mri.nii.gz -o segmentations --task total_mr Note: A Nifti file or a folder (or zip file) with all DICOM slices of one patient is allowed as input. Note: If you run on CPU use the option --fast (uses lower resolution) or --roi_subset to greatly improve runtime. If you run on a M-series Mac use --device mps for great speedup. Note: This is not a medical device and is not intended for clinical usage. However, it is part of several FDA-approved products, where it has been certified as a component of the overall system. Subtasks Next to the default task ( total ) there are more subtasks with more classes. If the taskname ends with _mr it works for MR images, otherwise for CT images. Openly available for any usage (Apache-2.0 license): total : default task containing 117 main classes (see here for a list of classes; see here for more details) total_mr : default task containing 50 main classes on MR images (see here for a list of classes) lung_vessels : lung_arteries, lung_veins, lung_airways, lung_airways_wall (partly based on paper , also cite paper ) "
+  }
+ ]
+}

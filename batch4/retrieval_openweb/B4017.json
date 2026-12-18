@@ -1,0 +1,46 @@
+{
+ "id": "B4017",
+ "query": "该报告榜单来自 @FinanceYF5 团队。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-18T09:32:04+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "11月Agent基建下载榜：707家公司36.8亿次(2026-12-14)· AGI Hunt",
+   "url": "https://agihunt.info/e/1a2736d7b2bb028178077e0f5c2",
+   "snippet": "# 11月Agent基建下载榜：707家公司36.8亿次"
+  },
+  {
+   "title": "幻灯片 1",
+   "url": "https://fuyuzhe-oss.oss-cn-hongkong.aliyuncs.com/img//34121f7cf211f17c8e4a0cee4218918ca9eac304.pdf",
+   "snippet": "### 领项目加财神微信：18019916"
+  },
+  {
+   "title": "2026 年YC 新晋独角兽名单，数据截至10 月",
+   "url": "https://x.com/FinanceYF5/status/2119683832198971728",
+   "snippet": "2026 年YC 新晋独角兽名单，数据截至10 月"
+  },
+  {
+   "title": "a16z's 7th Consumer AI Top 100 Adds Revenue… · AGI Hunt",
+   "url": "https://agihunt.info/en/e/1a10ca218e79ead5d0a46e3ca83",
+   "snippet": "# a16z's 7th Consumer AI Top 100 Adds First Revenue Ranking, Revealing Extreme Paid-User Concentration"
+  },
+  {
+   "title": "AI Will on X: \"2/ 另有18 家各获1 票： Biography、Chai ...",
+   "url": "https://x.com/FinanceYF5/status/2111608237950914696",
+   "snippet": "AI Will on X: \"2/ 另有18 家各获1 票： Biography、Chai ..."
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://agihunt.info/e/1a2736d7b2bb028178077e0f5c2",
+   "status": 200,
+   "text": "11月Agent基建下载榜：Supabase 3亿次登顶· AGI Hunt 11月Agent基建下载榜：Supabase 3亿次登顶 TL;DR：FinanceYF5 发布 Will's Agent Infra Data（2026 年 11 月）系列报告，基于 npm + PyPI 官方 30 天下载数据（11 月 7 日–12 月 4 日，对比前 28 天）对 Agent 基础设施生态做全景统计：707 家公司、27 个赛道，30 天总下载量 36.8 亿次，环比增长 11%。Supabase 以 3 亿次下载（+26%）超越 Hugging Face（2.89 亿次）登顶，其净增 6240 万为全生态最大增量；Mistral Vibe 下载量腰斩为最大跌幅。 已确认 整体：707 家公司、27 个赛道，30 天总下载 36.8 亿次，环比 +11% 榜首更替：Supabase 3 亿次（+26%）超越 Hugging Face（2.89 亿次）成为第一；Supabase 净增 6240 万为最大净增长 框架与编码：Vercel AI SDK 以 1.85 亿次登顶框架赛道；Codex 1.1 亿次领跑编码赛道 模型中心：Hugging Face 2.89 亿次称霸模型中心赛道；Better Auth 达 8100 万 邮件与消息：Resend 以 8380 万次居邮件赛道第一；AG-UI 暴涨 57% 向量库：Qdrant 以 1970 万次下载居首 数据口径：npm + PyPI 官方 30 天下载数据，统计窗口为 11 月 7 日–12 月 4 日，与前 28 天对比 为什么重要 该系列以官方下载量这一可验证指标刻画 Agent 基建生态的真实使用分布与增长动能，为开发者选型和投资判断提供了相对硬性的参考：Supabase 登顶显示数据库/后端即服务在 Agent 栈中的地位上升，Vercel AI SDK、Resend、Qdrant 等各赛道头部集中度也由此可量化。AG-UI 暴涨 57%、Mistral Vibe 腰斩等剧烈变动则揭示了生态内快速洗牌的迹象。 2026-12-14 ~ 2026-12-14 · 7 条相关 一手来源 11月Agent基建下载榜:707家公司36.8亿次,Supabase登顶 — FinanceYF5 · 2026-12-14 15:11 北京时间 Agent 基建月度下载量:3.68 亿次增 11%,Supabase 超越 Hugging Face 登顶 — FinanceYF5 · 2026-12-14 15:08 北京时间 Agent 基建榜:Vercel AI SDK 1.85亿登顶框架,Codex 1.1亿领跑编码 — FinanceYF5 · 2026-12-14 15:12 北京时间 【源头】 Agent 基建月度下载量:3.68 亿次增 11%,Supabase 超越 Hugging Face 登顶 — FinanceYF5 · 2026-12-14 Agent 基建涨跌榜:Supabase 净增 6240万,Mistral Vibe 腰斩 — FinanceYF5 · 2026-12-14 【源头】 Agent 基建榜:Vercel AI SDK 1.85亿登顶框架,Codex 1.1亿领跑编码 — FinanceYF5 · 2026-12-14 Agent 基建榜:HF 2.89亿下载称霸模型中心,Better Auth 8100万 — FinanceYF5 · 2026-12-14 Agent 基建榜:Resend 8380万居邮件赛道第一,AG-UI 暴涨 57% — FinanceYF5 · 2026-12-14 Agent 基础设施榜:Qdrant 1970万下载居向量库之首 — FinanceYF5 · 2026-12-14 另有 1 条近重复转述: FinanceYF5"
+  },
+  {
+   "url": "https://fuyuzhe-oss.oss-cn-hongkong.aliyuncs.com/img//34121f7cf211f17c8e4a0cee4218918ca9eac304.pdf",
+   "status": 200,
+   "text": "%PDF-1.7 % % 6932 0 obj > endobj 6933 0 obj ] /Root 6934 0 R /Info 1899 0 R /XRef (stream) /Size 6968 /Prev 24463353 >> stream x\u0015˱\u000e`\u0014@{ۈ\u000e\u00129ر1JE\"шJH @\u000e\u00061X\u00177\"\u0019\u0012q\bd 1ڇb\b\u0001*\bhԾ\u0018_ܠ}!\u001a/3(z\u0007 endstream endobj 6934 0 obj >/Metadata 1900 0 R/Outlines 1720 0 R/Pages 1717 0 R/StructTreeRoot 1917 0 R/Type/Catalog/ViewerPreferences 6935 0 R>> endobj 6935 0 obj > endobj 6936 0 obj > stream xY X\u0019r%$\\\u0012.&B\u0002\u0001\u0003\u0014*$\u0006\u001a\u0001X \u0004\u0014\\\u0002t>hD\u0010\u00157\u0012^ :ցQ\u0016&|l\u0010uZ\u0007}:g\u001bj\u0000umNr];\u0003\u0000\u0000j\u000e/bL\u0007;46\u0002Cp|\u0017dn \u0001\u001b}E U\u0000r!l_\u0010`\u0017\u0011QH\b\u0018M0|WH\u0004 jV7r\u0014\u0019N*Եfֶ}!\u0007RmS fp~E\u0003Kzp\"]Y\u0011\u0012j?1\\#_Dr]\u0018ctgVUz ĦT\u0017W\u0019mz9zM`o\u0003.4 qԮ rhd2ڿ\u0015H P[X\u00131v]Ǎ`;W\bɆ5\u0010d~JR֑=?>9-\u001ȃ\b}^ E!\u0017A\u0015p W\u00192M\u0017\u0007&.AX(=baG>Qi7ePY-\u0012FxP{=Rq\u0014\u001b|\u0019kL|gME!3oJ3o sw\u0002\\xwHus'eaöZrK7ā]E~j>j\u000f4GL\u000e\u0006V3\u0005y \u0017\u00136[> 纊9ckʘ'Ec u f}~\u0018\u0012\u0016UdK\u0005M,2]ᴷtJg H |/hH.C!\u0010\u0005\u0010ݒd\\M\u00177\u0013T(!{}\u0015b{\u0014\"g\u001a\u00111S D{Y#2(P\u0004jUbՙw~={K8J Qx;iD\u0015 1*\u001bsrbu݄;و( }GlyCGJؙ܄l4՚\bGբLW [ )Q\u0013UE>\u0004m\u0005Ϛ #ږP.8\\DVb g T\u0015٨AU?@\u000fn3)?vk\u0010 ܛ\u0012Aw#yp \"s\u001b\u000eGc)9;%Eʳ\u0005VNPjF;@UbuoK84鮨HC\u0007 ĺT_سFurW]j,1[TM 7\u0003\u001aR\u0011\u000eup?[x\u0007\u0001 1\u001a7fZBzs&`y isra\u0001 b _9Db,dj jW\u0003 cI-8{ΕS܀Vw5%W}ǽDA!/b \u0010qi\u0014+vČӯQ9B׵PW\u001b9\u0005N08JP\u0016'F\u0002 \u0004\u0001\u0003؅\u0019} @\u001b t@WA)_ 1$ .C\u0004E` \u0016r\u0000&\u00077~I$r\\$ARA3D3%\u0000\u0010\u0005 N|\u000ePq-?HMԡ!\u0007`\u0003ڙd q+܌*ӸeZ`H\u0005\u0001y@\u0003] E\u0000Wq?\u00061\u0004\u0000y\u000e >/ExtGState >>>/Annots[6944 0 R 6945 0 R]/Group >>> endobj 6938 0 obj [6946 0 R] endobj 6939 0 obj >/Font >>>/Length 174>>stream x 0 y W\u001bgį\u0005OIZa] endstream endobj 6940 0 obj >>>/Length 122/Resources >/Font >>>/BBox[0 0 248 42.6870002746582]/Matrix[1 0 0 1 0 0]/Name/Fm1>>stream xm1 \u00021\u0010F~N1\u00170L2\bf7Bz\u001bQ\u0017n+X=xGoE\u0000H5/Mx\u0006AH ACrX 6ӬUIVEf\"KHs\u0011{Ƥ\u0017! endstream endobj 6941 0 obj > endobj 6942 0 obj > endobj 6943 0 obj > endobj 6944 0 obj >/C[1 0 0]/CreationDate(D:20240229221413+08'00')/F 4/IT/Stamp/M(D:20240229221442+08'00')/Name/image.08000000/NM(aebe9ad6-14ee-4c81-aba0c548e7815841)/P 6937 0 R/Rect[492.990906 0 780.313293 510.795349]/Subj(\\376\\377V\\376z\\340)/Subtype/Stamp/T(Administrator)/Type/Annot>> endobj 6945 0 obj >/C[1 0 0]/CreationDate(D:20240229221428+08'00')/F 4/IT/Stamp/M(D:20240229221433+08'00')/Name/image.08000002/NM(586e64fb-43b9-442a-a55ed4c4dbbf4737)/P 6937 0 R/Rect[113.985626 18 488.985626 540]/Subj(\\376\\377V\\376z\\340)/Subtype/Stamp/T(Administrator)/Type/Annot>> endobj 6946 0 obj >stream xePKO0 W\bHy8ND& 8!6sZRA\u0006B`KlldN-9TP$:;2`Urgg|Bg/bLmkRj׻--Qw{\u0003Ն;2|7PgڿǩVOi>MÇvǴtQm0ׇ^\u0000b\u0019\u0007a\u0012\u0015\"X :ߘg ]&ߥe^\u001b\"E\bk M\u0019] h+\u001b h ~8}\u0002U endstream endobj 6947 0 obj >stream x O,I-M,\u000eN-)K/{ںɞO3ŖEϗ{||\u001b\u0012T[̌L%* PIA9?'HV@LI! h\u0012H\u0018lAbrfIBYbNi*H9fs\"}L\u0003\u0000D` endstream endobj 6948 0 obj >>>/Subtype/Form/Type/XObject>>stream x+240P\u0000ACK#\b#9K3@%+ \u0000n~\u0006 endstream endobj 6949 0 obj >>>/Subtype/Form/Type/XObject>>stream x+267U0\u0000BS##0˥k\u0015\u0005\u0000b\u0006[ endstream endobj 6950 0 obj >stream x\u0007|dW\u000fǣư,%\u0019ۄ\u0005\u0016}v\u0001'\u0016%;\u0003]3\u0004{flrp '\u001b c6N G#ir9jT9^oD+̯\"4R{=Tկ \u0019\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+  }
+ ]
+}

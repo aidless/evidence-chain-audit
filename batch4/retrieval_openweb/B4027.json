@@ -1,0 +1,51 @@
+{
+ "id": "B4027",
+ "query": "一名 Anthropic 员工花费超过 1000 美元，在地下室囤积了食物、饮用水和医疗物资。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-18T09:32:39+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "AI开发者囤积废弃矿坑与枪支，为“末日”做准备",
+   "url": "https://news.jkn.co.kr/editions/chinese/post/1167221",
+   "snippet": "# AI开发者囤积废弃矿坑与枪支，为“末日”做准备"
+  },
+  {
+   "title": "\"AI Developers Stocking Up on Food and Weapons in Underground Shelters\"... Why?",
+   "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008893774&oaid=N1008898535",
+   "snippet": "# \"AI Developers Stocking Up on Food and Weapons in Underground Shelters\"... Why?"
+  },
+  {
+   "title": "硅谷 AI 从业者囤积物资修建避难所 | Today for AI",
+   "url": "https://todayforai.com/zh/items/art-15c3d241-50a",
+   "snippet": "### 来源"
+  },
+  {
+   "title": "Работники ИИ-компаний начали собирать запасы для выживания при катастрофах | КомсаNews",
+   "url": "https://komsanews.ru/news/obschestvo/rabotniki-ii-kompanij-nachali-sobirat-zapasy-dlja-vyzhivanija-pri-katastrofah/",
+   "snippet": "[Общество](https://komsanews.ru/category/obschestvo/) Сегодня 00:07"
+  },
+  {
+   "title": "“AI 阴谋论”席卷硅谷：多人囤积物资、修建避难所以备“末日” - 中文互联网拯救计划",
+   "url": "https://zhso.org/post/54111",
+   "snippet": "# “AI 阴谋论”席卷硅谷：多人囤积物资、修建避难所以备“末日”"
+  },
+  {
+   "title": "https://digg.com/tech/ror3a7x8",
+   "url": "https://digg.com/tech/ror3a7x8",
+   "snippet": "# An Anthropic employee’s doomsday shopping list reportedly includes offline AI"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://news.jkn.co.kr/editions/chinese/post/1167221",
+   "status": 200,
+   "text": "AI开发者囤积废弃矿坑与枪支，为“末日”做准备 한국어 频道 JKNEWS 搜索 新闻 经济 金融 企业·产业 房地产 政治 社会 国际 娱乐 体育 新闻 经济 金融 企业·产业 房地产 政治 社会 国际 娱乐 体育 财经日报 新闻 经济 政策·指标 消费者 创业 金融 韩国股市 海外股市 外汇 利率 油价 企业·产业 企业 产业 人物 房地产 政策·法令 交易 建筑 政治 国会 外交 总统府 社会 事件事故 环境 教育 国际 美国 中国/日本 欧洲 娱乐 广播 音乐 电影 体育 AI开发者囤积废弃矿坑与枪支，为“末日”做准备 🌐 한국어 · English · 日本語 · Español · Français · Deutsch Shin Jung-hwan 记者 입력 2026.12.15 13:45 微 𝕏 f ✈ AI开发人员囤积物资、购买废弃矿井及枪支，以应对“世界末日”（图片：韩联社） 在硅谷从事人工智能开发的人员中，正出现一种囤积食物、设备和现金，以及准备废弃矿井或防护设施的趋势，以应对AI可能引发的灾难和社会混乱。不少人担心的并非文明彻底毁灭，而是大规模失业、供应链与电网中断等可能持续数周的混乱。 购入废弃矿井寻求防护设施的开发者 随着自主AI的快速发展，以及关于人工智能可能被用作网络武器的警告不断出现，科技行业从业者中也出现了试图为未来做准备的动向。 一名曾就职于OpenAI的研究员花费15万美元购入了一处废弃矿井。他计划将矿井打造成堡垒，以便在机器人承担大部分体力劳动的情况下也能生存。他向Gladstone AI联合创始人爱德华·哈里斯（Edouard Harris）表示：“如果想在机器人引发的工业爆炸中活下来，废弃矿井的价格其实相当便宜。” 从食物到卫星互联网的储备 一名Anthropic员工在地下室囤积了价值超过1000美元的食物和水，并准备了丙烷燃烧器、便携式大容量电池、口罩和医疗用品。已经拥有弓箭的他，还将便携式星链（Starlink）设备、枪支、太阳能电池板以及无需联网即可运行的AI模型列入了购买清单。 一名研究AI风险机构的员工购买了手枪和星链接收器，并提取了2000美元现金。湾区的一名战术装备供应商共同所有人表示，近期参与枪支培训的AI企业员工有所增加。 生存装备市场也在扩大。一家公司正以5万美元的价格，向AI安全研究人员等群体出售一种配备空气净化功能的约25平方米充气防护穹顶。包含生存建议聊天机器人的电脑和折叠式太阳能电池板等配件在内的、售价4595美元的“Darkbook”套件目前处于排队订购状态。 比起AI的直接攻击，更担忧社会混乱 这些人并非都认为人类即将灭绝。许多人准备应对的对象，并非失控的AI攻击人类的情况，而是类似新冠疫情初期那样持续数周的生活混乱。 一位一直为科技行业从业者提供避难用第二居所咨询的相关人士表示，大部分客户担心的并非AI直接投下炸弹的可能性。他解释称，人们更担心的是人类水平的AI导致大规模失业、社会不安加剧，从而引发针对AI实验室员工的暴力报复事件。 微软员工尼古拉·布斯塔曼特（Nicola Bustamante）在X上写道，有熟人在为超智能出现后可能发生的大规模网络攻击、供应链中断、电网瘫痪以及社会崩溃做准备。他讽刺道：“最可笑的是，其中一些人正是那些努力制造这些模型的人。” 相反，也有观点认为这种防备毫无意义。机器智能研究所（Machine Intelligence Research Institute）的AI治理研究员埃伦·谢尔（Aarron Schaer）表示，如果是失控的AI，它将“杀死地堡里的所有人”。 版权所有 © 财京日报 未经授权禁止转载及再发布 Share 微 Weibo 𝕏 X f Facebook ✈ Telegram Copy link 热点新闻 韩国综合股价指数（KOSPI）盘初上涨1.5%至5,117点…半导体股反弹 17日，韩国综合股价指数（KOSPI）在盘初上涨超过1%，收复5,100点关口。受美国科技股与半导体股大涨影响，韩国国内股市中，三星电子与SK海力士等相关个股表现强劲。 A股窄幅震荡沪指微跌0.17% 两市成交1.35万亿元 消费电子与核电板块走强 2026年12月17日A股三大主要指数走势分化，沪指微跌0.17%，深成指微涨0.07%，两市合计成交约1.35万亿元。盘面上消费电子与核电相关板块领涨，恒瑞医药午后重挫逾5%。 英伟达股价飙升11%，韩国综合股价指数（KOSPI）开盘走高…机构买入成变数 受美股英伟达（NVIDIA）和AMD等人工智能及半导体相关股票大涨影响，18日韩国综合股价指数（KOSPI）预计将高开。此前一天收复5,100点关口的KOSPI指数，在机构投资者持续买入的同时，外资持续净卖出或将限制指数的上涨空间。 美光营收激增4.7倍，盘后股价跌超5% 美光在2027财年第一季度实现营收636.1亿美元，净利润达472亿美元，业绩较去年同期大幅增长。公司正加速扩大生产，包括投资250亿美元在纽约州马西市建设美国首个高带宽内存(HBM)先进封装设施。 上一篇 伊朗声称“将突破美国海上封锁”……霍尔木兹海峡紧张局势升级 下一篇 爱宝乐园双胞胎大熊猫睿宝和辉宝启程前往中国 热点新闻 1 韩国综合股价指数（KOSPI）盘初上涨1.5%至5,117点…半导体股反弹 2 A股窄幅震荡沪指微跌0.17% 两市成交1.35万亿元 消费电子与核电板块走强 3 英伟达股价飙升11%，韩国综合股价指数（KOSPI）开盘走高…机构买入成变数 4 美光营收激增4.7倍，盘后股价跌超5% 5 现代汽车向新万金AI数据中心提供2.2万亿韩元金融支持 6 羲禾科技科创板IPO网上发行中签率定为0.0233% 回拨前申购倍数达5793倍 7 金倒永45支全垒打、118分打点…MLB关注的理由 8 特朗普：“若非好的国防授权法案就不会签署”…暗示将行使否决权 9 中国绕过AI芯片限制，开辟经由韩国及欧洲的走私通道 10 “末日博士”回归…对抗英雄联盟的《复仇者联盟：末日》即将上映 经济 政策·指标 消费者 创业 金融 韩国股市 海外股市 外汇 利率 油价 企业·产业 企业 产业 人物 房地产 政策·法令 交易 建筑 政治 国会 外交 总统府 社会 事件事故 环境 教育 国际 美国 中国/日本 欧洲 娱乐 广播 音乐 电影 体育 JKNEWS 公司介绍 投诉处理 网络广告 商务合作 会员条款 隐私政策 地址: 首尔特别市瑞草区Gomurae路6-5 (盘浦洞58-4) 互联网新闻注册号: 首尔, A00201 注册日期: 2006.05.09 报纸名称: 财经日报 发行人: 安在镇 编辑: Kim Sang-chan 青少年保护负责人: 王美善 电话: +82-2-578-9710 | 编辑部: +82-70-4471-3305 邮箱 - 编辑部: editor@jkn.co.kr · 广告部: ads@jkn.co.kr · 新闻稿: newspr@jkn.co.kr Copyright © 财经日报 All Rights Reserved."
+  },
+  {
+   "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008893774&oaid=N1008898535",
+   "status": 200,
+   "text": "\"AI Developers Stocking Up on Food and Weapons in Underground Shelters\"... Why? --> News Skip to main content Skip to menu Close Banner SBS NEWS Friday, December 18, 2026 KOR SBS News Main Services Latest Politics Economy Society World Lifestyle & Culture Sports Entertainment \"AI Developers Stocking Up on Food and Weapons in Underground Shelters\"... Why? Comments 0 Share Font Size Print 0 Level 1 Level 2 Level 3 Level 4 Level 5 Close World \"AI Developers Stocking Up on Food and Weapons in Underground Shelters\"... Why? Lee Gang Seoul Published 2026.12.15 14:24 View View Count Enlarge image ▲ File image Silicon Valley developers building artificial intelligence (AI) are stocking up on food and firearms in preparation for an AI-induced catastrophe. According to the tech media outlet The Information, growing anxiety over the direction of AI in recent months has caused \"doomsday prepping,\" once the main preoccupation of American ultra-rich individuals and conspiracy theorists, to spread to ordinary tech industry workers. A dark future where AI runs amok has been a frequent subject in science fiction novels. However, as autonomous AI has made dazzling progress over the past year, these concerns have intensified, and industry giants are warning that the technology could morph into terrifying cyber weapons. A former OpenAI researcher spent 150,000 dollars (approx. 199 million KRW) to purchase an abandoned mine. They plan to fortify the location so they can endure even in a scenario where robot legions take over all manual labor. The researcher told Edward Harris, co-founder of AI security consulting firm Gladstone AI, \"If you want to survive the industrial explosion caused by robots, an abandoned mine is quite cheap.\" Enlarge image ▲ Still cut from the movie Terminator: Dark Fate An Anthropic employee spent over 1,000 dollars (approx. 1.32 million KRW) to stockpile food and water in their basement, along with a propane burner, a portable high-capacity battery, masks, and medical supplies. Already owning a bow and arrow, the employee picked portable Starlink (satellite internet) equipment, firearms, solar panels, and AI models that run without internet as their next items to buy. An employee at an organization researching AI risks recently bought a handgun and a Starlink receiver, and withdrew 2,000 dollars in cash. Firearm training companies have seen an increase in visits from AI company employees. Related products are also being sold. One company is selling an inflatable protective dome of about 25 square meters to AI safety researchers for 50,000 dollars (approx. 66 million KRW). A 3,795-dollar (approx. 5.03 million KRW) kit bundled with a computer containing a survival advice chatbot and foldable solar panels has been flooded with orders. Most are preparing for a level of daily disruption lasting a few weeks, similar to the early days of COVID-19, rather than the collapse of civilization. Some are more worried about the chaos that mass unemployment c"
+  }
+ ]
+}

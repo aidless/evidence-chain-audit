@@ -1,0 +1,16 @@
+B4002 supported | gold qualified | blind supported
+B4007 unverifiable | gold supported | blind unverifiable
+B4016 qualified | gold qualified | blind unverifiable
+B4035 qualified | gold unverifiable | blind qualified
+B4039 qualified | gold qualified | blind supported
+B4040 qualified | gold qualified | blind supported
+B4041 qualified | gold qualified | blind supported
+B4045 unsupported | gold supported | blind unverifiable
+B4072 unsupported | gold unverifiable | blind unsupported
+B4074 unverifiable | gold qualified | blind unverifiable
+B4085 supported | gold qualified | blind supported
+B4089 qualified | gold qualified | blind supported
+B4095 supported | gold qualified | blind unverifiable
+B4099 unsupported | gold unsupported | blind qualified
+B4104 unverifiable | gold supported | blind qualified
+B4116 supported | gold qualified | blind supported

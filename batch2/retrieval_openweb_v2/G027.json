@@ -1,0 +1,51 @@
+{
+ "id": "G027",
+ "query": "课程的一个着眼点是如何借助 AI，同时不至于在不知不觉中削弱自己思考和吸收知识的能力。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T17:57:38+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Student Metacognition Guide | Teaching Support and Innovation",
+   "url": "https://teaching.uoregon.edu/student-metacognition-guide",
+   "snippet": "## Using AI Without Losing Learning"
+  },
+  {
+   "title": "How to help your students use AI without losing the learning",
+   "url": "https://www.apa.org/ed/precollege/psychology-teacher-network/introductory-psychology/learning-artificial-intelligence",
+   "snippet": "Without question, students are using AI. But how is all of this affecting their learning? The answer may depend less on whether students use AI and more on _how_ they use it."
+  },
+  {
+   "title": "AI and learning | Karolinska Institutet University Library",
+   "url": "https://kib.ki.se/en/ai-students/ai-and-learning",
+   "snippet": "Because learning is so central to your education, not only the end product is of interest to those who assess your learning, but also the process of getting there and how this process helps you develop your knowledge and abilities."
+  },
+  {
+   "title": "易凯谕：认知摩擦：人工智能介入学习何以未必促进认知发展 - 中国教育科学研究院",
+   "url": "https://www.cnaes.edu.cn/post/151832",
+   "snippet": "从本质上看，人工智能对学习任务完成的加速，与人类认知发展的同步提升之间没有必然的因果关系。人工智能介入的“高效”学习所形成的是一种表面繁荣：信息似乎更充分，流程似乎更顺畅，成果似乎更高产。但实际上，其背后可能是以下三种假象："
+  },
+  {
+   "title": "Considerations for Using GAI for Engagement, Learning, Studying and Exam Prep | McGraw Center for Teaching and Learning",
+   "url": "https://mcgraw.princeton.edu/considerations-using-gai-engagement-learning-studying-and-exam-prep",
+   "snippet": "Within the constraints of university and course policies, AI can be a powerful tool if your intention is to learn deeply and not merely complete tasks. To use AI purposefully, students should seek to use it to systematically enhance and purposefully deepen cognitive processing as they move through d"
+  },
+  {
+   "title": "Is AI making us stupid?: Trends in Cognitive Sciences",
+   "url": "https://www.cell.com/trends/cognitive-sciences/fulltext/S1364-6613%2826%2900131-2",
+   "snippet": "## Abstract"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://teaching.uoregon.edu/student-metacognition-guide",
+   "status": 200,
+   "text": "Student Metacognition Guide | Teaching Support and Innovation Skip to main content One Stop Apply Visit Give Search Search Teaching Support and Innovation Search Search Menu Teaching Support and Innovation Menu Home Request Services Request Services Overview Individual Consultation Technology Assistance Support for Departments and Programs Media Support Online Exam Center Proctoring Graduate Employee Teaching Support Browse Resources Engage Community Engage Community Overview All Hands CAITs Teaching Core Education Reading Groups Meet Us Meet Us Overview TEP Staff Directory UO Online Staff Directory Upcoming Events Take Action One Stop Apply Visit Give Office of the Provost Teaching Support and Innovation Home Request Services Request Services Individual Consultation Technology Assistance Support for Departments and Programs Media Support Online Exam Center Proctoring Graduate Employee Teaching Support Browse Resources Engage Community Engage Community All Hands CAITs Teaching Core Education Reading Groups Meet Us Meet Us TEP Staff Directory UO Online Staff Directory Upcoming Events Student Metacognition Guide Many students use AI in their coursework, and it isn't always clear whether it's helping them learn or getting in the way. This page offers a short guide you can share directly with your students, along with some background on why it matters. How to use this page: The first section is for instructors. The second section is written for students, so you can share it with them directly. It introduces metacognition briefly and offers four questions to ask themselves whenever they use AI. Students who choose not to engage with AI tools don't need it, but for anyone using AI in their academic work, it can help. To share it, send students this page. Why Metacognition Matters Now Educational research on generative AI's impact on learning is still developing. Here's what stands out so far (see AI and Learning for more): Some studies find that AI use can erode critical thinking (Gerlich, 2025; Bastani et al., 2025; Kulal, 2025), while others find it can improve learning outcomes (Ma & Zhong, 2025; Qu et al., 2025; Wu et al., 2026). Course and assignment design play a critical role in shaping whether AI functions as a learning tool or a disruption to learning (Qu et al., 2025; Xu et al., 2025; Joo, Han, & Park, 2026). Fluent AI output can create an illusion of learning. Because large language models produce polished, confident responses, students may mistake the quality of the output for evidence of their own understanding. AI literacy and metacognitive habits are emerging as two of the most important factors in helping students use AI productively while maintaining their critical thinking skills. The Course & Assignment Design page offers teaching moves that support both. What is Metacognition? Metacognition, or “thinking about thinking,” is the awareness of—and ability to direct—one's learning. It involves planning how to approach a task, tracking p"
+  },
+  {
+   "url": "https://www.apa.org/ed/precollege/psychology-teacher-network/introductory-psychology/learning-artificial-intelligence",
+   "status": 0,
+   "text": ""
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": "G082",
+ "query": "Matt Pocock 是 TypeScript 教育者。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T18:01:47+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Matt Pocock - TypeScript Educator",
+   "url": "https://www.mattpocock.com/",
+   "snippet": "Logo"
+  },
+  {
+   "title": "Professional TypeScript Training by Matt Pocock  | Total TypeScript",
+   "url": "http://totaltypescript.com/",
+   "snippet": "# Become the **TypeScript Wizard** at Your Company"
+  },
+  {
+   "title": "Matt Pocock: Bio, Work & Ideas | AI Engineer",
+   "url": "https://ai.engineer/speakers/matt-pocock",
+   "snippet": "# Matt Pocock"
+  },
+  {
+   "title": "TypeScript Crash Course with Matt Pocock | Microsoft Learn",
+   "url": "https://learn.microsoft.com/en-us/shows/vs-code-livestreams/typescript-crash-course-with-matt-pocock",
+   "snippet": "Video preview image Play video Play VS Code Livestream: TypeScript Crash Course with Matt Pocock"
+  },
+  {
+   "title": "Humans behind Total TypeScript | Total TypeScript",
+   "url": "https://www.totaltypescript.com/credits",
+   "snippet": "# Humans behind Total TypeScript"
+  },
+  {
+   "title": "Matt Pocock - Total TypeScript | LinkedIn",
+   "url": "https://linkedin.com/in/mapocock",
+   "snippet": "Position: Total TypeScript Independent Educator Built a $2.5m-selling TypeScript course. Taught in-person and remote workshops. Created hundreds of pieces of free content. Writing a book on TypeScript. Still loving it! 2022-07-01 "
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.mattpocock.com/",
+   "status": 200,
+   "text": "Matt Pocock Hey, I'm Matt! I'm an educator, content creator and engineer. I used to be a voice coach, then I worked at Vercel - now I teach AI engineering full-time! Twitter YouTube Discord FAQ Course I'm building AI Hero , the perfect course for web devs to retrain as AI Engineers. We'll turn you into an AI Hero. Learn More"
+  },
+  {
+   "url": "http://totaltypescript.com/",
+   "status": 200,
+   "text": "Professional TypeScript Training by Matt Pocock | Total TypeScript TT. Total TypeScript Search ⌘ K Become the TypeScript Wizard at Your Company Master the deep magic of types with bite-sized challenges that stretch your brain Matt Pocock You're good, but you want to be great You could spend that time building new features or bugfixes. You could be providing value. Instead, you're fighting TypeScript. These days, TypeScript is an industry default. If you’re starting an enterprise app today, you’ll need a good reason NOT to use TypeScript. So you keep on pushing - all the time feeling like you’re working against TypeScript, not with it. The truth is that you never truly learned TypeScript, at least not in depth. That's the source of your pain. You never developed a systematic approach to solving type errors. You never developed a mental model for understanding when to use any . You never understood the power of generics. Ultimately… You never learned the underlying principles and patterns of being an effective TypeScript engineer. Make TypeScript work for you, not against you What’s the thing that separates TypeScript wizards from the rest? Understanding. To them, TypeScript doesn’t feel like magic. It feels simple, predictable and malleable. They can bend it to their will, and use its power for amazing DX. Total TypeScript is all about building that understanding at a deep level. When you’ve completed the exercises, you’ll reach a point of mastery where very little surprises you any more. I am sorry but I can not say it in different words. THIS WORKSHOP IS FU^^ING AMAZING. Laila Straube You’ll have less fear when approaching nasty TypeScript errors, more confidence when typing dynamic signatures, gain velocity by cutting lines of code, and so much more. You deserve so much better You deserve a practical, systematic approach to learning TypeScript in depth. Total TypeScript shows you the techniques used by the most complex OSS libraries. Become your company’s resident TypeScript Wizard. ✓ You will become a better contributor and reviewer. ✓ You will be the one to unblock others and raise their velocity. ✓ You will be the one who knows instinctively what TypeScript is doing. You are indispensable. An exercise-driven approach for learning TypeScript Total TypeScript's approach is different than what you'll find in other online courses. Instead of sitting through hours of lectures, you'll be presented with problematic code and a concise explanation of what needs to be done. Then using your existing skills along helpful links to relevant docs and other resources, you'll have as much time as you need to complete the challenge either in your local editor or using the editor embedded into each lesson. When you're ready, you can watch how a true TypeScript Wizard approaches solving the challenge. The exercises build upon another, demonstrating the most important TypeScript concepts in a variety different contexts so you can build understanding of when, whe"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "G037",
+ "query": "INTACT-JEPA 平均任务成功率 95.61%。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D012",
+   "url": "http://zju3dv.github.io/INTACT-JEPA",
+   "score": 52.732,
+   "excerpt": "al high-dimensional latent space. The idea A world model should not need broad search to express control knowledge it already learned. Forward latent models learn the conditional “given this action, what changes?” Goal-conditioned control then numerically inverts that knowledge with thousands of candidate sequences. This creates a representation-control asymmetry: action shapes the latent during training, but deployment begins again from generic proposals. Every action-labelled transition already contains the missing supervision. It identifies a state-conditioned motion intent and the action that realizes it. INTACT exposes that relation as a first-class interface, trained end to end with the forward JEPA. TL;DR One shared predictor interprets observed physical change and deployable goal intent. Asymmetric gradients preserve physical grounding without pretending that a future goal is the next frame. The conditional mean becomes a zero-search controller; sampling remains available for diversity or local verification. INTACT turns action-aligned latent intent into search-free control. The matched Cube audit, one-epoch macro result, latency study, and representation correlations are distinct evaluations and are not pooled. 1 full-data epoch 95.61% Direct macro SR 0 Direct candidates 3.9–4.8 ms planner latency 23.44× fewer verification samples Method Two intent families. One condit"
+  },
+  {
+   "doc_id": "D013",
+   "url": "https://github.com/RoboParty/INTACT-JEPA",
+   "score": 30.056,
+   "excerpt": "GitHub - Roboparty/INTACT-JEPA: INTACT: Isomorphic Intent-to-Action Learning for Search-Free World Models. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support "
+  },
+  {
+   "doc_id": "D010",
+   "url": "https://github.com/findscripter/everything-skills/blob/main/01-documents/citation-management/SKILL.md",
+   "score": 6.061,
+   "excerpt": "rce,checked_at,issue,action,status ，区分字段错误、疑似重复、无法解析和引文不支持论断。卷期可含补刊字母，页码也可为文章号，不能强制纯数字。 7. 在目标LaTeX最小稿件中引用所有key，运行其实际BibTeX/Biber构建链，检查未定义引用、重复key、转义与编码错误；编译成功仍不证明论断正确。缺工具时记录未完成的编译验收。 Google Scholar 高级算符： \"exact phrase\" 、 author:lastname 、 intitle:keyword 、 source:Nature 、 -exclude 、 OR 、 2020..2024 。 PubMed 字段标签： [Title] 、 [Title/Abstract] 、 [Author] 、 [Journal] 、 [Publication Date] 、 [Publication Type] 、 [MeSH] 。 BibTeX 常见条目类型： @article （期刊）、 @book 、 @inproceedings （会议）、 @incollection （书章）、 @phdthesis 、 @misc （预印本/软件/数据集）。期刊条目必填示例： @article { Author2024keyword , author = { Last1, First1 and Last2, First2 } , title = { Article Title } , journal = { Journal Name } , year = { 2024 } , volume = { 10 } , number = { 3 } , pages = { 123--145 } , doi = { 10.1234/example } } 示例 为CRISPR综述建库：在PubMed保存查询与日期 → 导出所选记录并导入本次Zotero集合 → 用已核实DOI补入关键论文 → 逐组核对重复并合并 → 导出 final_references.bib → 生成逐条校验表 → 在目标文稿实际编译并核对引用内容。未获取的记录单列，不填示例DOI冒充真实论文。 注意事项 高被引判断参考阈值：0-3 年 20+ 引用值得关注、100+ 高影响；7+ 年 500+ 为奠基、1000+ 为基础性工作。优先 Tier-1 刊物（Nature、Science、Cell、NEJM、Lancet、JAMA、PNAS）与顶会（NeurIPS、ICML、ICLR）。 不要盲信提取的元数据：关键论文需抽查作者名、刊名、年份、卷期页码是否与原文一致。 优先用 DOI 作为标识符；预印本已正式发表时改引期刊版本，避免引用过期预印本。 提交前务必跑一次完整校验；手动改过 .bib 后需重新校验。 优先用数据库/文献管理器导出条目；必要的手工更正必须有出版商或原文证据并记录变更。 标题大小写用 {} 保护，页码用 -- ，特殊字符正确转义以免 LaTeX 编译失败。 多库交叉检索（Scholar + PubMed + arXiv）避免单一来源偏倚。 本技能输出不能替代环境内的实际验证、测试或专家评审；仅在任务明确落在上述范围内时使用。 互见 文献综述类技能：负责多库系统检索与主题化综合，本技能为"
+  }
+ ]
+}

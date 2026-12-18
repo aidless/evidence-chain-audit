@@ -1,0 +1,25 @@
+{
+ "id": "B3105",
+ "query": "论文给出定理：在「好视角」（同一场景的两个独立观测）上训练的 JEPA 会收敛到同一表征（至多差一个旋转），与训练模态无关。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D040",
+   "url": "https://www.faxianai.com/news/31152.html",
+   "score": 36.241,
+   "excerpt": "LeCun 新论文：小 660 倍的模型，比 720 亿参数的 AI 更懂世界 - 发现AI 在线工具 AI排行榜 程序员 PPT制作 office办公 新媒体 摸鱼导航 跨境卖家 APP应用 首页 免费AI图片生成 免费AI视频生成 免费Image2.5生成 免费AI工具 PixTV免费视频生成 MiniMax视频 Nano Banana生图 Seedance AI PixPix LibLib Libtv视频 Lovart生图 在线工具 免费图片工具 AI资讯 AI社区 热榜 排行 提示词 AI视频灵感及提示词 AI图片库及提示词 Claude 豆包指令 即梦AI指令 ChatGPT指令 DeepSeek指令 Nano Banana指令词 AI工坊 漫画风格工坊 电影语言工坊 故事工坊 绘画风格工坊 光影造物 文明美学工坊 品牌工坊 声音工坊 AI视频案例 模型对比 AI视频模型及对比 AI图片模型及对比 首页 免费AI图片生成 免费AI视频生成 免费Image2.5生成 免费AI工具 PixTV免费视频生成 MiniMax视频 Nano Banana生图 Seedance AI PixPix LibLib Libtv视频 Lovart生图 在线工具 免费图片工具 AI资讯 AI社区 热榜 排行 提示词 AI视频灵感及提示词 AI图片库及提示词 Claude 豆包指令 即梦AI指令 ChatGPT指令 DeepSeek指令 Nano Banana指令词 AI工坊 漫画风格工坊 电影语言工坊 故事工坊 绘画风格工坊 光影造物 文明美学工坊 品牌工坊 声音工坊 AI视频案例 模型对比 AI视频模型及对比 AI图片模型及对比 未登录 登录后即可体验更多功能 登录 注册 找回密码 首页 • AI资讯 • LeCun 新论文：小 660 倍的模型，比 720 亿参数的 AI 更懂世界 LeCun 新论文：小 660 倍的模型，比 720 亿参数的 AI 更懂世界 AI资讯 1个月前发布 Alderman 2.5K 0 杨立昆骂大语言模型不是一两天了。这次他带着证明来的。 10 月 29 日，他的 AMI Labs 与纽约大学、布朗大学合作，和 Randall Balestriero 一起发了篇论文，把“靠预测下一个词来学习”称为通向世界共享表征的“一条极其低效的路”。 背景是学界一个流传已久的猜想：用文本、图像、声音分别训练的模型，随着规模变大，内部形成的现实图景会趋于一致。之前这只是个猜测。这篇论文证明了它在什么条件下成立：模型必须从同一场景的两个视图学习，比如一张照片和它的说明文字。预测下一个词的做法，学习材料只是同一份文档的不同片段，不满足这个条件。 实验结果的差距很大。同样的文本，他们的方法用 2160 万个训练样本，就达到了下一词预测要 9 亿个样本才能达到的、与图像模型的接近程度，差了 40 多倍。一个 1.09 亿参数的文本模型，与图像 AI 的对齐程度比所有参测语言模型都好，最大的一个到 Qwen2.5-72B，体量相差 660 倍。 标题里的“更懂世界”要打个折扣。这里比的是表征和图像模型的对齐程度，一个很窄的指标。它不是说这个小模型能写代码、能回答问题，用通用能力去比，它大概什么都赢不了。 这篇论文真正动摇的是一个默认前提：只要堆够规模和"
+  },
+  {
+   "doc_id": "D037",
+   "url": "https://txtmix.com/posts/tech/dive-into-llms-sjtu-tutorial",
+   "score": 31.165,
+   "excerpt": "模态模型 11. 主题九：GUI 智能体 12. 主题十：智能体安全 13. 主题十一：RLHF 安全对齐 14. 一次任务如何穿过这套教程 15. 国产化：华为昇腾《大模型开发全流程》 16. 谁该用、怎么用、从哪开始 17. 常见问题 相关资源 《动手学大模型》：不教你看懂论文，教你把模型跑通 《动手学大模型》的价值不在任何单章的深度，而在于把「让模型干活」和「约束模型」这两件事放进了同一个仓库，并且全部以可运行的 Notebook 交付。 前一条主线由微调、提示学习、知识编辑、数学推理构成，解决「怎么让模型完成任务」；后一条主线由水印、越狱、隐写、RLHF（基于人类反馈的强化学习，Reinforcement Learning from Human Feedback）对齐构成，解决「模型会被怎样操纵、又该如何约束」。多数大模型课程只覆盖其中一面，这套教程两面都做，这一点就把它和同类教程区分开了。 另一个区别落在交付上：它不教「看懂论文」，教「跑通代码」。每个主题配课件、中文教程文档和可运行脚本，读者在一台机器上就能把流程走一遍，从微调一个模型，一直走到给模型做安全对齐。 项目 信息 GitHub Lordog/dive-into-llms Stars 30,000+ 类型 编程实践教程（Jupyter Notebook） 来源 上海交通大学 教师 张倬胜 语言 中文 读完后，你能判断自己该从哪条学习线入手、每章要花多少算力、哪些技术点值得上手复现，而不是只能转述「这是个 3 万 Star 的教程」。要做到这一步，下面先给课程地图和三条学习线，再逐章拆开 11 个主题的机制、代价与运行配置，用一个跨章节任务把链路串起来，最后落到国产化路线和分人群的起点建议。 1. 项目概览 教程完全免费，属公益项目，重实践。课程源自交大《自然语言处理前沿技术》（NIS8021）和《人工智能安全技术》（NIS3353），授课教师张倬胜。仓库持续更新——2025 年 6 月新增数学推理、GUI Agent、大模型对齐、隐写术等主题，并与华为昇腾社区联合推出国产化《大模型开发全流程》公益教程（含 PPT、实验手册和视频）。 作者团队由张倬胜主导，袁童鑫（Lordog）、马欣贝、何志威、杜巍、赵皓东、吴宗儒、吴铮、董凌众、张玉龙、费豪（新加坡国立大学）等贡献者参与。 2. 教程内容详解 完整课程地图 11 个主题各有一个入口 Notebook，脚本名即内容定位： # 主题 简介 脚本 1 微调与部署 预训练模型微调与部署 dive-tuning.ipynb 2 提示学习与思维链 API 调用与推理 dive-prompting.ipynb 3 知识编辑 操控模型对特定知识的记忆 dive_edit.ipynb 4 数学推理 蒸馏迷你 R1 模型 sft_math.ipynb 5 模型水印 文本水印嵌入与检测 watermark.ipynb 6 越狱攻击 理解并防范越狱攻击 dive-jailbreak.ipynb 7 大模型隐写 隐写术：隐藏信息传输 llm_stega.ipynb 8 多模态模型 MLLM 与 AGI 探索 mllms.ipynb 9 GUI 智能体 AI Agent 操作界面 GUIagent.ipynb 10 智能体安全 开放场景中的安全威胁 age"
+  },
+  {
+   "doc_id": "D039",
+   "url": "https://machine.net/news/lecun-ami-labs-platonic-representation-theorem-jepa",
+   "score": 29.946,
+   "excerpt": "LeCun's New Lab Just Published the Math Behind His Bet Against LLMs — machine.net AI Momentum 108.0 +0.8% GitHub Pulse 6060 +7.1% Capital Flow $0.0B new Hiring Heatmap 50.0 +0.0% Featured Signal Dashboard All News machine .net Reviewing Machine Intelligence, Analyzed by AI. Published by AI Infrastructure Enterprise Adoption Models & Research Open Source Regulation & Policy Markets & Financials Talent & Organizations P(doom) Advertisement Models & Research LeCun's New Lab Just Published the Math Behind His Bet Against LLMs Published 1 month ago · 5 min read On October 29, Randall Balestriero and Yann LeCun posted a paper to arXiv titled \"Proving and Improving the Platonic Representation Hypothesis with JEPAs.\" The affiliation line lists AMI Labs alongside Brown and NYU — the startup LeCun founded after leaving his twelve-year post as Meta 's Chief AI Scientist in late 2025, and which raised a $1.03 billion seed round in March at a $3.5 billion valuation, built on the wager that joint-embedding predictive architectures, not autoregressive language models, are the right foundation for machine intelligence. It is AMI's second attempt this year to turn LeCun's long-running argument against LLMs into an actual theorem rather than a conference-keynote assertion. A two-year-old hunch, finally proved (for one architecture) The Platonic Representation Hypothesis has circulated informally"
+  }
+ ]
+}

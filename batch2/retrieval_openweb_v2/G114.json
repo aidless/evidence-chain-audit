@@ -1,0 +1,51 @@
+{
+ "id": "G114",
+ "query": "INTACT-JEPA 用 1 轮训练就超过 LeWM 的 10 轮训练，训练效率高 10 倍（同条件对比）。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T21:12:30+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "杨立昆点赞，浙大孙俊涵、清华赵昊等提出 INTACT：免去 JEPA 世界模型的「搜索税」 | 42号电波",
+   "url": "https://ai.42how.com/article/18b47fe8-c241-437d-ba32-bf07c214e65f",
+   "snippet": "以 LeWM 为例，每次决策需要评估 9,000 条候选序列，单次推理耗时约 1.48 秒。其主要时间耗费在通过 CEM/MPPI 搜索动作序列里。"
+  },
+  {
+   "title": "INTACT | Intent-to-Action Learning",
+   "url": "http://zju3dv.github.io/INTACT-JEPA",
+   "snippet": "The relation between latent intent families and their action families survives direct readout."
+  },
+  {
+   "title": "世界模型不再「盲搜」9000次：浙大、清华等团队提出INTACT，直接从意图生成动作_腾讯新闻",
+   "url": "https://news.qq.com/rain/a/20260731A0ATG000?adChannelId=tech",
+   "snippet": "# 世界模型不再「盲搜」9000次：浙大、清华等团队提出INTACT，直接从意图生成动作"
+  },
+  {
+   "title": "GitHub - Roboparty/INTACT-JEPA: INTACT: Isomorphic Intent-to-Action Learning for Search-Free World Models. · GitHub",
+   "url": "https://github.com/RoboParty/INTACT-JEPA",
+   "snippet": "**INTACT learns that missing correspondence end to end.** One conditional"
+  },
+  {
+   "title": "GitHub - zju3dv/INTACT-JEPA: INTACT: Isomorphic Intent-to-Action Learning for Search-Free World Models. · GitHub",
+   "url": "https://github.com/zju3dv/INTACT-JEPA",
+   "snippet": "## TL;DR"
+  },
+  {
+   "title": "INTACT-JEPA/docs/RESULTS.md at main · zju3dv/INTACT-JEPA · GitHub",
+   "url": "https://github.com/zju3dv/INTACT-JEPA/blob/main/docs/RESULTS.md",
+   "snippet": "# Audited Results"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://ai.42how.com/article/18b47fe8-c241-437d-ba32-bf07c214e65f",
+   "status": 200,
+   "text": "杨立昆点赞，浙大孙俊涵、清华赵昊等提出 INTACT：免去 JEPA 世界模型的「搜索税」 | 42号电波 首页 机器人 研究 AI 硬件 产业 访谈 EN 首页 机器人 研究 AI 硬件 产业 访谈 杨立昆点赞，浙大孙俊涵、清华赵昊等提出 INTACT：免去 JEPA 世界模型的「搜索税」 具身智能 世界模型 机器人控制 表征学习 2026年7月31日 作者：电波日报 世界动作模型的核心在于，先预测「下一步发生什么」，并为其设立目标，再让机器人看一眼目标，自己决定执行的每一步该做什么。 然而当前的主流方案有一个别扭的设计：训练时，模型学会「给定当前画面和动作，预测接下来发生什么」；部署时，控制器却从随机噪声中采样几千条候选动作序列，反复展开、评分、筛选，才能逼近一个接近目标的方案，耗费大量时间。 以 LeWM 为例，每次决策需要评估 9,000 条候选序列，单次推理耗时约 1.48 秒。其主要时间耗费在通过 CEM/MPPI 搜索动作序列里。 对此，7 月 28 日，浙江大学博士生孙俊涵为第一作者，清华大学赵昊教授、浙江大学章国锋教授任通讯作者，发表了一篇论文：《Isomorphic Intent-to-Action Learning for Search-Free World Models》并提出了 INTACT 框架。 INTACT 用一个共享算子同时处理「刚刚发生了什么」和「接下来要达成什么」，把物理意图和目标意图对齐到同一个动作语义下。 这篇论文的研究成果发布在海外 X 平台后，收获了 JEPA 架构提出者、图灵奖得主杨立昆（Yann LeCun）的点赞。 效果很明显，论文提到 INTACT 仅训 1 个 epoch ，零搜索输出动作序列，以快 300 倍的毫秒级推理取得 95.33% 宏平均成功率，更在 Cube E5 的 300 次同起点审计中以 98.7% 胜过多跑 9,000 次评估仅 67.0% 的 LeWM CEM， 做到加速动作序列输出的同时，提升了动作成功率。 借此论文发布契机，我们采访到了该论文的第一作者、RoboParty Lab 孙俊涵，聚焦以下大家比较感兴趣的问题，聊了聊以 JEPA 为主干的 INTACT 架构： JEPA 一直在「预测」上发力，其与 Dreamer 等架构有什么区别？INTACT 是怎么帮它拥有更强的控制能力？预测和动作之间的那道墙到底怎么拆？ 论文里的核心设计是「同一个算子被调用两次」。一次用于物理意图，一次用于目标部署，中间的区别。两次调用共享同一组网络权重，共享为什么比拆开好？ JEPA 从学术走向工业部署的关键坎，以及为什么看好这一条路线？ INTACT 在四个标准 LeWM 仿真任务上做了零搜索、Guarded A 和 纯 CEM 搜索的完整对照，同时在共享编码器多任务设置下验证了表征的通用性。结合孙俊涵的采访和技术报告，得出上述问题的简要结论： Dreamer 是 Encoder→Decoder，需要重建像素，有真实世界监督所以天然防坍塌，但数据量和计算量都大。JEPA 是 Encoder→Encoder，在抽象空间里预测，不需要重建画面所以更高效，却容易表征坍塌。INTACT 是把「物理后继」和「目标意图」两类条件送进同一个动作算子，填补了从「会预测」到「会控制」的语义缺口。 论文的消融把两次调用拆成两个独立网络，在 PushT 上直接低 4.00 个百分点。说明共享不是图省参数，是为了让物理意图和目标意图在同一个语义空间里耦合。同时，两次调用之间不强制逐点对齐，允许以自己的方式逼近真实动作，但互相保留合理偏差。因为同一个起点到同一个目标，成功的路径本来就不止一条。 第一道坎，JEPA 只预测、不能控制，INTACT 已经跨过。后面两道坎：一是高保真仿真环境搭建，二是模型本身的持续优化，包括从仿真扩展到复杂的真实机器人任务。看好这条路线的原因是：真机部署中， VLA 冻语义理解（VLM）并微调动作生成（Actor）是割裂的，而 INTACT 反而冻 Actor、调 Encoder，能「真正理解语义」。 INTACT 没有在 JEPA 世界模型之外另起炉灶，它保留前向预测器负责「给定动作，推演下一个状态」，叠加共享预测器负责「给定运动意图，直接输出动作」，让世界模型的控制接口不必绑定搜索外挂。这让 JEPA 世界模型从「会预测但不会控制」的学术架构，变成了一条可工程化部署的 VLA 替代路线。 JEPA 架构的世界模型是什么 具身圈做机器人控制，目前有三条技术路线。大部分人对 VLA/Transformer 那套「大数据+大模型」叙事已经很熟；Dreamer 也有不少出圈工作；但 JEPA 是最少被谈起的那条。在讲 INTACT 怎么工作之前，有必要介绍三条线。 几乎以 Transformer 为核心的 VLA，即「预训练→指令微调→输出动作」。 这条路人最多。RT-2、π系列、OpenVLA、GR00T N1 都在这里。核心逻辑是用海量互联网图文和视频预训练攒「世界常识」，然后用机器人演示数据微调，端到端出动作。 优势是跟着 LLM 的数据规模在跑，语义理解强，跨任务泛化有想象空间。短板也明显，真机轨迹一条条遥操作采，贵；推理参数动辄几 B，重；关键是语义理解和动作分开执行，VLM 能把任务描述得很清楚，但 Actor 不一定能把它变成正确的关节角度。 Dreamer 是走「编码→潜空间推演→解码回像素」的路线。 代表是 PlaNet、DreamerV3、TD-MPC2。流程是 Encoder 把观测压缩成 latent，并在 latent 空间做前向推演，最后 Decoder 把结果解码回图像或奖励信号。 因为 Decoder 有真实画面做监督，这套架构天然不坍塌。但 Decoder 也意味着要重建纹理、光照、背景这些跟控制关系不大的像素信息，计算量和数据量都省不下来，推理阶段仍然离不开搜索。 JEPA 世界模型是「编码→潜空间直接预测→不解码」。 代表是 LeCun 的 V-JEPA、LeWM，以及本文的 INTACT。Encoder 把 RGB 压进 latent 之后，直接在 latent 空间里预测下一个 latent，没有 Decoder，全程不碰像素。RGB 里噪声太多，光线变一下像素全变，但物理规律没变。 事实上，在抽象空间做预测，滤掉噪声，只保留「什么发生了改变」的特征。该好处是不需要重建画面，参数量可以压到很小，核心风险是表征坍塌，若Encoder 把所有输入都映射成 0，0 预测 0，用于比较的损失函数很完美但模型废了。整个 JEPA 家族的技术心脏就是防坍塌。 LeCun 推 JEPA 推了好几年，但工业界真正用的屈指可数，其原因在于 JEPA 解决了「预测」，但一直没人解决「控制」，即以 CEM 为代表的搜索动作序列方式，工业界「等不起」。INTACT 头一次把 JEPA 从预测器升级成了「可部署的动作接口」。 孙俊涵作出了一个直接的判断：「LeCun 的 World Model（世界模型），用状态加动作预测下一帧，但这个 predictor（预测器）在我眼里跟 Dreamer 的 decode"
+  },
+  {
+   "url": "http://zju3dv.github.io/INTACT-JEPA",
+   "status": 200,
+   "text": "INTACT | Intent-to-Action Learning Skip to content INTACT Idea Method Geometry Results Evidence Community GitHub ↗ World models · latent intent · direct control Isomorphic Intent-to-Action Learning for Search-Free World Models World models already learn what actions do. INTACT teaches the same representation which action realizes a requested latent change. Junhan Sun 1,4 , Hao Zhao 2,4,† , Guofeng Zhang 1,3,† 1 State Key Laboratory of CAD&CG, Zhejiang University 2 AIR, Tsinghua University 3 InSpatio 4 RoboParty Lab Paper ↗ Code ↗ Reproducibility Watch the project film ↓ ▶ INTACT in one loop. Synchronized failures and recoveries lead into the intent-to-action interface, E1–E5 correspondence, controlled shared-encoder results, and the paper's headline operating point. Demo identities and quantitative frames come from audited artifacts. 2K 4K Interactive evidence Unified-task JEPA representation geometry, from initialization to outcome. Follow the same fixed observations from PushT, Cube, Reacher, and TwoRoom through 7,075 measured training states. Compare complete collapse, partial collapse, and a well-formed outcome in independently fitted 2D and 3D t-SNE. Effective rank – Mean cosine – Measured frame – 2D 3D 2D + 3D 2D t-SNE 3D t-SNE Preparing measured checkpoints… Training state E 0.00 step 0 ▶ E0 E1 E2 E3 E4 E5 ↺ Well-formed geometry Loading trajectory metadata. Complete E0–E5 trajectory Fixed observations · real snapshots · no latent interpolation Measurement note. Every colored point tracks the same fixed observation through training. Each projected frame is robustly normalized to expose morphology, so absolute projected radius is not compared. t-SNE is qualitative evidence about local neighborhoods; effective rank and mean pairwise cosine are computed in the original high-dimensional latent space. The idea A world model should not need broad search to express control knowledge it already learned. Forward latent models learn the conditional “given this action, what changes?” Goal-conditioned control then numerically inverts that knowledge with thousands of candidate sequences. This creates a representation-control asymmetry: action shapes the latent during training, but deployment begins again from generic proposals. Every action-labelled transition already contains the missing supervision. It identifies a state-conditioned motion intent and the action that realizes it. INTACT exposes that relation as a first-class interface, trained end to end with the forward JEPA. TL;DR One shared predictor interprets observed physical change and deployable goal intent. Asymmetric gradients preserve physical grounding without pretending that a future goal is the next frame. The conditional mean becomes a zero-search controller; sampling remains available for diversity or local verification. INTACT turns action-aligned latent intent into search-free control. The matched Cube audit, one-epoch macro result, latency study, and representation correlations are d"
+  }
+ ]
+}

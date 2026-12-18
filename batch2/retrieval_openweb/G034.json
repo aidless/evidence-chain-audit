@@ -1,0 +1,51 @@
+{
+ "id": "G034",
+ "query": "它可以让 AI Agent「根据 DOI」……（推文正文在列表第一项处截断）。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T17:57:54+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Crossref DOI Metadata – Clean JSON and CSV (wavy_toucanet/crossref-metadata-pilot) Actor",
+   "url": "https://apify.com/wavy_toucanet/crossref-metadata-pilot",
+   "snippet": "# Crossref DOI Metadata – Clean JSON and CSV (`wavy_toucanet/crossref-metadata-pilot`) Actor"
+  },
+  {
+   "title": "DOI.org API for AI agents | Firecrawl Alexandria",
+   "url": "https://www.firecrawl.dev/alexandria/doi-org",
+   "snippet": "# DOI.org on Firecrawl Alexandria"
+  },
+  {
+   "title": "Crossref DOI & Research Paper Search (davanzo_keoma/crossref-doi-research-mcp-bridge) Actor",
+   "url": "https://apify.com/davanzo_keoma/crossref-doi-research-mcp-bridge/api/openapi",
+   "snippet": "# Crossref DOI & Research Paper Search (`davanzo_keoma/crossref-doi-research-mcp-bridge`) Actor"
+  },
+  {
+   "title": "paper-fetch — Open-Access PDF Downloader",
+   "url": "https://agents365-ai.github.io/paper-fetch",
+   "snippet": "#### Unpaywall"
+  },
+  {
+   "title": "Scholarly Papers by DOI or Search (Crossref) (scraperworks/crossref-papers) Actor",
+   "url": "https://apify.com/scraperworks/crossref-papers",
+   "snippet": "# README"
+  },
+  {
+   "title": "Crossref Works Scraper: DOI Metadata, Citations and Abstracts (subimpact/crossref-works-scraper) Actor",
+   "url": "https://apify.com/subimpact/crossref-works-scraper?fpr=subimpact",
+   "snippet": "# Crossref Works Scraper: DOI Metadata, Citations and Abstracts (`subimpact/crossref-works-scraper`) Actor"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://apify.com/wavy_toucanet/crossref-metadata-pilot",
+   "status": 200,
+   "text": "DOI to Metadata Lookup – Crossref CSV & JSON API · Apify Skip to content Start for free Log in Solutions Back MCP server configuration Pick the Actors and tools you want, then use them in Claude, ChatGPT, or any other MCP client. Start building Apify for Enterprise Startups Universities Nonprofits Use cases Data for generative AI Data for AI agents Lead generation Market research View more → Consulting Professional services Apify Partners Product Back Start here! Ready-to-run tools for your AI agents and apps. Just pick one and go. Browse 165,983 Actors Apify platform Apify Store Actors for any job on the web Actors Build and run tools for AI agents and automation Integrations Connect with apps and services Claude & ChatGPT (MCP) Give your AI access to Actors Anti-blocking Anti-blocking Scrape without getting blocked Proxy Rotate scraper IP addresses Open source Crawlee Web scraping and crawling library Developers Back Documentation Full reference for the Apify platform Get started Actor templates Python, JavaScript, and TypeScript Web scraping academy Courses for beginners and experts Monetize your code Publish your Actors and get paid Learn API reference CLI SDK MCP Crawlee Earn from your code $1.9M paid out last month. Many developers earn over $3k. Start earning now Resources Back Help and support Advice and answers about Apify Actor ideas Get inspired to build Actors Changelog See what’s new on Apify Customer stories Find out how others use Apify Company About Apify Contact us Blog Live events Doing Good Jobs We're hiring! Join our Discord Talk to other builders Pricing Contact sales Crossref DOI Metadata – Clean JSON and CSV Pricing $1.00 / 1,000 normalized doi metadata Try for free Go to Apify Store Crossref DOI Metadata – Clean JSON and CSV wavy_toucanet/crossref-metadata-pilot Try for free Copy setup for AI Copied Paste up to 500 DOIs and get one clean row per unique DOI from the official Crossref API: title, journal, publisher, type, precise date and source link. Duplicates and invalid or unknown DOIs are reported. CSV and JSON output, also callable by AI agents via Apify MCP. No LLM calls. Pricing $1.00 / 1,000 normalized doi metadata Rating 0.0 ( 0 ) Developer kalle walle Maintained by Community Actor stats 0 Bookmarked 2 Total users 1 Monthly active users 2 months ago Last modified Categories Developer tools Education Features Limited permissions Share README Input Output Pricing API Issues Crossref DOI Metadata – Clean JSON and CSV Paste a list of DOIs and get one clean row per unique DOI from the official Crossref REST API : title, journal, publisher, publication type, publication date with its real precision, reference count, license links and the source URL. Duplicates are counted, and invalid or unknown DOIs are reported with their input position instead of silently disappearing. Run it in Apify Console, call it through the API, or let an AI agent use it through the Apify MCP server. All metadata comes from the fixed endpoint ht"
+  },
+  {
+   "url": "https://www.firecrawl.dev/alexandria/doi-org",
+   "status": 200,
+   "text": "DOI.org data for AI agents via Firecrawl MCP and API | Firecrawl Alexandria Match your resume to 8.2M+ open roles, right from ChatGPT or Claude. Start your search → Alexandria Tools Providers Creators Benchmarks Rankings Datasets Docs Overview Connect Firecrawl Alexandria / Providers / Research / DOI.org D Research provider · 7 capabilities DOI.org data for AI agents via Firecrawl MCP and API DOI resolution through the doi.org Handle proxy: landing URL and handle values for a DOI, registration-agency lookup for batches of DOIs, content-negotiated bibliographic metadata (CSL JSON, BibTeX, citations, RDF/XML, DataCite JSON), prefix administration, the registration-agency directory and DOI system statistics. Use DOI.org data in your AI agents through Firecrawl's MCP server and API. Sign up to use DOI.org Connect Firecrawl Sign in Firecrawl provides tools that interact with third-party websites and platforms, including DOI.org. Firecrawl is not affiliated with, endorsed by, or sponsored by DOI.org, or with any other third party unless we expressly state otherwise. Firecrawl is not responsible for third-party content, including its accuracy or availability. Third-party trademarks are used solely for identification in comparative marketing. Try DOI.org with Firecrawl Alexandria Choose an example or ask your own question. Resolve DOI 10.5334/dsj-2017-040 and show its publisher landing URL and registration agency. R What do you want to do with DOI.org ? D DOI.org ChatGPT TRY ASKING Resolve DOI 10.5334/dsj-2017-040 and show its publisher landing URL and registration agency. Return the bibliographic metadata and a BibTeX citation for DOI 10.5334/dsj-2017-040. Show which registration agency administers DOI prefix 10.1038 and the published service name. Show monthly DOI resolutions and registered DOI counts for January through December 2025. Capabilities DOI.org capabilities in Firecrawl Alexandria 7 capabilities your agent can call over MCP or the API with one Firecrawl API key. Open one to try it in the Firecrawl app. Search DOI.org capabilities Metadata Bibliographic metadata for a DOI through doi.org content negotiation: `GET https://doi.org/{doi}` with an `Accept` header, following the 302 to the registration agency's metadata service (api.crossref.org, data.crosscite.org, data.medra.org, japanlinkcenter.org, data.doi.or.kr, proxy.eidr.org). CSL JSON (every agency) and DataCite JSON are parsed and summarised; BibTeX, formatted citations, RDF/XML and UNIXREF XML are returned as text. 5 credits · 99.3% quality Monthly statistics Monthly time series from handle `10.1000/1000`: resolutions per month (`DOI_RESOLUTIONS.monthlyResolutions`, since 1999) merged with registered DOI and prefix counts (`DOI_COUNTS`, since 2003), one row per month, windowed to `from..=to`. 5 credits Prefix Who administers a DOI prefix: the registration agency (`GET /doiRA/{prefix}`), the prefix handle's `HS_SERV` service handle (`GET /api/handles/{prefix}`) and that service's displa"
+  }
+ ]
+}

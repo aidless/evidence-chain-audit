@@ -1,0 +1,25 @@
+{
+ "id": "F06",
+ "query": "让你的 AI 去斯坦福上个学，学习效率可能比你自己学高 100 倍。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D063",
+   "url": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills",
+   "score": 26.495,
+   "excerpt": "ders and files Name Name Last commit message Last commit date .claude-plugin .claude-plugin .github .github aers_score aers_score agents agents benchmark benchmark catalog catalog demo-StatsPAI-skill demo-StatsPAI-skill demo-notebooks demo-notebooks docs docs ecosystem ecosystem eval-harness eval-harness evals evals images images plugins plugins scripts scripts skills skills tests tests tools tools .gitignore .gitignore .gitmodules .gitmodules .nojekyll .nojekyll .pre-commit-config.yaml .pre-commit-config.yaml CHANGELOG.md CHANGELOG.md CITATION.cff CITATION.cff CODE_OF_CONDUCT.md CODE_OF_CONDUCT.md CONTRIBUTING.md CONTRIBUTING.md INSTALL.md INSTALL.md LICENSE LICENSE Makefile Makefile README-en.md README-en.md README-ja.md README-ja.md README-ko.md README-ko.md README-zh-CN.md README-zh-CN.md README-zh-TW.md README-zh-TW.md README.md README.md SECURITY-SCAN-REPORT.md SECURITY-SCAN-REPORT.md SECURITY.md SECURITY.md SKILL.md SKILL.md index.html index.html pyproject.toml pyproject.toml requirements.txt requirements.txt View all files Repository files navigation README Code of conduct Contributing License Security More items Auto-Empirical Research Skills (AERS) 面向实证社会科学研究的 AI 智能体技能库 语言： English · 简体中文（默认） · 繁體中文 · 日本語 · 한국어 Stanford REAP × StatsPAI 由斯坦福大学 REAP 实证研究方法团队开发与维护 摘要 AERS 是一个面向实证社会科学研究的 AI 智能体技能（agent skills）库，目前收录 78 个合集、共 1,151 个 skill（以 catalog/skills.json 为准），覆盖选题、文献"
+  },
+  {
+   "doc_id": "D022",
+   "url": "https://robrief.com/en/articles/gpt-6-3-astra-96-aa-robotics-1-7-percent-six-easy-tasks",
+   "score": 16.099,
+   "excerpt": "fr Deutsch de Português pt Latest Topics Companies Funding Glossary About Home / Embodied AI & Foundation Models / GPT-6.3 Astra scores 96 on one robot-arm test and 1.7% on another Embodied AI & Foundation Models GPT-6.3 Astra scores 96 on one robot-arm test and 1.7% on another OpenAI's Dec. 11 model set a record on Artificial Analysis's AA-Robotics and became the first to pass any trial of Robocurve's Six Easy Tasks: 2 of 120, both capping a bottle. The tests disagree because one grades simple moves with partial credit and the other grades contact-heavy chores pass or fail in six minutes. Robrief Newsroom Dec 11, 2026 · 2 min read · Sources verified Share OpenAI's GPT-6.3 Astra, released on Dec. 11, posted two robot scores within a day. On Artificial Analysis's AA-Robotics v0.1 it scored 96 , the highest the test has recorded and 17 points above GPT-6.2 Astra. On Robocurve's Six Easy Tasks it passed 2 of 120 trials, or 1.7% , Robocurve said on Dec. 12. That is the first score above zero any model has posted there; GPT-6.2 Astra and Claude Fable 5.2 had each failed all 36 of their trials. The two numbers don't contradict each other. They measure different things. AA-Robotics has a model drive one Hiwonder NexArm arm through code, watching through four cameras, on eight tabletop tasks such as pressing a red button or pouring a drink. Scores run from 0 to 100 by how much of each "
+  },
+  {
+   "doc_id": "D016",
+   "url": "https://x.com/paradite_/status/2133188431689789472",
+   "score": 15.476,
+   "excerpt": "Zhu Liang on X: \"i've completely explained JEPA. how JEPA works from 0% to 100%: - basically you train an encoder (backbone) that maps inputs to embeddings, and a predictor that predicts a hidden part's embedding (I-JEPA, V-JEPA). - JEPA output is embeddings, not tokens or classes. so you add a… / X Post Log in Sign up Post Log in Sign up Zhu Liang on X: \"i've completely explained JEPA. how JEPA works from 0% to 100%: - basically you train an encoder (backbone) that maps inputs to embeddings, and a predictor that predicts a hidden part's embedding (I-JEPA, V-JEPA). - JEPA output is embeddings, not tokens or classes. so you add a head on the frozen encoder (a linear probe), or use the predictor as a world model and search actions with CEM (V-JEPA 2-AC). - to apply JEPA to llms, add a JEPA auxiliary loss during training (LLM-JEPA), or predict the answer's embedding and decode text separately (VL-JEPA).\" Conversation Log in or sign up for X See what’s happening and join the conversation Continue with phone Continue with Apple Continue with Google or Log in with username or email Relevant people Zhu Liang @ paradite_ Follow building now: frontierlog.ai built in the past: @ai_simulator @16xPrompt @16xEval What’s happening Show more Terms · Privacy · Cookies · Accessibility · Ads Info · More © 2026 X Corp. Zhu Liang @paradite_ i've completely explained JEPA. how JEPA works from 0% to"
+  }
+ ]
+}

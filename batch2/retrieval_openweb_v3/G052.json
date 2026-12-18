@@ -1,0 +1,51 @@
+{
+ "id": "G052",
+ "query": "SparkyFitness 可以记录饮食热量、运动、体重、睡眠、饮水、断食。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T17:59:46+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Watch Apps (Apple Watch and Wear OS) | SparkyFitness",
+   "url": "https://codewithcj.github.io/SparkyFitness/mobile-app/watch-apps",
+   "snippet": "|Page |What it does |"
+  },
+  {
+   "title": "Reports | SparkyFitness",
+   "url": "https://codewithcj.github.io/SparkyFitness/features/reports",
+   "snippet": "|**[Sleep](#sleep)** |Sleep insights |Wearable / health sync |"
+  },
+  {
+   "title": "Writing to Apple Health and Health Connect | SparkyFitness",
+   "url": "https://codewithcj.github.io/SparkyFitness/mobile-app/health-writeback",
+   "snippet": "## What each switch writes [​](#what-each-switch-writes)"
+  },
+  {
+   "title": "Check-In | SparkyFitness",
+   "url": "https://codewithcj.github.io/SparkyFitness/features/check-in",
+   "snippet": "# Check-In [​](#check-in)"
+  },
+  {
+   "title": "Features Overview · SparkyFitness Docs - codewithcj.github.io",
+   "url": "https://codewithcj.github.io/SparkyFitness/features",
+   "snippet": "# Features Index [​](#features-index)"
+  },
+  {
+   "title": "CodeWithCJ/SparkyFitness/docs/src/features/index.md",
+   "url": "https://github.com/CodeWithCJ/SparkyFitness/blob/main/docs/src/features/index.md",
+   "snippet": "# Features Index"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://codewithcj.github.io/SparkyFitness/mobile-app/watch-apps",
+   "status": 200,
+   "text": "Watch Apps (Apple Watch and Wear OS) | SparkyFitness Skip to content SparkyFitness Search K Main Navigation Home Install Interactive .env Generator Docker Compose (Quickstart) Cloud (Managed Hosting) Portainer Synology NAS Proxmox Kubernetes / Helm Build from Source Environment Variables External Database Multiple Instances Postgres Upgrade NixOS Coolify TrueNAS Umbrel Features Feature Comparison Diary & Nutrition Reports Exercise Logging Food Database AI Nutrition Assistant AI Coaches Cycle Hub Family & Friends Sharing MCP Server Settings & Integrations Mobile App Developer Getting Started Architecture Database Schema & Reference Database Security Tiers API Reference Testing Guide Contributing MCP Developer Tools FAQ Appearance Menu Return to top Sidebar Navigation Mobile Application Mobile App Guide Writing to Apple Health and Health Connect Watch Apps (Apple Watch & Wear OS) Proxy Setup Client Certificates (mTLS) Troubleshooting On this page Watch Apps (Apple Watch and Wear OS) ​ SparkyFitness has a companion app for Apple Watch (watchOS) and for Wear OS watches. Both follow your phone: they show today's goals, log water, weight, fasting and medications from the wrist, and run workouts that are saved to your diary. The phone must be signed in to your server. Setting up ​ Apple Watch: pair the watch with your iPhone. The SparkyFitness watch app comes with the iPhone app. Wear OS: the watch app is a separate install that needs the Android app on the paired phone. See Installing the Wear OS app . Open it on the watch once so it can reach the phone. Installing the Wear OS app ​ Each GitHub release after v1.10.0 carries wearos-release.apk beside the phone's app-release.apk . It is for watches, so don't install it on your phone. Watches have no file installer, so use adb from a computer: On the watch, turn on Developer options and then Wireless debugging . Under Pair new device , note the pairing address and code. On the computer, run adb pair <pairing-address>:<pairing-port> and enter the code when asked. Back on the Wireless debugging screen, note the watch's own address and port, which are different, and run adb connect <address>:<port> . Run adb install wearos-release.apk . Install the phone and watch apps from the same place. Only apps signed with the same key can talk to each other, and the GitHub and Google Play builds use different keys, so a GitHub watch app won't connect to a Google Play phone app. Use a phone APK from the same or a later release, because GitHub APKs up to v1.10.0 used a different key. If you use Obtainium, a release now has two APKs. Choose app-release.apk for your phone, or filter on it in the app's settings. Keep the phone app signed in so it can sync your account settings and credentials to the watch. On Wear OS, once the phone has shared your server credentials, the watch can also sync directly with your server over Wi-Fi or LTE (Watch → Server) to refresh today's figures and save water, medication doses, weight check"
+  },
+  {
+   "url": "https://codewithcj.github.io/SparkyFitness/features/reports",
+   "status": 200,
+   "text": "Reports | SparkyFitness Skip to content SparkyFitness Search K Main Navigation Home Install Interactive .env Generator Docker Compose (Quickstart) Cloud (Managed Hosting) Portainer Synology NAS Proxmox Kubernetes / Helm Build from Source Environment Variables External Database Multiple Instances Postgres Upgrade NixOS Coolify TrueNAS Umbrel Features Feature Comparison Diary & Nutrition Reports Exercise Logging Food Database AI Nutrition Assistant AI Coaches Cycle Hub Family & Friends Sharing MCP Server Settings & Integrations Mobile App Developer Getting Started Architecture Database Schema & Reference Database Security Tiers API Reference Testing Guide Contributing MCP Developer Tools FAQ Appearance Menu Return to top Sidebar Navigation Features Overview Feature Comparison Features Index Check-in Medications & Supplements NFC Tags Reports Glucose / CGM Goals Family & Friends Sharing Searching Importing your data Sharing User Settings AI Nutrition Assistant AI Coaches Measurements Lab Results Oral Care MCP Server Daily Diary Daily Calorie Goal Nutrition Summary Water Intake Estimated Blood Alcohol Meals & Logging Exercise Diary Food & Nutrition Food Database Manager Custom Food Form Food Search Exercises & Workouts Exercise Database Manager Exercise Search Interval & WOD Workouts Guided Workouts Offline Workouts GPS Activity Recording Treadmill Runs Sending Workouts to Health Apps Training Programs Running Trends Fitness Tests Zone 2 Base Program Zone 2 Research Notes Heart Rate Zones Shoe Inventory Plate Calculator Route Generation Following a Route on Apple Watch Progression & Per-Set Ramp Bodyweight Exercises Workout Effort Adaptive Coaching Training Consistency Warm-Up Sets Settings & Integrations Preferences Calculation Settings External Providers Canadian Nutrient File Swedish Food Agency CookTool NutrientGraph Food Info Liftosaur Intervals.icu ZeppBridge (Amazfit / Zepp) Nutrient Display Login Management Google Health Connect Polar COROS (MCP) Cycle Hub Overview Trying to Conceive Pregnancy Mode Insights Modes Comparison On this page Reports ​ The Reports page gives you insights into the data you record in SparkyFitness. It covers your food diary, water intake, exercise, body measurements, fasting, medications, and metrics synced from your health platform or fitness tracker. You can view this information for any date range, explore it through charts, and export it for analysis in other applications. The Reports page is available from the top navigation bar when using SparkyFitness in a web browser. Mobile app ​ The Android and iOS apps display health trends for your steps, weight, sleep, and hydration. These trends appear at the bottom of the Dashboard screen for 7-, 30-, and 90-day periods. Web interface ​ The below reports are available when using SparkyFitness in a web browser. Report view Information provided Typical data source Nutrients Nutrition insights from food, water and alcohol intake Food diary , water intake , alcohol intake "
+  }
+ ]
+}

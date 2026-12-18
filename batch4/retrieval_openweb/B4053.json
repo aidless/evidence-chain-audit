@@ -1,0 +1,51 @@
+{
+ "id": "B4053",
+ "query": "这些私钥泄露与量子计算无关，原因是钱包生成的签名随机数（nonce）有缺陷。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-18T09:34:15+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "OS Randomness & Signatures: A Technical Report | Ledger",
+   "url": "https://www.ledger.com/blog-os-randomness-signatures-technical-report",
+   "snippet": "[Blog](https://ledger.com/blog) [Tech](https://ledger.com/blog/category/tech)"
+  },
+  {
+   "title": "钱包安全不止于存储：六起事件揭示密钥生成与签名实现缺陷 | 币圈梦",
+   "url": "https://www.coinqm.com/news/361354.html",
+   "snippet": "Qubic Wallet 种子生成修复示意 Qubic Wallet 原有问题与修复方法示意。图片来源：原文"
+  },
+  {
+   "title": "Ledger Traces Bitcoin Taproot Key Flaw to Randomness Bug, Affecting Eight Apps - Decrypt",
+   "url": "https://decrypt.co/385155/ledger-traces-bitcoin-taproot-key-flaw-to-randomness-bug-affecting-eigh",
+   "snippet": "#### In brief"
+  },
+  {
+   "title": "私钥可以被推算出来？Ledger 漏洞已致约 11.5 枚 BTC 被盗 | CoinAnk",
+   "url": "https://coinank.com/zh/news/recommend/6b2010703498836990c77400",
+   "snippet": "# 私钥可以被推算出来？Ledger 漏洞已致约 11.5 枚 BTC 被盗"
+  },
+  {
+   "title": "安全存储之外（二）：钱包密码学的安全实现",
+   "url": "https://www.jinse.com.cn/blockchain/3740912.html",
+   "snippet": "其中 d 是私钥，k 是 nonce，r 是根据公钥、消息等公开信息计算的挑战值，s 是公开的签名标量，n 是子群阶。当 r 可逆时，已知 nonce 就能直接得到 d=(k-s)r⁻¹ (mod n)。"
+  },
+  {
+   "title": "Ledger 签名漏洞复盘：一份自查指南，和一次意外的「后量子预演」",
+   "url": "https://www.panewslab.com/zh/articles/01a26e2c-b690-7326-8f01-e67e0486fec0",
+   "snippet": "# Ledger 签名漏洞复盘：一份自查指南，和一次意外的「后量子预演」"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.ledger.com/blog-os-randomness-signatures-technical-report",
+   "status": 200,
+   "text": "OS Randomness & Signatures: A Technical Report | Ledger Do you want to change language to ? Yes, please No, thanks Why Ledger Products Discover our devices Ledger Atom New Ledger Nano Gen5 New Colors Ledger Flex Ledger Stax Ledger Nano Classics Useful links Understand hardware wallets I'm new to self-custody I'm an active crypto user Recovery Solutions Compare Ledger devices Use Cases Ledger ecosystem Ledger Wallet app One crypto app for all your smartest moves AI & Agents Agents propose, you approve, signers enforce Card Spend crypto or use it as collateral Securely manage crypto Bitcoin wallet Ethereum wallet Solana wallet Buy crypto Swap crypto Stake crypto All supported crypto Enterprise Work with Ledger Ledger Enterprise All-in-one Digital Asset Platform for Institutions Ledger Multisig For leaders who need to move millions Ledger Platform Unlock secure experiences for your users Useful links Become a Ledger reseller or affiliate Co-brandings Join the platform Learn Learn Web3 Academy Learn about crypto and web3 safely Ledger Quest Take web3 quests and get NFTs Blog All web3 and Ledger news Support Find answers to all your questions Useful resources What happens if I lose my Ledger Not your keys, not your coins What is a cold wallet What is a private key Why Ledger Products Use Cases Enterprise Join the platform Learn Discover our devices Ledger Atom New Ledger Nano Gen5 New Colors Ledger Flex Ledger Stax Ledger Nano Classics Ledger Atom New Ledger Nano Gen5 As unique as you are New Colors Ledger Flex The new standard Ledger Stax Premium from every angle Ledger Nano Classics Reliable backup protection Useful links Understand hardware wallets I'm new to self-custody I'm an active crypto user Recovery Solutions Compare Ledger devices en English This page is available in English only English This page is available in English only Ledger ecosystem Ledger Wallet app One crypto app for all your smartest moves AI & Agents Agents propose, you approve, signers enforce Card Spend crypto or use it as collateral Ledger Wallet app The all in one crypto wallet app and web3 gateway AI & Agents Agents propose, you approve, signers enforce Card Spend crypto or use it as collateral Securely manage crypto Bitcoin wallet Ethereum wallet Solana wallet Buy crypto Swap crypto Stake crypto All supported crypto en English This page is available in English only English This page is available in English only Work with Ledger Ledger Enterprise All-in-one Digital Asset Platform for Institutions Ledger Multisig For leaders who need to move millions Ledger Platform Unlock secure experiences for your users Ledger Enterprise All-in-one Digital Asset Platform for Institutions Ledger Multisig For leaders who need to move millions Ledger Platform Unlock secure experiences for your users Useful links Become a Ledger reseller or affiliate Co-brandings en English This page is available in English only English This page is available in English only Learn Web3 Academy Learn about c"
+  },
+  {
+   "url": "https://www.coinqm.com/news/361354.html",
+   "status": 200,
+   "text": "钱包安全不止于存储：六起事件揭示密钥生成与签名实现缺陷 | 币圈梦 风险提示：理性看待区块链，提高风险意识！ 简体中文 USD 首页 行情 行情 排名 最近添加 焦点 涨跌榜 概念版块 平台 快讯 人物 机构 专题 观点 我的自选 创建账号 登录 退出登录 简体中文 USD 搜索 / 登录 注册 首页 新闻 钱包安全不止于存储：六起事件揭示密钥生成与签名实现缺陷 钱包安全不止于存储：六起事件揭示密钥生成与签名实现缺陷 NamchaTa 2026-11-11 21:42:03 收藏 分享至 微信扫码 导语： 即使攻击者没有读取存储中的私钥，也可能通过弱随机数、熵损失或签名 nonce 缺陷恢复私钥。六起钱包密码学事件显示，安全存储并不能自动弥补密钥生成可预测或签名过程泄漏秘密的问题。支付机构需要核验实际实现是否在密钥生成时保持不可预测性，并在签名时保持保密性。 《安全存储之外》第一篇讨论了攻击者如何滥用支付系统自身的签名能力；第二篇转向另一条获得未授权签名的路径：利用密码学实现缺陷恢复私钥，再自行签名。核心问题是：攻击者不读取受保护的密钥副本，能否重建密钥？ 密钥生命周期：三阶段安全要求缺一不可 在使用 BIP-39 助记词和 BIP-32 密钥派生的分层确定性钱包中，密码学安全的随机数据被编码为助记词，再转换为种子，用于派生私钥、公钥和钱包地址。种子和私钥生成后，需要通过加密或硬件隔离等方式保存；签名时，系统使用私钥生成可供公开验证的签名，并可能需要安全生成的随机 nonce，或由秘密数据确定性派生的 nonce。 密钥从生成、存储到签名各阶段具有不同安全要求。图片来源：原文 三个阶段分别需要满足：生成时不可预测，攻击者不能预测密钥，也不能以可行成本枚举控制钱包的秘密信息；存储时保密，未经授权的人不能通过软件、物理接口、备份、日志或远程服务读到秘密信息；使用时不泄漏，即使收集大量公开签名，攻击者也无法从中获得足以重建密钥的信息。 硬件钱包、安全元件（SE）和可信执行环境（TEE）能够加强存储保护，但不能仅凭使用了这些措施，就认定另外两项要求也已满足。密钥如果在生成时就可以被预测，存入安全硬件后也不会变得不可预测；签名如果泄漏了可用于推算密钥的信息，将私钥与主机隔离也无法收回这些信息。 密钥生成缺陷：四起事件显示私钥可能被预测 密钥生成的每一步都要保留不可预测性。熵源需要适合密码学用途，攻击者不能以可行成本枚举其内部状态；随机字节转换为种子或私钥时，也不能损失应有的不确定性。如果目标是达到 128 位安全性，实现错误就不应把搜索范围缩小到攻击者能够穷举的程度。 四起密钥生成事件概览。不同报告统计时间不同，影响数据不可直接横向比较。 Ill Bloom：依赖库中的弱随机数 一些软件钱包使用有漏洞的 crypto-js 版本生成 BIP-39 助记词。其 CryptoJS.lib.WordArray.random() 没有从密码学安全的随机源获取熵，而是使用由 Math.random() 初始化的自定义 Multiply-With-Carry（MWC）生成器。钱包一旦依赖这个函数生成熵，后续即使正确执行助记词编码和密钥派生，也无法弥补随机源的缺陷。 crypto-js v3.1.9-1 相关实现。图片来源：原文 该伪随机数生成器虽然输出看似随机的字节，却不具备密码学所需的不可预测性。标称 128 位和 256 位的输出，实际候选空间分别仅约为 2³⁹ 和 2⁴⁷。搜索范围缩小后，攻击者可以枚举候选助记词，派生钱包地址，再与公开链上活动比对。这样，即使不从受害者设备中提取数据，也可能恢复秘密信息。 Coldcard：代码没有使用的硬件 RNG Coldcard 的问题在于，设备配备了安全的随机源，应用却没有调用到它。构建阶段的集成错误使种子生成过程中的 rng_get() 实际调用了 MicroPython 的软件 PRNG Yasmarang，而不是硬件随机数生成器。这个不适用于密码学用途的 PRNG，以设备固定的唯一 ID 和有限的计时信息初始化，其初始状态较容易预测，导致钱包种子的有效熵大幅下降。 Coldcard 种子生成中的随机源集成问题。图片来源：原文 种子生成过程还混入了第二个 Yasmarang 生成器的输出。较老的 Mk2/Mk3 设备用公开常量初始化第二个生成器，因此没有增加熵；较新型号虽然引入安全元件提供的随机数，但重新设置种子时只保留了 32 位。因此，输出虽然是 256 位钱包种子，实际搜索空间却小得多。按照 Coinkite 给定的攻击假设，其初步估计为：Mk2/Mk3 约有 2⁴⁰ 个候选，Mk4/Q/Mk5 约有 2⁷² 个候选。攻击者可以离线尝试候选种子，计算对应地址，再与公开链上数据比对。 XRPH Wallet：输入格式错误压缩密钥空间 随机数生成之后，还需要按钱包 API 要求的格式传入数据。XRPH Wallet 就在这一步丢失了大部分输入。其 Android 应用使用 JavaScript 的 Math.random() 生成若干组十进制数字，将其拼接为字符串，再传给 Wallet.fromEntropy()。接收端把各字符转换成数值较小的字节，并只保留前 16 个位置。其中两个位置是固定的空格分隔符，最终只有 14 个可变的十进制数字提供了熵。 XRPH Wallet 在输入转换阶段压缩了密钥空间。图片来源：原文 这一步转换后，钱包输入只剩约 10¹⁴ ≈ 2⁴⁶ 种可能，远少于均匀采样 16 字节所应有的约 2¹²⁸ 种可能。该案例叠加了两个问题：随机源不适合密码学用途，传入 API 的数据表示和编码又有错误。功能测试可能漏掉二者，因为钱包仍能生成看似正常的地址，也能生成有效签名。 Qubic Wallet：55 字符种子背后的弱随机性 生成器的初始状态也可能限制种子的取值范围，无论输出字符串有多长。Qubic 披露的钱包事件涉及使用 JavaScript 非密码学函数 Math.random() 生成的种子，受影响环境包括 Apple 浏览器和部分基于 JavaScriptCore 的旧版 iOS 应用。 Qubic Wallet 原有问题与修复方法示意。图片来源：原文 调用 Math.random() 55 次，并不会获得 55 个独立熵源。在两次重新设置种子之间，PRNG 的每次调用都按确定性规则更新内部状态。固定调用位置后，如果初始种子是 S，生成的完整 55 字符钱包种子就是确定性函数 W=F(S)。知道 S 和调用位置，就能重现全部 55 个字符；多调用几次并不会增加熵。初始状态的取值范围取决于具体运行时的初始化方式。相关源码检查显示，JavaScriptCore 的 PRNG 使用 32 位种子初始化，固定调用位置后最多只有 2³² 种输出序列；所检查的 V8 源码使用 64 位种子，相应上限为 2⁶⁴ 种。修复后的代码改用 crypto.getRandomValues() 获取密码学安全随机数，并通过拒绝采样处理偏差。 签名实现缺陷：公开签名可泄露私钥 密钥安全生成后，还需要在签名过程中保持秘密性。每次签名都会产生可供外界观察的数据"
+  }
+ ]
+}

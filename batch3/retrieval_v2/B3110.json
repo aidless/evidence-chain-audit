@@ -1,0 +1,25 @@
+{
+ "id": "B3110",
+ "query": "其中包括「Codex Certified Developer」这项认证/徽章。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D046",
+   "url": "https://help.openai.com/en/articles/20001270-openai-academy-courses",
+   "score": 36.115,
+   "excerpt": "OpenAI Academy courses | OpenAI Help Center OpenAI Support Language English Login All Collections ChatGPT OpenAI Academy courses OpenAI Academy courses Learn what OpenAI Academy courses are, who they are for, how to access them, and how assessments and OpenAI Academy badges work. Updated: 5 days ago Overview This article covers courses available through OpenAI Academy . For information about the OpenAI Certified app in ChatGPT, see: OpenAI Certified App . OpenAI Academy offers free, self-paced courses to help you build practical AI skills. Courses cover using AI at work, building with AI, leading AI adoption, and teaching and learning with AI. You can choose the courses that match your role and goals. Sign in with your ChatGPT account to enroll and save your progress. Courses are hosted on Gradual , which manages enrollment and progress tracking. Availability OpenAI Academy courses are available globally to anyone with a ChatGPT account. Courses are free and do not require a workspace membership. Learners can access courses as individuals or through an organization. Courses are designed for different levels of experience, including introductory learning and technical courses for developers. OpenAI Academy badges recognize that a learner completed a course and passed its respective assessment with a score of 80% or higher. Learners who complete every course and pass each assessm"
+  },
+  {
+   "doc_id": "D022",
+   "url": "https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models",
+   "score": 18.383,
+   "excerpt": "Protein binder design with Deep Agents and open-weight models New: LangSmith Managed Agents. The simplest way to build and deploy persistent agents. New users can build for free through 12/31. | Learn more ↗ Products LangSmith Platform Agent Improvement Engine Improve agents autonomously Observability See exactly what your agents are doing Evaluation Score and improve agent performance Agent Runtime Managed Agents Build and deploy persistent agents Agent Server Ship and scale agents in production Sandboxes Run agent-generated code safely Fleet Agents for the whole company Agent Governance LLM Gateway Control agent model calls Open Source Agent Frameworks deepagents Build long-running agents for complex tasks langgraph Build agents with low-level control langchain Quick start agents with any model provider Resources Learn Academy Free courses on building agents Certification Become a certified agent engineer Blog Product news and deep dives Documentation Guides and API references Library Guides, reports, and ebooks Max Agency Podcast on building agents Webinars Live and recorded expert sessions YouTube Video tutorials and walkthroughs Interrupt On-Demand Recorded sessions from Interrupt events Connect Community Connect with other agent builders Meetups Local, community-led gatherings Events Find events online and near you Roundtable: Scaling Agents in Healthcare & Life Sciences "
+  },
+  {
+   "doc_id": "D007",
+   "url": "http://github.com/kuberwastaken/claude-code",
+   "score": 16.392,
+   "excerpt": "Hub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} Kuberwastaken claurst Repository navigation Code Issues 29 ( 29 ) Pull requests 14 ( 14 ) Discussions Actions Projects Security and quality Insights More items claurst Public Sponsor Notifications You must be signed in to change notification settings Fork 7.6k ( 7.6k ) Star 10.4k ( 10.4k ) You must be signed in to star a repository About Agentic Coding for Builders who Ship claurst.kuber.studio/ Topics claude claude-code claurst cli codex gemini rust tui Resources Readme GPL-3.0 license Activity Stars 10.4k stars Watchers 102 watching Forks 7.6k fo"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "G007",
+ "query": "TotalSegmentator 由瑞士巴塞尔大学医院（University Hospital Basel）的部门创建。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D002",
+   "url": "https://github.com/wasserth/TotalSegmentator",
+   "score": 89.561,
+   "excerpt": "ockerfile LICENSE LICENSE README.md README.md pyproject.toml pyproject.toml setup.py setup.py View all files Repository files navigation README Contributing Apache-2.0 license More items TotalSegmentator Tool for segmentation of most major anatomical structures in any CT or MR image. It was trained on a wide range of different CT and MR images (different scanners, institutions, protocols,...) and therefore works well on most images. A large part of the training dataset can be downloaded here: CT dataset (1228 subjects) and MR dataset (616 subjects). You can also try the tool online at totalsegmentator.com or as 3D Slicer extension . ANNOUNCEMENT: TotalSegmentator now can predict height, weight, age and sex: totalseg_get_body_stats . ANNOUNCEMENT: The new tasks vertebrae_pp will greatly improve vertebrae segmentations (less mixup of neighboring vertebrae). ANNOUNCEMENT: We created web applications for abdominal organ volume , aorta diameter , spine report , pulmonary artery diameter , contrast phase detection and body weight prediction . Main classes for CT and MR: TotalSegmentator supports a lot more structures. See subtasks or here for more details. Created by the department of Research and Analysis at University Hospital Basel . If you use it please cite our Radiology AI paper ( free preprint ). If you use it for MR images please cite the TotalSegmentator MRI Radiology paper "
+  },
+  {
+   "doc_id": "D028",
+   "url": "https://link.springer.com/book/10.1007/978-981-97-3944-8",
+   "score": 21.269,
+   "excerpt": "Mathematical Foundations of Reinforcement Learning | Springer Nature Link Skip to main content Advertisement Log in Menu Find a journal Publish with us Track your research Search Saved research Cart Home Textbook Mathematical Foundations of Reinforcement Learning Textbook © 2025 Save textbook View saved research Accessibility information Overview Authors: Shiyu Zhao ORCID: https://orcid.org/0000-0003-3098-8059 0 Shiyu Zhao School of Engineering, Westlake University, Hangzhou, China View author publications Search author on: PubMed Google Scholar Offers a friendly mathematical intro to reinforcement learning for thorough and swift understanding Covers coherent and systematic content including fundamental concepts, basic problems, and classic algorithms Includes a wealth of examples to help illustrate the topics discussed 30k Accesses 43 Citations 3 Altmetric This is a preview of subscription content, log in via an institution to check access. Access this book Log in via an institution Subscribe and save Springer+ from €37.37 /Month Receive 10 units per month Download 1 article/chapter for 1 unit Get selected eBooks for 7 units Cancel anytime View plans Buy Now eBook EUR 71.68 Price includes VAT (China (P.R.)) Available as PDF Read on any device Instant download Own it forever Buy eBook Softcover Book EUR 59.99 Price excludes VAT (China (P.R.)) Compact, lightweight edition Free s"
+  },
+  {
+   "doc_id": "D013",
+   "url": "https://github.com/RoboParty/INTACT-JEPA",
+   "score": 15.394,
+   "excerpt": "tems INTACT-JEPA Public forked from zju3dv / INTACT-JEPA Notifications You must be signed in to change notification settings Fork 10 ( 10 ) Star 19 ( 19 ) You must be signed in to star a repository About INTACT: Isomorphic Intent-to-Action Learning for Search-Free World Models. zju3dv.github.io/INTACT/ Resources Readme License Contributing Contributing Cite this repository Activity Custom properties Stars 19 stars Watchers 0 watching Forks 10 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 33 Commits 33 Commits Folders and files Name Name Last commit message Last commit date .github .github assets assets docs docs tools tools .gitattributes .gitattributes .gitignore .gitignore CITATION.cff CITATION.cff CONTRIBUTING.md CONTRIBUTING.md LICENSE LICENSE NOTICE.md NOTICE.md README.md README.md README_CN.md README_CN.md View all files Repository files navigation README Contributing License More items INTACT: Isomorphic Intent-to-Action Learning for Search-Free World Models Train a world model to answer the control query it will receive at deployment. End-to-end JEPA world modeling for goal-conditioned robot control without broad action search. Junhan Sun 1,4 · Hao Zhao 2,4,† · Guofeng Zhang 1,3,† 1 State Key Laboratory of CAD&CG, Zhejiang University 2 Institute for AI Industry Research (AIR), Tsinghua University 3 InSpatio · 4 R"
+  }
+ ]
+}

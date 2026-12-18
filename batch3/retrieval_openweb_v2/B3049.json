@@ -1,0 +1,51 @@
+{
+ "id": "B3049",
+ "query": "他们用的是开源 Harness Deep Agents（基于 LangGraph）。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:24:33+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GitHub - langchain-ai/deepagents: The batteries-included agent harness. · GitHub",
+   "url": "https://github.com/langchain-ai/deepagents",
+   "snippet": "# langchain-ai/deepagents"
+  },
+  {
+   "title": "Deep Agents overview",
+   "url": "https://docs.langchain.com/deepagents",
+   "snippet": "# Deep Agents overview"
+  },
+  {
+   "title": "Deep Agents overview - Docs by LangChain",
+   "url": "https://docs.langchain.com/oss/python/deepagents/overview",
+   "snippet": "# Deep Agents overview"
+  },
+  {
+   "title": "Deep Agents overview",
+   "url": "https://docs.langchain.com/oss/python/deepagents/overview?_rsc=10zi5",
+   "snippet": "# Deep Agents overview"
+  },
+  {
+   "title": "Open Source Agent Stack | LangChain OSS Overview",
+   "url": "https://www.langchain.com/oss-overview",
+   "snippet": "### Three layers for building reliable agents"
+  },
+  {
+   "title": "Deep Agents overview - Docs by LangChain",
+   "url": "https://docs.langchain.com/oss",
+   "snippet": "# Deep Agents overview"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/langchain-ai/deepagents",
+   "status": 200,
+   "text": "GitHub - langchain-ai/deepagents: The batteries-included agent harness. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} langchain-ai deepagents Repository navigation Code Issues 186 ( 186 ) Pull requests 69 ( 69 ) Discussions Actions Security and quality 2 ( 2 ) Insights More items deepagents Public Notifications You must be signed in to change notification settings Fork 4.6k ( 4.6k ) Star 32.1k ( 32.1k ) You must be signed in to star a repository About The batteries-included agent harness. docs.langchain.com/deepagents Topics ai deepagents harness harness-engineering langchain langgraph python typescript Resources Readme MIT license Code of conduct Code of conduct Contributing Contributing Security policy Security policy Activity Custom properties Stars 32.1k stars Watchers 141 watching Forks 4.6k forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 5,278 Commits 5,278 Commits Folders and files Name Name Last commit message Last commit date .agents/ skills/ textual-screenshot .agents/ skills/ textual-screenshot .githooks .githooks .github .github .robin .robin .vscode .vscode examples examples libs libs .dockerignore .dockerignore .gitignore .gitignore .markdownlint.json .markdownlint.json .mcp.json "
+  },
+  {
+   "url": "https://docs.langchain.com/deepagents",
+   "status": 200,
+   "text": "Deep Agents overview - Docs by LangChain Documentation Index Fetch the complete documentation index at: /llms.txt Use this file to discover all available pages before exploring further. Skip to main content Docs by LangChain home page Build Search... ⌘ K Ask AI GitHub Try LangSmith Try LangSmith Search... Navigation Deep Agents overview Overview Managed Agents Deep Agents LangChain LangGraph OpenWiki Integrations Learn Reference Contribute Python Overview Get started Quickstart Customization Models Comparison with Claude Agent SDK Benchmarks Changelog Deployment Managed Agents BETA Going to production Execution environment Tools Backends Permissions Multimodality Sandboxes Browser use Interpreters Streaming Context management Skills Memory Retrieval Context engineering Profiles Beta OpenWiki Delegation Subagents Dynamic subagents Async subagents Steering Human-in-the-loop Grading rubrics Middleware Overview Prebuilt middleware Custom middleware Frontend Overview Patterns Protocols Agent Client Protocol (ACP) MCP with LangChain A2A with LangSmith AG-UI On this page Back to top Choose how to run Deep Agents Self-host with the SDK Try it Quickstart Core capabilities Execution environment Tools and MCP Virtual filesystem access Filesystem permissions Code execution Streaming Context management Skills Memory Summarization and context offloading Prompt caching Delegation Task planning Subagents Steering Human-in-the-loop Get started Deep Agents overview Copy page Copy page Agent harness for planning, subagents, and file-system context, available as LangSmith Managed Agents or the Deep Agents SDK Copy page Copy page Deep Agents is the agent harness for complex, multi-step work. It adds planning, a virtual filesystem for context, subagent spawning, and long-term memory on top of LangChain and LangGraph. On popular benchmarks, Deep Agents is competitive with each frontier model’s native harness, often at a lower cost. For results, see Benchmarks . Start with LangSmith Managed Agents to run production agents without having to manage infrastructure. Alternatively, for maximum flexibility while using the same Deep Agents harness, use the Deep Agents SDK and host agents yourself, or run a custom Agent Server . The langchain-build-agent skill helps your coding agent choose between Deep Agents, LangGraph, and LangChain and use their current APIs. To install it, see LangSmith skills . Choose how to run Deep Agents LangSmith Managed Agents Build deep agents with managed deployment infrastructure for complex, long-running tasks. LangSmith runs the harness, Agent Server, sandboxes, and schedules. Start here Deep Agents SDK The same deep agents harness with maximum flexibility. Host agents yourself, or run a custom Agent Server when you need more control over the runtime. Use the SDK Deep Agents includes the following capabilities: Take actions in an environment : Take actions via tools, read and write files, execute code Connect to your data : Load memories, skills"
+  }
+ ]
+}

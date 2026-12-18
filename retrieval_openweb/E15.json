@@ -1,0 +1,51 @@
+{
+ "id": "E15",
+ "query": "一句 Prompt，免费挖出关键词差距（竞品在 Google 吃到的流量你漏了多少）。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T14:23:31+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "How to find a competitor's keywords with ChatGPT or Claude",
+   "url": "https://alexandria.firecrawl.dev/guides/find-competitor-keywords",
+   "snippet": "# How to find a competitor's keywords with ChatGPT, Claude, or any AI assistant"
+  },
+  {
+   "title": "Keyword Gap Analysis - enfra.ai",
+   "url": "https://enfra.ai/use-cases/keyword-gap-analysis",
+   "snippet": "## Competitor keywords you're missing - filtered to what's winnable"
+  },
+  {
+   "title": "Competitor Keyword Research: Free Keyword Gap | Rank Prompt",
+   "url": "https://rankprompt.com/tools/free-competitor-keyword-gap",
+   "snippet": "# Competitor keyword research"
+  },
+  {
+   "title": "What Keywords Do My Competitors Rank For? Free Ways + Who Beats You",
+   "url": "https://bigideasdb.com/what-keywords-do-my-competitors-rank-for",
+   "snippet": "## How do you see what keywords a competitor ranks for, for free?"
+  },
+  {
+   "title": "Keyword Gap Analysis: Find the Keywords Competitors Win",
+   "url": "https://www.outrank.so/blog/keyword-gap-analysis",
+   "snippet": "|[Outrank competitor analysis](https://outrank.so/seo-competitor-analysis) |Head-to-head comparison |1 |Topics and keyword gaps with a playbook; no login |✓ |"
+  },
+  {
+   "title": "关键词差距分析：如何找到竞争对手的关键词",
+   "url": "https://www.sorank.com/zh/blog-geo-seo/keyword-gap-analysis",
+   "snippet": "阅读时间"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://alexandria.firecrawl.dev/guides/find-competitor-keywords",
+   "status": 200,
+   "text": "How to find a competitor's keywords with ChatGPT or Claude Match your resume to 8.2M+ open roles, right from ChatGPT or Claude. Start your search → Alexandria Tools Providers Creators Benchmarks Rankings Datasets Docs Overview Connect Firecrawl // Get started // Ready to build? Start getting Web Data for free and scale seamlessly as your project expands. No credit card needed. Start for free Connect Firecrawl See our plans Are you an AI agent? See setup options Table of Contents Starter prompt How to find a competitor's keywords with AI What keyword data can you get via Firecrawl Alexandria? Why use Firecrawl Alexandria to find a competitor's keywords? What counts as a competitor's keywords? Where to find a competitor's keywords How to find a competitor's keywords in Claude How to find a competitor's keywords in ChatGPT How to find a competitor's keywords in Grok How to find a competitor's keywords in Claude Code, Cursor, and other AI agents How to find a competitor's keywords with the Firecrawl API Example output Limits to know Related guides Guides How to find a competitor's keywords with ChatGPT, Claude, or any AI assistant Last updated: Nov 10, 2026 Finding a competitor's keywords means getting the list of search terms their domain ranks for, the ones they pay for, and the volume and position behind each, so you can see which of those terms you are missing. Keyword tools keep that data behind subscriptions and daily caps. Connect an AI assistant to Firecrawl Alexandria and it fetches the same data from DataForSEO, with Serpstat, Moz, and Adyntel as cross-checks, and hands back a ranked list you can act on. Connect Firecrawl Starter prompt Replace any bracketed placeholders, then paste this prompt into an assistant connected to Firecrawl: Use Firecrawl Alexandria to find the keywords that [competitor.com] ranks for in the United States, in English. Show me the price of each tool before you run it. Give me: - Their top 50 organic keywords by monthly search volume, with the ranking position and the page that ranks - The keywords where they hold a Google ad, with the ad position and cost per click - Which of those organic keywords [mysite.com] does not rank for - Their five closest organic competitors and how many keywords each shares with them Treat volumes and positions as index estimates, and say which tool each number came from. How to find a competitor's keywords with AI Follow these steps to find a competitor's keywords: Link Firecrawl to the assistant you already use. Claude, ChatGPT, Claude Code, Grok Build (formerly Cursor), and other MCP clients each have a setup section further down. Name the domain, the country, and the language. Keyword data is per market, so \"zapier.com, United States, English\" returns a different list from \"zapier.com, United Kingdom, English\". Give the domain without https:// or www. Ask for organic, paid, or both. The assistant selects the tool in Firecrawl Alexandria that fits, tells you the price in Firecrawl c"
+  },
+  {
+   "url": "https://enfra.ai/use-cases/keyword-gap-analysis",
+   "status": 200,
+   "text": "Keyword Gap Analysis | Enfra Use Cases Audits Technical SEO Audit Schema Markup Audit Heading Structure Audit Internal Linking Audit Backlink Audit White Label SEO Audit Research Keyword Research Keyword Gap Analysis Content Gap Analysis Competitor SEO Analysis SERP Analysis Topical Cluster Map Content SEO Content Brief SEO Content Writing Content Refresh Meta Title & Description Reporting Rank Tracking AI Overview Tracking Lost Rankings Recovery Monthly SEO Report Automated SEO Reports SEO Client Reporting SEO Reporting Software Pricing Blog Start Using for Free USE CASE · COMPETITIVE SEO Keyword Gap Analysis Get the keywords your competitor ranks for that you don't - filtered, ranked, and ready to act on. Enfra Prompt Copy prompt Find keywords that [competitor domain] ranks for that [my domain] does not. Filter for keywords with search volume above 200 and organic difficulty below 40. Sort by importance (volume x intent) and export the top 50 to Google Sheets. Run this in Enfra → No credit card. No setup. Runs on your data in under 60 seconds. 01 What this does Competitor keywords you're missing - filtered to what's winnable 01 Find competitor keyword gaps Enfra pulls every keyword the competitor domain currently ranks for and cross-references it against your domain. Keywords where your competitor ranks but you don't appear with position, volume, difficulty, and CPC - the full picture of what you're missing. 02 Filter to what's achievable Keywords below 200 monthly searches or above difficulty 40 are removed automatically. What remains is the intersection of what's worth targeting and what's actually winnable - not a raw dump of every keyword your competitor has ever appeared for. 03 Score, rank, export top 50 Each keyword is scored by volume × commercial intent. High-volume buyer keywords surface first. The top 50 by importance score are exported to a new Google Sheet - ready to drop into a content roadmap, hand to a writer, or brief to a PPC team. 02 What you get A ranked sheet showing exactly where your competitor beats you sheets.google.com - Keyword Gap: competitor.com vs acmecorp.com Sheets Keyword Gap Analysis - competitor.com vs acmecorp.com - Jun 2026 Saved to Drive Competitor competitor.com 342 keywords analyzed vs Your domain acmecorp.com 87 gap keywords after filters A1 Keyword Filters: ✓ Volume > 200 ✓ Difficulty < 40 ✓ You not ranking ↓ Sorted by importance score Top 50 of 87 shown Keyword Comp. Rank Your Rank Volume / mo Difficulty CPC Intent Score 1 seo reporting software #3 Not ranking 3,600 28 $16.40 Commercial 9,820 2 white label seo reports #5 Not ranking 2,900 31 $19.20 Commercial 8,410 3 automated seo audit tool #7 Not ranking 2,400 35 $12.80 Transactional 7,200 4 seo rank tracking tool #4 Not ranking 1,900 29 $9.60 Transactional 5,700 5 how to build seo reports for clients #6 Not ranking 1,300 38 $5.20 Informational 2,860 6 seo client dashboard free #9 Not ranking 880 22 $11.30 Commercial 2,640 7 google search console rep"
+  }
+ ]
+}

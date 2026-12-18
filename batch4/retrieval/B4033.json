@@ -1,0 +1,25 @@
+{
+ "id": "B4033",
+ "query": "该测算称 2028 年底 AI 会在绝大多数领域「全面碾压」人类顶尖专家。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D016",
+   "url": "https://www.163.com/dy/article/LE2CP3VI055695CS.html",
+   "score": 48.895,
+   "excerpt": "马斯克：2028年AI在认知任务上远超人类顶尖水平的概率是100%；2-3年内智能体token用量将是人类的1000倍|人工智能|首席科学家|埃隆_马斯克|openai_网易订阅 网易首页 应用 网易新闻 网易公开课 网易红彩 网易严选 邮箱大师 网易云课堂 快速导航 新闻 国内 国际 王三三 体育 NBA CBA 综合 中超 国际足球 英超 西甲 意甲 娱乐 明星 电影 电视 音乐 封面故事 财经 股票 原创 智库 汽车 购车 车型库 科技 网易智能 原创 IT 互联网 通信 时尚 艺术 旅游 手机 / 数码 惊奇科技 易评机 家电 房产 / 家居 北京房产 上海房产 广州房产 楼盘库 设计师库 案例库 教育 留学 高考 查看网易地图 登录 注册免费邮箱 注册VIP邮箱（特权邮箱，付费） 免费下载网易官方手机邮箱应用 安全退出 移动端 网易公开课 TED 中国大学视频公开课 国际名校公开课 赏课·纪录片 付费精品课程 北京大学公开课 英语课程学习 网易严选 新人特价 9.9专区 新品热卖 人气好物 居家生活 服饰鞋包 母婴亲子 美食酒水 支付 一卡通充值 一卡通购买 我的网易支付 网易跨境支付 邮箱 免费邮箱 VIP邮箱 企业邮箱 免费注册 客户端下载 网易首页 > 网易号 > 正文 申请入驻 马斯克：2028年AI在认知任务上远超人类顶尖水平的概率是100%；2-3年内智能体token用量将是人类的1000倍 2026-12-13 21:10:06 来源: 问问马斯克AskMusk 上海 举报 0 分享至 用微信扫码二维码 分享至好友和朋友圈 在马斯克肩膀上看世界 欢迎订阅或加星标 12月12日-13日，马斯克在X上接连回复了两条帖子，对人工智能未来两三年的发展做了新的预测。 1、2-3年内智能体的token用量将是人类的1000倍 12日凌晨，他在X上回复研究机构a16z的一条帖子时说： 两到三年内，智能体token用量将是人类的1000倍。 a16z引用了来自OpenRouter的《State of AI 2026》报告，报告显示，智能体的 token 用量在2月2日那一周超过人类；最新一周，智能体为 203 万亿，人类为 24.4 万亿，混用为 23.1 万亿。智能体的用量已大约是人类10倍。 OpenRouter 每周 token 用量图 OpenRouter 是全球最大的AI模型的统一入口和交易市场，目前对接全球700 多个模型、100 多家推理服务商。 OpenRouter 在报告中说明，智能体和人类的用法的差别很明显。人在聊天框里一句一句地提问，读完回答再接着问。智能体则是人交代目标之后，由程序自己连续调用模型、调用工具，并反复把自己之前的工作重新读一遍。10月，被归为智能体的密钥平均每段对话有 112 轮，人类为 6 轮；智能体密钥 80% 的请求调用了工具，人类密钥只有 1%。 这一比例的大幅变化说明智能体正在以远超人类的速度在使用AI工具。 2、2028年底出现ASI的概率约为100% 12月13日，一位用户在X上援引Anthropic的报告称，2028年底，人工智能在大多数认知任务上的能力（ASI）将远远超过人类顶尖水平，这一概率大于五成。 不仅包括编程和数学，也包括生物学、医学、物理学、材料科学、芯片设计等领域的认知工作。"
+  },
+  {
+   "doc_id": "D033",
+   "url": "https://www.cls.cn/detail/2563762",
+   "score": 42.101,
+   "excerpt": "Anthropic联合创始人：明年AI带来的冲击感将是今年的十倍 关于我们 网站声明 联系方式 用户反馈 网站地图 帮助 首页 电报 话题 盯盘 VIP FM 投研 下载 Anthropic联合创始人：明年AI带来的冲击感将是今年的十倍 原创 环球市场情报 2026-12-16 16:45 星期三 财联社 李莹 责编 林琦 ①Anthropic联创Jack Clark预计，明年AI带来的冲击感或将十倍于今年，科研和机器人领域将迎剧变； ②他认为，AI自行研发下一代AI的“递归自我改进”或于2027年成为可能，较其此前预测提前； ③他不认为AI会灭绝人类，但警示生物武器等风险仍不容忽视。 财联社12月16日讯（编辑 李莹） “明年AI带来的冲击感或将十倍于今年，不如趁圣诞节多睡一会儿”，Anthropic联合创始人近日接受采访时作出上述表示。 他同时承认，自己此前关于AI可能灭绝人类的说法过于轻率，但警示生物武器等风险仍不容忽视。 据媒体当地时间12月15日报道， Anthropic联合创始人Jack Clark在接受采访时表示，AI正处于转折点。“我们现在已经看到迹象，AI即将给科学研究和机器人领域带来它在编程领域带来的那种改变。” 谈及2027年的AI发展， Clark说：“明年的感觉会是今年的十倍。” 他建议人们趁圣诞节多睡一会儿，并表示自己也打算这样做。 在科研领域，他以2026年AI在数学研究中的进展作为早期例证，并称AI系统将直接开展前沿科学研究，推动人类进入“一个新的发现时代”。 “十倍”之说是Clark的个人预测，并非Anthropic的产品发布计划。报道指出，AI在科研方面的成果仍需独立验证，机器人在现实世界中的实际作用也有待进一步证明。 递归自我改进或于2027年成为可能 Clark还谈到“递归自我改进”，即AI自行研发下一代AI，并不断重复这一过程。在他看来，这一设想更可能在2027年就具备技术条件，而不必等到2028年。 他对这一时间点的预测已经提前。2026年5月4日，Clark在其个人通讯《Import AI》中估计，到2028年底，AI无需人类参与即可研发后继模型的概率超过60%；2026年10月12日，他在该通讯中改变了判断，认为与2028年相比，完全的递归自我改进在2027年成为可能的概率更大。 即便技术上成为可能，Clark表示，Anthropic仍认为人类应当保持掌控。 不认为AI会灭绝人类，但警示多重风险 5月20日，Clark在牛津大学演讲时曾称，AI导致全人类死亡的可能性并不为零。 此次被问及AI是否会让人类灭绝时，他给出了否定回答，认为人类的韧性极强，并承认自己先前的说法过于轻率。 但他强调，这并不等于否认AI存在严重风险。 他尤其担忧生物武器 ，因为用来加快医学发现的工具，也可能被人用于危险实验，若不认真防范，不排除会造成大量人员死亡。 据报道，谈及可供外界自行下载部署的开放权重模型，Clark认为，它们是维护经济主权的有力工具，但相关风险尚未解决，目前也不清楚怎样的政策应对才算正确。 Clark也谈到了就业，称Anthropic的模型测算显示，白领岗位可能面临明显压力。 至于为何尚未出现白领大规模裁员，他援引公司经济学家的观点称，由于经济总量庞大，AI的影响需要较长时间才会体现在就业数据中。 在安全防护"
+  },
+  {
+   "doc_id": "D015",
+   "url": "https://digg.com/science/yj7xu45x",
+   "score": 34.621,
+   "excerpt": "Digg Toggle Sidebar Home Technology Gaming Entertainment World & Business Science Sports AI Home Home Technology Technology Gaming Gaming Entertainment Entertainment World & Business World & Business Science Science Sports Sports AI AI Home Home Technology Technology Gaming Gaming Entertainment Entertainment World & Business World & Business Science Science Sports Sports AI AI Musk leaves almost no ‘maybe’ in his 2028 superintelligence forecast · Digg Science Report Musk leaves almost no ‘maybe’ in his 2028 superintelligence forecast Elon Musk puts superintelligence by the end of 2028 at approximately 100%, responding to an unverified social-media research summary. digg it 86 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 LG DE NC 8 Sources , , TLDR Elon Musk replied “The probability is ~100%” to a post claiming Anthropic research gives artificial superintelligence a greater-than-50% chance by the end of 2028. His reply offered no calculation, and the paper behind the post's claim wasn't available for inspection. Combined views 1.8M 8 Sources , first seen 7d ago Combined views 1.8M 8 Sources , first seen 7d ago 21.9K likes Image: @_NathanCalvin on X 7d ago first seen 7d ago 21.9K likes 988 comments 3K saves 1.4K reposts 988 comments 3K saves 1.4K reposts Elon Musk put the probability of artificial superintelligence arriving by the end of 2028 at approximately 100% in a December 11, 20"
+  }
+ ]
+}

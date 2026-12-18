@@ -1,0 +1,25 @@
+{
+ "id": "D01",
+ "query": "Anthropic 让 950 个 Claude Agent 去分析海量基因数据、寻找有研究价值的逆转录酶，最终发现了一套此前尚未被完整描述的酶系统。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D036",
+   "url": "https://www.anthropic.com/research/claude-discovers-novel-enzyme-system",
+   "score": 51.877,
+   "excerpt": "Claude discovers a novel enzyme system \\ Anthropic Skip to main content News Research Policy Commitments Company Try Claude 01 About our lab Claude discovers a novel enzyme system with CRISPR-like repeats 01 About our lab 02 How we work 03 Claude finds ART Published Sep 23, 2026 Topics Life sciences Discovery Agents Research programs See more... Related articles Science Nov 6, 2026 Teaching AI to build scientific models View more We’re introducing a new life sciences research group and laboratory at Anthropic. Our focus is on fundamental biology research using Claude: exploring datasets of DNA to identify uncharacterized protein families, generating hypotheses at scale, and testing them through experiments in the lab. This post introduces the team behind this work and shares early results in which Claude discovered a novel enzyme system with properties reminiscent of CRISPR, with only high-level direction from our scientists. Many discoveries that have revolutionized biology and medicine started with a scientist noticing something odd in the staggering diversity of molecular machines found in nature. Restriction enzymes , proteins that cut DNA at specific short sequences , were found in bacterial immune systems, where they destroy the DNA of invading viruses. Researchers realized they could use these enzymes to cut DNA at chosen places and splice genes from one organism into an"
+  },
+  {
+   "doc_id": "D029",
+   "url": "https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation",
+   "score": 41.173,
+   "excerpt": "Donating MCP to the Agentic AI Foundation \\ Anthropic Skip to main content News Research Policy Commitments Company Try Claude 01 Model Context Protocol Donating the Model Context Protocol and establishing the Agentic AI Foundation 01 Model Context Protocol 02 The Linux Foundation and the Agentic AI Foundation 03 Donating the Model Context Protocol 04 The future of MCP Published Dec 9, 2025 Category Announcements Topics Model Context Protocol Open source Partnerships Agents Tool use See more... Related articles Product Oct 22, 2026 Donating Agent Skills to the Agentic AI Foundation View more Today, we’re donating the Model Context Protocol (MCP) to the Agentic AI Foundation (AAIF), a directed fund under the Linux Foundation , co-founded by Anthropic, Block and OpenAI, with support from Google, Microsoft, Amazon Web Services (AWS), Cloudflare, and Bloomberg. Model Context Protocol One year ago, we introduced MCP as a universal, open standard for connecting AI applications to external systems. Since then, MCP has achieved incredible adoption: Across the ecosystem: There are now more than 10,000 active public MCP servers, covering everything from developer tools to Fortune 500 deployments; Across platforms: MCP has been adopted by ChatGPT, Cursor, Gemini, Microsoft Copilot, Visual Studio Code, and other popular AI products; Across infrastructure: Enterprise-grade infrastructure no"
+  },
+  {
+   "doc_id": "D069",
+   "url": "https://www.anthropic.com/",
+   "score": 38.683,
+   "excerpt": "Home \\ Anthropic Skip to main content News Research Policy Commitments Company Try Claude AI research and products that put safety at the frontier. AI will have a vast impact on the world. Anthropic is a public benefit corporation dedicated to securing its benefits and mitigating its risks. Inside Anthropic A podcast about making AI, and the questions that come with it. Learn more Announcements Nov 9, 2026 Introducing Fable 5.2 and Mythos 5.2 Our most capable models for daunting technical work. Claude Fable 5.2 sets a new bar in coding, finance, and the sciences. Model Details Fable Mythos System Card View Read announcement Announcements Sep 22, 2026 Introducing Claude Opus 5.5 Claude Opus 5.5 leads in agentic coding and knowledge work, and costs 40% less to run than Opus 5 on typical workloads. Model Details Opus System Card View Read announcement Announcements Sep 28, 2026 Introducing Claude Sonnet 5.5 Claude Sonnet 5.5 is a clear upgrade over Claude Sonnet 5, runs 30%+ faster, and costs up to 30% less for most work. Model Details Sonnet System Card View Read announcement Learn more Learn more Institute The Anthropic Institute Our effort to confront the most significant challenges that powerful AI will pose to our societies. Alignment Claude's Constitution A detailed description of our vision for Claude’s values and behavior. Responsible Scaling Policy Responsible scaling pol"
+  }
+ ]
+}

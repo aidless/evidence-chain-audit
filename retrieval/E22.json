@@ -1,0 +1,25 @@
+{
+ "id": "E22",
+ "query": "上百个 iPhone 同屏管理，不用买真机（一台电脑开一墙模拟器）。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D057",
+   "url": "https://peachsim.com/docs/peach/platforms",
+   "score": 33.088,
+   "excerpt": "nshots CI and GitHub GitHub PR recordings Tests in CI Test results Agents Setup CLI use Agent devtool (Inspect) MCP and agent tools Guides Configuration Reporting issues Troubleshooting Architecture How Peach works Proof Cloud (beta) Overview Pricing API REST API CLI Supported platforms Peach runs iOS, React Native, One, and experimental Android Compose apps on simulated iOS 27 and Android 17 devices. # Apps App Status What it needs iOS apps (SwiftUI, UIKit, or both) Supported A SwiftPM package, .xcodeproj or .xcworkspace . Peach compiles it with the Swift toolchain it pins (Swift 6.4.0) and installs on first use. React Native and Expo apps on iOS Supported The new architecture: React Native 0.76 or later. Peach loads the bundle your Metro or Expo dev server serves, or a built bundle file. One apps Supported Your One dev server. Peach reads your one() config with no plugin. React Native and Expo apps on Android Experimental Run a Metro or Expo dev server, or a bundle built for Android. Most Expo modules' Android code does not run yet. Android apps (Kotlin and Jetpack Compose) Experimental An app module with its manifest and Gradle files, Kotlin sources, and a Java runtime for the pinned Kotlin toolchain. React Native and One apps run on the simulated iPhone, and experimentally on the simulated Android phone. Open any of them with peach open . # Native code Peach compiles your a"
+  },
+  {
+   "doc_id": "D023",
+   "url": "https://www.leiphone.com/category/academic/BXjWOUI66AzwatGz.html",
+   "score": 8.614,
+   "excerpt": "ng介绍，Skydive在Fastest模式下 每分钟可完成约300次 点击。 在桌面操作基准OSWorld 2.1上，Skydive完成单项任务平均约需2分钟，原有方案约需11分钟，准确率保持在相近水平。 值得注意的是，两组测试使用的底层模型均为GPT-6.1 Terra。这次提速涉及模型推理、网络传输和客户端软件的整体优化。OpenAI还重新设计了安全检测系统，能够在高速交互过程中检查模型即将执行的动作。 目前，Skydive率先在ChatGPT macOS桌面端推出。 02 RUA让通用Agent操作机器人， 实时化仍待突破 从电脑延伸到机器人，具身智能领域有另一条相近路线，让通用大模型操作机器人。这类探索被称为 RUA（Robot Use Agent，机器人操作智能体） 。 RUA与CUA有着相近的工作逻辑。CUA通过屏幕获取信息，调用鼠标和键盘操作软件。RUA则 通过摄像头、传感器获取环境信息，调用机器人控制接口完成物理操作。 从实现方式看，目前RUA已经出现两类不同探索。 一类是 代码驱动 ，由Agent根据任务生成程序，调用机器人已有的感知、规划和控制工具。另一类是 动作驱动 ，由模型根据环境信息直接生成机器人动作。代码驱动依赖工具调用和程序编排，动作驱动让大模型直接参与动作决策与生成。 这条路线已有一些代表性工作。 今年9月，GPT-6 Astra展示了零样本机器人操作能力。不用针对具体任务做专项微调，模型就能根据视觉信息生成操作指令，并在执行过程中纠正部分错误。 10月1日发布的OpenRUA把Claude Code等编程智能体接入ROS 2（机器人操作系统），让Agent自主读取传感器信息、编写程序并调用机器人运动控制功能。 在零样本仿真评测中，使用Claude Opus 5（High推理强度）的Claude Code在CaP-Bench和LIBERO-PRO上的任务成功率分别达到99%和87%，执行过程中无需访问仿真器的特权状态，和任务成功判定条件。 RUA为机器人任务开发提供了另一种思路。 开发者可以利用通用大模型理解任务、组织机器人已有的控制功能，并根据执行反馈调整操作。这有机会减少部分新任务对专项数据采集、模型训练和人工编程的依赖。 不过，现有RUA方案仍面临 推理延迟较高、依赖高性能闭源模型 等问题。机器人需要持续和环境交互，频繁等待模型决策会影响操作效率。 近期研究已经开始探索解决方案。12月3日发布的Fast-RUA通过强化学习与三维操作工具，把单轮决策延迟缩短到1秒以内。12月10日发布的Unified-RUA尝试把多模态推理、工具调用与连续动作生成整合进同一个模型。 03 Agent接入机器人， 具身智能圈关注三个新问题 我们梳理了近两日X、小红书上的相关帖子，并与部分具身智能开发者进行了交流。讨论主要集中在三个方面： 通用 Agent 的机器人操作能力 实时多模态交互如何迁移到物理世 界 以及 RUA 与 VLA、WAM 等技术路线之争 ▎ 第一，Agent操作机器人的能力边界在哪里？ 仿真测试率先出现。微软AI研究科学家Aravind Rajeswaran展示了Skydive控制Panda仿真机械臂完成积木堆叠的过程，任务中途还能根据语音指令，将目标颜色从红色改为黄色。 国内开发者也将Skydive接入宇树G"
+  },
+  {
+   "doc_id": "D072",
+   "url": "https://github.com/ccch1mneyyy/dsh-Go",
+   "score": 6.34,
+   "excerpt": "CURITY.en.md SECURITY.md SECURITY.md THIRD_PARTY_NOTICES.md THIRD_PARTY_NOTICES.md View all files Repository files navigation README Contributing AGPL-3.0 license Security More items 简体中文 · English DeepSeek Harness 的移动客户端，支持 Android · iOS · 鸿蒙（HarmonyOS） （ 使用指南 · 架构 ）。 Trendshift 全语言日榜 #1 · 2026-10-30 Deepy 和鲸娘，陪你干活 干活时敲代码，做完来个空翻，等你确认会举手。打开「App 外显示」，它们还会跟你到桌面。 互动动画： 淡定吃糖 下载 DSH Go Android、iOS、鸿蒙三端现已全部就绪！ 在 GitHub Releases 获取各平台安装包，Android 也可通过官网加速下载。 Android 提供 arm64 APK（支持应用内更新）；iOS（未签名 IPA）与鸿蒙（未签名 HAP）从 Releases 下载后自签安装。 第一次用请看 使用指南 （ 鸿蒙版 ），有问题欢迎来 论坛和 QQ 群 。 本机运行，也能遥控电脑 内置本机引擎，免 Root、免折腾。电脑上的 DSH，也能一键切过去接着用。 插话、打断，过程自动收好 回复中途也能插话，排队的消息随时「立即发送」。做完的过程折叠成一行。 原生界面，也有网页版 和官方网页版一键切换，停在同一段对话，下次打开还是你上次用的那个。 分享卡、对话回放和链接 回复一键做成分享卡。整段对话生成链接，对方在浏览器里回放，链接端到端加密。 横屏与平板 横屏手机和平板重新排版：侧栏常驻，内容居中，弹出键盘也不挤。 主题配色与桌面图标 六套主题色，也能跟随壁纸或自选颜色。四款桌面图标，三种功能图标风格。 中文，也说 English 全部界面支持英文，在设置里切换，默认跟随系统。 手机操控 看屏幕、帮你点，三档确认随你选，密码和支付等敏感操作默认交还给你。 可以做什么 DSH Go 是基于 DeepSeek Harness 构建的社区非官方移动客户端，完整支持 Android、iOS 与鸿蒙 （内置 DSH 0.3.0-rc.2 引擎；模型请求由你配置的提供方处理）。 本机运行与远程遥控 ：三端均内置本机引擎（Android 含 Ubuntu 环境，iOS / 鸿蒙支持可选 Linux），也可通过 SSH 或李国宝老师开发的 DSHarness Remote 随时切到电脑、服务器上的 DSH。 聊天、交互卡片与语音 ：支持多模型与第三方渠道、语音输入与语音通话、时间线任务干预、流式交互卡片（计算器/图表/表单/HTML 小应用），原生界面与网页版一键切换。 插件、连接器与 MCP ：内置插件市场与原生界面，直接在 App 内管理自定义 MCP 服务器与飞书、企业微信、钉钉、Notion 等官方连接器；仓库附带 SDK 与示例。 手机操控与系统操作 ：开启权限后由本机引擎辅助读屏、点按或执行系统操作（Android 无障碍 + Shizuku/ADB、iOS CoreDevice/XCTest、鸿蒙系"
+  }
+ ]
+}

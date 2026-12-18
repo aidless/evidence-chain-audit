@@ -1,0 +1,51 @@
+{
+ "id": "B4019",
+ "query": "近三分之二的科学家表示，AI 让他们开始研究过去认为不可能或不现实的问题。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-18T09:32:20+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "新数据揭示科学家如何真正使用AI · Newshot",
+   "url": "https://newshot.cc/article/20261215/xin-shu-ju-jie-shi-ke-xue-jia-ru-he-zhen-zheng-shi-yong-ai",
+   "snippet": "# 新数据揭示科学家如何真正使用AI"
+  },
+  {
+   "title": "https://saidthebot.com/story/2026-12-16/scientists-ai-new-research-questions",
+   "url": "https://saidthebot.com/story/2026-12-16/scientists-ai-new-research-questions",
+   "snippet": "AI research · Revised paper · 3 min read"
+  },
+  {
+   "title": "How scientists use AI: 8 hours a week saved, Google study finds",
+   "url": "http://aitoolsthisweek.com/how-scientists-use-ai",
+   "snippet": "# How scientists use AI: 8 hours a week saved, Google study finds"
+  },
+  {
+   "title": "How scientists really use AI, according to new data - Devoured - Daily Dev News",
+   "url": "https://devoured.fyi/digest-posts/devoured-december-16-2026/how-scientists-really-use-ai-according-to-new-data-4-minute/",
+   "snippet": "[Back to Devoured - December 16, 2026](https://devoured.fyi/digest-posts/devoured-december-16-2026/)"
+  },
+  {
+   "title": "Scientists using AI: time saved, harder questions",
+   "url": "https://news.ondevice-tools.com/articles/scientists-using-ai/",
+   "snippet": "# Scientists using AI save time and tackle harder questions"
+  },
+  {
+   "title": "Google AI in Science Report: Scientists Save 8 Hours a Week | CellCog",
+   "url": "https://cellcog.ai/blog/google-ai-in-science-report/",
+   "snippet": "# Google AI in Science Report: Scientists Save 8 Hours a Week"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://newshot.cc/article/20261215/xin-shu-ju-jie-shi-ke-xue-jia-ru-he-zhen-zheng-shi-yong-ai",
+   "status": 200,
+   "text": "新数据揭示科学家如何真正使用AI · Newshot Newshot / Latest Hot Picks Daily All Topics Categories Tags Wiki Sources API Paper Ink English 中文 Account All AI 4837 Developers 2658 Product & Design 791 Business & Funding 2715 Science & Research 544 Policy & Society 399 Papers 962 Tutorials 71 All categories → 新数据揭示科学家如何真正使用AI Source: Google AI 官方 Published: 12/15/2026, 23:00:00 AI English AI Save this Share Large text AI summary 谷歌、谷歌DeepMind与MIT FutureTech的新研究展示了科学家如何利用AI节省时间并解答新问题。 Translation (model translation, not the source's own text) 文章标题：新数据揭示科学家究竟如何使用 AI 科学发现是长期经济增长的主要驱动力之一。尽管人们对 AI 将如何影响科学持续抱有极大的热情——以及担忧——但我们可用于深入了解研究人员实际如何使用这些工具的数据一直很有限。 今天，作为我们“AI in Science”工作流的一部分，我们分享一组新的研究发现：AI in Science: Early Insights，这是一篇来自 Google、Google DeepMind 和 MIT FutureTech 的实证研究论文。这些新发现建立在我们此前的洞察之上，代表了我们持续探索科学家如何使用 AI 的承诺。我们采用隐私保护方法，汇集了超过 100 万条去标识化的 Gemini （Gemini App、Google AI Mode 和 Gemini API ）科学交互、185,000 个 Google Antigravity 智能体科学工作流，以及 22,000 个面向科学的专用 AI 工具，并对全球 1,600 多名活跃科学家进行了调查。 结论是：科学家在各领域广泛使用 AI 来完成一系列任务。研究人员报告称节省了大量时间，并表示 AI 正在帮助他们解决以前无法回答的科学问题。 回答更难的问题 近五分之四使用 AI 的科学家表示，AI 为他们节省了时间：AI 用户平均每周节省 8 小时，并表示他们将大部分时间重新投入到研究中。三分之二的科学家表示，他们现在可以研究以前认为不切实际或不可能的问题。得益于 AI，科学家报告在跨学科洞察（74%）、更宏大的目标（69%）和研究广度的扩展（66%）方面有所收获。当 AI 帮助研究人员跨学科连接想法时，它可以加速增长所依赖的突破。 图表显示在每周 40 小时工作制下，AI 每周节省约 8 小时，以及科学家如何重新分配这些时间（34% 用于研究产出）。 通用工具与专用工具搭配使用 科学家并非依赖一刀切的 AI。他们使用聊天机器人、智能体和专用工具来完成截然不同的工作。聊天机器人和智能体帮助他们进行假设生成、编码、分析和写作，而专用工具则处理特定领域的预测，例如蛋白质结构或天气预报。 他们也开始将这些工具搭配使用。Google Antigravity 的科学工作流中近 12% 提到了专用工具——包括生命科学领域的 AlphaFold 2 和 3 或 AlphaGenome——这让我们初步看到人们如何使用通用“编排器”智能体来操作特定领域的工具。 让科学惠及更多人 我们的发现显示，科学家使用 Gemini 的比例高于其他职业的人群。AI 现在触及约 94% 的科学子领域和略超过一半的所有科学任务（54%）——对于已发表研究中最常见的任务，这一比例升至近五分之四（79%）。尽管如此，各领域的采用情况仍有差异：计算机科学和数学等更形式化和计算性的领域在多达 10 项研究任务中有 8 项使用 AI，而药理学和毒理学等一些实验室领域仅为 10 项中的 3 项。 在全球范围内，采用情况仍不均衡，但 AI 在低收入和中等收入国家展现出潜力。虽然那里的科学家报告每日使用率较低，但 AI 帮助那里的 AI 用户节省了更多时间，科学家对其未来影响也更为乐观。 为真实世界成果而优化 AI 生成的想法只有在真实世界得到验证后才有意义。随着 AI 加速分析，36% 的科学家表示他们的主要瓶颈已向下游转移到物理实验、验证和写作。他们提到的其他挑战包括：未测试假设的积压日益增多（37%）、将超过四分之一节省的时间用于验证输出（50%）、认为低质量论文正在增加（49%），以及感到被推向更安全、有基准的问题（38%，而 28% 从事风险更高的工作）。 根据我们的调查，科学家希望看到更好的基准测试和审计工具、实操型 AI 评估培训以及同行评审改革——这些优先事项排在开放数据集、额外算力和验证资助之前。 与 Google 的 AI & Economy ATLAS 2.0 一样，AI in Science 是一项持续进行的研究工作。我们将与学术合作伙伴一起，持续评估并分享 AI 如何重塑科学，以帮助明确新模型和工具、培训、标准、投资和政策在哪些方面能发挥最大作用。 本文内容基于与 Google DeepMind AGI 经济学总监 Alex Imas 共同领导的研究。我们感谢 MIT FutureTech 的 Joseph Emmens、Ana Trisovic 以及总监 Neil Thompson 的合作与支持。 The translation is machine-generated and individual terms may be off. Nothing is rewritten or cut; the original is authoritative. Published by Google AI 官方 This site only summarises and aggregates; copyright stays with the original author. Headlines and summaries follow the source — where they differ, the original wins. Read the original ↗ Newshot · auto-aggregated industry news Articles 65216 Events 1423 Active sources 113 24h new 2140 This site automatically collects public sources and only summarises and aggregates them; copyright belongs to the original authors. Click a headline to read the origin"
+  },
+  {
+   "url": "https://saidthebot.com/story/2026-12-16/scientists-ai-new-research-questions",
+   "status": 0,
+   "text": ""
+  }
+ ]
+}

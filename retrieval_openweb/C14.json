@@ -1,0 +1,51 @@
+{
+ "id": "C14",
+ "query": "Chrome 代码库中 Titanium 发现的有效漏洞是同级竞品的 5 倍，并与 Wiz 合作仅用 15 分钟就挖出一项严重云端漏洞。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T14:20:35+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Gemini Titanium Found 140 Hidden Chrome Bugs: What It Means - Chrome Geek",
+   "url": "https://www.chromegeek.com/gemini-titanium-chrome-security/",
+   "snippet": "**Chrome just got a new bodyguard:** Google has introduced Gemini Titanium, an AI model built only for cyber defense, and Chrome is one of the first places it has been put to work. In [its announcement](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-"
+  },
+  {
+   "title": "Google's Gemini Titanium Finds 140 Unknown Chrome Vulnerabilities and Outscores GPT-6.2 at Exploit Writing",
+   "url": "https://xenospectrum.com/en/google-gemini-titanium-cyber-benchmark/",
+   "snippet": "On December 16, 2026, Google [announced](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/) Gemini Titanium, an AI model for cyber defense. In addition to finding and fixing vulnerabilities, it can write exploit code and perform penetrati"
+  },
+  {
+   "title": "DeepMind Launches Gemini Titanium, a… | AI Security Wire",
+   "url": "https://aisecuritywire.com/news-brief/gemini-titanium-fairwind-beacon-gated-cyber-model-deepmind-wiz-2026/",
+   "snippet": "## The field results"
+  },
+  {
+   "title": "Googleの新AI「Gemini Titanium」、Chromeで未知の脆弱性140件を発見　攻撃コード作成でもGPT-6.2を圧倒",
+   "url": "https://xenospectrum.com/google-gemini-titanium-cyber-benchmark/",
+   "snippet": "Googleは2026年12月16日、サイバー防衛向けAIモデル「Gemini Titanium」を [発表した](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)。脆弱性の発見や修正に加え、攻撃コードの作成や侵入テストにも対応する。一般公開はせず、審査を通過した重要インフラ事業者や同盟国の政府機関、認可を受けたセキュリティ検査・研究機関などに提供する。"
+  },
+  {
+   "title": "Google DeepMind's Gemini Titanium Finds 5x More Chrome Vulnerabilities Than Rival Models",
+   "url": "https://alphasignal.ai/news/google-deepmind-s-gemini-titanium-finds-5x-more-chrome-vulnerabilities-than",
+   "snippet": "## Takeaways"
+  },
+  {
+   "title": "谷歌推出Gemini Titanium，已验证漏洞是同类5倍 | 卡城网 KaCheng",
+   "url": "https://kacheng.ca/zh-hans/news/google-gemini-titanium-cybersecurity-model-chrome-vulnerabilities-2026/",
+   "snippet": "# 谷歌推出Gemini Titanium，已验证漏洞是同类5倍"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.chromegeek.com/gemini-titanium-chrome-security/",
+   "status": 200,
+   "text": "Gemini Titanium Found 140 Hidden Chrome Bugs: What It Means - Chrome Geek Skip to content Expand Menu Current Page Parent News Google AI Toggle Child Menu Current Page Parent Google Gemini Google Labs Google Workspace Chrome Browser Toggle Child Menu Chrome Extensions Browser Games Chrome Themes Chrome Wallpapers Chrome Tutorials Chromebooks Toggle Child Menu Chromebook Apps Chromebook Games Chromebook Tutorials Googlebook Toggle Child Menu Googlebook Apps Google TV The best ChromeOs Blog on the web. Search for: Search Home » Google AI » Google Gemini » Google’s Gemini Titanium Found 140 Hidden Chrome Bugs Google’s Gemini Titanium Found 140 Hidden Chrome Bugs by Sophie Sullivan December 16, 2026 Share Chrome just got a new bodyguard: Google has introduced Gemini Titanium, an AI model built only for cyber defense, and Chrome is one of the first places it has been put to work. In its announcement , Google says Chrome’s security team used it to find 140 Chromium vulnerabilities that nobody knew about. Why it matters to you: Chromium is the code behind Chrome on Windows, Mac and Linux, and the browser at the heart of every Chromebook and Googlebook. A bug that Google finds and fixes first is a bug attackers do not get to use against you. Key Takeaways What it is: Gemini Titanium is Google’s new frontier cybersecurity model, made to find, test and fix security flaws. Chrome went first: working inside Google’s CodeMender agent, it found 140 previously unknown Chromium vulnerabilities and 5x more verified vulnerabilities than competing models in its class. Better fixes: its patches beat the other leading models Google tested in over 97% of cases. Not for everyone: only approved partners can use it, through a new Fairwind Beacon tier of Google’s Fairwind Program. What you should do: nothing new. Keep Chrome and your Chromebook or Googlebook updated so the fixes reach you. Table of Contents Toggle 1. What Chrome’s security team found 2. What it means for Chrome, Chromebook and Googlebook users 3. How Titanium scores 4. Results outside Chrome 5. Who can use Gemini Titanium Our take 1. What Chrome’s security team found The test: Chrome’s security team ran Titanium through CodeMender, Google’s AI agent that finds and patches vulnerabilities automatically, on Chromium’s huge multi-process C++ codebase. The results: Titanium found five times more verified vulnerabilities than competing models in its class, including 140 that were previously unknown. Google says it was better at tracing bugs back to their root cause, and it caught flaws that span different parts of the browser, which earlier models missed. Better patches: when it came to writing fixes, Titanium produced higher-quality patches than the other leading models Google tested in over 97% of cases. A busy year for Chrome security: Google says the Chrome team’s system for finding and patching vulnerabilities landed more than 2,000 security fixes in 2026, and that adding Titanium will speed this up and i"
+  },
+  {
+   "url": "https://xenospectrum.com/en/google-gemini-titanium-cyber-benchmark/",
+   "status": 200,
+   "text": "Google's Gemini Titanium Finds 140 Unknown Chrome Vulnerabilities and Outscores GPT-6.2 at Exploit Writing | XenoSpectrum Skip to content News Tech Science AI Space Semiconductor Dashboard Support SEARCH ESC AI Space Semiconductors Quantum computing Enter to search English articles · Esc to close · ↑↓ to move の外に置く。 backdrop-filter を持つ要素は position:fixed の含有ブロックになるため、 内に置くとオーバーレイが header 内に閉じ込められる。 --> News Tech Science AI Space Semiconductor Dashboard Knowledge Base Support Contact Account Light Dark X Th Ig RSS Home Tech Google's Gemini Titanium Finds 140 Unknown Chrome Vulnerabilities and Outscores GPT-6.2 at Exploit Writing Tech Google's Gemini Titanium Finds 140 Unknown Chrome Vulnerabilities and Outscores GPT-6.2 at Exploit Writing Y Kobayashi Editorial process December 16, 2026, 21:40 UTC 13 min read AD Translated from the Japanese original Read the Japanese original On December 16, 2026, Google announced Gemini Titanium, an AI model for cyber defense. In addition to finding and fixing vulnerabilities, it can write exploit code and perform penetration testing. It will not be released publicly. Google will offer it to vetted critical-infrastructure operators, government agencies of allied countries, and authorized security-testing and research organizations. The gap with competitors was widest in the ability to turn known vulnerabilities into working attacks. In a test where the AI writes exploit code for Chrome vulnerabilities and runs it in the browser, Titanium succeeded on 33 of 52 tasks, well ahead of the 21 achieved by OpenAI's GPT-6.2 Astra. In an evaluation covering vulnerability discovery through to fixing, however, its lead over second place was only 2.1 points, and each run cost more. AD Contents 01. 33 to 21 in exploit writing, but only a 2.1-point lead in vulnerability fixing 02. Vulnerability fixing costs about 4.8 times as much as with GPT-6.3 Astra 03. Of 36 tasks where the bug was reproduced, 33 reached code execution in Chrome 04. About 15 points ahead of Neon in web-app penetration testing, 1.7 points in vulnerability discovery 4.1 Better resistance to attacks aimed at the AI itself 05. Google reports finding 140 unknown vulnerabilities in Chrome 06. API price is 30% of GPT-6 Cyber's, but actual task costs differ 07. Access requires approval under the newly created \"Fairwind Beacon\" program 08. Google is releasing cyber-specific AI in quick succession; early access in Japan is for a different model 33 to 21 in exploit writing, but only a 2.1-point lead in vulnerability fixing Exploit-writing ability was assessed with ExploitBench PLUS , a benchmark developed by Carnegie Mellon University and others. The AI is given a known vulnerability and its fix, and is evaluated on whether it can produce exploit code that actually works. A single vulnerability, or several related ones, counts as one task. The 33 tasks Titanium succeeded on were verified by the operators, but the overall ranking is still provisional. In addition, GPT-6."
+  }
+ ]
+}

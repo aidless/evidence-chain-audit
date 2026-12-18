@@ -1,0 +1,51 @@
+{
+ "id": "G112",
+ "query": "给 Codex 或 Claude Code 配上对应的 Skill，就能完成 PCB 设计和检查（不需要再装别的工具）。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T21:12:05+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GitHub - haohao-0725/PCB_Layout_with_AGENT_in_KiCAD: Agent Skill for Claude Code & Codex: KiCad PCB workflow with human checkpoints: design presets, yes/no decision checklist, 1:1 placement check befo",
+   "url": "https://github.com/haohao-0725/PCB_Layout_with_AGENT_in_KiCAD",
+   "snippet": "See a complete board generated end to end with the bundled tools, from wiring plan to fab zip: [examples/stepper-carrier-2axis](https://github.com/haohao-0725/PCB_Layout_with_AGENT_in_KiCAD/blob/main/examples/stepper-carrier-2axis) (NUCLEO-F446ZE + 2 × TMC2209,"
+  },
+  {
+   "title": "GitHub - Keitark/pcba-design-skills: Modular Codex and Claude Code skills for electronic product planning, circuit review, schematic humanization, PCB layout, PCBA release, and JLCPCB ordering. EN/JA.",
+   "url": "https://github.com/Keitark/pcba-design-skills",
+   "snippet": "PCBA Design Skills turns an idea, circuit description, native schematic,"
+  },
+  {
+   "title": "GitHub - nobkat/auto-pcb-skill: Claude Code skill: design a PCB from atopile to fab-ready gerbers, BOM and pick-and-place (KiCad + Freerouting) · GitHub",
+   "url": "https://github.com/nobkat/auto-pcb-skill",
+   "snippet": "## インストール"
+  },
+  {
+   "title": "GitHub - SPREsxm/claude-pcb-designer: Open Agent Skill for PCB design, review, deterministic calculations, DFM, and fabrication release. Works with Codex, Claude Code, KiCad, and EasyEDA/嘉立创EDA. · Git",
+   "url": "https://github.com/SPREsxm/claude-pcb-designer",
+   "snippet": "# SPREsxm/claude-pcb-designer"
+  },
+  {
+   "title": "GitHub - xutianq999/pcb-design-skill: KiCad PCB full-flow design & review skill for AI coding agents — schematic, placement, routing, SI/PI, DRC, JLCPCB fab export · GitHub",
+   "url": "https://github.com/xutianq999/pcb-design-skill",
+   "snippet": "## README.md"
+  },
+  {
+   "title": "GitHub - studio-edul/pcb-layout-skill: PCB layout skill for AI coding agents: deterministic placement checker, power-path calculators, post-route audit, Gerber-level netlist check (Agent Skills / Clau",
+   "url": "https://github.com/studio-edul/pcb-layout-skill",
+   "snippet": "## README.md"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/haohao-0725/PCB_Layout_with_AGENT_in_KiCAD",
+   "status": 0,
+   "text": ""
+  },
+  {
+   "url": "https://github.com/Keitark/pcba-design-skills",
+   "status": 0,
+   "text": ""
+  }
+ ]
+}

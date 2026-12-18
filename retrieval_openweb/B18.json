@@ -1,0 +1,51 @@
+{
+ "id": "B18",
+ "query": "25 年底 MCP 和 Skill 火起来的时候，主流做法是给传统软件修管道。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T14:19:56+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Agent、MCP、Skill、Cli、Model 一次讲透：老系统接入 AI 的概念地图与三条路径_腾讯新闻",
+   "url": "https://news.qq.com/rain/a/20261012A0994S00?app=news&id=20261012A0994S00&path=a&redirect_pc=1&suid=",
+   "snippet": "五个概念摆完，还有一对关系容易被漏掉。MCP 和 CLI 可以嵌套。一个 MCP Server 的内部实现，常常就是封装了一个 CLI。最小的例子，把 git bash 封装成 MCP Server，Agent 通过 MCP 协议间接调用 git 命令。对 Agent 来说，它只看到 MCP 这个标准外壳，背后是 CLI、API 还是脚本，它不需要知道。说得再直白一点，CLI 管工具怎么执行，MCP 管怎么把工具标准地暴露给 AI。记住这个嵌套关系，后面讲老系统改造会反复用到。"
+  },
+  {
+   "title": "Agent、MCP、Skill、CLI、Model：企业老系统接入 AI 的架构与改造路径-阿里云开发者社区",
+   "url": "https://developer.aliyun.com/article/1770341",
+   "snippet": "**简介：** 本文详解AI Agent接入企业老系统的核心架构与工程路径，基于MCP 2026规范，厘清Agent、Model、Skill、MCP、CLI五者分工，提出API封装、SDK/CLI适配、RPA自动化三种渐进式改造方案，并结合请假、PLM等实战案例，强调安全、权限与测试关键点。"
+  },
+  {
+   "title": "MCP A2A Skills 这三个词搞懂了 再去写你的智能体-腾讯云开发者社区-腾讯云",
+   "url": "https://cloud.tencent.com/developer/article/2599897?frompage=homepage&policyId=20240000&traceId",
+   "snippet": "#### **MCP：别再一套套写 SDK 了 ，这么干太累**"
+  },
+  {
+   "title": "The Death and Rebirth of MCP · danicat.dev",
+   "url": "https://danicat.dev/posts/the-death-and-rebirth-of-mcp/",
+   "snippet": "Two years after its launch, the [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) is getting a second life. Over the past year, Agent Skills and command line tools pushed local MCP tool wrappers aside, and many developers wrote the protocol off altogether."
+  },
+  {
+   "title": "Skills over MCP: How Bloomberg Helped Standardize Agent Skills at Scale | Bloomberg LP",
+   "url": "https://www.bloomberg.com/company/stories/skills-over-mcp-how-bloomberg-helped-standardize-agent-skills-at-scale",
+   "snippet": "Skills over MCP is a specification enhancement proposal (SEP) for MCP that, as its name implies, defines a convention for serving agent skills directly over an MCP server. Simply put, MCP servers can now serve both tools and instructions for using them effectively – that is, _skills_ – together, as "
+  },
+  {
+   "title": "Agent、MCP、Skill、CLI、Model：老系统接入 AI 的架构与改造路径_霍格沃兹软件测试开发_InfoQ写作社区",
+   "url": "https://xie.infoq.cn/article/fb4675d2951f110692ce3c1d6",
+   "snippet": "工程师提出需求："
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://news.qq.com/rain/a/20261012A0994S00?app=news&id=20261012A0994S00&path=a&redirect_pc=1&suid=",
+   "status": 200,
+   "text": "Agent、MCP、Skill、Cli、Model 一次讲透：老系统接入 AI 的概念地图与三条路径_腾讯新闻 Agent、MCP、Skill、Cli、Model 一次讲透：老系统接入 AI 的概念地图与三条路径 腾讯技术工程 2026-10-12 17:36 发布于 广东 腾讯技术工程官方账号 问AI · 车企老系统接AI，为何首仗要赢且赢得便宜？ 作者：robinji 这篇文章尝试回答两个问题：一是 Agent、 Skill 、 MCP 、 CLI 、Model 这五个概念到底是什么关系，谁调用谁；二是企业里跑了多年的老系统，该从哪里切入，AI 才用得起来。内容包括五概念的关系总图、一次工具调用的完整接力、老系统接入的三条路径（API 封装、CLI 包装、 RPA 兜底）、MCP 实现形式的完整分类，以及 BS 和 CS 两种架构的实战案例。 一、事情的起因 客户是国内某大型整车集团研究院的 IT 团队。集团管理层给他们下了一个课题，「让 AI 深入老业务系统」。这个提法里没有「上一套新的 AI 系统」。这两个说法差别很大，做过企业 IT 的人都懂，上新系统是采购问题，深入老系统是工程问题。管理层点了名，这道题躲不掉。 IT 同学犯难的地方，先出在概念层。Agent、Skill、MCP、CLI、Model，这些词现在满天飞。它们之间到底是什么关系，谁调用谁，标准和工具各是哪几个，平时没人系统讲过。 更实际的问题是，手里那些跑了十年八年的老系统，请假销假、 PLM 、各种内部平台，到底该从哪里下刀，AI 才用得起来。客户的需求很朴素，先讲明白，再谈怎么改。于是有了这场交流和那份 42 页的 PPT。 二、五个概念构成一支团队 客户的第一个问题是，这些概念到底是什么关系。我们的办法是打比方。别背技术名词，把整套 AI 系统想象成公司新入职的一支数字化团队。 概念 团队角色 干什么 Model（大模型） 大脑 负责想，推理与生成引擎 Agent 数字员工 负责干，目标驱动、自主规划、调用工具的闭环执行体 Skill 岗位技能手册 负责会，把流程和经验封装成 Agent 能加载的技能包 MCP 万能转接头 负责接，连接 AI 与外部系统的开放标准协议 CLI 对讲机 负责说，指令清晰、回执明确、可记录的交互通道 这里来逐个展开说说。 Model 是大脑。它有参数量、上下文窗口、多模态这些属性，但大脑再聪明，没有手脚也干不了活，模型本身碰不到你数据库里的一行数据。 Agent 是数字员工。你给它一个目标，它自己拆任务、找工具、执行、看结果、再调整，感知、规划、行动、观察、再规划，这是个闭环。最容易混的一点先说掉，Agent 是一套系统，Model 只是它的一个部件。 Skill 是岗位手册。新员工入职发一本手册，通用员工就变成领域熟手。Skill 干的就是这件事，触发条件加操作流程加领域知识加工具清单，工程化、可以版本管理的流程资产。它和 Prompt 不一样，Prompt 是随口叮嘱一句，Skill 是写进员工手册的 SOP。 MCP 是万能转接头，也是整场的重点。官方名字 Model Context Protocol，一个开放标准协议。一边是 Agent，一边是任意系统，数据库、API、文件、设备，不管什么插头，统一接口标准。 CLI 是对讲机，命令行接口。它有双重身份，给工程师用是高效操作，给 Agent 用是结构化调用。 五个概念摆完，还有一对关系容易被漏掉。MCP 和 CLI 可以嵌套。一个 MCP Server 的内部实现，常常就是封装了一个 CLI。最小的例子，把 git bash 封装成 MCP Server，Agent 通过 MCP 协议间接调用 git 命令。对 Agent 来说，它只看到 MCP 这个标准外壳，背后是 CLI、API 还是脚本，它不需要知道。说得再直白一点，CLI 管工具怎么执行，MCP 管怎么把工具标准地暴露给 AI。记住这个嵌套关系，后面讲老系统改造会反复用到。 三、它们怎么协同 概念讲完，第二个问题很自然。用户说一句话，背后到底发生了什么。就拿「帮我查一下上周的请假记录」这句话来说，这句话进去以后，背后是一场接力。 用户在 CLI 或者随便什么对话入口里说出这句话。Agent 接到目标，把任务交给 Model 规划。Model 判断这事要查 HR 系统，员工手册里有标准流程。Agent 加载对应的 Skill，按流程找到该调用的工具，通过 MCP 协议向请假销假 MCP Server 发起调用。MCP 服务器再去调老系统的 REST API。结果沿原路逐层返回，Agent 用人话告诉用户，你上周请了两天年假，剩余额度 8.5 天。 这里也把传统软件和AI里的属于尝试做个映射方便理解。 传统软件世界 AI 世界 微服务 Agent OpenAPI / REST MCP 内部 Wiki / SOP Skill SDK / 命令行 CLI 看明白这张表，所谓 AI 架构就不再是黑话。它是你画了十几年的架构图，只是上面换了一层内容而已。 四、老系统怎么改 这是客户最关心的部分，也是管理层课题的核心。 我们的第一个建议有点扫兴，没有银弹。方案取决于体检结果。 体检看四个维度，API 开放程度、文档完整性、鉴权体系、变更风险承受度。体检完走决策树，一共三条路。 第一条，API 封装为 MCP，首选。系统有开放 API，直接在前面加一个 MCP Server 薄封装层。改动最小，最稳定，可灰度。纪律只有一条，封装层只做协议转换，不碰业务逻辑。 第二条，CLI 包装，次选。没有 API 但有命令行、有运维脚本，把脚本封装成结构化 CLI，外面再包一层 MCP。前面 git bash 的例子就是这条路的最小样本，技术上的要求是 CLI 输出要结构化，最好是 JSON，Agent 才消费得动。 第三条，浏览器自动化或者 RPA，兜底。只剩一个网页界面，连脚本都没有，用浏览器自动化模拟人操作。能用，但脆，页面一改版就失效，它是过渡方案，别当终态。 三条路优先级从上到下，改造深度递减，脆弱性递增。 然后这里要泼一盆关于安全的冷水。鉴权和安全，一案一议。Agent 代替人去操作系统，身份怎么从用户传到 Agent 再传到系统，权限怎么收到最小，操作怎么审计，敏感动作要不要人工确认，行业目前拿不出通用标准方案，每个系统都得单独评审。 谁跟你打包票说有现成方案，谁就没干过企业级落地。 最后是怎么排序。画一张\"使用频次-业务价值\"的四象限图，从高频、低风险、有 API 的系统先动手。理由很现实， 第一场仗必须赢，还得赢得便宜。 五、MCP 的实现形式 交流前客户做过功课，问我们 MCP 是不是有 stdio 、HTTP、 SSE 三种实现。对，但不全对。 这里有个连很多技术文章都搞错的事实。MCP 官方规范里只有两种标准传输方式，stdio 和 Streamable HTTP 。SSE 从 2025 年 3 月起就被取代了，是历史方案。 完整的版图分四类。官方标准两种，stdio 和 Streamable HTTP，默认选项。历史遗留一种，HTTP 加 SSE，只做存量迁移，别新建"
+  },
+  {
+   "url": "https://developer.aliyun.com/article/1770341",
+   "status": 200,
+   "text": "Agent、MCP、Skill、CLI、Model：企业老系统接入 AI 的架构与改造路径-阿里云开发者社区 大模型 产品 解决方案 权益 定价 AI 应用市场 伙伴 服务 了解阿里云 查看 \"\" 全部搜索结果 AI 助理 文档 备案 控制台 开发者社区 首页 模型体验 探索云世界 探索云世界 热门 百炼大模型 Modelscope模型即服务 弹性计算 通义灵码 云原生 数据库 云效DevOps 龙蜥操作系统 云计算 弹性计算 无影 存储 网络 倚天 大数据 大数据计算 实时数仓Hologres 实时计算Flink E-MapReduce DataWorks Elasticsearch 机器学习平台PAI 智能搜索推荐 数据可视化DataV 云原生 容器 serverless 中间件 微服务 可观测 消息队列 人工智能 机器学习平台PAI 视觉智能开放平台 智能语音交互 自然语言处理 多模态模型 pythonsdk 通用模型 数据库 关系型数据库 NoSQL数据库 数据仓库 数据管理工具 PolarDB开源 向量数据库 开发与运维 云效DevOps 钉钉宜搭 镜像站 问产品 动手实践 官方博客 考认证 TIANCHI大赛 活动广场 活动广场 丰富的线上&线下活动，深入探索云世界 任务中心 做任务，得社区积分和周边 训练营 资深技术专家手把手带教 直播 技术交流，直击现场 乘风者计划 让创作激发创新 下载 下载 海量开发者使用工具、手册，免费下载 镜像站 极速、全面、稳定、安全的开源镜像 技术资料 开发手册、白皮书、案例集等实战精华 探索云世界 热门 百炼大模型 Modelscope模型即服务 弹性计算 通义灵码 云原生 数据库 云效DevOps 龙蜥操作系统 云计算 弹性计算 无影 存储 网络 倚天 云原生 容器 serverless 中间件 微服务 可观测 消息队列 数据库 关系型数据库 NoSQL数据库 数据仓库 数据管理工具 PolarDB开源 向量数据库 大数据 大数据计算 实时数仓Hologres 实时计算Flink E-MapReduce DataWorks Elasticsearch 机器学习平台PAI 智能搜索推荐 数据可视化DataV 人工智能 机器学习平台PAI 视觉智能开放平台 智能语音交互 自然语言处理 多模态模型 pythonsdk 通用模型 开发与运维 云效DevOps 钉钉宜搭 镜像站 开发者社区 开发与运维 文章 正文 Agent、MCP、Skill、CLI、Model：企业老系统接入 AI 的架构与改造路径 2026-10-13 586 版权 版权声明： 本文内容由阿里云实名注册用户自发贡献，版权归原作者所有，阿里云开发者社区不拥有其著作权，亦不承担相应法律责任。具体规则请查看《 阿里云开发者社区用户服务协议 》和 《 阿里云开发者社区知识产权保护指引 》。如果您发现本社区中有涉嫌抄袭的内容，填写 侵权投诉表单 进行举报，一经查实，本社区将立刻删除涉嫌侵权内容。 简介： 本文详解AI Agent接入企业老系统的核心架构与工程路径，基于MCP 2026规范，厘清Agent、Model、Skill、MCP、CLI五者分工，提出API封装、SDK/CLI适配、RPA自动化三种渐进式改造方案，并结合请假、PLM等实战案例，强调安全、权限与测试关键点。 随着 AI Agent 进入企业业务系统，越来越多的团队开始面临一个实际问题： 如何让 AI 操作企业现有的业务系统，而不必重新开发一套系统？ 比如，员工通过对话查询年假余额、提交请假申请；研发人员用自然语言检索 PLM 系统中的 BOM 和图纸；测试人员让 Agent 查询缺陷、创建测试任务，或者执行已有的自动化测试脚本。 这些需求都涉及 Agent、MCP、Skill、CLI 和 Model，但五者承担的职责完全不同。 本文结合 MCP规范，梳理 AI Agent 的执行架构，以及企业老系统接入 AI 的三种工程实现路径。 一、Agent、MCP、Skill、CLI、Model 分别负责什么？ 先看五个概念在系统中的位置。 技术组件 核心职责 工程定位 Model 理解意图、推理、生成工具调用决策 模型能力层 Agent 任务编排、工具调度、结果处理 执行控制层 Skill 封装领域知识、操作步骤和工作规范 能力复用层 MCP 统一外部工具、资源和提示模板的接入方式 标准协议层 CLI 通过命令行执行具体操作 工具执行接口 可以结合一个研发场景理解。 工程师提出需求： “查询项目 A 最近一周的严重缺陷，并整理成测试报告。” Model 负责理解要求，判断需要查询缺陷系统并生成报告。 Agent 负责组织任务，执行查询，获取数据，并在必要时再次调用模型。 Skill 可以提供缺陷分级规则、统计口径、报告模板等操作规范。 MCP Server 向 Agent 暴露缺陷查询工具，底层连接 Jira、禅道或企业自研系统。 CLI 则可能负责执行报告生成脚本，或者调用已有的内部命令行程序。 这里需要区分两个容易混淆的地方。 第一，Agent 不等于 Model。 Model 可以生成工具调用请求，但实际的权限校验、工具执行、结果回传通常由 Agent 所在的应用程序或运行时负责。 第二，MCP 和 CLI 可以配合使用，但彼此没有强制依赖关系。 Agent 可以直接调用 CLI，也可以通过 MCP 调用封装了 CLI 的服务。MCP Server 的底层同样可以连接 REST API、SDK、数据库或其他服务。 二、一次 AI Agent 工具调用，后台经历了什么？ 假设企业已经有一套人力资源系统，员工需要查询年假余额。 传统方式需要进入 OA，找到请假模块，查看剩余假期。 接入 AI Agent 后，员工只需要输入： “帮我看看今年还剩多少天年假。” 后台可以按照以下流程执行。 接收请求： Agent 接收到员工的自然语言指令，并结合当前用户身份和上下文构造模型请求。 判断操作： Model 识别查询意图，生成调用 query_leave_balance 工具的请求。 调用工具： Agent 运行时通过 MCP Client 向 MCP Server 发送工具调用，并传递必要参数和授权信息。 访问系统： MCP Server 完成鉴权后，调用原有 HR 系统的 REST API。 处理结果： HR 系统返回结构化数据，工具结果传回 Agent，Model 根据结果生成最终回复。 例如，HR 系统返回： { \"leave_type\": \"annual\", \"remaining_days\": 6.5, \"unit\": \"day\" } Agent 最终回复： “你今年还剩余 6.5 天年假。” 如果任务继续变成“帮我申请明天下午半天年假”，系统还需要执行日期校验、权限检查、提交确认和业务 API 调用。 查询与写入必须区分。 查询可以在完成授权后直接返回，提交申请、修改数据、删除记录等操作，则需要根据风险级别增加用户确认与审计环节。 这里的重点是：模型提出行动建议，运行时负责执行，企业业务系统保留最终的权限与业务规则判断。"
+  }
+ ]
+}

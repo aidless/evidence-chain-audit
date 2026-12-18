@@ -1,0 +1,46 @@
+{
+ "id": "B3027",
+ "query": "它最厉害的是看视频（视频理解是它最强、最突出的能力）。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:21:19+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "VideoChat：以对话为中心的视频理解新范式 - 上海人工智能实验室",
+   "url": "https://www.shlab.org.cn/news/5443400",
+   "snippet": "VideoChat：以对话为中心的视频理解新范式"
+  },
+  {
+   "title": "书生InternVideo2.5开源，万帧长视频准确“大海捞针”，精细感知真实时空关系 - 上海人工智能实验室",
+   "url": "https://www.shlab.org.cn/news/5444057",
+   "snippet": "书生InternVideo2.5开源，万帧长视频准确“大海捞针”，精细感知真实时空关系"
+  },
+  {
+   "title": "Video understanding | OpenAI API",
+   "url": "https://developers.openai.com/api/docs/guides/tools-video-understanding",
+   "snippet": "# Video understanding"
+  },
+  {
+   "title": "达摩院开源VideoLLaMA3：仅7B大小，视频理解拿下SOTA | 在线可玩 | 量子位",
+   "url": "https://www.qbitai.com/2025/02/253882.html",
+   "snippet": "# 达摩院开源VideoLLaMA3：仅7B大小，视频理解拿下SOTA | 在线可玩"
+  },
+  {
+   "title": "VideoChat3:Fully Open Video MLLM for Efficient and Generalist Video Understanding",
+   "url": "https://arxiv.org/html/2607.14935v2",
+   "snippet": "As shown in [Table 2](#S5.T2) , VideoChat3-4B achieves strong and balanced performance among fully open video MLLMs. It obtains the best fully open results on MotionBench and TempCompass, scoring 61.7 and 75.6, respectively, demonstrating its ability to capture fine-grained motion and temporal dynam"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.shlab.org.cn/news/5443400",
+   "status": 200,
+   "text": "VideoChat：以对话为中心的视频理解新范式 - 上海人工智能实验室 首页 科学研究 了 解 更 多 科 学 研 究 成 果 书生·端砚 书生科学发现平台 书生S2 书生科学多模态大模型 书生W0 书生物理世界模型 书安 安全基座平台 司南 大模型开源开放评测体系 OpenDataLab 人工智能开放数据平台 ${ v.tags || '最新动态' } ${ v.newstitle } ${ v.tags || '推荐新闻' } ${ v.newstitle } 科研动态 新闻动态 感知行业动向，同创生态繁荣 了 解 更 多 科研活动 紧跟前沿趋势，共推技术变革 了 解 更 多 ${ v.tags || '新闻动态' } ${ v.newstitle } ${ v.tags || '科研活动' } ${ v.newstitle } 开源开放 了 解 更 多 开 源 项 目 模型 工具 算法 数据集 评测集 InternVL 2024.05.09 9.4k MinerU 2025.11.06 48.7k LMDeploy 2025.10.30 7.2k InternLM 2024.01.02 7.1k OpenCompass 2025.10.20 13k XTuner 2025.07.11 5k ${ v.tags || '新闻动态' } ${ v.newstitle } ${ v.tags || '科研活动' } ${ v.newstitle } 关于我们 加入我们 查 看 更 多 职 位 列 表 社会招聘和校园招聘 诚邀全球有志于从事人工智能、大模型、具身智能、安全可信AI、Al for Science、基础平台、创新链、管理支撑等领域的青年人才加入，共创AGI美好未来。 了 解 更 多 招生信息 自2022年起，上海AI实验室与北京大学、清华大学、复旦大学、上海交通大学、同济大学、中国科学技术大学、浙江大学等十余所顶尖高校共同开展联合培养博士生专项工作。 了 解 更 多 ${ v.tags || '招聘动态' } ${ v.newstitle } 首页 科学研究 科研动态 - 新闻动态 - 科研活动 开源开放 关于我们 加入我们 - 人才招聘 - 招生信息 登录/注册 密码登录 +86 发送验证码 登录/注册 登录 微信登录 我已阅读并同意 《用户协议》 、 《隐私协议》 新 闻 详 情 首页 科研动态 新闻动态 VideoChat：以对话为中心的视频理解新范式 VideoChat：以对话为中心的视频理解新范式 来源： 上海人工智能实验室｜ 2023-06-05 近日，上海人工智能实验室通用视觉团队推出以对话为中心的视频理解新范式VideoChat，基于书生通用视频模型（InternVideo）首次提出整合视频理解基础模型和大语言模型的两种方式：VideoChat-Text（多种感知模型显式描述视频）和VideoChat-Embed（单一视频模型隐式编码视频）。目前，数据和模型已开源。 技术报告 ： https://arxiv.org/abs/2305.06355 开源代码： https://github.com/OpenGVLab/Ask-Anything 【一起看视频、聊视频、做视频 】 用VideoChat陪你看视频，它不仅能看懂剧情，和你聊剧情，甚至对视频中的舞蹈提供配乐建议。如何做到的？一起来看看吧！ 看剧场景 研究人员从学术数据集TVQA随机选取视频素材对VideoChat进行测试，结果如下图所示，相较于miniGPT4、LLava、mPLUG-owl等图文问答模型，VideoChat能更好地理解图像和视频并回答相关问题。 视频理解 VideoChat对视频的理解不仅限于对环境、人物、物品的识别，甚至可以理解视频中人物的表情、情绪以及整体氛围。 例如，针对下面的视频，VideoChat不仅能够“看到”视频内的人穿着白色衬衫和蓝色裤子在冰箱前跳舞，周围有许多卡通人物，还能“感知”到他在跳舞时面带微笑，充满喜悦，享受音乐，带有活力和热情；VideoChat甚至“看懂”了视频中的幽默之处：男子的舞蹈与厨房内的物品形成有趣的对比。 在“看懂”视频的基础上，VideoChat甚至能对视频配乐提出改善建议。例如，针对下面的舞蹈视频，VideoChat的建议是配上动漫音乐，看来它也是懂二次元的。 时间和空间感知 VideoChat-Text和VideoChat-Embed都具备强大的时间和空间感知能力，但VideoChat-Embed的隐式视频编码能更深入地感知视频深层含义，如摄像机的镜头语言等。 在时间感知与分析中，VideoChat-Text（下图右）可以识别出视频中做瑜伽的动作，甚至给出了人物可能摔倒的判断并进行安全提醒。这里用到了视频基础模型InternVideo和其他感知模型强大的视觉建模能力和大语言模型对事件的对话能力。而VideoChat-Embed（下图左）中除了可以正确识别出视频中任务的动作之外，还能够定位事件发生的时间、视频拍摄的地点和摄像机的镜头语言，后者是仅靠显式视频描述与大语言模型结合所难以达成的。 图片理解 此外VideoChat同样能读懂图片，发个表情包给VideoChat，它也懂打工人周一的心情。 【如何实现？】 研究人员的初衷是利用大语言模型（Large Language Model，LLM）来理解视频，为此构建了两种以聊天为中心的通用视频理解新范式: 1. VideoChat-Text：将视频翻译成详细的文本描述 2. VideoChat-Embed：将视频映射为文本空间的特征编码 VideoChat-Text VideoChat-Text将视频利用多种感知模型直接编码成文本描述信息，如视频分类模型得到行为类别，图像描述模型得到不同帧的空间细节信息，语音识别生成字幕等，下图展示了对《老友记》部分情节的文本描述： 在生成视频文本描述后，将这些细节描述信息通过下述prompt模版结合，输进大语言模型辅助理解。 理论上VideoChat-Text可以通过结合检测、分割、跟踪等模型得到视频的详细描述，并且可以利用ChatGPT等大语言模型得到鲁棒性较强的效果。但缺点是token非常冗余，限制了LLM能力的发挥，且效果受限于感知模型的种类和效果。 VideoChat-Embed VideoChat-Embed框架和微调数据 VideoChat-Embed则利用视频基础模型，隐式地将视频信息编码为文本对齐的编码。在本论文中，研究人员迁移了BLIP的图文预训练模型。为了增强图像模型的视频理解能力，研究人员借鉴UniFormerV2（点击了解）将图像编码器改造为高效地视频编码器，并利用预训练的QFormer将冗余的视频token压缩，最后使用简单的线性层对齐大语言模型的特征维度。 两阶段训练方式 为了提高训练效率，研究者们在训练时将视觉编码器、QFormer和文本编码器冻结，仅训练额外的GMHRA、query和linear层，并且设计了两阶段训练方法。在第一阶段使用10M视频数据加15M图像数据 （CC3M+CC12M+COCO Caption+SBU+VG）进"
+  },
+  {
+   "url": "https://www.shlab.org.cn/news/5444057",
+   "status": 200,
+   "text": "书生InternVideo2.5开源，万帧长视频准确“大海捞针”，精细感知真实时空关系 - 上海人工智能实验室 首页 科学研究 了 解 更 多 科 学 研 究 成 果 书生·端砚 书生科学发现平台 书生S2 书生科学多模态大模型 书生W0 书生物理世界模型 书安 安全基座平台 司南 大模型开源开放评测体系 OpenDataLab 人工智能开放数据平台 ${ v.tags || '最新动态' } ${ v.newstitle } ${ v.tags || '推荐新闻' } ${ v.newstitle } 科研动态 新闻动态 感知行业动向，同创生态繁荣 了 解 更 多 科研活动 紧跟前沿趋势，共推技术变革 了 解 更 多 ${ v.tags || '新闻动态' } ${ v.newstitle } ${ v.tags || '科研活动' } ${ v.newstitle } 开源开放 了 解 更 多 开 源 项 目 模型 工具 算法 数据集 评测集 InternVL 2024.05.09 9.4k MinerU 2025.11.06 48.7k LMDeploy 2025.10.30 7.2k InternLM 2024.01.02 7.1k OpenCompass 2025.10.20 13k XTuner 2025.07.11 5k ${ v.tags || '新闻动态' } ${ v.newstitle } ${ v.tags || '科研活动' } ${ v.newstitle } 关于我们 加入我们 查 看 更 多 职 位 列 表 社会招聘和校园招聘 诚邀全球有志于从事人工智能、大模型、具身智能、安全可信AI、Al for Science、基础平台、创新链、管理支撑等领域的青年人才加入，共创AGI美好未来。 了 解 更 多 招生信息 自2022年起，上海AI实验室与北京大学、清华大学、复旦大学、上海交通大学、同济大学、中国科学技术大学、浙江大学等十余所顶尖高校共同开展联合培养博士生专项工作。 了 解 更 多 ${ v.tags || '招聘动态' } ${ v.newstitle } 首页 科学研究 科研动态 - 新闻动态 - 科研活动 开源开放 关于我们 加入我们 - 人才招聘 - 招生信息 登录/注册 密码登录 +86 发送验证码 登录/注册 登录 微信登录 我已阅读并同意 《用户协议》 、 《隐私协议》 新 闻 详 情 首页 科研动态 新闻动态 书生InternVideo2.5开源，万帧长视频准确“大海捞针”，精细感知真实时空关系 书生InternVideo2.5开源，万帧长视频准确“大海捞针”，精细感知真实时空关系 来源： 上海人工智能实验室｜ 2025-02-12 近日，上海人工智能实验室（上海AI实验室）联合南京大学、中科院深圳先进技术研究院共同开源视频多模态大模型书生InternVideo2.5。 在视频理解领域，全新升级的InternVideo2.5取得时间跨度与细粒度的双维提升，“记忆力”较前代模型扩容6倍，具备万帧长视频中精准“大海捞针”能力，AI视频理解既能“短平快”，亦可“长深细”。 让AI得以更准确“看懂”纷繁的真实世界，更为多领域应用注入新质生产力。书生InternVideo系列模型此前已应用于中央广播电视总台 巴黎奥运会直播 ，准确定位运动员的得分瞬间及相关慢动作，显著提升电视节目编创效率。基于长视频理处理能力的增强，升级后的InternVideo2.5将为自动驾驶、监控安防、虚拟现实等应用提供更高效的AI技术支持 开源链接： https://github.com/OpenGVLab/InternVideo/tree/main/InternVideo2.5 论文链接： https://arxiv.org/abs/2501.12386 Huggingface链接： https://huggingface.co/OpenGVLab/InternVideo2_5_Chat_8B InternVideo2.5长时跨度及细粒度视频理解能力，适应多种视频任务 专注精细时空理解，长视频高效感知 上海AI实验室持续布局视频多模态大模型（Video MLLM）技术探索，自2022年起，先后推出并开源通用视频基础模型书生InternVideo、视频理解大模型书生 InternVideo2 及以对话为中心的视频理解新范式 VideoChat 。在视频基础视觉表征学习和多模态对话的技术积累上，全新升级InternVideo2.5专注于细微时空理解，将视觉感知和语言理解深度融合，实现了长视频理解能力突破。 InternVideo2.5能力特征： 超长视频处理: 万帧精确定位，视频处理长度较此前版本提升6倍（3000-10000帧）。 细粒度感知: 准确识别和定位视频中的物体、场景和动作，理解细微的时空关系。 多项视觉能力融合: 不仅能进行通用视频问答，还能完成目标跟踪、分割等专业视觉任务。 左图：InternVideo2.5与其它80亿参数开源模型在MVBench和VideoMME上的评测性能对比；右图：InternVideo2.5可准确对视频进行跟踪分析。 LRC结合渐进训练，破解长视频建模技术瓶颈 针对长视频和精细化视觉任务，传统视频多模态大模型面临显著技术瓶颈，难以在超长视频中准确追踪目标物体，或在复杂场景下识别细微的时空关系。以“万帧大海捞针”任务为例，传统方法需耗费大量计算资源，且定位精度不足，导致视频分析效率低下，限制了该类大模型在工业级场景中的应用。 为此，上海AI实验室联合团队基于自研的 书生·万象（InternVL2.5） 基座模型，提出长时丰富上下文建模（LRC）技术，为破解当前瓶颈提供了解题思路。 长时丰富上下文建模技术 (LRC)两大核心模块： 分层上下文压缩 (HiCo): 巧妙地利用长视频中视觉信息的冗余性，对视频内容进行分层压缩。实验结果显示，在HiCo的作用下，InternVideo2.5可在万帧视频中准确找到目标帧，在开源模型中综合领先。 任务偏好优化 (TPO): TPO通过将来自各种细粒度视觉任务（例如目标跟踪、分割、时间定位等）的标注信息，转化为可微分的任务偏好，指导模型自学习，将InternVideo能力拓展至各类专业视觉任务。 同时，联合团队以超过30万小时的视频语料，使用渐进式多阶段训练方案，对InternVideo2.5进行了预训练，保证其视频能力的获取。其中，训练语料涵盖视觉文本对齐数据、长视频数据和特定任务视觉数据类型，为模型学习提供丰富信息。延续书生·万象采用的渐进式多阶段训练方案，逐步提升模型的细粒度感知和时间理解能力：一阶段进行基础学习，实现任务识别指令调整和视频语言对齐训练；二阶段通过集成和训练特定任务组件以及视觉概念预训练，增强视觉理解能力；三阶段则在混合语料库上进行多任务训练和指令调整，优化所有模型组件。这一方案实现了模型“从小到大”、数据“从粗到精”的有效优化，使成本更低、性能更高。 上海市徐汇区云望路201号 联系我们 comm@pjlab.org.cn 科学研究 科研动态 开源开放 关于我们 加入我们 Co"
+  }
+ ]
+}

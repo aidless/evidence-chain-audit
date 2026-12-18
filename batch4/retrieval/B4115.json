@@ -1,0 +1,25 @@
+{
+ "id": "B4115",
+ "query": "Google 发布了面向网络安全的安全模型 Gemini Titanium。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D052",
+   "url": "http://thenextweb.com/news/google-gemini-titanium-cyber-model-fairwind-beacon",
+   "score": 59.777,
+   "excerpt": "Google limits its Gemini Titanium hacking model to vetted defenders Skip to content Toggle Navigation News Events TNW Conference All Events Newsletters Advertise with us Jobs Contact --> News News News News Latest Deep tech Sustainability Ecosystems Data and security Fintech and ecommerce Future of work More Startups and technology Investors and funding Government and policy Corporates and innovation Artificial Intelligence Google limits its Gemini Titanium hacking model to vetted defenders Five outside testers used the cybersecurity model to report more than 100 zero-day flaws in 48 hours, Google says. December 16, 2026 - 6:15 pm GMT Add as a preferred source Read more TNW news Credit: Google Google has launched Gemini Titanium, a cybersecurity model that finds, exploits and patches software flaws, through a new vetted tier called Fairwind Beacon. Testers given 48 hours reported more than 100 zero-days, and Chrome’s team found 140 unknown bugs, Google says. It costs $6 per million input tokens and is not planned as a mainstream model. Google has released Gemini Titanium, an AI model built for cybersecurity work, but only to vetted defenders. It is available through Fairwind Beacon, a new and more tightly controlled tier of Google’s cyber defence programme, the company said on Wednesday . Beacon is open to approved critical infrastructure operators, allied governments, red team"
+  },
+  {
+   "doc_id": "D051",
+   "url": "https://aiinsiders.net/article/googles-gemini-titanium-finds-chrome-bugs-but-few-can-use-it",
+   "score": 59.713,
+   "excerpt": "Google's Gemini Titanium finds Chrome bugs, but few can use it — AI Insiders . --> THU, 17 DEC 2026 Live · Daily AI brief from inside the industry 15:06:29 UTC Models Agents Tools Funding Policy Opinion Research Guides The Wire ◐ ⌕ Subscribe → ≡ CLOSE × Models Agents Tools Funding Policy Opinion The Wire Research Guides About Search Home / Models / Google's Gemini Titanium finds Chrome bugs, but … MODELS Google's Gemini Titanium finds Chrome bugs, but few can use it Google says its new cybersecurity model beat rival models on Chrome's code and Wiz's pentesting, yet access is limited to vetted partners, and every result is Google's own. AI Insiders Staff EDITED BY ALESSANDRO BENIGNI PUBLISHED DEC 17, 2026 3 MIN READ Follow on Google 6 MIN AGO Google has released Gemini Titanium, a cybersecurity model it says leads on cyber defense, and it is handing the model only to vetted partners. Raluca Ada Popa, a Distinguished Research Scientist at Google DeepMind, announced it on the Google blog on 16 December 2026. Every number below comes from that post, and Google ran or helped run the tests. The headline claim concerns Chrome. Google’s Chrome security team pointed Titanium at the Chromium codebase using CodeMender, Google’s automated agent for finding and patching vulnerabilities. Google says Titanium found five times as many verified vulnerabilities as competing models in its class, "
+  },
+  {
+   "doc_id": "D050",
+   "url": "http://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
+   "score": 59.567,
+   "excerpt": "Google unveils Gemini Titanium cybersecurity AI model Skip Navigation Markets Pre-Markets U.S. Markets Europe Markets China Markets Asia Markets World Markets Currencies Prediction Markets Cryptocurrency Futures & Commodities Bonds Funds & ETFs Business Economy Finance Health & Science Media Real Estate Energy Climate Transportation Investigations Industrials Retail Wealth Sports Life Small Business Investing Personal Finance Fintech Financial Advisors Options Action ETF Street Buffett Archive Earnings Trader Talk Tech Cybersecurity AI Enterprise Internet Media Mobile Social Media CNBC Disruptor 50 Tech Guide Politics & Policy White House Policy Defense Congress Expanding Opportunity Europe Politics China Politics Asia Politics World Politics Video Latest Video Full Episodes Livestream Top Video Live Audio Europe TV Asia TV CNBC Podcasts CEO Interviews Digital Originals Watchlist Investing Club Trust Portfolio Analysis Trade Alerts Meeting Videos Homestretch Jim's Columns Education Subscribe PRO Pro News Josh Brown Mike Santoli Calls of the Day My Portfolio Livestream Full Episodes Stock Screener Market Forecast Options Investing Chart Investing Subscribe Livestream Menu Make It select USA INTL Livestream Search quotes, news & videos Livestream Watchlist SIGN IN Create free account Markets Business Investing Tech Politics & Policy Video Watchlist Investing Club PRO Livestream M"
+  }
+ ]
+}

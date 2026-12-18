@@ -1,0 +1,51 @@
+{
+ "id": "B05",
+ "query": "Skydive + Astra 6.3（Skydive 基于/配合 GPT-6.3 Astra）。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T14:20:09+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Meet Skydive | OpenAI",
+   "url": "https://openai.com/index/meet-skydive",
+   "snippet": "Skydive is a new interface for your computer that turns words into actions. Just tell it what you want, by speaking or typing, and watch it happen in real-time at speeds [**over 10× faster** ⁠](#a-new-era-of-computing) **than ChatGPT’s existing computer use capabilities** . You can access Skydive th"
+  },
+  {
+   "title": "GPT-6.3 Astra 和 OpenAI Skydive（常被写成 Skydrive）是什么关系：Mac 语音控制电脑怎么开，附套餐用量、快捷键与 Opensky 开源替代 | peng",
+   "url": "https://penglei.dev/blog/2026-12-15-gpt-6-3-astra-openai-skydive-mac/",
+   "snippet": "Dec 15, 2026"
+  },
+  {
+   "title": "看了SkyDive，我发现人类对6.3 Astra的开发不足1%-36氪",
+   "url": "https://36kr.com/p/4113471639799298",
+   "snippet": "# 看了SkyDive，我发现人类对6.3 Astra的开发不足1%"
+  },
+  {
+   "title": "实测GPT-6.3 Astra指挥机器人干活！被惊到了 - 智东西",
+   "url": "https://zhidx.com/p/620049.html",
+   "snippet": "▲真机环境拧魔方任务（图源：Vlad Marian）"
+  },
+  {
+   "title": "Meet Skydive: Use your computer at the speed of thought - Announcements - OpenAI Developer Community",
+   "url": "https://community.openai.com/t/meet-skydive-use-your-computer-at-the-speed-of-thought/1431315",
+   "snippet": "[5h](https://community.openai.com/t/meet-skydive-use-your-computer-at-the-speed-of-thought/1431315)"
+  },
+  {
+   "title": "2026-12-15 群聊日报 | AI 群聊日报",
+   "url": "https://louyu2015.github.io/AI-chatgroup-daily/daily/2026/12/15/daily/",
+   "snippet": "文章"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://openai.com/index/meet-skydive",
+   "status": 200,
+   "text": "Meet Skydive | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI December 14, 2026 Meet Skydive Use your computer at the speed of thought. Share How Skydive works How Skydive works A new era of computing How we built this A faster safety stack, built for Skydive Limitations Availability Looking ahead Skydive is a new interface for your computer that turns words into actions. Just tell it what you want, by speaking or typing, and watch it happen in real-time at speeds over 10× faster ⁠ than ChatGPT’s existing computer use capabilities . You can access Skydive through the ChatGPT desktop app for macOS. With Skydive, you can see what’s on your screen and click, type, and navigate through your apps on your desktop. You can watch what it’s doing, give feedback, and change direction as you go. When using Skydive with your voice, you can perform any task on your computer just by talking to it. Skydive’s speed lets you work at the pace of your ideas. You make the creative decisions while Skydive handles the execution. As you watch your idea take shape, you can jump in at any moment to guide, refine, or take it in an entirely new direction. Skydive can also overlay graphics on top of your screen to tell you what it’s doing, draw simple visuals, or annotate apps while you work together. This is made possible by recent advancements in computer use speed, accuracy, and alignment from the GPT‑6 model family . These breakthroughs allow Skydive to complete complex tasks in a fraction of the time it would take a human. We’re rolling out Skydive today in the ChatGPT desktop app for macOS to all Pro users outside of the European Economic Area, United Kingdom, and Switzerland, and all Business Premium users globally. We’re working to bring it to Pro users in these areas, and to Windows, soon. Learn more about Skydive in our livestream How Skydive works To use Skydive for the first time, click on the new icon in the bottom-left corner of the ChatGPT desktop app, to the right of your profile. After that, you can start a session any time by clicking the Skydive icon in ChatGPT, the same icon in your dock, or by using a keyboard shortcut. To start working with Skydive, just tell it what to do. You can type or use your voice for quick, natural collaboration. Skydive can keep up with your pace, and will often start working on the first step of a task while you’re still describing the full request. You can also switch between text and voice during the same session, so you never have to commit to one way of working. Skydive can also communicate with you using text, drawings, and annotations that show on an overlay on top of your screen. This enables brand new ways of working with software—for example, you could ask Skydive to teach you how to us"
+  },
+  {
+   "url": "https://penglei.dev/blog/2026-12-15-gpt-6-3-astra-openai-skydive-mac/",
+   "status": 200,
+   "text": "GPT-6.3 Astra 和 OpenAI Skydive（常被写成 Skydrive）是什么关系：Mac 语音控制电脑怎么开，附套餐用量、快捷键与 Opensky 开源替代 | peng peng project / report / writing / experience / projects Back to blog Dec 15, 2026 • 5 min read GPT-6.3 Astra 和 OpenAI Skydive（常被写成 Skydrive）是什么关系：Mac 语音控制电脑怎么开，附套餐用量、快捷键与 Opensky 开源替代 12 月 14 日（美国时间），OpenAI 发布了 Skydive ：在 Mac 版 ChatGPT 桌面应用里，用语音或文字指挥电脑，它会看着屏幕实时点击、输入、操作各个应用。发布后 X 上有不少帖子把它写成了「Skydrive」，也就是微软网盘 OneDrive 的旧名字，而且经常和三天前发布的 GPT-6.3 Astra 一起出现，例如中文帖 「GPT-6.3-Astra + skydrive，能力太强了」 ，以及 「OpenAI前脚刚发布skydrive，老外就用6.3 astra完整复刻了一个OpenSky出来」 。 这篇整理三件事：Skydive 和 GPT-6.3 Astra 到底是什么关系；在 Mac 上怎么开启和使用 Skydive；如果你用不了 Skydive，用 Astra 做出来的开源替代现在是什么情况。 先说结论： 「Skydrive」在这里指的是 OpenAI 的 Skydive。 官方名称是 Skydive，X 上的「Skydrive」「SkyDrive」写法是误写，和微软的 SkyDrive/OneDrive 无关。 Skydive 底层用的不是 GPT-6.3 Astra，而是 GPT-6.1 Terra。 OpenAI 在 GPT-6.1 Terra 系统卡的 Skydive 附录 里写明「Skydive uses GPT-6.1 Terra」。 GPT-6.3 Astra 和 Skydive 的交集主要在开源替代上。 开发者用 Astra 在 Codex 里做出了 Opensky ，支持 macOS、Windows 和 Linux；另一个开源替代 Freefall 的作者说，他用 Skydive 本身做逆向，配合 Astra 6.3 和 Fable 5.2 完成。 Skydive 目前只在 Mac 版 ChatGPT 桌面应用里提供。 Pro 100/200/500 可用（欧洲经济区、英国、瑞士暂未开放），Business Premium 席位全球可用；Plus 和 Business Standard 不包含。Windows 版官方说「soon」。 它很耗用量。 官方估算，如果把全部额度都用在 Skydive 上，Pro 100 约每周 5 小时，Pro 500 默认速度约每周 25 小时，Fastest 速度约每周 2.7 小时。 说明：功能、入口、权限、快捷键、套餐和用量均对照 2026-12-15（新加坡时间）阅读的 OpenAI 发布页 、 帮助中心 Using Skydive on your Mac 、 ChatGPT Learn 的 Skydive 页面 和 GPT-6.1 Terra 系统卡 。 我没有在自己的 Mac 上实际使用 Skydive，也没有安装 Opensky 或 Freefall ，所以没有自己的速度、用量或效果记录；正文插图是示意图，文中操作均属未实测。 一、Skydive 是什么，和 GPT-6.3 Astra 什么关系 上图是示意图，表示 Skydive「边听边看边做」的交互方式，不是真实界面。 按官方说法，Skydive 是「把话语变成操作」的新电脑界面：你说出或打出想做的事，它在桌面上实时完成。和以前的 computer use 相比，主要变化在三点： 从截图循环改成实时画面。 以前的做法是截一张图、发给模型、操作后再截一张；Skydive 持续接收整个桌面的实时视频，操作进行中也能看到屏幕变化。 语音直接进模型。 用语音交流时，你的声音以音频 token 流的形式直接送进模型。 更快。 官方说整体比 ChatGPT 现有的 computer use 快 10 倍以上；按「看到新信息并据此点击」的响应时间算，Default 速度是 GPT-6.1 Terra（Fast 档）在原有 computer use 里的 17 倍，Fastest 是 26 倍。在 OSWorld 2.1 上，准确率和同一模型在原有 computer use 里接近，但每个任务约 2 分钟，之前约 11 分钟。 至于和 Astra 的关系，官方发布页只说 Skydive 得益于「GPT-6 模型系列」在 computer use 速度、准确性和对齐上的进展，没有点名 Astra。真正点名模型的是系统卡：Skydive 使用 GPT-6.1 Terra。X 上也有人注意到这一点并表示意外（例如 这条帖子 ）。所以把 Skydive 理解成「Astra 6.3 的电脑操作功能」并不准确。 那为什么讨论里两者总在一起？从 X 上的帖子看，主要有三种情况： 情况 例子 同一周发布的两个 OpenAI 产品，被并列提及 「Astra 6.3 , Kling 4.5 Preview , Skydrive」 用 GPT-6.3 Astra 做出 Skydive 的开源替代 Opensky 仓库说明 ：作者在 Codex 里用 GPT-6.3 Astra 构建 用 Astra 做好东西，再让 Skydive 去操作 用 6.3 Astra 做的游戏，再用 Skydive 语音操作通关 Astra 本身的用法，可以看之前的 GPT-6.3 Astra 上手：在 Codex 打开 Persistent mode 。 二、谁能用 Skydive 套餐 能否使用 说明 Pro 100 / Pro 200 / Pro 500 可以 欧洲经济区、英国、瑞士暂未开放，官方说会尽快带来 Business Premium 席位 可以 全球可用，包括上述地区 Business Standard 席位 不可以 可以申请 Premium 席位 Plus 不可以 帮助中心明确写了不包含 Windows 暂不可以 只能在 Mac 版桌面应用使用；在 Windows 上升级套餐也不能用 帮助中心还提醒，Skydive 正在逐步推出，符合条件的账号也可能暂时还看不到。 三、Mac 上怎么开启 上图是示意图，按帮助中心的步骤整理，不是真实界面。 更新应用。 在 Mac 版 ChatGPT 的应用菜单里选择 Check for Updates，安装更新后退出并重新打开，即使已经是最新版也一样。 找到入口。 看侧边栏底部、头像旁边有没有 Skydive。官方发布页说它在头像右侧。 开始设置。 点 Skydive，按提示授予权限。 允许屏幕录制 ，让它能看到屏幕、找到应用里的控件。点击和输入需要另外授权。 允许操作权限。 按提示打开 Acce"
+  }
+ ]
+}

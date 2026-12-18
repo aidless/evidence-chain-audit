@@ -1,0 +1,51 @@
+{
+ "id": "A13",
+ "query": "评测脚本会张冠李戴加载错权重。",
+ "engine": "exa",
+ "retrieved_at": "2026-12-17T14:14:48+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "LLM模型评测全指南：基准选择、数据污染与可复现流程-云帆数科",
+   "url": "http://www.yfxerp.com/news/341699",
+   "snippet": "发布时间：2026/12/16 18:31:15 来源：云帆数科 栏目：资讯中心 6.3 案例三小模型跑出了不可能的高分还有一次我在评测一个 LoRA 微调后的 7B 小模型它的 MMLU 分数比同量级模型高出一大截。第一反应是开心第二反应是怀疑。逐题检查后才真相大白评测脚本用的 model 配置里误加载了未经冻结的 base 模型权重导致实际推理的并不是我微调后的 checkpoint而是一个混血的权重状态。分数当然不对。这个 case 让我强制要求评测前先跑一遍“权重哈希校验”确认加载的权重文件 MD5 和训练产物记录一致。后面我还在评测脚本里加了“防呆断言”逻辑如果模型参数量和我期望的不"
+  },
+  {
+   "title": "权重加载、分片与 safetensors - huggingface/transformers",
+   "url": "https://opendeep.wiki/huggingface/transformers/model-loading.weight-loading",
+   "snippet": "将缺失（和不匹配）的键从 meta 设备移到目标设备 8        load_config.device_map, load_config.device_mesh, load_config.hf_quantizer, 10    # 3."
+  },
+  {
+   "title": "#A14 Checkpoint、恢复与评测：同一份权重为什么跑出不同结果？ | shedding_ash的个人空间",
+   "url": "http://www.pchc.net.cn/posts/finetuning-config-13-execution-evaluation/",
+   "snippet": "# #A14 Checkpoint、恢复与评测：同一份权重为什么跑出不同结果？   发表于 2026-11-10 分类于 杂谈  训练中断后，你加载了上一次保存的模型权重，继续训练。几天后，同一个 checkpoint 又在两套评测脚本中得到不同分数。表面上看，模型文件没有变；实际变化的可能是优化器状态、数据读取位置、对话模板、生成参数，或 adapter 的加载方式。"
+  },
+  {
+   "title": "LLM模型评测全指南：基准选择、数据污染与可复现流程-尧图网站建设",
+   "url": "http://news.rkmt.cn/news/11368",
+   "snippet": "发布时间：2026/12/17 11:29:34 尧图网站建设 所以我的原则是：评测脚本的代码审查严格程度，至少和训练脚本一样高。 ### 4. 可复现评测流程：从我到我们，从结果到证据"
+  },
+  {
+   "title": "README.md",
+   "url": "https://github.com/vickywu97/legal-hallucination-bench/blob/master/README.md",
+   "snippet": "- Branch: master - Repository: vickywu97/legal-hallucination-bench # legal-hallucination-bench · 中文法律引注幻觉基准"
+  },
+  {
+   "title": "推理精度比对 | MindSpore Transformers 2.0.0 文档 | 昇思MindSpore社区",
+   "url": "https://www.mindspore.cn/mindformers/docs/zh-CN/r2.0.0/static_graph/advanced_development/inference_precision_comparison.html",
+   "snippet": "已废弃（Deprecated） 本页属于 静态图（GRAPH_MODE）实现 章节，已标记为废弃。新特性优先在「r2.0.0 动态图实现」章节演进，请优先查阅动态图相关文档。 # 推理精度比对"
+  }
+ ],
+ "pages": [
+  {
+   "url": "http://www.yfxerp.com/news/341699",
+   "status": 200,
+   "text": "[truncated to 20000 characters]"
+  },
+  {
+   "url": "https://opendeep.wiki/huggingface/transformers/model-loading.weight-loading",
+   "status": 200,
+   "text": "[truncated to 20000 characters]"
+  }
+ ]
+}

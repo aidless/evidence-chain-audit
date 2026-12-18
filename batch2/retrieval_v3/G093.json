@@ -1,0 +1,25 @@
+{
+ "id": "G093",
+ "query": "NVIDIA 开源了 AutoFA 这个工具。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D034",
+   "url": "https://github.com/NVIDIA/AutoFA",
+   "score": 63.069,
+   "excerpt": "GitHub - NVIDIA/AutoFA: Research preview: Diagnose known failure modes and uncover emerging ones in agent traces, building a reusable knowledge bank. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Sto"
+  },
+  {
+   "doc_id": "D008",
+   "url": "https://cs193t.stanford.edu/",
+   "score": 17.365,
+   "excerpt": "Toggle navigation CS193T Thinking with AI Course (expand submenu) Syllabus Common Questions Course Placement Getting Help Honor Code Resources (expand submenu) Ethical AI Tools Optional Extra Readings Ed Discussion Forum Lectures (expand submenu) Lecture 1: Introduction to AI Lecture 2: Core Prompting Lecture 3: Managing Sources Lecture 4: Guest Panel Speakers Lecture 5: AI Taking Action Lecture 6: Control Your AI Lecture 7: Count the Cost Lecture 8: Staying Sharp Lecture 9: Standing on Shoulders Assignments (expand submenu) About Assignments Assignment 1: AI Foundations Assignment 2: Models + Prompting Assignment 3: Managing Sources + Context Assignment 4A: Deep Research Assignment 4B: Claude Science Assignment 5A: ChatGPT Work / Claude Cowork Assignment 5B: ChatGPT in Chrome / Claude in Chrome Assignment 6: Claude Code and Codex Assignment 7: Evals: Grading the Graders Assignment 8: APIs and API Keys Assignment 9: Your Voice, Your Skills, and Your Project Final Project (expand submenu) Important Dates Early Advice Rubric Poster Resources Tutorials (expand submenu) About Tutorial 🗓Schedule CS193T Thinking with AI Autumn 2026 Lectures in NVIDIA Aud (Huang Building), Tuesdays 1:30-2:50 Teaching Team Cynthia Bailey Instructor 🕙 Office hours: Mon/Wed 1:30-3:00pm CoDa E116 cbl@stanford.edu Piper Fleming Head TA 🕙 Office hours: During tutorial! Drop into any block and find a floater"
+  },
+  {
+   "doc_id": "D001",
+   "url": "https://github.com/KKKKhazix/khazix-skills",
+   "score": 14.187,
+   "excerpt": "e-plugin .claude-plugin .github/ workflows .github/ workflows agent-cast agent-cast aihot aihot hv-analysis hv-analysis khazix-writer khazix-writer leader leader neat-freak neat-freak scripts scripts storage-analyzer storage-analyzer tests tests .gitattributes .gitattributes .gitignore .gitignore AGENTS.md AGENTS.md LICENSE LICENSE README.en.md README.en.md README.md README.md STATES.md STATES.md View all files Repository files navigation README MIT license More items 中文 · English 🧰 Khazix Skills 我自己每天在用的一些 AI Skill，都开源在这里 都是在自己项目里跑通了一段时间，确实省事，才搬出来开源的。没什么花活，就是几个挺实用的东西。 这里的每个 Skill 都是 Agent 能直接加载的结构化指令集，遵循 Agent Skills 开放标准。Claude Code、Codex、Qoder、Kimi Code、iFlow、CodeBuddy、Cursor 等 40+ 支持该标准的 Agent 都能装。 📋 目录 名字 一句话 讲解 🎭 agent-cast（多模型协作） 让你正在用的 AI 助手，随时叫电脑上装的其他 AI 过来一起出方案、看方案、干活、审改动 详细说明 🧭 leader（领导） 帮你把一句模糊的想法定义成一个清晰的 目标 ，让 AI 拿着自己跑几个小时到完成 — 💽 storage-analyzer（清理垃圾） 一句话扫描 Mac / Windows / Linux 整机磁盘，三色分级给清理决策，网页上一键移废纸篓 公众号文章 🔥 aihot（AI HOT 资讯查询） 让 Agent 用一句话拿到 aihot.news 每天的 AI HOT 日报和全部 AI 动态，无需 API Key aihot.news 🧹 neat-freak（洁癖） 干完活跑一下 /neat ，自动对齐项目文档、CLAUDE.md、Agent 记忆，并审计规则有没有被执行 公众号文章 🔭 hv-analysis（横纵分析法） 想搞懂一个产品/公司/概念是怎么回事，丢给它，给你一份万字 PDF 研究报告 公众号文章 ✍️ khazix-writer（卡兹克写作） 装上之后，Agent 用我的口吻和节奏写公众号长文 公众号文章 📦 安装方式 在 Claude Code、Codex 等支持 Agent Skills 的工具里，直接说： 帮我安装这个 skill：https://github.com/KKKKhazix/khazix-skills/tree/main/<skill-name> 把 <skill-name> 换成你想装的那个，比如 agent-cast "
+  }
+ ]
+}

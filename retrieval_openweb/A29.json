@@ -1,0 +1,51 @@
+{
+ "id": "A29",
+ "query": "这些图等于直接开源了理解过程。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T14:19:39+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "ms-cookbook/content/chapters/chapter-01.md at main · modelscope/ms-cookbook · GitHub",
+   "url": "https://github.com/modelscope/ms-cookbook/blob/main/content/chapters/chapter-01.md",
+   "snippet": "# 开源模型正在改变什么"
+  },
+  {
+   "title": "假开源真噱头？开源大模型和你想的不一样-36氪",
+   "url": "https://36kr.com/p/3017162373539077",
+   "snippet": "# 假开源真噱头？开源大模型和你想的不一样"
+  },
+  {
+   "title": "GitHub - OpenKG-ORG/OpenConcepts: 中文概念图谱OpenConcepts · GitHub",
+   "url": "https://github.com/OpenKG-ORG/OpenConcepts",
+   "snippet": "- seed_concept_patterns.txt"
+  },
+  {
+   "title": "大模型的开源，到底开源了什么 | zh's newsletter",
+   "url": "https://blog.zhangky.com/posts/2026/03/2026-03-06-what-does-open-source-mean-for-llm",
+   "snippet": "大模型的开源，到底开源了什么"
+  },
+  {
+   "title": "把陌生代码库变成可点击的\"知识地图\":Understand Anything 交互式知识图谱完整实操拆解 - 复源七号站",
+   "url": "https://www.fuyuan7.com/blog/understand-anything-codebase-knowledge-graph",
+   "snippet": "# 把陌生代码库变成可点击的\"知识地图\":Understand Anything 交互式知识图谱完整实操拆解"
+  },
+  {
+   "title": "不卷参数卷架构，这个开源模型把图像理解和生成统一了 – 量子位",
+   "url": "https://www.qbitai.com/2026/04/410937.html",
+   "snippet": "# 不卷参数卷架构，这个开源模型把图像理解和生成统一了"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/modelscope/ms-cookbook/blob/main/content/chapters/chapter-01.md",
+   "status": 200,
+   "text": "ms-cookbook/content/chapters/chapter-01.md at main · modelscope/ms-cookbook · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} modelscope ms-cookbook Repository navigation Code Issues 5 ( 5 ) Pull requests 5 ( 5 ) Actions Projects Security and quality Insights More items Files Expand file tree main Breadcrumbs ms-cookbook / content / chapters / chapter-01.md Copy path Blame More file actions Blame More file actions Latest commit History History History 160 lines (82 loc) · 10.1 KB main Breadcrumbs ms-cookbook / content / chapters / chapter-01.md Copy path Top File metadata and controls Preview Code Blame 160 lines (82 loc) · 10.1 KB Raw Copy raw file Download raw file Outline Edit and raw actions 开源模型正在改变什么 你可能想象不到，Nvidia CEO 黄仁勋在 X 上发出的第一条帖子， 竟然献给了开源。 2026 年 7 月 24 日，他分享了一封英伟达参与签署的公开信，谈的是开放模型为什么重要， 这个世界既需要前沿的闭源模型，也需要前沿的开放模型。 可能很多人已经习惯了打开一个聊天窗口，把问题发过去，等 AI 回答。但当你准备用 AI 长期处理公司资料、接入内部系统时，可能就会出现以下问题：资料发过去安全吗？服务突然限流怎么办？能不能让模型学会公司数据的处理方式？ 开源模型可以让这些问题多一种解法。你可以在许可证允许的范围内，把模型下载下来，部署在自己的环境里，继续微调它，让用户自己决定如何使用。 当然，大模型的开源闭源之争，一直也是讨论不休，老黄的这一封信，也再次引起了我们的共鸣，决定联合几个共建者，开始这个开源模型应用实战紫皮书之旅。 这次把开源模型应用实战内容带给大家，愿开源模型繁荣昌盛～ 记住，免费的不一定是开源的，开源的也不一定是免费的？ 在网页上和 AI 聊天，或者通过 API 向模型提问，通常都由模型厂商运行模型，你提交输入，对方返回结果，服务器怎么配置、模型怎么维护，大多不用你操心。 开源模型提供了另一种选择，允许你获得训练完成后的模型参数，也就是通常所说的 权重 。配合适当的软件和硬件，"
+  },
+  {
+   "url": "https://36kr.com/p/3017162373539077",
+   "status": 200,
+   "text": "火山引擎 正在进行安全检测... 为保障您的访问安全，系统正在检测当前网络环境，该过程通常需要几秒钟，请耐心等待"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": "G122",
+ "query": "推文所引论文的作者是一群中国研究者（作者归属为中国研究者团队）。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T21:35:20+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Have Top Chinese AI Researchers Stayed in the United States? | Carnegie Endowment for International Peace",
+   "url": "https://carnegieendowment.org/emissary/2025/12/china-ai-researchers-us-talent-pool",
+   "snippet": "Photo by AF-studio/iStock"
+  },
+  {
+   "title": "The influence of Chinese scholars on global research | Scientific Reports | Springer Nature Link",
+   "url": "https://link.springer.com/article/10.1038/s41598-022-23024-z",
+   "snippet": "# The influence of Chinese scholars on global research"
+  },
+  {
+   "title": "理论物理所三人入选2024“中国高被引学者”榜单--中国科学院理论物理研究所",
+   "url": "https://itp.cas.cn/xw/zhxw/202504/t20250401_7586004.html",
+   "snippet": "#### 理论物理所三人入选2024“中国高被引学者”榜单"
+  },
+  {
+   "title": "The Scientific Cooperation Network of Chinese Scientists and Its Proximity Mechanism",
+   "url": "https://www.mdpi.com/2071-1050/12/2/660",
+   "snippet": "* Article"
+  },
+  {
+   "title": "科研速递 | 理工学院赵俊华教授、黄建伟教授与经管学院叶立新教授联合团队在Cell旗下期刊Nexus上发表论文 | 香港中文大学（深圳）理工学院",
+   "url": "https://sse.cuhk.edu.cn/article/2183",
+   "snippet": "## 科研速递 | 理工学院赵俊华教授、黄建伟教授与经管学院叶立新教授联合团队在Cell旗下期刊Nexus上发表论文"
+  },
+  {
+   "title": "向世明-中国科学院大学-UCAS",
+   "url": "https://people.ucas.ac.cn/http:/people.ucas.ac.cn/~xiangshiming",
+   "snippet": "基本信息"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://carnegieendowment.org/emissary/2025/12/china-ai-researchers-us-talent-pool",
+   "status": 200,
+   "text": "Have Top Chinese AI Researchers Stayed in the United States? | Carnegie Endowment for International Peace Global Locations Research Emissary About Experts More Democracy Iran Topics & Regions Donate { \"authors\": [ \"Matt Sheehan\", \"Sophie Zhuang\" ], \"type\": \"commentary\", \"blog\": \"Emissary\", \"centerAffiliationAll\": \"dc\", \"centers\": [ \"Carnegie Endowment for International Peace\" ], \"collections\": [ \"Dynamic Technology Risks in Asia\" ], \"englishNewsletterAll\": \"asia\", \"nonEnglishNewsletterAll\": \"\", \"primaryCenter\": \"Carnegie Endowment for International Peace\", \"programAffiliation\": \"AP\", \"programs\": [ \"Asia\" ], \"projects\": [ \"China AI Initiative\" ], \"regions\": [ \"United States\", \"China\" ], \"topics\": [ \"AI\", \"Domestic Politics\", \"Foreign Policy\", \"Education\", \"Technology\" ] } Photo by AF-studio/iStock Commentary Emissary Have Top Chinese AI Researchers Stayed in the United States? New data shows enduring American strength in AI, built on Chinese talent. Link Copied By Matt Sheehan and Sophie Zhuang Published on Dec 3, 2025 Blog Emissary Emissary harnesses Carnegie’s global scholarship to deliver incisive, nuanced analysis on the most pressing international affairs challenges. Learn More Program Asia The Asia Program in Washington studies disruptive security, governance, and technological risks that threaten peace, growth, and opportunity in the Asia-Pacific region, including a focus on China, Japan, and the Korean peninsula. Learn More Project China AI Initiative Drawing on Chinese-language sources, fieldwork, and data, the China AI Initiative combines deep knowledge of China’s AI ecosystem with an understanding of the technology and the way that other critical regions are engaging with it. Learn More Researchers from China have long been one of the largest contributors to cutting-edge artificial intelligence research at American companies and universities. Studies of the top AI research papers have shown the authors originally from China contributing as much—if not more—to American AI output than authors from the United States. But the past seven years of escalating U.S.-China tensions have raised a new question: Are these U.S.-based Chinese AI researchers now returning to China en masse? Put more sharply, is the United States training researchers who will go on to build the AI capabilities of its top geopolitical rival? To answer that question, we leveraged and updated a unique dataset from a 2020 study by the Paulson Institute: The Global AI Talent Tracker . (Matt Sheehan was one of the authors of that study.) That dataset contained a sample of 675 top-tier AI researchers who had their research papers accepted at perhaps the world’s top AI conference, NeurIPS 2019 (which has an acceptance rate of about 20 percent). The data showed where these researchers had completed their undergraduate degrees (a rough proxy for country of origin), where they went to graduate school, and where they worked at the time. Within that sample of 675 researchers, exactl"
+  },
+  {
+   "url": "https://link.springer.com/article/10.1038/s41598-022-23024-z",
+   "status": 200,
+   "text": "The influence of Chinese scholars on global research | Scientific Reports | Springer Nature Link Skip to main content Advertisement Log in Menu Find a journal Publish with us Track your research Search Saved research Cart Home Scientific Reports Article The influence of Chinese scholars on global research Article Open access Published: 01 November 2022 Volume 12 , article number 18410 ( 2022 ) Cite this article You have full access to this open access article Download PDF Save article View saved research Scientific Reports The influence of Chinese scholars on global research Download PDF Wen-Chiao Lin 1 & Chih-Wei Chang 1 28k Accesses 9 Citations 15 Altmetric 1 Mention Explore all metrics Abstract The rise of China as a scientific research superpower has been frequently discussed in media and literature. However, past analyses are usually based on the geographical database and they ignore how the millions of emigrated Chinese students, who are now being considered the major research workforce in many countries, affect their academic outputs. Here we quantitatively analyze the contribution of Chinese scholars in physical science around the globe by their publications in a country’s papers from 2010 to 2021 as well as their citations. Contrary to common perception, we find that increasing the number of Chinese scholars does not correlate with the net publication growth or decline in their host countries before the Chinese population exceeds a critical value. On the other hand, increasing Chinese authors in a paper improves its citations. The phenomena, though anomalous, are observed in many subfields of physics across the globe. Our analysis suggests that although Chinese scholars do not change the perceived publication capabilities of many countries but may have reshaped their research culture as well as workforce distributions. The results would be valuable for R&D, higher education, and immigration policymakers. Similar content being viewed by others Global impact or national accessibility? A paradox in China’s science Article 10 October 2022 Understanding the growing contributions of China to leading international higher education journals Article Open access 27 January 2024 Influence of political tensions on scientific productivity, citation impact, and knowledge combinations Article 23 April 2024 Explore related subjects Discover the latest articles, books and news in related subjects, suggested using machine learning. Cross-Cultural Psychology Chinese Politics Chinese Chinese Philosophy Cross-cultural Studies Science Policy Bibliometric Methods in Higher Education Analysis Introduction The rise of China as a research superpower in science and technology has been frequently discussed in media and literature 1 , 2 , 3 , 4 , 5 . Since 2003, China’s publication in Science Citation Index (SCI) has increased fivefold and now China publishes more papers than any other country 6 . China has the largest number of science and engineering bachelor and "
+  }
+ ]
+}

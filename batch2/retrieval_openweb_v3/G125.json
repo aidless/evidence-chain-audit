@@ -1,0 +1,51 @@
+{
+ "id": "G125",
+ "query": "TotalSegmentator 可以从任意（any）CT 或 MRI 影像里稳定分出解剖结构。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T21:35:30+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GitHub - wasserth/TotalSegmentator: Tool for robust segmentation of >100 important anatomical structures in CT and MR images · GitHub",
+   "url": "https://github.com/wasserth/totalsegmentator",
+   "snippet": "## README.md"
+  },
+  {
+   "title": "TotalSegmentator",
+   "url": "https://totalsegmentator.com/",
+   "snippet": "# TotalSegmentator"
+  },
+  {
+   "title": "GitHub - gradient-ascent-ai-lab/TotalSegmenter: Tool for robust segmentation of 104 important anatomical structures in CT images · GitHub",
+   "url": "https://github.com/gradient-ascent-ai-lab/TotalSegmenter",
+   "snippet": "## README.md"
+  },
+  {
+   "title": "TotalSegmentator MRI: Robust Sequence-independent Segmentation of                     Multiple Anatomic Structures in MRI | Radiology",
+   "url": "https://pubs.rsna.org/doi/10.1148/radiol.241613",
+   "snippet": "## Abstract"
+  },
+  {
+   "title": "GitHub - StanfordMIMI/TotalSegmentatorV2: Tool for robust segmentation of >100 important anatomical structures in CT images · GitHub",
+   "url": "https://github.com/StanfordMIMI/TotalSegmentatorV2",
+   "snippet": "# StanfordMIMI/TotalSegmentatorV2"
+  },
+  {
+   "title": "Researchers Develop AI Model to Automatically Segment MRI Images | RSNA",
+   "url": "https://www.rsna.org/media/press/i/2568",
+   "snippet": "## RSNA Press Release"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/wasserth/totalsegmentator",
+   "status": 200,
+   "text": "GitHub - wasserth/TotalSegmentator: Tool for robust segmentation of >100 important anatomical structures in CT and MR images · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} wasserth TotalSegmentator Repository navigation Code Issues 78 ( 78 ) Pull requests 20 ( 20 ) Actions Projects Security and quality Insights More items TotalSegmentator Public Notifications You must be signed in to change notification settings Fork 528 ( 528 ) Star 3.3k ( 3.3k ) You must be signed in to star a repository About Tool for robust segmentation of >100 important anatomical structures in CT and MR images Resources Readme Apache-2.0 license Contributing Contributing Activity Stars 3.3k stars Watchers 39 watching Forks 528 forks Report repository master Branches Tags Go to file Code Open more actions menu Latest commit History 1,147 Commits 1,147 Commits Folders and files Name Name Last commit message Last commit date .github .github resources resources skills/ totalsegmentator skills/ totalsegmentator tests tests totalsegmentator totalsegmentator totalsegmentator_mcp totalsegmentator_mcp .dockerignore .dockerignore .gitignore .gitignore .pre-commit-config.yaml .pre-commit-config.yaml AGENTS.md AGENTS.md CHANGELOG.md CHANGELOG.md CONTRIBUTING.md CONTRIBUTING.md Dockerfile D"
+  },
+  {
+   "url": "https://totalsegmentator.com/",
+   "status": 200,
+   "text": "TotalSegmentator TotalSegmentator Try out the TotalSegmentator by uploading any CT/MR data. The upload must meet the following criteria: Only a single CT/MR dataset, maximum size is 300 MB Upload should be either a zip file of DICOMs or a single NIFTI image Only upload anonymized images By using this online service you agree to our terms. Choose which task to compute abdominal muscles aortic sinuses appendicular bones appendicular bones mr body body mr brain aneurysm brain structures breasts cerebral bleed coronary arteries coronary arteries LEGACY craniofacial structures face face mr head glands cavities head muscles headneck bones vessels headneck muscles heartchambers highres hip implant kidney cysts liver lesions liver lesions mr liver segments liver segments mr lung nodules lung vessels lung vessels LEGACY oculomotor muscles pleural pericard effusion teeth thigh shoulder muscles thigh shoulder muscles mr tissue 4 types tissue types tissue types mr trunk cavities ventricle parts vertebrae body vertebrae mr total mr total (default) Selected task adrenal_gland_left adrenal_gland_right aorta atrial_appendage_left autochthon_left autochthon_right brachiocephalic_trunk brachiocephalic_vein_left brachiocephalic_vein_right brain clavicula_left clavicula_right colon common_carotid_artery_left common_carotid_artery_right costal_cartilages duodenum esophagus femur_left femur_right gallbladder gluteus_maximus_left gluteus_maximus_right gluteus_medius_left gluteus_medius_right gluteus_minimus_left gluteus_minimus_right heart hip_left hip_right humerus_left humerus_right iliac_artery_left iliac_artery_right iliac_vena_left iliac_vena_right iliopsoas_left iliopsoas_right inferior_vena_cava kidney_cyst_left kidney_cyst_right kidney_left kidney_right liver lung_lower_lobe_left lung_lower_lobe_right lung_middle_lobe_right lung_upper_lobe_left lung_upper_lobe_right pancreas portal_vein_and_splenic_vein prostate pulmonary_vein rib_left_1 rib_left_10 rib_left_11 rib_left_12 rib_left_2 rib_left_3 rib_left_4 rib_left_5 rib_left_6 rib_left_7 rib_left_8 rib_left_9 rib_right_1 rib_right_10 rib_right_11 rib_right_12 rib_right_2 rib_right_3 rib_right_4 rib_right_5 rib_right_6 rib_right_7 rib_right_8 rib_right_9 sacrum scapula_left scapula_right skull small_bowel spinal_cord spleen sternum stomach subclavian_artery_left subclavian_artery_right superior_vena_cava thyroid_gland trachea urinary_bladder vertebrae_C1 vertebrae_C2 vertebrae_C3 vertebrae_C4 vertebrae_C5 vertebrae_C6 vertebrae_C7 vertebrae_L1 vertebrae_L2 vertebrae_L3 vertebrae_L4 vertebrae_L5 vertebrae_S1 vertebrae_T1 vertebrae_T10 vertebrae_T11 vertebrae_T12 vertebrae_T2 vertebrae_T3 vertebrae_T4 vertebrae_T5 vertebrae_T6 vertebrae_T7 vertebrae_T8 vertebrae_T9 Enable fast processing adrenal_gland_left adrenal_gland_right aorta autochthon_left autochthon_right brain clavicula_left clavicula_right colon duodenum esophagus femur_left femur_right gallbladder gluteus_maximus_left gluteus_maximus_right gluteus_medi"
+  }
+ ]
+}

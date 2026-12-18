@@ -1,0 +1,11 @@
+LLMDONE=0
+RETDONE=0
+OWRETDONE=0
+[s0 61/61] G121 results=6 pages=2 err=None
+[s1 59/60] G118 results=6 pages=2 err=None
+[s1 60/60] G120 results=6 pages=1 err=None
+OWDONE=0
+   121 batch2/runs_v2/llm_only.predictions.jsonl
+   121 batch2/runs_v2/retrieval_openweb.predictions.jsonl
+   121 batch2/runs_v2/retrieval.predictions.jsonl
+   363 total

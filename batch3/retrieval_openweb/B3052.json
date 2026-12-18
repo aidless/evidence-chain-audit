@@ -1,0 +1,51 @@
+{
+ "id": "B3052",
+ "query": "它是一个能连续自主做科研实验的 Research Agent。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:24:34+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GitHub - aws-samples/sample-aws-autoresearch: Autonomous AI Researcher on AWS: give it a research problem and it loops hypothesize → run experiment on GPU → learn → repeat, using Claude Code on   Amaz",
+   "url": "https://github.com/aws-samples/sample-aws-autoresearch",
+   "snippet": "## README.md"
+  },
+  {
+   "title": "AI for Science: Autonomous Research Agents | IterSCI",
+   "url": "https://itersci.ai/",
+   "snippet": "[IterSCI](https://itersci.ai/)"
+  },
+  {
+   "title": "GitHub - shi-YangYang/openlab: 开源科研 Agent 框架：文献挖掘、假设生成、实验设计与论文写作的全流程自动化 · GitHub",
+   "url": "https://github.com/shi-YangYang/openlab",
+   "snippet": "# openlab"
+  },
+  {
+   "title": "GitHub - EvoMap/AutoResearch: AI/ML research agents from idea to paper-ready evidence. An EvoMap open-source project. · GitHub",
+   "url": "https://github.com/EvoMap/AutoResearch",
+   "snippet": "AutoResearch is an open-source agent workflow for AI and machine learning research. Give it a research idea, or let it discover directions from recent papers, developer communities, and open-source trends. It continues through experiment planning, implementation, review, execution, result analysis, "
+  },
+  {
+   "title": "AI-Researcher 香港大学 · 黄超团队 · 自主科研智能体",
+   "url": "https://university.aliyun.com/research/airesearch/ai-researcher",
+   "snippet": "[← 返回导航](https://university.aliyun.com/research/ai-research-tools-navigation) # AI-Researcher"
+  },
+  {
+   "title": "Deep Researcher Agent: An Autonomous Framework for 24/7 Deep Learning Experimentation with Zero-Cost Monitoring",
+   "url": "https://arxiv.org/html/2604.05854",
+   "snippet": "arXiv:2604.05854v1 [cs.AI] 07 Apr 2026"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/aws-samples/sample-aws-autoresearch",
+   "status": 200,
+   "text": "GitHub - aws-samples/sample-aws-autoresearch: Autonomous AI Researcher on AWS: give it a research problem and it loops hypothesize → run experiment on GPU → learn → repeat, using Claude Code on Amazon Bedrock, with a compounding LLM Wiki and a web dashboard. Deployed with AWS CDK. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} aws-samples sample-aws-autoresearch Repository navigation Code Issues Pull requests Actions Projects Security and quality Insights More items sample-aws-autoresearch Public Notifications You must be signed in to change notification settings Fork 1 ( 1 ) Star 2 ( 2 ) You must be signed in to star a repository About Autonomous AI Researcher on AWS: give it a research problem and it loops hypothesize → run experiment on GPU → learn → repeat, using Claude Code on Amazon Bedrock, with a compounding LLM Wiki and a web dashboard. Deployed with AWS CDK. Resources Readme MIT-0 license Code of conduct Code of conduct Contributing Contributing Security policy Security policy Activity Custom properties Stars 2 stars Watchers 0 watching Forks 1 fork Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 29 Commits 29 Commits Folders and files Name Name Last commit message Last commit date demos dem"
+  },
+  {
+   "url": "https://itersci.ai/",
+   "status": 200,
+   "text": "AI for Science: Autonomous Research Agents | IterSCI"
+  }
+ ]
+}

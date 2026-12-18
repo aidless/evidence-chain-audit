@@ -1,0 +1,25 @@
+{
+ "id": "G083",
+ "query": "anthropics/knowledge-work-plugins 是开源项目，Apache 2.0 协议。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D031",
+   "url": "https://github.com/anthropics/knowledge-work-plugins",
+   "score": 71.45,
+   "excerpt": "rvices Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} anthropics knowledge-work-plugins Repository navigation Code Issues 108 ( 108 ) Pull requests 93 ( 93 ) Actions Projects Security and quality Insights More items knowledge-work-plugins Public Notifications You must be signed in to change notification settings Fork 4.3k ( 4.3k ) Star 38.3k ( 38.3k ) You must be signed in to star a repository About Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork Resources Readme Apache-2.0 lice"
+  },
+  {
+   "doc_id": "D033",
+   "url": "https://promptednews.com/en/news/loyal-6gb-open-ai-model-qwen-3-8-6-gb-laptop",
+   "score": 46.813,
+   "excerpt": "Loyal 6GB makes Qwen 3.8 almost nine times smaller | Prompted News Prompted News News Tutorials Comparisons Regulation Knowledge Base Glossary Top Models Search... NL EN Home / News / Open AI model Loyal 6GB shrinks Qwen 3.8 to 6 GB, but it won't just start on your laptop yet News 4 min read · Verified: December 16, 2026 Open AI model Loyal 6GB shrinks Qwen 3.8 to 6 GB, but it won't just start on your laptop yet Loyal AI, the US maker of the private assistant Underdog, has released the open AI model Loyal 6GB. It shrinks Alibaba's Qwen 3.8 from 53.8 GB to 6.16 GB, because almost every building block now has just three settings: -1, 0 or +1. On six of its own assistant tests, the maker says it even beats the original. The model page, however, lists caveats the announcement leaves out. PN Prompted News Desk Daily AI news & source verification Published December 16, 2026 Photo by Faraaz Zuberi on Unsplash AI policy Explained in 30 seconds Loyal AI, from US startup Conway Research, shrinks Alibaba's open AI model Qwen3.8-27B from 53.8 GB to a single 6.16 GB file, free under the Apache 2.0 license. Loyal 6GB beats the original on six assistant tests, but those are the maker's own numbers; scores for coding, math and non-English languages are missing. You have to patch and build llama.cpp yourself, the model can't look at images and is still being trained; on an 8 GB laptop, memory f"
+  },
+  {
+   "doc_id": "D032",
+   "url": "http://loyal.ai/6gb",
+   "score": 41.826,
+   "excerpt": "hmark Loyal 6GB τ²-bench 82.4 τ³-bench 84.2 We rescored the original τ² conversations using the updated list of required actions and responses. For τ³, we ran the updated tasks. What it is Loyal 6GB is a 27B model with almost every weight stored as one of three values: −1, 0 or +1. That is what ternary means. A normal model keeps each weight as a 16-bit number, so the same 27B model takes 53.8 GB. Loyal 6GB takes 6.16 GB. Small is the point. It is built for local AI: a personal assistant that runs on your own computer, next to your other apps, so what you ask it stays on your machine. We built it for the work an assistant does: following your instructions, calling the right tools and seeing a job through. It keeps the full 262,144-token context, so a long thread or a big document fits in one go. It thinks before it answers, and it calls tools in the same format as Loyal. This is the first checkpoint of Loyal 6GB. We are still training it. Next to Bonsai 2.5 and Qwen 3.8 IFEval Instruction following 91.8 90.8 91.3 Loyal 6GB 6.16 GB Bonsai 2.5 27B 5.99 GB Qwen 3.8 27B 53.8 GB Higher is better IFBench Instruction following (new rules) 75.9 71.0 71.0 Loyal 6GB 6.16 GB Bonsai 2.5 27B 5.99 GB Qwen 3.8 27B 53.8 GB Higher is better τ²-bench Solving user problems 82.4 82.0 80.6 Loyal 6GB 6.16 GB Bonsai 2.5 27B 5.99 GB Qwen 3.8 27B 53.8 GB Higher is better BFCL v3 Tool calling 76.2 72.6 "
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "B3128",
+ "query": "这是一个针对比特币所用椭圆曲线离散对数（ECDLP）的全新经典攻击算法，无需量子计算机，时间界为 L[1/2]（亚指数）。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D047",
+   "url": "https://bitcoinmagazine.com/news/ai-built-paper-claims-new-method-bitcoin",
+   "score": 28.506,
+   "excerpt": "AI Paper Claims New Attack On Bitcoin’s Elliptic Curve × Bitcoin Magazine News Bitcoin Magazine Portfolio Tracker & Media Get it Facebook Instagram Linkedin Rumble X Youtube BMTV NEWS BUSINESS CULTURE MARKETS POLITICS TAKES TECHNICAL VIDEOS LEARN GUIDES GLOSSARY MAGAZINES STORE BOOKS ABOUT ABOUT BITCOIN MAGAZINE ADVERTISE EDITORIAL POLICY JOBS PRIVACY POLICY TERMS OF USE CONTACT US BTC INC MAGAZINES BOOKS CONFERENCE CORPORATIONS UTXO Search CONFERENCE CORPORATIONS UTXO Facebook Twitter Youtube Rumble Linkedin Instagram BMTV NEWS BUSINESS CULTURE MARKETS POLITICS TAKES TECHNICAL VIDEOS LEARN GUIDES GLOSSARY MAGAZINES BOOKS STORE Search Home NEWS AI-Built Paper Claims New Method for Bitcoin’s Elliptic Curve Keys, Author Sees... NEWS AI-Built Paper Claims New Method for Bitcoin’s Elliptic Curve Keys, Author Sees No Practical Threat By Micah Zimmerman December 16, 2026 Share Facebook X Linkedin ReddIt Email Telegram Copy URL Prefer us on Google Download App Download App Kaiyi Zhang, a postdoc at Tsinghua University, posted a preprint on GitHub on Tuesday claiming a classical algorithm that solves the elliptic curve discrete logarithm problem in what mathematicians call L[1/2] time, drawing responses from Bitcoin developers as the bitcoin price traded near its lowest level since Dec. 5. The problem, known as ECDLP, is the task of working out a private key from its public key. It is "
+  },
+  {
+   "doc_id": "D016",
+   "url": "http://news.sciencenet.cn/htmlnews/2026/12/576350.shtm",
+   "score": 19.126,
+   "excerpt": "﻿ 身板小，能力强：科学家开发“张量网络瘦身”的大语言模型“吉娃娃”—新闻—科学网 ﻿ 生命科学 | 医学科学 | 化学科学 | 工程材料 | 信息科学 | 地球科学 | 数理科学 | 管理综合 站内规定 | 手机版 首页 | 新闻 | 博客 | 院士 | 人才 | 会议 | 基金·项目 | 论文 | 绘图 | 视频·直播 | 小柯机器人 | 医学科普 作者：韩扬眉 来源：中国科学报 发布时间：2026/12/14 22:12:38 选择字号： 小 中 大 身板小，能力强：科学家开发“张量网络瘦身”的大语言模型“吉娃娃” 12月14日，中国科学院理论物理所研究员张潘团队与合作者发布了一款3.01B参数的纯文本数理推理模型Jiwawa1.2-3B。 Jiwawa 取自“吉娃娃”拼音，寓意吉娃娃体型小、叫声响亮，寓意模型参数少而数理推理能力强。该模型在竞赛数学评测上取得接近中等规模模型的效果，为轻量化推理模型研发提供新路径。 张潘介绍，这类低成本、轻量且聚焦数理推理的模型，适合资源有限的实验室、开发者开展本地部署与二次开发，为数学研究等科研辅助等场景提供轻量化选择。 当前，以大模型和智能体为代表的人工智能技术正在深刻改变着科学研究的范式。然而，由于其训练与推理成本高昂，科研人员只能望而却步。与此同时，在张潘看来，训练前沿模型所需的算力和数据投入，已经超出大多数高校和科研院所的承受范围，学术界正逐渐退出大模型核心技术研发的主战场。 基于这一困境，张潘与合作者提出了一个设想：能否给一个强推理大模型“瘦身”，在缩小模型规模、降低训练代价的同时，提升推理速度？ 又小又强？这听起来像个悖论。可在张潘看来，从量子物理和统计物理从基本的物理原理出发，这一目标并非不可实现。 张潘解释，量子物理、统计物理和AI的本质非常相似，都面对高维空间中的采样问题。他以大模型写诗为例指出，写一首20个字的诗，若每个位置约有3000个候选汉字，那么整首诗就对应着3000的20次方种可能组合。大语言模型所做的，就是在这个极其庞大的概率空间中采样。AI会将所有token的联合概率分布分解为条件概率的乘积，依次计算下一个token出现的概率。这也解释了为什么大语言模型生成的文字会一个字一个字地“蹦”出来。 “如此大的概率空间，在统计物理、量子物理中是很常见的，物理中的经典计算方法张量网络善于利用低维张量的组合表达高维张量，因此非常适合对大模型的参数矩阵进行压缩。”张潘说道。张量网络最早是为描述量子多体系统发展起来的数学工具，擅长用少量参数刻画高维数据中的关联。 张潘介绍，Jiwawa1.2-3B以开源混合架构模型Qwen3.5-4B 为基础，将原本4.21B 文本主干压缩至3.01B，文本参数缩减28.4%。整个训练流程分为压缩、恢复训练两大阶段。 “团队逐步降低模型的参数量和计算复杂度，同时弱化文本、图像、视频等通用生成能力，让模型专注于数理推理。在多项测试中数理推理能力与体量更大的开源模型表现相当甚至略有胜出。”张潘说。 更值得关注的是它的综合性价比。该模型全流程训练仅使用41.2B来自公开数据集，在中科曙光8000算力集群上消耗约 10800 卡时，整体算力成本约 5.4 万元，训练开销可控。目前，相关技术、模型权重等资源已上线 Hugging Face 平台。 张潘表示，量子物理和统"
+  },
+  {
+   "doc_id": "D026",
+   "url": "https://github.com/hzy1522/tickflow-stock-panel",
+   "score": 18.231,
+   "excerpt": " 新增功能 · 快速开始 · 预构建镜像 · 港美股初始化 · 已知限制 · 致谢与版权 📌 关于本项目 本仓库是一个衍生作品（fork） ，基于 shy3130/tickflow-stock-panel 二次开发，原项目以 MIT 协议开源。 上游项目是纯 A 股工作台；本 fork 的核心贡献是将其扩展为 A 股 / 港股 / 美股多市场工作台。 本仓库完整保留了上游的 Git 提交历史与原始版权声明。上游作者的贡献远大于本 fork 的增量部分，如果你觉得这个项目有用， 请优先去给 上游仓库 点个 Star 。 详细的衍生关系与修改清单见 NOTICE 。 以下声明沿用自上游项目，本 fork 原样尊重： 本项目个人开源，数据源插件化，可任意接入第三方数据源。仅供学习研究使用，严禁商业用途。 ⚠️ 小白请绕路，本开源项目谨作为本地量化提供解决思路 Demo，不作为投资软件或看盘软件。 明确不做 ：不对标同花顺 / 通达信，不内置「AI 荐股 / 涨停预测」。 🆕 本 Fork 新增功能：多市场扩展 上游项目的所有分析能力都是围绕 A 股设计的（涨停板、连板、封单、同花顺概念）。本 fork 引入了一层 市场抽象 ，让看板、指数、选股、回测、复盘等模块都能在港股和美股上工作，并针对两地市场「没有涨跌停」这一根本差异重新设计了对应的分析语义。 1. 全局市场切换 侧边栏新增 A股 | 港股 | 美股 三段式切换器，选择通过 React Context 全局共享并持久化到 localStorage，刷新后保持。切换后看板、指数、市场环境、AI 复盘、强度梯队等页面自动联动取数。 frontend/src/lib/market.tsx （新增 MarketProvider / useMarket() ）、 components/Layout.tsx 2. 市场注册表：交易规则的元数据中心 新增 backend/app/markets.py ，把各市场的交易规则收敛为一处可查询的元数据： 能力 说明 现状 market_of(symbol) 按后缀解析市场（ .SH/.SZ/.BJ →cn、 .HK →hk、 .US →us） ✅ 已接入 get_market / ALL_MARKETS 取市场元数据、遍历全部市场 ✅ 已接入 stamp_tax_for / stamp_tax_double_sided 印花税率与是否双边收取 ✅ 已接入回测费率 normalize_symbol 代码归一化（ hk00700 → 00700.HK 、 AAPL → AAPL.US 、 920344 → 920344.BJ ） ⚠️ 暂无调用方 market_limit_pct 委托 app/price_limits.py 返回涨跌幅上限，港美股恒为 None （无涨跌停） ⚠️ 暂无调用方 lot_size_for / is_trading_now / exchanges_for 最小交易单位、北京时间交易时段判断、交易所列表 ⚠️ 暂无调用方 此外还包含 T+N 交收、价格精度等元数据。 关于\"暂无调用方\" ：注册表定义了完整的交易规则元数据，但目前只有 market_of 、 get_market 、 ALL_MARKETS 和印花税三项被业务代码真正读取， 其余仍"
+  }
+ ]
+}

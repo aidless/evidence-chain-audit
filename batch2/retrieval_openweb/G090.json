@@ -1,0 +1,46 @@
+{
+ "id": "G090",
+ "query": "普通笔记本 / 8GB 显存就能丝滑跑。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T18:02:21+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "8G 显存的笔记本能做什么：六类本地任务的实测边界",
+   "url": "https://zicode.com/blog/8gb-vram-laptop-local-ai",
+   "snippet": "8G 显存的笔记本能做什么：六类本地任务的实测边界"
+  },
+  {
+   "title": "8GB 显存跑 7B 大模型：vLLM 消费级显卡极限实战白皮书8GB 显存跑 7B 大模型实测：显存怎么分、吞吐到哪、 - 掘金",
+   "url": "https://juejin.cn/post/7704510605114114086",
+   "snippet": "# 8GB 显存跑 7B 大模型：vLLM 消费级显卡极限实战白皮书"
+  },
+  {
+   "title": "8GB 显存笔记本，也能跑 35B 大模型？折腾一周，速度从 10.8 提到 27.5 - 今日头条",
+   "url": "https://www.toutiao.com/article/7717260776880259584",
+   "snippet": "# 8GB 显存笔记本，也能跑 35B 大模型？折腾一周，速度从 10.8 提到 27.5"
+  },
+  {
+   "title": "笔记本RTX 4060 8GB 适合跑哪些本地AI 模型 - KnightLi的博客",
+   "url": "https://knightli.com/2026/05/08/laptop-rtx-4060-8gb-local-ai-models",
+   "snippet": "# [笔记本 RTX 4060 8GB 适合跑哪些本地 AI 模型](https://knightli.com/2026/05/08/laptop-rtx-4060-8gb-local-ai-models/)"
+  },
+  {
+   "title": "Run AI Models on an Ordinary Laptop: 2026 Guide",
+   "url": "https://aiunpacker.com/guides/can-you-run-powerful-ai-models-on-an-ordinary-laptop",
+   "snippet": "## What can 8GB, 16GB, and 32GB laptops actually run?"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://zicode.com/blog/8gb-vram-laptop-local-ai",
+   "status": 200,
+   "text": "8G 显存的笔记本能做什么：六类本地任务的实测边界 Z icode 字与码 首页 软件 软件总览 Algo Atlas ZiFile ZiCode Studio Desktop Zi DevTools DSH 插件 FolioMind HarpScore 游戏作品 分类 人工智能 (245) 工程实践 (229) 开发环境 (17) 随笔 (5) 教育 (5) 专栏 我与 IT 这三十年 (31) AI时代的程序员修养 (13) WSL 实战 (13) 本地模型实践 (5) 给 Agent 造确定性工具 (1) 手册 文章 关于 联系 首页 / 文章 / 8G 显存的笔记本能做什么：六类本地任务的实测边界 目录 隐藏 显示 先把 8G 算成一笔账 文本：9B 的 Q4 是甜点，长上下文不是 代码：能补全，别当 Agent 主机 图像：8G 的第一梯队今年换人了 视频：能验证，不能出片 语音：TTS 真能用了，ASR 别默认 Whisper 检索和「小模型」：最容易被忽略的一档 一张表：能接什么，别接什么 五条通用最佳实践 参考资料 Nov 22, 2026 原创 · 约 19 分钟阅读 · 阅读 -- 8G 显存的笔记本能做什么：六类本地任务的实测边界 作者: Alex Xiang 人工智能 工程实践 我是 Alex Xiang，前百度/微博工程师，现在专注于 AI 工程与工具产品。更多文章欢迎关注微信公众号「字与码」。 这台机器是 i9-14900HX、RTX 4060 Laptop 8GB、64GB 内存。过去三个月，我在这里把文本、代码、图像、视频、语音、检索几类模型挨个跑了一遍，有跑通的，也有跑到一半放弃的。 这篇不堆参数，只回答一个问题：一块 8G 显存的笔记本显卡，今天到底能接下哪些活，哪些活别接。所有数字都来自这一台机器，是单机冒烟测试，不是跨设备排行榜。 先把 8G 算成一笔账 nvidia-smi 报的是 8188 MiB，约 8G。但 Windows 桌面本身要占掉 1.6GB 左右，真正能留给模型的只有 6.3–6.5GB。 这里有个流传很广的坑：用 WMI 读 Win32_VideoController.AdapterRAM ，这块卡会显示 4GB。那是 32 位整型溢出，超过 4GB 的卡一律报错值。按 4GB 去做选型，会把一堆其实跑得动的模型提前排除。 剩下的 6G 多还要分三份：权重、KV 缓存、计算缓冲。所以 8G 的真实含义不是「能跑 9B」，而是「能跑 9B 的 4bit 量化，加上 4K 到 8K 上下文」。把上下文拉到 32K，模型就开始往内存里掉，速度不是变慢一点，是掉一个数量级。 文本：9B 的 Q4 是甜点，长上下文不是 本机跑的是 Qwen3.5-9B 的社区蒸馏版，Q4_K_M，文件 5.63GB，32 层全部 offload 到显卡，上下文设 4096。加载后显存占用 6932 MiB，第一轮九道题平均 31.2 tok/s，最快 34.2，最慢 26.7。 31 tok/s 是什么手感？比人阅读快，比云端慢，写草稿、改文档、做结构化抽取都够用。但它的边界很整齐：所有「收敛到一个确定答案」的题都能做，开放式长输出容易收不住尾。 当前 8G 档的共识选择就是这颗 9B 的 Q4——下载约 6.6GB，另加 0.92GB 的视觉投影文件才能看图。想要多语言和看图更稳，Gemma 4 E4B 是另一条路，体积更小、留的余量更多。 最佳实践只有两条。第一，上下文显式设成 4K 或 8K，不要用默认值赌运气——Ollama 在 24GiB 以下默认只给 4K，很多人以为自己在跑 32K。第二，模型卡上的 262K 是实验室数字，8G 上开满等于把一半层赶回 CPU。 这里有一条本地结论已经过时。三个月前我这台机器的 Ollama 还是 0.6.6，内置 llama.cpp 太老，不认识 Qwen3.5 的混合注意力架构，只能换 llama.cpp 的预编译包手动加载。今天 Ollama 和 LM Studio 都已原生支持 qwen3.5:9b ，入门不需要再折腾编译；只有要做 MoE 专家落内存（ --n-cpu-moe ）这类精细控制，才值得回到 llama.cpp。 代码：能补全，别当 Agent 主机 7B 到 9B 的代码模型是 8G 的甜点位：补全、单文件改写、给一个函数写测试，都能用。但「读一遍仓库再改五个文件」这种活，卡的不是智力，是上下文——8G 给不出足够长的窗口，模型会反复忘记前面看过什么。 今年 10 月有个反例值得记：Flint 39.8B 总参数、每 token 只激活 2.5B，4bit 量化后约 23GB，官方写的本地门槛是 48GB 统一内存或 48GB 显存。有人用 12GB 的 3060 跑出 46 tok/s，但那是靠专家层放在内存里换来的。8G 连门槛的边都摸不到。 所以本地的定位是「补全器 + 离线小改」，长链路的 Agent 交给云端。真要在本地跑 Agent，就把工具返回的结果截断到几百字，别把整个文件塞回去。 图像：8G 的第一梯队今年换人了 11 月 13 日我做过一次极限测试：把 MiniMax H3-Image 的 12.55GB W4A8 权重塞进 8G，峰值显存 7.53GB，4MP 出图约 155 秒。它确实跑起来了，但方差大得离谱——同样 2.3MP，快的 98 秒，慢的 660 秒；一张 3.1MP 的包装图跑了 1249 秒。连续跑越久越慢，重启服务又回到 100 秒级。这些数字测的是这台笔记本的换页效率，不是模型速度。 这条路线今天不该是首选。8G 现在有 4 步蒸馏的小模型：Z-Image-Turbo 是 Apache 2.0，FLUX.2 klein 4B 的 4bit 版本占用约 5.3GB、在 40 系卡上是秒级，Qwen-Image 1.0 的 GGUF 版中文排版最稳。它们牺牲的是一点点极限画质，换来的是「点一下就有」。 许可比速度更容易踩坑。Qwen-Image 1.0 是 Apache 2.0，Qwen-Image 2.1 改成了仅限研究评估；FLUX.1 dev 不允许拿生成结果做付费工作，FLUX.2 klein 4B 可以。要商用，先看许可再看画质。 还有一个小技巧：FP8 只有在 RTX 40/50 系上才有硬件加速，同一张图能快约四成。40 系笔记本优先找 FP8 版本，别默认下 GGUF。 视频：能验证，不能出片 视频是 8G 最吃力的地方，但也不是不能碰。Wan 2.2 的 TI2V-5B 是稳妥选择：448×800、81 帧，单条 202.6 秒，折算下来 60 秒换 1 秒视频。 有意思的是 33B 的 MiniMax H3 折算后更快：124 帧用了 265.6 秒，折合 51.4 秒每秒视频，比 Wan 快 14%。原因不是参数，是它用了 4 步的 turbo 蒸馏 LoRA——参数决定单步成本，步数决定要跑几步，两个要一起算。 最佳实践是一套固定动作：480p 起步、33 到 81 帧、4 步加速 LoRA、文本编码器放 CPU、启动加"
+  },
+  {
+   "url": "https://juejin.cn/post/7704510605114114086",
+   "status": 200,
+   "text": "8GB 显存跑 7B 大模型：vLLM 消费级显卡极限实战白皮书8GB 显存跑 7B 大模型实测：显存怎么分、吞吐到哪、 - 掘金 首页 沸点 课程 APP AI用量 作品广场 搜索历史 清空 创作者中心 写文章 发沸点 写笔记 写代码 草稿箱 创作灵感 查看更多 登录 注册 8GB 显存跑 7B 大模型：vLLM 消费级显卡极限实战白皮书 Hayabusa 2026-11-05 113 阅读15分钟 完整白皮书、复现脚本与补丁已开源： github.com/Hayabusa-YL… 版本：v0.3（2026-11-05） 测试机：Windows 笔记本，RTX 4060 Laptop 8GB，24GB 内存 引擎：vLLM 0.33.0，模型 Qwen2.5-7B-Instruct-AWQ / GPTQ-Int4 目标读者：只有一张 8GB 显卡、想本地跑 7B 模型但被 OOM 和报错劝退的开发者 分工说明：选题、硬件环境与验收由作者本人负责；实测执行、排障、数据分析与初稿撰写由本地 AI 智能体（大肥鱼）完成，数据均来自本机真实运行日志。 第 1 章 为什么盯上 8GB 这个数字 RTX 4060 Laptop 8GB 是 2024 年以来最普及的消费级独显之一。几乎所有\"本地跑大模型\"的教程都以 24GB 卡（4090）为基准写参数，8GB 用户照抄就是一路 OOM。但 8GB 并非跑不了 7B： 4-bit 量化后的 Qwen2.5-7B 权重约 5.2GB，剩下的 2.8GB 才决定你能不能跑、能跑多稳 。 这本白皮书只回答三个问题： 8GB 显存到底能跑到什么程度（实测数据，不猜）； 从零到跑通要踩哪些坑、怎么绕（vLLM + WSL2 环境实录）； vLLM 社区里与低显存相关的真实 issue 长什么样、怎么定位和修复（附复现与补丁）。 所有数据来自同一台机器的真机实测，命令与日志原文可复现。 第 2 章 硬件与软件基线 2.1 硬件 项目 实测值 GPU NVIDIA GeForce RTX 4060 Laptop GPU，8GB GDDR6，3072 CUDA 核心，45W 功耗墙 驱动 595.80（Windows 宿主，WSL 直通） 主机 Windows 11 + WSL2（Ubuntu 24.04 LTS） 内存 24GB DDR5 2.2 软件（截至 2026-11-05） 组件 版本 说明 vLLM 0.33.0 PyPI 正式版，CUDA 12.8 构建 PyTorch 2.8.0+cu128 vLLM 依赖自动安装 FlashInfer 0.7.2.post1 JIT 采样后端 flashinfer-cubin 0.6.13（与 FlashInfer 不匹配，见第 5 章） 预编译内核包 Python 3.12.3 系统 Python 模型 Qwen/Qwen2.5-7B-Instruct-AWQ 4-bit AWQ，5.19GB 模型 Qwen/Qwen2.5-7B-Instruct-GPTQ-Int4 4-bit GPTQ，5.2GB 基线原则：不替换、不升级系统组件。Python 依赖只装在 venv 内；驱动与 CUDA 不动。所有改动可回滚。 第 3 章 环境搭建实战（踩坑实录） 本节按真实操作顺序写。每一步都附踩过的坑。 3.1 WSL2 + GPU 直通 Windows 侧确认驱动支持 WSL GPU 直通后，安装 Ubuntu 24.04 的 WSL 发行版。关键验证： nvidia-smi # 能看到显卡，算直通成功 常见坑：nvidia-smi 找不到 → 检查 Windows 驱动版本与 WSL2 版本；WSL 内不要另装驱动。 3.2 安装 vLLM（最耗时的一步） vLLM 0.33.0 从 PyPI 安装时要拉一堆 nvidia wheel（合计约 8GB），走境外源极慢。实测坑点： 换国内镜像 ：清华/阿里镜像同步正常，但 nvidia 系列 wheel 很大，镜像同步本身也有延迟。 下载慢/超时 ：vLLM 对 wheel 下载完整性敏感，中途断开会留下坏缓存，需清空 ~/.cache/pip 重来。 耗时 ：网络正常时十几分钟起，镜像同步慢时可能接近半小时，期间别关终端。 python3 -m venv /opt/vllm-venv /opt/vllm-venv/bin/pip install -i https://pypi.tuna.tsinghua.edu.cn/simple vllm==0.33.0 3.3 下模型 /opt/vllm-venv/bin/python -c \"from modelscope import snapshot_download; print(snapshot_download('Qwen/Qwen2.5-7B-Instruct-AWQ'))\" AWQ 版权重 5.19GB。不要下 bf16 版（7B 权重约 15GB，8G 显卡放不下）。 3.4 第一次启动（必踩的坑） 直接 vllm serve 大概率不是 OOM 就是别的错。8G 卡必须显式限制： vllm serve <模型路径> \\ --gpu-memory-utilization 0.85 \\ --max-model-len 8192 \\ --enforce-eager 三个参数的实测理由（详见第 4 章）： --gpu-memory-utilization 0.85 ：0.9 以上在 Windows 桌面占用下会被拒绝启动（实测 0.92：启动时可用 6.88 / 8.0 GiB，低于请求的 7.36 GiB，进程直接退出）； --max-model-len 8192 ：KV cache 容量天花板； --enforce-eager ：在这张 8G 卡上不是\"建议\"而是 唯一能起来的配置 ——关掉后 CUDA Graph 捕获要占 0.37 GiB，KV cache 余量直接变成负数（实测见 4.3）。 3.5 启动成功的标志 看到 Application startup complete. 且 /health 返回 200 即可用。 第 4 章 极限压测：8GB 能跑到什么程度 4.1 显存占用拆解（8192 上下文，0.85 利用率） 项 大小 模型权重（AWQ 4-bit） 5.29 GiB 激活峰值 0.25 GiB KV cache 0.98 GiB（18,368 tokens） 合计 约 7.3 / 8.0 GiB 结论：8G 卡跑 7B AWQ 后，留给 KV cache 的余量约 1GB， 上下文上限就是 8192 tokens （实测 prompt 达到 8193 tokens 时被 400 拒绝，错误信息明确提示超过 max-model-len）。 4.2 吞吐实测（Qwen2.5-7B AWQ，8192 上下文） 测试方法：通过 OpenAI 兼容 HTTP 接口 + 多线程并发，统计 usage.completion_tokens 总和 ÷ 墙钟耗时；三轮取稳定值，不含网络延迟。表中右列为 202"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": "B3101",
+ "query": "这本拿起来就能使，适合系统地啃大模型。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:30:32+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GitHub - LLMBook-zh/LLMBook-zh.github.io: 《大语言模型》作者：赵鑫，李军毅，周昆，唐天一，文继荣 · GitHub",
+   "url": "https://github.com/LLMBook-zh/LLMBook-zh.github.io",
+   "snippet": "# LLMBook-zh/LLMBook-zh.github.io"
+  },
+  {
+   "title": "Large Language Models: A Deep Dive: Bridging Theory and Practice | Springer Nature Link",
+   "url": "https://link.springer.com/book/10.1007/978-3-031-65647-7",
+   "snippet": "* Comprehensive examination of LLMs, from foundational theories to latest advancements, for a thorough understanding"
+  },
+  {
+   "title": "浙大开源《大模型基础》：1.6 万 Star 的中文系统教材，六章免费 PDF | 一个机场的博客",
+   "url": "https://blog.ygjc.cc/posts/zju-foundations-of-llms-chinese-textbook",
+   "snippet": "# 浙大开源《大模型基础》：1.6 万 Star 的中文系统教材，六章免费 PDF"
+  },
+  {
+   "title": "GitHub - datawhalechina/llmbook · GitHub",
+   "url": "https://github.com/datawhalechina/llmbook",
+   "snippet": "# datawhalechina/llmbook"
+  },
+  {
+   "title": "2026 年大模型学习书单：从入门、实战到 Agent 与求职 - 好书推荐 - 冷月清谈",
+   "url": "https://www.xinfinite.net/t/topic/20353",
+   "snippet": "《这就是 GEO》"
+  },
+  {
+   "title": "深度荐书：Hands-On Large Language Models —— 29k Star 的图解 LLM 圣经 - z-ab",
+   "url": "https://z-ab.com/2026/10/05/hands-on-llm-illustrated-book",
+   "snippet": "三个数字说明分量： **近 300 张全自制插图** （作者们自称 “The Illustrated LLM Book”）、 **12 章 + bonus 追新章节** 、 **Andrew Ng、Nils Reimers、StatQuest 的 Josh Starmer 联名推荐** 。 hypnotic 的不止是插图：它是大模型时代少见的、把”生成”和”表示”两条线都讲透的书（后面细说，这是全书最大的差异化）。"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/LLMBook-zh/LLMBook-zh.github.io",
+   "status": 200,
+   "text": "GitHub - LLMBook-zh/LLMBook-zh.github.io: 《大语言模型》作者：赵鑫，李军毅，周昆，唐天一，文继荣 · GitHub"
+  },
+  {
+   "url": "https://link.springer.com/book/10.1007/978-3-031-65647-7",
+   "status": 200,
+   "text": "Large Language Models: A Deep Dive: Bridging Theory and Practice | Springer Nature Link Skip to main content Advertisement Log in Menu Find a journal Publish with us Track your research Search Saved research Cart Home Book Large Language Models: A Deep Dive Bridging Theory and Practice Book © 2024 Save book View saved research Accessibility information Overview Authors: Uday Kamath ORCID: https://orcid.org/0000-0002-4104-8647 0 , Kevin Keenan 1 , Garrett Somers 2 , … Sarah Sorenson 3 Show authors Uday Kamath Smarsh, Ashburn, USA View author publications Search author on: PubMed Google Scholar Kevin Keenan Smarsh, Castlewellan, UK View author publications Search author on: PubMed Google Scholar Garrett Somers Smarsh, Nashville, USA View author publications Search author on: PubMed Google Scholar Sarah Sorenson Smarsh, Reston, USA View author publications Search author on: PubMed Google Scholar Comprehensive examination of LLMs, from foundational theories to latest advancements, for a thorough understanding Emphasizes practical applications and industry use cases, guiding readers to solve real-world LLM problems effectively Covers state-of-the-art developments such as pre-training, prompt-based tuning, instruction tuning, and fine-tuning 88k Accesses 126 Citations 33 Altmetric This is a preview of subscription content, log in via an institution to check access. Access this book Log in via an institution Subscribe and save Springer+ from €37.37 /Month Receive 10 units per month Download 1 article/chapter for 1 unit Get selected eBooks for 7 units Cancel anytime View plans Buy Now eBook EUR 51.35 Price includes VAT (China (P.R.)) Available as PDF Read on any device Instant download Own it forever Buy eBook Hardcover Book EUR 59.99 Price excludes VAT (China (P.R.)) Durable hardcover edition Free shipping worldwide - view details Buy Hardcover Book Tax calculation will be finalised at checkout Licence this eBook for your library Learn about institutional subscriptions Other ways to access Licence this eBook for your library Institutional subscriptions About this book Large Language Models (LLMs) have emerged as a cornerstone technology, transforming how we interact with information and redefining the boundaries of artificial intelligence. LLMs offer an unprecedented ability to understand, generate, and interact with human language in an intuitive and insightful manner, leading to transformative applications across domains like content creation, chatbots, search engines, and research tools. While fascinating, the complex workings of LLMs—their intricate architecture, underlying algorithms, and ethical considerations—require thorough exploration, creating a need for a comprehensive book on this subject. This book provides an authoritative exploration of the design, training, evolution, and application of LLMs. It begins with an overview of pre-trained language models and Transformer architectures, laying the groundwork for understanding prompt-based lear"
+  }
+ ]
+}

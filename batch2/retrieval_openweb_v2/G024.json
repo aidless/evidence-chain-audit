@@ -1,0 +1,51 @@
+{
+ "id": "G024",
+ "query": "该 Skill 能找出局部走线过窄的位置。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T17:56:13+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "回流路径跨平面审查 | Edaskills",
+   "url": "https://edaskills.com/zh/skills/lceda-signal-integrity-review",
+   "snippet": "文件目录"
+  },
+  {
+   "title": "GitHub - tscircuit/power-trace-expander: Obstacle-aware solver for expanding nominal PCB trace widths · GitHub",
+   "url": "https://github.com/tscircuit/power-trace-expander",
+   "snippet": "## README.md"
+  },
+  {
+   "title": "GitHub - pritamux/gridlines: An agent skill for alignment passes: draw guide lines down an interface, find every item that misses its line, fix the padding. · GitHub",
+   "url": "https://github.com/pritamux/gridlines",
+   "snippet": "# pritamux/gridlines"
+  },
+  {
+   "title": "GitHub - easyeda/eext-line-equal-spacing: 嘉立创EDA专业版扩展：画布两点取区，可选完整走线或独立线段，支持直接调整和几何推挤。EasyEDA Pro extension:The canvas allows for two-point zoning, with options for full routing or independent segments",
+   "url": "https://github.com/easyeda/eext-line-equal-spacing",
+   "snippet": "## README.md"
+  },
+  {
+   "title": "verifying-a-cable-route",
+   "url": "https://ahel.ai/catalog/item/verifying-a-cable-route",
+   "snippet": "# verifying-a-cable-route"
+  },
+  {
+   "title": "verifyi... | graph-/open-robo~0c1n4am Agent Skill | SkillsMP",
+   "url": "https://skillsmp.com/creators/graph-robots/open-robot-skills/skills-verifying-a-cable-route",
+   "snippet": "Measured on a three-spool bench: one disagreement with the evaluator in twelve episodes, and that one was the old pixel-counting test passing on a stray fleck of mask — the reason the seat clause now counts a fraction of the densified centreline (the goal's own 0.047) instead."
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://edaskills.com/zh/skills/lceda-signal-integrity-review",
+   "status": 200,
+   "text": "回流路径跨平面审查 | Edaskills 跳过主要内容 Edaskills 如何使用 Skills 工具 博客 更多 搜索 Skills 登录 注册 Skills / 评审 / 回流路径跨平面审查 开始前你需要准备 你需要提供 • 编辑器导出的铜箔几何 JSON（走线/平面/缝隙） • 目标长度差与可用绕线空间（mil） 环境要求 node ≥ 20 演示运行证据 v 1.0.0 · node v24.19.0 · 运行于 2026/12/17 ZIP 下载 CLI MCP 徽标 声明支持的 Agent Claude Code Cursor Codex Gemini CLI 安装指南 如何安装 Claude Code Cursor Codex Gemini CLI 生成工具 你的 agent（LLM）按 SKILL.md 生成 演示脚本 : node v24.19.0 使用工具 工具无关 嘉立创 EDA 文件目录 查看 9 个文件 demo-run/cross-plane.json 361 B demo-run/cross-plane.svg 665 B demo-run/icon.png 77.9 KB demo-run/length-plan.csv 102 B demo-run/reports/report.json 809 B references/PROVENANCE.md 1.7 KB references/procedures.md 2.0 KB scripts/demo.mjs 11.6 KB scripts/fixtures/input.json 802 B 概览 查看技术信息 版本 v 1.0.0 输出类型 评审 仿真类型 信号完整性 工具 node ≥ 20 环境变量 无 验证 通过（有警告） 许可证 MIT 包大小 84.6 KB 发布日期 2026/11/18 源码 https://pro.lceda.cn 评审 信号完整性 免费 v 1.0.0 回流路径跨平面审查 对导出的铜箔几何做参考平面连续性审查：分割缝隙、跨缝走线、无参考铜岛逐条定位，并给出圆角蛇形等长规划与偏差预算；离线契约报告，帮硬件与 layout 工程师在投产前拦截回流路径隐患。 安装量 : 0 评分 : – 更新于 : 2026/12/12 Claude Code Cursor Codex Gemini CLI + 2 徽章仅表示已在该宿主跑通 demo-run；跨宿主安装由适配层负责。 EMC / EMI 高速数字 硬件工程师 Layout 工程师 工具无关 嘉立创 EDA 预览画廊 SKILL.md 包内文件 您说 审查这份导出铜箔几何的回流路径连续性，列出跨平面走线与修复优先级，并为长度差 5 mil 的 DDR 组给出圆角蛇形等长参数。 内容与安装包内文件一致，由发布管线抽取。 LCEDA signal-integrity review bundle Offline cores re-implemented from the LCEDA plaza SI group (references/PROVENANCE.md): eext-cross-plane-check geometry/detector and eext-quick-equal-length single-wave math. Editor-bound members (return-path-inspector route search, diff-pair assistant, radar, net-class coloring, DRC voice alert, DFM checker, testpoint guard, current-density sim) are procedures in references/procedures.md. Cores scripts/demo.mjs (Node >= 20, no deps) runs two checks: Cross-plane continuity over {stack, tracks, pours, vias} (mil): centerline resampled every 4 mil; island = touch >= 2 distinct pour islands (>= 2 consecutive samples each); gap = > 30 mil run over no copper (suppressed within via radius + 15 mil); straddle = track edges over >= 2 islands for >= 10 mil; noref = adjacent stack layer has no copper under the first non-vicinity sample; trace = crossing with an adjacent-layer track outside copper. Equal-length plan: target = longest route; rounded single-wave serpentine extra = 2n*a + 4n*(pi/2-2)*min(r, a/2) , r = (width+clearance)/2 , piecewise amplitude solve, tolerance 0.1 mil. Bundled demo warning This note describes the bundled synthetic demo only. It is not a finding about a user project. The demo reported: RETURN_GAP : 380 mil over no copper on reference layer at (198.0, 150.0) mil RETURN_NOREF : no continuous reference copper on layer 15 at (10.0, 150.0) mil Run node scripts/demo.mjs --out-dir <dir> [--input <json>] Default scripts/fixtures/input.json ; stdout = edaskills.report.v1 ; artifacts cross-plane.json , cross-plane.svg , length-plan.csv . When to use Review return paths after plane splits / layer changes in any EDA tool (export copper to the input shape via the editor API, see procedures). Plan length tuning before"
+  },
+  {
+   "url": "https://github.com/tscircuit/power-trace-expander",
+   "status": 200,
+   "text": "GitHub - tscircuit/power-trace-expander: Obstacle-aware solver for expanding nominal PCB trace widths · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} tscircuit power-trace-expander Repository navigation Code Issues 2 ( 2 ) Pull requests 38 ( 38 ) Actions Projects Security and quality Insights More items power-trace-expander Public Notifications You must be signed in to change notification settings Fork 9 ( 9 ) Star 1 ( 1 ) You must be signed in to star a repository About Obstacle-aware solver for expanding nominal PCB trace widths tscircuit.com Resources Readme MIT license Activity Custom properties Stars 1 star Watchers 1 watching Forks 9 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 54 Commits 54 Commits Folders and files Name Name Last commit message Last commit date fixtures fixtures scripts scripts src src tests tests .gitignore .gitignore LICENSE LICENSE README.md README.md biome.json biome.json bun.lock bun.lock cosmos.config.json cosmos.config.json index.html index.html package.json package.json tsconfig.json tsconfig.json vercel.json vercel.json View all files Repository files navigation README MIT license More items @tscircuit/power-trace-expander Obstacle-aware post-routing solver th"
+  }
+ ]
+}

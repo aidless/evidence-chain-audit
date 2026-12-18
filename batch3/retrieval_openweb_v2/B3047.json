@@ -1,0 +1,51 @@
+{
+ "id": "B3047",
+ "query": "BF16 模型仅 6.02GB。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:24:10+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Bienenelfe Mini: parameters, VRAM and architecture · LLM Anatomy",
+   "url": "https://llmanatomy.com/model/bienenelfe-mini/",
+   "snippet": "[Bienenelfe](https://llmanatomy.com/family/bienenelfe/) · Aleph Alpha"
+  },
+  {
+   "title": "bartowski/zed-industries_zeta-2-GGUF · Hugging Face",
+   "url": "https://huggingface.co/bartowski/zed-industries_zeta-2-GGUF",
+   "snippet": "## [](#llamacpp-imatrix-quantizations-of-zeta-2-by-zed-industries) Llamacpp imatrix Quantizations of zeta-2 by zed-industries"
+  },
+  {
+   "title": "BF16 quantization — what it actually weighs — ossmodeldb",
+   "url": "https://ossmodeldb.com/quant/bf16",
+   "snippet": "Quantization format"
+  },
+  {
+   "title": "What Hardware Runs Which Local Model, December 2026 — Learnthespec",
+   "url": "https://learnthespec.com/articles/what-hardware-runs-which-local-model-december-2026",
+   "snippet": "## The models in this edition"
+  },
+  {
+   "title": "What LLM fits on my GPU? 8, 12, 16, 24, 48, 64, 80, 96, 128, 192, 256 and 512 GB · LLM Anatomy",
+   "url": "https://llmanatomy.com/fits/",
+   "snippet": "|GPU memory |Biggest at BF16 |Biggest at 8-bit |Biggest at 4-bit | |"
+  },
+  {
+   "title": "Memory requirements of language model inference on a ...",
+   "url": "https://oneyerge.com/writing/llm-memory-requirements-consumer-gpu",
+   "snippet": "# How to Run a 14B Model on an 8 GB GPU"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://llmanatomy.com/model/bienenelfe-mini/",
+   "status": 200,
+   "text": "Bienenelfe Mini: parameters, VRAM and architecture · LLM Anatomy LLM Anatomy Models Families What should I run What fits my GPU Compare Charts Sandbox Quiz Glossary How it works Bienenelfe · Aleph Alpha Bienenelfe Mini Bienenelfe Mini from Aleph Alpha has 11,924,513,024 parameters, of which about 777M are used for each token (a mixture of experts). Its weights take 23.8 GB in BF16 and about 6.0 GB at 4-bit, and each token of context adds 51.2 KB of KV cache (1.7 GB at 32K tokens). 11.9B parameters 777M active per token 23.8 GB BF16 weights 6.0 GB 4-bit weights 51.2 KB KV per token Part of the Bienenelfe family : 11.9B · 75.1B · 78.1B Same architecture: Bienenelfe-Mini-Base , Bienenelfe-Mini-SFT , built with the same layers. The note under Source, at the end of the page, says whether anything differs. Architecture · VRAM · Speed · Serving · Fine-tuning · KV cache · Tensor shapes · Parameter count · FLOPs Architecture Architecture Bienenelfe1ForCausalLM Layers (L) 50 Hidden size (d) 1,024 Attention GQA (10 query heads share each KV head) Heads 20 query, 2 key/value, 128 each Feed-forward 384 experts of 192, 6 per token, plus 1 shared (SwiGLU) Vocabulary (V) 128,000 Tied embeddings no: separate output head Biases none Extra norms RMSNorm on q and k (per head); norms before and after attention and FFN Max context 262,144 tokens; 40 of 50 layers use a 513-token sliding window Weights in the release FP8 (scales and norms kept at higher precision) Layer by layer Full attention Sliding window (513) MoE (6 of 384 experts) Top row: how each layer mixes tokens. Bottom row: its feed-forward part. Hover a layer for its details; numbers are layer indices. Attention heads Grouped-query attention: each group of 10 query heads shares one key and value head. Only the key/value heads are cached, so the fewer there are, the smaller the KV cache: 10 times smaller here than with one per query head. Where the parameters are Part Parameters Share Active per token Embedding 131M 1.1% 131M Attention 288M 2.4% 288M Shared expert and router 49.2M 0.4% 49.2M Routed experts 11.3B 95% 177M Norms and other small parts 205.8K 205.8K Output head 131M 1.1% 131M Routing, token by token Shared expert: runs for every token Play Next token Each square is one of the 384 routed experts in a layer. For each token the router scores all 384 experts and runs the top 6 (1.6% of them). Lit: this token's picks. Pale: used by an earlier token. The picks here are random, for illustration; a trained router's are not, but over a long text most experts get used, which is why all of them have to be in memory. How much memory the weights need Each parameter takes 4 bytes in FP32, 2 in BF16, 1 at 8 bits and half a byte at 4 bits, so the weights alone need: Precision Bytes per parameter Weights FP32 4 47.7 GB 44.42 GiB BF16 / FP16 2 23.8 GB 22.21 GiB INT8 / FP8 1 11.9 GB 11.11 GiB INT4 0.5 6.0 GB 5.55 GiB As released 1 (FP8) 12.2 GB 11.37 GiB GB here is 10 9 bytes; GiB (2 30 ) is what tools like nvidia"
+  },
+  {
+   "url": "https://huggingface.co/bartowski/zed-industries_zeta-2-GGUF",
+   "status": 200,
+   "text": "bartowski/zed-industries_zeta-2-GGUF · Hugging Face Hugging Face Search models, datasets, users... Ctrl K Models Datasets Spaces Buckets Docs Enterprise Pricing More Website Tasks HuggingChat Container Repos Kernels Collections Organizations Community Blog Posts Daily Papers Hardware Learn Discord Forum GitHub Solutions Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up \",\"eos_token\":\"<[end▁of▁sentence]>\",\"totalFileSize\":16507720192},\"ggufFilePaths\":[\"zed-industries_zeta-2-IQ2_M.gguf\",\"zed-industries_zeta-2-IQ3_M.gguf\",\"zed-industries_zeta-2-IQ3_XS.gguf\",\"zed-industries_zeta-2-IQ3_XXS.gguf\",\"zed-industries_zeta-2-IQ4_NL.gguf\",\"zed-industries_zeta-2-IQ4_XS.gguf\",\"zed-industries_zeta-2-Q2_K.gguf\",\"zed-industries_zeta-2-Q2_K_L.gguf\",\"zed-industries_zeta-2-Q3_K_L.gguf\",\"zed-industries_zeta-2-Q3_K_M.gguf\",\"zed-industries_zeta-2-Q3_K_S.gguf\",\"zed-industries_zeta-2-Q3_K_XL.gguf\",\"zed-industries_zeta-2-Q4_0.gguf\",\"zed-industries_zeta-2-Q4_1.gguf\",\"zed-industries_zeta-2-Q4_K_L.gguf\",\"zed-industries_zeta-2-Q4_K_M.gguf\",\"zed-industries_zeta-2-Q4_K_S.gguf\",\"zed-industries_zeta-2-Q5_K_L.gguf\",\"zed-industries_zeta-2-Q5_K_M.gguf\",\"zed-industries_zeta-2-Q5_K_S.gguf\",\"zed-industries_zeta-2-Q6_K.gguf\",\"zed-industries_zeta-2-Q6_K_L.gguf\",\"zed-industries_zeta-2-Q8_0.gguf\",\"zed-industries_zeta-2-bf16.gguf\",\"zed-industries_zeta-2-imatrix.gguf\"],\"hasBlockedOids\":false,\"region\":\"us\",\"storageVersion\":1,\"isQuantized\":true},\"discussionsStats\":{\"total\":1,\"hasOpen\":true},\"query\":{},\"inferenceContextData\":{\"billableEntities\":[],\"entityName2Providers\":{},\"openRouterRouting\":false,\"openRouterProviders\":[],\"author\":{\"avatarUrl\":\"https://cdn-avatars.huggingface.co/v1/production/uploads/6435718aaaef013d1aec3b8b/XKf-8MA47tjVAM6SCX0MP.jpeg\",\"name\":\"bartowski\",\"type\":\"user\"}},\"hasQuantizations\":false,\"copyToBucketNamespaces\":[]}\"> bartowski / zed-industries_zeta-2-GGUF Like 41 Text Generation Transformers GGUF English text-generation-inference edit-prediction next-edit-suggestion License: apache-2.0 Model card Files Files and versions Xet Community 1 More actions Deploy Run this model with HF Jobs Run bartowski/zed-industries_zeta-2-GGUF on Hugging Face's managed compute, monitor its progress, and retrieve the results when it's done. Paste one of these prompts into your coding agent: Fine-tune on my dataset Use HF Jobs and TRL to fine-tune https://huggingface.co/bartowski/zed-industries_zeta-2-GGUF. Ask me which dataset to train on, then push the fine-tuned model to a new model repo. Run `hf jobs --help` first to learn the CLI. Run batch inference Use HF Jobs to run batch inference with https://huggingface.co/bartowski/zed-industries_zeta-2-GGUF on the inputs in a mounted HF Bucket. Ask me which Bucket to use, then write the outputs back to it and keep each input ID. Run `hf jobs --help` first to learn the CLI. Evaluate on a benchmark Use HF Jobs to evaluate https://huggingface.co/bartowski/zed-industries_zeta-"
+  }
+ ]
+}

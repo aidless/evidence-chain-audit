@@ -1,0 +1,51 @@
+{
+ "id": "E20",
+ "query": "AI 迭代速度与普通人认知速度之间正在形成一个巨大的商业市场（下沉 AI 市场信息差很恐怖）。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T14:23:55+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "反摩尔定律下，没人能躺着赚钱-36氪",
+   "url": "https://www.36kr.com/p/4023945729920900",
+   "snippet": "# 反摩尔定律下，没人能躺着赚钱"
+  },
+  {
+   "title": "AI游戏独角兽的焦虑：AI迭代太快，冲击传统VC决策-36氪",
+   "url": "https://36kr.com/p/3678848965652352",
+   "snippet": "# AI游戏独角兽的焦虑：AI迭代太快，冲击传统VC决策"
+  },
+  {
+   "title": "The AI Trade Is Pricing a Trust Curve That Just Bent",
+   "url": "https://www.kantar.com/inspiration/ai/the-ai-trade-is-pricing-a-trust-curve-that-just-bent",
+   "snippet": "### Trust is slipping, and it started before the headlines"
+  },
+  {
+   "title": "Dynamism in generative AI markets since the release of ChatGPT",
+   "url": "https://cepr.org/voxeu/columns/dynamism-generative-ai-markets-release-chatgpt",
+   "snippet": "## Key trends in AI markets"
+  },
+  {
+   "title": "Artificial Intelligence markets: recent developments and ...",
+   "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/07/artificial-intelligence-markets_cce1ac41/d531d73f-en.pdf",
+   "snippet": " **1**"
+  },
+  {
+   "title": "Is there an intelligence explosion? · Learn For Everybody",
+   "url": "https://lfe.econforeverybody.com/experiments/intelligence-explosion/",
+   "snippet": "The takeaway"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.36kr.com/p/4023945729920900",
+   "status": 200,
+   "text": "火山引擎 正在进行安全检测... 为保障您的访问安全，系统正在检测当前网络环境，该过程通常需要几秒钟，请耐心等待"
+  },
+  {
+   "url": "https://36kr.com/p/3678848965652352",
+   "status": 200,
+   "text": "火山引擎 正在进行安全检测... 为保障您的访问安全，系统正在检测当前网络环境，该过程通常需要几秒钟，请耐心等待"
+  }
+ ]
+}

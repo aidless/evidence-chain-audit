@@ -1,0 +1,51 @@
+{
+ "id": "G056",
+ "query": "这套 academic-figure-skills 是作者把经验沉淀成的开源 Harness。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T17:59:55+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GitHub - Azhi-ss/academic-figure-skills: Academic paper figure skills for Claude Code, Codex, Cursor & Gemini CLI: fig-analyze (repo/paper) -> fig-draw (style previews, FigureSpec, RenderAudit) -> fig",
+   "url": "https://github.com/Azhi-ss/academic-figure-skills",
+   "snippet": "# Azhi-ss/academic-figure-skills"
+  },
+  {
+   "title": "GitHub - TingxiYu/academic-figure-skill: A skill for academic research figure generation that autonomously handles the full workflow — data understanding, chart type recommendation, and format-complia",
+   "url": "https://github.com/TingxiYu/academic-figure-skill",
+   "snippet": "# TingxiYu/academic-figure-skill"
+  },
+  {
+   "title": "academic-figure-skill/SKILL.md at main · TingxiYu/academic-figure-skill · GitHub",
+   "url": "https://github.com/TingxiYu/academic-figure-skill/blob/main/SKILL.md",
+   "snippet": "# Academic Figure Skill Hub"
+  },
+  {
+   "title": "GitHub - sai-tv/academic-figures: Claude skill for fast prototyping of academic figures · GitHub",
+   "url": "https://github.com/sai-tv/academic-figures",
+   "snippet": "# sai-tv/academic-figures"
+  },
+  {
+   "title": "【开源】论文配图做不好怎么办——让 AI 读懂你的代码再出图— Academic Figure Skills",
+   "url": "https://linux.do/t/topic/1934469",
+   "snippet": "## _以下为项目介绍正文内容，AI生成、润色内容已使用截图方式发出_ !"
+  },
+  {
+   "title": "GitHub - pordlm/py-academic-fig-skill: A Python-based skill for creating publication-ready academic figures from data and research questions. · GitHub",
+   "url": "https://github.com/pordlm/py-academic-fig-skill",
+   "snippet": "# academic-figures"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/Azhi-ss/academic-figure-skills",
+   "status": 200,
+   "text": "GitHub - Azhi-ss/academic-figure-skills: Academic paper figure skills for Claude Code, Codex, Cursor & Gemini CLI: fig-analyze (repo/paper) -> fig-draw (style previews, FigureSpec, RenderAudit) -> fig-pptx (editable PPTX). 论文配图技能包 | npx skills add Azhi-ss/academic-figure-skills · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} Azhi-ss academic-figure-skills Repository navigation Code Issues Pull requests Actions Projects Security and quality Insights More items academic-figure-skills Public Notifications You must be signed in to change notification settings Fork 14 ( 14 ) Star 249 ( 249 ) You must be signed in to star a repository About Academic paper figure skills for Claude Code, Codex, Cursor & Gemini CLI: fig-analyze (repo/paper) -> fig-draw (style previews, FigureSpec, RenderAudit) -> fig-pptx (editable PPTX). 论文配图技能包 | npx skills add Azhi-ss/academic-figure-skills www.skills.sh/azhi-ss/academic-figure-skills Topics academic-writing agent-skills claude-code claude-skills codex colorblind-palette cursor cvpr gemini-cli neurips npx-skills paper-figures powerpoint prompt-engineering scientific-visualization Resources Readme MIT license Contributing Contributing Activity Stars 249 stars Watchers 0 watching Forks 14 forks Report repository main Branches"
+  },
+  {
+   "url": "https://github.com/TingxiYu/academic-figure-skill",
+   "status": 200,
+   "text": "GitHub - TingxiYu/academic-figure-skill: A skill for academic research figure generation that autonomously handles the full workflow — data understanding, chart type recommendation, and format-compliant generation. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} TingxiYu academic-figure-skill Repository navigation Code Issues 2 ( 2 ) Pull requests 1 ( 1 ) Actions Projects Security and quality Insights More items academic-figure-skill Public Notifications You must be signed in to change notification settings Fork 50 ( 50 ) Star 775 ( 775 ) You must be signed in to star a repository About A skill for academic research figure generation that autonomously handles the full workflow — data understanding, chart type recommendation, and format-compliant generation. Resources Readme Apache-2.0 license Activity Stars 775 stars Watchers 0 watching Forks 50 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 9 Commits 9 Commits Folders and files Name Name Last commit message Last commit date assets assets install install references references scripts scripts LICENSE LICENSE README.md README.md README_EN.md README_EN.md SKILL.md SKILL.md View all files Repository files navigation README Apache-2.0 license More it"
+  }
+ ]
+}

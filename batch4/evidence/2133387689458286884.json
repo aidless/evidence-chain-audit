@@ -1,0 +1,57 @@
+{
+ "tweet_id": "2133387689458286884",
+ "screen": "shao__meng",
+ "query": "Atlassian 发布 AI SDLC 指数（DX 数据）：AI 代码占比近七成，人均 PR 评审量涨 74%，等待评审时间拉长 3 倍  Atlassian 结合工程效能平台 DX 追踪的数百家企业数据（各维度样本量在 180 至 630 家公司之间，覆盖至 2026 年 10 月），发布了 AI SDLC https://t.co/REjrJpmvlV",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-18T09:22:11+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "The Atlassian AI SDLC Index - Inside Atlassian",
+   "url": "https://www.atlassian.com/blog/ai-sdlc-index",
+   "snippet": "# The Atlassian AI SDLC Index"
+  },
+  {
+   "title": "Introducing the Atlassian AI SDLC Index: What the data shows about AI and real work - Inside Atlassian",
+   "url": "https://www.atlassian.com/blog/company-news/introducing-the-atlassian-ai-sdlc-index",
+   "snippet": "# Introducing the Atlassian AI SDLC Index: What the data shows about AI and real work"
+  },
+  {
+   "title": "State of AI Impact in Engineering: Q3 Report",
+   "url": "https://getdx.com/report/state-of-ai-impact-in-engineering-q3-report?1",
+   "snippet": "Download the latest [Q3 State of AI Impact in Engineering Report](https://getdx.com/report/state-of-ai-impact-in-engineering-q3-report/) ."
+  },
+  {
+   "title": "Code review is the new bottleneck in AI-assisted engineering",
+   "url": "https://getdx.com/blog/code-review-bottleneck",
+   "snippet": "AI has made writing code faster and cheaper, but every change it produces still needs a person to review it. We measured time to first review across 500+ engineering organizations. Those in which AI authored 80% or more of the code waited twice as long for a first review as those where AI authored 2"
+  },
+  {
+   "title": "State of AI Impact in Engineering: Q3 Report",
+   "url": "https://getdx.com/blog/state-of-ai-impact-in-engineering-q3-report",
+   "snippet": "## [Executive Summary](#executive-summary)"
+  },
+  {
+   "title": "What Atlassian’s AI SDLC Index shows us about the state of engineering",
+   "url": "https://getdx.com/blog/what-atlassian-s-ai-sdlc-index-shows-us-about-the-state-of-engineering",
+   "snippet": "# What Atlassian’s AI SDLC Index shows us about the state of engineering"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.atlassian.com/blog/ai-sdlc-index",
+   "status": 200,
+   "text": "The Atlassian AI SDLC Index - Inside Atlassian Skip to content AI that knows your business Connect people, knowledge, and work to move faster together Learn more Dismiss Inside Atlassian Topics Back Topics Leadership Develop AI-empowered teams that deliver results Teamwork Proven methods and insights to help teams collaborate Innovation Put the future of work into practice Development Better ways to build and ship software How we build A look inside Atlassian’s approach to building apps and teams Context Get more value from AI with connected context Browse all Explore posts for all topics AI at Work AI Research Apps Back Apps Rovo AI-powered apps – driven by your team’s knowledge Jira Flexible project management Confluence Knowledge, all in one place Loom Quick, async video updates Trello Organized & visualized work Bitbucket Source code and CI/CD Jira Service Management Deliver service at high velocity Browse all apps Explore posts for all Atlassian apps News Search Sign up now Dismiss Subscribe to our newsletter Research and insights on how teams can deliver results with AI. Email Address Sign up Thank you for subscribing. Your time is valuable. We promise to send only what’s actually worth reading. Topics Back Topics Leadership Develop AI-empowered teams that deliver results Teamwork Proven methods and insights to help teams collaborate Innovation Put the future of work into practice Development Better ways to build and ship software How we build A look inside Atlassian’s approach to building apps and teams Context Get more value from AI with connected context Browse all Explore posts for all topics AI at Work AI Research Apps Back Apps Rovo AI-powered apps – driven by your team’s knowledge Jira Flexible project management Confluence Knowledge, all in one place Loom Quick, async video updates Trello Organized & visualized work Bitbucket Source code and CI/CD Jira Service Management Deliver service at high velocity Browse all apps Explore posts for all Atlassian apps News Subscribe Dismiss Subscribe to our newsletter Research and insights on how teams can deliver results with AI. Email Address Sign up Thank you for subscribing. Your time is valuable. We promise to send only what’s actually worth reading. Search The Atlassian AI SDLC Index Insights from DX data on how the AI software development lifecycle (SDLC) is evolving. Latest update 2026.11.18 The Atlassian AI SDLC Index The Atlassian AI SDLC Index Latest update 2026.11.18 Developer experience What developers are using AI for AI use by task Show subcategories What developers are using AI for Category Work type Share Code review Code reviews 10.6% Exploration Architecture design and planning 11.9% Exploration Questions 7.2% Exploration Ideation 1.7% Features Feature enhancements 9.9% Features New features 4.2% Fixes Bug fixes 20.2% Fixes Build or test failure fixes 3.9% Fixes Vulnerability remediation & hardening 2% Fixes Data or migration fixes 1.7% Maintenance Documentation 10.5% Maintena"
+  },
+  {
+   "url": "https://www.atlassian.com/blog/company-news/introducing-the-atlassian-ai-sdlc-index",
+   "status": 200,
+   "text": "Introducing the Atlassian AI SDLC Index: What the data shows about AI and real work - Inside Atlassian Skip to content AI that knows your business Connect people, knowledge, and work to move faster together Learn more Dismiss Introducing the Atlassian AI SDLC Index: What the data shows about AI and real work Sign up now Dismiss Subscribe to our newsletter Research and insights on how teams can deliver results with AI. Email Address Sign up Thank you! Your time is valuable. We promise to send only what’s actually worth reading. Share on Facebook (Opens in new window) Facebook Share on X (Opens in new window) X Share on LinkedIn (Opens in new window) LinkedIn Share on Mail (Opens in new window) Mail Inside Atlassian Topics Back Topics Leadership Develop AI-empowered teams that deliver results Teamwork Proven methods and insights to help teams collaborate Innovation Put the future of work into practice Development Better ways to build and ship software How we build A look inside Atlassian’s approach to building apps and teams Context Get more value from AI with connected context Browse all Explore posts for all topics AI at Work AI Research Apps Back Apps Rovo AI-powered apps – driven by your team’s knowledge Jira Flexible project management Confluence Knowledge, all in one place Loom Quick, async video updates Trello Organized & visualized work Bitbucket Source code and CI/CD Jira Service Management Deliver service at high velocity Browse all apps Explore posts for all Atlassian apps News Search Sign up now Dismiss Subscribe to our newsletter Research and insights on how teams can deliver results with AI. Email Address Sign up Thank you for subscribing. Your time is valuable. We promise to send only what’s actually worth reading. Topics Back Topics Leadership Develop AI-empowered teams that deliver results Teamwork Proven methods and insights to help teams collaborate Innovation Put the future of work into practice Development Better ways to build and ship software How we build A look inside Atlassian’s approach to building apps and teams Context Get more value from AI with connected context Browse all Explore posts for all topics AI at Work AI Research Apps Back Apps Rovo AI-powered apps – driven by your team’s knowledge Jira Flexible project management Confluence Knowledge, all in one place Loom Quick, async video updates Trello Organized & visualized work Bitbucket Source code and CI/CD Jira Service Management Deliver service at high velocity Browse all apps Explore posts for all Atlassian apps News Subscribe Dismiss Subscribe to our newsletter Research and insights on how teams can deliver results with AI. Email Address Sign up Thank you for subscribing. Your time is valuable. We promise to send only what’s actually worth reading. Search Introducing the Atlassian AI SDLC Index: What the data shows about AI and real work November 18, 2026 Published In Company News Written by: Mike Cannon-Brookes Atlassian CEO & Co-founder What is AI changing abo"
+  },
+  {
+   "url": "https://getdx.com/report/state-of-ai-impact-in-engineering-q3-report?1",
+   "status": 200,
+   "text": "State of AI Impact in Engineering: Q3 2026 Report Introducing Agent Experience (AX): Diagnosing and improving agent context. Download the full paper . ✕ Skip to content Products Developer Experience Developer Experience Index (DXI) Industry Benchmarking Workflow Analysis Executive Reporting DevSat Targeted Studies Experience Sampling AI Recommendations Engineering Productivity SDLC Analytics DX Core 4 TrueThroughput™ Team Dashboards Custom Reporting Engineering Allocation Sprint Analytics R&D Capitalization AI Measurement Strategic Planning Vendor Evaluation Usage Analytics AI Code Insights Impact Analysis AI Workflow Optimization AI Enablement Systems Catalog Context Management AI Readiness Agent Ops Tools Scorecards Developer Self-service Internal Developer Portal DX Platform Overview Data Connectors DX AI Get a demo Research Research Overview Archive Core 4 Benchmarks Featured Agent Experience (AX) How to measure context friction in agentic software work AI Measurement Framework Measure utilization, impact, and ROI of AI-assisted engineering in your organization. Why DX Customers Resources Resources Reports & Guides Webinars Newsletter Podcast Research Blog Featured Engineering Enablement Podcast Listen now → Measuring AI code assistants and agents Read whitepaper → Sign in Get a demo Sign in Get a demo Products Research Why DX Customers Resources Back Developer Experience Developer Experience Index (DXI) Industry Benchmarking Workflow Analysis Executive Reporting DevSat Targeted Studies Experience Sampling AI Recommendations Engineering Productivity SDLC Analytics DX Core 4 TrueThroughput™ Team Dashboards Custom Reporting Engineering Allocation Sprint Analytics R&D Capitalization AI Measurement Strategic Planning Vendor Evaluation Usage Analytics AI Code Insights Impact Analysis AI Workflow Optimization AI Enablement Systems Catalog Context Management AI Readiness Agent Ops Tools Scorecards Developer Self-service Internal Developer Portal Back Overview Archive Agent Experience (AX) Developer Experience Index Core 4 Benchmarks Back Reports & Guides Webinars Newsletter Podcast Research Blog Report State of AI Impact in Engineering: Q3 2026 Report Download now First name * Last name * Work email * Company name * Would you like a free demo of DX? Yes, please Download With AI-authored code at all-time highs, many engineering organizations are seeing faster code generation not translating into a proportional number of new features and capabilities. Our Q3 data complicates the obvious story. Organizations generating high volumes of AI code wait 105% longer for a first review than those at the bottom, yet weekly PR throughput keeps climbing fast, up 75.5% over four quarters. Authoring capacity has scaled, and delivery volume has scaled with it. What hasn’t kept pace is everything that makes that volume safe to trust. View insights 01 Insight Throughput continues to grow Growth of median weekly TrueThroughput, a complexity-weighted PR throughput metri"
+  }
+ ]
+}

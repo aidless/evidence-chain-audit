@@ -1,0 +1,51 @@
+{
+ "id": "B07",
+ "query": "Astra 在第三方真机机械臂测试中直接拿到了 96 分。",
+ "engine": "exa",
+ "retrieved_at": "2026-12-17T14:16:22+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "OpenAI GPT-6.3 Astra 在 AA-Robotics 机器人基准测试中创下 96 分纪录 - Techub News",
+   "url": "https://www.techub.news/flash/3b83a059-aee5-4054-8076-655b2cd2c750",
+   "snippet": "# OpenAI GPT-6.3 Astra 在 AA-Robotics 机器人基准测试中创下 96 分纪录 OpenAI GPT-6.3 Astra 在 AA-Robotics 机器人基准测试中创下 96 分纪录 快讯 · 2026/12/12 08:45"
+  },
+  {
+   "title": "具身智能与基础模型 — 最新解读 · Robrief",
+   "url": "https://robrief.com/zh/topics/embodied-ai",
+   "snippet": "2026年12月11日 ## GPT-6.3 Astra 在一项机械臂测试中拿到 96 分，在另一项只有 1.7% OpenAI 12 月 11 日发布的新模型刷新了 Artificial Analysis 的 AA-Robotics 纪录，也成为第一个在 Robocurve「六项简单任务」上成功过的模型：120 次中成功 2 次，都是拧瓶盖。两项测试结论不同，是因为一项按完成度给分、考简单动作，另一项考接触密集的家务，6 分钟内做完才算过。"
+  },
+  {
+   "title": "机械臂 96 分，灵巧手仅 16.7%，机器人精细操作仍有断层|AA-Robotics|Optimus|OpenAI|AWS|GPT-6.3Astra|人形机器人_新浪新闻",
+   "url": "https://www.sina.cn/weibo/detail/5375915955061004.html",
+   "snippet": "刚刚起飞了 26-12-14 06:41 微博认证：投资内容创作者  【人形机器人本周观点12/12】 为何GPT-6.3Astra在机械臂和灵巧手上测试结果迥异，一个96分，一个只有16.7% OpenAI发布GPT-6.3Astra，两家机器人团队进行了测试：1）清华C3I团队针对HandsOn灵巧操作，使用 move_eef 控制方式，660次测试中成功110次，成功率 16.7%；2）AA-Robotics针对机械臂Hiwonder NexArm单臂进行测试，GPT-6.3 Astra得分96。两个测试得分迥异，说明GPT-6.3 的高层任务理解、空间推理和运动规划能力，已经可以在一定"
+  },
+  {
+   "title": "【广发机械】人形机器人跟踪：GPT-6.3 Astra真机评测发布，物理控制与灵巧手迎重磅催化20261213GPT-6.3 Astra真机评测物理泛化能力大幅跃升: 在覆盖4种真实机器人本体（宇树G1全尺寸人形、天机M65+Wuji灵巧手、移动双臂、固定双臂）、18项真机任务、超1000次真实试验的CurrentDojo评测中，全任务平均 ​_新浪新闻",
+   "url": "https://www.sina.cn/news/detail/5375819824235108.html",
+   "snippet": "大局观市调研 26-12-14 00:19 微博认证：湛江科技学院  【广发机械】人形机器人跟踪：GPT-6.3 ... 2️⃣Wuji 20自由度灵巧手：GPT-6.3 Astra平均进度 95.0分（完全成功率 86.7%），领先Neon和Fable各50分。在插笔、拧灯泡等精细操作中优势显著（如插笔成功率80%，Fable为20%，Neon为0%）。 3️⃣移动/固定双臂： 移动双臂平均进度 93.8分（成功率75%），固定双臂 76.1分（成功率57.5%），均位列第一。 ---"
+  },
+  {
+   "title": "实测GPT-6.3 Astra指挥机器人干活！被惊到了 - 智东西",
+   "url": "https://www.zhidx.com/p/620049.html",
+   "snippet": "机器人前瞻 2026/12/14  机器人前瞻（公众号：robot_pro） 作者 | 钟宸 编辑 | 漠影 机器人前瞻12月15日报道， GPT-6.3 Astra刚一发布，机器人圈又忙着换“大脑”了。"
+  },
+  {
+   "title": "OpenAI解散独立机器人团队，GPT-6.2 Astra机械臂测试登顶 · 读懂马斯克",
+   "url": "https://readmusk.com/news/2026-11-19/2p99214q",
+   "snippet": "AA-Robotics v0.1榜单显示，GPT-6.2 Astra得79分完成8项任务中的6项，GPT-6.2 Sol得78分。 来源:虎嗅· 2026-11-19 21:07 北京·#SpaceXSI#马斯克 这一决定的直接依据来自评测。独立评测机构 Artificial Analysis发布的 AA-Robotics v0.1榜单显示，OpenAI的旗舰模型 GPT-6.2 Astra在真实机械臂测试中登顶，得分 79，完成 8项物理任务中的6项；能力相对较弱的 GPT-6.2 Sol也得到 78分。测试全程采用零样本设定，不允许专项训练，模型以写代码的方式直接控制一台 6轴机械臂移动真"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.techub.news/flash/3b83a059-aee5-4054-8076-655b2cd2c750",
+   "status": 200,
+   "text": "[truncated to 20000 characters]"
+  },
+  {
+   "url": "https://robrief.com/zh/topics/embodied-ai",
+   "status": 200,
+   "text": "[truncated to 20000 characters]"
+  }
+ ]
+}

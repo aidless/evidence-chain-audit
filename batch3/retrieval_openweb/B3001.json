@@ -1,0 +1,51 @@
+{
+ "id": "B3001",
+ "query": "AnyCrawl 是一个用 Node.js/TypeScript 写的爬虫/抓取工具。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:17:32+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GitHub - any4ai/AnyCrawl: AnyCrawl 🚀: A Node.js/TypeScript crawler that turns websites into LLM-ready data and extracts structured SERP results from Google/Bing/Baidu/etc. Native multi-threading for b",
+   "url": "https://github.com/any4ai/anycrawl",
+   "snippet": "# any4ai/anycrawl"
+  },
+  {
+   "title": "AnyCrawl - Turn Web into AI | AI Web Crawler/Scraping API",
+   "url": "https://anycrawl.dev/",
+   "snippet": "# Turn Web into AI  "
+  },
+  {
+   "title": "AnyCrawl: High-performance AI Crawler | AnyCrawl Blog | AnyCrawl",
+   "url": "https://anycrawl.dev/blogs/anycrawl-introduction",
+   "snippet": "# AnyCrawl: Power Your AI Apps with Structured Data"
+  },
+  {
+   "title": "AnyCrawl - Open Collective",
+   "url": "https://opencollective.com/anycrawl",
+   "snippet": "# AnyCrawl"
+  },
+  {
+   "title": "AnyCrawl review: TypeScript crawler for LLM-ready data and SERP results",
+   "url": "https://hysenlabs.com/projects/any4ai-anycrawl",
+   "snippet": "Open-source project"
+  },
+  {
+   "title": "any4ai/AnyCrawl architecture",
+   "url": "https://gitdiagram.com/any4ai/anycrawl",
+   "snippet": "#### 2. API Boundary and Request Policy"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/any4ai/anycrawl",
+   "status": 200,
+   "text": "GitHub - any4ai/AnyCrawl: AnyCrawl 🚀: A Node.js/TypeScript crawler that turns websites into LLM-ready data and extracts structured SERP results from Google/Bing/Baidu/etc. Native multi-threading for bulk processing. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} any4ai AnyCrawl Repository navigation Code Issues 6 ( 6 ) Pull requests Actions Projects Security and quality Insights More items AnyCrawl Public Sponsor Notifications You must be signed in to change notification settings Fork 378 ( 378 ) Star 3.6k ( 3.6k ) You must be signed in to star a repository About AnyCrawl 🚀: A Node.js/TypeScript crawler that turns websites into LLM-ready data and extracts structured SERP results from Google/Bing/Baidu/etc. Native multi-threading for bulk processing. anycrawl.dev Topics ai-scraping aitools crawl data html-to-markdown rag scrape scraping serp webscraper Resources Readme MIT license Contributing Contributing Activity Stars 3.6k stars Watchers 23 watching Forks 378 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 527 Commits 527 Commits Folders and files Name Name Last commit message Last commit date .github .github apps apps assets/ sponsors assets/ sponsors docker docker docs/ superpowers/ specs do"
+  },
+  {
+   "url": "https://anycrawl.dev/",
+   "status": 200,
+   "text": "AnyCrawl - Turn Web into AI | AI Web Crawler/Scraping API AnyCrawl Templates Playground Monitoring Blog Pricing FAQ Docs Toggle theme Log in GitHub Toggle theme Free plan: 1,000 credits every month, no card required 🚀 Turn Web into AI Built for AI Models Transform any website into clean, structured data that AI models love. 🤖 LLM-Ready ⚡ Real-time 🔧 Multi-Engine Powerful Features for Modern Web Crawling AnyCrawl delivers high-performance web crawling with features designed specifically for LLM integration and data processing. Born for LLMs Purpose-built crawler that delivers clean, structured data perfectly optimized for Large Language Models. Extract meaningful content from any website. <div class=\"product\"> <h1>iPhone 14 Pro</h1> <p>$999</p> <span>In stock</span> </div> Clean Format Markdown # iPhone 14 Pro Price: $999 Status: **In stock** <!-- LLM-ready --> High Performance Multi-threaded architecture ensures blazing-fast crawling speeds. Handle complex websites and large-scale data extraction with ease. Input URLs Processing 8 Threads Output Clean Data High Performance Developer-Friendly API Comprehensive OpenAPI specification with well-documented endpoints. Seamlessly integrate web crawling capabilities into your applications. Terminal $ curl --location 'https://api.anycrawl.dev/v1/scrape' \\\\ --header 'Content-Type: application/json' \\\\ --header 'Authorization: Bearer 84eb9691...' \\\\ --data ' { ' \"url\" : \"https://www.example.com/...\" , \"engine\" : \"auto\" }' API Ready { } API JSON Ready Out of the Box Zero configuration needed to get started. Simple deployment via Docker with built-in support for modern web frameworks and JavaScript-heavy sites. Download Pull Image Run Start Service Ready localhost:8080 Zero Configuration Required Structured Data Output Extract data in clean, organized formats perfect for downstream processing. Automatic content cleaning and formatting for immediate use. HTML <div> <h2>Item</h2> </div> MEDIA Images Videos Files MD IMG HTML Dynamic Content Handles JavaScript, SPAs, and dynamic content loading with Playwright engine. Extract data from modern web applications with full JS rendering support. techstore.com T TechStore 🔍 🛒 📱 iPhone 15 Pro $999 ★★★★★ 💻 MacBook Air $1299 ★★★★☆ # TechStore Products ## iPhone 15 Pro - **Price**: $999 - **Rating**: ⭐⭐⭐⭐⭐ - **Category**: Smartphone ## MacBook Air - **Price**: $1299 - **Rating**: ⭐⭐⭐⭐☆ - **Category**: Laptop ## iPad Pro - **Price**: $799 - **Rating**: ⭐⭐⭐⭐⭐ - **Category**: Tablet ## AirPods Pro - **Price**: $249 - **Rating**: ⭐⭐⭐⭐☆ - **Category**: Audio JS Playwright JS Engine JS {} SPA DOM Why Choose AnyCrawl Built specifically for modern AI applications, AnyCrawl delivers enterprise-grade web crawling with unmatched performance and reliability. Lightning Fast Multi-threaded architecture delivers exceptional crawling performance, dramatically reducing processing time compared to other solutions. Enterprise Ready Production-grade reliability with robust error handling, rat"
+  }
+ ]
+}

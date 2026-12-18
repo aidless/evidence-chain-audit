@@ -1,0 +1,25 @@
+{
+ "id": "G084",
+ "query": "它是 Anthropic 官方开源的知识工作者插件库。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D030",
+   "url": "https://juejin.cn/post/7715369397736538121",
+   "score": 15.117,
+   "excerpt": "今日 GitHub 最热开源：mattpocock/skills，33.9 万星的 AI 编程技能包，让 Agent 按真工程师的方法干活 - 掘金 首页 沸点 课程 APP AI用量 作品广场 搜索历史 清空 创作者中心 写文章 发沸点 写笔记 写代码 草稿箱 创作灵感 查看更多 登录 注册 今日 GitHub 最热开源：mattpocock/skills，33.9 万星的 AI 编程技能包，让 Agent 按真工程师的方法干活 Yangpo 2026-12-05 81 阅读6分钟 一句话讲清：mattpocock/skills 是 Matt Pocock 每天真实在用的那套 AI 编程助手技能合集——不是帮你“vibe coding”的魔法提示词，而是把几十年软件工程经验压缩成 27 个小而可组合的技能，让 Claude Code、Codex、Copilot、Gemini CLI 这些 Agent 在动手之前先对齐需求、写代码时有反馈回路、做完之后还能保持架构不腐烂。 项目：mattpocock / skills；仓库： github.com/mattpocock/… ；2026 年 12 月 5 日 GitHub Trending 日榜第 1 位；总 star 339,576，fork 28,706；当日新增 694 star；作者 Matt Pocock（TypeScript 教学作者，aihero.dev），MIT 协议；仓库创建于 2026 年 2 月 3 日，现有 590 次提交、10 个 Release。 先看数字：不到一年冲到 33.9 万星 这个仓库 2026 年 2 月 3 日才创建，到今天不到十个月，总 star 已经 339,576，fork 28,706，watcher 1,716。今天一天又涨了 694 star，登顶 GitHub Trending 日榜第一。 这个量级说明一件事：AI 编程助手已经进了大量开发者的日常工作流，但大家共同的痛点不是“AI 会不会写代码”，而是“AI 写出来的东西能不能用、好不好改”。这个项目火，正是因为它直面了这四个失败模式——作者在 README 里原话说，这些技能就是为了修他在 Claude Code、Codex 等 Agent 上反复看到的毛病。 它解决的四个真问题 第一，Agent 没理解你要什么。 软件开发最常见的失败就是需求错位，你以为对方懂了，做出来才发现完全不是那回事，AI 时代也一样。解法是开工前先“拷问”一轮： /grill-me 会就你的计划追问到底，直到设计树的每个分支都敲定； /grill-with-docs 在此基础上还会顺手帮你建领域模型、写进术语表和架构决策记录（ADR）。作者说，这是他最受欢迎的技能，每次改动前都值得用一次。 第二，Agent 话太多、术语对不上。 刚进项目的 Agent 不懂你们的行话，20 个词才能说清 1 个词的意思。解法是建立一套共享语言：项目里的 GLOSSARY.md 把啰嗦表述统一成术语。好处不只是读起来顺——变量、函数、文件命名随之统一，代码库更好导航，Agent 思考花的 token 也更少。 第三，代码跑不起来。 对齐了需求，写出的代码还是可能是坏的，根源是缺少反馈回路：没有静态类型、浏览器验证和自动化测试，Agent"
+  },
+  {
+   "doc_id": "D015",
+   "url": "https://techmoon.xyz/janestreet-agent-skills",
+   "score": 13.473,
+   "excerpt": "人」與「非提示回憶才算數」這類設計，看得出機構內部訓練的思維：知識要能自主提取、能向他人轉述，才算真的學會。 SKILL.md 開頭的前置資料寫明觸發短語 teach me 與不適用的一次性問題，正文從 Socratic Tutor 標題展開行為規則（圖片來源：GitHub） 檔案也替使用者留了退場與控制權：隨時可以說 show progress 看地圖、harder 或 easier 調難度、just tell me 讓代理在這一題破例直接給答案、save state 產生一段可貼進新對話的存檔、resume from 接著上次的進度繼續。整份檔案沒有程式碼，全部是行為規則，所以它能原封不動搬進任何支援這個格式的代理。 掛進自己的代理有兩條路，相容清單的出處要認清楚 Jane Street 在 README 給的用法只有兩條路：代理支援 SKILL.md 格式的，把技能目錄複製進代理的 skills 資料夾，然後對代理說「教我 X」；用一般聊天機器人的，直接把 SKILL.md 的內容貼進對話或系統提示詞。要注意的是，README 從頭到尾沒有點名任何一家工具，相容性的依據是「支援 SKILL.md 格式」這一個條件。 SKILL.md 這個格式本身有明確出處。按照官方標準的定義，一個技能就是一個資料夾加上一份 SKILL.md，檔案開頭的元資料至少寫出名稱與描述，讓代理判斷什麼場合該用這個技能，檔案其餘部分就是給代理的行為指令。維護這個開放標準的 agentskills.io 明載：Agent Skills 格式由 Anthropic 原創、以開放標準釋出，已被多家代理產品採用，官方展示頁列出的支援者包括 VS Code 的 Copilot、Claude Code、Cursor、Gemini CLI，以及 ChatGPT 與 Codex。Claude Code 的官方文件也說明，技能的內容只在被用到時才載入，長篇參考資料平時幾乎不佔上下文，這正是 Jane Street 這類「平時不需要、上課才載入」的技能最適合的載入模型，也回應了傳統把所有規則塞進單一系統提示詞造成的上下文膨脹問題。 把兩件事合起來看：你手上只要是用上述任何一款工具，複製資料夾就能用；就算只用網頁版聊天機器人，貼提示詞這條路也完全走得通。安裝第三方技能前先掃過內容是比較穩的做法，可以參考用 NVIDIA SkillSpector 讀技能安全報告的做法。相容性問題不在 Jane Street 有沒有替哪家工具背書，而在你的工具認不認得這個格式。想讓代理自己累積技能的話，先前介紹過的 Hermes Agent 走的是另一條自學路線。 Claude Code 官方文件對技能與 CLAUDE.md 的分工有一句很實用的對照：CLAUDE.md 的內容每個對話都會載入，技能的內容卻只在用到的時候才載入，所以長篇參考資料在真正需要之前幾乎零成本。對 socratic-tutor 這種上百行的行為規則來說，放在技能裡比塞進全域設定檔合理得多：平常工作時它只剩描述欄的一點篇幅，說出教學短語的那一刻才整份生效。 想貢獻的人先看政策：它不收新技能 11 月 17 日那次 README 更新，補上了兩段很有訊息量的政策。Jane Street 說，這些技能是從內部 repo 匯出的，他們每天都在用，"
+  },
+  {
+   "doc_id": "D008",
+   "url": "https://cs193t.stanford.edu/",
+   "score": 12.357,
+   "excerpt": "d, curious, skeptical, or just unsure where to start with AI, this course meets you there. Weekly hands-on tutorials, where you build with a dedicated TA who follows your work all quarter. Assignments are intended to be customized to the work you actually need to get done in your major, your career, your life. Guest speakers showcase use cases across the humanities, sciences, law, business, and more. Term project: Create a custom AI system that aids the work you’re doing now, and is portfolio-ready for your job search. You’ll learn not just AI tool how-to, but when to trust, when to push back, and how to keep your own thinking and learning sharp along the way. We want to give you practical, immediately-applicable skills to get the most out of AI, but we’re not purveyors of mindless pro-AI hype. Our exploration of AI will take seriously societal concerns about bias, copyright, labor impacts, and environmental costs, as well as potential individual risks like emotional manipulation and impaired learning. Topics How AI really works Advanced prompting skills Probing models’ strengths and weaknesses “Agentic” AI and complex reusable workflows Guest panel: research/industry use cases Educational AI tools, reflective self-governance of AI use Societal impacts Building audit and accountability systems Efficiency, tokens, and budget management Evaluating models Tools Anthropic: Claude C"
+  }
+ ]
+}

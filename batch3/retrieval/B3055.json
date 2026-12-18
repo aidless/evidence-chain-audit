@@ -1,0 +1,25 @@
+{
+ "id": "B3055",
+ "query": "它能翻译科学论文 PDF，并完整保留排版（公式、图表、目录、注释）。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D020",
+   "url": "https://github.com/PDFMathTranslate/PDFMathTranslate",
+   "score": 46.554,
+   "excerpt": "GitHub - PDFMathTranslate/PDFMathTranslate: [EMNLP 2025 Demo] PDF scientific paper translation with preserved formats - 基于 AI 完整保留排版的 PDF 文档全文双语翻译，支持 Google/DeepL/Ollama/OpenAI 等服务，提供 CLI/GUI/MCP/Docker/Zotero · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resourc"
+  },
+  {
+   "doc_id": "D044",
+   "url": "https://github.com/HKUSTDial/Supervisor-Skills",
+   "score": 27.73,
+   "excerpt": "第 32 天）。 [2026-04-19] 🎉 项目发布：七个锚点技能覆盖论文全生命周期，配套 handbook 系统课程。 为什么做这个项目？ 大家好，我是 骆昱宇 ，香港科技大学（广州）的助理教授。从自己读博到指导学生，我反复看到一个场景：许多才华横溢的研究生，在踏入科研大门时，常常被相似的困境所困扰： 理论与实践脱节 ：读了再多\"科研指南\"，面对自己的课题时，依旧不知如何下笔。 指导资源稀缺 ：导师日程繁忙，无法对你萌生的每一个想法进行及时、细致的评估。 投稿前的迷茫 ：论文写完，却不确定逻辑是否严密、图表是否符合顶会审美、行文是否暗含\"低级错误\"。 AI时代的\"能力鸿沟\" ：大模型很强大，但若缺乏判断力与学术品味，AI也只是\"高级玩具\"。 卓越的科研成果，无法仅靠“万能 Prompt”催生。 这些挑战，共同构成了科研的 \"最后一公里问题\" (The Last-Mile Problem) 。它不仅是方法论的缺失，更是经验、品味与判断力的综合考验。 为此，我发起了 Supervisor-Skills 项目。我们将过去十年在数据科学与人工智能顶级会议（如 SIGMOD, VLDB, ICML, NeurIPS）中积累的发表、审稿经验与学术直觉，进行\"蒸馏\"与\"锻造\"，最终封装成一套结构化的、可被大语言模型（如 Claude, GPT-4）精确执行的 AI技能 (AI Skills) 。 我们的愿景很简单： 将资深科研者的隐性知识，转化为人人可用的 AI 工具，让 AI 成为你真正的、全天候在线的科研副导师 这个项目仍处在早期阶段，我们正努力将自己能力范围内的认知与见解毫无保留地呈现出来，希望能为初入科研领域的探索者提供一份实用的操作指南。我们更热切地期待，能与各位同行者一起，共同建设、完善这个知识库，让科研之路不再孤单。如果你觉得这个项目对你有帮助，请点亮右上角的⭐️Star⭐️！谢谢！ 社区与交流 微信交流群 群已超过 200 人，无法通过二维码直接入群。请扫码添加管理员微信 xyp619 ，备注 \"Supervisor-Skills + 姓名\" ，由管理员邀请入群。 您也可以关注 数据智能与分析实验室 DIAL 官方公众号 与 蟹哥聊科研 ，获取科研资讯、论文写作经验、AI 前沿动态与科研工具分享。 加入后您可以： 🔔 第一时间获取 Skills 与 Handbook 的最新更新通知 💬 与同路人交流论文写作、AI 辅助科研心得 🎙️ 参与不定期的线上答疑与经验分享活动 微信交流群 官方公众号 科研分享号 添加管理员 xyp619，邀请入群交流 数据智能与分析实验室 DIAL 官方公众号 蟹哥聊科研：AI 前沿、论文与科研工具分享 教程结构 本教程采用 Guide（理论指南） + Skills（可执行AI技能） 的双轨制架构： Supervisor-Skills/ ├── README.md # 本文件 │ ├── handbook/ # 📖 科研与写作系统指南 │ ├── 01_Preliminary/ # 第一章：宏观认识与评价 │ │ ├── 1.1_如何评价一篇论文的质量.md │ │ └── 博士生科研入门辅导.pdf # 📄 配套讲义（可下载） │ ├── 02_Idea_Generation/ # 第二章：Idea的诞生与升华 │"
+  },
+  {
+   "doc_id": "D022",
+   "url": "https://xtracticle.com/czzzzzzJ_/status/2122266042491642027",
+   "score": 19.648,
+   "excerpt": "实也有办法，找一台带桌面的云服务器，一样能跑起来。但我自己不这么用：国内平台对登录环境很敏感，账号突然换了设备、换了 IP，很容易触发风控。所以登录平台、填发布页这部分，我建议还是放在你平时自己用的电脑和网络上。 七、开源了，怎么用起来 好，接下来就是大家最关心的部分。 开源的一共三块，配合着用： 发布 skill，给 Claude Code 这类 Agent 用，负责看片、写文案、生成发布工程 麦田发布助手，就是前面那个 Chrome 插件，负责在各平台里填。已经提交 Chrome 应用商店了，审核期间先从 GitHub 下载 麦田本体，负责调度、监管、数据和复盘 安装我尽量做成了一行。打开终端，把这句贴进去就行。 bash -c \"$(curl -fsSL https://raw.githubusercontent.com/CzzzzzzJ/mdldm-maitian/main/scripts/install.sh)\" 它会把麦田和插件下载到你电脑上，把发布 skill 接进 Claude Code，然后打开一个安装向导。向导问你几个问题：插件放在哪、视频放在哪、飞书机器人的地址是什么。问完它帮你生成配置、装好开机自启，再把各个平台打开，你挨个登录一次就好。 只想先看看长什么样，不想接任何平台，也行。装好以后在麦田目录里跑一句 node src/demo.mjs，它会用一份假数据把整个麦田跑起来给你看。 上手我建议分三步走：先只看数据，半小时就能接好；用顺了再让它帮你分发；最后再接转化。 麦田 https://github.com/CzzzzzzJ/mdldm-maitian 麦田发布助手 https://github.com/CzzzzzzJ/mdldm-maitian-publisher 八、把你自己的项目接进来 前面说了，靠自媒体变现，除了接广告，还有一条路就是做自己的项目。课程、社群、小工具、付费服务，都算。 要做的事情其实不多。发视频的时候，链接里带上这一期的标记；你的项目那边，记下访客第一次是从哪条链接进来的；再给麦田提供两个只读接口。接好以后，转化页上就会出现每一期的漏斗。 整个项目对 Agent 也特别友好。代码结构很简单，接口格式都写在 README 里。你让 Claude Code 把仓库读一遍，告诉它你的项目长什么样，它基本就能帮你接好。拿来做二次开发，非常合适。 最后 欢迎大家来用麦田。 如果觉得有用，去 GitHub 给它点个 Star，这对一个刚开源的项目真的很重要，也是我继续往下改的动力。用的时候遇到问题，直接提 Issue，我是一边发视频一边在改它的。 也想听听你们的： 你最想让麦田接哪个平台？或者你现在多平台运营最头疼的是哪一步？ 评论区告诉我，呼声高的我优先做。 我也建了一个群。对麦田感兴趣，或者想一起聊聊怎么做多平台运营的，欢迎进群找我。 ​ 我是麦当，带你用 AI 玩点实际的。 Download: Markdown · plain text · PDF and EPUB on this page with JavaScript on. Ad-free · no login · read it here or download it as PDF, Markdown or EPUB. Source: this"
+  }
+ ]
+}

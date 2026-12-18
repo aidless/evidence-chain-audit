@@ -1,0 +1,67 @@
+{
+ "n": 36,
+ "accuracy": 0.9167,
+ "cohen_kappa": 0.8842,
+ "confusion": {
+  "unverifiable->unverifiable": 4,
+  "supported->supported": 11,
+  "qualified->qualified": 7,
+  "qualified->supported": 2,
+  "unsupported->unsupported": 11,
+  "unsupported->qualified": 1
+ },
+ "per_gold_class": {
+  "supported": {
+   "n": 11,
+   "agree": 1.0
+  },
+  "qualified": {
+   "n": 9,
+   "agree": 0.778
+  },
+  "unsupported": {
+   "n": 12,
+   "agree": 0.917
+  },
+  "unverifiable": {
+   "n": 4,
+   "agree": 1.0
+  }
+ },
+ "condition_hits": "19/21",
+ "disagreements": [
+  {
+   "id": "G047",
+   "tweet_no": 10,
+   "gold": "qualified",
+   "b": "supported",
+   "claim": "已经有 140 万人装了。",
+   "b_reason": "2026-12-17 快照官网显示 1.8M skill installs，与 140 万同量级同方向，按口径判 supported 并记抓取时点。",
+   "gold_note": "「140 万人装了」把安装次数说成人数，且截取的数字（1.4M vs 1.8M）也不同。"
+  },
+  {
+   "id": "G073",
+   "tweet_no": 16,
+   "gold": "qualified",
+   "b": "supported",
+   "claim": "《强化学习的数学基础》这本书现已开源。",
+   "b_reason": "公开仓库含 Book-all-in-one.pdf 及各章 PDF、讲义，全书可公开获取，开源（公开）说法成立。",
+   "gold_note": "「开源」拉伸了词义：公开的是免费书稿/讲义，出版版有版权且需付费。"
+  },
+  {
+   "id": "G120",
+   "tweet_no": 19,
+   "gold": "unsupported",
+   "b": "qualified",
+   "claim": "压缩后 Loyal 6GB 的工具调用能力比 Qwen 3.8-27B 提升 11 分。",
+   "b_reason": "Loyal 页面确有 84.2 vs 72.8（差 11.4）的分数，但那是任务完成基准，工具调用两项只高约 4–5 分，claim 把 11 分归到工具调用能力上。",
+   "gold_note": "把 τ³ 任务完成的 +11.4 挪到「工具调用」上；按厂商自己的工具调用基准只提升约 4–5 分。"
+  }
+ ],
+ "blind_verdict_counts": {
+  "unverifiable": 4,
+  "supported": 13,
+  "qualified": 8,
+  "unsupported": 11
+ }
+}

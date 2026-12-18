@@ -1,0 +1,51 @@
+{
+ "id": "A22",
+ "query": "JEPA 输出是 embedding 不是 token/类别，所以在冻结 encoder 上加 linear probe 即可用。",
+ "engine": "exa",
+ "retrieved_at": "2026-12-17T14:15:30+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "JEPA: predicting representations instead of pixels — llmdeepdive",
+   "url": "https://llmdeepdive.com/lessons/10-video-and-world-models/10.2-jepa-predicting-representations/",
+   "snippet": "A JEPA is judged by probes. A probe is a small classifier (a model that assigns an input to a category) trained on a frozen backbone (the main pretrained encoder, with its weights locked); a good score means the features already hold the needed information. A linear probe is a single linear layer (o"
+  },
+  {
+   "title": "Self-Supervised Learning from Images with a Joint-Embedding Predictive Architecture",
+   "url": "https://arxiv.org/abs/2301.08243",
+   "snippet": "As shown in Figure 2(c), Joint-Embedding Predictive Architectures [48] are conceptually similar to Generative Architectures; however, a key difference is that the loss function is applied in embedding space, not input space. JEPAs learn to predict the embeddings of a signal ${\\bm{y}}$ from a compati"
+  },
+  {
+   "title": "18.4 Masked Modeling 与 JEPA · Robotics for Beginners",
+   "url": "https://jiaming.im/zh/robotics101/part5/18-4-masked-modeling-jepa.html",
+   "snippet": "### 冻结编码器 + 线性探针 评价一个表示最常用的办法是线性探针：冻结编码器，取特征 \\(\\phi(x)\\in\\R^{p}\\)，只用 \\(N\\) 个标注样本拟合一个线性映射。FIG 6 用岭回归（ 1.13 节最小二乘加 L2 正则），\\(\\lambda=1\\)，偏置不惩罚： $$ \\hat{\\mathbf y}=\\hl{probe}{W}^\\top\\phi(x)+\\mathbf b,\\qquad W=\\big(\\Phi^\\top\\Phi+\\lambda I\\big)^{-1}\\Phi^\\top Y,\\qquad \\mathbf y=\\big(c_x,\\ c_y,\\ \\cos2\\alpha"
+  },
+  {
+   "title": "ijepa_tutorial.md",
+   "url": "https://github.com/keon/jepa/blob/main/ijepa_tutorial.md",
+   "snippet": "The standard sanity check for a self-supervised method is a *linear probe*: freeze the encoder, train one linear layer on labeled data, see how well it classifies. If the features carry class information, even a linear layer can separate them. On ---"
+  },
+  {
+   "title": "2.10 Evaluation k-NN and Linear Probe - JEPA-Style World Models",
+   "url": "https://matze298.github.io/jepa-world-model-tutorial/chapter-02/evaluation-knn-minimal-probe/",
+   "snippet": "In this section, we implement two basic evaluations: 1. k-nearest-neighbor retrieval 2. linear probing"
+  },
+  {
+   "title": "Augmentations in the frozen evaluation",
+   "url": "https://github.com/facebookresearch/jepa/issues/24",
+   "snippet": "After looking at the code and reading the paper, I see that you apply random augmentations when computing the embeddings. The weights of the encoder are frozen. However, the evaluation is not frozen; a video will get different embeddings in different epochs. **MidoAssran** commented on 2024-02-22T19"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://llmdeepdive.com/lessons/10-video-and-world-models/10.2-jepa-predicting-representations/",
+   "status": 200,
+   "text": "Three ways to learn without labels Self-supervised learning trains without using human-provided labels, even when a dataset (a collection of training examples) has them: the model makes its own task, usually by hiding part of the input and predicting it. The I-JEPA paper describes three architectures for self-supervised vision. Invariance-based joint embedding. Two augmented views of the same image — cropped, rescaled, colour-jittered — should map to similar embeddings. These methods learn semantic features (features that capture high-level meaning, such as which object is present, rather than surface texture). But the augmentations are hand-crafted assumptions about what should not matter, and the paper notes they can be wrong for some tasks. Generative, or reconstruction. Hide part of the input and rebuild it in pixel or token space. This needs few assumptions and extends to any modality (any kind of data, such as text, images or audio), but the paper reports its ready-to-use features are typically less semantic. Joint-embedding predictive architectures (JEPA). Hide part of the input, and predict the embedding of the hidden part from the embedding of the visible part, given where the hidden part is. The JEPA comes from Yann LeCun’s 2022 position paper, A Path Towards Autonomous Machine Intelligence , which every JEPA paper in this track cites as its origin. I-JEPA (2023) applied it to images, and V-JEPA (2024) carried it to video. The three networks A JEPA has three parts, and the asymmetry between them is the whole design. All three are Vision Transformers (ViT), Transformers that read an image as a sequence of patch vectors, as in lesson 4.17 . The context encoder f θ sees only the visible patches and outputs one vector per patch. The predictor g ϕ , a narrow ViT (fewer layers and smaller vectors than the encoder), receives those vectors plus one mask token for each hidden patch it must predict. Each mask token is a shared learnable vector (a vector whose numbers are updated during training) plus a positional embedding (a vector that encodes where the patch sits). So the predictor knows where to predict without seeing what is there. The target encoder f θ ˉ sees the whole, unmasked input and produces the vectors the predictor must match. The loss compares vectors with vectors. [truncated to 20000 characters]"
+  },
+  {
+   "url": "https://arxiv.org/abs/2301.08243",
+   "status": 200,
+   "text": "[2301.08243] Self-Supervised Learning from Images with a Joint-Embedding Predictive Architecture Skip to main content Search Submit Donate Log in Search arXiv Press Enter to search · Advanced search Computer Science > Computer Vision and Pattern Recognition arXiv:2301.08243 (cs) [Submitted on 19 Jan 2023 ( v1 ), last revised 13 Apr 2023 (this version, v3)] Title: Self-Supervised Learning from Images with a Joint-Embedding Predictive Architecture Authors: Mahmoud Assran , Quentin Duval , Ishan Misra , Piotr Bojanowski , Pascal Vincent , Michael Rabbat , Yann LeCun , Nicolas Ballas View a PDF of the paper titled Self-Supervised Learning from Images with a Joint-Embedding Predictive Architecture, by Mahmoud Assran and 7 other authors View PDF HTML (experimental) Abstract: This paper demonstrates an approach for learning highly semantic image representations without relying on hand-crafted data-augmentations. We introduce the Image-based Joint-Embedding Predictive Architecture (I-JEPA), a non-generative approach for self-supervised learning from images. The idea behind I-JEPA is simple: from a single context block, predict the representations of various target blocks in the same image. A core design choice to guide I-JEPA towards producing semantic representations is the masking strategy; specifically, it is crucial to (a) sample target blocks with sufficiently large scale (semantic), and to (b) use a sufficiently informative (spatially distributed) context block. Empirically, when combined with Vision Transformers, we find I-JEPA to be highly scalable. For instance, we train a ViT-Huge/14 on ImageNet using 16 A100 GPUs in under 72 hours to achieve strong downstream performance across a wide range of tasks, from linear classification to object counting and depth prediction. Comments: 2023 IEEE/CVF International Conference on Computer Vision Subjects: Computer Vision and Pattern Recognition (cs.CV) ; Artificial Intelligence (cs.AI); Machine Learning (cs.LG); Image and Video Processing (eess.IV) Cite as: arXiv:2301.08243 [cs.CV] (or arXiv:2301.08243v3 [cs.CV] for this version) https://doi.org/10.48550/arXiv.2301.08243 Focus to learn more arXiv-issued DOI via DataCite Submission history From: Mahmoud Assran [ view email ] [v1] Thu, 19 Jan 2023 18:59:01 UTC (3,080 KB) [v2] Thu, 30 Mar 2023 18:28:46 UTC (3,077 KB) [v3] Thu, 13 Apr 2023 17:59:37 UTC (6,252 KB) Full-text links: Access Paper: View a PDF of the paper titled Self-Supervised Learning from Images with a Joint-Embedding Predictive Architecture, by Mahmoud Assran and 7 other authors View PDF HTML (experimental) TeX Source view license Current browse context: cs.CV < prev | next > new | recent | 2023-01 Change to browse by: cs cs.AI cs.LG eess eess.IV References & Citations NASA ADS Google Scholar Semantic Scholar export BibTeX citation Loading... BibTeX formatted citation × loading... Data provided by: Bookmark Bibliographic Tools Bibliographic and Citation Tools <div cl [truncated to 20000 charac"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "B4107",
+ "query": "该指数各维度的样本量在 180 至 630 家公司之间。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D044",
+   "url": "https://www.atlassian.com/blog/ai-sdlc-index",
+   "score": 22.762,
+   "excerpt": "pps News Subscribe Dismiss Subscribe to our newsletter Research and insights on how teams can deliver results with AI. Email Address Sign up Thank you for subscribing. Your time is valuable. We promise to send only what’s actually worth reading. Search The Atlassian AI SDLC Index Insights from DX data on how the AI software development lifecycle (SDLC) is evolving. Latest update 2026.11.18 The Atlassian AI SDLC Index The Atlassian AI SDLC Index Latest update 2026.11.18 Developer experience What developers are using AI for AI use by task Show subcategories What developers are using AI for Category Work type Share Code review Code reviews 10.6% Exploration Architecture design and planning 11.9% Exploration Questions 7.2% Exploration Ideation 1.7% Features Feature enhancements 9.9% Features New features 4.2% Fixes Bug fixes 20.2% Fixes Build or test failure fixes 3.9% Fixes Vulnerability remediation & hardening 2% Fixes Data or migration fixes 1.7% Maintenance Documentation 10.5% Maintenance Refactors and rewrites 10.3% Maintenance Test updates 8.3% Maintenance Dependency or config updates 6.4% Maintenance Performance improvements 2.2% Other Other 4.4% Other Data generation 1.1% August–October 2026 (n = 180 companies). A single session can involve more than one type of work, so shares add up to more than 100%. What’s changing for developers Change in the share of developers rating"
+  },
+  {
+   "doc_id": "D047",
+   "url": "http://tech.ifeng.com/c/8yvByS5hCy7",
+   "score": 12.701,
+   "excerpt": " 从零下269℃到逼近0℃，人类探索了115年 超导是指某些材料在特定条件下呈现零电阻、迈斯纳效应等特征的物理现象。电流在处于超导状态的材料中流动时，可以避免因电阻产生的能量损耗。 通常情况下，超导材料需要冷却至某个临界温度以下，才能进入超导状态。因此，在其他条件相同的情况下，材料的超导临界温度越高，对制冷设备的要求就越低，也就越有利于实际应用。 1911年，荷兰物理学家昂内斯首次发现超导现象。当时，他需要将汞冷却至约零下269℃，才能观察到电阻突然消失的现象。 此后的100多年里，科学家一直在努力提高超导材料的临界温度。 上世纪90年代，科学家已经在高压条件下将铜氧化物超导材料的临界温度提高至约零下109℃。2015年，德国马克斯·普朗克化学研究所的科研团队利用高压下的硫氢化合物，将这一温度提高至约零下70℃。 2019年，科学家又通过镧氢化合物，将高压超导转变温度进一步提高至约零下23℃至零下13℃。 如今，距离人类首次发现超导现象已经过去115年，科学家通过引入新的元素，将高压超导转变起始温度进一步推进至接近0℃。 吉林大学升温实验测得14℃零电阻，意味着什么？ 早在2024年，时任吉林大学教授的马琰铭及其合作者就曾从理论上预测，在镧和氢组成的化合物中加入钪元素，有望进一步提高超导转变温度。 此次，吉林大学研究团队利用激光加热和金刚石压砧技术，在195至268吉帕（GPa）的压力下合成了镧钪氢超导材料，并在14个独立样品中开展了可重复性实验。 研究人员发现，在逐步降低温度的过程中，该材料开始出现超导转变的温度超过270 K（约零下3℃），最高在262 K（约零下11℃）时测得零电阻。 值得关注的是，研究团队在论文中披露， 在对样品进行升温测量的过程中，记录到的最高零电阻温度达到287 K（约14℃）。 不过，研究人员也在论文中指出，升温和降温实验曲线之间出现的表观热滞后，与温度变化速率、温度传感器的位置以及实验装置内部的热传导条件有关。 简单来说，在升温过程中，温度传感器记录的温度与微小材料样品的实际温度可能存在差异。因此，尽管研究团队在升温实验中记录到了约14℃的零电阻测量结果，但这一数据尚不能直接等同于材料已经能够在14℃下稳定实现超导。 相比之下，三支研究团队均在接近水冰点的温度范围内观测到超导转变，这一结果得到了不同团队独立实验的相互印证。 中德三支团队独立实验，突破获得更多证据 另外两支研究团队也获得了相近的研究结果。 吉林大学另一支研究团队在187至272吉帕的压力范围内，同样观测到超过270 K的超导转变起始温度，最高零电阻温度约为236 K（约零下37℃）。 该团队还发现，用氢的同位素氘替代氢后，材料的超导转变温度明显下降，这一同位素效应为超导现象及其物理机制提供了进一步的实验证据。 德国马克斯·普朗克化学研究所与马克斯·普朗克物质结构与动力学研究所的联合研究团队，则通过引入精密微加工技术，改进了超高压实验中的样品制备流程，在多个样品中观测到258至267 K（约零下15℃至零下6℃）的超导转变起始温度。 除了零电阻之外，研究人员还观察到外加磁场对超导转变的抑制作用，为判断材料是否具有超导特性提供了进一步证据。 过去几年，高压超导领域曾多次因实验结果难以复现、论文撤稿等问题陷入争议。此次三支研究团队分别在镧钪氢材料中观测到相近的"
+  },
+  {
+   "doc_id": "D025",
+   "url": "https://ai.42how.com/article/sadl-jepa-representation-collapse-interview",
+   "score": 10.184,
+   "excerpt": "码器增加约束。 这项工作起于团队训练机器人世界模型 INTACT 时遇到的问题，随后也在另一款世界模型 LeWorldModel（LeWM）上做了验证。为了观察塌缩时会发生什么，研究人员用 Flash 注意力后端训练 LeWM，并撤掉原有的输出约束。四项任务联合训练一轮后，不同画面的编码结果已几乎一样，四项任务的平均成功率为 24.1%。 这项工作在 X 上发布后也迅速获得了关注。仅一天时间，孙俊涵介绍 SADL 的帖子便收获近千个点赞，并获得 JEPA 提出者 Yann LeCun 本人的转发和回复，LeCun 留下了「Nice」的评价。孙俊涵随后回应称，得到 JEPA 创造者的肯定，对自己意义重大。 借这篇论文发布的契机，42 号电波采访了论文第一作者孙俊涵，和他聊了团队如何定位表征塌缩、怎样判断何时该纠正编码器，以及这些训练进展离真实机器人还有多远。 表征塌缩从编码器开始 孙俊涵回忆，团队从今年 5 月开始做 JEPA，7 月底发布机器人世界模型 INTACT。当时项目的实验都用 MATH-only 后端计算注意力。这样做速度更慢，也更占显存，但换用其他后端时，「无论单任务还是四任务训练，都有可能发生表征塌缩」。团队试过更换用来防止塌缩的正则项，问题仍会出现。到了 8 月，他们开始逐个排查模型组件。 为了判断训练中的数值差异从哪里出现，团队固定初始参数、输入顺序、随机状态和优化器，只交换视觉编码器和预测器的注意力后端。编码器用 MATH、预测器用 Flash 时，3 次实验的前 100 步都与参考结果逐位一致。两者对调后，3 次实验都在第 1 步出现了数值差异。其中一次实验中，最早测到的差异出现在视觉编码器反向传播的梯度中，随后在参数更新中逐步放大。 第一步的数值偏差提供了排查线索。为了定位表征从哪里开始退化，研究人员又检查了 37 次训练中各层的输出。其中 13 次出现严重退化，有效秩降到同一训练轮次健康参考值的一半以下，最早观察到的异常都在视觉编码器里。有效秩反映样本间的差异分布在多少个有效方向上。 这个数下降，意味着不同画面之间的变化越来越集中在少数方向。 「我们做了一些消融实验，想找出究竟是哪里先出现塌缩。结果发现，编码器倒数几层，也就是 ViT 的倒数几层，会率先出现塌缩。」孙俊涵说。 为了检验哪些层对注意力后端更敏感，团队把预测器固定为 MATH，只改变编码器中使用 MATH 的层，再用同一批 PushT 样本测量表征。 只换第 7–9 层，编码器输出的有效秩为 7.53。只换最后的第 10–12 层，有效秩达到 27.09，接近全部 12 层都用 MATH 时的 26.84。 编码器已经开始退化，原有的训练约束为什么没能及时纠正它？一帧画面先经过视觉编码器 ViT，得到表征 H，再经过投影层得到 Z。预测器接收当前的 Z 和动作，预测下一时刻的表征。图中的 D(Z) 是原有的防塌缩约束，它直接作用在 Z 上。编码器里的变化要经过投影层，才可能影响这道约束。 团队测量了 LeWM 和 INTACT 在编码和投影两个阶段保留的样本差异。刚开始训练时，不同样本之间的差异只占编码器表征总能量的约 0.01%。只用原有输出约束训练一轮后，这个比例在 H 中约为 3%–5%，在 Z 中达到约 30%–42%。以使用 Flash 的 INTAC"
+  }
+ ]
+}

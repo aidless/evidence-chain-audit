@@ -1,0 +1,51 @@
+{
+ "id": "B4011",
+ "query": "AI 学术界不应被 FOMO 带偏去卷 LLM 主流赛道，应提前布局 2–3 年后的事。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-18T09:31:57+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Pierre Marion - The Future of Research in the Age of AI",
+   "url": "https://pierremarion23.github.io/thoughts/2026-10-01.html",
+   "snippet": "# The Future of Research in the Age of AI"
+  },
+  {
+   "title": "AI will reorganize science. Will research remain a human enterprise? | PNAS",
+   "url": "https://www.pnas.org/doi/full/10.1073/pnas.2610088123",
+   "snippet": "Artificial intelligence (AI) in the form of Large Language Models (LLMs) is reshaping most of human activity, including academic research. Much current discussion of AI in science centers on whether (and how) this rapidly evolving technology will accelerate discovery and improve research efficiency."
+  },
+  {
+   "title": "Jiayi Pan：假如 AGI 终结了所有脑力工作？一些在 LLM 时代读博的思考",
+   "url": "https://qingkeai.online/blog/agi-eats-knowledge-work",
+   "snippet": "2025 年CS博二结束，我从Berkeley休学去了业界。之后常有朋友问我当时怎么想的，以及自己还要不要坚守学界。拖了很久，受Chenyang <sup>[3](#footnotes-def-3)</sup> 启发，在此把经历和想法写下来，写给那些为了做研究而读博的人。"
+  },
+  {
+   "title": "Research in the Time of AI",
+   "url": "https://paulgp.com/2026/03/16/research-in-time-of-ai.html",
+   "snippet": "# Research in the Time of AI"
+  },
+  {
+   "title": "AI professors are negotiating the new realities of academic research | MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/08/10/1141597/ai-professors-are-negotiating-the-new-realities-of-academic-research",
+   "snippet": "I was hosting roundtable interviews and speaking at a media training for a convening of the Schmidt Sciences AI2050 program, an initiative funded by Eric and Wendy Schmidt that supports academics whose work involves AI. The fellows list is a who’s who of AI luminaries, and though not all of them mad"
+  },
+  {
+   "title": "AI adoption: How to balance enthusiasts and sceptics | World Economic Forum",
+   "url": "https://www.weforum.org/stories/artificial-intelligence/ai-adoption-strategy-enthusiasts-sceptics-scale",
+   "snippet": "## Moving from AI hype and fear to strategic focus"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://pierremarion23.github.io/thoughts/2026-10-01.html",
+   "status": 200,
+   "text": "Pierre Marion - The Future of Research in the Age of AI The Future of Research in the Age of AI Published on 2026/10/01. Thanks to Francis Bach and Edwige Cyffers for careful proofreading and suggestions. 1. Context and Positioning Artificial Intelligence has made breathtaking progress in mathematics and computer science over the past four years, driven by the rise of large language models (LLMs). ChatGPT was launched at the end of 2022 and Claude in 2023; the end of 2024 then saw the arrival of the first so-called \"reasoning\" models, which marked a major turning point in the scientific capabilities of these systems. Technically, these models are training through reinforcement learning, which allows them to improve with less human supervision. Progress has been swift ever since: in the course of 2025, these models went past the level of a good high school student, then past the level of the International Mathematical Olympiad, before starting to solve major research conjectures in 2026. This has led the mathematics research community to a state of crisis as it braces with the prospect of automation. There is much discourse around those topics nowadays by many wise researchers. As such, I do not feel desire nor legitimacy in trying to convince others of the route to follow. In particular, the attitude of researchers towards LLMs will naturally depend on their field and on their personal sensibilities, since these tools touch on the deep motivations behind our work, our very raison d'être. As such, I do not claim to give advice or pass judgment. I more modestly want to share my perspective, and hopefully to convey a dose of reasonable optimism. So where am I speaking from? I am a tenured French civil servant, currently employed by INRIA as a research scientist. I therefore enjoy the privilege of lifelong employment. The ongoing changes raise fundamental questions about how researchers work, and how they are evaluated and hired. Obviously, these questions are easier to ask when one is not personally looking for a job in the short term. I work on the theory of deep learning, which puts me in a peculiar position at the crossroads of mathematicians and of LLM people. 2. Working Hypotheses I present here four hypotheses that structure my thoughts about LLMs, either because they seem natural in light of recent developments (Hypotheses A and D), or because they lead to the most interesting evolution of research (Hypotheses B and C). In the next sections, the point will no longer be to discuss whether these hypotheses are relevant, but to examine their consequences, assuming they all hold together. This structure has been inspired by Terence Tao's \" Mathematics in the age of AI \". Hypothesis A (Problem-Solving Capabilities): publicly available LLMs already surpass, or will within a few months, the problem-solving capabilities in mathematics and computer science of the vast majority of researchers, for a small fraction of their salary (let's say, up to €200"
+  },
+  {
+   "url": "https://www.pnas.org/doi/full/10.1073/pnas.2610088123",
+   "status": 0,
+   "text": ""
+  }
+ ]
+}

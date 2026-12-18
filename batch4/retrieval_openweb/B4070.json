@@ -1,0 +1,51 @@
+{
+ "id": "B4070",
+ "query": "截至 2026 年 12 月 16 日公开资料复核，孙俊涵尚未公开与“彻底解决 JEPA”声明对应的正式论文、原作者代码、模型权重或独立复现；可核验的只是他此前参与的 SADL、INTACT 研究。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-18T09:35:09+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "JEPA 世界模型是什么？孙俊涵声明与机器人未来 | AI - XBSTACK",
+   "url": "https://www.xbstack.com/ai/jepa-world-model/",
+   "snippet": "|日期（北京时间为主，原始论文按其提交日） |发生的事实 |证据与边界 |"
+  },
+  {
+   "title": "Junhan Sun's JEPA claim: what he said and what is public",
+   "url": "https://jepasolved.com/junhan-sun-jepa-claim",
+   "snippet": "# Junhan Sun’s JEPA claim: what he said and what is public"
+  },
+  {
+   "title": "Is JEPA Solved? Junhan Sun Claim — Live Status Tracker",
+   "url": "https://jepaguide.com/is-jepa-solved",
+   "snippet": "# Is JEPA Solved? Junhan Sun Claim — Live Status Tracker"
+  },
+  {
+   "title": "GitHub - zju3dv/SADL: Official SADL GitHub repository for the paper \"SADL: On the Demand-Supply Geometry of Representation Collapse\". PyTorch code for Supply And Demand Loss in JEPA world models. · Gi",
+   "url": "https://github.com/zju3dv/SADL",
+   "snippet": "- train.py"
+  },
+  {
+   "title": "“Completely Solved JEPA” Viral Claim: Fact-Check, Advisor Statements & Sources — JEPA.fyi",
+   "url": "https://jepa.fyi/pulse/solved-jepa-tracker/",
+   "snippet": "[PAPER (arXiv) ↗ None Released Checked Dec 16, 2026](https://arxiv.org/search/?query=Junhan+Sun+JEPA&searchtype=all) [CODE (github.com/zju3dv) ↗ None Released Checked Dec 16, 2026](https://github.com/zju3dv) [WEIGHTS (Hugging Face) ↗ None Released Checked Dec 16, 2026](https://huggingface.co/models?"
+  },
+  {
+   "title": "JEPA 真被攻克了吗？世界模型进展与算力账 · LLMNews",
+   "url": "https://ai-v5.github.io/LLMNews/2026/12/15/jepa-breakthrough-world-model-compute/",
+   "snippet": "解读专题 世界模型"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.xbstack.com/ai/jepa-world-model/",
+   "status": 200,
+   "text": "JEPA 世界模型是什么？孙俊涵声明与机器人未来 | AI - XBSTACK XBSTACK AI Products Insights Lens About 搜索文章、工具、主题… ⌘K 中文 语言 中文 ZH English EN Agents MCP Security Local AI Tools Lab Agents MCP Security Local AI Tools Lab SleepAnew OwnRAG AI Finance MCP Inspector Agent Readiness Agent Security Compound Calculator UTM Builder Investing Reading Thinking Outdoor Travel Photography Gear XBSTACK 搜索 XBSTACK AI AI Overview Agents MCP Security Local AI Tools Lab Products Products Overview SleepAnew OwnRAG AI Finance MCP Inspector Agent Readiness Agent Security Compound Calculator UTM Builder Insights Insights Overview Investing Reading Thinking Lens Lens Overview Outdoor Travel Photography Gear About 语言 中文 English AI 工程实践 浙大孙俊涵称攻克 JEPA：世界模型技术原理、最新进展与独立验证 从孙俊涵JEPA声明与最新源码进展出发，研究世界模型、表征坍塌、机器人控制与独立验证，分析人形机器人、养老、智能制造等应用的技术边界。 发布 · 2026/12/16 05:23 UTC 作者：小白 45 分钟阅读 XBSTACK 原创 Evidence 56 条资料来源 ⌄ ai.meta.com ↗ arxiv.org ↗ arxiv.org ↗ arxiv.org ↗ arxiv.org ↗ arxiv.org ↗ arxiv.org ↗ arxiv.org ↗ arxiv.org ↗ arxiv.org ↗ arxiv.org ↗ arxiv.org ↗ 所属专题：AI 工程实践 → 本文目录 ⌄ 先看最新消息：孙俊涵到底宣布了什么？ LeCun 与社区到底如何评价？ 开源进度：区分原作者、既有仓库与第三方重建 一、JEPA 是什么：预测变化，而不是复制画面 JEPA 如何训练：目标、编码器和预测器 JEPA 不是一个模型，而是一组持续演进的学习方法 2026 年的后续研究：空间精度、长时规划与语言推理 二、为什么 JEPA 会发生表征坍塌？ SADL 的供需约束、消融与失效边界 三、INTACT：从预测动作结果到直接生成动作 INTACT 在真实机器人上表现如何？必须区分三类评估 四、12 月 16 日的 SADL 工程进展：时间信息泄漏与配置兼容 五、XBSTACK 最小独立验证：为什么仅有因果掩码不够 固定提交的上游测试：3 项通过 独立追加测试：直接检查扰动与梯度 如何独立运行上游模块测试 社区重建项目的最新纠错：为什么演示不是完整证据 六、如何验证 JEPA：六项独立工程验收标准 JEPA、LLM、VLA、扩散策略和传统世界模型怎么选？ 多模态与 AGI：哪些能力仍需要证明？ 七、18M 参数、端侧 AI 与算力需求 算力需求会如何变化：从 GPU 数量转向有效任务成本 机器人未来：从世界模型到养老机器人、家庭服务与无人工厂 养老机器人能否真正落地？ 无人工厂需要 JEPA 吗？ JEPA 与“硅基生命”：不要把智能系统等同于生命 八、结论：现在应关注什么？ 后续研究如何更新与验证 版权、AI 辅助研究与更正说明 主要来源 当前 URL 为中文版本。 Read this article in English → 截至 2026 年 12 月 16 日公开资料复核，孙俊涵已宣布新的 JEPA 研究，但本轮仍未找到能够与该声明对应的正式论文、原作者代码、模型权重或独立复现。 目前真正可核验的是他此前参与的 SADL、INTACT 研究，以及今天凌晨 SADL 合并的训练归一化修复。第三方重建项目也在今天更新了评估说明，但不是原作者发布。 JEPA（Joint Embedding Predictive Architecture，联合嵌入预测架构）通过预测抽象表征而不是直接重建全部像素或生成所有 Token 来学习可用于下游任务的信息。对于机器人，它有望减少对候选动作的大规模搜索；对于多模态系统，它提供一种学习视觉、语言与行动关系的路线。但低预测损失、小参数量和漂亮演示都不是通用智能的证明。 本文面向 AI 开发者、机器人研究者及希望弄清热点的读者：先梳理最新事实与各方回应，再比较世界模型技术路线，结合论文和固定源码解释 SADL 与 INTACT，最后给出 XBSTACK 的独立数学、CPU 单元测试及 PyTorch 扰动/梯度对照。本站没有运行尚未公开的新模型，也没有执行真实机器人测试。 阅读路径： 想了解热点，先看最新消息和社区回应；想理解技术，阅读 JEPA 训练、SADL、INTACT 与独立验证；关心未来应用，则看机器人、养老与无人工厂一节。 先看最新消息：孙俊涵到底宣布了什么？ AI 生成示意图。图中 SADL 12 月 15 日合并日期按 UTC 计，北京时间为 12 月 16 日凌晨；截至本文核查时，未找到与新声明对应的官方成果。 孙俊涵在 个人研究主页 自述为浙江大学计算机专业一年级博士生，研究方向包括预测表征、世界模型和具身控制。他是 SADL 与 INTACT 预印本的第一作者；两项工作均由多位合作者共同完成，不能把整个团队的研究成果归为单人发明。论文列出的通讯作者为章国锋与赵浩。 日期（北京时间为主，原始论文按其提交日） 发生的事实 证据与边界 2026-07-28 INTACT 首次提交 直接动作控制研究，非此次新模型 2026-11-16 SADL 首次提交 研究编码器表征坍塌；公开代码和检查点 2026-12-03 INTACT v2 补充评估及局限，需区分不同测试协议 2026-12-13 孙俊涵在 X 称已解决 JEPA，将开源并预告多模态研究 原帖 X 直接访问失败；第三方镜像和多家报道交叉支持 2026-12-14 LeCun 补充回复、社区开始讨论和重建 不是论文验收，也不是新模型发布 2026-12-15 IT之家、南华早报、India Today 等跟进 报道时间不等于事件发生时间；浏览量不是科学证据 2026-12-16 03:27 / 03:29 SADL 合并 PR #7 和 #8 既有仓库的配置兼容与训练时间信息泄漏修复 2026-12-16 10:46 非官方 open_solved_jepa 更新证据与评估口径 独立第三方重建，不是新模型官方代码 IT之家 、 南华早报 与 India"
+  },
+  {
+   "url": "https://jepasolved.com/junhan-sun-jepa-claim",
+   "status": 200,
+   "text": "Junhan Sun's JEPA Claim: What He Said and What's Public Skip to content Is JEPA Solved ? Status The claim Open source? JEPA vs LLM JEPA models Home › The claim Junhan Sun’s JEPA claim: what he said and what is public Last updated 2026-12-17 On December 13, 2026, Junhan Sun, a first-year PhD student at Zhejiang University, posted a three-sentence claim on X: “I’ve completely solved JEPA. A new era—the multimodal era—is coming. I will open-source it.” The post names no model, benchmark or paper and links no code; about six hours later, Yann LeCun replied with “👀”. This page lays out what the post says, who he is, what he has already published, what LeCun and the wider community said, what “solving JEPA” could mean, and what is still missing. For the live status of the paper, code and weights, see the Is JEPA solved? status board . Advertisement Latest development: on December 14, 2026, a separate team posted the 360°-JEPA paper (arXiv 2612.22573 ), a panoramic JEPA that is not the release Sun promised. Claim at a glance Post Original post on X Posted 4 days ago Status Made LeCun's reply “👀” · 4 days ago Checked 13 min ago The post Sun’s post , published 4 days ago , reads in full: I’ve completely solved JEPA. A new era—the multimodal era—is coming. I will open-source it. At our check on December 14 (about 3 days ago ), X’s public metrics showed about 5.9 million views, about 21,500 likes, about 2,300 replies and about 1,400 quotes on the post. Earlier counts were much lower: FindGoodAI reported 341,000 views within roughly half a day, and AInvest , citing a news summary from earlier on December 14, put it at nearly 800,000. View counts change constantly, so treat any figure as a snapshot. The post names no model, benchmark or paper, and links to no repository or demo. It also gives no release date. In a reply the same day to a user who wrote “I have my faith in you,” Sun wrote: “Thanks for trusting me. You’ll see: the real AI revolution is coming—and LLMs really are the wrong path.” ( reply ) Timeline Nov 16, 2026: Sun’s first-author preprint SADL , on representation collapse in JEPAs, is submitted to arXiv. Nov 19, 2026: Sun announces SADL on X . LeCun replies “Nice 👏” . Nov 20, 2026: Asked whether he had tried SADL on video, Sun replied : “Yes, I've tried it — both single-camera and three-view. This will be an even bigger surprise coming next, and I believe JEPAs will love it.” 4 days ago : Sun posts the claim . 4 days ago : Sun replies with the “LLMs really are the wrong path” line quoted above. We found no later original post or reply from his account up to our check on December 14. 4 days ago : LeCun replies with 👀 . 4 days ago : Researcher Haiyu Wu quote-posts the claim: “FYI: this means the path of achieving “human level intelligence” is solved. Let’s see what will happen next week.” 3 days ago : Hao Zhang, a PhD candidate at the University of Illinois, posts details he says he “gathered from conversations with the author” , with screenshots"
+  }
+ ]
+}

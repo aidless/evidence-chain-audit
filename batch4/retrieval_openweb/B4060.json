@@ -1,0 +1,51 @@
+{
+ "id": "B4060",
+ "query": "表征坍缩（representation collapse）是指：编码器把不同输入都映射成同一个常数向量（如 0），预测器输出同一向量，预测误差归零，训练看似收敛却什么也没学到。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-18T09:34:21+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Zero loss, empty representation | Richard Cheam",
+   "url": "https://richardcheam.github.io/blog/representation-collapse-explained",
+   "snippet": "Diagnosing representation collapse"
+  },
+  {
+   "title": "Self-Supervised Learning and Collapse — Blog",
+   "url": "https://seungheondoh.github.io/blog/posts/2026-08-17-representation-collapse",
+   "snippet": "But when the model also makes the answer, the external fixed point disappears. Call the two views from one image \\\\(x\\_1,x\\_2\\\\) and the encoder \\\\(f\\_\\\\theta\\\\), and suppose we only shrink the distance between the two representations."
+  },
+  {
+   "title": "Representation Collapse: When a Perfect Loss Means Nothing Was Learned — LLM-JEPA | Active AI Reading",
+   "url": "https://active-ai-reading.github.io/posts/2026/teach-llm-jepa-1pxl",
+   "snippet": "## Why this matters"
+  },
+  {
+   "title": "Representation Collapse in Self-Supervised Learning | Abhik Sarkar",
+   "url": "https://www.abhik.ai/concepts/deep-learning/collapse-risk",
+   "snippet": "## [What Is Representation Collapse?](#what-is-representation-collapse)"
+  },
+  {
+   "title": "Representation Collapse in Machine Translation Through the Lens of Angular Dispersion.",
+   "url": "https://aclanthology.org/2026.findings-eacl.126.pdf",
+   "snippet": "_L_ CoNMT( _y_ _i_ = _t_ ; **_y_** _<i_ _,_ **_x_** ) = 1 _−_ cos( **_E_** _,_ **_H_** ) _._ (3)"
+  },
+  {
+   "title": "Avoiding collapse · Gagik Navasardyan",
+   "url": "https://gagiknavasardyan.github.io/writing/avoiding-collapse",
+   "snippet": "# Avoiding collapse"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://richardcheam.github.io/blog/representation-collapse-explained",
+   "status": 200,
+   "text": "Zero loss, empty representation | Richard Cheam Home Experience Projects Blog Paper Reviews About Me All experience Renault Group R&D AI Engineer · Sep 2025 – Sep 2026 Context-aware in-car voice assistant (prototype) Long-context LLM serving on two NVIDIA GH200s Text-to-speech benchmarking and LoRA fine-tuning MCP vision service for a text-only LLM IBISC Laboratory Deep Learning Research Intern · May 2025 – Sep 2025 Learned optimisers for multi-objective deep learning ENSIIE Data Science Research Intern · Jun 2024 – Aug 2024 Longitudinal health-survey data preparation (ELSA) Paris Partners Softwares Full Stack Web Application Developer · May 2023 – Jul 2023 Internal project-management web app All Projects Khmer TTS DecisionOps Inference Engineering Embedding Diagnostics Roman2Khmer English-to-Khmer Transliteration Enigmatica XAI Vision Transfer Customer Feedback Intelligence SSL and Semi-supervised Learning on MNIST All posts · 58 Latest Is this base checkpoint ready for post-training? Speech AI · 8 posts Newest 08 Same model, new language: fine-tuning Pocket TTS to speak Khmer 07 How Khmer writing looks to a text-to-speech model 06 How do we know a TTS is good? Speech evaluation, metric by metric All 8 posts LLM inference · 7 posts Newest 07 When the container stays alive but inference stops 06 High throughput, minutes of waiting 05 Why model startup needs a fitting backend and complete artifacts All 7 posts Representation learning · 1 post 01 Zero loss, empty representation Foundations · 15 posts Start with 01 Neurons, layers and backpropagation 02 Loss functions and gradient descent 03 Optimisers: SGD, momentum, Adam and learning-rate schedules All 15 posts Pre-training · 7 posts Start with 01 One training update: from tokens to an AdamW step 02 A complete small training run: from raw text to a checkpoint you can trust 03 Building a pre-training corpus: from a web crawl to training text All 7 posts Training at scale · 6 posts Start with 01 GPU memory and compute: what training stores, computes and waits for 02 Data parallelism: one update computed on many GPUs 03 Sharding and recomputation: making a model fit All 6 posts Post-training · 6 posts Start with 01 Is this base checkpoint ready for post-training? 02 Supervised fine-tuning: teaching a base model to answer 03 Post-training data: curated prompts, synthetic examples, rejection sampling and distillation All 6 posts LLM applications · 8 posts Start with 01 Choosing a model: start from the task and build a baseline worth beating 02 Prompting, context and structured outputs: controlling what a model does 03 Retrieval, tools and agents: giving a model information and actions All 8 posts All Paper Reviews Technical reports Tülu 3: an open post-training recipe and what its ablations show Papers Chinchilla: how much data a model should see, and how firmly the paper shows it DeepSeekMath and GRPO: a cheaper RL algorithm, and what RL actually changed DPO: preference learning without a reward model"
+  },
+  {
+   "url": "https://seungheondoh.github.io/blog/posts/2026-08-17-representation-collapse",
+   "status": 200,
+   "text": "Self-Supervised Learning and Collapse — Blog Skip to content Korean ver. Self-Supervised Learning and Collapse Date: Aug 17, 2026 | Estimated Reading Time: 63 min | Author: Seungheon Doh Update log Aug 17, 2026 Published. The internet overflows with images, video and audio, but data where a person has written down the objects, scenes and sounds inside them is scarce. Self-supervised learning starts from this gap. Instead of people attaching answers, it builds a learning problem out of the data itself and has the model learn a usable representation by solving it. There are many ways to pose the problem. You can restore masked pixels or waveforms, or match the representations of two pieces cut from the same image, video or audio clip. On the surface these look like similar pretraining, but the two problems differ in kind. Pixels and waveforms stay where they are no matter what the model does; representations move together with the model. Making a moving representation the answer opens an unexpected shortcut. Send every input to the same vector and the two representations always agree. The loss is low, but no information remains. This phenomenon is called representation collapse . That said, \"just keep it from collapsing\" is not the answer either. This article treats self-supervised learning as the problem of deciding what to preserve and what to compress between an input view and a target view. The two views here do not only mean two augmented images: the corrupted input → clean target of reconstruction methods is also two roles played by the same data: two views. Collapse-prevention devices do not protect all information. They only keep the compression from ending in the trivial solution that sends every input to the same value. So when the level at which the constraint is computed and the level the downstream task demands diverge, local information can vanish while the global representation looks perfectly fine. The order is this. First we separate which learning problems open the shortcut, then survey the different types of collapse and how to diagnose them. Next we compare what methods like SimCLR, BYOL, DINO and VICReg tried to preserve. At the end we return to a less visible failure: per-image representations can be fine while per-patch structure disappears. One scoping note up front. The collapse types collected here are not an exclusive classification but a map of failures with different units of observation , and the five prevention devices are not a census but the design patterns this article compares. Index Self-Supervised Learning and Collapse What is Self-Supervised Learning? When Does Collapse Occur? Types of Collapse and Related Failures Measuring Collapse 1. Negative Samples 2. Stop-Gradient and Asymmetry 3. Centering and Sharpening 4. Variance and Covariance 5. Distribution Regularization Prediction or Invariance? A Map of Collapse Prevention Collapse at the Token Level Open Questions What the Map Is For Glossary and References Wha"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": "B3064",
+ "query": "把自己的内容生成模块嵌进去，一整套自媒体运营体系就凑成了。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:25:32+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GitHub - tangchengjiao/jianzhou-media-workbench: 见舟自媒体运营工作台：本地优先的 AI 内容创作、视觉制作、渠道运营与数据复盘工具。 · GitHub",
+   "url": "https://github.com/tangchengjiao/jianzhou-media-workbench",
+   "snippet": "## README.md"
+  },
+  {
+   "title": "自媒体博主如何搭建自己的 AI 内容生产线｜选题、写作、配图、发布全流程 - AI Stack Nav",
+   "url": "https://aistacknav.com/ai-content-pipeline-for-creators/",
+   "snippet": "科技感蓝紫色封面图，展示自媒体博主的 AI 内容生产线，包括选题、写作、配图、视频、发布与复盘等模块。"
+  },
+  {
+   "title": "self-media-content-workflow/README.zh-CN.md at main · yanhua1010/self-media-content-workflow · GitHub",
+   "url": "https://github.com/yanhua1010/self-media-content-workflow/blob/main/README.zh-CN.md",
+   "snippet": "## 架构"
+  },
+  {
+   "title": "GitHub - LDJ-creat/MediaManager: 🚀  自媒体全流程自动化工具集：集成 AI 选题、智能写作、自动配图（DALL-E/Gemini/通义万象）、多平台发布（微信/CSDN/掘金/小红书）及运营数据分析，实现一键式高效运营闭合回路。 · GitHub",
+   "url": "https://github.com/LDJ-creat/MediaManager",
+   "snippet": "## README.md"
+  },
+  {
+   "title": "Creator OS｜微信公众号 AI 内容运营工作台：选题、写作、配图、排版与发布",
+   "url": "https://creatoros.com.cn/",
+   "snippet": "CREATOR OS · 内容运营工场"
+  },
+  {
+   "title": "自媒体内容工作台全链路指南 · 阿東的AI手记",
+   "url": "https://antonailog.com/more/self-media-workbench",
+   "snippet": "按这条单一标准，全部 56 个工具可以清晰收口为 **5 组** ：先看端到端串起多环节的「全流程工作台」，再顺着一条内容从头到尾的顺序，依次列出四个专攻单段的工具组——「情报与账号诊断 → 写稿与内容生成 → 排版出图与预检 → 排期与多平台发布」。"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/tangchengjiao/jianzhou-media-workbench",
+   "status": 200,
+   "text": "GitHub - tangchengjiao/jianzhou-media-workbench: 见舟自媒体运营工作台：本地优先的 AI 内容创作、视觉制作、渠道运营与数据复盘工具。 · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} tangchengjiao jianzhou-media-workbench Repository navigation Code Issues 2 ( 2 ) Pull requests Actions Projects Security and quality Insights More items jianzhou-media-workbench Public Notifications You must be signed in to change notification settings Fork 94 ( 94 ) Star 334 ( 334 ) You must be signed in to star a repository About 见舟自媒体运营工作台：本地优先的 AI 内容创作、视觉制作、渠道运营与数据复盘工具。 Resources Readme Apache-2.0 license Activity Stars 334 stars Watchers 3 watching Forks 94 forks Report repository master Branches Tags Go to file Code Open more actions menu Latest commit History 15 Commits 15 Commits Folders and files Name Name Last commit message Last commit date .github/ workflows .github/ workflows app app data data docs docs frontend frontend packaging packaging scripts scripts tests tests .gitattributes .gitattributes .gitignore .gitignore LICENSE LICENSE NOTICE NOTICE README.md README.md THIRD_PARTY_NOTICES.md THIRD_PARTY_NOTICES.md app.py app.py design-qa.md design-qa.md requirements.lock.txt requirements.lock.txt requirements.txt requirements.txt 见舟工作台-新手教程包.zip 见舟工作台-新手教程包.zip 运行当前开发版.cmd 运行当前开发版.cmd View all files Re"
+  },
+  {
+   "url": "https://aistacknav.com/ai-content-pipeline-for-creators/",
+   "status": 0,
+   "text": ""
+  }
+ ]
+}

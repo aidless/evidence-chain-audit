@@ -1,0 +1,25 @@
+{
+ "id": "B4062",
+ "query": "该工作提出 Attention Routing Kernels（Ark）：由学到的路由器按 token 决定条目进入 KV 缓存（走 softmax/指数核）还是压缩进循环状态（走线性核）。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D027",
+   "url": "https://goombalab.github.io/blog/2026/ark-part1",
+   "score": 192.693,
+   "excerpt": "Ark Part-1: Not Every Token Deserves Softmax | Goomba Lab Goomba Lab Toggle navigation people blog repositories Ark Part-1: Not Every Token Deserves Softmax Contents How Much Attention Do We Need? Two Kernels, Two Memories The exponential kernel needs a KV cache The linear kernel folds into a state One shared notion of position Attention Routing Kernels One router, two memories Routing splits the attention matrix in two The Ark Block Teaching the Router What Comes Next Paper (arXiv) · Code (GitHub) Ark Series — Part 1: Not Every Token Deserves Softmax | Part 2: Results → | Part 3: Kernels and Systems → 🚢 An ark can’t carry everything through the flood, so it has to choose what comes aboard. A language model reading a long context faces its own flood of tokens: caching every one makes memory grow with the context, while compressing all of them into a fixed-size state blurs the details it may later need to recall. Attention Routing Kernels (Ark) take the ark’s approach. Ark is a new attention layer that decides, token by token, what to retain exactly in a KV cache and what to compress into a recurrent state. Across 400M–2B parameters it is competitive with Transformers and hybrid models while storing a fraction of their memory, and it decodes 3.8× faster than FlashAttention-4 from a 64K-token prompt (2B models, batch 8, 256 generated tokens, one H100). How Much Attention Do We Ne"
+  },
+  {
+   "doc_id": "D026",
+   "url": "https://arxiv.org/html/2612.06276v1",
+   "score": 188.988,
+   "excerpt": "Not Every Token Deserves Softmax Skip to main content Report GitHub Issue × Title: Content selection saved. Describe the issue below: Description: Submit without GitHub Submit in GitHub Why HTML? Report Issue Back to Abstract Download PDF Contents Reading mode Colour theme Abstract 1 Introduction Contributions. 2 Background 2.1 Causal Attention Heads and KV groups. Temporal Decay. 2.2 Computing Causal Attention Softmax attention. Linear attention. 3 Attention Routing Kernels (Ark) 3.1 Token-Level Routing 3.2 Router Training Objective 3.3 Block Design Branch-specific query and key adapters. Per-branch query–key normalization. 4 Efficient Computation of Ark 4.1 Exponential Branch: Packed Attention 4.2 Linear Branch: Log-Space Chunkwise Recurrence 1. Local attention and chunk summaries. 2. State scan. 3. Query readout. 4.3 Merging the Branches 4.4 Decoding 4.5 Cost and Memory Prefill and training work. Decode memory accesses. 5 Empirical Validation Setup. Table conventions. 5.1 Quality–Memory Trade-off Recall across scales ( ). Synthetic long-context tasks ( and ). Document QA ( ). Language modeling ( ). Learned routing vs. inference-time eviction ( ). 5.2 Throughput Comparison 6 Design Ablations Linear feature map ( ). Projections, normalization, and convolution ( ). Positional information ( ). Sampled-query supervision ( ). Learned vs. content-agnostic routing ( ). 7 How Ark Use"
+  },
+  {
+   "doc_id": "D028",
+   "url": "https://www.zhongzhuzhou.org/blog/2026-12-13-ark-technical-review-en/",
+   "score": 168.445,
+   "excerpt": "emory . A conventional Transformer keeps a key and value for every token in every attention layer. A recurrent model merges history into a bounded state. A layerwise hybrid chooses between these mechanisms at a coarse architectural level. Ark makes that choice separately for one token, in one KV group, in one layer. A token can therefore remain explicit in one part of the network while entering a recurrent summary elsewhere. The important distinction is between writing and reading. The router decides the destination when the key is created, before future queries arrive. Every later query reads both memories; it does not route itself to only one expert or perform a fresh top-k search over all past tokens. Entries sent to recurrence are still represented, but their individual key–value pairs cannot subsequently be recovered exactly. This is a learned architecture trained from scratch, rather than a drop-in eviction policy for an arbitrary pretrained checkpoint. Three details make the proposal more than a binary cache selector. First, the two kernels share temporal decay and a common denominator. Second, a detached full-softmax teacher trains the router while the language-modeling objective trains the backbone under hard routing. Third, the computation preserves original time after packing and carries normalized means with log-masses for stable recurrence. The paper’s system algor"
+  }
+ ]
+}

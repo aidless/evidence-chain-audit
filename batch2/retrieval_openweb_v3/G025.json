@@ -1,0 +1,51 @@
+{
+ "id": "G025",
+ "query": "该 Skill 能对比不同供电方案。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T17:57:21+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Electricity Supplier Plan Picker - AI Tool | Skills IL",
+   "url": "https://dev.agentskills.co.il/en/skills/tax-and-finance/electricity-supplier-plan-picker",
+   "snippet": "[Home](https://dev.agentskills.co.il/en) [skills](https://dev.agentskills.co.il/en/skills) [Tax & Finance](https://dev.agentskills.co.il/en/categories/tax-and-finance) Electricity Supplier Plan Picker"
+  },
+  {
+   "title": "GitHub - acnewkirk/AI-Datacenter-Microgrid-Analysis: Open-source datacenter power systems analysis tool · GitHub",
+   "url": "https://github.com/acnewkirk/AI-Datacenter-Microgrid-Analysis",
+   "snippet": "## README.md"
+  },
+  {
+   "title": "GitHub - Jayzilva/helionyx: Open-source hybrid renewable energy sizing for AI assistants (MCP server, CLI, Claude skill) · GitHub",
+   "url": "https://github.com/Jayzilva/helionyx",
+   "snippet": "# Helionyx"
+  },
+  {
+   "title": "energy-skills/skills/tariff-bill-optimization/SKILL.md at main · Weisg1999/energy-skills · GitHub",
+   "url": "https://github.com/Weisg1999/energy-skills/blob/main/skills/tariff-bill-optimization/SKILL.md",
+   "snippet": "## 1. 归属与边界"
+  },
+  {
+   "title": "GitHub - ronitspatil/texergy-ai: Making the electricity plan search simpler for Texans. · GitHub",
+   "url": "https://github.com/ronitspatil/texergy-ai",
+   "snippet": "## README.md"
+  },
+  {
+   "title": "全球头部AIDC供电架构全景解析2.0-电子工程专辑",
+   "url": "https://www.eet-china.com/mp/a536088.html",
+   "snippet": "图片来源：SysPro / PCIM2026现场拍摄"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://dev.agentskills.co.il/en/skills/tax-and-finance/electricity-supplier-plan-picker",
+   "status": 200,
+   "text": "Electricity Supplier Plan Picker - AI Tool | Skills IL Skip to content skills -il Skills All Skills Get Started Skill Generator Add a Skill Bundles Tools LLM ranking New Courses Design MCP Stats Guides About Contact עב EN Changelog GitHub Sign in Home skills Tax & Finance Electricity Supplier Plan Picker Electricity Supplier Plan Picker Verified 97 /100 Save to my list Before deciding whether to install, talk to the skill An estimate only. Runs every Israeli household electricity-supplier plan (Super Power, Cellcom, Partner, Bezeq, HOT, Amisragas, Pazgas) on your own 15-minute consumption file from the IEC personal area and ranks them by estimated annual saving in shekels, including whether IEC's voluntary time-of-use tariff would beat them. It checks the file (missing days, duplicates, daylight saving, solar feed-in), shows how much of your use falls inside each plan's discount hours and which hours drive it, gives a monthly breakdown and explains how to switch. Use when you want to know which supplier or plan (night, day, flat discount) actually saves your home the most. Why it matters: the headline percentage is not the saving, and only your own usage shows what pays. An estimate on past usage, not a promise. Not for water, cellular or arnona comparisons (use israeli-utility-rates-comparator), solar ROI, or business tariffs. Legal notice The ranking is an estimate based on your past consumption and the plan terms published on the update date, not a guarantee of savings. Supplier terms change; check the current terms on the supplier's site before switching. Use is subject to the site's Terms of Use. Trust score 97/100 (Verified) · 5 GitHub contributors · MIT license The Problem Seven brands sell electricity to Israeli homes with about twenty plans: a flat discount at every hour, or a bigger discount inside a time window, often only Sunday to Thursday. IEC also offers a voluntary time-of-use tariff with cheap and expensive hours. The headline percentage is not the saving. A 21% night plan is worth less than a 6.5% flat plan for a home that uses little at night, and only the household's own 15-minute meter data shows which one wins. This skill runs every current plan on that data and returns a ranked, explained estimate in shekels. skills-il Tax & Finance Share | 0 installs 182 views 0 Write a Review 1.0.3 MIT GitHub Report an issue 0 installs 182 views 0 Write a Review Updated : December 17, 2026 | Tags : electricity power-supplier smart-meter savings night-plan iec How to use this skill Not sure how? Read the guide Claude Desktop Claude.ai ChatGPT Manus Gemini Grok Download ZIP 1 . Click \"Download ZIP\" to download the skill files. 2 . Open Claude Desktop and go to Customize > Skills. 3 . Click \"+\" and select \"Upload a skill\", then upload the ZIP file. 4 . Start a new conversation. The skill will activate automatically when relevant. A new version released? How to update your installed skill Developers? Install via command line (CLI) Claude Code"
+  },
+  {
+   "url": "https://github.com/acnewkirk/AI-Datacenter-Microgrid-Analysis",
+   "status": 200,
+   "text": "GitHub - acnewkirk/AI-Datacenter-Microgrid-Analysis: Open-source datacenter power systems analysis tool · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} acnewkirk AI-Datacenter-Microgrid-Analysis Repository navigation Code Issues Pull requests Actions Projects Security and quality Insights More items AI-Datacenter-Microgrid-Analysis Public Notifications You must be signed in to change notification settings Fork 0 ( 0 ) Star 2 ( 2 ) You must be signed in to star a repository About Open-source datacenter power systems analysis tool Resources Readme MIT license Cite this repository Activity Stars 2 stars Watchers 0 watching Forks 0 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 34 Commits 34 Commits Folders and files Name Name Last commit message Last commit date notebooks notebooks output_tables output_tables proxy_training proxy_training src src tests tests .gitattributes .gitattributes .gitignore .gitignore .zenodo.json .zenodo.json CITATION.cff CITATION.cff LICENSE LICENSE README.md README.md requirements-figures.txt requirements-figures.txt requirements.txt requirements.txt View all files Repository files navigation README MIT license More items AI Datacenter Microgrids Analysis Tool Comparing "
+  }
+ ]
+}

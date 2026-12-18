@@ -1,0 +1,25 @@
+{
+ "id": "G004",
+ "query": "该仓库在 GitHub Python 周榜排第 18。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D006",
+   "url": "https://github.com/hminhphi/kicad-pcb-workflow",
+   "score": 27.185,
+   "excerpt": "rules, placement JSON checked against the real courtyards, applying it, pictures pcb-routing \"self-wiring\": power pours, hand-planned routes, Freerouting with keep-outs, an A* grid router, GND ties and stitching, fixes as JSON pcb-verify ERC, netlist, DRC, parity, GND connectivity, power audits, and how to read each one pcb-current-check DC current flow in the power copper: voltage drop, loss, A/mm hot spots (the same skill as the kicad-power repo) pcb-fab-export DRC-gated Gerbers and drill files, BOM to buy, full BOM, position file, stackup, order notes The skills follow the Agent Skills format, so they work in Claude Code, OpenAI Codex, OpenCode and Google Antigravity. The scripts live in skills/pcb-design-workflow/scripts/ and the other skills refer to that folder. Install all the skills together , as install.py does. Requirements KiCad with its Python ( pcbnew ). Tested on 10.0.8 / Windows 11; KiCad 9 is the server's minimum. Node.js 18+ . The scripts need no npm packages. PyMuPDF and numpy in KiCad's Python, for the current check and the pictures: \"<KiCad python>\" -m pip install pymupdf numpy . The KiCad MCP server : clone it, then run npm install && npm run build . Registering it in each agent is covered in skills/kicad-mcp/SKILL.md . Optional: Java, for Freerouting (the MCP server's autoroute downloads the jar). Install git clone https://github.com/hminhphi/kicad-pcb-wor"
+  },
+  {
+   "doc_id": "D026",
+   "url": "https://gittrend.io/repo/yisubox/gamge",
+   "score": 26.218,
+   "excerpt": "yisubox/gamge — GitHub Star History & Stats | GitTrend Built something? Get a paid video reel about it on Instagram, YouTube and more. Promote your project → GitTrend Explore News Developers Topics Languages Best Rising Hidden Gems Insights ⌘K Promote your project Home / Curated List / yisubox/gamge Sponsored by Domain Tracker LinkPls - Instagram DM Automation yisubox / gamge 黄油网址整理 Curated List View on GitHub 2.9k Stars 171 Forks 1 Issues #22,512 Global rank 112 Days trending Overview Badges Star History Image Embed Share Stars on GitHub Momentum +1.0k stars · last 30 days 34 per day +188 best day · Dec 3 #22,512 across all languages Daily stars · last 30 days Nov 18 Dec 2 Dec 17 7 days + 445 64 a day · + 21 forks 30 days + 1.0k 34 a day · + 62 forks 90 days + 2.0k 23 a day · + 123 forks gamge gained 1.0k stars in the last 30 days, about 34 a day , and now has 2.9k . It is about 2 years old and has averaged roughly 1.6k stars a year. It ranks # 22,512 by stars across all repositories on GitTrend. It crossed 1.0k stars on Oct 12, 2026 and crossed 2.5k stars on Dec 13, 2026 . GitTrend daily lists Trending Record Trending today 112 days on trending #77 best · Dec 3, 2026 Jun 6, 2026 first appearance Today on the list today gamge has appeared on GitTrend's daily trending lists on 112 days since Jun 6, 2026, peaking at #77 on Dec 3, 2026. It is on the list today (exploding). Last 3"
+  },
+  {
+   "doc_id": "D037",
+   "url": "https://github.com/OLDCIRCLE/GEO-SLEUTH",
+   "score": 25.25,
+   "excerpt": "stomize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} Oldcircle geo-sleuth Repository navigation Code Issues 7 ( 7 ) Pull requests 18 ( 18 ) Actions Projects Security and quality Insights More items geo-sleuth Publ"
+  }
+ ]
+}

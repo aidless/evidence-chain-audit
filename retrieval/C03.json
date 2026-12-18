@@ -1,0 +1,25 @@
+{
+ "id": "C03",
+ "query": "木马自带 26 条核心指令和 256 个寄存器，故意用大量全零字节拉低信息熵，全程不申请可执行内存。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D007",
+   "url": "https://github.com/zju3dv/SADL/pull/9",
+   "score": 31.404,
+   "excerpt": "817:fix/collapse-reference-batch-shape ShayChen817/SADL:fix/collapse-reference-batch-shape Copy head branch name Conversation Commits 1 ( 1 ) Checks Files changed Open Recompute the SADL collapse reference D(0) when the batch shape changes # 9 ShayChen817 wants to merge 1 commit into zju3dv:main zju3dv/SADL:main from ShayChen817:fix/collapse-reference-batch-shape ShayChen817/SADL:fix/collapse-reference-batch-shape Copy head branch name Conversation ShayChen817 commented Dec 15, 2026 Copy link Copy Markdown Summary CanonicalCapacityMatching._collapse_reference() caches D(0) from its first call and reuses it for every later input shape. With SIGReg, D(0) grows linearly with the batch size, so a call with a different batch size computes the demand q_reg = 1 - D(z)/D(0) against the wrong reference. Where it matters MixedModel._regularize_group() (the released 4-GPU path) already resets the cache when the logical batch shape changes, so released training runs and checkpoints are not affected . Standalone use is affected: the Lightning trainer ( single_baseline.joint_regularizer ), whose validation loader uses drop_last=False , and any training loop that adds SADL as a drop-in regularizer with a varying batch size. Reproduction (CPU) SIGReg(knots=17) on zeros, T=8 , D=192 : batch D(0) 256 102.92 64 25.73 16 6.43 One module called with B=256 , then with B=16 (example batch): current ("
+  },
+  {
+   "doc_id": "D023",
+   "url": "https://www.leiphone.com/category/academic/BXjWOUI66AzwatGz.html",
+   "score": 27.124,
+   "excerpt": " 数智化 零售数智化 金融数智化 工业数智化 医疗数智化 城市数智化 金融科技 科技巨头 银行AI 金融云 风控与安全 未来医疗 --> 医疗科技 医疗AI 投融资 医疗器械 互联网医疗 生物医药 健康险 芯片 材料设备 芯片设计 晶圆代工 封装测试 --> 政企安全 智慧城市 智慧安防 智慧教育 智慧交通 智慧社区 智慧零售 智慧政务 智慧地产 行业云 工业互联网 工业软件 工业安全 5G工业互联网 工业转型实践 AIoT 物联网 智能硬件 机器人 智能家居 此为临时链接，仅用于文章预览，将在 时失效 人工智能学术 正文 发私信给 张岂萍 发送 0 OpenAI Skydive 引爆具身圈，VLA、WAM 要完？ 本文作者： 张岂萍 2026-12-17 11:14 --> --> 0条评论 --> 导语：顶会论文收官之夜交流会报名中，欢迎扫码报名。 顶会论文收官之夜交流会报名中，欢迎扫码报名。 实时多模态交互、零样本机器人操作和通用模型驱动，正在为具身智能带来新的技术思路。 作者丨张岂萍 “今天看这个Skydive很兴奋呀，有了real-time CUA，real-time RUA还会远吗？” “Skydive is a robot foundation model！” “RUA这回是真的solve了。灵巧手都解决了。” “作为robotics专业的学生，看到Skydive的发布，感觉这是最好的时代，也是最坏的时代。” 12月14日，OpenAI发布Skydive，将ChatGPT的电脑操作能力带入 实 时交互 阶段。 短短两天，国内外开发者已经尝试将Skydive接入双臂机器人、人形机器人和仿真机械臂，测试抓取、放置等操作任务。 这让一条此前主要出现在研究和开发者社区中的技术路线受到更多关注： Robot Use Agent（RUA，机器人操作智能体） 。 让通用大模型像操作电脑一样调用机器人能力，能否成为具身智能开发的新路径？ 围绕实时交互、机器人操作能力，以及RUA与VLA、WAM之间的路线竞争，开发者展开了新一轮讨论。 01 响应速度最高提升26倍， Skydive实现实时多模态交互 Skydive最明显的变化，是让 AI操作电脑从一轮轮等待，变成了持续交互 。 过去，Computer Use Agent（CUA，电脑操作智能体）主要依靠截图完成操作。模型先获取屏幕截图，识别界面，再执行点击或输入。操作完成后，还要重新截图，判断下一步怎么做。每一步都需要等待模型处理，任务一复杂，整个过程就会变慢。 Skydive改变了这套流程。它将电脑桌面的视频流持续传给模型，语音也以实时 音频Token的形式输入。模型可以同时接收画面和语音信息，在观察屏幕变化的同时执行操作。这种交互方式具有全双工（Full Duplex）的特点，即 信息输入与操作输出可以重叠进行 。 例如，用户可以让Skydive使用Photoshop制作海报。它能够根据指令操作软件，还可以通过屏幕绘图和标注，指出具体的功能位置。用户也可以在操作过程中随时补充新的要求。 性能方面，相较于原有ChatGPT Computer Use的Fast模式，Skydive在 Default模式下的响应速度提升17倍，在Fastest模式下提升26倍。 据OpenAI研究团队成员Hanson Wa"
+  },
+  {
+   "doc_id": "D047",
+   "url": "https://developers.weixin.qq.com/minigame/introduction/commercialization/guide/virtual-payment.html",
+   "score": 19.426,
+   "excerpt": "虚拟支付激励政策 - 微信开放文档 / 小游戏-介绍-游戏运营指南 / 商业能力 / 商业政策 小游戏 小程序 小游戏 公众号 服务号 开放平台 微信小店 视频号 智能对话 腾讯小微 教育平台 介绍 开发 设计 运营 数据 社区 学堂 小游戏 小游戏指引 游戏运营指南 更新日志 游戏运营指南 商业能力 商业政策 激励政策概要 虚拟支付激励政策 广告变现激励政策 视频号激励政策 PC 激励政策 虚拟支付 小游戏支付能力发货规范 虚拟支付进件 虚拟支付技术篇 【基础】游戏币能力 【基础】道具直购能力 充值中心 微信小游戏官方商城 广告变现 广告开通 广告变现组件 激励视频广告 banner广告 插屏广告 原生模板广告 微信小游戏畅玩权益 广告数据接口 外部应用投放分析 社交能力接入指南 文档指引 能力介绍 获取用户信息 转发分享 关系链 关系链互动提醒 聊天工具 擂台赛组件 排行榜 推荐组件 社交组件 游戏圈 社交玩法示例 朋友互动 组队邀请 给好友送道具 好友排行 在玩朋友 群互动 群任务 群擂台 群抽奖 游戏公会 特色能力接入指南 优质代言人激励（试运行） 社交红包拉新能力介绍 WeCare公益计划 小游戏CPS推荐组件 现金发放能力 智能内容运营能力介绍 平台邀请有礼组件能力介绍 优秀游戏案例 开发者优秀案例分享 畅销榜游戏 小游戏指引 小游戏文档指引 小游戏接入指南 接入指南 IAP游戏指引 IAA游戏指引 注册账号 名称/简介/头像 类目设置 微信认证 适龄提示设置指引 版本审核 资质审核-IAP 资质审核-IAA 中宣部实名认证 小游戏备案 小程序备案 隐私合规开发指南 公众号关联 扫普通链接二维码打开小程序 MP端用户权限管理 常见问题 游戏运营指南 商业能力 商业政策 激励政策概要 虚拟支付激励政策 广告变现激励政策 视频号激励政策 PC 激励政策 虚拟支付 小游戏支付能力发货规范 虚拟支付进件 虚拟支付技术篇 【基础】游戏币能力 【基础】道具直购能力 充值中心 微信小游戏官方商城 广告变现 广告开通 广告变现组件 激励视频广告 banner广告 插屏广告 原生模板广告 微信小游戏畅玩权益 广告数据接口 外部应用投放分析 社交能力接入指南 文档指引 能力介绍 获取用户信息 转发分享 关系链 关系链互动提醒 聊天工具 擂台赛组件 排行榜 推荐组件 社交组件 游戏圈 社交玩法示例 朋友互动 组队邀请 给好友送道具 好友排行 在玩朋友 群互动 群任务 群擂台 群抽奖 游戏公会 特色能力接入指南 优质代言人激励（试运行） 社交红包拉新能力介绍 WeCare公益计划 小游戏CPS推荐组件 现金发放能力 智能内容运营能力介绍 平台邀请有礼组件能力介绍 优秀游戏案例 开发者优秀案例分享 畅销榜游戏 更新日志 商业能力 / 商业政策 / 虚拟支付激励政策 虚拟支付激励政策 复制给 LLM 查看 Markdown 最后一次编辑于 2026-11-05 （安卓鸿蒙PC端） 为持续鼓励开发者更好的内容创作及优质内容发展，微信小游戏升级26年<首发新游激励金>。升级内容如下： ① 首发新游阶段二激励开放每月结算申领，无需累计5kw再一次性结算\u0005 ② 自2026年9月22日起，首发新游激励金（阶段一和阶段二）仅支持转给当前小游戏的广告主账户投放使用 能力详情可前往"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "B4066",
+ "query": "论文自报：在 400M–2B 参数规模上，Ark 与 Transformer 及混合模型的质量相当，同时比 Transformer 少约 90% 存储；64K 上下文下 2B 模型解码比 FlashAttention-4 快 3.8 倍。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D026",
+   "url": "https://arxiv.org/html/2612.06276v1",
+   "score": 205.794,
+   "excerpt": "wing memory linearly with length; the latter uses a linear kernel, which factorizes so that the past compresses into a fixed-size recurrent state, at the cost of limited recall. In both cases the kernel is fixed, so neither adapts computation or memory to the input. We introduce Attention Routing Kernels (Ark) , an architecture that chooses the kernel separately for each token, in every layer and KV group. A learned router sends each token to exactly one of two memories: tokens that need the exponential kernel stay in a KV cache, and the rest are folded into a fixed-size recurrent state. Every query reads both memories. The routing split governs cost: training combines a linear-time recurrent pass with pairwise attention over retained keys, while inference carries a fixed-size recurrent state plus the retained entries in the KV cache. Across 400M–2B parameters, Ark is competitive with Transformers and with hybrids that interleave softmax- and linear-attention layers, while storing about 90% and 25–53% less memory, respectively. Ark’s smaller memory thus speeds up long-context decoding: at 64K, the 2B model is 1.8 × 1.8\\times faster than a GLA hybrid and 3.8 × 3.8\\times faster than FlashAttention-4. Code is available at https://github.com/goombalab/ark . 1 Introduction Autoregressive language models differ in how the current token reads past context, and that choice is set by th"
+  },
+  {
+   "doc_id": "D027",
+   "url": "https://goombalab.github.io/blog/2026/ark-part1",
+   "score": 157.331,
+   "excerpt": "Ark Part-1: Not Every Token Deserves Softmax | Goomba Lab Goomba Lab Toggle navigation people blog repositories Ark Part-1: Not Every Token Deserves Softmax Contents How Much Attention Do We Need? Two Kernels, Two Memories The exponential kernel needs a KV cache The linear kernel folds into a state One shared notion of position Attention Routing Kernels One router, two memories Routing splits the attention matrix in two The Ark Block Teaching the Router What Comes Next Paper (arXiv) · Code (GitHub) Ark Series — Part 1: Not Every Token Deserves Softmax | Part 2: Results → | Part 3: Kernels and Systems → 🚢 An ark can’t carry everything through the flood, so it has to choose what comes aboard. A language model reading a long context faces its own flood of tokens: caching every one makes memory grow with the context, while compressing all of them into a fixed-size state blurs the details it may later need to recall. Attention Routing Kernels (Ark) take the ark’s approach. Ark is a new attention layer that decides, token by token, what to retain exactly in a KV cache and what to compress into a recurrent state. Across 400M–2B parameters it is competitive with Transformers and hybrid models while storing a fraction of their memory, and it decodes 3.8× faster than FlashAttention-4 from a 64K-token prompt (2B models, batch 8, 256 generated tokens, one H100). How Much Attention Do We Ne"
+  },
+  {
+   "doc_id": "D028",
+   "url": "https://www.zhongzhuzhou.org/blog/2026-12-13-ark-technical-review-en/",
+   "score": 116.585,
+   "excerpt": "Ark: Choosing Which Tokens Deserve Softmax — Technical Review | Zhongzhu (Charlie) Zhou Zhongzhu (Charlie) Zhou Home Research Publication Experience Recent News Blog CV ↗ ☰ Outline On this page Zhongzhu (Charlie) Zhou Keep Follow me on X ↗ 478 Posts 27 Tags Main Tags © 2019 - 2026 Zhongzhu Zhou December 13, 2026 EN #Attention & MLA #KV Cache #Transformer Ark: Choosing Which Tokens Deserve Softmax — Technical Review Review date: 2026-12-13 Author: Zhongzhu Zhou Paper reviewed: Not Every Token Deserves Softmax Paper authors: Aviv Bick, Arshia Afzal, Roger Waleffe, Aakash Lahoti, Mostofa Patwary, Mohammad Shoeybi, Bryan Catanzaro, Eric P. Xing, Albert Gu arXiv: 2612.06276v1 Version and date: v1, 2026-12-03 1. What I take from this paper I read Ark as an attempt to learn the unit of explicit memory . A conventional Transformer keeps a key and value for every token in every attention layer. A recurrent model merges history into a bounded state. A layerwise hybrid chooses between these mechanisms at a coarse architectural level. Ark makes that choice separately for one token, in one KV group, in one layer. A token can therefore remain explicit in one part of the network while entering a recurrent summary elsewhere. The important distinction is between writing and reading. The router decides the destination when the key is created, before future queries arrive. Every later query reads"
+  }
+ ]
+}

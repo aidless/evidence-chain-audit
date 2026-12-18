@@ -1,0 +1,51 @@
+{
+ "id": "B4003",
+ "query": "2026 年的损失超过 2023、2024 和 2025 三年损失之和。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-18T09:30:50+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "CertiK:2026年加密盗窃损失创纪录达96亿美元 - COINOTAG",
+   "url": "https://cn.coinotag.com/certik-2026-crypto-theft-losses-9-6-billion-5",
+   "snippet": "3. CertiK:2026年加密盗窃损失达96亿美元,同比激增149%"
+  },
+  {
+   "title": "2026 年加密黑客损失创纪录 96 亿美元：CertiK 年报的算术与口径",
+   "url": "https://0xzx.com/post/pst_19af699771836e8d",
+   "snippet": "# 2026 年加密黑客损失创纪录 96 亿美元：CertiK 年报的算术与口径"
+  },
+  {
+   "title": "Office of the State Comptroller Annual Loss Report — Fiscal Year 2025-26",
+   "url": "https://osc.ct.gov/wp-content/uploads/2026/12/OSC-2026-Loss-Report-FINAL.pdf",
+   "snippet": "# **OFFICE STATE COMPTROLLER** of the"
+  },
+  {
+   "title": "China's natural disaster losses hit $30 billion in first nine months of 2026 | Reuters",
+   "url": "https://www.reuters.com/business/environment/china-reports-30-billion-natural-disaster-losses-first-9-months-2026-10-22",
+   "snippet": "# China's natural disaster losses hit $30 billion in first nine months of 2026"
+  },
+  {
+   "title": "Chainalysis puts combined recorded crypto theft losses above $10 billion in 2026 | BitsDay",
+   "url": "https://bitsday.com/en/trm-labs-crypto-hacks-near-nine-billion-december-2026/",
+   "snippet": "# Chainalysis puts combined recorded crypto theft losses above $10 billion in 2026"
+  },
+  {
+   "title": "TRM Labs puts 2026 crypto theft near $9 billion through December 7 | BitsDay",
+   "url": "https://bitsday.com/trm-labs-crypto-hacks-near-nine-billion-december-2026/",
+   "snippet": "## CertiK’s annual report puts gross losses at $9.62 billion through December 14"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://cn.coinotag.com/certik-2026-crypto-theft-losses-9-6-billion-5",
+   "status": 200,
+   "text": ":root{--font-fallback:-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif}html{font-family:var(--font-inter), var(--font-fallback)}*,:before,:after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:#3b82f680;--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:#3b82f680;--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }*,:before,:after{box-sizing:border-box;border:0 solid #e5e7eb}:before,:after{--tw-content:\"\"}html,:host{-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;line-height:1.5;font-family:var(--font-inter), ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{line-height:inherit;margin:0}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-s"
+  },
+  {
+   "url": "https://0xzx.com/post/pst_19af699771836e8d",
+   "status": 200,
+   "text": "2026 年加密黑客损失创纪录 96 亿美元 · 0x资讯 跳到主要内容 0x资讯 首页 博客 深度 2026 年加密黑客损失创纪录 96 亿美元：CertiK 年报的算术与口径 简 2026 年加密黑客损失创纪录 96 亿美元：CertiK 年报的算术与口径 深度 0x Research · 2026年12月15日 16:18 登录后可速读这篇文章。 复制链接 分享 CertiK Hack3D 2026 年报记录全年 850 起事件、96.2 亿美元被盗，10 月币安被盗案独占三分之二。本文对齐各家口径、算出剔除币安后的真实趋势，并给出持币者可执行的应对。 核心要点 2026 年 1 月 1 日至 12 月 14 日，加密行业的盗窃、漏洞利用与诈骗共造成创纪录的 96.2 亿美元损失，事件数 850 起，数据来自 CertiK 年度 Hack3D 报告 （官网页面标注日期为 12 月 15 日）。 10 月 29 日，攻击者从币安热钱包转走资金，横跨十条公链。 这次盗窃记录为 6,388,972,197 美元，是加密史上最大单笔盗窃，占 2026 年全部损失的 66.4%。 Decrypt 对 CertiK 分析师 Jonathan Riss 的访谈 说得很直白：\"The biggest change in 2026 has been speed and scale. 2026 年 1 月 1 日至 12 月 14 日，加密行业的盗窃、漏洞利用与诈骗共造成创纪录的 96.2 亿美元损失，事件数 850 起，数据来自 CertiK 年度 Hack3D 报告 （官网页面标注日期为 12 月 15 日）。其中约三分之二来自单一事件：10 月 29 日的 币安 热钱包被盗案，记录金额 63.9 亿美元。这个数字是真的，但拿它来做决策是个错误——真正有用的读法，是把这个超级劫案剔出去，看剩下 849 起事件揭示的加密风险究竟在哪里。本文把 CertiK 报告、其新闻通稿和各家报道引用的数字互相口径对齐（差异值得搞清楚），算出剔除币安后的真实趋势，最后落到持币者能做什么。 一次被盗，占掉全年的三分之二 10 月 29 日，攻击者从币安热钱包转走资金，横跨十条公链。大部分资金在约 20 分钟内流出。CertiK 报告转述的币安初步调查称，这是一场持续数月的行动，起点在软件供应链、员工设备和内部 AI 工具，最终抵达交易所的交易签名基础设施——那些合法签出提款的系统。 这次盗窃记录为 6,388,972,197 美元，是加密史上最大单笔盗窃，占 2026 年全部损失的 66.4%。美国联邦调查局将攻击归因于朝鲜的 TraderTraitor 组织；平壤方面否认参与。币安暂停提现，称 10 月 31 日前已补足受影响代币资产的 98%，11 月 1 日起分阶段恢复提现，到 11 月 3 日与行业伙伴共同冻结或拦截约 28.5 亿美元。交易所承诺全额承担客户损失。 这起事件里有一个细节，塑造了全年其余的数字。 Decrypt 对 CertiK 分析师 Jonathan Riss 的访谈 说得很直白：\"The biggest change in 2026 has been speed and scale. In the Binance case, funds were moved across thousands of wallets, more than a dozen blockchains and dozens of services within a very short time, using highly automated processes.\" 被问到 AI 辅助洗钱时，Riss 措辞谨慎：\"The use of AI is possible, but it remains difficult to prove, and the on- chain evidence so far mostly points to conventional automation.\" 剔掉币安，这一年照样更糟 遇到一次性的超级事件，直觉反应是把纪录归为偶然。CertiK 用自己调整后的口径提前回应了这一点：剔除各自年度的最大单笔事件（2026 年是币安，2025 年是 Bybit 被盗案），损失仍上涨 33.9%，从 24.1 亿美元升到 32.3 亿美元。对比区间是 1 月 1 日到 12 月 14 日，即 2026 年的数字覆盖 348 天，而 2025 年是完整 365 天——这个注脚， Cointelegraph 的报道 等各家的整数标题都容易略过。按这两个剔除口径的数字自己算：2026 年约每天被偷 930 万美元（32.3 亿美元 ÷ 348 天），2025 年约每天 660 万美元（24.1 亿美元 ÷ 365 天）——底层的失窃速度恶化了约 40%，比标题上的 33.9% 更陡。 报告的季度走势支持同一判断。Q1 为 6.012 亿美元、185 起；Q2 环比涨 36.8% 至 8.223 亿美元；Q3 再涨 55.7% 至 12.8 亿美元；Q4 到 12 月 14 日达 69.1 亿美元，其中币安一家占 92.4%。即便剔除币安，下半年也比上半年更重：7 月 1 日起为 18.0 亿美元、442 起，上半年为 14.2 亿美元、407 起。大案同样主导整个盘子——前十（不含钓鱼）占总损失的 85.1%，仅 10 月一个月就占 66.1 亿美元、全年的 68.7%。 看平均数时，这个分布很要命。单事件平均损失 1,131 万美元（剔除币安为 380 万美元），但各月中位数事件的损失在 56,862 美元到 304,500 美元之间。2026 年典型的黑客事件是六位数级别。钱几乎全在长尾里。 钱到底是从哪里出去的 按攻击类别看，截至 12 月 14 日的数字是这样的： 漏洞利用 ——77.6 亿美元、521 起，最烧钱也最频繁的路径，占损失的 80.7%。剔除各自年度最大单笔后，这一类仍翻了一倍多：从 6.532 亿美元升至 13.7 亿美元。 钱包与私钥泄露 ——9.818 亿美元、142 起，2025 年为 77 起。即便私钥没泄露，钱包也可能执行未授权提款，因为控制了内部服务或审批流的攻击者，可以让签名系统对伪造请求照签不误。 钓鱼 ——4.073 亿美元、125 起，损失降 46.3%、事件数降 57.5%。1 月的一起盗窃就占了全年钓鱼损失的 69.9%。 按链看， 以太坊 数字最高：352 起、46.9 亿美元，其次为 BNB Smart Chain 的 230 起。报告还有一条安静的结构性主线，就是 CertiK 所说的\"未授权转账上的有效签名\"——在多起交易所与银行被盗案中，攻击者用合法凭据、合法签名系统，签出了没人想要的转账。报告指出，一个有效签名本身无法证明账户持有人确实想转这笔账。 为什么各家引用的数字不一样 把 CertiK 报告页、新闻通稿和随后报道（ CoinMarketCap 的综述 与通稿口径基本一致）放在一起看，有四个数字似乎互相打架。没有一处是真正的矛盾，搞清"
+  }
+ ]
+}

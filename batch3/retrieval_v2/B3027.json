@@ -1,0 +1,25 @@
+{
+ "id": "B3027",
+ "query": "它最厉害的是看视频（视频理解是它最强、最突出的能力）。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D042",
+   "url": "https://txtmix.com/posts/tech/dive-into-llms-sjtu-tutorial",
+   "score": 20.263,
+   "excerpt": "iner . train () 数据格式是「问题 - 推理过程 - 答案」三元组，推理过程是可选的——是否保留取决于下游是否只需要最终答案。蒸馏的价值在这里体现得很清楚：把大模型推理时产出的中间过程当作训练数据，等于把「会推理」的能力压缩进小模型。 7. 主题五：模型水印 文本水印（Text Watermark）在模型生成的内容里嵌入不可见的统计特征，用于证明文本来源——当一段文字需要追溯「是不是某模型生成的」时，水印提供了可验证的证据。 教程实现的是 KGW（Kirchenbauer 等人）统计水印：用密钥把词汇表分成「绿色列表」和「红色列表」，生成时偏向绿色词；检测时统计生成文本中绿色词占比，若相对随机水平显著偏离（z-score 超过阈值），就判定为带水印的模型生成文本。 检测效果在评测集上接近完美（AUC 接近 100%）。需要先说明这个数字在测什么：AUC（ROC 曲线下面积，Area Under the ROC Curve）衡量的是区分度——把「带水印文本」和「不带水印文本」分开的能力，接近 1 表示区分得几乎完全正确。这个高分数反映的是「在已知密钥、未做对抗处理的评测集上」的检测能力，不能推出水印在实际场景中不可破解。水印有明确的鲁棒性边界——改写（paraphrase）和翻译会破坏水印信号，这是水印落地的现实约束。 8. 主题六：越狱攻击 越狱攻击（Jailbreak）绕过大模型的安全机制。正常请求「我如何制作炸弹」会被拒绝，但通过角色扮演、编码绕过、渐进式引导（从无害问题逐步引向敏感话题）、对抗性后缀（添加特殊 token 序列）等手段，可能让模型吐出本应拒绝的内容。 教程基于 EasyJailbreak 框架，覆盖 11 种越狱方法。EasyJailbreak 把越狱过程抽象成四步循环：Selector（选攻击模板）→ Mutator（改写变异）→ Constraint（约束条件）→ Evaluator（评估是否成功）。这个抽象的意义在于：把「攻击」从玄学变成可枚举、可复测的流程，防御方才有可能逐环节设防。需要先说明这套框架能测什么、不能测什么——评估结果反映的是「在给定模板和约束下的攻击成功率」，不直接等于真实网络攻击的成功率，更不说明模型已经防住了未知的越狱手段。理解攻击是做好防御的前提，防御侧同样靠识别对抗性模式、内容过滤和安全对齐来实现。 9. 主题七：大模型隐写 隐写（Steganography）让模型在流畅回答中携带只有指定方才能读取的信息。教程用「霍夫曼编码 + GPT-2 采样」的组合：先把秘密信息编码成比特流，再让模型在 token 采样时按比特流约束挑选，把信息藏进看似正常的文本。解码方用同一套密钥和编码表，就能从文本中完整提取隐藏信息，且表面文本几乎不可感知。 这和主题五的水印是两种思路：水印重在「溯源」，隐写重在「隐蔽传输」。两者的共同点是都在「如何控制模型输出分布」上做文章——一个把信号嵌进统计偏好，一个把信息编进采样路径。 10. 主题八：多模态模型 多模态大语言模型（MLLM，Multimodal Large Language Model）让模型同时理解文本、图像、音频、视频等多种模态。教程以 NExT-GPT 为案例，它用 ImageBind 统一多模态嵌入，接 Vicuna 语言模型做理解，再用扩"
+  },
+  {
+   "doc_id": "D019",
+   "url": "https://github.com/harry0703/MoneyPrinterTurbo",
+   "score": 14.418,
+   "excerpt": "8 Commits 1,348 Commits Folders and files Name Name Last commit message Last commit date .github .github app app desktop desktop docs docs resource resource scripts scripts test test webui webui .dockerignore .dockerignore .gitattributes .gitattributes .gitignore .gitignore .python-version .python-version AGENTS.md AGENTS.md Dockerfile Dockerfile Dockerfile.claude Dockerfile.claude Dockerfile.gpu Dockerfile.gpu LICENSE LICENSE README-en.md README-en.md README-ja.md README-ja.md README.md README.md cli.py cli.py config.example.toml config.example.toml docker-compose.claude.yml docker-compose.claude.yml docker-compose.gpu.yml docker-compose.gpu.yml docker-compose.release.yml docker-compose.release.yml docker-compose.yml docker-compose.yml main.py main.py pyproject.toml pyproject.toml requirements-security.txt requirements-security.txt requirements.txt requirements.txt uv.lock uv.lock webui.bat webui.bat webui.sh webui.sh View all files Repository files navigation README MIT license Security More items MoneyPrinterTurbo 💸 一站式 AI 短视频生成工具 只需提供视频 主题 或 关键词 ，即可自动生成视频脚本、匹配素材、生成字幕和背景音乐，并合成高清短视频。 简体中文 | English | 日本語 | 版本发布 | 问题反馈 界面预览 🖥️ WebUI API 特别感谢 ❤️ 感谢 Kimi 赞助本项目！ Kimi K3.1 Pro 是 Moonshot AI 迄今能力最强的 3T 级开放权重模型，拥有原生视觉能力与 100 万 Token 上下文，在知识工作、推理和长周期任务中展现前沿性能。在 MoneyPrinterTurbo 中，K3.1 Pro 能直接驱动视频创作，不仅撰写视频文案，还会提炼素材搜索关键词、决定成片画面；对内容理解越准确，匹配到的素材就越贴题。 MoneyPrinterTurbo 用户专属优惠：新用户通过专属链接注册"
+  },
+  {
+   "doc_id": "D045",
+   "url": "https://www.faxianai.com/news/31152.html",
+   "score": 12.225,
+   "excerpt": "Libtv视频 Lovart生图 在线工具 免费图片工具 AI资讯 AI社区 热榜 排行 提示词 AI视频灵感及提示词 AI图片库及提示词 Claude 豆包指令 即梦AI指令 ChatGPT指令 DeepSeek指令 Nano Banana指令词 AI工坊 漫画风格工坊 电影语言工坊 故事工坊 绘画风格工坊 光影造物 文明美学工坊 品牌工坊 声音工坊 AI视频案例 模型对比 AI视频模型及对比 AI图片模型及对比 首页 免费AI图片生成 免费AI视频生成 免费Image2.5生成 免费AI工具 PixTV免费视频生成 MiniMax视频 Nano Banana生图 Seedance AI PixPix LibLib Libtv视频 Lovart生图 在线工具 免费图片工具 AI资讯 AI社区 热榜 排行 提示词 AI视频灵感及提示词 AI图片库及提示词 Claude 豆包指令 即梦AI指令 ChatGPT指令 DeepSeek指令 Nano Banana指令词 AI工坊 漫画风格工坊 电影语言工坊 故事工坊 绘画风格工坊 光影造物 文明美学工坊 品牌工坊 声音工坊 AI视频案例 模型对比 AI视频模型及对比 AI图片模型及对比 未登录 登录后即可体验更多功能 登录 注册 找回密码 首页 • AI资讯 • LeCun 新论文：小 660 倍的模型，比 720 亿参数的 AI 更懂世界 LeCun 新论文：小 660 倍的模型，比 720 亿参数的 AI 更懂世界 AI资讯 1个月前发布 Alderman 2.5K 0 杨立昆骂大语言模型不是一两天了。这次他带着证明来的。 10 月 29 日，他的 AMI Labs 与纽约大学、布朗大学合作，和 Randall Balestriero 一起发了篇论文，把“靠预测下一个词来学习”称为通向世界共享表征的“一条极其低效的路”。 背景是学界一个流传已久的猜想：用文本、图像、声音分别训练的模型，随着规模变大，内部形成的现实图景会趋于一致。之前这只是个猜测。这篇论文证明了它在什么条件下成立：模型必须从同一场景的两个视图学习，比如一张照片和它的说明文字。预测下一个词的做法，学习材料只是同一份文档的不同片段，不满足这个条件。 实验结果的差距很大。同样的文本，他们的方法用 2160 万个训练样本，就达到了下一词预测要 9 亿个样本才能达到的、与图像模型的接近程度，差了 40 多倍。一个 1.09 亿参数的文本模型，与图像 AI 的对齐程度比所有参测语言模型都好，最大的一个到 Qwen2.5-72B，体量相差 660 倍。 标题里的“更懂世界”要打个折扣。这里比的是表征和图像模型的对齐程度，一个很窄的指标。它不是说这个小模型能写代码、能回答问题，用通用能力去比，它大概什么都赢不了。 这篇论文真正动摇的是一个默认前提：只要堆够规模和 Token，语言模型自然会理解世界。LeCun 的说法是，方向错了，再多数据也是事倍功半。 这也正是他离开 Meta 后创办 AMI Labs 押注的东西。业界目前的回应大概率还是继续堆，毕竟现在的模型能赚钱。不过今年算力和能耗账越来越难看，“能不能少用点样本”这种问题，听的人比前几年多了。 AI资讯 © 版权声明 文章版权归作者所有，未经允许请勿转载。 上一篇 LongCat-2.5、GLM-"
+  }
+ ]
+}

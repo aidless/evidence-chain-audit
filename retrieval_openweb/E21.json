@@ -1,0 +1,51 @@
+{
+ "id": "E21",
+ "query": "Peach 把 iOS 直接搬进了浏览器，Telegram、Firefox、Expensify 等真 App 在网页里跑。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T14:23:50+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Simulating iOS and Android · AIFeed",
+   "url": "https://aifeed.cc/article/20261214/simulating-ios-and-android",
+   "snippet": "## How Peach runs unmodified apps"
+  },
+  {
+   "title": "模拟 iOS 与 Android · Newshot",
+   "url": "https://newshot.cc/article/20261214/mo-ni-ios-yu-android",
+   "snippet": "## Peach 如何运行未经修改的应用"
+  },
+  {
+   "title": "模拟 iOS 与 Android · AIFeed",
+   "url": "https://aifeed.cc/article/20261214/mo-ni-ios-yu-android",
+   "snippet": "这面墙展示了来自 68 个应用的 305 个屏幕，每个屏幕与 iOS 27 的像素差异在 1% 以内，平均差异为 0.20%。其中包括 Swift 应用，如 Telegram、Firefox、Signal、Bitwarden、Mastodon、DuckDuckGo 和 WordPress，以及 React Native 应用，如 Expensify、MetaMask、Uniswap 和 Mattermost——后者的原生模块由我们从源码编译。"
+  },
+  {
+   "title": "Peach: симулятор iOS и Android запускает приложения без эмуляции системы, в том числе в браузере | ИИтог",
+   "url": "https://iitog.ru/peach-simulyator-ios-i-android-zapuskaet-prilozheniya-bez/",
+   "snippet": "# Peach: симулятор iOS и Android запускает приложения без эмуляции системы, в том числе в браузере"
+  },
+  {
+   "title": "Peach iOS Simulator Skips the Mac. We Checked Its 13x Cheaper CI Math | Developers Codex",
+   "url": "https://developerscodex.com/peach-ios-simulator/",
+   "snippet": "# Peach iOS Simulator Skips the Mac. We Checked Its 13x Cheaper CI Math"
+  },
+  {
+   "title": "Peach simulator says it runs 130 real iOS apps | RadarMakers",
+   "url": "https://radarmakers.com/news/peach-new-ios-and-android-simulator-runs-130-real-apps-2026-12-14",
+   "snippet": "# Peach, a new iOS and Android simulator, says it runs 130 real apps and charges $0.005 a minute for streaming"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://aifeed.cc/article/20261214/simulating-ios-and-android",
+   "status": 200,
+   "text": "Simulating iOS and Android · AIFeed AIFeed / Latest Hot Picks Daily All Topics Categories Tags Wiki Sources API Paper Ink English 中文 Account All AI 4772 Developers 2638 Product & Design 802 Business & Funding 2739 Science & Research 502 Policy & Society 355 Papers 755 Tutorials 79 All categories → Simulating iOS and Android Source: Hacker News Published: 12/15/2026, 02:45:56 Developers Reprinted 中文 iOS Android Save this Share Large text Original text (via Hacker News) Simulating iOS and Android Peach is a clean-room iOS and Android simulator. It compiles unmodified apps from source against our own implementations of the platform frameworks, and draws them with a C++ engine that runs natively on macOS, Linux , and iOS, and in the browser through WebAssembly and WebGPU. We started it in March 2026 as a single-threaded TypeScript simulator for React Native, and this paper covers how it grew from there. How Peach runs unmodified apps Apple’s iOS Simulator runs real iOS frameworks recompiled for the Mac, and the Android Emulator boots a complete OS image. Peach replaces the platform at the framework layer instead. We compile the app and all of its bundled libraries from source, and every system API they call runs on our own implementations of UIKit, SwiftUI, Core Animation, Foundation, and more than 130 other frameworks. The wall holds 305 screens from 68 apps, each within 1% of iOS 27’s pixels and 0.20% apart on average. They include Swift apps such as Telegram, Firefox, Signal, Bitwarden, Mastodon, DuckDuckGo, and WordPress, and React Native apps such as Expensify, MetaMask, Uniswap, and Mattermost, whose native modules we compile from source. Published screens are the strictest subset of what runs. As of December 14, Peach has run 130 real third-party apps unchanged from their public source, counting every app with a published screen, a stored CI replay, a passing scripted trial, or a measured launch. 65 of them have a stored replay, a recorded walk through the app’s screens that CI runs again, including Telegram’s iOS client and 31 other Swift apps such as VLC, Signal, and Kickstarter. The latest official run replayed 30 of the Swift apps, and 27 finished every step. 28 of the 46 open-source Swift apps we track match iOS 27 on at least one screen. Sharing one framework layer keeps behavior consistent across app types. A Swift view controller calls UIKit directly, and a React Native screen reaches the same UIKit control through an Expo module, so fixing keyboard avoidance or text selection improves Swift and React Native apps together. 图表：Figure 2 The framework boundary on a phone and in Peach We implement these frameworks clean-room from public documentation, open-source libraries, and the observed behavior of apps running on real simulators. Peach simulates the surface an app interacts with directly, including view lifecycles, layout, text, input, animation, rendering, storage, and networking, without emulating a kernel, drivers, or phone hardwar"
+  },
+  {
+   "url": "https://newshot.cc/article/20261214/mo-ni-ios-yu-android",
+   "status": 200,
+   "text": "模拟 iOS 与 Android · Newshot Newshot / Latest Hot Picks Daily All Topics Categories Tags Wiki Sources API Paper Ink English 中文 Account All AI 4772 Developers 2638 Product & Design 802 Business & Funding 2739 Science & Research 502 Policy & Society 355 Papers 755 Tutorials 79 All categories → 模拟 iOS 与 Android Source: Hacker News Published: 12/15/2026, 02:45:56 Developers English iOS Android Save this Share Large text Translation (model translation, not the source's own text) 模拟 iOS 与 Android Peach 是一个净室（clean-room） iOS 与 Android 模拟器。它从源码编译未经修改的应用，使其链接到我们自行实现的平台框架之上，并用一个 C++ 引擎进行绘制——该引擎原生运行于 macOS、 Linux 和 iOS，并通过 WebAssembly 和 WebGPU 在浏览器中运行。我们于 2026 年 3 月以单线程 TypeScript 模拟器的形式启动了这个项目，最初面向 React Native，本文讲述它如何从那时发展至今。 Peach 如何运行未经修改的应用 Apple 的 iOS Simulator 运行的是为 Mac 重新编译的真实 iOS 框架，Android Emulator 则启动一个完整的操作系统镜像。Peach 则在框架层替换平台。我们从源码编译应用及其所有捆绑库，它们调用的每一个系统 API 都运行在我们自行实现的 UIKit、SwiftUI、Core Animation、Foundation 以及其他 130 多个框架之上。 这面墙展示了来自 68 个应用的 305 个屏幕，每个屏幕与 iOS 27 的像素差异在 1% 以内，平均差异为 0.20%。其中包括 Swift 应用，如 Telegram、Firefox、Signal、Bitwarden、Mastodon、DuckDuckGo 和 WordPress，以及 React Native 应用，如 Expensify、MetaMask、Uniswap 和 Mattermost——后者的原生模块由我们从源码编译。 已发布的屏幕是实际运行内容中最严格的子集。截至 12 月 14 日，Peach 已运行了 130 个未经修改的真实第三方应用（来自其公开源码），统计口径为拥有已发布屏幕、已存储的 CI 回放、通过的脚本化测试或已测量的启动的应用。其中 65 个拥有已存储的回放——即对应用屏幕进行录制式走查、由 CI 重新运行——包括 Telegram 的 iOS 客户端以及 VLC、Signal 和 Kickstarter 等另外 31 个 Swift 应用。最近一次官方运行回放了 30 个 Swift 应用，其中 27 个完成了每一步。我们跟踪的 46 个开源 Swift 应用中，有 28 个在至少一个屏幕上与 iOS 27 匹配。 共享同一框架层使不同应用类型的行为保持一致。Swift 视图控制器直接调用 UIKit，而 React Native 屏幕通过 Expo 模块到达同一个 UIKit 控件，因此修复键盘避让或文本选择会同时改善 Swift 和 React Native 应用。 图表：Figure 2 手机上与 Peach 中的框架边界 我们依据公开文档、开源库以及在真实模拟器上运行的应用的观察行为，以净室方式实现这些框架。Peach 模拟应用直接交互的表面，包括视图生命周期、布局、文本、输入、动画、渲染、存储和网络，而不模拟内核、驱动或手机硬件。 目前 iOS 支持进展更远。SwiftUI 和 UIKit 应用可以跑通导航、文本编辑、动画和销毁流程，并逐屏幕对照 iOS 27 进行评分。Android 共享相同的引擎、合成器和外壳，可运行 Kotlin 和 Jetpack Compose 应用。我们正在从 Android 17 源码翻译 Android View 框架，而非手工重写，因此基于 View 的 Android 应用尚不能运行。 编译一个 iPhone 应用 Peach 使用 Swift 编译器编译 Swift，使用 Clang 编译 C、C++ 和 Objective-C，链接的 SDK 声明了与 Apple 相同的接口。编译器为浏览器生成 WebAssembly，为桌面宿主生成原生机器码。没有任何转译或解释，因此应用直接运行其自身编译后的代码。 32 位地址空间中的 64 位应用 iOS 应用以微妙的方式假定 64 位环境。在 32 位目标上，1 << 40 会溢出，Int(1.79e12) 会触发陷阱，C 库会得到 32 位的 size_t。我们编译为 64 位 WebAssembly，使整数、指针和 C 结构体布局与 iOS 匹配。由于浏览器仍将 WebAssembly 模块限制在 4 GB，链接器仅在浏览器边界处将指针收窄为 32 位，从而让同一份构建可跨浏览器引擎运行。 链接使用动态分派的应用 文章标题：模拟 iOS 与 Android 正文： UIKit 高度依赖按名称进行的动态派发。按钮通过 selector 触发动作，storyboard 从字符串实例化类，框架在应用定义的对象上调用回调。这些边都不会出现在静态调用图中，因此链接器必须保留所有动态可达的符号，同时剥离其余一切，否则每个应用都会打包整个 SDK。 在一个 Expo 模板中，一次 eager link 拉入了 7,347 个目标文件，其中仅 ImageIO 就贡献了 796 个。我们用四种不同方式链接了同一个项目（图 4）。剥离不可达代码节省的空间远超逐对象大小优化，而将两者结合后，压缩后的二进制文件降至 5.49 MB。 我们对 Apple SDK 的实现 我们对 Apple SDK 的实现用 Swift 编写，截至 12 月 12 日，在 139 个框架中总计约 605,000 行（图 5）。SwiftUI 和 UIKit 是最大的框架，但广泛的覆盖同样重要。游戏需要 SceneKit 的场景归档、物理和粒子系统，笔记应用需要 Core Data 的模型编译器和 SQLite 存储，播客播放器需要 AVFoundation。我们测试的每个新应用都会暴露缺失的 API，而将它们加入共享 SDK 意味着后续应用开箱即用。 从源码编译 React Native 包 一个 React Native 应用有两半：由 Metro 打包的 JavaScript，以及由其包附带的原生代码。早期，我们手写替代原生模块。现在 Peach"
+  }
+ ]
+}

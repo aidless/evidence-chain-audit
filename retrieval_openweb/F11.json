@@ -1,0 +1,51 @@
+{
+ "id": "F11",
+ "query": "署名斯坦福 REAP（斯坦福中国经济社会研究中心 SCCEI）联合 StatsPAI/CoPaper.AI。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T14:25:31+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "CoPaper.AI — Your AI Research Co-Author",
+   "url": "https://copaper.ai/",
+   "snippet": "[REAP CoPaper.AI](https://copaper.ai/landing)"
+  },
+  {
+   "title": "StatsPAI: open-source causal inference and econometrics for Python",
+   "url": "https://www.statspai.com/",
+   "snippet": "[Try CoPaper](https://copaper.ai/)"
+  },
+  {
+   "title": "GitHub - brycewang-stanford/StatsPAI: StatsPAI is an Agent-native Python library for causal inference and applied econometrics — unified API, broad cross-method coverage, structured result objects, ma",
+   "url": "https://github.com/brycewang-stanford/StatsPAI",
+   "snippet": "# brycewang-stanford/StatsPAI"
+  },
+  {
+   "title": "Python econometrics and causal inference for researchers and AI agents - StatsPAI",
+   "url": "https://brycewang-stanford.github.io/StatsPAI/",
+   "snippet": "# StatsPAI [¶](#statspai)"
+  },
+  {
+   "title": "StatsPAI: A Unified, Agent-Native Python Toolkit for Causal Inference and Applied Econometrics | FSI",
+   "url": "https://sccei.fsi.stanford.edu/reap/publication/statspai-unified-agent-native-python-toolkit-causal-inference-and-applied-econometrics",
+   "snippet": "# StatsPAI: A Unified, Agent-Native Python Toolkit for Causal Inference and Applied Econometrics"
+  },
+  {
+   "title": "GitHub - brycewang-stanford/Auto-Empirical-Research-Skills: 🔬 A curated collection of 23,000+ agent skills for reproducible empirical research across 8 social science disciplines. | 精选 23,000+ AI Agen",
+   "url": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills",
+   "snippet": "# Auto-Empirical Research Skills (AERS)"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://copaper.ai/",
+   "status": 200,
+   "text": "CoPaper.AI — Your AI Research Co-Author Loading... Support: brycew6m@stanford.edu"
+  },
+  {
+   "url": "https://www.statspai.com/",
+   "status": 200,
+   "text": "StatsPAI: open-source causal inference and econometrics for Python StatsPAI Search 2,266 functions, guides, repos… ⌘K Functions Ecosystem Docs Book Online Courses Blog About EN 中文 Try CoPaper Functions Ecosystem Docs Book Online Courses Blog About Teach Cite Product Open Source Changelog Join Us Contact EN 中文 Try CoPaper Open source · MIT · StatsPAI 1.53.0 Peer reviewed in JOSS The open toolkit for causal inference and empirical research One import covers DiD, IV, RD, synthetic control, DML and 2,266 registered functions in all. Researchers and coding agents call them the same way, and the evidence behind each estimator is published. $ pip install statspai Copy Browse 2,266 functions or read the docs staggered_did.py import statspai as sp df = sp.datasets. castle_doctrine () r = sp. callaway_santanna ( df, y= \"l_homicide\" , g= \"effyear\" , t= \"year\" , i= \"sid\" , ) print (r.summary()) Callaway and Sant'Anna (2021) ATT: 0.110 *** Std. Error: (0.039) [95% CI]: [0.034, 0.186] P-value: 0.004 ... Report: 0.1104, 95% CI [0.03448, 0.1863] (conventional interval, but a diagnostic fired) - the pre-trend test rejects parallel trends (p = 5.74e-10): the conventional estimate carries the bias of the differential trend. Excerpt of a real run on StatsPAI 1.52.0. The p-value is 0.004, and the same output says that the parallel-trends test fails. Latest in the StatsPAI ecosystem New functions sp.acm Certified timeseries • v1.53.0 • 2026-12-15 sp.anm Certified causal_discovery • v1.53.0 • 2026-12-15 sp.aple Certified spatial • v1.53.0 • 2026-12-15 sp.arfima_simulate Certified timeseries • v1.53.0 • 2026-12-15 sp.arima_bootstrap Certified timeseries • v1.53.0 • 2026-12-15 Browse all 2,266 functions Repositories brycewang-stanford/statspai-plugin Python • Updated 8 hours ago brycewang-stanford/StatsPAI Python • v1.54.0 • Updated 15 hours ago brycewang-stanford/stata-code Python • v0.19.2 • Updated 19 hours ago brycewang-stanford/Auto-Empirical-Research-Skills Stata • Updated 21 hours ago brycewang-stanford/statspai-book Jupyter Notebook • Updated yesterday The whole ecosystem Guides Difference-in-differences in Python Docs guide • sp.did Instrumental variables and 2SLS in Python Docs guide • sp.ivreg Regression discontinuity in Python Docs guide • sp.rdrobust Fixed effects and high-dimensional fixed effects in Python Docs guide • sp.feols From Stata to Python: a migration guide Docs guide • sp.stata All task guides 01 Browse by method Counted from the StatsPAI 1.53.0 registry. A function can sit in more than one group. Difference-in-differences 85 functions Instrumental variables 48 functions Regression discontinuity 34 functions Synthetic control 25 functions Matching and weighting 53 functions Double machine learning 10 functions Heterogeneous effects 35 functions Panel data 107 functions Regression 139 functions Time series 220 functions Bayesian 153 functions Experiments and power 84 functions Sensitivity and robustness 53 functions Decomposition 33 functions Spa"
+  }
+ ]
+}

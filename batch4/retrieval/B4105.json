@@ -1,0 +1,25 @@
+{
+ "id": "B4105",
+ "query": "2026 年人均每月 PR 评审量从 1 月的 12.8 件增至 10 月的 22.3 件，涨幅约 74%。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D046",
+   "url": "https://getdx.com/report/state-of-ai-impact-in-engineering-q3-report?1",
+   "score": 26.516,
+   "excerpt": "gent Experience (AX) Developer Experience Index Core 4 Benchmarks Back Reports & Guides Webinars Newsletter Podcast Research Blog Report State of AI Impact in Engineering: Q3 2026 Report Download now First name * Last name * Work email * Company name * Would you like a free demo of DX? Yes, please Download With AI-authored code at all-time highs, many engineering organizations are seeing faster code generation not translating into a proportional number of new features and capabilities. Our Q3 data complicates the obvious story. Organizations generating high volumes of AI code wait 105% longer for a first review than those at the bottom, yet weekly PR throughput keeps climbing fast, up 75.5% over four quarters. Authoring capacity has scaled, and delivery volume has scaled with it. What hasn’t kept pace is everything that makes that volume safe to trust. View insights 01 Insight Throughput continues to grow Growth of median weekly TrueThroughput, a complexity-weighted PR throughput metric, has held steady for the past four quarters, showing a 19.0% growth from Q2 to Q3 2026. Median weekly TrueThroughput™ Sample from 500+ companies from October 2025 to September 2026 Weighted PRs/week/dev 0.0 0.5 1.0 1.5 2.0 2.5 3.0 1.43 1.74 +21.7% 2.11 +21.3% 2.51 +19.0% Q4 2025 Q1 2026 Q2 2026 Q3 2026 Quarter 02 Insight Review queues are saturated Organizations with high AI code generation wait"
+  },
+  {
+   "doc_id": "D010",
+   "url": "https://aiinsiders.net/article/google-study-scientists-say-ai-saves-them-8-hours-a-week",
+   "score": 25.607,
+   "excerpt": "reTech, which Google’s Mihai Codreanu summarized in a blog post on 15 December 2026. The evidence base is large, and most of it is Google’s. The team analyzed more than 1 million de-identified science interactions with Gemini (spanning the Gemini app, Google’s AI Mode, and the Gemini API), 185,000 agentic workflows run in Google Antigravity, and 22,000 specialized science tools. It also surveyed more than 1,600 working scientists worldwide. Google says it used privacy-preserving methods throughout. The headline gains come from the survey, so they are opinions, not measurements. Nearly four in five AI-using scientists report saving time, and they say they reinvest most of it in research. Respondents also credit AI with cross-disciplinary insight at 74 percent, more ambitious goals at 69 percent, and wider research breadth at 66 percent. The post does not say how respondents were recruited. The usage logs tell a different kind of story. Google says Gemini usage among scientists outpaces that of workers in other lines of work. By its count, AI now appears in about 94 percent of scientific subfields and a little more than 50 percent of scientific tasks in all, rising to 79 percent for the work that shows up most often in published papers. The spread is wide: fields like computer science and math reach AI in as many as 8 in 10 tasks, while pharmacology and toxicology sit near 3 in 1"
+  },
+  {
+   "doc_id": "D009",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026",
+   "score": 25.167,
+   "excerpt": "rning & Education Shopping See all Platforms Android Google Play Wear OS See all Devices Pixel Google Nest Fitbit Chromebook Googlebook See all Learn more: Google Ads & Commerce blog Waze blog YouTube blog Company news Company news See all in Company news Outreach & initiatives Creating opportunity Safety & security Google.org Public policy Sustainability Health See all Leadership Sundar Pichai, CEO More authors See all Inside Google Around the globe Life at Google See all Learn more: Google Security blog Feed How scientists really use AI, according to new data Share x.com Facebook LinkedIn Mail Copy link [] Preferences Global (English) Africa (English) Australia (English) Brasil (Português) Canada (English) Canada (Français) Česko (Čeština) Deutschland (Deutsch) España (Español) France (Français) Greece (Ελληνικά) India (English) Indonesia (Bahasa Indonesia) Ireland (English) Italia (Italiano) 日本 (日本語) 대한민국 (한국어) Latinoamérica (Español) Malaysia (English) الشرق الأوسط وشمال أفريقيا (اللغة العربية) MENA (English) Nederlands (Nederland) New Zealand (English) Polska (Polski) Portugal (Português) România (Română) Sverige (Svenska) ประเทศไทย (ไทย) Türkiye (Türkçe) 台灣 (中文) Dark mode Links Images RSS feed x.com Facebook LinkedIn Mail Copy link Newsletter Breadcrumb Home Innovation & AI Technology AI How scientists really use AI, according to new data Dec 15, 2026 | x.com Facebook Lin"
+  }
+ ]
+}

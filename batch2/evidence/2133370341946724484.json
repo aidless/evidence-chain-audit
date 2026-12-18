@@ -1,0 +1,57 @@
+{
+ "tweet_id": "2133370341946724484",
+ "screen": "ggboy16888",
+ "query": "《强化学习的数学基础》这本书现已开源  行文顺畅又清晰：从数学切入，把 RL 的架构逐层剖析给你看。  整本书的主线，落在最经典、最容易上手的网格世界之上；  每个算法背后的推导都不打马虎眼  肯摊开来一字一句讲，牵着你慢慢往前走  既不跳步，也不绕远。  https://t.co/GgMk8VXyWL https://t.co/7YnDFwJFeD",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T15:07:34+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GitHub - CHENHUNGCHUN/book-mathematical-foundation-of-reinforcement-learning: This is the homepage of a new book entitled \"Mathematical Foundations of Reinforcement Learning.\" · GitHub",
+   "url": "https://github.com/CHENHUNGCHUN/book-mathematical-foundation-of-reinforcement-learning",
+   "snippet": "# CHENHUNGCHUN/book-mathematical-foundation-of-reinforcement-learning"
+  },
+  {
+   "title": "GitHub - wangpuai/Book-Mathmatical-Foundation-of-Reinforcement-Learning: This is the homepage of a new book entitled \"Mathematical Foundations of Reinforcement Learning.\" · GitHub",
+   "url": "https://github.com/wangpuai/Book-Mathmatical-Foundation-of-Reinforcement-Learning",
+   "snippet": "# wangpuai/Book-Mathmatical-Foundation-of-Reinforcement-Learning"
+  },
+  {
+   "title": "Mathematical Foundations of Reinforcement Learning | Springer Nature Link",
+   "url": "https://link.springer.com/book/10.1007/978-981-97-3944-8",
+   "snippet": "## Other ways to access"
+  },
+  {
+   "title": "GitHub - wgyhhhh/Mathematical-Foundations-of-Reinforcement-Learning-Notes: 《强化学习中的数学原理》笔记-个人学习的思考和补充 · GitHub",
+   "url": "https://github.com/wgyhhhh/Mathematical-Foundations-of-Reinforcement-Learning-Notes",
+   "snippet": "# wgyhhhh/Mathematical-Foundations-of-Reinforcement-Learning-Notes"
+  },
+  {
+   "title": "Mathematical Foundations of Reinforcement Learning - GitHub",
+   "url": "https://raw.githubusercontent.com/MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning/refs/heads/main/Book-all-in-one.pdf",
+   "snippet": "Sai Guo from Springer Nature Press and Tsinghua University Press, for their great support. Please note that I have created an open course based on this textbook. Both the slides of the open course and the PDF of this textbook are available online for free download. For more information, you can visi"
+  },
+  {
+   "title": "GitHub - zhangtianhong-1998/RL-Learning: 一个用于共享《Mathematical Foundations of Reinforcement Learning》的中文翻译版本的仓库 · GitHub",
+   "url": "https://github.com/zhangtianhong-1998/RL-Learning",
+   "snippet": "# zhangtianhong-1998/RL-Learning"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/CHENHUNGCHUN/book-mathematical-foundation-of-reinforcement-learning",
+   "status": 200,
+   "text": "GitHub - CHENHUNGCHUN/book-mathematical-foundation-of-reinforcement-learning: This is the homepage of a new book entitled \"Mathematical Foundations of Reinforcement Learning.\" · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} CHENHUNGCHUN book-mathematical-foundation-of-reinforcement-learning Repository navigation Code Pull requests Actions Projects Security and quality Insights More items book-mathematical-foundation-of-reinforcement-learning Public forked from MathFoundationRL / Book-Mathematical-Foundation-of-Reinforcement-Learning Notifications You must be signed in to change notification settings Fork 0 ( 0 ) Star 0 ( 0 ) You must be signed in to star a repository About This is the homepage of a new book entitled \"Mathematical Foundations of Reinforcement Learning.\" Resources Readme Activity Stars 0 stars Watchers 0 watching Forks 0 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 313 Commits 313 Commits Folders and files Name Name Last commit message Last commit date Code for grid world Code for grid world Lecture slides Lecture slides 1 - Table of contents.pdf 1 - Table of contents.pdf 2 - Overview of this book.pdf 2 - Overview of this book.pdf 2 - Preface.pdf 2 - Preface.pdf 3 - Chapter 1 Ba"
+  },
+  {
+   "url": "https://github.com/wangpuai/Book-Mathmatical-Foundation-of-Reinforcement-Learning",
+   "status": 200,
+   "text": "GitHub - wangpuai/Book-Mathmatical-Foundation-of-Reinforcement-Learning: This is the homepage of a new book entitled \"Mathematical Foundations of Reinforcement Learning.\" · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} wangpuai Book-Mathmatical-Foundation-of-Reinforcement-Learning Repository navigation Code Pull requests Actions Projects Security and quality Insights More items Book-Mathmatical-Foundation-of-Reinforcement-Learning Public forked from MathFoundationRL / Book-Mathematical-Foundation-of-Reinforcement-Learning Notifications You must be signed in to change notification settings Fork 0 ( 0 ) Star 0 ( 0 ) You must be signed in to star a repository About This is the homepage of a new book entitled \"Mathematical Foundations of Reinforcement Learning.\" Resources Readme Activity Stars 0 stars Watchers 0 watching Forks 0 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 90 Commits 90 Commits Folders and files Name Name Last commit message Last commit date Lecture slides Lecture slides 1 - Table of contents.pdf 1 - Table of contents.pdf 2 - Overview of this book.pdf 2 - Overview of this book.pdf 2 - Preface.pdf 2 - Preface.pdf 3 - Chapter 1 Basic Concepts.pdf 3 - Chapter 1 Basic Concepts.pdf 3 -"
+  },
+  {
+   "url": "https://link.springer.com/book/10.1007/978-981-97-3944-8",
+   "status": 200,
+   "text": "Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser."
+  }
+ ]
+}

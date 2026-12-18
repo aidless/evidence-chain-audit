@@ -1,0 +1,25 @@
+{
+ "id": "G102",
+ "query": "它免 API Key。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D009",
+   "url": "https://oakedu.sg/en/articles/stanford-thinking-with-ai-course",
+   "score": 14.044,
+   "excerpt": "dfish A method she learned from a Google engineer. First, one chat (the elephant) interviews you for 30 to 40 minutes and turns everything into a 4 to 6 page task document. Then a fresh chat that knows nothing (the goldfish) reads only that document and the files it cites, and says what is unclear. Keep revising until the goldfish has no questions, then hand the task to AI to carry out. 5. For every AI agent, ask what the worst case is The course defines an AI agent in seven parts: goal, context, tools, permissions, memory, actions and stopping condition. Then students put on a security chief's hat and ask: what is the worst that could happen? Class examples include an agent that emails a dorm maintenance report and one that replies to recruiters on LinkedIn. Source: CS193T Lecture 2 recording, Stanford Online, YouTube; CS193T Lecture 5 recording, Stanford Online, YouTube; CS193T Lecture 5 page The course also covers cost and checking. Lecture 7 cites Google's own 2025 figures: a median Gemini text prompt used about 0.24 watt-hours of electricity and 0.26 milliliters of water, about nine seconds of watching television, and the teacher notes these are self-reported 2025 numbers. The same lecture shows live how an API key written into a web page can be read by anyone who views the page source. In week 7, students build an AI grader in \"Eval Arena\" and score it on test cases they "
+  },
+  {
+   "doc_id": "D010",
+   "url": "https://github.com/findscripter/everything-skills/blob/main/01-documents/citation-management/SKILL.md",
+   "score": 13.921,
+   "excerpt": "参考文献库 不该用的边界： 仅做正文叙事写作、文章结构编排（属写作类技能，本技能只管引文层） 非学术文档的普通参考链接整理、网页书签管理 需要绕过出版商付费墙获取全文（本技能只处理元数据，不抓全文） 输入标识符（DOI/PMID 等）、API 权限或成功标准缺失时，应先停下确认而非臆造 步骤 引文管理遵循五阶段流程： 检索发现：用 Google Scholar（跨学科覆盖最广）或 PubMed（生物医学，3500 万+ 条目）按主题、作者、年份、刊物检索，导出 JSON/BibTeX。 元数据提取：把论文标识符转为完整准确元数据。优先用 DOI（最可靠），经 CrossRef / PubMed E-utilities / arXiv / DataCite 等 API 拉取。 BibTeX 格式化：生成干净、字段顺序统一、标题大小写用 {} 保护、页码用 -- 的条目。 引文校验：核验 DOI 可解析、必填字段齐全、数据一致（年份 4 位、卷期为数字、页码格式正确）、无重复、语法合规。 写作集成：合并、去重、排序、校验后导出最终 .bib，在 LaTeX 中 \\bibliography{final_references} 引用。 指令 原生检索、导出与核验 六个源项目脚本未在固定参考版本中分发，本条改用数据库原生导出、DOI协商及文献管理器；不会承诺不存在的批量自动修复器。 在 PubMed Advanced Search 输入明确查询与日期/文献类型过滤，记录查询、检索日、结果数；用界面的引用导出/Send to Citation manager导出所选条目。Scholar使用界面检索与Cite导出BibTeX；受限时停止，不绕过反爬，不假定能按引用量自动排序。 DOI优先通过出版商页面核对，再用 DOI内容协商 取BibTeX。例如： curl --fail --location --max-time 30 --header ' Accept: application/x-bibtex ' ' https://doi.org/10.1038/s41586-021-03819-2 ' --output citation.bib 先写独立新文件，确认响应是BibTeX而非HTML/错误页后再导入；DOI解析成功只证明标识符存在，不证明它支持正文论断。批量时保留每个标识符的成功/失败状态，勿把失败响应拼入.bib。 3. 在 Zotero 新建本次集合，将 DOI/PMID/arXiv ID 用“Add Item by Identifier”导入，或导入数据库导出的引用文件；逐条核对题名、作者顺序、年份、期刊、卷期页码/文章号、DOI、版本。预印本与正式版关联但不要无条件合并。 4. 在 Duplicate Items 逐组比较题名、作者与DOI，选择正确字段后合并；不同文献不得只因标题相近合并。缺DOI的记录用题名/作者/年份人工判重。 5. 导出所选集合为BibTeX，保存新文件 final_references.bib ；如需阅读顺序，在管理器按年份排序输出清单。BibTeX最终引用排序由文档样式决定，不能承诺文件顺序决定排版顺序。 6. 建 citation-validation.csv ： key,identifier,metadata_sou"
+  },
+  {
+   "doc_id": "D024",
+   "url": "http://export.arxiv.org/api/query?id_list=2609.35738",
+   "score": 13.56,
+   "excerpt": "<?xml version='1.0' encoding='UTF-8'?>\n<feed xmlns:opensearch=\"http://a9.com/-/spec/opensearch/1.1/\" xmlns:arxiv=\"http://arxiv.org/schemas/atom\" xmlns=\"http://www.w3.org/2005/Atom\">\n  <id>https://arxiv.org/api/xBvy76xpvSiLx1MipLeBIZwTJXs</id>\n  <title>arXiv Query: search_query=&amp;id_list=2609.35738&amp;start=0&amp;max_results=10</title>\n  <updated>2026-12-17T09:31:00Z</updated>\n  <link href=\"https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=10&amp;id_list=2609.35738\" type=\"application/atom+xml\"/>\n  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>\n  <opensearch:totalResults>1</opensearch:totalResults>\n  <opensearch:startIndex>0</opensearch:startIndex>\n  <entry>\n    <id>http://arxiv.org/abs/2609.35738v1</id>\n    <title>Harness Learning Enables Generalizable Test-Time Adaptation</title>\n    <updated>2026-09-28T17:52:54Z</updated>\n    <link href=\"https://arxiv.org/abs/2609.35738v1\" rel=\"alternate\" type=\"text/html\"/>\n    <link href=\"https://arxiv.org/pdf/2609.35738v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\"/>\n    <summary>A language-model agent is jointly defined by its model and its harness, the executable program that organizes model calls, tool use, and information flow. Because different tasks call for different ways of organizing these operations, the harness needs to be adapted using feedback from the task at hand. We introduce harness learn"
+  }
+ ]
+}

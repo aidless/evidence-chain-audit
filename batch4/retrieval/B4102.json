@@ -1,0 +1,25 @@
+{
+ "id": "B4102",
+ "query": "现在每个 Transformer 对每个词只有一次理解机会，只能从底层读到顶层。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D024",
+   "url": "https://surfing.salty.vip/zh/posts/20261215-jepa-2026-12-15",
+   "score": 22.904,
+   "excerpt": "回复自己拿到 7556 个赞、62.9 万浏览。LeCun 已经和作者有过两次互动：7 月给作者的 INTACT 点过赞，11 月给 SADL 回过 “Nice”。到发稿为止，他没有对 “solved JEPA” 做任何技术性回应。 增长速度可以量化：12 月 14 日，英文科技媒体 ToolAI 记录的数据还是 “341K views and 4.2K likes”，一天之后涨到 1050 万。媒体跟进同样快：Digg 在发帖当天收录，新浪财经 12 月 14 日的标题是《浙大博一学生称彻底攻克 JEPA！Yann LeCun 回应》，凤凰网同日问“世界模型迎来突破？”，India Today 在 12 月 15 日发了英文报道。 据今日头条号“赛博山人”转述，发帖约 40 分钟后，作者在评论区补了一句“真正的 AI 革命要来了，大语言模型确实走错了路”；这句补充在原帖线程页未能直接核到，引用需带转述来源。 作者本人有可查的履历：本科毕业于浙江大学竺可桢学院，导师是浙大章国锋与清华赵昊，曾在微软亚洲研究院和腾讯优图实习。他的个人主页仍写着 first-year PhD at ZJU，列出的公开成果是 INTACT、SADL、CLEAR-LeWM 三项。 12 月 14 日，中文 AI 博主 Roland.W（ @rwayne ）的引用转推（12.6 万浏览）把解读推到顶点：“彻底解决 JEPA，意味着人工智能将跨越’语言符号概率拟合’的阶段，获得类似生物的物理直觉、因果推演与自主规划能力。“这条热帖本身拿到 1919 个赞、1544 次书签，列出 5 条”恐怖之处“，从“打破文本数据墙”到“克服自回归模型的误差累积”，结尾是“如果这是真的，AGI 或许才能说真的来了”。它是社区观点，不能当技术依据用。评论区有人回 “我也完成了 JIBA”，新浪财经的报道标题把这件事比作 “AI 圈的室温超导”。室温超导那次反复出现的问题是热度先于验证，这件事眼下正处在同一个阶段。 本文回答三个问题：JEPA 是什么，它卡在哪，今天能核验什么。 JEPA 是什么 你在客厅玩皮球。球滚到沙发后面，看不见了。你心里会想：它会撞到沙发腿，然后弹回来。你不用在脑子里画出球每一秒的样子，不用画地毯的毛、窗外的光，只猜一件事：接下来会发生什么。 JEPA 就是一台只猜要点、不画细节的机器。 翻译器（编码器）：把看到的东西写成一张小纸条，只写要点，比如“红球，在往右滚”。 猜的人（预测器）：看了现在的小纸条，写下下一步的小纸条。 对答案：把猜的纸条和真实下一步的纸条比一比，差得越少越好。 小纸条就是论文里的表征（representation）。JEPA 不在像素上对答案，只在纸条上对答案。 JEPA 出自 LeCun 2022 年 6 月 27 日的论文《 A Path Towards Autonomous Machine Intelligence 》。原文定义只有一句： “The JEPA is non-generative in that it does not actually predict y, but predicts the representation of y, sy from that of x, sx.” 它不预测 y 本身，只预测 y 的表征。同一篇论文还"
+  },
+  {
+   "doc_id": "D042",
+   "url": "https://arxiv.org/html/2605.23872",
+   "score": 21.877,
+   "excerpt": "Training-Free Looped Transformers Report GitHub Issue × Title: Content selection saved. Describe the issue below: Description: Submit without GitHub Submit in GitHub arXiv is now an independent nonprofit! Learn more × Back to arXiv Why HTML? Report Issue Back to Abstract Download PDF Abstract 1 Introduction 2 Training-free looped transformers 2.1 Loop wrapper 2.2 Block-mode versus layer-mode iteration 2.3 Loop strategies 3 Experiments Main findings. Robustness. Comparisons and transfer. 3.1 Experimental setup 3.2 The depth fraction rule 3.3 Layer-mode for MoE 3.4 Results on knowledge-based MC tasks 3.5 Cross-architecture summary 3.6 Ablations 3.7 Comparison with other looped transformer methods 4 Related work Looped and recurrent-depth transformers. Inference-time compute and latent reasoning. Numerical analysis methods. 5 Conclusion References A Notation and glossary B Proofs B.1 Proof of ( ) B.2 Proof of ( ) C Decode loop algorithm C.1 Decode-time looped forward pass C.2 Snapshot/restore C.3 decode_mode variants D Per-cell configurations D.1 Patterns visible in the per-cell table E Strategy ablation tables E.1 Anderson, heavy-ball, Aitken, α \\alpha -schedules E.2 Norm stabilization and polynomial blending E.3 Layer-mode replicates the result F Compute and reproducibility F.1 Software stack F.2 Per-model resource footprint G Failed configurations log G.1 Catastrophic collapse "
+  },
+  {
+   "doc_id": "D041",
+   "url": "https://arxiv.org/html/2602.14759",
+   "score": 21.457,
+   "excerpt": "INNER LOOP INFERENCE FOR PRETRAINED TRANSFORMERS: UNLOCKING LATENT CAPABILITIES WITHOUT TRAINING Report GitHub Issue × Title: Content selection saved. Describe the issue below: Description: Submit without GitHub Submit in GitHub arXiv is now an independent nonprofit! Learn more × Back to arXiv Why HTML? Report Issue Back to Abstract Download PDF Abstract I Introduction II Methodology II-A Naive Looping II-B Regularized Looping Naive looping (special case) Uniform Moving average Auto-alignment III Experimental setup III-A Model III-B Datasets IV Experimental Results IV-A Assessing the naive looping method IV-B Layer Selection (ablation) IV-C Main Results IV-D Latent Trajectories Visualization V Conclusion VI Acknowledgements References License: CC BY 4.0 arXiv:2602.14759v2 [cs.LG] 02 Mar 2026 INNER LOOP INFERENCE FOR PRETRAINED TRANSFORMERS: UNLOCKING LATENT CAPABILITIES WITHOUT TRAINING Jonathan Lys, Vincent Gripon, Bastien Pasdeloup, Axel Marmoret Affiliation: IMT Atlantique, Lab-STICC, UMR CNRS 6285, Brest, France name.surname@imt-atlantique.fr Lukas Mauch, Fabien Cardinaux, Ghouthi Boukli Hacene Affiliation: Sony Europe Ltd. Stuttgart Technology Center, EUREC, Germany Name.Surname@sony.com Abstract Deep Learning architectures, and in particular Transformers, are conventionally viewed as a composition of layers. These layers are actually often obtained as the sum of two contr"
+  }
+ ]
+}

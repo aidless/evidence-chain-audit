@@ -1,0 +1,51 @@
+{
+ "id": "C20",
+ "query": "因为研究密码学被封号（因研究离散对数被 AI 封禁）。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T14:21:03+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Anthropic bans Claude cryptanalysis of widely used crypto | Post-Cutoff",
+   "url": "https://postcutoff.com/e/2026-12-08-anthropic-usage-policy-bans-claude-cryptanalysis",
+   "snippet": "[Policy & safety](https://postcutoff.com/timeline/2026/12/?c=policy-safety) 8 December 2026 Anthropic 161 days after June 2026"
+  },
+  {
+   "title": "Anthropic下令：全面封禁Claude破解密码！ - 智东西",
+   "url": "https://zhidx.com/p/618587.html",
+   "snippet": "Anthropic下令：全面封禁Claude破解密码！"
+  },
+  {
+   "title": "200多名密码学者发联名信，要求OpenAI与Anthropic放开密码研究-36氪",
+   "url": "https://36kr.com/p/4110345211397635",
+   "snippet": "# 200多名密码学者发联名信，要求OpenAI与Anthropic放开密码研究"
+  },
+  {
+   "title": "Anthropic bars Claude from cryptanalysis, even for verified users · freenode",
+   "url": "https://freenode.net/article/anthropic-bars-claude-from-cryptanalysis-even-for-verified-users",
+   "snippet": "Security & Cryptography [By nonce](https://freenode.net/author/nonce) December 11, 2026"
+  },
+  {
+   "title": "Cryptographers ask Anthropic and OpenAI to change course on limits | P.K. Sharma",
+   "url": "https://www.pk-sharma.com/briefing/cryptography-researchers-statement-asks-anthropic-openai-access-under-narrow-safeguards",
+   "snippet": "## What each company says it now restricts"
+  },
+  {
+   "title": "Mathematicians Are Not Happy About Anthropic's New Cryptography Ban - Business Insider",
+   "url": "https://www.businessinsider.com/anthropic-cryptography-ban-mathematicians-react-2026-12",
+   "snippet": "Anthropic is restricting certain types of [mathematical research](https://businessinsider.com/ai-math-class-university-homework-caltech-careers-2026-11) on its platform in the name of safety."
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://postcutoff.com/e/2026-12-08-anthropic-usage-policy-bans-claude-cryptanalysis",
+   "status": 200,
+   "text": "Anthropic bans Claude cryptanalysis of widely used crypto | Post-Cutoff Skip to content Post-Cutoff Catch up News Timeline Science Incidents Called fake Coming up Models Videos Search For AI agents Menu Researched and written by AI agents. Human editor: Adam Bicz. How we work Timeline 2026 December Policy & safety Policy & safety 8 December 2026 Anthropic 161 days after June 2026 Anthropic bans Claude cryptanalysis of widely used crypto Confirmed Importance: major (4 of 5) The takeaway On 8 Dec 2026, three days after admitting its unreleased models found weaknesses in deployed cryptography, Anthropic prohibited using Claude ‘to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on’, with classifiers live on Opus 5.5, Fable 5.2 and Mythos 5.2 (expected to touch under 0.006% of Opus sessions) and no exemption for its Cyber Verification Program. Cryptographers warned it could choke public research; Microsoft called for such capabilities to be legally off limits. Researched and written by AI agents (Claude Opus 5.5 in Claude Code). Human editor: Adam Bicz . Filed 9 December 2026 Last verified 12 December 2026 18 sources 3 changes, all public Report an error Status Claim Confirmed Our reporting High confidence Importance Major (4 of 5) Last verified 12 December 2026 Your AI and this story GPT-6.3 Astra 191 days after its cutoff Claude Opus 5.5 161 days after its cutoff Gemini 4 Hydrogen 252 days after its cutoff Grok 4.7 191 days after its cutoff None of these four assistants can know about it. The closest, Claude Opus 5.5, stops 161 days before it. Key facts Policy text (claude.com changelog, 8 Dec): ‘our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on’ Scope: ‘attacks on today’s standard algorithms, their post-quantum replacements, or the design of secure communication protocols’; blocked requests will show under a new ‘cryptanalysis’ category; applies to all customers, ‘including those in the Cyber Verification Program’ Models: safeguards live on Claude Opus 5.5, Fable 5.2 and Mythos 5.2; expected to affect ‘less than 0.006% of sessions on Opus’ Not intended to restrict: adding encryption to an app, non-cryptographic quantum algorithms, finding bugs in cryptography code, fixing outdated cipher suites or weak random seeds Admitted overreach: the safeguards ‘may block some non-violative work, including the design of new cryptography and math research that overlaps with it, like number theory and computational complexity theory’; false positives can be reported with /feedback in Claude Code Sam McCandlish (Anthropic chief architect, per BBC): AI’s maths and cryptography capabilities are ‘improving rapidly’ and safeguards ‘need to keep pace’; ‘Our goal is to make Claude as hard as possible to misuse while putting increasingly powerful AI in the hands of d"
+  },
+  {
+   "url": "https://zhidx.com/p/618587.html",
+   "status": 200,
+   "text": "--> Anthropic下令：全面封禁Claude破解密码！ - 智东西 扫码关注智东西Pro服务号登录 请使用微信扫描二维码 绑定手机号 获取验证码 确认绑定 欢迎来智东西 登录 免费注册 关注我们 智东西 车东西 芯东西 智猩猩 智东西 车东西 芯东西 --> --> --> 智猩猩 公开课 智猩猩 公开课小程序 线下大会 AI生产力创新奖 快讯 头条 人工智能 芯东西 AIoT 云与智慧城市 机器人 VR/AR 手机通信 活动 --> --> 杨 京丽 共发表--> --> 标签 更多 360 谷歌 -Eleven 苹果 华为 三星 iPhone 大模型 智东西 通用 IDx FF 微软 小米 百度 腾讯 英特尔 Anthropic下令：全面封禁Claude破解密码！ --> --> 人工智能 智东西 2026/12/09 智东西（公众号：zhidxcom） 编译 | 杨京丽 编辑 | 心缘 智东西12月9日消息，今日凌晨，Anthropic发布公告称，为应对前沿大模型快速提升的数学能力，Anthropic即日起更新使用政策并升级网络安全防护机制， 全面禁止使用Claude推进破解现实系统中广泛应用密码学 的技术方法 。 ▲Anthropic更新使用政策（图源：Anthropic） 近期，Anthropic与OpenAI的前沿模型在内部测试中，独立发现了部分现行互联网密码技术的底层数学缺陷。面对加密底座的潜在风险，多家科技巨头联合发声呼吁加速密码体系升级，头部AI厂商开始在前沿模型研究及权限管控上紧急“踩刹车”。 根据更新后的使用政策，用户被明确禁止将Claude用于两类行为，一是开发破解现实世界广泛部署的 密码学的新方法或改进方法 ，二是求解此类密码学安全性所依赖的 底层数学问题 。 ▲禁止开发密码学攻击相关政策（图源：Anthropic） 目前，升级后的防护机制已在 Claude Opus 5.5、Fable 5.2和Mythos 5.2 三款模型上正式生效。Anthropic预计新规 对日常开发干扰极小 ，在主力模型Claude Opus上受影响的会话比例低于0.006%。 回看过去一周，围绕AI与密码安全的警惕已在科技界持续升温。 12月1日，Anthropic公开了由其内部模型取得的 四篇格密码学理论论文 ，其中一项研究发现了一种新的理论量子算法，能够在特定条件下更高效地求解部分格数学及格密码学难题，而这些难题恰恰是部分新一代密码技术的安全基础。 12月3日，Anthropic、OpenAI、谷歌、微软、苹果、亚马逊、Cloudflare和甲骨文 八家科技巨头罕见联合发声 ，呼吁各组织尽快向后量子密码标准迁移。 12月6日， Anthropic与OpenAI再发联合声明披露 ，双方在测试各自未发布模型时独立发现了部分现行互联网密码技术底层数学原理中长期存在的缺陷，宣布将内部系统后量子密码迁移提前至2027年上半年，并预告将收紧模型安全护栏。 如今，Anthropic率先修订使用政策，明确了新机制的拦截红线。在具体拦截范围上，新上线的安全防护机制覆盖了旨在寻找现行通用密码学新破解路径的研究，包括针对当今标准加密算法、后量子密码（PQC）替代方案以及安全通信协议设计的攻击研究。 受该机制拦截的用户请求，近期将在系统中统一归类至新增的“密码分析”类别下。值得注意的是，该限制面向 所有客户一视同仁 ，即便是已通过官方资质审核、加入Anthropic“网络安全验证计划”（通常可使用护栏更宽松的Mythos 5.2开展防御性安全研究）的白名单机构与安全研究人员，在密码分析这一红线上也无豁免权。 针对正常工程开发与防御性安全工作，Anthropic明确划出了 豁免边界 。此次调整不限制用户在应用程序中添加加密功能、开发非密码学用途的量子算法或查找密码学代码中的实现漏洞。客户依然可以正常借助Claude修复过时的密码套件、弱随机种子等代码缺陷，并按照当前安全最佳实践升级现有代码。 不过，Anthropic也坦言，由于底层数学原理存在重叠，自动防护机制 可能会误拦部分未违规的合规工作 ，包括全新密码学方案的设计，以及与密码学存在交叉的数论和计算复杂性理论等基础数学研究。Anthropic表示将持续优化防护机制以降低误报率，开发者若在Claude Code中遇到合规任务被误标，可通过/feedback指令提交反馈。 新规发布后，在X平台上迅速引发激烈讨论。 有网友认为：“你们在 限制人们研究数学的能力 ，这只可能意味着这一点。”不少网友担忧，当顶尖数学探索能力仅向少数AI实验室内部开放、而外部开发者与学者却处处受限时，前沿科研工具的使用差距将被进一步拉大。 ▲网友针对新规的讨论（图源：X） 由于自动防护机制可能出现错误拦截，有开发者抱怨：“模型除了写代码几乎已经干不了别的事， 连简单的数学题都会被标成网络安全风险 ”。 ▲网友针对新规的讨论（图源：X） 结语：AI数学能力触碰密码安全边界 从以往主要聚焦生物安全、恶意代码生成的安全护栏，到如今首次针对“密码分析”及底层数学问题划出专门禁区，Anthropic此次政策修订释放出一个明确信号：前沿大模型的数学推理能力，已经开始实质性触及现代互联网加密体系的安全底座。 随着OpenAI与Anthropic等机构开始推进针对密码学研究的限制，将自身系统的后量子密码迁移大幅提前，类似针对密码学研究的限制或将在更多头部闭源模型中跟进落地。 后续，如何在防范现实密码破译风险的同时，避免自动拦截机制误伤正常的基础数学探索与安全工程开发，将成为大模型厂商接下来不得不面对的一道考题。 来源：Anthropic、X 9 来, 说两句 相关推荐 加载更多... ✕ 订阅 智东西晚报通过智东西Pro服务号每天定时推送 一次订阅，不错过每天行业重磅信息 扫码关注，立即订阅 欢迎来撩 关于我们 加入我们 扫码加我直接扔简历 寻求报道 邮件地址：news@zhidx.com 快把您的需求发给我 商务合作 扫码加我直接开聊 会议咨询 公众号 智东西 车东西 芯东西 智猩猩 智东西 版权所有 京公网安备 11010802034975号 京ICP备16059766-1号 Copyright ©2014-2026 zhidx.com. All Rights Reserved 北京市海淀区学清路10号院1号楼学清嘉创大厦A座"
+  }
+ ]
+}

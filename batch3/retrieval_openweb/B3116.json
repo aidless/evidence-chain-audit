@@ -1,0 +1,51 @@
+{
+ "id": "B3116",
+ "query": "这是大语言模型 inherent 的计算能力限制。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:31:27+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Challenges and Research Directions for Large Language Model ...",
+   "url": "https://ieeexplore.ieee.org/document/11503334",
+   "snippet": "* _Diffusion_ : In contrast to the autoregressive method that generates tokens sequentially, the novel diffusion method generates all tokens (for example, an entire image) in one step and then iteratively denoises the image to reach desired quality. Unlike above, diffusion only increases compute dem"
+  },
+  {
+   "title": "大语言模型的信息、计算和统计边界",
+   "url": "https://cccf.hrbeu.edu.cn/article/doi/10.11991/cccf.202608005",
+   "snippet": "## 大语言模型的信息、计算和统计边界"
+  },
+  {
+   "title": "Densing law of LLMs | Nature Machine Intelligence",
+   "url": "https://www.nature.com/articles/s42256-025-01137-0?error=cookies_not_supported&code=3876c370-09de-4673-968d-d322c410d459",
+   "snippet": "Capability density provides a unified framework for assessing both model performance and efficiency. Here we show an empirical observation, called the ‘densing law’, that the capability density of LLMs grows exponentially over time. More specifically, using widely used benchmarks for evaluation, the"
+  },
+  {
+   "title": "What is the AI compute crunch, and why are AI tools hitting usage limits? | Scientific American",
+   "url": "http://www.scientificamerican.com/article/what-is-the-ai-compute-crunch-and-why-are-ai-tools-hitting-usage-limits",
+   "snippet": "Compute is not new. Every chat with Claude or GPT runs on the same underlying machinery that calculates spreadsheet totals and renders video games—silicon wafers etched with billions of microscopic switches, organized into specialized processors. Training a frontier model can require tens of thousan"
+  },
+  {
+   "title": "When math draws a hard line for large language models → Livsy Code",
+   "url": "https://livsycode.com/blog/when-math-draws-a-hard-line-for-large-language-models",
+   "snippet": "# When math draws a hard line for large language models"
+  },
+  {
+   "title": "大语言模型能力上界、应用边界和可信模型系统",
+   "url": "https://jos.org.cn/jos/article/html/7730",
+   "snippet": "## 大语言模型能力上界、应用边界和可信模型系统"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://ieeexplore.ieee.org/document/11503334",
+   "status": 0,
+   "text": ""
+  },
+  {
+   "url": "https://cccf.hrbeu.edu.cn/article/doi/10.11991/cccf.202608005",
+   "status": 0,
+   "text": ""
+  }
+ ]
+}

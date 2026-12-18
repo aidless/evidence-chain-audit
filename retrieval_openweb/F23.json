@@ -1,0 +1,51 @@
+{
+ "id": "F23",
+ "query": "AI 岗位表：LLM 应用后端 15–35K，Agent 算法 35–60K（15–18 薪），大模型算法应届 SSP 50–80W、社招 100–300W，推理 Infra 30–60K。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T14:26:11+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "AI Agent 岗位面试 JD 要求研究报告（2026-05）",
+   "url": "https://harrisliangsu.github.io/ai-agent-engineer-handbook/interview-prep/html/jd-requirements.html",
+   "snippet": "# AI Agent 岗位面试 JD"
+  },
+  {
+   "title": "模块导读与岗位版图 | Agent 手册",
+   "url": "https://aiagent.mavenzero.com/career",
+   "snippet": "# 模块导读与岗位版图"
+  },
+  {
+   "title": "AI算法工程师招聘｜公司、地点与岗位要求 - DataHub",
+   "url": "https://datahub.ac.cn/ai-jobs/topics/ai-algorithm-engineer-jobs.html",
+   "snippet": "## [大模型算法工程师](https://datahub.ac.cn/ai-jobs/jobs/job_d2ace298d6dc.html)"
+  },
+  {
+   "title": "【LLM大模型工程师招聘网_2026年LLM大模型工程师招聘信息】-猎聘",
+   "url": "https://www.liepin.com/zpllmdmxgcsw6e7s",
+   "snippet": "[LLM大模型工程师招聘专场进行时 10万起 全国 学历不限 经验不限](https://liepin.com/zc/llmdmxgcsw6e7s?mscid=bd_zc_01) [公司名 汇聚众多行业名企 领导好 发展空间大 五险一金](https://liepin.com/zc/llmdmxgcsw6e7s?mscid=bd_zc_01)"
+  },
+  {
+   "title": "上海算法与研究招聘信息｜公司、城市、薪资与岗位机会 - DataHub",
+   "url": "https://datahub.ac.cn/ai-jobs/keywords/ai-shanghai-algorithm-research-jobs.html",
+   "snippet": "## [大模型推理优化工程师](https://datahub.ac.cn/ai-jobs/jobs/job_4c832e436367.html)"
+  },
+  {
+   "title": "AIGC-Interview-Book/AI行业面试求职经验指南/往届AIGC算法岗薪资情况汇总.md at main · WeThinkIn/AIGC-Interview-Book · GitHub",
+   "url": "https://github.com/WeThinkIn/AIGC-Interview-Book/blob/main/AI%E8%A1%8C%E4%B8%9A%E9%9D%A2%E8%AF%95%E6%B1%82%E8%81%8C%E7%BB%8F%E9%AA%8C%E6%8C%87%E5%8D%97/%E5%BE%80%E5%B1%8AAIGC%E7%AE%97%E6%B3%95%E5%B2%97%E8%96%AA%E8%B5%84%E6%83%85%E5%86%B5%E6%B1%87%E6%80%BB.md",
+   "snippet": "# 往届AIGC算法岗薪资情况汇总"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://harrisliangsu.github.io/ai-agent-engineer-handbook/interview-prep/html/jd-requirements.html",
+   "status": 200,
+   "text": "AI Agent 岗位面试 JD 要求研究报告（2026-05） AI Agent 求职研究 01 JD 要求 02 面试题与答案 English AI Agent 岗位面试 JD 要求研究报告 Executive Summary 1. 中国市场：完整 JD 摘录与硬指标 1.1 编程语言 / 框架 / 工具栈高频要求 1.2 领域知识要求 1.3 工程能力 / 系统能力 1.4 学历 / 经验门槛 1.5 加分项 / Nice-to-have（按出现频率降序） 1.6 薪资水平（2026-05 抓取数据） 1.7 不同级别岗位差异 2. 北美 / 欧洲市场：完整 JD 摘录与硬指标 2.1 8 条真实完整 JD 摘录（原文 + URL，2026-05-02 抓取） 2.2 LangChain Ecosystem 频率统计（2026-04 数据） 2.3 北美 / 欧洲薪资对照（2026-05） 3. 高频考察点 Top 20（综合中外 JD） 4. 岗位变种区分 4.1 中国市场 7 类 4.2 北美 / 欧洲 6 类 5. 海外 / 中国对比观察 6. 面向求职者的关键建议 Limitations & Caveats Bibliography 中国市场（按引用顺序） 北美 / 欧洲市场 Methodology Appendix AI Agent 岗位面试 JD 要求研究报告 中文 · English 调研日期 ：2026-05-02 覆盖范围 ：中国大陆 + 北美 / 欧洲市场，BOSS 直聘 / 拉勾 / 51job / 智联 / V2EX / 猎聘 / Hacker News / LinkedIn / Greenhouse / Ashby / Glassdoor / Levels.fyi 目标读者 ：求职者、招聘方、转型 AI Agent 方向的工程师 Executive Summary 2026 年 5 月，“AI Agent 工程师”已经从 2023 年的”概念词”转化为有清晰边界的工程岗位。中国大陆和北美/欧洲市场呈现 两极化与岗位收敛 的特征： 中国市场 ：大厂算法岗（字节豆包 / 阿里通义 / 腾讯混元 / 百度文心 / 月之暗面 Kimi / 智谱 GLM / DeepSeek / MiniMax / 阶跃星辰 / 百川 / 零一万物）继续抢博士与顶会一作；中型厂和传统 IT/SaaS 把”AI Agent 工程师 / LLM 应用开发工程师”当成新工种放出，硬性要求高度趋同—— Python + LangChain/LangGraph + RAG + Tool Calling + 向量库 + Docker/K8s 。3-5 年经验普遍开 25-60K·14/15 薪。Prompt 工程师独立岗位明显萎缩（2025 年比 2023 年减少约 70%），正被”Agent 应用工程师”和”上下文工程”吸收。 北美/欧洲市场 ：6 类岗位已收敛—— Forward Deployed Engineer (FDE) 、 Applied AI Engineer 、 Agent Engineer / Software Engineer Agent 、 Research Engineer 、 Deployed/Field Engineer 、 AI Platform/Infra Engineer 。Anthropic、Glean、Vercel、Replit、Sierra、Cognition (Devin)、Cursor、Harvey、Perplexity 是 mid-stage 主力雇主。Senior IC 在 SF / NYC / Seattle 集中在 base $200K-$320K（含 equity 通常 2-4 倍），London 折合 £225K-£240K，欧洲 €80K-€160K。 跨地区共同信号： 生产 LLM 经验、Python（含 TypeScript 作为常见 #2）、agent 框架（ LangGraph 领先，Claude Agent SDK / OpenAI Agents SDK 上升）、评估基础设施、 MCP （2026 年增速最快的单一技能）、Prompt/Context Engineering 。 1. 中国市场：完整 JD 摘录与硬指标 1.1 编程语言 / 框架 / 工具栈高频要求 下面均带原文 + URL，非二手转述： 「精通 LangChain 、 LlamaIndex 、AutoGen、Dify、CrewAI 等至少一种主流 Agent 开发框架」「能驾驭 ClaudeCode、Cursor 进行意图级编程」 — 浙江义乌 AI Agent 工程师（V2EX 招聘帖，25-35K/月）— https://www.v2ex.com/t/1200716 「熟悉 Langchain、LangGraph、AutoGen 等 Agent 相关框架」「熟悉 LLM、LVM、推理等相关大模型知识」 — 腾讯混元大模型 Agent 开发工程师（深圳，3 年+，2025-11-28）— https://jobs.niuqizp.com/job-vm85LaLa5.html 「精通 Python，熟悉 Java/Go/C++ 之一」「掌握 Prompt 设计、多轮对话管理、Tool/Function Calling」「熟悉 RAG 技术与 向量数据库 」 — 湖南林泽科技 LLM 应用工程师（长沙，1.5-2.5 万，3-5 年）— https://www.zhaopin.com/jobdetail/CC455023520J40918852615.htm 「熟练掌握 C/C++、Python」「熟悉 GPU/AI 芯片编程（CUDA、OpenCL、Ascend C 等）」「熟悉主流大模型推理框架（vllm、sglang、tensorrt-llm、FasterTransformer）」 — 高级推理工程师通用 JD（牛客网集合） 「掌握 Python、Java 和 TensorFlow、PyTorch 框架」 — 蚂蚁集团 AI Force AI-Agent 算法工程师（金融场景，社招 13-15 级）— https://blog.csdn.net/m0_59162248/article/details/149967708 「熟悉 Coze、Spring AI Alibaba 等 AI Agent 开发工具」「熟悉 OpenAI、阿里通义、豆包、DeepSeek 等 API」 — 字节跳动 Agent 软件架构师-移动 OS（北京海淀，70-100K·15 薪，3-5 年）— https://www.liepin.com/job/1978252587.shtml 「熟练使用 vibe coding，能独立完成实验与结果分析」 — 月之暗面 Kimi Agent Team 实习（北京，6-7K/月）— https://www.superlinear.academy/c/collaborate/kimi-agent-team 「熟悉 ChatGLM 或 Llam"
+  },
+  {
+   "url": "https://aiagent.mavenzero.com/career",
+   "status": 200,
+   "text": "模块导读与岗位版图 | Agent 手册 Skip to content Agent 手册 搜索 K Main Navigation 首页 导读 核心组件 进阶架构 框架与平台 产品案例 实践指南 论文精读 求职与 JD 分析 资源 外观 菜单 返回顶部 Sidebar Navigation 求职与 JD 分析 看清市场 模块导读与岗位版图 JD 清单：国内外在招岗位 JD 知识点拆解 准备自己 能力对标：简历该突出什么 面试题库 本页 首页 › 求职与 JD 分析 › 看清市场 模块导读与岗位版图 本页速览 拆解 2025-2026 年 Agent 浪潮下的五类岗位（Agent 工程师、AI 应用工程师、平台工程师、AI Infra、Agent 方向产品经理），附经核实的国内外薪资带、招聘热度数据，以及后端/算法/前端三条转型路线。 本页含时效性内容，数据截止于 2026-08 ；JD、价格、产品功能等信息可能已变化，引用前请核对原始出处。 模块导读与岗位版图 ​ 这一模块解决一个问题： 学会 Agent 技术之后，怎么把它变成一份工作和一份有竞争力的简历。 本节是全模块的地图——先看清楚市场上到底有哪些岗位、分别要什么、给多少钱，再决定自己从哪条路切进去。 先说一个容易被忽略的判断：「Agent 工程师」在 2026 年的招聘市场上不是一个单一岗位，而是一个光谱。从偏业务的「用 Coze/Dify 搭工作流」到偏底层的「给 Agent 写沙箱和调度系统」，薪资和门槛差出好几倍。投简历之前，先搞清楚 JD 上写的到底是光谱的哪一段。 数据时效说明 本页所有薪资与招聘热度数据均来自 2025 年底至 2026 年 8 月的公开招聘报告与在招岗位快照（脉脉高聘、猎聘、LinkedIn 等），标注 dataAsOf: 2026-08 。样本量较小的调研数据会明确标注。薪资数字会随行情波动，求职谈判前请以当季在招 JD 为准。 一、Agent 浪潮创造了哪些岗位 ​ 1.1 五类岗位总览 ​ 岗位 一句话定位 核心产出 典型薪资带（国内一线城市，月薪） AI Agent 工程师 设计并实现 Agent 的决策循环 Agent Loop、规划、工具编排、多 Agent 协作 25K–60K（资深更高） AI 应用工程师 把 LLM 能力落地成业务功能 RAG 管线、对话系统、Prompt 工程、评测 20K–45K Agent 平台工程师 搭供别人开发 Agent 的平台 Agent 运行时、编排引擎、沙箱、权限 30K–60K AI Infra 工程师 支撑模型推理与训练的基础设施 推理加速、GPU 调度、向量库、网关 35K–70K AI 产品经理（Agent 方向） 定义 Agent 产品做什么、怎么衡量 场景定义、评测标准、人机协作流程 比普通 PM 高约 20% 几个需要说明的边界： 岗位名混乱是常态 。同一份工作，A 公司叫「AI Agent 开发工程师」，B 公司叫「大模型应用工程师」，C 公司叫「AI 全栈工程师」。别按 title 筛岗位，按 JD 里的关键词筛：出现 LangGraph/工具调用/MCP/eval 的基本是 Agent 工程师；出现 RAG/知识库/对话机器人偏多的是应用工程师；出现 k8s/vLLM/推理优化的是 Infra。 AI Infra 是这五类里最接近传统后端/系统工程的 ，也是转型阻力最小、薪资天花板最高的一支，但它对「Agent 语义」的要求最低——这是个取舍。 「Agent 平台工程师」是 2025 年才明显分化出来的岗位：当一家公司里有三个以上团队都在做 Agent，就会有人被抽出来做统一平台（类似当年的中台逻辑）。字节（扣子/Coze 团队）、阿里（百炼）、腾讯（元器）以及一批 Agent 创业公司都在招这类人。 1.2 AI Agent 工程师：岗位的「正宗」 ​ 这是本手册默认的目标岗位。职责可以浓缩成一句话： 对 Agent 的行为质量负责 ——它规划得对不对、工具调得准不准、失败了能不能恢复、成本超没超。 典型职责（综合多份 2026 年在招 JD 归纳）： 设计 Agent Loop：任务拆解、规划策略（ReAct / Plan-and-Execute）、反思与重试机制； 工具生态建设：定义 tool schema、接入 MCP server、处理工具失败与超时； 上下文工程：设计 memory 结构、上下文压缩、多轮状态管理； 评测体系：搭 trace 采集、写 eval 集、定义成功率指标并持续回归； 上线与运维：观测告警、成本监控、人机回退（human-in-the-loop）流程。 技能要求按出现频率排序（硬技能部分详见后面的技能矩阵）：LLM API 与 Prompt 工程 > RAG > 至少一种 Agent 框架 > 评测 > 工具/MCP 开发。值得注意的是， 「有评测经验」在 2026 年的 JD 里出现频率明显上升 ——行业已经过了「能跑起来就行」的阶段，现在的痛点是「怎么证明它可靠」。这正是本站单开一章讲 评测 的原因。 一个反直觉的观察 Agent 工程师的日常里，写 Prompt 和调框架只占三分之一，另外三分之二在处理「脏活」：工具返回的垃圾数据、模型不稳定的输出格式、边界 case 的兜底逻辑。面试时大谈 ReAct 论文的人往往不如能讲清楚「我的 Agent 上周挂了三次，分别是什么原因、我怎么修的」的人。后者叫不确定性管理，是这个岗位真正的护城河。 1.3 AI 应用工程师：需求量最大的一支 ​ 如果把 Agent 工程师比作「造发动机的人」，应用工程师就是「造车的人」——用 LLM 能力解决具体业务问题：智能客服、知识库问答、审核辅助、营销文案生成、办公自动化。 职责与 Agent 工程师有大量重叠（RAG、Prompt、评测都要会），区别在于： 更看重业务落地速度 ：低代码平台（Coze、Dify）在这类岗位里是正经工具，不是玩具。很多 JD 明确要求「熟悉 Dify/Coze 二次开发」； 对模型层的要求更浅 ：一般不涉及 Agent 复杂规划，以单轮/少轮 RAG 和固定工作流为主； 对全栈能力要求更高 ：经常需要一个人把前端界面、后端 API、LLM 调用全包了。 对转行者来说，这是门槛最低、岗位量最大的入口。但也要有清醒认识：纯「调 API + 拼 LangChain」的应用岗正在快速商品化，2026 年还能拿到溢价的，是那些真正懂 RAG 调优 、懂评测、能把准确率从 70% 磨到 95% 的人。 1.4 Agent 平台工程师与 AI Infra：系统人的机会 ​ 这两个岗位放在一起说，因为它们本质上是 传统后端/分布式系统能力在 Agent 时代的平移 。 Agent 平台工程师的典型工作： Agent 运行时：会话状态持久化、长任务的断点续跑、多租户隔离； 编排引擎：可视化工作流拖拽背后的 DAG 执行器（参考 Dify 、 Coze 的架构）； 工具与权限中台：统一的 tool registry、MCP gateway、鉴权与审计； 沙箱：给 Agent 生成的代码提供安全"
+  }
+ ]
+}

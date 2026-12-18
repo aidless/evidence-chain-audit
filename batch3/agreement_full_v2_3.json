@@ -1,0 +1,76 @@
+{
+ "n": 131,
+ "accuracy": 0.9695,
+ "cohen_kappa": 0.948,
+ "confusion": {
+  "supported->supported": 75,
+  "qualified->qualified": 23,
+  "qualified->supported": 3,
+  "unsupported->unsupported": 5,
+  "unverifiable->unverifiable": 24,
+  "unsupported->qualified": 1
+ },
+ "per_gold_class": {
+  "supported": {
+   "n": 75,
+   "agree": 1.0
+  },
+  "qualified": {
+   "n": 26,
+   "agree": 0.885
+  },
+  "unsupported": {
+   "n": 6,
+   "agree": 0.833
+  },
+  "unverifiable": {
+   "n": 24,
+   "agree": 1.0
+  }
+ },
+ "condition_hits": "45/50",
+ "disagreements": [
+  {
+   "id": "B3010",
+   "tweet_no": 2,
+   "gold": "qualified",
+   "b": "supported",
+   "claim": "只用自己的 Google Flow 会员积分创作（无需额外付费或 API key）。",
+   "b_reason": "README：用你自己的 Google Flow credits 生图/视频，无需 API key 或 Chrome 扩展；插件 MIT 免费，但需可访问 Flow 的 Google 账号、Chrome、Antigravity 2.34+。",
+   "gold_note": "Flow 生图/生视频走自己的积分、无需 API Key 属实；但插件其它功能（自动拆层/Omni API/部分工作流、Lyria API）和聊天视频工具另行计费或不用 Flow 积分，另有年龄/地区/订阅条件，不能读成'全程只花 Flow 会员积分'。"
+  },
+  {
+   "id": "B3012",
+   "tweet_no": 2,
+   "gold": "qualified",
+   "b": "supported",
+   "claim": "每次创作都先看积分报价，再确认提交（不会直接扣点生成）。",
+   "b_reason": "README 说明先 Check credits 查看 exact credit quote、再 Confirm generation（两分钟内一次）才提交扣点。",
+   "gold_note": "生图/生视频有明确查价-确认流程；但音乐（Flow Music）路径单次扣点与出歌数量未知、无法先看报价，故'每次'不成立。"
+  },
+  {
+   "id": "B3069",
+   "tweet_no": 12,
+   "gold": "unsupported",
+   "b": "qualified",
+   "claim": "这个开源项目能抓取 Reddit 的帖子和高赞评论。",
+   "b_reason": "Reddit 帖子和高赞评论的抓取在博客的第三方 API 教程里成立，但『这个开源项目能抓 Reddit』在证据里找不到对应仓库。",
+   "gold_note": "题中项目未指名；在已抓证据里找不到能抓 Reddit 的开源项目，含 Reddit 的只是第三方博客的 Monid 方案，故无法证实。（v2.2 改判：按第三标注多数票复核后改判；claim/证据未改）"
+  },
+  {
+   "id": "B3104",
+   "tweet_no": 18,
+   "gold": "qualified",
+   "b": "supported",
+   "claim": "论文的核心结论是：现在大模型用的「预测下一个词（Next-token）」，在数学上本质就是用「劣质视角」（单篇文档切片）来训练。",
+   "b_reason": "两篇报道均称论文把 next-token prediction 刻画为在 bad views（同一文档的两段切片）上训练的 JEPA。",
+   "gold_note": "这一「核心结论」是作者在自定义好/坏视角定义下的论证框架：定理只证好视角 JEPA 在理想化条件下的收敛，next-token 归为坏视角是定义性论断；推文用「在数学上本质就是」把它说成已证明的数学事实，需限定。原文此句在「在训」处被截断（见第 6 条）。"
+  }
+ ],
+ "blind_verdict_counts": {
+  "supported": 78,
+  "qualified": 24,
+  "unsupported": 5,
+  "unverifiable": 24
+ }
+}

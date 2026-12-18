@@ -1,0 +1,25 @@
+{
+ "id": "D11",
+ "query": "论文入选 AAAI 2026 人工智能顶会。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D040",
+   "url": "https://github.com/shiyu-coder/Kronos",
+   "score": 23.19,
+   "excerpt": "or window. Reload to refresh your session. Dismiss alert {{ message }} shiyu-coder Kronos Repository navigation Code Issues 228 ( 228 ) Pull requests 89 ( 89 ) Actions Projects Security and quality Insights More items Kronos Public Notifications You must be signed in to change notification settings Fork 8.2k ( 8.2k ) Star 49.8k ( 49.8k ) You must be signed in to star a repository About Kronos: A Foundation Model for the Language of Financial Markets Resources Readme MIT license Activity Stars 49.8k stars Watchers 429 watching Forks 8.2k forks Report repository master Branches Tags Go to file Code Open more actions menu Latest commit History 76 Commits 76 Commits Folders and files Name Name Last commit message Last commit date examples examples figures figures finetune finetune finetune_csv finetune_csv model model tests tests webui webui .gitignore .gitignore LICENSE LICENSE README.md README.md requirements.txt requirements.txt View all files Repository files navigation README MIT license More items Kronos: A Foundation Model for the Language of Financial Markets Deutsch | Español | Français | 日本語 | 한국어 | Português | Русский | 中文 Kronos is the first open-source foundation model for financial candlesticks (K-lines), trained on data from over 45 global exchanges . 📰 News 🚩 [2025.11.10] Kronos has been accpeted by AAAI 2026. 🚩 [2025.08.17] We have released the scripts for fine-tun"
+  },
+  {
+   "doc_id": "D059",
+   "url": "https://github.com/HKUSTDial/Supervisor-Skills",
+   "score": 18.327,
+   "excerpt": "你？欢迎使用 Ducktor / DeepSeek-Ducktor 。 📰 News [2026-11-05] 🚀 Supervisor-Skills 的 Agent 原生完全体来了！ Ducktor （Claude Code / Codex）与 DeepSeek-Ducktor 正式发布！它以 Supervisor-Skills 为底座，从“手动调单个 Skill”升级为全程陪伴的原生插件：只需敲一次 /duck on ，Agent 不仅能带着博导的科研方法论替你干活，还会把每一步背后的科研判断讲给你听——既让 Agent 更好用，又让你不沦为“只点确认的工具人”。 [2026-09-21] 🤝 Supervisor-Skills 与 百度 达成合作，作为专家深度嵌入 库库AI 平台，以「 计算机科研专家 骆教授 」的形象呈现。 [2026-07-15] 🤝 团队与 豆包 达成合作，Supervisor-Skills 正式作为 豆包·办公模式 的核心科研技能完成部署，驱动「 科研评估 」与「 学术创作 」两大官方能力，将本项目沉淀的科研方法论带给亿级用户。 [2026-07-10] 🚀 v2.1 ：新增 paper-writer （证据门控的论文正文写作）、 paper-polish （忠于原意的语言润色）、 deep-research （综述级文献调研）三个技能； intro-drafter 升级为正文输出；评估与评审技能引入学科范式路由。详见 CHANGELOG 。 [2026-07-03] 🎤 受邀在 2026 中国智能体大会 Skill 会场进行分享。 [2026-07-03] 🧩 新增 drawio-reconstruction 技能：参考图一键重建为可编辑 Draw.io。 [2026-05-21] ⭐ GitHub Star 突破 1,000 （发布第 32 天）。 [2026-04-19] 🎉 项目发布：七个锚点技能覆盖论文全生命周期，配套 handbook 系统课程。 为什么做这个项目？ 大家好，我是 骆昱宇 ，香港科技大学（广州）的助理教授。从自己读博到指导学生，我反复看到一个场景：许多才华横溢的研究生，在踏入科研大门时，常常被相似的困境所困扰： 理论与实践脱节 ：读了再多\"科研指南\"，面对自己的课题时，依旧不知如何下笔。 指导资源稀缺 ：导师日程繁忙，无法对你萌生的每一个想法进行及时、细致的评估。 投稿前的迷茫 ：论文写完，却不确定逻辑是否严密、图表是否符合顶会审美、行文是否暗含\"低级错误\"。 AI时代的\"能力鸿沟\" ：大模型很强大，但若缺乏判断力与学术品味，AI也只是\"高级玩具\"。 卓越的科研成果，无法仅靠“万能 Prompt”催生。 这些挑战，共同构成了科研的 \"最后一公里问题\" (The Last-Mile Problem) 。它不仅是方法论的缺失，更是经验、品味与判断力的综合考验。 为此，我发起了 Supervisor-Skills 项目。我们将过去十年在数据科学与人工智能顶级会议（如 SIGMOD, VLDB, ICML, NeurIPS）中积累的发表、审稿经验与学术直觉，进行\"蒸馏\"与\"锻造\"，最终封装成一套结构化的、可被大语言模型（如 Claude, GPT-4）精确执行的 AI技能 (AI Skills) 。 "
+  },
+  {
+   "doc_id": "D023",
+   "url": "https://www.leiphone.com/category/academic/BXjWOUI66AzwatGz.html",
+   "score": 12.065,
+   "excerpt": "OpenAI Skydive 引爆具身圈，VLA、WAM 要完？ | 雷峰网 您正在使用IE低版浏览器，为了您的雷峰网账号安全和更好的产品体验，强烈建议使用更快更安全的浏览器 首页 --> --> AI研习社 --> --> 雷峰网公开课 活动中心 GAIR 专题 精选 --> AI慕课学院 --> 爱搞机 极客购 --> --> --> 业界 人工智能 学术 开发者 智能驾驶 新智驾TV --> 数智化 零售数智化 金融数智化 工业数智化 医疗数智化 城市数智化 金融科技 科技巨头 银行AI 金融云 风控与安全 未来医疗 --> 医疗科技 医疗AI 投融资 医疗器械 互联网医疗 生物医药 健康险 芯片 材料设备 芯片设计 晶圆代工 封装测试 --> 政企安全 智慧城市 智慧安防 智慧教育 智慧交通 智慧社区 智慧零售 智慧政务 智慧地产 行业云 工业互联网 工业软件 工业安全 5G工业互联网 工业转型实践 AIoT 物联网 智能硬件 机器人 智能家居 此为临时链接，仅用于文章预览，将在 时失效 人工智能学术 正文 发私信给 张岂萍 发送 0 OpenAI Skydive 引爆具身圈，VLA、WAM 要完？ 本文作者： 张岂萍 2026-12-17 11:14 --> --> 0条评论 --> 导语：顶会论文收官之夜交流会报名中，欢迎扫码报名。 顶会论文收官之夜交流会报名中，欢迎扫码报名。 实时多模态交互、零样本机器人操作和通用模型驱动，正在为具身智能带来新的技术思路。 作者丨张岂萍 “今天看这个Skydive很兴奋呀，有了real-time CUA，real-time RUA还会远吗？” “Skydive is a robot foundation model！” “RUA这回是真的solve了。灵巧手都解决了。” “作为robotics专业的学生，看到Skydive的发布，感觉这是最好的时代，也是最坏的时代。” 12月14日，OpenAI发布Skydive，将ChatGPT的电脑操作能力带入 实 时交互 阶段。 短短两天，国内外开发者已经尝试将Skydive接入双臂机器人、人形机器人和仿真机械臂，测试抓取、放置等操作任务。 这让一条此前主要出现在研究和开发者社区中的技术路线受到更多关注： Robot Use Agent（RUA，机器人操作智能体） 。 让通用大模型像操作电脑一样调用机器人能力，能否成为具身智能开发的新路径？ 围绕实时交互、机器人操作能力，以及RUA与VLA、WAM之间的路线竞争，开发者展开了新一轮讨论。 01 响应速度最高提升26倍， Skydive实现实时多模态交互 Skydive最明显的变化，是让 AI操作电脑从一轮轮等待，变成了持续交互 。 过去，Computer Use Agent（CUA，电脑操作智能体）主要依靠截图完成操作。模型先获取屏幕截图，识别界面，再执行点击或输入。操作完成后，还要重新截图，判断下一步怎么做。每一步都需要等待模型处理，任务一复杂，整个过程就会变慢。 Skydive改变了这套流程。它将电脑桌面的视频流持续传给模型，语音也以实时 音频Token的形式输入。模型可以同时接收画面和语音信息，在观察屏幕变化的同时执行操作。这种交互方式具有全双工（Full Duplex）的特点，即 信息输入与操作输出可以重叠"
+  }
+ ]
+}

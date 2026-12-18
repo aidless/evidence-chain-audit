@@ -1,0 +1,51 @@
+{
+ "id": "A26",
+ "query": "这张图解讲清了 JEPA 从 0% 到 100% 的全过程（i've completely explained JEPA）。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T14:19:57+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "一条推文讲透 JEPA:从编码器到 LLM-JEPA 的完整图解 · AGI Hunt",
+   "url": "https://agihunt.info/p/1a27f7118096ce2e9237a15ff4a",
+   "snippet": "# 一条推文讲透 JEPA:从编码器到 LLM-JEPA 的完整图解"
+  },
+  {
+   "title": "JEPA 详解：从图像补全到机器人规划",
+   "url": "https://www.zata.cc/p/jepa-explained/",
+   "snippet": "## [JEPA 详解：从图像补全到机器人规划](http://zata.cc/p/jepa-explained/)"
+  },
+  {
+   "title": "“彻底解决了 JEPA”：一条爆红推文，和它背后四年没解完的题 | Surfing",
+   "url": "https://surfing.salty.vip/zh/posts/20261215-jepa-2026-12-15",
+   "snippet": "## JEPA 是什么"
+  },
+  {
+   "title": "cooking-agi/11-frontier/world-models/jepa.md at main · tianyi-zhang-02/cooking-agi · GitHub",
+   "url": "https://github.com/tianyi-zhang-02/cooking-agi/blob/main/11-frontier/world-models/jepa.md",
+   "snippet": "# 世界模型：预测表示，不预测像素（JEPA）"
+  },
+  {
+   "title": "世界模型从零讲起（三）：JEPA——不重建像素，表征空间里的预测如何支撑规划 - HaoyangPing",
+   "url": "https://pinghaoyang.com.cn/articles/insights/posts/world-models-from-scratch-part-3",
+   "snippet": "### 坍缩的两种形态 [](#坍缩的两种形态)"
+  },
+  {
+   "title": "JEPA, explained: Yann LeCun's bet against next-token prediction | agitracker.io",
+   "url": "https://agitracker.io/blog/jepa-explained",
+   "snippet": "He also has a critique of the generation process itself. In a [March 2023 post](https://x.com/ylecun/status/1640122342570336267) , he argued that autoregressive models are “exponentially diverging”: if each generated token has some probability _e_ of leaving the space of correct answers, then an ans"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://agihunt.info/p/1a27f7118096ce2e9237a15ff4a",
+   "status": 200,
+   "text": "AGI Hunt · AI 快讯 / AI 日报 · 实时更新的 AI 资讯站"
+  },
+  {
+   "url": "https://www.zata.cc/p/jepa-explained/",
+   "status": 200,
+   "text": "JEPA 详解：从图像补全到机器人规划 🍥 扎塔-Zata 记录思考 · 分享技术 | Stay curious, Keep building. Home categories Tags English 中文 暗色模式 代码如诗，技术亦是生活。 — 扎塔-Zata Zata 扎根技术 · 记录思考 · 见更大的世界 Better Code A Brighter Tomorrow 保持好奇 持续成长 目录 × 本篇 本书 一张照片，三种训练任务 跟着四个位置走完 I-JEPA 谁能看到前轮 预测器怎么知道要猜哪里 损失到底怎么算 教师也在学习，为什么不会一起坍塌 遮住多少，和遮在哪里一样重要吗 用 PyTorch 跑一次训练更新 从图片到视频，离机器人规划还有多远 轮子被挡住时在哪里 接下来会往哪里走 如果我向左推一下，结果会怎样 《深度学习》共 25 篇 · 5 章 01 模型与机制 Attention DeepSeek_NSA MoE ICL-上下文学习 大模型结构原理与代码实现 Jev：不写字的决策模型，和它真正适合解决的问题 Clef 与 Clef-flash：决策模型第一次有了开源权重 JEPA 详解：从图像补全到机器人规划 02 训练与对齐 LLM微调：qwen2_chat模型部署和微调 大模型训练全流程：Pre-train、Fine-tune、RLHF、GRPO 与 DAPO 增量学习研究综述：理论、方法、应用与未来展望 PPO、DPO、GRPO 与 DAPO：大模型对齐算法对比 03 NLP 任务 文本分类 命名实体识别 04 推理与部署 深度学习开源框架 vllm使用教程 openbayes算力平台使用教程 vllm 05 基础与方法 对比了几种大模型在相同任务下的表现 字典学习（Dictionary Learning） 什么是算子？ mechine_learning_models JAX 数据生成与数据增强：技术地图与实践路线 数据清洗与后处理：从原始样本到可训练数据 目录 Build a kinder internet. — 扎塔-Zata 深度学习 JEPA 详解：从图像补全到机器人规划 遮住自行车的前轮，模型该猜像素还是猜特征？用一段可运行的 PyTorch 代码拆解 I-JEPA 的双编码器、掩码、损失和表征坍塌，再看 V-JEPA 2-AC 如何用动作预测做规划。 Dec 15, 2026 最后修改于 Dec 16, 2026 09:32 +0800 阅读时长: 3 分钟 拍一张自行车的侧面照，遮住前轮。沿着前叉往下看，你大概能指出车轴在哪里，甚至能比照后轮画出前轮的轮廓。可要把每根辐条的反光、轮胎上的泥点也画回原位，剩下的照片就给不出足够的线索了。 如果训练一个视觉模型，你希望它把多少精力花在猜泥点上？ JEPA（Joint Embedding Predictive Architecture，联合嵌入预测架构）给了我们一个选择。先用一个编码器把完整照片转成向量，再让另一个只看得到局部的模型预测前轮所在位置的向量。 哪些细节猜错了要扣分，取决于目标向量里保留了什么。 这也带来一个麻烦。像素是现成的，向量却是模型自己学出来的。要是它给所有照片都打出同一个向量，预测岂不是永远正确？理解 JEPA，得把目标怎么产生、模型怎么更新、最后怎么验收放在一起看。 一张照片，三种训练任务 假设照片大小是 224 × 224，每个图像块（patch）是 16 × 16。按行排开，整张图有 14 × 14 = 196 个位置。我们先固定照片，换三种出题方式。 方法 模型要做什么 用什么判分 MAE 根据可见块还原缺失块 重建像素与原图像素的误差，可先对块内像素归一化 SimCLR 从一批增强视图里认出同源的两张 正样本相对其他样本的相似度 I-JEPA 根据可见块和指定位置预测缺失块的特征 预测向量与该位置目标向量的距离 MAE 的一个 RGB 块恰好有 16 × 16 × 3 = 768 个数。假如 I-JEPA 选用特征维度为 768 的 ViT-B，两边的输出形状甚至可以完全一样。区别藏在每个数的含义里。前者可以按通道和坐标排回图像，后者的第 37 维代表什么，要看编码器学到了什么。 所以，看到论文里有一张补出了前轮的漂亮照片，先找一下是谁画的。 I-JEPA 论文图 6 用了额外训练的生成模型，把预测器输出解码成多个图像样本。多次采样中稳定出现的轮廓和不断变化的纹理，可以帮助我们推测向量保留了哪些信息。解码器也有自己的先验，单张图不足以证明预测器记住了某个细节。 跟着四个位置走完 I-JEPA 把网格缩小到 4 × 4，按行从 0 开始编号。让中央的 5、6、9、10 覆盖前轮，周围 12 块充当上下文。下面的例子只预测一个区域，方便跟踪每个张量。 谁能看到前轮 上下文编码器先拿到 12 个可见块。每个块做线性投影，再加上它在原图中的位置编码。第 7 块左边隔了两个空位，即使压紧序列，也要保留它原来的坐标。随后 Transformer 用自注意力整合车架、前叉、后轮之间的关系。 目标编码器走另一条路。它先对全部 16 个块做自注意力，最后才抽出 5、6、9、10 的输出。于是第 5 块的表示既能包含局部的金属线条，也能利用整辆车的形状。把这四块裁出来单独编码，得到的监督信号就变了。 这两条路径的先后顺序很容易写反。如果先让上下文编码器看完整张图，最后删掉四个目标 token，前叉所在的 token 早就可能通过注意力读过前轮。此时即使损失降得飞快，也说不清模型到底学会了什么。 预测器怎么知道要猜哪里 预测器接收可见块特征和四个查询向量。每个查询都由同一个可学习的 mask token 加上各自的位置编码组成。可以把它们读成四个问题，其中一个是「结合你看到的车架，第 5 块应该有什么特征？」 假设批大小为 2、特征维度为 32，可见特征的形状就是 [2, 12, 32] 。拼上四个查询，得到 [2, 16, 32] 。在这个简化实现里，预测器输出序列的最后四项与教师按同一顺序抽出的四项逐个比较。两边形状都是 [2, 4, 32] 。 有个容易漏掉的错误。把教师的索引改成 [5, 9, 6, 10] ，张量形状和损失函数都不会报错，但右上角的预测会拿左下角的答案判分。调试时，最好让两条路径共用同一份目标索引。 损失到底怎么算 用 \\(C\\) 表示可见位置集合，\\(T\\) 表示目标位置集合，\\(x\\) 是完整图像。把上下文编码器记作 \\(f_\\theta\\)，目标编码器记作 \\(f_{\\bar\\theta}\\)，预测器记作 \\(g_\\phi\\)。单个目标块的计算可以写成 $$ h_C=f_\\theta(x_C),\\qquad y_j=\\operatorname{stopgrad}\\big(f_{\\bar\\theta}(x)_j\\big),\\qquad \\hat y_j=g_\\phi(h_C,q_T)_j . $$ 其中 \\(q_T\\) 是整组位置查询。按 论文第 3 节 的平方 L2 写法，把每个位置的误差取平均，得到 $$ \\mathcal L=\\frac{1}{|T|}\\s"
+  }
+ ]
+}

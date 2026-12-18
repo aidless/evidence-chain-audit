@@ -1,0 +1,51 @@
+{
+ "id": "B3002",
+ "query": "它能把网站内容转成 LLM-ready 的干净数据（如 Markdown 等结构化格式）。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:17:32+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GitHub - hammasbuilds/web-to-markdown: Web pages to agent-ready markdown with the Python standard library alone, measured on 3,975 hand-labelled pages. · GitHub",
+   "url": "https://github.com/hammasbuilds/web-to-markdown",
+   "snippet": "## README.md"
+  },
+  {
+   "title": "GitHub - rexdivakar/llmparser: Turn any website into clean, structured content that language models can actually read. · GitHub",
+   "url": "https://github.com/rexdivakar/llmparser",
+   "snippet": "## README.md"
+  },
+  {
+   "title": "Turn any web page into AI-ready Markdown",
+   "url": "https://aingestor.com/",
+   "snippet": "Public demo live. Free API access available."
+  },
+  {
+   "title": "Contents API: Clean page content from any URL | You.com",
+   "url": "https://you.com/product/contents-api",
+   "snippet": "---"
+  },
+  {
+   "title": "Website to Markdown for LLMs & RAG — Content Extractor (fetchbase/website-to-markdown) Actor",
+   "url": "https://apify.com/fetchbase/website-to-markdown",
+   "snippet": "# Website to Markdown for LLMs & RAG — Content Extractor (`fetchbase/website-to-markdown`) Actor"
+  },
+  {
+   "title": "GitHub - elonfeng/url2md: Convert any URL to clean, AI-ready Markdown. CLI + API + SDK. · GitHub",
+   "url": "https://github.com/elonfeng/url2md",
+   "snippet": "# elonfeng/url2md"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/hammasbuilds/web-to-markdown",
+   "status": 200,
+   "text": "GitHub - hammasbuilds/web-to-markdown: Web pages to agent-ready markdown with the Python standard library alone, measured on 3,975 hand-labelled pages. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} hammasbuilds web-to-markdown Repository navigation Code Issues Pull requests Actions Projects Security and quality Insights More items web-to-markdown Public Notifications You must be signed in to change notification settings Fork 0 ( 0 ) Star 0 ( 0 ) You must be signed in to star a repository About Web pages to agent-ready markdown with the Python standard library alone, measured on 3,975 hand-labelled pages. Topics content-extraction html-to-markdown llm python web-scraping Resources Readme MIT license Activity Stars 0 stars Watchers 0 watching Forks 0 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 18 Commits 18 Commits Folders and files Name Name Last commit message Last commit date .github/ workflows .github/ workflows bench bench examples examples results results src/ web2md src/ web2md tests tests .gitignore .gitignore LICENSE LICENSE README.md README.md demo.py demo.py pyproject.toml pyproject.toml uv.lock uv.lock View all files Repository files navigation README MIT license More items web-to"
+  },
+  {
+   "url": "https://github.com/rexdivakar/llmparser",
+   "status": 200,
+   "text": "GitHub - rexdivakar/llmparser: Turn any website into clean, structured content that language models can actually read. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} rexdivakar llmparser Repository navigation Code Issues Pull requests Actions Projects Security and quality Insights More items llmparser Public Notifications You must be signed in to change notification settings Fork 0 ( 0 ) Star 2 ( 2 ) You must be signed in to star a repository About Turn any website into clean, structured content that language models can actually read. pypi.org/project/llmparser/ Topics adaptive-scrape-engine article-extractor llm llm-scraper nlp text-mining web-scraping Resources Readme MIT license Activity Stars 2 stars Watchers 1 watching Forks 0 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 13 Commits 13 Commits Folders and files Name Name Last commit message Last commit date .github/ workflows .github/ workflows docs docs llmparser llmparser spiders spiders tests tests .gitignore .gitignore LICENSE LICENSE README.md README.md evaluate.py evaluate.py pyproject.toml pyproject.toml scrapy.cfg scrapy.cfg sonar-project.properties sonar-project.properties View all files Repository files navigation README MIT lic"
+  }
+ ]
+}

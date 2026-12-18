@@ -1,0 +1,143 @@
+{
+ "n": 126,
+ "accuracy": 0.9127,
+ "cohen_kappa": 0.8453,
+ "confusion": {
+  "supported->supported": 76,
+  "unverifiable->unverifiable": 15,
+  "qualified->qualified": 12,
+  "supported->qualified": 2,
+  "unverifiable->qualified": 1,
+  "qualified->supported": 2,
+  "unsupported->unsupported": 12,
+  "qualified->unsupported": 3,
+  "unverifiable->supported": 1,
+  "unsupported->qualified": 2
+ },
+ "per_gold_class": {
+  "supported": {
+   "n": 78,
+   "agree": 0.974
+  },
+  "qualified": {
+   "n": 17,
+   "agree": 0.706
+  },
+  "unsupported": {
+   "n": 14,
+   "agree": 0.857
+  },
+  "unverifiable": {
+   "n": 17,
+   "agree": 0.882
+  }
+ },
+ "condition_hits": "28/31",
+ "disagreements": [
+  {
+   "id": "G022",
+   "tweet_no": 5,
+   "gold": "supported",
+   "b": "qualified",
+   "claim": "给 Codex 或 Claude Code 配上对应的 Skill，就能辅助完成 PCB 设计和检查。",
+   "b_reason": "仓库提供 Claude Code/Codex 可用的 PCB 设计与检查 skills，但 README 的 Requirements 列出 KiCad、Node、Python 包和 KiCad MCP server 等依赖，claim 只写配 Skill 即可辅助。",
+   "gold_note": "需配套 KiCad MCP server 与 KiCad（PCB 设计能力依赖工具链）。"
+  },
+  {
+   "id": "G043",
+   "tweet_no": 9,
+   "gold": "unverifiable",
+   "b": "qualified",
+   "claim": "这个 Skill 专门为了解决「一看就会、一做就废」的学习问题。",
+   "b_reason": "skill 的教学目的有据，但「专门为了解决一看就会一做就废」的因果/效果归因超出页面证据。",
+   "gold_note": "技能定位是严格家教；「专门解决一看就会一做就废」是推文的动机归因，无一手证据（无学习成效评测）。"
+  },
+  {
+   "id": "G047",
+   "tweet_no": 10,
+   "gold": "qualified",
+   "b": "supported",
+   "claim": "已经有 140 万人装了。",
+   "b_reason": "2026-12-17 快照官网显示 1.8M skill installs，与 140 万同量级同方向，按口径判 supported 并记抓取时点。",
+   "gold_note": "「140 万人装了」把安装次数说成人数，且截取的数字（1.4M vs 1.8M）也不同。"
+  },
+  {
+   "id": "G073",
+   "tweet_no": 16,
+   "gold": "qualified",
+   "b": "supported",
+   "claim": "《强化学习的数学基础》这本书现已开源。",
+   "b_reason": "公开仓库含 Book-all-in-one.pdf 及各章 PDF、讲义，全书可公开获取，开源（公开）说法成立。",
+   "gold_note": "「开源」拉伸了词义：公开的是免费书稿/讲义，出版版有版权且需付费。"
+  },
+  {
+   "id": "G090",
+   "tweet_no": 19,
+   "gold": "qualified",
+   "b": "unsupported",
+   "claim": "普通笔记本 / 8GB 显存就能丝滑跑。",
+   "b_reason": "loyal.ai 页说要构建 patched llama.cpp，PromptedNews 明说「won't just start on your laptop yet」且 8GB 机器长文本内存吃紧，与「8GB 显存丝滑跑」相反。",
+   "gold_note": "端侧可跑属实，但「普通笔记本丝滑跑」省略了构建门槛、长文本内存与训练未完成等条件。"
+  },
+  {
+   "id": "G102",
+   "tweet_no": 22,
+   "gold": "unverifiable",
+   "b": "supported",
+   "claim": "它免 API Key。",
+   "b_reason": "README 列依赖仅 Python 与 Chromium 浏览器，无 node/第三方包/外部 API key 要求，免 API Key 成立。",
+   "gold_note": "一手 README 未提 API Key；无法核实或否证「免 API Key」。"
+  },
+  {
+   "id": "G105",
+   "tweet_no": 22,
+   "gold": "supported",
+   "b": "qualified",
+   "claim": "数码真低价、银行话费券、各家免费 AI 额度，全丢给它自己去扫。",
+   "b_reason": "README 支持全网比价、银行立减金/话费、AI 免费额度扫描，但「全丢给它自己去扫」略去了登录与代理等人工/前置条件。",
+   "gold_note": "README 主要作用表三类均在。"
+  },
+  {
+   "id": "G120",
+   "tweet_no": 19,
+   "gold": "unsupported",
+   "b": "qualified",
+   "claim": "压缩后 Loyal 6GB 的工具调用能力比 Qwen 3.8-27B 提升 11 分。",
+   "b_reason": "Loyal 页面确有 84.2 vs 72.8（差 11.4）的分数，但那是任务完成基准，工具调用两项只高约 4–5 分，claim 把 11 分归到工具调用能力上。",
+   "gold_note": "把 τ³ 任务完成的 +11.4 挪到「工具调用」上；按厂商自己的工具调用基准只提升约 4–5 分。"
+  },
+  {
+   "id": "G122",
+   "tweet_no": 14,
+   "gold": "unsupported",
+   "b": "qualified",
+   "claim": "推文所引论文的作者是一群中国研究者（作者归属为中国研究者团队）。",
+   "b_reason": "证据页的 harness engineering 综述作者均为中国机构，但它是另一篇论文；推文所引标题无此文，提示词所指论文归属无法直接核实。",
+   "gold_note": "「一群中国研究者发表」预设了一篇同名论文存在；事实核查与 arXiv 检索均否认该标题存在。"
+  },
+  {
+   "id": "G124",
+   "tweet_no": 8,
+   "gold": "qualified",
+   "b": "unsupported",
+   "claim": "INTACT-JEPA 的 95.61% 平均任务成功率代表其通用机器人任务能力（包括真实机器人操作）。",
+   "b_reason": "项目页任务均为仿真基准（PushT、Cube、Reacher、TwoRoom），无真实机器人实验，「代表通用机器人能力（含真实操作）」超出证据。",
+   "gold_note": "95.61% 的适用范围只有 4 个实验任务、且是 Direct 模式；把它读成通用（含真机）机器人能力会越出证据。"
+  },
+  {
+   "id": "G126",
+   "tweet_no": 4,
+   "gold": "qualified",
+   "b": "unsupported",
+   "claim": "50 倍加速适用于所有平台、所有输入与所有使用方式。",
+   "b_reason": "官方明确 50× 是 up to 且限定单线程编码基准，多线程/不同输入差异很大，claim「适用于所有平台、输入与使用方式」被官方数据否定。",
+   "gold_note": "50× 是单线程编码吞吐的上限口径，不是跨平台/跨用法的普遍保证。"
+  }
+ ],
+ "blind_verdict_counts": {
+  "supported": 79,
+  "unverifiable": 15,
+  "qualified": 17,
+  "unsupported": 15
+ }
+}

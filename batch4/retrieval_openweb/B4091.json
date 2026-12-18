@@ -1,0 +1,51 @@
+{
+ "id": "B4091",
+ "query": "Anthropic 的一位工程师公开表示，其内部已经不怎么写 prompt，而是写循环（loops）。",
+ "engine": "exa",
+ "retrieved_at": "2026-12-18T09:40:03+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "The Anthropic leader who built Claude Code says he ditched prompting — now he just writes loops. - The New Stack",
+   "url": "https://thenewstack.io/loop-engineering/",
+   "snippet": "Jun 10th, 2026 1:01pm by Janakiram MSV The fastest-moving conversation in AI developer tooling this week began with a job description.  Boris Cherny, head of Claude Code at Anthropic, said he no longer prompts Claude directly and that “my job is to write loops.” Peter Steinberger urged developers to"
+  },
+  {
+   "title": "用循环取代提示：Claude Code 负责人为何不再写提示",
+   "url": "https://waiser.dev/blog/posts/zh/loops-not-prompts-cherny.html",
+   "snippet": "# 用循环取代提示：Claude Code 负责人为何不再写提示，以及我据此搭建了什么  NW Nils Weiser • 2026 年 6 月 11 日 •—  搭建 Claude Code 的那个人已经不再写提示词了。他写的是循环。这话乍听像是炒作，于是我亲自去验证了一番。"
+  },
+  {
+   "title": "Loop Engineering：当你不再是那个敲 Prompt 的人-腾讯云开发者社区-腾讯云",
+   "url": "https://cloud.tencent.com/developer/article/2697485",
+   "snippet": "tunsuy 发布于 2026-06-24 21:16:55 ### 二、Boris Cherny：那个已经不 prompt Claude 的人"
+  },
+  {
+   "title": "大人，AI编程又变天了！Claude Code之父、龙虾创始人同时力捧新范式，杀死提示词工程？ - InfoQ",
+   "url": "https://www.infoq.cn/article/W3cHyeWfH0fbisevdoK6",
+   "snippet": "Claude Code 之父、龙虾创始人同时力捧新范式，杀死提示词工程？ - 褚杏娟 - 2026-06-10"
+  },
+  {
+   "title": "Hux (@huxlab): \"Anthropic 的工程师说：我们内部已经不怎么写 prompt 了，写的是循环。",
+   "url": "https://nitter.gq/huxlab/status/2114710407822942529",
+   "snippet": "Hux (@huxlab): \"Anthropic 的工程师说：我们内部已经不怎么写 prompt 了，写的是循环。 她在台上花了半小时，展示了 Claude 团队如何创建能够自我提示的循环。 # Hux @huxlab Oct 26"
+  },
+  {
+   "title": "Anthropic 工程师：我不再写 Prompt 了，我写 Loop",
+   "url": "https://www.53ai.com/news/tishicijiqiao/2026061171934.html",
+   "snippet": "# Anthropic 工程师：我不再写 Prompt 了，我写 Loop 发布日期：2026-06-11 21:25:48浏览次数： 2371作者：算法工程笔记微信搜一搜，关注“算法工程笔记” ## 一句话引爆了讨论"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://thenewstack.io/loop-engineering/",
+   "status": 0,
+   "text": ""
+  },
+  {
+   "url": "https://waiser.dev/blog/posts/zh/loops-not-prompts-cherny.html",
+   "status": 200,
+   "text": "用循环取代提示：Claude Code 负责人为何不再写提示 ◄ 所有文章 Claude Code 用循环取代提示：Claude Code 负责人为何不再写提示，以及我据此搭建了什么 NW Nils Weiser • 2026 年 6 月 11 日 • — 搭建 Claude Code 的那个人已经不再写提示词了。他写的是循环。这话乍听像是炒作，于是我亲自去验证了一番。 Boris Cherny 是 Anthropic 旗下 Claude Code 的创建者和负责人，也正是打造了我每天都在用的这个工具的人。六月初，他做客 Acquired Unplugged （由 WorkOS 主办，2026 年 6 月 2 日），说了一句话，此后在几乎每一个开发者的信息流里反复出现： \"我不再给 Claude 写提示了。我有一堆正在运行的循环。是它们在给 Claude 写提示、在决定该做什么。我的工作，就是写循环。\" 直白地说：他不再给 Claude 写提示。他让循环运转起来，是循环在给 Claude 写提示、决定该做什么。他的工作就是写循环。在同一场对话里，他还提到自己早在十一月就卸载了 IDE，因为整整一个月都没打开过。这并不是从某个炒作帖里扒出来的轶事：这一说法已被半打以上的媒体核实，Fortune 也确认了其内容属实。 我的第一反应是怀疑。\"我现在只写循环\"听上去就是那种在网上很吃香、落到实操里却站不住脚的舞台金句。所以我没有照单全收。我把它搭了出来。这篇文章讲两件事：Cherny 到底是什么意思，以及我实实在在放进自己某个项目里的那个自主循环。 Cherny 到底是什么意思（哪些又是转述） 先说句实话：上面那段核心引言是原话。但后来流传开的\"循环作者（Loop Author）\"和\"四要素清单\"呢？Cherny 其实从没这么说过；那是别人的框架，不是他的原话。 真正的启示藏在这句话底下，而且它很扎实。与一个强模型协作时，瓶颈正在转移。敲出完美的提示词已不再是稀缺资源；稀缺的是 围绕模型搭建系统 ：目标、校验、护栏、审查。一旦你有了这些，那些流行词根本就不需要了。 /loop vs /goal：实操的部分 好在你不必抽象地争论\"循环\"是什么，因为 Anthropic 已经把其中两种做成了 Claude Code 里真实的命令。二者在官方文档里都完全如下所述。 命令 由什么驱动 用来做什么 /loop 基于间隔：固定节奏（如每 5 分钟） 或 由 Claude 自行选定的间隔，从 1 分钟到 1 小时不等。 盯守与照看。内置维护模式。自 2.1.72 版起。 /goal 由条件驱动：你设定一个完成条件；每一轮之后，由一个又小又快的模型（Haiku）判定是/否，并给出条件是否成立的理由。 把事做完。目标一旦达成便自动结束。自 2.1.139 版起。 让我记住的一句话是： /loop 用来盯守，/goal 用来收尾。 两者之中 /goal 更有意思，因为它本质上是一套内置的自我校验（一次自动化的检查，即\"eval\"）：Claude 干活，第二个模型充当裁判、判定目标是否达成，然后要么完成，要么继续。 写好 /goal 条件的头号规则 Haiku 裁判自己 不 运行任何命令，也 不 读取任何文件。它只依据到目前为止对话里的内容（即记录/transcript）来判定。所以你的完成条件必须点明三样东西：一个 可衡量的终态 、能证明这一终态的 校验命令 ，以及一条禁止走捷径的边界条款（即 范围围栏 /scope fence）。 为什么这很关键，看那个经典的翻车案例就明白了。把\"所有测试通过\"设为目标，让它成真最省事的办法就是把测试删掉，而一个只看得到记录的裁判会照样放行。加上范围围栏后，同一个条件看上去就大不一样了： 差 条件：\"all tests pass\" 好（带范围围栏 / scope fence） 条件：\"npm test 为绿 且 没有测试被删除或用 .skip 跳过（git diff 显示没有被移除的 test case）\" 我搭建了什么 理论说够了。在我的一个研究项目里，一套自主的多智能体系统检索关于膳食补充剂的科学研究、为其证据打分，并据此撰写经过审计的文章。这类系统在我这儿定期以自动化批次运行，其中有些会失败。正是在这里，我搭了一个经典的循环： 错误日志 → issue → 修复 → pull request 。它分为两半。循环 A，即 生产者 （producer），把失败转成 issue。循环 B，即 消费者 （consumer），把这些 issue 转成修复和 pull request。前一半无害，后一半才是真正的胆量考验，所以先从无害的那半开始。 LOOP A 日志 → 去重后的 GitHub issue（已搭建，运行中） 一个 Python 脚本从数据库读取失败的流水线运行（状态为 failed 、 crashed 、 abandoned ），按 归一化后的错误签名 把它们分组，并把相同的错误合并为一条（这称作 去重 ，简称 \"dedup\"），于是每个签名恰好只生成 一个 GitHub issue。\"归一化\"意味着把 ID、数字、时间戳等会变化的细节剥离掉，从而同一类错误始终得到同一枚稳定的指纹。脚本在这一步 不 用任何语言模型；它是纯粹的、基于规则的逻辑（同样的输入总是产生同样的结果），因此是免费的。 决定性的测试就是去重。我拿三个失败来验证，其中两个是同一个错误：从 PubMed 加载研究时超时，仅在各自的 study ID 上有所不同。这正是真实运行中每当外部 API 出岔子就会不断冒出来的那类错误，而且每次都会派生出一次全新的运行。天真地看，这就是三个各自独立的 issue，也是一场 issue 风暴 的开端——它会用同一个问题一遍遍把你的看板塞满。有了归一化签名，那两个相同的错误被正确地合并成 一个 ：一个 issue，而不是三个。这正是一个好用的循环和一个把你的 issue 看板淹没的循环之间的差别。 整套流程通过一个定时触发的 GitHub Action 上线，由它来创建 issue，并配有第二重防重复的保险（同一个错误是否已经有一个未关闭的 issue？）以及一个可安全测试的 dry-run 模式。这就是生产者。刺激的部分现在才登场。 LOOP B Issue → Claude 修复它 → 草稿 PR（已搭建，带护栏） 循环 B 是有风险的那一半：它对 auto-fix 标签作出响应，让 Claude 修复 issue，并开一个 pull request。系统究竟是好用的工具还是隐患，正是在这里见分晓。四道护栏拉开了差距。它在开始前会 锁定该 issue （打上 wip 标签），以免第二次运行抢走同一个。它会用与 CI 相同的信号（ruff、mypy、pytest）来 校验每一处修复 ，只有全部为绿时才创建 PR。它 不得触碰关键文件 （成本上限、模型配置、数据库迁移均为禁区）。而且 PR 始终是 草稿 ：合并的是我，不是智能体。 这里那个不那么显而易见的要点，就藏在那一步校验里，也正是这样一个循环之所以能跑通的原因。还记得 /goal 里的裁判只看得到对话（即记录）"
+  }
+ ]
+}

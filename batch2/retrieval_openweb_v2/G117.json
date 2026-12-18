@@ -1,0 +1,46 @@
+{
+ "id": "G117",
+ "query": "公开的《强化学习的数学基础》内容等同于正式出版版，读者无需购买即可得到全部正文。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T21:12:27+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Mathematical Foundations of Reinforcement Learning | Springer Nature Link",
+   "url": "https://link.springer.com/book/10.1007/978-981-97-3944-8",
+   "snippet": "# Mathematical Foundations of Reinforcement Learning"
+  },
+  {
+   "title": "GitHub - CHENHUNGCHUN/book-mathematical-foundation-of-reinforcement-learning: This is the homepage of a new book entitled \"Mathematical Foundations of Reinforcement Learning.\" · GitHub",
+   "url": "https://github.com/CHENHUNGCHUN/book-mathematical-foundation-of-reinforcement-learning",
+   "snippet": "# CHENHUNGCHUN/book-mathematical-foundation-of-reinforcement-learning"
+  },
+  {
+   "title": "Mathematical Foundations of Reinforcement Learning - GitHub",
+   "url": "https://raw.githubusercontent.com/mathfoundationrl/book-mathematical-foundation-of-reinforcement-learning/0e348961c28496096d308f1066009266b3674c5a/Book-all-in-one.pdf",
+   "snippet": "# **Mathematical Foundations of Reinforcement Learning**"
+  },
+  {
+   "title": "GitHub - MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning: This is the homepage of a new book entitled \"Mathematical Foundations of Reinforcement Learning.\" · GitHub",
+   "url": "https://github.com/MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning",
+   "snippet": "# MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning"
+  },
+  {
+   "title": "Mathematical Foundations of Reinforcement Learning - GitHub",
+   "url": "https://raw.githubusercontent.com/MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning/refs/heads/main/Book-all-in-one.pdf",
+   "snippet": "# **Bibliography**"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://link.springer.com/book/10.1007/978-981-97-3944-8",
+   "status": 200,
+   "text": "Mathematical Foundations of Reinforcement Learning | Springer Nature Link Skip to main content Advertisement Log in Menu Find a journal Publish with us Track your research Search Saved research Cart Home Textbook Mathematical Foundations of Reinforcement Learning Textbook © 2025 Save textbook View saved research Accessibility information Overview Authors: Shiyu Zhao ORCID: https://orcid.org/0000-0003-3098-8059 0 Shiyu Zhao School of Engineering, Westlake University, Hangzhou, China View author publications Search author on: PubMed Google Scholar Offers a friendly mathematical intro to reinforcement learning for thorough and swift understanding Covers coherent and systematic content including fundamental concepts, basic problems, and classic algorithms Includes a wealth of examples to help illustrate the topics discussed 30k Accesses 43 Citations 3 Altmetric This is a preview of subscription content, log in via an institution to check access. Access this book Log in via an institution Subscribe and save Springer+ from €37.37 /Month Receive 10 units per month Download 1 article/chapter for 1 unit Get selected eBooks for 7 units Cancel anytime View plans Buy Now eBook EUR 71.68 Price includes VAT (China (P.R.)) Available as PDF Read on any device Instant download Own it forever Buy eBook Softcover Book EUR 59.99 Price excludes VAT (China (P.R.)) Compact, lightweight edition Free shipping worldwide - view details Buy Softcover Book Hardcover Book EUR 84.99 Price excludes VAT (China (P.R.)) Durable hardcover edition Free shipping worldwide - view details Buy Hardcover Book Tax calculation will be finalised at checkout Licence this eBook for your library Learn about institutional subscriptions Other ways to access Licence this eBook for your library Institutional subscriptions About this book This book provides a mathematical yet accessible introduction to the fundamental concepts, core challenges, and classic reinforcement learning algorithms. It aims to help readers understand the theoretical foundations of algorithms, providing insights into their design and functionality. Numerous illustrative examples are included throughout. The mathematical content is carefully structured to ensure readability and approachability. The book is divided into two parts. The first part is on the mathematical foundations of reinforcement learning, covering topics such as the Bellman equation, Bellman optimality equation, and stochastic approximation. The second part explicates reinforcement learning algorithms, including value iteration and policy iteration, Monte Carlo methods, temporal-difference methods, value function methods, policy gradient methods, and actor-critic methods. With its comprehensive scope, the book will appeal to undergraduate and graduate students, post-doctoral researchers, lecturers, industrial researchers, and anyone interested in reinforcement learning. Similar content being viewed by others Introduction to Reinforcement Learning Chapter © 20"
+  },
+  {
+   "url": "https://github.com/CHENHUNGCHUN/book-mathematical-foundation-of-reinforcement-learning",
+   "status": 0,
+   "text": ""
+  }
+ ]
+}

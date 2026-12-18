@@ -1,0 +1,51 @@
+{
+ "id": "B3020",
+ "query": "它可以复刻任何爆款视频（没有平台或来源限制）。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:20:01+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "教你用WorkBuddy复刻任何爆款视频 | 人人都是产品经理",
+   "url": "https://www.woshipm.com/ai/6467542.html",
+   "snippet": "## 教你用WorkBuddy复刻任何爆款视频"
+  },
+  {
+   "title": "爆款视频复刻工具：AI 一键复刻抖音爆款视频，首条免费 | Faceless Reels",
+   "url": "https://facelessreels.video/zh/tools/ai-viral-video-cloner",
+   "snippet": "AI 爆款视频复刻"
+  },
+  {
+   "title": "媒体处理 爆款复刻_腾讯云",
+   "url": "https://cloud.tencent.com/document/product/862/135652",
+   "snippet": "[文档中心](https://cloud.tencent.com/document/product) _>_ [媒体处理](https://cloud.tencent.com/document/product/862) _>_ [AIGC 与多模态理解接入教程](https://cloud.tencent.com/document/product/862/132094) _>_ [AI 视频生成](https://cloud.tencent.com/document/product/862/135644) _>_ [场景化应用](https://cloud.tencent.com/docume"
+  },
+  {
+   "title": "TikTok 爆款视频复刻 · 一键做同款带货视频 | Clipcat",
+   "url": "https://clipcat.ai/zh/viral-video-cloning",
+   "snippet": "# TikTok 带货视频爆款复刻"
+  },
+  {
+   "title": "Clone Any Viral Video with AI Agents, Open Source | Hypit",
+   "url": "https://hypit.ai/",
+   "snippet": "Bach 1.0 Pro is free for a limited time / Generate videos free every day"
+  },
+  {
+   "title": "GitHub - ChatCut-Inc/viral-video-cloner: Recreate viral videos with your AI agent. Keep the moves, the camera and every cut; swap in your people, products and world. · GitHub",
+   "url": "https://github.com/ChatCut-Inc/viral-video-cloner",
+   "snippet": "## README.md"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.woshipm.com/ai/6467542.html",
+   "status": 200,
+   "text": "教你用WorkBuddy复刻任何爆款视频 | 人人都是产品经理 首页 培训课程 名师辅导课 AI产品经理转岗特训营 BAT大厂产品运营体系课 B端C端全栈产品经理私教课 查看更多 个人自学课 互联网运营能力进阶 业务产品经理能力进阶 电商产品经理从入门到进阶 查看更多 企业内训课 数字化产品经理课 商业化产品实战课 数字化营销体系课 B端运营实战课 私域流量实战课 数据分析体系课 查看更多 分类浏览 业界动态 31552篇文章 产品设计 19599篇文章 产品运营 15379篇文章 产品经理 9606篇文章 职场攻略 5473篇文章 营销推广 4994篇文章 交互体验 3962篇文章 分析评测 3719篇文章 创业学院 2493篇文章 用户研究 1922篇文章 数据分析 1812篇文章 原型设计 1436篇文章 活动讲座 问答 企业培训 AI社区 摸鱼 HarmonyOS 搜索 APP 起点课堂会员权益 职业体系课特权 线下行业大会特权 个人IP打造特权 30+门专项技能课 1300+专题课程 12场职场软技能直播 12场求职辅导直播 12场专业技能直播 会员专属社群 荣耀标识 {{ userInfo.member ? '查看权益' : '开通会员' }} 发布 注册 | 登录 登录人人都是产品经理即可获得以下权益 关注优质作者 收藏优质内容 查阅浏览足迹 免费发布作品 参与提问答疑 交流互动学习 立即登录 首次使用？ 点我注册 教你用WorkBuddy复刻任何爆款视频 马佳彬 2026-09-21 1 评论 1608 浏览 3 收藏 11 分钟 开源工具 Hypit 不是简单的 Skill，而是一整套视频制作语言与系统。装进 WorkBuddy 后，丢一条爆款视频进去，就能复刻出包含画面、字幕、B-roll 与特效的完整工作流，代码渲染的画面无需再接视频模型。 说到爆款视频的复刻，场景需求还是挺多的，比如复刻一些带货的短视频，TVC广告，信息流广告，AI特效视频等等。 按以前的操作方法，是给Agent安装一个所谓的爆款视频复刻Skill，这类Skill会有一个拆解视频脚本的流程，然后还有可能使用多模态模型来反推视频的生成提示词。 当然，像市面上专业的AI视频生产工具，比如libTV、Lovart都有类似的爆款复刻功能，甚至于即梦都推出了这样的工具。 但这些工具的使用基本都得要会员或者要积分，再者大部分小白用户是没有必要去开通使用的。如果有类似Skill这样简单的爆款视频复刻工具，那随便一个Agent装完就能用了，更方便一些。 01 Hypit 是什么 所以今天老马要给大家分享的就是这样一个开源工具，它叫 Hypit ，可以让让AI Agent复刻任何爆款视频，但它不是一个简单的Skill，而是一整套的完整制作视频的语言和系统。 给你的WorkBuddy装上Hypit，再给它一条视频，WorkBuddy就能把它复刻成一份完整的工作流，包括了画面、字幕、B-roll、特效等等。 需要说明的一点是，Hypit不仅能复刻视频，还可以使用它提供的模板，描述你想要生成的视频效果，让WorkBuddy从零开始写一套视频生成工作流。 Hypit最终输出的是视频制作的工作流，但是最终的视频生成，你是需要接入视频生成模型的。当然了，如果是用字幕、动效和代码渲染生成的画面，那是不需要视频生成模型的，直接就能编译成片。 一句话概括就是一般正常的视频生成，需要接入视频生成模型。如果是代码生成的动画视频，那就不需要接入，只使用你当前的大语言模型，消耗token就行了。 Hypit的开源地址如下： github.com/hypit-ai/hypit 你如果想进一步了解Hypit的更多功能和使用场景，可以把上面的开源地址发给WorkBuddy，让它去帮你整理解读总结。 老马这里就不给大家详细介绍过多了，基本的功能都涉及到了，至于你要拿来复刻什么，复刻后能达到什么样的效果，其实最终还是取决于你接入的是什么视频生成模型。 02 视频生成模型怎么选 按目前AI行业的情况来看，排除掉国外的模型，国内的视频生成模型，排名第一的就是字节的Seedance2.5，再低一个版本的是Seedance2.0。 Seedance模型在字节旗下的即梦、豆包、小云雀等产品上都可以使用，不过我们要接入WorkBuddy的话，还是得去火山引擎的网站申请API。 Seedance模型除了贵之外没啥毛病，最新的2.5效果是最好的。其次是Minimax的H3，这是一个开源的模型，你也可以在MiniMax的开放平台申请API接入。 再往下排名就是什么可灵、Vidu、混元之类的了，当然之前开源的视频生成模型还有千问的wan系列，不过现在已经不开源了，最新版本是Wan3.0。 老马的建议是你真要搞AI视频生成，还是得投入的，有钱的不要考虑太多， 直接选Seedance模型 。预算有限的就选择H3或者Wan3.0，或者不争气开倒车的可灵。 接入API是一般最佳的选择，因为你要部署开源的视频生成模型，选择性其实也不多，还得有足够的硬件资源，显卡现在这么贵，你还得折腾什么Comfyui之类的。 当然，你要求不高的，等下也可以学老马一样操作。老马是为了演示，所以直接用的WorkBuddy内置的Videogen去生成视频。Videogen是WorkBuddy的视频生成能力，并不特指哪一个视频生成模型。 这个能力背后有时候会调用混元的视频生成模型，有时候是可灵的，好像没啥规律，消耗的是WorkBuddy的积分。 你要是真对AI视频生成模型不熟悉，你就直接问WorkBuddy，让它给你全网搜索后，列举出来，开源跟闭源的，哪些收费哪些免费等等，老马就不再继续啰嗦了。 03 实操：1:1复刻吉列剃须刀广告 下面直接进入实操环节，首先是在WorkBuddy上新建一个任务，输入下面的提示词，让它安装部署好Hypit这个项目： 部署这个项目 github.com/hypit-ai/hypit 模型依旧选择GLM-5.3-Flash，大概花了7分钟左右，WorkBuddy就部署完成了。部署完成之后，其实你可以继续追问WorkBuddy，Hypit到底有什么功能，能做什么的： 接下来老马找了一个广告视频，是在视频号上面刷到吉列剃须刀广告，视频时长15秒，正好可以拿来1:1复刻一下，原广告视频如下： 在刚才部署好Hypit的对话窗口中，上传吉列剃须刀的广告视频文件，然后加上下面的一句提示词即可：/hypit 复刻这条视频 gillette.mp4 这时，Hypit跑了一会儿之后，会跟我们确认几件事情。比如你复刻的目的是什么，一二三个选项给你点击选择，第四个选项你是可以输入自己其它的需求。老马输入的是1:1同款复刻，把吉列的名字改成老马： 第二件事情就很关键了，Hypit会问你接入什么视频生成模型。Hypit本身自己有一个叫HypiHub的平台，就类似于提供各种视频生成模型API服务的，你可以登录后使用，但照样得充值。 另外就是你去火山引擎、或者MiniMax开放平台上自己注册申请了API Key的，那就可以使用你自己的API Key。 如果是选择只做解析和脚本，那解析出来的脚本内容，你就"
+  },
+  {
+   "url": "https://facelessreels.video/zh/tools/ai-viral-video-cloner",
+   "status": 0,
+   "text": ""
+  }
+ ]
+}

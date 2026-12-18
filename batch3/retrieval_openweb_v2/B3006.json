@@ -1,0 +1,51 @@
+{
+ "id": "B3006",
+ "query": "它不仅能抓单页，还支持整站爬取（Crawl），把整个网站的内容转成 LLM-ready 数据。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:17:42+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Web Crawling API to Turn Whole Sites into LLM-Ready Data ...",
+   "url": "https://www.firecrawl.dev/crawl",
+   "snippet": "# Web Crawling API - Part of the Firecrawl web data API"
+  },
+  {
+   "title": "Quickstart | LLMCrawl Documentation",
+   "url": "https://docs.llmcrawl.dev/",
+   "snippet": "Introduction"
+  },
+  {
+   "title": "Website Content Crawler (automly/website-content-crawler) Actor",
+   "url": "https://apify.com/automly/website-content-crawler",
+   "snippet": "# README"
+  },
+  {
+   "title": "docs.crawlberg.xberg.io - crawlberg | crawlberg",
+   "url": "http://docs.crawlberg.xberg.io/",
+   "snippet": "# crawlberg"
+  },
+  {
+   "title": "Web Crawler API: Crawl a Whole Website to Markdown for AI",
+   "url": "https://geekflare.com/crawl/",
+   "snippet": "# Crawl API. A whole website, as Markdown."
+  },
+  {
+   "title": "Crawl - AnyCrawl Docs",
+   "url": "https://docs.anycrawl.dev/en/general/crawl",
+   "snippet": "Crawl"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.firecrawl.dev/crawl",
+   "status": 0,
+   "text": ""
+  },
+  {
+   "url": "https://docs.llmcrawl.dev/",
+   "status": 200,
+   "text": "llmcrawl Docs Skip to Content llmcrawl llmcrawl Search ⌘ K Introduction Quickstart Dashboard Model Context Protocol (MCP) API reference JavaScript rendering Structured extraction Webhooks x402 payments Introduction Introduction Turn websites into LLM-ready data — markdown, HTML, links, screenshots and structured JSON. Copy Markdown Open llmcrawl turns web pages into clean, structured data your applications and agents can use: markdown, HTML, links, screenshots and schema-driven JSON. Point it at a single page or a whole site — from the dashboard or the REST API — and get content you can index, fine-tune on, feed to an agent or store in your own pipeline. Connect an AI client directly with the MCP server . What you can do Copy Anchor Link Scrape — one page in one request: markdown, HTML, raw HTML, links and screenshots. Crawl — follow a whole site with include/exclude path filters, depth limits and robots.txt support. Map — discover the URLs on a site before deciding what to scrape. Extract — return structured JSON matching a schema you define. Webhooks — receive a POST when a scrape finishes or a crawl completes. How it works Copy Anchor Link Call the API with your API key — or pay per request with x402 and no account at all. llmcrawl fetches the page, rendering JavaScript in a real browser when needed, and retries with a browser-grade request if a site resists the first attempt. The page is converted to the formats you asked for and returned as JSON. The API base URL Copy Anchor Link Every endpoint lives under a single base URL — the hosted API at https://api.llmcrawl.dev . Examples in these docs use: Copy Text export LLMCRAWL_API_URL = https://api.llmcrawl.dev export LLMCRAWL_API_KEY = llmcrawl_your_key_here Quickstart Dashboard MCP server API reference Structured extraction Webhooks JavaScript rendering x402 payments Quickstart Get an API key and make your first scrape, crawl and map. On this page What you can do How it works The API base URL"
+  }
+ ]
+}

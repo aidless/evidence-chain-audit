@@ -1,0 +1,51 @@
+{
+ "id": "G014",
+ "query": "哪怕照片中不含 GPS、路牌或文字信息，geo-sleuth 也能凭山脊、桥墩、阴影、卫星地图等线索锁定拍摄位置。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T17:54:23+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GitHub - Oldcircle/geo-sleuth: An agent skill that finds where a photo was taken — OpenStreetMap geometry, elevation skylines, satellite imagery and street view — and shows its work. Works with Claude",
+   "url": "https://github.com/OLDCIRCLE/GEO-SLEUTH",
+   "snippet": "## Why geo-sleuth"
+  },
+  {
+   "title": "geo-sleuth/README.zh-CN.md at main · Oldcircle/geo-sleuth · GitHub",
+   "url": "https://github.com/Oldcircle/geo-sleuth/blob/main/README.zh-CN.md",
+   "snippet": "<a href=\"https://docs.github.com/en/copilot/concepts/agents/about-agent-skills\"><img alt=\"GitHub Copilot\" src=\"https://img.shields.io/badge/GitHub%20Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white\"></a>"
+  },
+  {
+   "title": "GitHub - Geo-Sleuth-Skill/Geo-Sleuth: Geo Sleuth Skill investigates where a photo was taken using visual clues, map geometry, terrain, and supporting imagery. This Geo Sleuth Skill guide explains cand",
+   "url": "https://github.com/Geo-Sleuth-Skill/Geo-Sleuth",
+   "snippet": "## Why geo-sleuth"
+  },
+  {
+   "title": "一张没 GPS 的照片，AI 凭山脊和桥墩定位到 2 米内：开源 geo-sleuth - 偶遇小屋",
+   "url": "https://oyxw.com/archives/geo-sleuth-photo-geolocation-2m-20261202",
+   "snippet": "发布于 2026-12-02 / 28,909 阅读"
+  },
+  {
+   "title": "删掉 EXIF 也藏不住：一张照片的拍摄点，是怎么被算到 2 米的-腾讯云开发者社区-腾讯云",
+   "url": "https://developer.cloud.tencent.com/article/2767438",
+   "snippet": "# 删掉 EXIF 也藏不住：一张照片的拍摄点，是怎么被算到 2 米的"
+  },
+  {
+   "title": "geo-sleuth：给智能体一双地理侦探的眼睛，从一张照片定位到米",
+   "url": "https://mp.weixin.qq.com/s/XtnVB8eO2-45aDLIL1deng",
+   "snippet": "# geo-sleuth：给智能体一双地理侦探的眼睛，从一张照片定位到米"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/OLDCIRCLE/GEO-SLEUTH",
+   "status": 200,
+   "text": "GitHub - Oldcircle/geo-sleuth: An agent skill that finds where a photo was taken — OpenStreetMap geometry, elevation skylines, satellite imagery and street view — and shows its work. Works with Claude Code, Codex, Cursor, Gemini CLI, OpenCode and GitHub Copilot. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} Oldcircle geo-sleuth Repository navigation Code Issues 7 ( 7 ) Pull requests 18 ( 18 ) Actions Projects Security and quality Insights More items geo-sleuth Public Notifications You must be signed in to change notification settings Fork 1k ( 1k ) Star 8.7k ( 8.7k ) You must be signed in to star a repository About An agent skill that finds where a photo was taken — OpenStreetMap geometry, elevation skylines, satellite imagery and street view — and shows its work. Works with Claude Code, Codex, Cursor, Gemini CLI, OpenCode and GitHub Copilot. Topics agent-skills ai-agents claude-code codex computer-vision cursor gemini-cli geoguessr geoint geolocation github-copilot image-geolocation opencode openstreetmap osint photo-geolocation reverse-image-search satellite-imagery Resources Readme MIT license Contributing Contributing Activity Stars 8.7k stars Watchers 23 watching Forks 1.0k forks Report repository main Branches Tags Go to file Code Open more ac"
+  },
+  {
+   "url": "https://github.com/Oldcircle/geo-sleuth/blob/main/README.zh-CN.md",
+   "status": 200,
+   "text": "geo-sleuth/README.zh-CN.md at main · Oldcircle/geo-sleuth · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} Oldcircle geo-sleuth Repository navigation Code Issues 7 ( 7 ) Pull requests 18 ( 18 ) Actions Projects Security and quality Insights More items Files Expand file tree main Breadcrumbs geo-sleuth / README.zh-CN.md Copy path Blame More file actions Blame More file actions Latest commit History History History 409 lines (302 loc) · 31.9 KB main Breadcrumbs geo-sleuth / README.zh-CN.md Copy path Top File metadata and controls Preview Code Blame 409 lines (302 loc) · 31.9 KB Raw Copy raw file Download raw file Outline Edit and raw actions 🧭 geo-sleuth 一个 agent skill，能找到照片的拍摄地点——并展示它的推理过程。 适用于 ……以及其他任何能读取 SKILL.md 并运行 shell 命令的 agent。 没有文字，没有车牌，没有地标。一座桥，一座山。定位误差在 2 米以内。 快速开始 npx skills add Oldcircle/geo-sleuth 按提示勾选你用的 agent。使用 DeepSeek Harness 时，运行 安装到共享目录的命令 。然后把一张照片交给你的 agent，说： 找出这张照片是在哪拍的 这就是全部的交互方式。你的 agent 会读取 SKILL.md 、运行脚本，然后给出机位、镜头朝向和一张卫星证据图。想自己复制文件夹？见 安装 。 为什么是 geo-sleuth 一张照片，一句话。 把照片交给你的 agent，说一句 这张照片是在哪拍的 。你会得到机位、镜头朝向和一张卫星证据图。 没有文字线索也能查。 没有招牌、没有车牌、没有地标：OpenStreetMap 的几何数据、高程数据、卫星图和街景自己就能把搜索推进下去。 靠几何，不靠猜。 桥墩间距变成距离尺，阴影变成方位角，山脊线变成能和高程数据比对的指纹。 每个说法都指向一个文件。 结论必须说出本次会话里跑过的命令、以及它产出的文件。人口和名气都不算证据。 脚本排序，模型判断。 二十个各司一职的脚本负责搜索、打分和排序；模型只在排名靠前的几个里挑。 一"
+  }
+ ]
+}

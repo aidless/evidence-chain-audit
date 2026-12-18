@@ -1,0 +1,51 @@
+{
+ "id": "B4102",
+ "query": "现在每个 Transformer 对每个词只有一次理解机会，只能从底层读到顶层。",
+ "engine": "exa",
+ "retrieved_at": "2026-12-18T09:42:12+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Recirculation × Full-bandwidth Transformer：高层激活回灌为何能工作",
+   "url": "https://ricardokevins.github.io/notes/paper-reviews/recirculation-full-bandwidth-transformer.html",
+   "snippet": "### 共同起点：过去的计算“还在”，但深度被冻结了 两篇论文都从同一个计算拓扑问题出发。标准 decoder Transformer 在 token 轴上有很宽的访问能力：新 token 的每一层都能通过 KV cache 读取过去位置同层以下已经缓存的表示。但它不能把过去位置的高层结论送回当前 token 的底层。假设一个 24 层模型在第 20 层才把 bank 判断为“河岸”，后续 token 的第 1 层不能直接读取这个第 20 层结论，只能重新从较浅的历史特征开始加工。最顶层输出甚至不进入标准 KV cache；它通常只经过 LM head 压成离散 token，再由 token "
+  },
+  {
+   "title": "Recirculation",
+   "url": "https://thegroundtruth.vercel.app/paper/recirculation",
+   "snippet": "### 1.2 Transformers: everything, everywhere, all at once# The transformer's central trick is to throw the sequential loop away entirely. Instead of a state that gets passed along, every token talks to every previous token through attention. No token needs to wait for another. This means that given "
+  },
+  {
+   "title": "第 8 章 每个词都能看见其他词 · Hello AI",
+   "url": "https://ai4edu.sjtu.edu.cn/helloai/read/attention/",
+   "snippet": "一个词回头看其他词。 「我早上吃了一个苹果。」「苹果昨晚发布了新手机。」两句话里的「苹果」是同一个 token，上一章讲的嵌入层会给它同一个向量。但它们的意思显然不同。模型要怎样知道该把哪个「苹果」理解成水果？ 答案是看周围的词。第一句有「吃」，第二句有「发布」和「手机」。一个好的语言模型必须让每个词的表示根据上下文改变：进入模型时「苹果」是一个固定的向量，几层之后它应该变成「水果的苹果」或者「公司的苹果」。做这件事的机制叫注意力，2017 年的 Transformer 架构把它变成了一切的核心。这一章的目标是让你看懂它，不需要线性代数，只需要跟着一个比喻走。"
+  },
+  {
+   "title": "Recirculation 文章解读 | CodeSwift",
+   "url": "https://blog.iswiftai.com/posts/recirculation-transformer/",
+   "snippet": "Transformer 的一层不是\"输入 → 变换 → 输出\"，而是\"读一眼 → 加点东西回去\"。每个 block 实际做的是： \\[\\begin{aligned}x &\\leftarrow x + \\operatorname{Attention}(\\operatorname{LN}(x)),\\\\x &\\leftarrow x + \\operatorname{MLP}(\\operatorname{LN}(x)).\\end{aligned}\\]残差连接：每一层都只是在原来的向量上\"加\"东西  所以贯穿整个"
+  },
+  {
+   "title": "Challenging the “One Single Vector per Token” Assumption",
+   "url": "https://doi.org/10.18653/v1/2023.conll-1.33",
+   "snippet": "Conference on Computational Natural Language Learning. Published: 2023-01-01. 0 ## Abstract In this paper we question the almost universal assumption that in neural networks each token should be represented by a single vector.In fact, it is so natural to use one vector per word that most people do n"
+  },
+  {
+   "title": "Transformer 中表示的自下而上演化：机器翻译和语言建模目标研究 - ACL Anthology - 计算语言学协会文献库",
+   "url": "https://aclanthology.cn/D19-1448/",
+   "snippet": "## Transformer中从下到上的表示演化：机器翻译和语言建模目标的研究 Elena Voita, Rico Sennrich, Ivan Titov ##### 摘要"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://ricardokevins.github.io/notes/paper-reviews/recirculation-full-bandwidth-transformer.html",
+   "status": 200,
+   "text": "Recirculation × Full-bandwidth Transformer：高层激活回灌为何能工作 Notes All Notes Home Paper Review · Recurrent Transformer · Activation Feedback 高层激活回灌为什么能工作，真的不需要训练吗？ 对读 Recirculation（arXiv:2608.17981）与 Full-bandwidth Transformer（arXiv:2608.08888）：两者都把深层状态送回浅层，但一个是在既有 residual stream 上做小幅、保守的同 token 混合，另一个为下一 token 建立新的门控输入接口。相似的箭头，意味着不同的分布偏移与训练要求。 第一遍：先把两篇论文完整讲清楚 共同起点：过去的计算“还在”，但深度被冻结了 两篇论文都从同一个计算拓扑问题出发。标准 decoder Transformer 在 token 轴上有很宽的访问能力：新 token 的每一层都能通过 KV cache 读取过去位置同层以下已经缓存的表示。但它不能把过去位置的高层结论送回当前 token 的底层。假设一个 24 层模型在第 20 层才把 bank 判断为“河岸”，后续 token 的第 1 层不能直接读取这个第 20 层结论，只能重新从较浅的历史特征开始加工。最顶层输出甚至不进入标准 KV cache；它通常只经过 LM head 压成离散 token，再由 token embedding 回到底层。 Full-bandwidth Transformer 特别强调：反馈不会增加信息论意义上的新信息，因为高层状态仍是过去 token 的确定函数。它增加的是 计算可达性 ：已经经过整栈加工的摘要可以重新获得从底层到顶层的完整深度预算。Recirculation 则把同一问题表述为状态跟踪：如果关键语义只在深层才稳定，后续浅层不能及时使用它，就可能出现语义翻转、对话不一致与工作记忆失败。 2608.17981：Recirculation 如何在现成模型上做“小泄漏” Recirculation 的动机来自 Racing Thoughts 的 activation patching 实验。那项工作先定位需要上下文消歧的关键 token，再把该 token 深层的、已经消歧的表示替换到较浅层，报告 contextualization error 下降约 60%。新论文问：如果不知道哪个 token 最关键，也不做强替换，而是在每个位置只把一小部分深层激活泄漏到浅层，会不会让现成模型普遍受益？ 它选择源层 \\(s\\) 与较浅的目标层 \\(d\\)，对同一 token 的 residual stream 做混合。为避免深层向量范数更大而淹没目标表示，先把源向量缩放到目标向量的 \\(L_2\\) 范数，再用小系数加入： \\[ z'_{t,d}=\\alpha\\frac{\\lVert z_{t,d}\\rVert_2}{\\lVert z_{t,s}\\rVert_2}z_{t,s}+\\beta z_{t,d}. \\] 基础版本常用 \\(\\alpha\\) 约 0.07–0.15；1B 模型多用凸组合 \\(\\beta=1-\\alpha\\)，4B/12B 的最佳设置却常为非凸残差式 \\(\\beta=1\\)。这已经提示它不是一条普适定律，而是受架构、层归一化与训练过程影响的干预。 Recirculation 也不同于普通“把一段层再跑一遍”的 looped Transformer。looping 只沿深度增加计算；Recirculation 把深度循环与 token 步推进交错起来：正常分支给出当前输出，另一个并行分支把当前 token 的深层状态混回浅层，形成供下一步继续使用的状态轨迹。论文只实验每个位置一次额外 recirculation。代价是 prefill 必须按 token 顺序传播状态；自回归生成本来就是串行的，两份 stack 可以在硬件上并行，因此作者称生成阶段几乎不增加延迟。 作者先在 Gemma3 1B 的 arXiv、PG19、C4 子集上扫 \\(\\alpha\\)、源层和目标层，再固定层对评测十个语言建模数据集。Gemma3 1B/4B/12B 在九个数据集上大多降低 perplexity，Lambada 是例外；较长文档收益更明显。跨 Ministral3、Pythia、Qwen3 与 Phi2 时，热图仍出现可改善区域，但幅度通常不到 0.5%，远小于 Gemma 的约 5% 调参集收益。作者因此把“可接受小回灌”称为较普遍现象，却承认大幅收益可能是 Gemma/Peri-LN 特性。 温度消融排除了一个简单解释：对 PG19，单独调温降低约 8.48% perplexity，基础 recirculation 降低约 14.21%，两者合用约 19.55%，近似可加。逐 token 分析发现早期位置在 1B 上可能受损，动词、形容词和副词的收益大于数字、限定词和代词，影响随距离呈长尾衰减。这些结果与“传播上下文化状态”相容，但还不是对内部 belief state 的直接因果证明。 下游结果并不整齐。简单 instruction following 的错误率下降，Racing Thoughts 在 1B/4B 多数子任务改善，但 12B 的两个子任务反而变差；八个单 token benchmark 只有很小的正负变化。GSM8K 的生成式推理更明显：基础 recirculation 同时改善 pass@1 与 pass@128。随后作者训练一个小 MLP，根据每个 token 的源/目标激活生成逐维 \\(\\boldsymbol{\\alpha},\\boldsymbol{\\beta}\\)，冻结 Gemma 权重；这个 adaptive recirculation 用很小训练集将九数据集平均 perplexity 降幅从 8.5% 提到 23.0%。但它已经不是严格“无训练”：原模型权重不训练，新增混合器仍以 BPTT 学了 100 steps，而且下游效果依赖训练数据。 2608.08888：Full-bandwidth Transformer 为什么必须训练 Full-bandwidth Transformer 做得更激进。生成 token \\(t\\) 后，它拿上一位置顶层状态 \\(h^L_{t-1}\\) 与当前 token embedding \\(e_t\\) 进入 gated linear unit： \\[ u_t=(W_Uh^L_{t-1})\\odot\\sigma(W_Ge_t),\\qquad h^L_t=f_\\theta(u_t;\\mathrm{KV}_{\\lt t}). \\] 这里不是把深层状态小幅加到模型熟悉的浅层 residual 上，而是用 \\(u_t\\) 替换当前 token 的底层输入 。顶层状态走 value path，token embedding 只当门。作者刻意不用 \\(e_t+Wh^L_{t-1}\\)，因为模型可能关闭状态支路、退回普通 token 输入"
+  },
+  {
+   "url": "https://thegroundtruth.vercel.app/paper/recirculation",
+   "status": 200,
+   "text": "Recirculation GroundTruth Papers About All papers On this page 01 Introduction 02 Methodology 03 Experimental Setup 04 Results & Analysis 05 The Paper's Philosophy 06 Limitations 07 Related Work Venue arXiv 2026 Format walkthrough --> ☼ ☾ m Recirculation Michael C. Mozer, Shoaib Ahmed Siddiqui, Danny Sawyer, Sunny Sanyal, Rosanne Liu A training-free, inference-time modification that leaks a small amount of activation from a deep layer of a pretrained transformer back down to a shallow one at every step, giving the model a genuine recurrent state without touching a single weight. arXiv 2026 walkthrough architectural efficacy inference-time techniques 01 Introduction 1.1 Once upon a time, models had memory # Before transformers, language models processed text one word at a time, keeping track of what they had seen so far in an internal memory called their state . These models, known as recurrent neural networks (RNNs) , basically apply a single function recursively: z_t = f(z_{t-1}, x_t) where x_t is the current input and z_t is the model's state. While the idea of maintain a recursively updating state is intuitive and simple, the catch is that in practice , an RNN's state is not perfect and often forgets early parts of long sequences. Moreover, RNNs are slow. Step t cannot begin until step t-1 has finished, so processing a thousand-token sequence requires a thousand sequential steps. That can only be so fast. 1.2 Transformers: everything, everywhere, all at once # The transformer's central trick is to throw the sequential loop away entirely . Instead of a state that gets passed along, every token talks to every previous token through attention. No token needs to wait for another. This means that given a fixed sequence, every position in a layer can be computed in one parallel sweep instead of going through the sequence one token at a time. This single idea is a large reason why such effective language models exist today and why it is relatively economical to train these models on internet-scale data. Unfortunately, there is no such thing as a free lunch. 1.3 The cost of parallelism # A critical fact is that state updates can only happen in the direction of flow of information, i.e. , along the available directions of computation. In an RNN, information flows along two axes: up through the network and forward through time. Importantly, the time axis allows states to undergo updates and flow back to where they originated from. In other words, an RNN layer always has access to an updated, contextualized state (at least in theory). Since state updates happen along the time axis, the only thing that limits the number of updates is how long the time axis can be which is simply the number of tokens the model sees/generates. TLDR; an RNN's internal memory can be updated indefinitely. The same RNN, folded and unrolled However, in a transformer, there is no computational path along the time axis! Information flows only along the network axis. Activation at "
+  }
+ ]
+}

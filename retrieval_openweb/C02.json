@@ -1,0 +1,51 @@
+{
+ "id": "C02",
+ "query": "指令从控制端实时编译、像看视频一样流式推过来跑。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T14:19:57+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GitHub - tatolab/streamlib: Turn anything into a live stream. Wire cameras, models and your own code into a stream. Expose an output, and apps, agents and your other machines read it by URL. Source-av",
+   "url": "https://github.com/tatolab/streamlib",
+   "snippet": "## README.md"
+  },
+  {
+   "title": "MiniCPM-V-CookBook/demo/web_demo/WebRTC_Demo/README_zh.md at main · OpenSQZ/MiniCPM-V-CookBook · GitHub",
+   "url": "https://github.com/OpenSQZ/MiniCPM-V-CookBook/blob/main/demo/web_demo/WebRTC_Demo/README_zh.md",
+   "snippet": "# WebRTC 实时视频交互演示"
+  },
+  {
+   "title": "The clip is already rolling — and you call out what happens next — KODiQ News",
+   "url": "https://kodiq.ai/article/direct-a-video-live",
+   "snippet": "The key word is **session** . Not a request — a session: a WebRTC connection that lives up to 15 minutes by default and keeps producing frames the whole time. You send new commands into it and the picture changes without losing the thread. The model page promises it holds not just how the character "
+  },
+  {
+   "title": "GitHub - vercel-labs/screen-relay: Upto 120 fps, low latency desktop streaming for humans and AI agents · GitHub",
+   "url": "https://github.com/vercel-labs/screen-relay",
+   "snippet": "# screen-relay"
+  },
+  {
+   "title": "Stream Real-Time Video to a Vision Language Model — Overview",
+   "url": "https://build.nvidia.com/playbooks/live-vlm-webui/overview",
+   "snippet": "# Basic idea"
+  },
+  {
+   "title": "GitHub - Xposed-Modules-Repo/com.vcam.live: vcam: Linux 桌面低延迟推流直通虚拟相机 · GitHub",
+   "url": "https://github.com/Xposed-Modules-Repo/com.vcam.live",
+   "snippet": "## README.md"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/tatolab/streamlib",
+   "status": 200,
+   "text": "GitHub - tatolab/streamlib: The fastest way to build real-time streaming apps and take them from your laptop to production with one codebase. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} tatolab streamlib Repository navigation Code Issues Pull requests 1 ( 1 ) Only collaborators can create PRs Actions Security and quality Insights More items streamlib Public Notifications You must be signed in to change notification settings Fork 1 ( 1 ) Star 6 ( 6 ) You must be signed in to star a repository About The fastest way to build real-time streaming apps and take them from your laptop to production with one codebase. tatolab.com Topics gpu low-latency mcp python real-time rust video video-processing vulkan Resources Readme License Activity Custom properties Stars 6 stars Watchers 1 watching Forks 1 fork Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 6,451 Commits 6,451 Commits Folders and files Name Name Last commit message Last commit date .cargo .cargo .claude .claude .config .config .github .github adapters adapters ast-grep-rules ast-grep-rules docker docker examples examples installer installer lint-exceptions lint-exceptions packages packages runtime runtime scripts scripts sdk sdk tests/ project-on"
+  },
+  {
+   "url": "https://github.com/OpenSQZ/MiniCPM-V-CookBook/blob/main/demo/web_demo/WebRTC_Demo/README_zh.md",
+   "status": 200,
+   "text": "MiniCPM-V-CookBook/demo/web_demo/WebRTC_Demo/README_zh.md at main · OpenSQZ/MiniCPM-V-CookBook · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} OpenSQZ MiniCPM-V-CookBook Repository navigation Code Issues 26 ( 26 ) Pull requests 8 ( 8 ) Discussions Actions Projects Security and quality Insights More items Files Expand file tree main Breadcrumbs MiniCPM-V-CookBook / demo / web_demo / WebRTC_Demo / README_zh.md Copy path Blame More file actions Blame More file actions Latest commit History History History 456 lines (322 loc) · 13.7 KB main Breadcrumbs MiniCPM-V-CookBook / demo / web_demo / WebRTC_Demo / README_zh.md Copy path Top File metadata and controls Preview Code Blame 456 lines (322 loc) · 13.7 KB Raw Copy raw file Download raw file Outline Edit and raw actions WebRTC 实时视频交互演示 基于 WebRTC 实现的全双工实时视频交互方案，支持流式输入输出，具有高响应、低延迟的特性。 📖 English Version 概述 本演示采用 WebRTC 技术实现了 全双工实时视频交互 方案。该方案填补了目前开源社区中 流式双工对话方案 的技术空白，为实时多模态交互提供了完整的解决方案。 Important GGUF 模型更新提醒 ：GGUF 模型文件近期有更新（包括 prompt_cache.gguf 等组件）。如果您之前已下载过模型，请重新下载最新版本以确保兼容性。使用旧版模型文件可能导致初始化失败或音频质量下降。 硬件配置要求 全量模型（LLM Q4_K_M + Vision/Audio/TTS F16 + Token2Wav）总计约 8.3 GB ，运行时 GPU 显存占用约 10 GB （含 KV cache 和计算缓冲区）。 macOS (Apple Silicon) 模式 最低配置 推荐配置 说明 单工 M1/M2/M3/M4, 16GB 内存 M4 系列, 32GB+ 内存 所有 Apple Silicon 芯片均可运"
+  }
+ ]
+}

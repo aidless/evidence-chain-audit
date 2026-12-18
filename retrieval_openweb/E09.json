@@ -1,0 +1,51 @@
+{
+ "id": "E09",
+ "query": "微信 IAA 普通 50%、创意游戏 70%（单日流水 200 万内）。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T14:23:22+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Advertising monetization incentive policy - 微信开放文档 / Mini Game-Introduction-Monetization / Business Capability / Marketing policies",
+   "url": "https://developers.weixin.qq.com/minigame/introduction/commercialization/guide/ad-monetization.html?lang=en",
+   "snippet": "# 2026 WeChat Mini Game Ad Monetization Incentive Policy"
+  },
+  {
+   "title": "微信更新小游戏激励政策，10月生效_游戏陀螺",
+   "url": "https://www.youxituoluo.com/532712.html",
+   "snippet": "微信更新小游戏激励政策，10月生效"
+  },
+  {
+   "title": "微信小游戏激励政策概要 | 微信开放文档",
+   "url": "https://developers.weixin.qq.com/minigame/introduction/commercialization/index.html",
+   "snippet": "##### [\\#](#_1-3-活动类激励) 1\\.3 活动类激励"
+  },
+  {
+   "title": "微信调整流量主广告收入分成比例：公众号得七成，不设上限_10%公司_澎湃新闻-The Paper",
+   "url": "https://m.thepaper.cn/wifiKey_detail.jsp?contid=3575041&from=wifiKey",
+   "snippet": "# 微信调整流量主广告收入分成比例：公众号得七成，不设上限"
+  },
+  {
+   "title": "流量主操作指引 - QQ",
+   "url": "https://wxa.wxs.qq.com/wxadtouch/upload/t2/3ke3zjln_4cfa7886.pdf",
+   "snippet": "# **流量主操作指引**"
+  },
+  {
+   "title": "微信兼职怎么做：官方页只写了小游戏 70% 分成，兼职入口一个都没有 – 猎者出海",
+   "url": "https://www.liezhe.com/weixin-jianzhi-zhuanqian/",
+   "snippet": "# 微信兼职怎么做：官方页只写了小游戏 70% 分成，兼职入口一个都没有"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://developers.weixin.qq.com/minigame/introduction/commercialization/guide/ad-monetization.html?lang=en",
+   "status": 200,
+   "text": "Advertising monetization incentive policy - 微信开放文档 / Mini Game-Introduction-Monetization / Business Capability / Marketing policies Mini Game Mini Program Mini Game Official Account Service Account Open Platform Channels Shop Channels Conversational AI Tencent Xiaowei Education Platform Introduction Development Design Operations Data Comm Learn Mini Game Getting Started Monetization Release Notes Monetization Business Capability Marketing policies Incentive Policy Summary Virtual Payment Incentive Policy Advertising monetization incentive policy Video Number Incentive Policy PC Incentive Policy Virtual payments Mini Program Payment Capability Shipping Specifications Virtual payment incoming Virtual payment technology 【Base】Currency Ability 【Basic】Props Direct Purchase Ability Recharge Center Mall & Jigsaw Advertising Monetization Advertising activation Advertising Monetization Component Incentive video ads {ACE_NAME}Fail To Load Banner Ad Interstitials Native template ads Benefits for Playing WeChat Mini Games Advertising Data Interface External App Launch Analysis Social Skills Access Guide Documentation Guidelines Ability introduction Retrieve User Information Forward Sharing Social Relationship Chain Relationship Chain Interaction Reminders Chat Tools Arena Component Leaderboard Recommendation Component Social Component Game Circle Examples of Social Interaction Features Friend Interaction Team Invitation Send Items to Friends Friends Leaderboard Playing with Friends Group Interaction Group Tasks Group Arena Group Lottery Game Guild Featured Capabilities Access Guide Premium Brand Ambassador Incentive redbag WeCare Philanthropy Minigame CPS Recommended Components Red Envelope Disbursement intelligent-operations Invitation‑Reward Component Good Game Cases Good Developer Storytelling Best Selling Games Getting Started 小游戏文档指引 Mini Game Access Guide 接入指南 IAP游戏指引 IAA游戏指引 注册账号 名称/简介/头像 类目设置 微信认证 适龄提示设置指引 版本审核 资质审核-IAP 资质审核-IAA 中宣部实名认证 Mini Program Filing 小程序备案 隐私合规开发指南 公众号关联 扫普通链接二维码打开小程序 MP端用户权限管理 常见问题 Monetization Business Capability Marketing policies Incentive Policy Summary Virtual Payment Incentive Policy Advertising monetization incentive policy Video Number Incentive Policy PC Incentive Policy Virtual payments Mini Program Payment Capability Shipping Specifications Virtual payment incoming Virtual payment technology 【Base】Currency Ability 【Basic】Props Direct Purchase Ability Recharge Center Mall & Jigsaw Advertising Monetization Advertising activation Advertising Monetization Component Incentive video ads {ACE_NAME}Fail To Load Banner Ad Interstitials Native template ads Benefits for Playing WeChat Mini Games Advertising Data Interface External App Launch Analysis Social Skills Access Guide Documentation Guidelines Ability introduction Retrieve User Information Forward Sharing Social Relationship Chain Relationship Chain Interaction Reminders Chat Tools Arena Component Leaderboard Recommendation Component Social Component Game Circle Exampl"
+  },
+  {
+   "url": "https://www.youxituoluo.com/532712.html",
+   "status": 200,
+   "text": "微信更新小游戏激励政策，10月生效_游戏陀螺 首页 分类资讯 游戏资讯 海外市场 日韩市场 电视游戏 H5游戏 运营推广 研发设计 行业活动 数据报告 工具包 GAME SHOW 专题 抢滩全球 人工智能 武侠游戏 独立游戏 云游戏 跨界Talk 金陀螺奖 VR陀螺 前方智能 微信公众号 手机端 搜索 推广 游戏资讯 微信更新小游戏激励政策，10月生效 发布时间：2024-09-24 11:08 | 标签： IAP 微信 小游戏 IAA 激励政策 微信扫一扫：分享 微信里点“发现”，扫一下 二维码便可将本文分享至朋友圈 9月23号晚，微信开放社区更新《微信小游戏虚拟支付分成政策》和《微信小游戏流量主广告变现分成政策》，分别针对IAP和IAA小游戏。 《微信小游戏虚拟支付分成政策》更新 为了使安卓内购分成激励更贴合微信小游戏的成长情况，并帮助开发者进入更高规模的商业正向循环，自2024年10月起，安卓内购分成激励政策升级，改动点包括： 快周转能力独立，不再与“转充激励金”绑定； “转充广告金”升级为“基础激励金”，条件由“转充+投放达标”领取，更新为“投放达标”即可领取； “直送激励金”更名为“新游激励金”，原激励规则不变； 推出广告金关联主体使用能力，广告金可在同主体和广告金关联主体下使用； 政策调整将于2024年10月中旬开始生效，届时将以站内信形式通知，生效后开发者可前往 “MP后台-虚拟支付tab-广告金管理”查看，细则汇总如下： 1、现金分成规则 在技术服务费基础上，普通小游戏获得流水60%分成，创意小游戏获得流水70%分成 2、广告金激励规则 微信小游戏平台联合腾讯广告平台，进行广告金激励政策升级，具体如下： 注意：配置广告金的月流水为”常规净流水“，即扣除了退款和cps流水后的部分 【基础激励金】 为帮助小游戏开发者提高商业运作效率， 从24年10月中旬起 ，“快周转功能”与“转充激励金”独立，“转充激励金”升级为“基础激励金”。 每款游戏可获得月流水10%的基础激励金。使用时不再与转充动作绑定，开发者可直接发起基础激励金的领取，按领取游戏投放额（现金、信用金等投放额，不含激励金投放）的50%获得基础激励金。 快周转能力独立保留，开发者仍可使用快周转能力将未提现部分收入快速转至广告平台进行投放。 【新游激励金】 为激励新游成长，对处于新游阶段（月流水＜1万元，及首次≥1万元起的12个月内）的小游戏， 平台将直接激励月流水≤50万元部分 40%的激励金， 即月流水50万元以内100%分成（60%现金+40%激励金）。 另外，同名游戏仅能获得一次激励，若更换appid重新上架将无法再次享受新游激励金。 【成长激励金】 为激励小游戏成长突破，只要小游戏近30天内安卓现金投放满200万元，即可向平台申领10万元成长激励金，多次达标可申领多笔，该部分广告金仅限用于本游戏的安卓渠道定向投放。 3、广告金使用范围 【基础激励金】【新游激励金】：可转给 同主体 所有小游戏的广告主账户投放使用 【成长激励金】：仅支持 本游戏 的广告主账户投放安卓渠道使用 使用广告金关联主体能力： 从24年10月中旬起，对【基础激励金】【新游激励金】将支持“广告金关联主体能力” 。满足以下条件的小游戏可前往“微信公众平台MP-虚拟支付-广告金管理-广告金主体配置”发起申请，平台审核通过后， 将支持转给广告金关联主体下所有小游戏广告主账户投放使用。 注意： ① 广告金关联主体功能仅支持 单款游戏发起、单向关联 。即，游戏A与关联主体X配置生效后，同主体游戏B不会默认生效，如果游戏B满足条件、可在功能页面快速发起关联申请。游戏A可将广告金转至关联主体X下所有游戏进行投放使用，关联主体X下游戏不可转至游戏A使用，如有需要可由主体X下游戏发起对游戏A主体关联。 ② 关联关系生效后，若存在主体信息变更，应在5个工作日内 更新信息 。如逾期未处理，微信小游戏平台有权解绑关联关系和处罚。 ③ 在关联主体间使用广告金划转， 一经转出不允许退款。 相关纠纷由原主体及被关联主体负责处理。 ④ 若游戏发生主体迁移，关联关系将默认失效，如有需求需重新绑定；主体迁移后，如有正在发放中的关联主体的领取单，将发放失败，由游戏重新绑定后下发或自行取消。 4、广告金发放时点 【基础激励金】【新游激励金】：每月结束时随月流水配置激励额度。每月额度生成后，开发者可进行激励金的领取。 【成长激励金】：随近30天的安卓现金投放数据生成，不与自然月绑定，达标即可进行申领。 5、广告金使用时效 所有广告金从激励生成到截止使用，有效期为365天。超出期限未被投放消耗的广告金将被收回。 6、广告金的计算逻辑 基础激励金： 可领取到同主体/关联主体下小游戏的广告账户，在游戏投放消耗达标后发放。 领取X元激励金，该游戏需要完成2X元的投放消耗，消耗达标将发放至目标广告账户。投放消耗以游戏维度（不与广告账户绑定）的非广告金投放（含现金、信用金等）进行统计。存在多个领取单时将按时间顺序进行统计，如：领取单M元、领取单N元、领取单X元，则该游戏每天的投放消耗将按M→N→X的顺序去满足，优先释放最早的基础激励金。 同时在限时的活动政策板块里，游戏有限时生效的消耗积累，开发者可以依据消耗单直接领取基础激励金。 新游激励金： 可直接转出到同主体/关联主体下小游戏的广告账户进行使用。 成长激励金： 可转出到绑定了该小游戏的广告账户进行使用。当广告计划中有对安卓用户进行投放消耗时，会消耗成长激励金。（通投计划也可以） 注意：在“领取→广告金正式发放”过程中，尽量不解绑广告账户。如若解绑，会造成广告金发放失败，并影响后续的广告金使用。发生该情况请自查并恢复绑定。 7、其他说明 以上广告金配赠权益，对遵守法律规定、遵守平台\"公平\"、\"共赢\"原则的所有小游戏生效，如出现以下情形，平台有权收回： ① 存在侵权、涉赌、色情、欺诈等违规表现，平台有合理理由认为涉嫌违反法律法规的情形。 ② 不遵守一、原则及相关说明 | 微信开放文档、一、原则及相关说明 | 微信开放文档。 ③ 通过迁移用户、转移流水等不当方式，获取应得额度外广告金的行为。 常见Q&A： 1、三类广告金如何发放？ 所有广告金 会发放到“微信公众平台MP-虚拟支付-广告金管理”中。 【基础激励金】【直送激励金】将于每月约10号前依据上个月流水生成激励。 【成长激励计划】部分广告金，不与自然月绑定，安卓现金投放达标即可申领。 若游戏已开通广告主，激励金发放后开发者可自行操作；若游戏未开通微信广告主，仍将发放激励金，待开通广告主后方可转出。 2、是否享受腾讯广告的返货政策？ 三类激励金属于微信平台与腾讯广告平台合作激励，暂不支持累框和返货，后续是否享受返货政策可关注腾讯广告发布动态。 使用“快周转”功能发生的转充款（非激励金）属于开发者虚拟支付收入所得，算入服务商框架，且算入返货计算基数。 3、广告账户中既有普通充值资金又有激励金，投放时优先消耗哪部分资金？ 优先消耗激励广告金。其中【成长激励金】只在安卓渠道定向投放时消耗，在通投广告计划中也只会扣在安卓渠道的买量。 4、同主体下，是否允许将A游戏广告账户中的激励金转给B游戏？ 激励金"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "B3003",
+ "query": "它支持从 Google、Bing、Baidu 等多个搜索引擎抽取结构化 SERP 结果。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D001",
+   "url": "https://github.com/any4ai/AnyCrawl",
+   "score": 91.726,
+   "excerpt": "GitHub - any4ai/AnyCrawl: AnyCrawl 🚀: A Node.js/TypeScript crawler that turns websites into LLM-ready data and extracts structured SERP results from Google/Bing/Baidu/etc. Native multi-threading for bulk processing. · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation R"
+  },
+  {
+   "doc_id": "D002",
+   "url": "https://anycrawl.dev/",
+   "score": 65.903,
+   "excerpt": "udes: • Unlimited concurrent crawls • Rotating proxy support • Standard support • Credits never expire Buy Now 5K credits $ 19.99 one-time Pay as You Go Great for larger projects Includes: • Unlimited concurrent crawls • Rotating proxy support • Standard support • Credits never expire Buy Now Need a custom plan? We offer custom plans for enterprises with specific requirements. Contact our sales team for a tailored solution. Contact Sales Ready to get started? Join thousands of developers and businesses who trust AnyCrawl for their web scraping needs. Start Free Trial Contact Sales FAQ Frequently Asked Questions Find answers to common questions about AnyCrawl. What is AnyCrawl? Is web crawling legal? What data formats does AnyCrawl support? Do you handle JavaScript-rendered websites? How does pricing work? What counts as a credit? Can I schedule recurring crawls? Do you offer proxy support? Still have questions? Contact our support team Ready to start crawling? Join thousands of customers who use AnyCrawl to extract web data effortlessly. Read documentation Get started free AnyCrawl AnyCrawl 🚀: A Node.js/TypeScript crawler that turns websites into LLM-ready data and extracts structured SERP results from Google/Bing/Baidu/etc. Native multi-threading for bulk processing. Product Features Playground Website Monitoring Pricing API Documentation Release Notes Monitors Change Detectio"
+  },
+  {
+   "doc_id": "D030",
+   "url": "https://jia.baoyu2023.top/archives/mian-fei-de-youtube-tiktok-reddit-shu-ju-jie-kou-wo-yong-claude-da-le-tao-0-yuan-bao-kuan-xuan-ti-lei-da-fu-gui-ze-he-ti-shi-ci",
+   "score": 22.904,
+   "excerpt": "免费的 YouTube、TikTok、Reddit 数据接口？！我用 Claude 搭了套0元爆款选题雷达（附规则和提示词） - 极境 极境 首页 about 2026年12月14日 14771 字 36 分钟 免费的 YouTube、TikTok、Reddit 数据接口？！我用 Claude 搭了套0元爆款选题雷达（附规则和提示词） 免费的 YouTube、TikTok、Reddit 数据接口？？？ 搜索、字幕、评论，一分钱不花？ 做内容的朋友们，找爆款选题这件事，终于能交给 AI 了！！！ 先看结果：Nano Banana 3 上线第三天，雷达帮我挑出了这个选题 12 月 10 日晚上，我拿 Google 刚上线第三天的 Nano Banana 3 实跑了一轮。用免费接口从 YouTube、TikTok、Reddit 抓回 39 条 内容，隔 2 小时复扫算增速，全程 40 次调用 花了 $0 。 29 条视频里先拦掉 4 条广告、1 条卖课引流和 1 条跑题讲 Midjourney 的水帖，过硬筛剩 23 条（Reddit 10 帖单拿出来扒评论痛点）。 TikTok 播放最高的是 Google Gemini 官号那条（28.2 万播放），但两小时增速只排第 6，每小时只涨 +732 播放、+6.5 赞，早就慢下来了。 冲上增速第 1 的是 @isa_marcial 发了 15.8 小时的一条局部编辑实测：总量第 3 → 增速第 1，每小时 +5,003 播放、+563 赞 ，播放增速约是官号的 6.8 倍。 把它和 Reddit 评论区一条 89 赞 痛点（吐槽 AI 出的像素画实际规格对不上预期）揉在一起，雷达定出选题： 《Nano Banana 3 说能只改一个东西、别的不动：我准备怎么验》 。不跟着官号复读通告，直接抓增速最猛的具体卖点，带着用户真担心当场核对。 下面我按新用户的顺序，一步一步带你把这套 能长期跑的爆款选题雷达 搭起来。整套结构就两样东西：一个负责判断和写稿的 AI 大脑（我用 Claude），再接一个能拉真实互动和发布时间的社媒数据底座。 文章里的模板、规则文件和每一步提示词，我都已经在本地从头真跑了一遍。建议先收藏，回头对着电脑 10 分钟就能搭完。 第 0 步：先选数据底座，再一句话接进 Claude 能给雷达供社媒数据的接口服务，市面上其实不少，比如 AIsa、Glasser、TikHub、ScrapeCreators，各有各的长处，按自己常盯的平台挑就行。 下面以 Monid （ monid.ai ）为例来演示。它是一个按次计费的聚合数据网关，一个 Key 挂了 4,400+ 接口，覆盖抖音、X、Instagram、Amazon 等；其中 YouTube、TikTok、Reddit 三个平台的常用搜索、字幕和评论是 $0 免费接口（每小时 50 次、每天 200 次），其他平台按次付费，不是全站免费。新手先拿免费的三个平台跑通，需要补抖音和 X 时再按次加。 装好 Claude（桌面端或 Claude Code 都可以）后，直接在对话框里发这一句： —— 提示词开始 —— set up https://monid.ai/SKILL.md —— 提示词结束 —— 它会自己读完接口说明。你按提示去官网建一个 API"
+  }
+ ]
+}

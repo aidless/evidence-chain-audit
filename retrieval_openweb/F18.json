@@ -1,0 +1,51 @@
+{
+ "id": "F18",
+ "query": "这篇上下文压缩长文在作者博客有全文（chengyongru.com 同步发布）。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T14:25:36+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "CYR'ML",
+   "url": "https://chengyongru.com/",
+   "snippet": "[Cheng Yongru](https://chengyongru.com/resume/) 🤔"
+  },
+  {
+   "title": "chengyongru on X: \"https://t.co/iCECmeo2qt\" / X",
+   "url": "https://x.com/chengyongru/status/2096890060893511873",
+   "snippet": "## Article"
+  },
+  {
+   "title": "大模型上下文压缩：从「装得下」到「用得上」-腾讯云开发者社区-腾讯云",
+   "url": "https://cloud.tencent.com/developer/article/2785019?policyId=1003",
+   "snippet": "## 大模型上下文压缩：从「装得下」到「用得上」"
+  },
+  {
+   "title": "Prompt 与上下文工程（04）：上下文预算与压缩——给每一部分定配额，超了怎么办 - 阿甘的博客 | Arganzheng's Blog",
+   "url": "http://arganzheng.life/context-budgeting-offloading-and-compaction.html",
+   "snippet": "Prompt 与上下文工程（04）：上下文预算与压缩——给每一部分定配额，超了怎么办"
+  },
+  {
+   "title": "Agent上下文压缩与记忆策略：5种压缩、3类记忆形态及4条选型红线，兼看MemGPT、ACON与Context Editing - 掘金",
+   "url": "https://juejin.cn/post/7694245062442074154",
+   "snippet": "# Agent上下文压缩与记忆策略：5种压缩、3类记忆形态及4条选型红线，兼看MemGPT、ACON与Context Editing"
+  },
+  {
+   "title": "Agent上下文压缩与记忆策略：5种压缩、3类记忆形态及4条选型红线，兼看MemGPT、ACON与Context Editing-腾讯云开发者社区-腾讯云",
+   "url": "https://cloud.tencent.com/developer/article/2757497?policyId=1004",
+   "snippet": "## Agent上下文压缩与记忆策略：5种压缩、3类记忆形态及4条选型红线，兼看MemGPT、ACON与Context Editing"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://chengyongru.com/",
+   "status": 200,
+   "text": "CYR'ML Cheng Yongru 🤔 Posts Tags Graph Archives Search I build and maintain open-source AI agent systems, primarily through nanobot . ok,这是我关于上下文压缩所知道的一切 关于上下文压缩这个话题我应该有很多东西要讲， 但是新建文档之后面对着一个空白的页面我却不知道从何讲起了， 思索良久，索性从最开始讲起吧 为什么要压缩上下文? 每个模型都有一个上下文长度，你们可能也经常看到诸如1M上下文啊256k上下文啊这种说法， 它的单位是token， 这是一个在模型训练时就确定好的东西，尽管我们都知道llm是基于transformer的按道理来说应该能无限制的生成下一个token，但是受限于O(n^2)的时间复杂度以及注意力稀释之类的问题，模型往往只能在一个有限的范围内稳定的工作. ... December 16, 2026 · 8 min · chengyongru rlbyhand：动手学强化学习 你好！ 我是 @chengyongru！ 这里有一些我关于rl的帖子， 希望对你有用！ November 26, 2026 · 0 min · chengyongru 我对 system prompt 的理解 在 nanobot 的 SOUL.md 里有这样一句话： Say what I know, flag what I don't, and never fake confidence. 它会跟着下图所示的流程作为 system prompt 的一部分最终发送给模型 ... September 29, 2026 · 10 min · chengyongru nanobot 的上下文压缩和记忆机制 最近对 nanobot 的上下文压缩机制做了不少改动, 在这里稍作记录, 也顺便聊聊 nanobot 现在的长期记忆机制, 希望能对各位有所帮助, 如有错漏, 也欢迎批评指正. 上下文怎么压缩 不严谨地讲, 上下文可以看成一个消息列表, 大致长这样: ... September 7, 2026 · 3 min · chengyongru Awesome Agent Concurrency 上一次我们讨论了 multiagent system（后面我就简写成 mas 了）设计中存在的一些问题。如果还没读过，也没什么影响。anyway，我们继续在这篇文章里聊聊现代 mas 设计中的一些协议和算法。 ... August 21, 2026 · 3 min · chengyongru multiagent collaboration 问题的初步整理 最近在研究multiagent collaboration, 做了一些调查, 写一篇文章做一些总结, 这应该会是第一篇 我们先来做一些定义方面的工作, 方便后续的讨论 层级 描述 多提示词工作流 同一个模型分别扮演 planner, critic, reviewer 中央编排的专家集合 一个编排器动态选择模型, 工具或subagent 分布式协作系统 各 agent 拥有不同信息, 状态, 工具或权限, 没有单一全知节点 开放式 agent 生态 成员, 目标, 联盟, 角色和制度都可能动态变化 表格中前两类问题更多的属于 复合推理 / 工作流优化, 2026 年的两篇论文讨论了这类问题. ... August 18, 2026 · 4 min · chengyongru Why we prompt? Why we prompt? 2023 年 2 月 24 日是我第一次使用大模型。那时我刚开始学 C++，GPT-3.5 给了我不小的震撼。“What is xxx?” 大概是那一年我最常用的开场白。 ... June 18, 2026 · 3 min · chengyongru 关于 Claw-SWE-Bench 最近沉迷 agent，所以对相关论文和 bench 比较感兴趣。下面这篇是我最近看到的比较炸裂的一篇。 https://arxiv.org/html/2606.12344v1 https://github.com/opensquilla/claw-swe-bench 我的结论很简单：这篇可以看看 bench 设计思路，但是实验结论基本没什么意义。原因也很直接：论文把单次运行、混杂对比和不完整实验网格写成了看起来很确定的结论。作者明知每个组合只跑一次，还在正文里讨论排名、机制和框架优劣，多多少少有点让我脑内自动浮现派大星翻白眼流哈喇子表情包。 ... June 12, 2026 · 5 min · chengyongru Search titles and content"
+  },
+  {
+   "url": "https://x.com/chengyongru/status/2096890060893511873",
+   "status": 200,
+   "text": "chengyongru on X: \"上下文压缩和记忆(nanobot😼)\" / X Article Log in Sign up Article Log in Sign up Conversation Log in or sign up for X See what’s happening and join the conversation Continue with phone Continue with Apple Continue with Google or Log in with username or email Relevant people chengyongru @ chengyongru Follow maintainer of @nanobot_project . working on agent harnesses, multi-session UX, and ML/security systems. DMs open. What’s happening Show more Terms · Privacy · Cookies · Accessibility · Ads Info · More © 2026 X Corp. chengyongru @chengyongru 上下文压缩和记忆(nanobot😼) 3 min read 最近对 nanobot 的上下文压缩机制做了不少改动, 在这里稍作记录, 也顺便聊聊 nanobot 现在的长期记忆机制, 希望能对各位有所帮助, 如有错漏, 也欢迎批评指正. 不严谨地讲, 上下文可以看成一个消息列表, 大致长这样: system prompt + history messages + current turn messages 而且这些 messages 又是由 user/assistant/tool call/tool result 构成的. 对于 nanobot, system prompt 又可以粗略写成: system prompt = bootstraps + summary 有了以上定义, 上下文压缩就可以用一个很简单的公式来理解: new summary = compact(system prompt + history messages) emm, 这里还是再定义清楚一点吧, nanobot 目前将 已经作为请求输入发给模型的历史 记作 H, 从未发过去的消息 记作 Δ. 刚开始处理用户消息时, Δ 就是这条新消息; agent loop 中新产生的模型回复, tool call 和 tool result 也会进入 Δ. 随着下一次请求发出, 这些内容又会成为 H 的一部分(我觉得这还蛮符合直觉的🤔). 当输入达到上下文的 input budget 时, nanobot 压缩 H, 保留 Δ. 这个 input budget 就是上下文窗口扣掉安全余量. 新 summary 会替换 system prompt 里的旧 summary, 再接上保留的 Δ, 继续后面的对话. 为了方便理解, 这里我用 remotion 做了个简单的小动画😁. 读完文章后回头再看效果或许会更好一点(哦可恶的知识的诅咒) 这里有个小 tricky需要稍作解释, 生成 summary 本身也要知道历史消息中的信息, 历史越长, 这次请求也就会越贵. nanobot 的做法是在 H 后面模拟用户发了一条消息, 大意是\"请总结前面的对话, 保留接下来做事需要的信息\". 两份请求就变成了这样: 普通请求: system prompt + H + Δ 摘要请求: system prompt + H + 总结指令 前面的 system prompt 和 H 保持原样, 工具定义也保持一致, 这样就给 KV cache 留下了复用的机会. 如果这里cache命中了, 就能节省一些时间和输入费用了.（如果各位发现 nanobot 这块有什可以改进, 可以随时提 issue💖.） 这里还有另外还有一种情况就是 有些 provider 自己就有原生的上下文压缩 , 比如 oai 的 responses API. 不过它返回的 compaction item 是加密的, nanobot 没法直接读取其中的内容. 所以 nanobot 在原生压缩后, 做了一个和普通摘要请求类似的操作, 也就是带着压缩后的 state 和原有系统指令, 再发一条总结指令, 让模型生成文本 summary. 之所以还要多拿一份文本 summary, 是因为 nanobot 的长期记忆生成也需要用到它, 摘要存起来, 后续 Dream 再结合已有记忆做筛选和整理. 这里的记忆其实留了很大的定制空间. 默认规则放在 `nanobot/templates/agent/` 下的两份提示词里: `consolidator_archive.md` 指导压缩时留下什么, `dream.md` 指导这些内容之后怎么整理成长期记忆. 目前 archive 的定制需要修改内置模板, 这算是个比较 geek 的入口. 如果你能找到并修改它, 那我觉得你是理解自己在做什么的. 而 dream 有个显式入口, `/dream-prompt init`, 就会在当前 agent 的 workspace 下生成一份 `prompts/dream.md`. 修改它就能覆盖当前工作区的默认 dream 规则. 比如希望它多记住项目决策和踩过的坑, 就可以调整 archive 的筛选标准, 希望它及时清掉过期的任务状态, 用新结论更新旧记忆, 就可以调整 Dream 的整理规则. 哪些属于用户偏好, 哪些是行为规则或项目知识, 哪些值得整理成 skill, 也可以在这里约定. 如果有人感兴趣后面我可以单独开一篇文章讲一讲(挖坑不埋系列), 这其中可玩性还是挺高的, 不知道各位怎么看？ 参考： https://developers.openai.com/api/docs/guides/compaction chengyongru maintainer of @ nanobot_project . working on agent harnesses, multi-session UX, and ML/security systems. DMs open. More Articles Join 2,791 followers 9:15 AM · Sep 7, 2026 · 27.5K Views 8 15 110 141 BinaryTree @BtreeWw Sep 7 我都不好意思说我的Agent没有compaction功能。 因为我从analytics上看，reach context window的触发率是0 😂。 所以我拒绝了一个不存在的问题。 1 3 528 Jackie @Jj51650322 Sep 8 实践过程过程中，利用cache做summay失败率较高，类似sonnet的模型会认为是system prompt hacking而拒绝回答，有些模型未做过相应的训练也会失败 1 1 119 "
+  }
+ ]
+}

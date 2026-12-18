@@ -1,0 +1,46 @@
+{
+ "id": "D01",
+ "query": "Anthropic 让 950 个 Claude Agent 去分析海量基因数据、寻找有研究价值的逆转录酶，最终发现了一套此前尚未被完整描述的酶系统。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T14:21:18+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Claude discovers a novel enzyme system \\ Anthropic",
+   "url": "https://www.anthropic.com/news/claude-discovers-novel-enzyme-system?gcmes=111079534054&gcmlg=23065815",
+   "snippet": "Science"
+  },
+  {
+   "title": "Anthropic says Claude AI helped discover novel enzyme system | Reuters",
+   "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/anthropic-says-claude-ai-helped-discover-novel-enzyme-system-2026-09-23",
+   "snippet": "Keep up with the latest medical breakthroughs and healthcare trends with the award-winning Reuters Health Rounds newsletter. Sign up [here.](https://reuters.com/newsletters/reuters-health-rounds/?location=article-paragraph&redirectUrl=%2Fbusiness%2Fhealthcare-pharmaceuticals%2Fanthropic-says-claude-"
+  },
+  {
+   "title": "Anthropic 宣布成立生命科学团队和实验室，Claude 自主发现新型酶系统 - IT之家",
+   "url": "https://www.ithome.com/1/006/524.htm",
+   "snippet": "# Anthropic 宣布成立生命科学团队和实验室，Claude 自主发现新型酶系统"
+  },
+  {
+   "title": "Anthropic says Claude found a new enzyme system with CRISPR-like repeats",
+   "url": "https://thenextweb.com/news/anthropic-claude-enzyme-system-crispr-like-repeats",
+   "snippet": "Anthropic says Claude has found a previously undescribed enzyme system in the DNA of bacteriophages, the viruses that infect bacteria. Next to the enzyme’s gene sits a long run of repeating DNA that resembles a CRISPR array. The company does not yet know what the system does."
+  },
+  {
+   "title": "Anthropic says Claude agents flagged a potentially novel gene system, now in lab testing",
+   "url": "https://cryptobriefing.com/anthropic-claude-agents-novel-gene-system/",
+   "snippet": "Anthropic says Claude agents flagged a potentially novel gene system, now in lab testing"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.anthropic.com/news/claude-discovers-novel-enzyme-system?gcmes=111079534054&gcmlg=23065815",
+   "status": 200,
+   "text": "Claude discovers a novel enzyme system \\ Anthropic Skip to main content News Research Policy Commitments Company Try Claude 01 About our lab Claude discovers a novel enzyme system with CRISPR-like repeats 01 About our lab 02 How we work 03 Claude finds ART Published Sep 23, 2026 Topics Life sciences Discovery Agents Research programs See more... Related articles Science Nov 6, 2026 Teaching AI to build scientific models View more We’re introducing a new life sciences research group and laboratory at Anthropic. Our focus is on fundamental biology research using Claude: exploring datasets of DNA to identify uncharacterized protein families, generating hypotheses at scale, and testing them through experiments in the lab. This post introduces the team behind this work and shares early results in which Claude discovered a novel enzyme system with properties reminiscent of CRISPR, with only high-level direction from our scientists. Many discoveries that have revolutionized biology and medicine started with a scientist noticing something odd in the staggering diversity of molecular machines found in nature. Restriction enzymes , proteins that cut DNA at specific short sequences , were found in bacterial immune systems, where they destroy the DNA of invading viruses. Researchers realized they could use these enzymes to cut DNA at chosen places and splice genes from one organism into another, which launched the biotechnology industry. Taq polymerase, an enzyme that copies DNA at high temperatures, was identified in a bacterium in a Yellowstone hot spring. It became the basis for PCR, the DNA-copying method used in much of modern diagnostics. CRISPR was first noticed as an unusual repeat sequence in the DNA of certain bacteria, and is now the foundation of gene editing-based medicines. In the spring of 2026, we formed a research group to see whether general AI models can systematize and accelerate such discoveries . We believe that this acceleration will come from establishing a new way of doing biology research, in which agents collaborate with humans in every step of the process. Developing this new way of working required that we build our own lab and a single team working on everything from training Claude in biology to running experiments in the lab. Today, we’re sharing early results from one of our first research programs, in which Claude autonomously discovered a novel enzyme system that is associated with an array of DNA repeats, a pattern reminiscent of CRISPR. Although we don’t yet know its function, the system that Claude discovered has a set of characteristics that have only ever been found together in a handful of other systems, all of which are programmable and perform operations like cutting, copying, and pasting DNA. Beyond CRISPR, which has already transformed science and medicine, several other such systems are now in development as promising tools. The system that Claude found is based on a reverse transcriptase (RT), enzymes that copy "
+  },
+  {
+   "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/anthropic-says-claude-ai-helped-discover-novel-enzyme-system-2026-09-23",
+   "status": 0,
+   "text": ""
+  }
+ ]
+}

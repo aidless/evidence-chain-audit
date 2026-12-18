@@ -1,0 +1,51 @@
+{
+ "id": "G032",
+ "query": "这个 Skill 是开源的（MIT 许可）。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T17:57:24+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GitHub - linhut/gongwen-skill: 中文公文全流程处理工具——基于 GB/T ...",
+   "url": "https://github.com/linhut/gongwen-skill",
+   "snippet": "# linhut/gongwen-skill"
+  },
+  {
+   "title": "GitHub - alchaincyf/feynman-skill: 费曼.skill — 理查德·费曼的认知操作系统。由女娲.skill生成。 · GitHub",
+   "url": "https://github.com/alchaincyf/feynman-skill",
+   "snippet": "# alchaincyf/feynman-skill"
+  },
+  {
+   "title": "GitHub - divenire990/github-open-source-release-skill: GitHub 开源发布工作流：安全审计、双语 README、真实动图与 CI 验证｜A safe GitHub open-source release workflow for AI agent skills. · GitHub",
+   "url": "https://github.com/divenire990/github-open-source-release-skill",
+   "snippet": "# divenire990/github-open-source-release-skill"
+  },
+  {
+   "title": "GitHub - read2017/learn-anything-with-AI: A reusable AI learning skill for mastering almost any subject through project-driven learning, mastery checks, and authoritative sources. · GitHub",
+   "url": "https://github.com/read2017/learn-anything-with-AI",
+   "snippet": "# read2017/learn-anything-with-AI"
+  },
+  {
+   "title": "GitHub - alchaincyf/x-mentor-skill: X导师.skill — 女娲的第一个「非人类」作品。蒸馏6位顶级X创作者方法论 + 开源算法数据，提炼完整的选题-写作-增长操作手册。Made with 女娲.skill · GitHub",
+   "url": "https://github.com/alchaincyf/x-mentor-skill",
+   "snippet": "# alchaincyf/x-mentor-skill"
+  },
+  {
+   "title": "GitHub - baibanbao/qu-ai-wei: 去 AI 味：中文写作的 AI 痕迹清理 skill。合并三家规则（含语料实测），并裁决它们互相矛盾的七处。A Claude skill for stripping AI tells from Chinese drafts. · GitHub",
+   "url": "https://github.com/baibanbao/qu-ai-wei",
+   "snippet": "# baibanbao/qu-ai-wei"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/linhut/gongwen-skill",
+   "status": 200,
+   "text": "GitHub - linhut/gongwen-skill: 公文全流程处理工具——基于 GB/T 9704《党政机关公文格式》 国家标准，面向公文写作、企事业单位材料编制场景，支持 格式检查与修复、内容生成优化（Word 原生修订+批注/差异对比版）、模板生成、Markdown 转公文、版头版记页码注入、事实核验、风格增强 等完整能力。原生支持 DeepSeek Harness (DSH) 技能系统，打包为可被 AI Agent 直接调用的 Skill，完全自包含，克隆即用。 · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} linhut gongwen-skill Repository navigation Code Issues Pull requests Actions Projects Security and quality Insights More items gongwen-skill Public Notifications You must be signed in to change notification settings Fork 19 ( 19 ) Star 139 ( 139 ) You must be signed in to star a repository About 公文全流程处理工具——基于 GB/T 9704《党政机关公文格式》 国家标准，面向公文写作、企事业单位材料编制场景，支持 格式检查与修复、内容生成优化（Word 原生修订+批注/差异对比版）、模板生成、Markdown 转公文、版头版记页码注入、事实核验、风格增强 等完整能力。原生支持 DeepSeek Harness (DSH) 技能系统，打包为可被 AI Agent 直接调用的 Skill，完全自包含，克隆即用。 doc.linhut.cn Topics ai-docs deepseek-harness deepseek-harness-plugin docx dsh-plugin gongwen wps-office Resources Readme License Activity Stars 139 stars Watchers 0 watching Forks 19 forks Report repository master Branches Tags Go to file Code Open more actions menu Latest commit History 357 Commits 357 Commits Folders and files Name Name Last commit message Last commit date .claude-plugin .claude-plugin .claude/ agents .claude/ agents .cursor/ rules .cursor/ rules .g"
+  },
+  {
+   "url": "https://github.com/alchaincyf/feynman-skill",
+   "status": 200,
+   "text": "GitHub - alchaincyf/feynman-skill: 费曼.skill — 理查德·费曼的认知操作系统。由女娲.skill生成。 · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} alchaincyf feynman-skill Repository navigation Code Issues Pull requests Actions Projects Security and quality Insights More items feynman-skill Public Notifications You must be signed in to change notification settings Fork 83 ( 83 ) Star 333 ( 333 ) You must be signed in to star a repository About 费曼.skill — 理查德·费曼的认知操作系统。由女娲.skill生成。 www.huasheng.ai/skills/feynman-skill/ Topics agent-skills claude-code claude-code-skills claude-skills codex cursor decision-making feynman gemini-cli hermes-agent huashu-skills learning mental-models nuwa-skill openclaw opencode persona prompt-engineering skills Resources Readme MIT license Activity Stars 333 stars Watchers 1 watching Forks 83 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 14 Commits 14 Commits Folders and files Name Name Last commit message Last commit date examples examples references references .gitignore .gitignore LICENSE LICENSE README.md README.md SKILL.md SKILL.md wechat-qrcode.jpg wechat-qrcode.jpg View all files Repository files navigation README MIT license More items 费曼.skill \"The first principle is that you must n"
+  }
+ ]
+}

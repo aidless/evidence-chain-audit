@@ -1,0 +1,51 @@
+{
+ "id": "B3090",
+ "query": "翻到的是一本 850 页的 AI 智能体学习资源/书。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:28:32+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "850页的AI智能体书被推荐，评论区反复在说：别从头读 - Wink Pings",
+   "url": "https://wink.run/pings/content/246709",
+   "snippet": "# 850页的AI智能体书被推荐，评论区反复在说：别从头读"
+  },
+  {
+   "title": "深入理解 AI Agent - AI Agents in Depth - bojieli.github.io",
+   "url": "https://bojieli.github.io/ai-agent-book",
+   "snippet": "目录"
+  },
+  {
+   "title": "引言 - AI Agents in Depth",
+   "url": "https://bojieli.github.io/ai-agent-book/book/introduction",
+   "snippet": "# 前言 [¶](#前言)"
+  },
+  {
+   "title": "AgentBook · AI Agent 实战教程",
+   "url": "https://agentbook.minims.cn/",
+   "snippet": "🤖"
+  },
+  {
+   "title": "深入理解 AI Agent：设计原理与工程实践",
+   "url": "https://wxquare.github.io/library/books/AI-Agents-in-Depth-zh-CN.pdf",
+   "snippet": "# 深入理解 AI Agent"
+  },
+  {
+   "title": "深入理解 AI Agent：设计原理与工程实践",
+   "url": "https://sceneflow.top/uploads/public/resource-files/27dba7a82ce46fbaa60c27a99e633a029db455ec2ccec08c79466c57f317b4ac.pdf",
+   "snippet": "# 深入理解 AI Agent"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://wink.run/pings/content/246709",
+   "status": 200,
+   "text": "850页的AI智能体书被推荐，评论区反复在说：别从头读 - Wink Pings Wink Pings Pings 文章详情 850页的AI智能体书被推荐，评论区反复在说：别从头读 santi 推荐了一本850页的 AI 智能体书，六大部分加138道自测题，光目录就是一张 AI Engineering 学习路线图。但评论区反复出现同一个建议：别从头读，从最后一章 evals 和 observability 开始。搭智能体不难，知道它为什么在第7步出错，才是演示和能扛生产的区别。 santi（在 Mercado Libre 写代码，平时在 X 上用西语做 AI 科普）12 月 16 日发了一条推，推荐一本 850 页的 AI 智能体书。 他说这是他找到的、学 AI 智能体最完整的资源之一。书分六部分： 1）LLM 的架构和内部运作 2）推理、规划和工具使用 3）记忆系统、RAG 和 Context Engineering 4）Harness Engineering 和智能体设计模式 5）多智能体架构、MCP 和 Skills 6）Evals、可观测性和生产环境智能体 除此之外还有 138 道自测题。santi 的判断是，光看目录，这本书就是一张不错的 AI Engineering 学习路线图。 书在 arXiv 上： https://arxiv.org/pdf/2606.24937 评论区第一条就有网友 Matias Vallejos 开玩笑：850 页。最后得让 Grok 帮我总结。 真正有意思的是后面几条。 网友 EternalSuli 说，如果真要读，他会反过来读，从 evals（评测）和 observability（可观测性）开始。理由：搭一个智能体不难，知道它为什么在第 7 步出错，才是演示和能扛生产的区别。 Patricio Galarza 同意这个顺序。他说，没有 evals，你不知道后面搭的东西是真的在工作，还是只是看起来在工作。 Marcos de la Vega 给了更具体的用法：别通读。挑一个你每周重复的任务，搭一个小智能体去跑，坏了再翻对应章节。第一个失败教你的，可能比 850 页都多。 书的最后一章是 evals 和 observability，评论区建议先读它。顺序正好反过来。 评论区还补了两样东西。 一位网友 Fer 贴了另一本书的链接：《An Illustrated Guide to AI Agents》，作者是 Maarten Grootendorst（Google DeepMind）和 Jay Alammar（Cohere）。300 多张插图，带你从零写一个 TinyAgent。Chip Huyen 给这本书写了推荐语。链接： https://ai-agents-book.com/ santi 自己之前写过一篇入门文章《Agentes de IA 101》，解释什么是智能体、由什么组成、内部怎么工作，尽量少用技术语言。他说这是他刚学 AI 时希望读到的那篇。文章在： https://x.com/i/article/2129202634603036672 另外，网友 Tony Lewis 贴了一个视频，介绍 Hermes Agent，Nous Research 开源的一个智能体，装在 VPS 上，连到 WhatsApp 或 Telegram，有跨对话记忆，能自己跑多步任务。视频里的博主说，每周一早上 8 点，他收到一份 AI 新闻简报，全自动的。 回到那个问题。一本 850 页的大部头，最有价值的用法可能不是读完它，而是把目录当索引。搭起来，坏掉，查一下。这个顺序，评论区比原帖说得更清楚。 发布时间: 2026-12-17 04:36"
+  },
+  {
+   "url": "https://bojieli.github.io/ai-agent-book",
+   "status": 200,
+   "text": "深入理解 AI Agent - AI Agents in Depth 跳转至 AI Agents in Depth 深入理解 AI Agent 正在初始化搜索引擎 Language bojieli/ai-agent-book AI Agents in Depth bojieli/ai-agent-book 首页 首页 目录 章节速览 在线阅读 · 多语言 关于 引言 第1章 Agent基础知识 第1章 Agent基础知识 配套实验 第2章 上下文工程 第2章 上下文工程 配套实验 第3章 用户记忆和知识库 第3章 用户记忆和知识库 配套实验 第4章 工具 第4章 工具 配套实验 第5章 CodingAgent与通用Agent 第5章 CodingAgent与通用Agent 配套实验 第6章 交互：观察与动作空间的扩展 第6章 交互：观察与动作空间的扩展 配套实验 第7章 Agent的评估 第7章 Agent的评估 配套实验 第8章 模型后训练 第8章 模型后训练 配套实验 第9章 Agent的持续进化 第9章 Agent的持续进化 配套实验 第10章 多Agent协作 第10章 多Agent协作 配套实验 后记 思考题参考答案 目录 章节速览 在线阅读 · 多语言 关于 深入理解 AI Agent ¶ 设计原理与工程实践 · 一本完整开源的 AI Agent 技术书 Agent = LLM + 上下文 + 工具 📥 中文 PDF 📚 中文 EPUB 章节速览 ¶ 前言 本书的使命 · 全书结构 · 如何阅读本书 1 · AI Agent 入门 现代 Agent = LLM + 上下文 + 工具 · Harness 工程：模型之外的竞争力 · 贯穿全书的设计模式 2 · 上下文工程 上下文：让模型能力用于具体任务 · Agent 如何调用大模型：理解 API 的上下文结构 · KV Cache 友好的上下文设计 3 · 用户记忆和知识库 用户记忆系统 · RAG 基础：构建 Agent 的知识获取管道 · 知识的组织与检索 4 · 工具 工具的分类 · 工具设计的通用原则 · 工具生态：MCP 与 Skill Hub 5 · Coding Agent 与通用 Agent Coding Agent · 代码：通用 Agent 的元能力 · 本章小结 6 · 交互：观测与动作空间的扩展 模态与触发时机的扩展 · 异步与事件驱动：当世界主动找上门 · 语音：最自然的人机接口 7 · Agent 的评估 从一条任务理解评估：τ²-bench 的 telecom 领域 · 评估指标：成功的定义 · 评估环境 8 · 模型后训练 从预训练到 RL：四阶段全景 · 从经典 RL Agent 到现代 Agent [可选阅读] · 模型预训练基础 [可选阅读] 9 · Agent 的持续进化 从运行轨迹中获得学习信号 · Agent 持续进化的四种方法 · 构建可长期运行的持续进化闭环 10 · 多 Agent 协作 上下文经济学 · 从任务依赖到角色与组织 · 交接时传什么，以哪份记录为准 后记：回到 Agent = LLM + 上下文 + 工具 两朵乌云 · 模型与 Agent 的共同演进 · 附录：3.0 版主要更新 思考题参考答案 第一章 AI Agent 入门 · 第二章 上下文工程 · 第三章 用户记忆和知识库 在线阅读 · 多语言 ¶ 使用顶部导航栏的语言 Tab 切换: 中文 English Español Bahasa Indonesia العربية 繁體中文（台灣） Русский தமிழ் Tiếng Việt 日本語 Türkçe 한국어 Magyar עברית Português (Brasil) ✅ 原版 社区翻译 社区翻译 社区翻译 社区翻译 社区翻译 社区翻译 社区翻译 社区翻译 社区翻译 社区翻译 社区翻译 社区翻译 社区翻译 社区翻译 关于 ¶ 仓库 : bojieli/ai-agent-book 许可证 :Apache License 2.0 本站点 :每次仓库推送后由 GitHub Actions 自动重新构建 💡 本书内容持续更新,本站点在每次仓库推送后由 GitHub Actions 自动重新构建。如需下载完整 PDF,请使用上方下载按钮或访问 Releases 。 2026年9月22日 2026年7月21日 回到页面顶部 下一页 引言 Made with Material for MkDocs"
+  }
+ ]
+}

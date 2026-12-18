@@ -1,0 +1,25 @@
+{
+ "id": "C18",
+ "query": "中国密码学博士使用 Astra 6.3 发现三个破解离散对数问题的新算法。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D020",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "score": 59.529,
+   "excerpt": "Introducing GPT‑6.3 Astra | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI GPT-6.3 Astra Expanding what you can build with AI. Try GPT‑6.3 Astra (opens in a new window) Software and hardware engineering Software and hardware engineering Visual and audio intelligence Professional work Persistent mode Safety and alignment Pricing and availability We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work. It’s smarter, faster, and a better collaborator. GPT‑6.3 Astra sets a new frontier across coding, visual design, and professional work. Together, these advances unlock the ability to build things end to end that no model could before. On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Benchmark GPT-6.3 Astra Claude Opus 5.5 Claude Fable 5.2 Gemini 4 Neon Vals Index v2.3 Professional work 71.7% $15.94 68.6% $24.93 70.4% $17.93 69.8% $7.36 AA Intelligence Index v5.0.2 General capabilities 64.0 $6.13 59.1 $10.04 64.8 $26.54 61.5 $6.44 Terminal-Bench 4.1 Agentic coding 67.3% $4.40 65.8% $14.30 65.8% $49.98 61.2% $5.82 FrontierCode-AA 2.0 Agentic codi"
+  },
+  {
+   "doc_id": "D034",
+   "url": "https://www.kaiyizhang.com/articles/discrete-logarithms.html",
+   "score": 37.44,
+   "excerpt": "d post-quantum cryptography. The premise was that we’d soon have large-scale, low-noise quantum computers. On such machines, Shor’s algorithm would make short work of both factoring integers and computing discrete logarithms. By the time I finished my PhD, though, machines like that still seemed a long way off. So as a postdoc, I decided to try to crack both problems with classical algorithms. I spent 2025 learning a bit more. Then came 2026 and, as we all know, the AI revolution. In May, I finally got with the times and started using AI heavily. Some of the news left me so stunned I practically collapsed into my chair. Recent AI breakthroughs in mathematics have sent shock waves through cryptography. On December 5, OpenAI and Anthropic issued a joint statement saying they’d found weaknesses in cryptographic schemes in use today. Rumor had it that the schemes in question involved elliptic curve cryptography (ECC). But I’d just been to ASIACRYPT, held December 7–10, and from what I could gather there, hardly anyone in academia knew the details. For more on that, see my answer on Zhihu to “What do you make of OpenAI and Anthropic’s joint statement on recent advances in cryptography?” GPT 6.3 Astra came out on December 11. On launch day, I noticed that 6.3 seemed to have taken another big leap in math. Between then and December 15, when my account was banned, I got several results"
+  },
+  {
+   "doc_id": "D035",
+   "url": "https://scottaaronson.blog/?p=10496",
+   "score": 31.08,
+   "excerpt": "olving the great open problems of math and CS theory. It's not fake or unimportant. Anyone who says otherwise instantly discredits themselves. Also, please read Zvi Mowshowitz's masterpiece on how to fix K-12 education! --> « Statement from Cryptographers Kaiyi Zhang’s (and GPT’s) advance on elliptic curve discrete log [ Announcement before the main post: Are you, like many who have emailed me, terrified by all these bombshells, and motivated by them to get involved in AI safety research? If so, you might want to attend a Berkeley Simons Laufer Winter School on Mechanistic Interpretation in Neural Nets , February 16-19. Or you might want to read How Scientists Can Work on AI Safety . Thanks to my friend Mike Winer for the heads-ups.] Hopefully this time no one will scream at me for “irresponsible rumor-mongering.” While I’d already heard the news from colleagues yesterday afternoon, I waited until today, when it was already on Hacker News and other public forums, to blog about it, and I won’t say anything here that you couldn’t find elsewhere (although, given the implications, the news still seems to have gotten astonishingly little attention). Kaiyi Zhang , a postdoc in theoretical computer science at Tsinghua University, used the new GPT 6.3 Astra to look for better classical algorithms for calculating discrete logarithms, including over elliptic curve groups such as the ones"
+  }
+ ]
+}

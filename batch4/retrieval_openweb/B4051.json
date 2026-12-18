@@ -1,0 +1,51 @@
+{
+ "id": "B4051",
+ "query": "这些私钥控制的资产加起来约 660 万美元。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-18T09:34:09+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "Researchers Recovered 410,000 Private Keys to Crypto Assets",
+   "url": "https://theunum.io/en/news/read/researchers-recovered-410000-private-keys-crypto-assets-worth-66-million",
+   "snippet": "3. Researchers Recovered 410,000 Private Keys to Crypto Assets Worth $6.6 Million"
+  },
+  {
+   "title": "Researchers Recover Over 410,000 Private Keys, Exposing $6.6 Million in Crypto Assets, With Bitcoin Accounting for 98%",
+   "url": "https://thecryptobasic.com/2026/12/15/researchers-recover-over-410000-private-keys-exposing-6-6-million-in-crypto-assets-with-bitcoin-accounting-for-98/",
+   "snippet": "**Researchers recover 410,566 private keys, exposing $6.6 million in crypto assets, with Bitcoin Taproot keys accounting for 98% of the identified value.**"
+  },
+  {
+   "title": "研究人员从超 100 亿条数字签名中恢复 41 万个私钥，涉及 660 万美元加密资产",
+   "url": "https://www.techflowpost.com/newsletter/149800/researchers-recover-410000-private-keys-from-10b-signatures-6-6m-crypto",
+   "snippet": "---"
+  },
+  {
+   "title": "Study Finds 410,000 Crypto Private Keys Exposed Across Four Networks | TokenPost",
+   "url": "https://www.tokenpost.com/news/technology/74960",
+   "snippet": "# Study Finds 410,000 Crypto Private Keys Exposed Across Four Networks"
+  },
+  {
+   "title": "Study Finds 410K Compromised Private Keys Controlling $6.5M in Crypto | CryptoCompass",
+   "url": "https://cryptocompass.com/articles/study-finds-410k-compromised-private-keys-controlling-6-5m-in-crypto",
+   "snippet": "# Study Finds 410K Compromised Private Keys Controlling $6.5M in Crypto"
+  },
+  {
+   "title": "Researchers Recover 410,000 Crypto Private Keys Worth $6.6M",
+   "url": "https://www.gncrypto.news/news/researchers-recover-410000-crypto-private-keys-worth-6-6m/",
+   "snippet": "# Researchers Recover 410,000 Crypto Private Keys"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://theunum.io/en/news/read/researchers-recovered-410000-private-keys-crypto-assets-worth-66-million",
+   "status": 200,
+   "text": "Researchers Recovered 410,000 Private Keys to Crypto Assets EN Sign in Create account News Cryptocurrency Economics Finance World Technology AI Markets Cryptocurrencies Stocks Indexes Currencies Commodities Charts Cryptocurrency Charts Stocks Indexes Currencies Tools Economic Calendar Crypto converter Converter Ratings Brokers Exchanges Ⓒ 2026 UNUM. All Rights Reserved. Trade your edge News Home News Researchers Recovered 410,000 Private Keys to Crypto Assets Worth $6.6 Million Researchers Recovered 410,000 Private Keys to Crypto Assets Worth $6.6 Million 12/15/2026, 10:59 AM • Evgenia Sliv (edited: 12/15/2026, 10:59 AM ) A group of researchers from German scientific organizations analyzed approximately 10.7 billion digital signatures and recovered 410,566 private keys. The total value of crypto assets controlled by the discovered keys was about $6.6 million at the time of data collection. The scientific work was published on December 11, 2026, on the arXiv platform and accepted for presentation at the NDSS 2027 conference. Researchers identified digital signature formation errors The analysis covered four blockchains – Bitcoin, Ethereum, Solana, and Cardano, as well as internet protocols TLS, SSH, and DNSSEC. Researchers examined three common digital signature standards: ECDSA – 4,880 recovered keys; Schnorr – 678 keys; EdDSA – 405,008 keys. The discovered vulnerabilities are related to errors in the formation of nonce values used in creating digital signatures. Violating the requirements for their generation can lead to the compromise of private keys even when using modern cryptographic algorithms. According to the authors, the study was the first large-scale assessment of the security of practical applications of Schnorr and EdDSA signatures. Bitcoin Taproot accounts for 98% of the value of vulnerable assets Despite the predominance of EdDSA standard keys among those recovered, the main value of the identified vulnerable crypto assets is attributed to Bitcoin. At the end of data collection, 678 recovered Bitcoin Taproot keys controlled about 102.83 BTC valued at approximately $6.46 million. This corresponds to about 98% of the total value of the identified vulnerable digital assets. In Cardano and Solana, researchers also found a significant number of compromised keys. However, most of the associated wallets did not contain substantial balances. Additionally, the authors recovered seven private keys used in TLS and SSH protocols, and 707 DNSSEC keys, most of which were no longer active. Some crypto assets remained at risk The authors of the study attempted to identify the owners of several vulnerable cryptocurrency addresses and sent notifications to the relevant organizations. Two vulnerability reports related to a major cryptocurrency exchange were closed as duplicate requests. At the time of preparing the scientific work, the funds remained in the corresponding wallets. The researchers emphasized that they did not conduct transactions using"
+  },
+  {
+   "url": "https://thecryptobasic.com/2026/12/15/researchers-recover-over-410000-private-keys-exposing-6-6-million-in-crypto-assets-with-bitcoin-accounting-for-98/",
+   "status": 200,
+   "text": "Researchers Recover Over 410,000 Private Keys, Exposing $6.6 Million in Crypto Assets, With Bitcoin Accounting for 98% Sign in News Latest Crypto News Latest Bitcoin (BTC) News Today Latest Ethereum (ETH) News Today Latest XRP (Ripple) News Today Latest Cardano (ADA) Crypto News Today Latest Dogecoin (Doge) News Today Latest Shiba Inu (SHIB) News Today Crypto Exchange News Today TCB Daily Edition Tokenized Stocks News Price Prediction Bitcoin (BTC) Price Prediction Ethereum (ETH) Price Prediction XRP Price Prediction Cardano (ADA) Price Prediction Dogecoin (DOGE) Price Prediction Shiba Inu (SHIB) Price Prediction The Crypto Basic Price Desk More Guides Featured Press Release About Us Our Team Our Partners Contact Editorial Policy Privacy Policy Image Credit Policy Disclaimer Advertise Submit PR Sign in Welcome! Log into your account your username your password Forgot your password? Privacy Policy Password recovery Recover your password your email Search Search Home Crypto News Market Researchers Recover Over 410,000 Private Keys, Exposing $6.6 Million in Crypto Assets,... Market Researchers Recover Over 410,000 Private Keys, Exposing $6.6 Million in Crypto Assets, With Bitcoin Accounting for 98% By Albert Brown December 15, 2026 0 36 Share Facebook X Pinterest WhatsApp Illustration representing cybersecurity risks, hacks and exploits affecting Bitcoin and cryptocurrency networks. Researchers recover 410,566 private keys, exposing $6.6 million in crypto assets, with Bitcoin Taproot keys accounting for 98% of the identified value. A new cryptographic security study has identified vulnerabilities exposing approximately $6.6 million in digital assets after researchers recovered 410,566 private keys from more than 10.69 billion digital signatures. The research, submitted on December 11 by Samson Umezulike, Fabian Bäumer, Sebastian Strasda, Sebastian Schinzel, Marcus Brinkmann and Fabian Ising, examined signatures across Bitcoin, Ethereum, Solana, Cardano and several internet security protocols. The findings highlight existing weaknesses in cryptographic software implementations rather than attacks requiring quantum computers. Bitcoin Accounts for 98% of Identified Financial Exposure According to the original research paper , compromised blockchain keys controlled approximately $6,581,570 in digital assets at the respective dataset cutoff dates. Notably, just 678 Bitcoin Taproot private keys accounted for approximately 98% of the identified financial exposure Bitcoin Taproot accounts for approximately 98% of the $6.58 million in identified crypto asset exposure, according to researchers. The exposed asset value does not represent confirmed theft or establish that all the funds remain vulnerable today. Cardano Accounts for Most Recovered Private Keys Researchers identified weaknesses involving the generation and handling of cryptographic nonces, which are temporary secret values used when producing digital signatures. Most recovered keys belonged to sin"
+  }
+ ]
+}

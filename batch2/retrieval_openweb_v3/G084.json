@@ -1,0 +1,51 @@
+{
+ "id": "G084",
+ "query": "它是 Anthropic 官方开源的知识工作者插件库。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T18:02:04+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "GitHub - anthropics/knowledge-work-plugins: Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork · GitHub",
+   "url": "https://github.com/anthropics/knowledge-work-plugins?itid=lk_inline_enhanced-template",
+   "snippet": "# anthropics/knowledge-work-plugins"
+  },
+  {
+   "title": "GitHub - anthropics/knowledge-work-plugins: Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork · GitHub",
+   "url": "https://github.com/anthropics/knowledge-work-plugins",
+   "snippet": "# anthropics/knowledge-work-plugins"
+  },
+  {
+   "title": "Use plugins in Claude | Claude Help Center Claude Help Center https://support.claude.com › ... › Features and capabilities",
+   "url": "https://support.claude.com/en/articles/13837440-use-plugins-in-claude",
+   "snippet": "# Use plugins in Claude"
+  },
+  {
+   "title": "Anthropic's public GitHub libraries of plugins and skills",
+   "url": "https://claudefox.com/anthropic-s-free-github-libraries-of-plugins-and-skills",
+   "snippet": "# Anthropic's public GitHub libraries of plugins and skills"
+  },
+  {
+   "title": "Anthropic官方知识工作者插件库：knowledge-work-plugins - Text Matrix",
+   "url": "https://txtmix.com/posts/tech/anthropics-knowledge-work-plugins-guide",
+   "snippet": "## 一句话判断"
+  },
+  {
+   "title": "Customize Cowork with plugins | Claude by Anthropic",
+   "url": "https://claude.com/blog/cowork-plugins?open_in_browser=1",
+   "snippet": "# Customize Cowork with plugins"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/anthropics/knowledge-work-plugins?itid=lk_inline_enhanced-template",
+   "status": 200,
+   "text": "GitHub - anthropics/knowledge-work-plugins: Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} anthropics knowledge-work-plugins Repository navigation Code Issues 108 ( 108 ) Pull requests 93 ( 93 ) Actions Projects Security and quality Insights More items knowledge-work-plugins Public Notifications You must be signed in to change notification settings Fork 4.3k ( 4.3k ) Star 38.3k ( 38.3k ) You must be signed in to star a repository About Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork Resources Readme Apache-2.0 license Activity Custom properties Stars 38.3k stars Watchers 247 watching Forks 4.3k forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 1,162 Commits 1,162 Commits Folders and files Name Name Last commit message Last commit date .claude-plugin .claude-plugin .github .github bio-research bio-research cowork-plugin-management cowork-plugin-management customer-support customer-support data data design design engineering engineering enterprise-search enterprise-search finance finance human-resources human-resources legal legal marketing marketing o"
+  },
+  {
+   "url": "https://github.com/anthropics/knowledge-work-plugins",
+   "status": 200,
+   "text": "GitHub - anthropics/knowledge-work-plugins: Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} anthropics knowledge-work-plugins Repository navigation Code Issues 108 ( 108 ) Pull requests 93 ( 93 ) Actions Projects Security and quality Insights More items knowledge-work-plugins Public Notifications You must be signed in to change notification settings Fork 4.3k ( 4.3k ) Star 38.3k ( 38.3k ) You must be signed in to star a repository About Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork Resources Readme Apache-2.0 license Activity Custom properties Stars 38.3k stars Watchers 247 watching Forks 4.3k forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 1,162 Commits 1,162 Commits Folders and files Name Name Last commit message Last commit date .claude-plugin .claude-plugin .github .github bio-research bio-research cowork-plugin-management cowork-plugin-management customer-support customer-support data data design design engineering engineering enterprise-search enterprise-search finance finance human-resources human-resources legal legal marketing marketing o"
+  }
+ ]
+}

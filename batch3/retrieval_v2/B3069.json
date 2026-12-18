@@ -1,0 +1,25 @@
+{
+ "id": "B3069",
+ "query": "这个开源项目能抓取 Reddit 的帖子和高赞评论。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D030",
+   "url": "https://jia.baoyu2023.top/archives/mian-fei-de-youtube-tiktok-reddit-shu-ju-jie-kou-wo-yong-claude-da-le-tao-0-yuan-bao-kuan-xuan-ti-lei-da-fu-gui-ze-he-ti-shi-ci",
+   "score": 47.401,
+   "excerpt": "面实跑里拦掉的 4 条广告、1 条卖课引流和 1 条跑题水帖，靠的就是这份文件。 跑到什么样算成功 ：让 Claude 读完 radar-rules.md 后，它能逐条列出「拦掉了哪几条、各自为什么拦」，而不是把原始列表原样丢给你。 第 3 步：第一次扫描，建好 T0 基线 配置文件就位后，发下面这句提示词，让 Claude 先扫一遍免费三平台并存下 T0 基线： —— 提示词开始 —— 读一下当前目录的 topics.md 和 radar-rules.md 。先挑第 1 个话题「Nano Banana 3」，只调用 Monid 的 $0 免费接口，分别搜索 YouTube（前 10 条）、TikTok（近一周最新与高赞）和 Reddit（近一周热门帖）。把每个条目的 ID、发布时间、播放、点赞、评论和链接存成 T0 文件，不要自己编数字。 —— 提示词结束 —— 以 Nano Banana 3 为例，一轮免费拉回 39 条去重快照（YouTube 10 条、TikTok 19 条、Reddit 10 帖），花费 $0.00。这一步只是静止的总量快照，还不能直接定题。 跑到什么样算成功 ：本地落盘了带时间戳的 T0 文件，每条都有真实 ID、播放/点赞数和原链接，且本轮调用费用显示 $0.00。 第 4 步：隔 2 小时复扫算增速，捞出真起势 等 2 小时左右，把下面这句发给 Claude，让它对着 T0 原名单再拉一次，按真实增速重排： —— 提示词开始 —— 对着刚才存好的 T0 名单，只用 Monid 免费接口把同一批视频和帖子再拉一次存成 T1。按两次实际间隔算每小时新增播放（Δviews/h）和新增点赞（Δlikes/h），严格按 radar-rules.md 拦截过时帖和推广帖，列出「增速榜 vs 总量榜」的排名变化，告诉我现在真正起势的是哪几条。 —— 提示词结束 —— 排名翻转的真实结果见开头那张对比图：YouTube 上一条三小时前刚发的新视频从总量第 10 冲到增速第 2（每小时 +2,723 播放），Google DeepMind 官方演示却从总量第 2 掉到增速第 6；TikTok 上官号播放第一掉到增速第 6，局部编辑实测从第 3 冲到第 1。 跑到什么样算成功 ：拿到一张「增速榜 vs 总量榜」对照表，能一眼看出哪些旧爆款已经停涨、哪些 48 小时内无推广的新内容正在往上蹿。 第 5 步：定选题——拆前 3 秒钩子 + 扒 Reddit 真痛点，直接出脚本 这一步要拿齐三样材料： 怎么起头、讲什么大家会收藏、脚本怎么写 。发这句提示词： —— 提示词开始 —— 继续在当前对话里操作，只用 Monid 免费接口：1) 对刚才排进前几名的 YouTube 视频拉带时间戳字幕，摘出 0 到 15 秒开头原文，拆清它用的反差或痛点；2) 用完整帖子 URL 拉前几条高讨论 Reddit 帖的高赞评论，过滤机器人置顶和纯情绪水评，摘出 2 条真实痛点原话；3) 严格按 radar-rules.md 第 5 条，把刚才筛出的真起势热点、开头套路和 Reddit 痛点揉在一起，给我 1 个最推荐的选题、3 版 50 字以内口语开头和一份 3 分钟口播大纲。 —— 提示词结束 —— 我实跑拉回来的原始素材长这样： 真实 0–15 秒字幕钩"
+  },
+  {
+   "doc_id": "D008",
+   "url": "https://popost.ai/zh/docs",
+   "score": 34.56,
+   "excerpt": "出格式 解决导入、生成、编辑或导出问题 版本与更新 Popost：社媒视频与图文工作流 认识 Popost 让参考成为自己的社媒内容 从参考或自己的想法开始，制作社媒视频、单图与多页图文。保留可编辑工程，继续调整文字、素材、布局或时间。 两个使用入口 直接使用网页工作台 登录后制作图文、选择社区模板、管理资产与收藏灵感。当前视频标签会引导到已安装 Skill 的 Agent 中制作。 打开网页工作台 在已有 AI Agent 中使用 在 Codex、Claude Code 等支持的 Agent 中安装 Skill，复刻或创作视频与图文，并继续修改交付的工程。 安装 Skill 安装一次，下次从参考开始 将下面的命令与需求发给 Agent。第二行是给 Agent 的自然语言要求，不是终端命令。 npm install -g popost && popost install 帮我安装 popost.ai 并复刻爆款内容。 选择需要的工作流 选择需要的工作流 任务 从哪里开始 保留哪些结果 社媒视频 在 Agent 中使用已安装 Skill MP4、可编辑视频工程与 Studio 入口 单图与多页图文 网页工作台或已安装 Skill 成图、可编辑 HTML 画布与工程 收藏参考 我的灵感或已连接的 Skill 账户中实际可取得的来源媒体、文案与链接 独立文字、图层、字幕和开放的时间线属性可以继续编辑。已融入图片或视频像素的细节，需要修改素材或重新生成。 从参考到可继续修改的工程 提供来源、说明改编要求，再检查制作计划。Agent 选择适合的制作步骤，发布前由你核对完整结果。 做第一个视频 做第一篇图文 编辑视频 编辑图文 章节 开始使用 选择使用入口，做完第一篇图文或第一个视频。 Agent 接入 安装 Popost Skill，完成账户授权。 网页工作台 找到创作入口，设置输出规格，写好第一条需求。 准备参考与发起创作 查询支持平台，找到图文和视频的创作起点。 视频复刻与编辑 复刻镜头和节奏，在 Video Studio 编辑并导出。 图文编辑与导出 修改标题和图层、对照参考并导出。 模板与创作方法 用模板开工，复用自己的排版和写作方式。 素材、角色与灵感 准备商品与角色素材，收藏帖子留待下次使用。 工程与账户 保留可编辑源文件，查找账号内容和算力记录。 常见问题与版本 查阅格式、排查问题、查看更新。 开始前可能想了解 可以使用哪些参考？ 可使用自己的需求、本地图片、截图或视频。平台链接工作流支持 TikTok、抖音、小红书、Instagram、X、YouTube、Threads、LinkedIn、Reddit、哔哩哔哩、Lemon8、快手、微信公众号、微信视频号和微博，但受来源访问与解析能力影响。YouTube 链接可保存可用的封面与帖子信息；哔哩哔哩视频最高保存 720p。 哪些操作免费，哪些会消耗算力？ 安装 Skill、本地排版、支持的编辑和标准本地导出属于免费软件操作。平台解析、转写和生成服务可能按用量收费；Agent 或自带模型服务还可能另外计费。 成品中的所有细节都能直接编辑吗？ 工程开放的对象可以继续编辑；照片内印字、生成的人脸或场景是像素，修改时可能需要编辑素材或重新生成。请在导出成品之外保留源工程。 查看开源项目与许可 爆款社媒创作 "
+  },
+  {
+   "doc_id": "D052",
+   "url": "https://bitcoinmagazine.com/news/ai-built-paper-claims-new-method-bitcoin",
+   "score": 22.027,
+   "excerpt": "AI Paper Claims New Attack On Bitcoin’s Elliptic Curve × Bitcoin Magazine News Bitcoin Magazine Portfolio Tracker & Media Get it Facebook Instagram Linkedin Rumble X Youtube BMTV NEWS BUSINESS CULTURE MARKETS POLITICS TAKES TECHNICAL VIDEOS LEARN GUIDES GLOSSARY MAGAZINES STORE BOOKS ABOUT ABOUT BITCOIN MAGAZINE ADVERTISE EDITORIAL POLICY JOBS PRIVACY POLICY TERMS OF USE CONTACT US BTC INC MAGAZINES BOOKS CONFERENCE CORPORATIONS UTXO Search CONFERENCE CORPORATIONS UTXO Facebook Twitter Youtube Rumble Linkedin Instagram BMTV NEWS BUSINESS CULTURE MARKETS POLITICS TAKES TECHNICAL VIDEOS LEARN GUIDES GLOSSARY MAGAZINES BOOKS STORE Search Home NEWS AI-Built Paper Claims New Method for Bitcoin’s Elliptic Curve Keys, Author Sees... NEWS AI-Built Paper Claims New Method for Bitcoin’s Elliptic Curve Keys, Author Sees No Practical Threat By Micah Zimmerman December 16, 2026 Share Facebook X Linkedin ReddIt Email Telegram Copy URL Prefer us on Google Download App Download App Kaiyi Zhang, a postdoc at Tsinghua University, posted a preprint on GitHub on Tuesday claiming a classical algorithm that solves the elliptic curve discrete logarithm problem in what mathematicians call L[1/2] time, drawing responses from Bitcoin developers as the bitcoin price traded near its lowest level since Dec. 5. The problem, known as ECDLP, is the task of working out a private key from its public key. It is "
+  }
+ ]
+}

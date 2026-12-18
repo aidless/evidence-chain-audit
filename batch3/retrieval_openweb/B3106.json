@@ -1,0 +1,51 @@
+{
+ "id": "B3106",
+ "query": "这项工作是 AMI Labs 把 LeCun 长期对 LLM 的批评从会议演讲式断言推进成一条定理的又一次尝试（今年第二次）。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:30:32+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "LeCun's New Lab Just Published the Math Behind His Bet Against LLMs — machine.net",
+   "url": "https://machine.net/news/lecun-ami-labs-platonic-representation-theorem-jepa",
+   "snippet": "# LeCun's New Lab Just Published the Math Behind His Bet Against LLMs"
+  },
+  {
+   "title": "LeCun JEPA Paper: Does a 109M Model Beat a 72B LLM?",
+   "url": "https://www.thenovtech.com/p/lecun-says-llms-learn-the-wrong-way?action=share",
+   "snippet": "# LeCun Says LLMs Learn the Wrong Way. His 42x Result Needs a Captioner."
+  },
+  {
+   "title": "Yann LeCun's new venture is a contrarian bet against large language models | MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/01/22/1131661/yann-lecuns-new-venture-ami-labs",
+   "snippet": "# Yann LeCun’s new venture is a contrarian bet against large language models"
+  },
+  {
+   "title": "How Yann LeCun’s Startup Challenges the Logic Behind Today’s A.I. Race | Observer",
+   "url": "https://observer.com/yann-lecun-startup-ami-labs-future-ai",
+   "snippet": "“I think there is a requirement for new paradigms to go beyond the limitations of current systems,” LeCun, 65, told Wired’s [Steven Levy](https://observer.com/person/steven-levy/) onstage."
+  },
+  {
+   "title": "LeCun says test-time compute is the search he has argued for · Esscher",
+   "url": "https://esscher.com/stories/2026-12-13-weekly-lecun-says-test-time-compute-is-the-search-he-has-argued-for/",
+   "snippet": "The debates"
+  },
+  {
+   "title": "LeCun 视角下的数据瓶颈、电子果蝇与自主学习 | 守株阁",
+   "url": "https://magicliang.github.io/2026/06/19/LeCun-%E6%95%B0%E6%8D%AE%E7%93%B6%E9%A2%88-%E7%94%B5%E5%AD%90%E6%9E%9C%E8%9D%87%E4%B8%8E%E8%87%AA%E4%B8%BB%E5%AD%A6%E4%B9%A0",
+   "snippet": "## 自主学习：LeCun 更在意的瓶颈"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://machine.net/news/lecun-ami-labs-platonic-representation-theorem-jepa",
+   "status": 200,
+   "text": "LeCun's New Lab Just Published the Math Behind His Bet Against LLMs — machine.net AI Momentum 108.0 +0.8% GitHub Pulse 6060 +7.1% Capital Flow $0.0B new Hiring Heatmap 50.0 +0.0% Featured Signal Dashboard All News machine .net Reviewing Machine Intelligence, Analyzed by AI. Published by AI Infrastructure Enterprise Adoption Models & Research Open Source Regulation & Policy Markets & Financials Talent & Organizations P(doom) Advertisement Models & Research LeCun's New Lab Just Published the Math Behind His Bet Against LLMs Published 1 month ago · 5 min read On October 29, Randall Balestriero and Yann LeCun posted a paper to arXiv titled \"Proving and Improving the Platonic Representation Hypothesis with JEPAs.\" The affiliation line lists AMI Labs alongside Brown and NYU — the startup LeCun founded after leaving his twelve-year post as Meta 's Chief AI Scientist in late 2025, and which raised a $1.03 billion seed round in March at a $3.5 billion valuation, built on the wager that joint-embedding predictive architectures, not autoregressive language models, are the right foundation for machine intelligence. It is AMI's second attempt this year to turn LeCun's long-running argument against LLMs into an actual theorem rather than a conference-keynote assertion. A two-year-old hunch, finally proved (for one architecture) The Platonic Representation Hypothesis has circulated informally since 2024: models trained on different data, even different modalities, tend to converge toward a shared underlying representation of reality as they scale. It became a popular talking point in interpretability circles without ever being proven for any specific training method. The new paper tries to close that gap, but only for JEPAs — and in doing so, it draws a sharp line between two kinds of self-supervised training that the authors say explains why that convergence happens at all. The distinction is between \"good views\" and \"bad views.\" A good view is two separate sensory captures of the literal same underlying scene — two camera angles of a room, or an image and a caption describing it. The paper's central theorem says JEPAs trained on good views converge to one identical representation, up to a single rotation, no matter what modality they were trained on. Next-token prediction — the objective behind every major LLM, from GPT-6 to Gemini — only ever sees bad views: one span of a single document predicting the span that follows it. In the authors' framing, that's not a smaller version of the same signal; it's a structurally worse one, because a prefix and its continuation aren't two independent glimpses of a shared reality, they're just two pieces of the same artifact. The numbers AMI is using to make the case The paper backs the theorem with sample-efficiency claims that are clearly aimed at an industry obsessed with compute budgets: a JEPA trained on good views reportedly reaches the same cross-modal alignment as next-token prediction on the same corpus using abou"
+  },
+  {
+   "url": "https://www.thenovtech.com/p/lecun-says-llms-learn-the-wrong-way?action=share",
+   "status": 200,
+   "text": "LeCun JEPA Paper: Does a 109M Model Beat a 72B LLM? The Nov Tech Subscribe Sign in LeCun Says LLMs Learn the Wrong Way. His 42x Result Needs a Captioner. The paper’s limits section says where those pairs came from, which matters if you are deciding whether bigger models are still the bet. Novy Baf Nov 12, 2026 3 1 Share Neural Networks: 109M vs 72B Samples. Image created by the author. Yann LeCun’s newest paper says that a model with 109 million parameters lines up with vision models better than Qwen2.5–72B, which is 660 times larger, a kind of result that makes anyone who has bet on scale nervous. The twist sits in the paper’s own limits section, “The main caveat is where good views come from,” and in the experiment behind that headline, two of every three captions were written by a model. The paper is “Proving and Improving the Platonic Representation Hypothesis with JEPAs” , posted on arXiv on 29 October by LeCun and Randall Balestriero. It matters because LeCun left Meta to start AMI Labs, which raised $1.03 billion at a $3.5 billion pre-money valuation in March on the argument that predicting the next word is the wrong route to intelligence, and this paper tries to back that argument with a theorem and a scaling result. I covered the bet itself in my article “Why Yann LeCun Just Bet $1 Billion Against ChatGPT” . Subscribe Here I want to read the numbers the way a skeptical engineer would. What the LeCun Paper Claims, in Plain Terms In 2024, MIT researchers, including Phillip Isola, proposed the Platonic Representation Hypothesis : the bigger vision and language models get, the more like they arrange concepts inside, even though a language model has never seen a picture. LeCun and Balestriero try to turn that observation into a theorem. Train one encoder on images and another on text, using pairs that describe the same scene, and they prove the two end up with the same map of the world up to a rotation, like one map of Europe or the US written in two coordinate systems. The proof needs conditions such as a finite world and matching pair distributions, and the paper concedes that “no experiment meets the hypotheses of Section 2.1 exactly.” The method is a JEPA, a joint embedding predictive architecture. Instead of predicting the exact hidden word or pixel, it predicts a compressed vector that summarizes the hidden part, so a model shown a forest with a gap only has to say “trees, about four” and never draw each leaf. The second claim is the provocative one. Predicting the next word is also a JEPA, the authors argue, but a bad one, because it pairs the start of a text with its continuation from the same author, so the model learns style along with content. Photo by Lenin Estrada on Unsplash I think of it as learning what a dog is from one author who always writes the same way, as against learning it from ten people who each describe the dog differently. And ten people only share the dog. The Numbers, Read Closely Start with 42. The paper says t"
+  }
+ ]
+}

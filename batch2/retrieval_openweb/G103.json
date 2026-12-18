@@ -1,0 +1,51 @@
+{
+ "id": "G103",
+ "query": "它支持 Claude Code 和 WorkBuddy。",
+ "engine": "keenable",
+ "retrieved_at": "2026-12-17T18:08:50+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "增强 WorkBuddy 与 Claude Code｜灵驭视觉、浏览器、语音与实时监督",
+   "url": "https://qweaa.com/features/workbuddy",
+   "snippet": "为 WorkBuddy、Claude Code 增加视觉、浏览器自动化与语音能力。实时串流既能远程操作电脑，也能监督 AI；任务日志记录已返回的输出、工具调用、状态和错误。 任务助手集成 WorkBuddy 与 Claude Code；其他兼容 MCP 的助手可按实际开放的工具接入。 ---"
+  },
+  {
+   "title": "GitHub - Acpgd11/workbuddy-claude-bridge: 把 WorkBuddy(腾讯 CodeBuddy)账号额度接入 Claude Code / Claude 桌面端：零依赖本地反代网关 + 含 16 条真机排障记录的安装向导",
+   "url": "https://github.com/Acpgd11/workbuddy-claude-bridge",
+   "snippet": "把 **WorkBuddy（腾讯 CodeBuddy）** 的账号额度，接入 **Claude Code / Claude 桌面端**。 一个本地反代网关 + 一套可对话的安装向导，全部踩坑实录都内置好了。 --- ## 这是什么 WorkBuddy（腾讯 CodeBuddy）桌面端背后有一套模型接口，但没有官方途径给 Claude Code 用。这个项目在本地起一个小网关，把 WorkBuddy 的登录态转成标准 **Anthropic Messages API**，于是 Claude Code 和 Claude 桌面端就能直接选用 WorkBuddy 里的模型（GLM、DeepSeek、K"
+  },
+  {
+   "title": "GitHub - ArtLjn/workbuddy_model_api: 支持 Claude CLI 接入 WorkBuddy 模型的本地 Anthropic Messages API 兼容代理",
+   "url": "https://github.com/ArtLjn/workbuddy_model_api",
+   "snippet": "# workbuddy-claude-cli **支持 Claude CLI（Claude Code）、Hermes Agent 接入 WorkBuddy 模型。** 使用 `wcc` 启动本地 Anthropic Messages / OpenAI Chat Completions 兼容代理，复用 WorkBuddy 桌面 App 登录态。 原理：Claude Code 说 Anthropic Messages API，WorkBuddy 上游说 OpenAI Chat Completions。 本代理在 `127.0.0.1` 上翻译 Anthropic 请求，或直接接收 Hermes 等"
+  },
+  {
+   "title": "GitHub - arcboxlabs/linkcode: Open-source alternative to Codex App / Workbuddy, supporting Codex, Claude Code, OpenCode, Pi, and Grok Build. Codex App / WorkBuddy 的开源平替，支持 Codex、Claude Code、OpenCode、P",
+   "url": "https://github.com/arcboxlabs/linkcode",
+   "snippet": "** Open-source alternative to Codex App, supporting Codex, Claude Code, OpenCode, Pi, and Grok Build.** 可能是最好用的 Codex App / WorkBuddy 开源平替，支持 Codex、Claude Code、OpenCode、Pi 和 Grok Build。 [...] LinkCode is one workspace for all your coding agents. A host on your machine takes over Claude Code, Codex, "
+  },
+  {
+   "title": "GitHub - lov0vo/workbuddy2api-hub: WorkBuddy 国际国内多账号反代网关，支持 Codex / Claude Code / DSH与标准 OpenAI 客户端。",
+   "url": "https://github.com/lov0vo/workbuddy2api-hub",
+   "snippet": "- **标准 API 兼容**：将 WorkBuddy（国际版/国内版）与 CodeArts 封装为标准 OpenAI 格式（Chat Completions / Responses），无缝支持 Codex、Claude Code、NextChat 等各类客户端。 [...] **Claude Code / Anthropic Messages（实验性）** 网关支持实验性 Messages 协议适配，因长会话缓存命中率差异，默认关闭："
+  },
+  {
+   "title": "灵驭 LingYu｜增强 WorkBuddy、Claude Code，实时同屏监督 AI",
+   "url": "https://qweaa.com",
+   "snippet": "为 WorkBuddy、Claude Code 等助手增强视觉、浏览器自动化与语音能力。 用实时串流查看操作现场，用任务日志跟进过程，也能直接当远程桌面使用。 [...] 内置任务助手集成 WorkBuddy 与 Claude Code；其他兼容 MCP 的助手可按实际开放的工具接入。模型、账号及站点登录仍由相应服务管理。"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://qweaa.com/features/workbuddy",
+   "status": 200,
+   "text": "增强 WorkBuddy 与 Claude Code｜灵驭视觉、浏览器、语音与实时监督 LY LingYu 首页 功能说明 AI 助手增强 使用场景 应用市场 下载 个人指南 企业方案 控制台 LINGYU × WORKBUDDY · CLAUDE CODE · MCP 增强你的 AI 助手， 把执行过程看清楚。 为 WorkBuddy、Claude Code 增加视觉、浏览器自动化与语音能力。实时串流既能远程操作电脑，也能监督 AI；任务日志记录已返回的输出、工具调用、状态和错误。 照着图文教程接入 → 下载灵驭 任务助手集成 WorkBuddy 与 Claude Code；其他兼容 MCP 的助手可按实际开放的工具接入。 2026-11-11 新版应用实机截图。任务执行与录制状态分别核对。 点击图片可放大 增强了什么 六类能力，贯穿执行和观察。 WorkBuddy 已有的搜索、写作与代码能力可以继续使用。灵驭重点接入本机配置和可复用流程，不要求换一套助手。 01 / 浏览器 接上正在使用的浏览器 通过 SSF 自动化插件读取和操作当前 Edge / Chrome 资料中的标签页，复用已有登录状态。先观察真实网页元素，再点击、输入、取值与等待。 例如：读取已登录业务系统中的报表，再把选定字段交给下一步。 02 / RPA 复用 固定步骤，交给流程连续执行 把验证过的重复操作保存并发布为 MCP 工具。WorkBuddy 选择流程并传参，RPA 完成固定步骤，再把输出交回助手判断。 例如：下载报表、按规则整理并输出异常清单，不必每一步重新生成动作。 03 / 本地视觉 找不到控件时，用本地 AI 辅助定位 网页 DOM、桌面可访问性元素优先。自绘界面或缺少目标时，对新截图按描述定位按钮，或检测图片目标，返回原图坐标与预览。 例如：在没有可访问性控件的画面中，定位用户指定的可见目标。 04 / 克隆声音 用保存的声音，播报真实结果 使用本机保存的克隆音色直接朗读，也可只生成音频文件。播放带字幕、波形与停止按钮；播报发生在运行 MCP 的电脑。 例如：先核对 RPA 的终态与产物，再播报处理摘要。 05 / 实时监督 既是远程桌面，也是 AI 的操作现场 从另一台电脑或手机实时查看窗口、网页与操作结果，按需接管。任务助手中的 WorkBuddy、Claude Code 支持跨端观察，跟进输出和待回复问题。 例如：电脑继续运行任务，外出时用手机查看现场和进度。 06 / 日志与队列 看清过程，后续需求先排队 回看任务文本、工具调用、状态与错误。当前任务运行时可继续输入后续需求，等待下一轮执行；尚未开始的项目可以修改或删除。 例如：先核对网页资料，再排入整理摘要；执行前调整范围。 让 AI 干活，也能随时看到它在做什么。 实时同屏展示电脑现场；任务观察展示助手输出和工具调用。两者配合，既能远程办公，也能检查 AI 的操作结果。日志范围以引擎实际回传的事件为准。 真实演示任务的执行输出与录制结果。 点击图片可放大 WorkBuddy 与 Claude Code 均可录制已适配的操作。外部工具或未适配步骤需要单独核验；先确认录制结果，再回放并导入 RPA。 查看任务观察、队列与录制指南 → 从逐步操作，到流程复用 减少重复模型往返，保留关键判断。 一次性的探索可以交给助手。稳定、重复的部分整理成 RPA，再由助手按目标选用：模型选择流程并传参 → RPA 执行固定步骤 → 模型读取输出、处理异常。 执行方式示意，参考原有 WorkBuddy 演示材料整理。未做统一速度或 Token 对比测试；节省程度随任务步骤、页面复杂度和异常率变化。 点击图片可放大 对于不含模型节点的固定子流程，可减少重复读取页面、逐步推理和生成动作的开销。工具发现、流程选择、参数、状态查询和结果核验仍然需要交互；页面变化时也需要重新验证。 一个实际组合：报表处理后，用熟悉的声音告诉你。 交代目标 说明报表来源、筛选规则、输出位置和验收条件。 选用已验证流程 WorkBuddy 找到已发布 RPA，核对参数后启动一次。 检查真实结果 保存运行标识，查询终态并核对输出文件与异常项。 按需播报 使用保存的克隆声音播报摘要；失败时说明真实原因。 这是可自行搭建的组合示例，需要先准备并发布你的业务流程，不是安装后自动附带的报表成品。 接入只需三步，先完成一次可核对的调用。 在灵驭“MCP 服务”点击“一键配置 WorkBuddy”。 在 WorkBuddy 连接器 / MCP 管理中信任并启用 lingyu，然后新建会话。 调用 lingyu_help 与 lingyu_status ，核对返回及灵驭调用日志，再开始网页、声音或 RPA 练习。 2026-11-11实机界面；安装、账号及工具状态以当前设备为准。 点击图片可放大 查看完整配置、练习提示词与排错图文 → 工具由你开放，语音输入按需启用。 没有麦克风也能使用浏览器、桌面、RPA 和语音播报。麦克风聆听、持续语音会话和 ASR 音频识别默认不在 MCP 中启用；需要时由用户手动勾选，并明确发起语音任务。当前不把“唤醒即中断助手”作为接入能力。 本教程以 Windows 本机接入为例；本地视觉与克隆声音需要完整安装对应运行资源，速度与可用性取决于当前系统、硬件和驱动。图像定位只给位置，不代表已经点击；流程启动成功也需要继续核对终态。桌面与浏览器的登录、验证码和站点授权由目标应用管理。 WorkBuddy 接入常见问题 灵驭能为 WorkBuddy 增强哪些能力？ 通过 MCP 接入当前浏览器与桌面工具、已发布 RPA、本地 AI 辅助定位与目标检测，以及保存的克隆声音。具体可调用范围由灵驭的工具与权限设置决定。 接入后能减少 Token 和等待吗？ 把已经验证的固定步骤交给 RPA 连续执行，可以减少逐步观察、推理和生成动作的重复上下文与模型往返。流程选择、参数、状态查询和结果核验仍有开销，不承诺固定节省比例。 没有麦克风也能使用吗？ 可以。浏览器、桌面、RPA 和语音播报无需麦克风。麦克风聆听、持续语音会话及音频转文字默认不向 MCP 启用，需要时由用户手动开启。 灵驭是 WorkBuddy 官方出品吗？ 不是。灵驭是独立应用，通过 MCP 与 WorkBuddy、Claude Code 等兼容客户端协作；不替换客户端使用的主模型，也不代表腾讯官方背书。 从一个具体目标开始，先做成一次，再把稳定步骤留下来。 开始 WorkBuddy MCP 接入 → 学习 RPA 流程 内容更新：2026-11-11 · 灵驭官方使用说明 LY LingYu by QWEAA Quick Workflow Execution & AI Automation 让电脑上的重复操作轻松一点 产品 功能说明 AI 助手增强 使用场景 控制端下载 LingYu 客户端下载 资源 快速开始 使用文档 个人用户指南 企业用户指南 RPA 使用教程 最佳实践 服务 企业版本与报价 企业任务控制台 QQ 群: 702720745 © 2026 QWEAA · 厦门灵驭矩阵科技有限责任公司"
+  },
+  {
+   "url": "https://github.com/Acpgd11/workbuddy-claude-bridge",
+   "status": 200,
+   "text": "GitHub - Acpgd11/workbuddy-claude-bridge: 把 WorkBuddy(腾讯 CodeBuddy)账号额度接入 Claude Code / Claude 桌面端：零依赖本地反代网关 + 含 16 条真机排障记录的安装向导 · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} Acpgd11 workbuddy-claude-bridge Repository navigation Code Issues Pull requests 2 ( 2 ) Actions Projects Security and quality Insights More items workbuddy-claude-bridge Public Notifications You must be signed in to change notification settings Fork 5 ( 5 ) Star 9 ( 9 ) You must be signed in to star a repository About 把 WorkBuddy(腾讯 CodeBuddy)账号额度接入 Claude Code / Claude 桌面端：零依赖本地反代网关 + 含 16 条真机排障记录的安装向导 Topics anthropic claude claude-code codebuddy gateway llm proxy reverse-proxy tencent workbuddy Resources Readme MIT license Activity Stars 9 stars Watchers 0 watching Forks 5 forks Report repository main Branches Tags Go to file Code Open more actions menu Latest commit History 3 Commits 3 Commits Folders and files Name Name Last commit message Last commit date references references scripts scripts workbuddy-anthropic-gateway workbuddy-anthropic-gateway .gitattributes .gitattributes .gitignore .gitignore EXPERIENCE.md EXPERIENCE.md LICENSE LICENSE README.md README.md SKILL.md SKILL.md View all files Repository files navigation README MIT license More items workbuddy-claude-brid"
+  }
+ ]
+}

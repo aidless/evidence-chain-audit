@@ -1,0 +1,25 @@
+{
+ "id": "G066",
+ "query": "这篇论文的核心观点是：手写模型外面那层程序（harness），作为一门手艺，到头了。",
+ "n_hits": 3,
+ "hits": [
+  {
+   "doc_id": "D023",
+   "url": "http://export.arxiv.org/api/query?search_query=all:%22The+End+of+Harness+Engineering%22&max_results=10",
+   "score": 18.229,
+   "excerpt": "<?xml version='1.0' encoding='UTF-8'?>\n<feed xmlns:opensearch=\"http://a9.com/-/spec/opensearch/1.1/\" xmlns:arxiv=\"http://arxiv.org/schemas/atom\" xmlns=\"http://www.w3.org/2005/Atom\">\n  <id>https://arxiv.org/api/zfnGq2uzqu7SVQlePkr40d5REvI</id>\n  <title>arXiv Query: search_query=all:\"The End of Harness Engineering\"&amp;id_list=&amp;start=0&amp;max_results=10</title>\n  <updated>2026-12-17T09:29:55Z</updated>\n  <link href=\"https://arxiv.org/api/query?search_query=all:%22The+End+of+Harness+Engineering%22&amp;start=0&amp;max_results=10&amp;id_list=\" type=\"application/atom+xml\"/>\n  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>\n  <opensearch:totalResults>1</opensearch:totalResults>\n  <opensearch:startIndex>0</opensearch:startIndex>\n  <entry>\n    <id>http://arxiv.org/abs/2607.14707v2</id>\n    <title>Harnessing LLMs for Reliable Academic Supervision: A Comparative Study</title>\n    <updated>2026-07-20T12:40:07Z</updated>\n    <link href=\"https://arxiv.org/abs/2607.14707v2\" rel=\"alternate\" type=\"text/html\"/>\n    <link href=\"https://arxiv.org/pdf/2607.14707v2\" rel=\"related\" type=\"application/pdf\" title=\"pdf\"/>\n    <summary>Large language models routinely produce fluent answers to single-shot prompts, yet deploying them as reliable components of a domain decision system is substantially harder. Closing this gap is the work of harness engineering: the deliberate composition of determi"
+  },
+  {
+   "doc_id": "D022",
+   "url": "https://theindependentai.com/hype-or-fact/end-of-harness-engineering-paper-claim",
+   "score": 18.035,
+   "excerpt": "Viral post: Chinese researchers published a paper titled… Skip to content 17 December 2026 A clearer view of AI. Submit for review Subscribe WEEKLY NEWSLETTER The AI Insider A weekly round-up of the AI tools worth your time, and the hype to ignore. Email address Subscribe I agree to receive The AI Insider newsletter from The Independent AI by email. Unsubscribe at any time using the link in each newsletter. Calm mode THE INDEPENDENT AI . The Brief AI Tools Agents News Hype or Fact? Worth testing AI Radar About Hype or Fact? / Viral post: Chinese researchers published a paper titled 'The End of Harness Engineering' HYPE OR FACT? · CHECKED 2 DECEMBER 2026 Viral post: Chinese researchers published a paper titled 'The End of Harness Engineering' OUR VERDICT Hype The Independent AI ’s verdict on this claim: Hype . Our original verdict: “ Hype. No paper has that title. The research being shared, 'Harness Learning Enables Generalizable Test-Time Adaptation' (arXiv:2609.35738), trains a small proposer model with reinforcement learning to revise an agent's executable harness from execution feedback, without changing the main model's weights. That automates harness engineering; it doesn't end it. ” How we judge THE CLAIM “ Chinese researchers just dropped a paper with a title that should make every agent framework nervous: 'The End of Harness Engineering'. ” @hanakoxbt · Original post ↗ "
+  },
+  {
+   "doc_id": "D024",
+   "url": "http://export.arxiv.org/api/query?id_list=2609.35738",
+   "score": 17.963,
+   "excerpt": "<?xml version='1.0' encoding='UTF-8'?>\n<feed xmlns:opensearch=\"http://a9.com/-/spec/opensearch/1.1/\" xmlns:arxiv=\"http://arxiv.org/schemas/atom\" xmlns=\"http://www.w3.org/2005/Atom\">\n  <id>https://arxiv.org/api/xBvy76xpvSiLx1MipLeBIZwTJXs</id>\n  <title>arXiv Query: search_query=&amp;id_list=2609.35738&amp;start=0&amp;max_results=10</title>\n  <updated>2026-12-17T09:31:00Z</updated>\n  <link href=\"https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=10&amp;id_list=2609.35738\" type=\"application/atom+xml\"/>\n  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>\n  <opensearch:totalResults>1</opensearch:totalResults>\n  <opensearch:startIndex>0</opensearch:startIndex>\n  <entry>\n    <id>http://arxiv.org/abs/2609.35738v1</id>\n    <title>Harness Learning Enables Generalizable Test-Time Adaptation</title>\n    <updated>2026-09-28T17:52:54Z</updated>\n    <link href=\"https://arxiv.org/abs/2609.35738v1\" rel=\"alternate\" type=\"text/html\"/>\n    <link href=\"https://arxiv.org/pdf/2609.35738v1\" rel=\"related\" type=\"application/pdf\" title=\"pdf\"/>\n    <summary>A language-model agent is jointly defined by its model and its harness, the executable program that organizes model calls, tool use, and information flow. Because different tasks call for different ways of organizing these operations, the harness needs to be adapted using feedback from the task at hand. We introduce harness learn"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": "B3009",
+ "query": "Craft Flow 已支持 Lyria 4（可在插件内生成/配乐）。",
+ "engine": "parallel",
+ "retrieved_at": "2026-12-17T23:18:28+0800",
+ "error": null,
+ "results": [
+  {
+   "title": "craft-flow/docs/README.zh-CN.md at main · ZSeven-W/craft-flow · GitHub",
+   "url": "https://github.com/ZSeven-W/craft-flow/blob/main/docs/README.zh-CN.md",
+   "snippet": "需要新素材时，先在常用的 Chrome 窗口登录 Google，再回到 **Google Flow** 面板查看所需积分、确认生成。取回的图片进入图层，视频进入时间线。"
+  },
+  {
+   "title": "craft-flow/docs/FLOW_QUICKSTART.md at main · ZSeven-W/craft-flow · GitHub",
+   "url": "https://github.com/ZSeven-W/craft-flow/blob/main/docs/FLOW_QUICKSTART.md",
+   "snippet": "## 安装一次"
+  },
+  {
+   "title": "craft-flow/docs/CREATIVE_TOOLS.zh-CN.md at main · ZSeven-W/craft-flow · GitHub",
+   "url": "https://github.com/ZSeven-W/craft-flow/blob/main/docs/CREATIVE_TOOLS.zh-CN.md",
+   "snippet": "## 先选创作方式"
+  },
+  {
+   "title": "craft-flow/docs/CREATIVE_TOOLS.md at main · ZSeven-W/craft-flow · GitHub",
+   "url": "https://github.com/ZSeven-W/craft-flow/blob/main/docs/CREATIVE_TOOLS.md",
+   "snippet": "**Video has two entry points.** The panel starts on Google Flow. The chat tool `generate_video` defaults to Omni API and cannot spend Flow credits. Its `auto` option can contact a provider. To animate an existing image locally, select **Kinetic Local**, supply a valid start frame and use **Generate*"
+  },
+  {
+   "title": "craft-flow/docs/FLOW_PACK_AUTHORING.md at main · ZSeven-W/craft-flow · GitHub",
+   "url": "https://github.com/ZSeven-W/craft-flow/blob/main/docs/FLOW_PACK_AUTHORING.md",
+   "snippet": "```json"
+  },
+  {
+   "title": "https://skillsllm.com/skill/craft-flow",
+   "url": "https://skillsllm.com/skill/craft-flow",
+   "snippet": "[Home](https://skillsllm.com/) [MCP Servers](https://skillsllm.com/category/mcp-servers) craft-flow"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://github.com/ZSeven-W/craft-flow/blob/main/docs/README.zh-CN.md",
+   "status": 200,
+   "text": "craft-flow/docs/README.zh-CN.md at main · ZSeven-W/craft-flow · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} ZSeven-W craft-flow Repository navigation Code Issues 4 ( 4 ) Pull requests 2 ( 2 ) Actions Projects Security and quality Insights More items Files Expand file tree main Breadcrumbs craft-flow / docs / README.zh-CN.md Copy path Blame More file actions Blame More file actions Latest commit History History History 183 lines (139 loc) · 17.4 KB main Breadcrumbs craft-flow / docs / README.zh-CN.md Copy path Top File metadata and controls Preview Code Blame 183 lines (139 loc) · 17.4 KB Raw Copy raw file Download raw file Outline Edit and raw actions Craft Flow Google Antigravity 里的 AI 原生创作工作室 让 AI 助手排镜头、改标题，再到侧栏微调剪辑和排版。 用自己的 Google Flow 积分生图、生视频，无需 API Key 或 Chrome 扩展。 English · 简体中文 下载 Mac 正式版 0.5.3 · Windows x64 0.5.3 预览版 在「任务」查看待取回作品。提交后即使 Flow 短暂报错，插件也会继续查收，避免重复生成。 Mac 离线演示页 · 创作工具与画廊 · Mac 安装说明 · Windows 安装说明 · ZSeven-W 生态 纸船图片由 Google Flow 生成，面板中的账号与积分报价为示例。 为什么选 Craft Flow 你和 AI 助手编辑的是同一个工程。 有了纸船的图片和视频，就可以在 Antigravity 里告诉助手你想怎么剪。 用 Craft Flow 把纸船这张图放在片头，停留两秒，再接上视频，保留原声。打开时间线让我调一下，先别导出。 打开侧栏的 剪成片 ，你可以手动调整镜头顺序和转场时长，也可以接着说「把视频开头那一秒剪掉」。用已有素材做这些剪辑，不消耗 Flow 积分。 需要新素材时，先在常用的 Chrome 窗口登录 Google，再回到 Google Flow 面板查看所需积分、确认生成。取回的图片进入图层，视频进入时间线。 功能 你"
+  },
+  {
+   "url": "https://github.com/ZSeven-W/craft-flow/blob/main/docs/FLOW_QUICKSTART.md",
+   "status": 200,
+   "text": "craft-flow/docs/FLOW_QUICKSTART.md at main · ZSeven-W/craft-flow · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise-grade AI features Premium Support Enterprise-grade 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. Pricing Search / Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} ZSeven-W craft-flow Repository navigation Code Issues 4 ( 4 ) Pull requests 2 ( 2 ) Actions Projects Security and quality Insights More items Files Expand file tree main Breadcrumbs craft-flow / docs / FLOW_QUICKSTART.md Copy path Blame More file actions Blame More file actions Latest commit History History History 293 lines (174 loc) · 35.1 KB main Breadcrumbs craft-flow / docs / FLOW_QUICKSTART.md Copy path Top File metadata and controls Preview Code Blame 293 lines (174 loc) · 35.1 KB Raw Copy raw file Download raw file Outline Edit and raw actions Craft Flow · Mac 版快速上手 0.5.3 正式版 第一次使用时，在常用 Chrome 里亲自选账号、处理官网提示，打开项目的「所有媒体」。提交前请核对 Chrome 设置 → 下载内容 → 位置 和插件接收位置，请区分同名的本机和外置卷文件夹。插件只检查目录能否访问，无法自动判断 Chrome 保存在哪个目录。 Chrome 159 和繁体中文界面 查价前请留空输入框。切换模式失败时，可在官网的「指令」列表中手动选择生图或生视频，再回插件查价。不要发送聊天消息。Flow Music 支持官网带 ?t=true 的对话链接。若对话改变，请先回原对话检查作品，切勿重复发送。 本机检查与任务 首次打开面板时，插件会检查 Chrome、访问权限、接收目录、视频导入能力及 FFmpeg / FFprobe。可在设置里点「重新检测」。目录可访问不代表它与 Chrome 下载位置相同。切换账号后，先核对邮箱、积分和项目再查价。 点顶栏「任务」可查看图片、视频和音乐的待取回记录，以及最近 30 条本机导入和异常记录。刷新只读本机数据。点「接管检查」会回到原工程并接手后台检查。 官网提示出错时 提交前看到「重试」和错误提示，插件会先停止发送。图片或视频已提交后，即使官网暂时提示出错，插件仍会在原来的 30 分钟内查收，不会点击重试或重新生成。请保持原项目打开，期间不要在同一项目里另发"
+  }
+ ]
+}
