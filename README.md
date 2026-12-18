@@ -201,3 +201,11 @@ tweet 6（aleph-tx）补抓仓库证据后 `claims_batch3_v2.jsonl`（sha `e83e6
 - 用户选 a b。anonymous.4open.science 托管镜像现要求站内 GitHub 登录（源码 `src/server/routes/repository-private.ts` 的 `POST /` 需要 user；本机 Chrome profile 无 github.com 登录态），**匿名镜像未创建**（无链接可回填）。
 - `paper/main.tex`（TMLR 匿名投稿版）Data and Code Availability 与 preprint 改为同一句：公开仓库 URL `https://github.com/aidless/evidence-chain-audit`（按用户选 b，不再保持双盲）。
 - 重编译 `main.pdf` 11 页；`research_audit` pass（0 error / 0 warning）、`research_numbers` pass（1962 numbers, 0 findings）；artifact 仓库推送更新。
+
+### 匿名镜像（2026-12-18 15:07，解除 13:52 阻塞）
+
+- 用户登录 GitHub 后，在 anonymous.4open.science 建好托管镜像（查询源码确认创建需站内登录；浏览器会话已就绪后创建）：<https://anonymous.4open.science/r/evidence-chain-audit-9AE4/>（匿名可访问，expires 2027-05-18，after expiry = Remove content；用量 5/5 repos）。
+- 镜像源是仓库新增的 `anon` 分支（commit `5bf8fe9`，父提交 main `cdf8fa7`，即 main `bdd727e` 之前的快照）：删除 `paper/main_preprint.*` 与 3 份 backup tex；全局替换 `aidless`→`anon`、`liuzewen`→`anon`、`Zewen*`→匿名；`paper/main.tex` 的 `\author{...}` 改为 `Anonymous Authors`，Data and Code Availability 指向匿名镜像；README 删去 TMLR/发布/登录相关历史并换顶部链接；`LICENSE` 版权人匿名化；commit 作者为 Anonymous/anon@example.com。
+- 另在站点表单“Terms to redact”填了 `aidless / liuzewen / Zewen / Liu Zewen / Independent Researcher` 作为纵深防御；预览视图 + 匿名无痕上下文打开镜像验证：README 页 0 命中 `aidless|liuzewen|Zewen`；`paper/main.tex` 页 0 命中身份词与 `github.com`，显示 `Anonymous Authors`；镜像 PDF 与本地 `main.pdf` sha256 完全一致（`c1136ff…`）。
+- 论文 `paper/main.tex`（匿名投稿版）Data and Code Availability 从 GitHub URL 改回匿名镜像 URL（恢复双盲），重编译 `main.pdf` 11 页；`research_audit` pass（0 error/0 warning）、`research_numbers` pass（1964 numbers, 0 findings）。preprint 版保持 GitHub URL。
+- 仓库 `main` 分支推送 `bdd727e`（paper 主 tex 换镜像 URL + 重建 PDF）与 `anon` 分支 `5bf8fe9`；文档推送 README 后再提交。
