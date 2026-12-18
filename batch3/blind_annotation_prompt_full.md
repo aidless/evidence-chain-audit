@@ -1,7 +1,7 @@
 # 任务：独立盲标 batch3 全量 131 条社媒子主张（第二标注者，分两半）
 
 工作目录 = 会话工作区根（cwd）。所有路径用相对路径：`notes/xlinks-20261217/audit/batch3/...`
-（如果必须用绝对路径：目录名 `F:\deepseek` 含一个字面反斜杠，bash 里写成 `"/home/liuzewen/F:\\deepseek/..."`。）
+（如果必须用绝对路径：目录名 `F:\deepseek` 含一个字面反斜杠，bash 里写成 `"/home/anon/F:\\deepseek/..."`。）
 
 ## 输入（只许读这三个 + 下面列的 evidence 文件）
 - `notes/xlinks-20261217/audit/batch3/blind_sample_b3_full_part1.jsonl`（本半：65 条）或 `blind_sample_b3_full_part2.jsonl`（另一半：66 条），每行，每行 `{id, tweet_no, tweet_text, author, claim, claim_type, evidence_urls, evidence_file}`

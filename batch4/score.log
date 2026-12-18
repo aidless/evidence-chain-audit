@@ -1,5 +1,5 @@
-claims: batch4/claims_batch4.jsonl -> /home/liuzewen/F:\deepseek/notes/xlinks-20261217/audit/batch4/results
-wrote /home/liuzewen/F:\deepseek/notes/xlinks-20261217/audit/batch4/results/REPORT.md /home/liuzewen/F:\deepseek/notes/xlinks-20261217/audit/batch4/results/metrics.json
+claims: batch4/claims_batch4.jsonl -> /home/anon/F:\deepseek/notes/xlinks-20261217/audit/batch4/results
+wrote /home/anon/F:\deepseek/notes/xlinks-20261217/audit/batch4/results/REPORT.md /home/anon/F:\deepseek/notes/xlinks-20261217/audit/batch4/results/metrics.json
 llm_only {'parse_rate': 1.0, 'verdict_accuracy': 0.235, 'condition_recall': 0.582, 'condition_recall_qualified': 0.471, 'evidence_url_valid_rate': 1.0}
 retrieval {'parse_rate': 1.0, 'verdict_accuracy': 0.47, 'condition_recall': 0.672, 'condition_recall_qualified': 0.588, 'evidence_url_valid_rate': 1.0}
 retrieval_openweb {'parse_rate': 1.0, 'verdict_accuracy': 0.447, 'condition_recall': 0.657, 'condition_recall_qualified': 0.618, 'evidence_url_valid_rate': 0.941}

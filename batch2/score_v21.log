@@ -1,5 +1,5 @@
-claims: batch2/claims_batch2_v2_1.jsonl -> /home/liuzewen/F:\deepseek/notes/xlinks-20261217/audit/batch2/results_v2_1
-wrote /home/liuzewen/F:\deepseek/notes/xlinks-20261217/audit/batch2/results_v2_1/REPORT.md /home/liuzewen/F:\deepseek/notes/xlinks-20261217/audit/batch2/results_v2_1/metrics.json
+claims: batch2/claims_batch2_v2_1.jsonl -> /home/anon/F:\deepseek/notes/xlinks-20261217/audit/batch2/results_v2_1
+wrote /home/anon/F:\deepseek/notes/xlinks-20261217/audit/batch2/results_v2_1/REPORT.md /home/anon/F:\deepseek/notes/xlinks-20261217/audit/batch2/results_v2_1/metrics.json
 llm_only {'parse_rate': 1.0, 'verdict_accuracy': 0.248, 'condition_recall': 0.615, 'condition_recall_qualified': 0.5, 'evidence_url_valid_rate': 0.889}
 retrieval {'parse_rate': 1.0, 'verdict_accuracy': 0.455, 'condition_recall': 0.731, 'condition_recall_qualified': 0.571, 'evidence_url_valid_rate': 0.969}
 retrieval_openweb {'parse_rate': 1.0, 'verdict_accuracy': 0.364, 'condition_recall': 0.654, 'condition_recall_qualified': 0.571, 'evidence_url_valid_rate': 0.961}
@@ -8,4 +8,4 @@ majority         acc=0.645 bal_acc=0.250 recall={'supported': 1.0, 'qualified': 
 llm_only         acc=0.248 bal_acc=0.380 recall={'supported': 0.1026, 'qualified': 0.1429, 'unsupported': 0.3333, 'unverifiable': 0.9412}
 retrieval        acc=0.455 bal_acc=0.564 recall={'supported': 0.359, 'qualified': 0.3571, 'unsupported': 0.8333, 'unverifiable': 0.7059}
 retrieval_openweb acc=0.364 bal_acc=0.342 recall={'supported': 0.3846, 'qualified': 0.3571, 'unsupported': 0.3333, 'unverifiable': 0.2941}
-wrote /home/liuzewen/F:\deepseek/notes/xlinks-20261217/audit/batch2/results_v2_1/supplement.json
+wrote /home/anon/F:\deepseek/notes/xlinks-20261217/audit/batch2/results_v2_1/supplement.json
