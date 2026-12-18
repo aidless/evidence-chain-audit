@@ -214,3 +214,9 @@ tweet 6（aleph-tx）补抓仓库证据后 `claims_batch3_v2.jsonl`（sha `e83e6
 
 - 抽查（无痕匿名上下文，16 项镜像文件）：README、`paper/main.tex/.pdf/.bbl`、`paper/references.bib`、batch2 v2.1/v3.2 REPORT、batch3 v2.2 REPORT + `DECISIONS_v2_3.md` + `claims_batch3_v2_3.jsonl`、batch4 v3 REPORT + `DECISIONS_v3.md` + `README.md` + `claims_batch4_v3.jsonl` + `score.log` + `blind_annotation_prompt_full.md` 全部 HTTP 200，身份词（aidless/liuzewen/zewen/independent researcher/cquag6p4）0 命中；`paper/main.pdf` 与本地 sha256 一致（`c1136ff…aeb`）。`anon` 分支 2284 文件全量 `git grep` 仅 1 处良性命中（检索网页标题 “Independent Researchers”）。记录：`notes/2026-12-18-匿名镜像抽查.md`。
 - `paper/main_preprint.tex`（作者可见版）Data and Code Availability 改为 GitHub 仓库 + 匿名镜像两个 URL；重编译 `main_preprint.pdf` 11 页；`research_audit` pass（preprint PDF：0 error / 0 warning，metadata 无身份信息）、`research_numbers` pass（1966 numbers, 0 findings）。已推 repo `main` 分支（`1b92a00`）。
+
+### 镜像刷新 + 全量扫描（2026-12-18 17:10）
+
+- 镜像 README 同步到 main 最新版并匿名化后推 `anon` 分支 `ac5852e`（父 `5bf8fe9`）；anonymous.4open.science dashboard “Force update” 后状态 Ready（commit `ac5852e`，1 分钟前 anonymized）。
+- 无痕匿名上下文下载镜像 ZIP（`/api/repo/evidence-chain-audit-9AE4/zip`，14,829,894 字节，sha256 `ea202dbb…abc6a`）：2284 文件 = 2279 文本 + 5 二进制，与 `anon` 分支 `git ls-tree -r` 名单 0 差。全量扫 5 个身份词（大小写不敏感）只命中 1 处：`retrieval_openweb/D04.json` 的外部文章标题 “Independent Researchers …”（良性）；其余 0 命中。
+- 刷新后镜像 `README.md` 17317 字符，含新节「匿名镜像抽查 + preprint 双链接（2026-12-18 16:50）」；`paper/main.pdf` sha256 与本地一致（`c1136ff…aeb`）。记录：`notes/2026-12-18-匿名镜像抽查.md`。
