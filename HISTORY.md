@@ -231,3 +231,8 @@ tweet 6（aleph-tx）补抓仓库证据后 `claims_batch3_v2.jsonl`（sha `e83e6
 - `audit/README.md` 现为双语公开版（`notes/2026-12-18-匿名镜像公开README.md`：英文主 + 中文摘要，4778 字节）；本长日志改名为 `audit/HISTORY.md`。
 - 仓库 `anon` 分支 `1a4f65e`（README 双语）+ dashboard Force update → Ready；`main` 分支 `0a35b74`（首页 README 同双语版；长日志 `HISTORY.md`）。
 - 无痕复核：README 4193 字符、0 身份命中、英文字段与结果表在；ZIP 14,820,969 字节 sha `7811a045…`，2284 文件全量扫描仍只 1 处既有良性命中（`retrieval_openweb/D04.json`）；`main.pdf` sha `c1136fff…` 不变。
+
+## 追加（2026-12-18 20:10）：main README 增 preprint 行 + 投稿前终检冻结
+
+- B：仓库 `main` README 加一行 "**Author-visible preprint:** `paper/main_preprint.pdf` (same paper with the author list; not for anonymous review)."（`d54ed11`）；`anon@1a4f65e` README 不变、无此行。
+- C：终检 `paper/main.pdf` 11 页 sha256 `c1136fff…aeb`；`research_audit` pass（0 error / 0 warning），`research_numbers` pass（1966 numbers, 0 findings）；Data availability 指向匿名镜像 URL（PDF 中无 github.com/身份词）；对照 TMLR author guide（双盲匿名、须用 TMLR LaTeX style、无硬页限、补充材料 ≤100 MB 且 PDF/ZIP、匿名）通过；待确认 `tmlr.sty` 版本（2021 来自历史论文）、OpenReview 作者资料、Broader Impact 是否单列。冻结状态见 `notes/2026-12-18-投稿前终检-冻结状态.md`；决策台账已记。
