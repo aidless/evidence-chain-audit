@@ -220,3 +220,8 @@ tweet 6（aleph-tx）补抓仓库证据后 `claims_batch3_v2.jsonl`（sha `e83e6
 - 镜像 README 同步到 main 最新版并匿名化后推 `anon` 分支 `ac5852e`（父 `5bf8fe9`）；anonymous.4open.science dashboard “Force update” 后状态 Ready（commit `ac5852e`，1 分钟前 anonymized）。
 - 无痕匿名上下文下载镜像 ZIP（`/api/repo/evidence-chain-audit-9AE4/zip`，14,829,894 字节，sha256 `ea202dbb…abc6a`）：2284 文件 = 2279 文本 + 5 二进制，与 `anon` 分支 `git ls-tree -r` 名单 0 差。全量扫 5 个身份词（大小写不敏感）只命中 1 处：`retrieval_openweb/D04.json` 的外部文章标题 “Independent Researchers …”（良性）；其余 0 命中。
 - 刷新后镜像 `README.md` 17317 字符，含新节「匿名镜像抽查 + preprint 双链接（2026-12-18 16:50）」；`paper/main.pdf` sha256 与本地一致（`c1136ff…aeb`）。记录：`notes/2026-12-18-匿名镜像抽查.md`。
+
+### 精简 anon README 为公开版（2026-12-18 19:35）
+
+- 按用户选 a：`anon` 分支 README 重写为面向审稿人的精简公开版（`notes/2026-12-18-匿名镜像公开README.md`：镜像链接 + 论文 + 一句话概述 + 现行结果表 + 必读限制 + 目录 + 复现入口 + License，3060 字节，身份词/`github.com` 0 命中），推送 `anon` `98a03b9`。
+- dashboard Force update → 状态 Ready、commit `98a03b9`；无痕上下文复核 README 200（2133 字符，0 命中）；ZIP 14,820,237 字节 sha256 `cd265f50…`，解包 2284 文件（2279 文本 + 5 二进制，34,824,075 字节）；5 词全量仍只命中 1 处良性（`retrieval_openweb/D04.json` 外部文章标题）；ZIP README 与公开源逐字节一致；`main.pdf` sha256 `c1136fff…` 同本地。
