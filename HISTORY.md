@@ -236,3 +236,11 @@ tweet 6（aleph-tx）补抓仓库证据后 `claims_batch3_v2.jsonl`（sha `e83e6
 
 - B：仓库 `main` README 加一行 "**Author-visible preprint:** `paper/main_preprint.pdf` (same paper with the author list; not for anonymous review)."（`d54ed11`）；`anon@1a4f65e` README 不变、无此行。
 - C：终检 `paper/main.pdf` 11 页 sha256 `c1136fff…aeb`；`research_audit` pass（0 error / 0 warning），`research_numbers` pass（1966 numbers, 0 findings）；Data availability 指向匿名镜像 URL（PDF 中无 github.com/身份词）；对照 TMLR author guide（双盲匿名、须用 TMLR LaTeX style、无硬页限、补充材料 ≤100 MB 且 PDF/ZIP、匿名）通过；待确认 `tmlr.sty` 版本（2021 来自历史论文）、OpenReview 作者资料、Broader Impact 是否单列。冻结状态见 `notes/2026-12-18-投稿前终检-冻结状态.md`；决策台账已记。
+
+## 追加（2026-12-18 21:10）：官方 TMLR 样式核对 + Broader Impact 节 + 重编 + 镜像刷新
+
+- A：从 `JmlrOrg/tmlr-style-file@main`（2026-12-04 更新）取 `tmlr.sty`/`tmlr.bst` 与本地逐字节比对：**IDENTICAL**（sha256 `816214ff…` / `306fd454…`；仍 2021-01 标注版）。无需替换；样式项由“待确认”改 PASS。
+- B：`main.tex` 与 `main_preprint.tex` 在 Ethics 与 Data and Code Availability 之间新增 `\section*{Broader Impact Statement}`（正向：claim 级证据可检视；风险：自动化 verdict 误用/被用于点名个人；缓解：多数类基线、LLM-only 低于多数类、标注者为模型实例、只用公开帖子、MIT+SHA256、输出作审计证据而非自动裁决）。
+- 重编：`main.pdf` 11 页 sha256 `0b114320…c1c1`、`main_preprint.pdf` 11 页 sha `01d8ae65…`；`research_audit` pass（0 error / 0 warning）；`research_numbers` pass（1968 numbers, 0 findings）。摘要未改（210 词，空白分词）。
+- 仓库：main 推 `ee626af`；anon 推 `4ee2be5`（anon main.tex author=Anonymous Authors、Broader Impact、无 github/身份词），dashboard Force update → Ready `4ee2be5`。
+- 无痕复核：README 200 / 4193 字符 / 0 命中；ZIP 14,822,325 B sha256 `79f16431…`；2284 文件全量扫 5 词仍只 1 处良性命中（`retrieval_openweb/D04.json`）；`paper/main.tex` 含 Broader Impact、author Anonymous Authors、镜像 URL、无 github.com；ZIP 内 `main.pdf` sha `0b114320…` = 本地。
