@@ -2,6 +2,8 @@
 
 **Anonymous artifact (double-blind review):** <https://anonymous.4open.science/r/evidence-chain-audit-9AE4/> · **Paper:** *Retrieval Augments, but Does Not Replace, Verification: A Four-Batch Audit of Evidence Chains for Social-Media Research Claims* (TMLR anonymous submission; `paper/main.pdf`).
 
+**Author-visible preprint:** `paper/main_preprint.pdf` (same paper with the author list; not for anonymous review).
+
 This repository is the complete reproducible artifact for the paper: claim-level gold labels (`claims*.jsonl`), evidence snapshots (`batch*/evidence*`, `retrieval*/`), three-arm baseline runs and predictions (`runs*/`, `batch*/runs*/`), scoring and agreement scripts, result tables (`results*/`, `batch*/results*/`), and the paper's LaTeX source and PDF (`paper/`).
 
 ## Current results (2026-12-18 snapshot)
