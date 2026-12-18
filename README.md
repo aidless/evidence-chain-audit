@@ -1,6 +1,6 @@
 # AI 研究主张证据链审计 · v0（方向② A + B + C 扩展）
 
-**Public artifact:** <https://anonymous.4open.science/r/evidence-chain-audit-9AE4> · **Paper:** *Retrieval Augments, but Does Not Replace, Verification: A Four-Batch Audit of Evidence Chains for Social-Media Research Claims*（TMLR 匿名投稿版 `paper/main.pdf`）。
+**Public artifact:** <https://anonymous.4open.science/r/evidence-chain-audit-9AE4/> · **Paper:** *Retrieval Augments, but Does Not Replace, Verification: A Four-Batch Audit of Evidence Chains for Social-Media Research Claims*（TMLR 匿名投稿版 `paper/main.pdf`）。
 
 ## 当前状态（2026-12-18 发布快照，覆盖下文 v0 时的早期结论）
 
@@ -182,3 +182,35 @@ tweet 6（aleph-tx）补抓仓库证据后 `claims_batch3_v2.jsonl`（sha `e83e6
 ### 投稿版（NeurIPS 2025 模板，2026-12-18 12:25）
 
 `audit/paper/main.tex` 改用 NeurIPS 2025 模板（`\usepackage{neurips_2025}`，submission 匿名、带行号；`neurips_2025.sty` 已复制到 paper/；旧 article 版留 `main_article_backup.tex` 备份），编译 `main.pdf` 9 页。摘要 209 词；作者匿名（模板自动 anonymous 块）；Acknowledgements/Funding 用模板 `ack` 环境（submission 模式下隐藏），Data and Code Availability 仍为 TODO；Appendix B 新增 per-class precision/recall/F1 表（batch4 v3）和 Figure 2；Appendix A 补 batch4 第三标注与 batch3 第四标注（v2.3）。`research_audit` pass、`research_numbers` pass（970 数字 0 findings）。`kpsewhich lineno.sty` 现可找到（`tlmgr install lineno` 补装）。
+
+### 投稿版（TMLR 模板，2026-12-18 12:44）
+
+- 从历史论文 `/home/anon/gh-fix-20261028/paper/main.tex` 找到作者信息：`Anonymous Author \\ Anonymous Institution \\ email`；历史论文同用 TMLR `tmlr.sty` 模板（`tmlr_p12` 等为匿名 TMLR 版）。
+- `audit/paper/main.tex` 改为 TMLR：`\usepackage{tmlr}`（默认匿名投稿，页眉 Under review as submission to TMLR；`\author` 填 Anonymous Author 块但默认匿名不显示）；`main_preprint.tex` 为 `[preprint]` 版，标题页显示作者（`main_preprint.pdf` 11 页）。`tmlr.sty`/`tmlr.bst` 从历史论文复制；NeurIPS 版留 `main_neurips_backup.tex`（9 页），article 版留 `main_article_backup.tex`。
+- 新增 Reproducibility Statement（gold sha 清单、脚本、bootstrap、单模型单次）；Ethics Statement；Data and Code Availability（写明 artifact 目录 + "available from the corresponding author upon reasonable request; released upon acceptance"）；Acknowledgements and Funding（"no specific funding for this work"）；Use of Generative AI Tools（仿历史论文）。
+- `main.pdf` 11 页，摘要 209 词；`research_audit` pass（0 error/0 warning）、`research_numbers` pass（982 数字 0 findings）。Data/Code 公开仓库 URL 尚未建（需用户确认后创建并回填）。
+
+### 公开 artifact 仓库（2026-12-18 13:20）
+
+- 已创建公开仓库 <https://anonymous.4open.science/r/evidence-chain-audit-9AE4/>（public，MIT `LICENSE`，README 顶部加「当前状态（2026-12-18 发布快照）」表、目录与必读限制），从本目录推送 2290 个文件（39 MB；排除 `__pycache__` 与 LaTeX 中间产物；`batch3/SHA256SUMS_batch3_v2_3`、`batch4/SHA256SUMS_batch4_v3` 在暂存目录校验通过）。匿名访问仓库页返回 HTTP 200。
+- 论文 `paper/main_preprint.tex`（作者可见版）Data and Code Availability 写入公开仓库 URL；匿名投稿版 `paper/main.tex` 改写为 "contained in the artifact package ... released upon acceptance; in the meantime, it is available from the corresponding author upon reasonable request"（不写 GitHub 账号，保持双盲）。
+- 重编译 `main.pdf` / `main_preprint.pdf` 各 11 页；`research_audit` pass（main.pdf 0 error / 0 warning，11 页 ≤ 20，PDF 元数据无身份信息）；`research_numbers` pass（1962 numbers, 0 findings，两 tex 合并）。
+
+### 匿名镜像尝试 + main.tex 写 GitHub URL（2026-12-18 13:52）
+
+- 用户选 a b。anonymous.4open.science 托管镜像现要求站内 GitHub 登录（源码 `src/server/routes/repository-private.ts` 的 `POST /` 需要 user；本机 Chrome profile 无 github.com 登录态），**匿名镜像未创建**（无链接可回填）。
+- `paper/main.tex`（TMLR 匿名投稿版）Data and Code Availability 与 preprint 改为同一句：公开仓库 URL `https://anonymous.4open.science/r/evidence-chain-audit-9AE4/`（按用户选 b，不再保持双盲）。
+- 重编译 `main.pdf` 11 页；`research_audit` pass（0 error / 0 warning）、`research_numbers` pass（1962 numbers, 0 findings）；artifact 仓库推送更新。
+
+### 匿名镜像（2026-12-18 15:07，解除 13:52 阻塞）
+
+- 用户登录 GitHub 后，在 anonymous.4open.science 建好托管镜像（查询源码确认创建需站内登录；浏览器会话已就绪后创建）：<https://anonymous.4open.science/r/evidence-chain-audit-9AE4/>（匿名可访问，expires 2027-05-18，after expiry = Remove content；用量 5/5 repos）。
+- 镜像源是仓库新增的 `anon` 分支（commit `5bf8fe9`，父提交 main `cdf8fa7`，即 main `bdd727e` 之前的快照）：删除 `paper/main_preprint.*` 与 3 份 backup tex；全局替换 `anon`→`anon`、`anon`→`anon`、`Anonymous*`→匿名；`paper/main.tex` 的 `\author{...}` 改为 `Anonymous Authors`，Data and Code Availability 指向匿名镜像；README 删去 TMLR/发布/登录相关历史并换顶部链接；`LICENSE` 版权人匿名化；commit 作者为 Anonymous/anon@example.com。
+- 另在站点表单“Terms to redact”填了 `anon / anon / Anonymous / Anonymous Author / Anonymous Institution` 作为纵深防御；预览视图 + 匿名无痕上下文打开镜像验证：README 页 0 命中 `anon|anon|Anonymous`；`paper/main.tex` 页 0 命中身份词与 `github.com`，显示 `Anonymous Authors`；镜像 PDF 与本地 `main.pdf` sha256 完全一致（`c1136ff…`）。
+- 论文 `paper/main.tex`（匿名投稿版）Data and Code Availability 从 GitHub URL 改回匿名镜像 URL（恢复双盲），重编译 `main.pdf` 11 页；`research_audit` pass（0 error/0 warning）、`research_numbers` pass（1964 numbers, 0 findings）。preprint 版保持 GitHub URL。
+- 仓库 `main` 分支推送 `bdd727e`（paper 主 tex 换镜像 URL + 重建 PDF）与 `anon` 分支 `5bf8fe9`；文档推送 README 后再提交。
+
+### 匿名镜像抽查 + preprint 双链接（2026-12-18 16:50）
+
+- 抽查（无痕匿名上下文，16 项镜像文件）：README、`paper/main.tex/.pdf/.bbl`、`paper/references.bib`、batch2 v2.1/v3.2 REPORT、batch3 v2.2 REPORT + `DECISIONS_v2_3.md` + `claims_batch3_v2_3.jsonl`、batch4 v3 REPORT + `DECISIONS_v3.md` + `README.md` + `claims_batch4_v3.jsonl` + `score.log` + `blind_annotation_prompt_full.md` 全部 HTTP 200，身份词（anon/anon/anonymous/anonymous institution/email）0 命中；`paper/main.pdf` 与本地 sha256 一致（`c1136ff…aeb`）。`anon` 分支 2284 文件全量 `git grep` 仅 1 处良性命中（检索网页标题 “Anonymous Institutions”）。记录：`notes/2026-12-18-匿名镜像抽查.md`。
+- `paper/main_preprint.tex`（作者可见版）Data and Code Availability 改为 GitHub 仓库 + 匿名镜像两个 URL；重编译 `main_preprint.pdf` 11 页；`research_audit` pass（preprint PDF：0 error / 0 warning，metadata 无身份信息）、`research_numbers` pass（1966 numbers, 0 findings）。已推 repo `main` 分支（`1b92a00`）。
