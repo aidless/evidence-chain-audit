@@ -195,3 +195,9 @@ tweet 6（aleph-tx）补抓仓库证据后 `claims_batch3_v2.jsonl`（sha `e83e6
 - 已创建公开仓库 <https://github.com/aidless/evidence-chain-audit>（public，MIT `LICENSE`，README 顶部加「当前状态（2026-12-18 发布快照）」表、目录与必读限制），从本目录推送 2290 个文件（39 MB；排除 `__pycache__` 与 LaTeX 中间产物；`batch3/SHA256SUMS_batch3_v2_3`、`batch4/SHA256SUMS_batch4_v3` 在暂存目录校验通过）。匿名访问仓库页返回 HTTP 200。
 - 论文 `paper/main_preprint.tex`（作者可见版）Data and Code Availability 写入公开仓库 URL；匿名投稿版 `paper/main.tex` 改写为 "contained in the artifact package ... released upon acceptance; in the meantime, it is available from the corresponding author upon reasonable request"（不写 GitHub 账号，保持双盲）。
 - 重编译 `main.pdf` / `main_preprint.pdf` 各 11 页；`research_audit` pass（main.pdf 0 error / 0 warning，11 页 ≤ 20，PDF 元数据无身份信息）；`research_numbers` pass（1962 numbers, 0 findings，两 tex 合并）。
+
+### 匿名镜像尝试 + main.tex 写 GitHub URL（2026-12-18 13:52）
+
+- 用户选 a b。anonymous.4open.science 托管镜像现要求站内 GitHub 登录（源码 `src/server/routes/repository-private.ts` 的 `POST /` 需要 user；本机 Chrome profile 无 github.com 登录态），**匿名镜像未创建**（无链接可回填）。
+- `paper/main.tex`（TMLR 匿名投稿版）Data and Code Availability 与 preprint 改为同一句：公开仓库 URL `https://github.com/aidless/evidence-chain-audit`（按用户选 b，不再保持双盲）。
+- 重编译 `main.pdf` 11 页；`research_audit` pass（0 error / 0 warning）、`research_numbers` pass（1962 numbers, 0 findings）；artifact 仓库推送更新。
