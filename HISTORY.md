@@ -225,3 +225,9 @@ tweet 6（aleph-tx）补抓仓库证据后 `claims_batch3_v2.jsonl`（sha `e83e6
 
 - 按用户选 a：`anon` 分支 README 重写为面向审稿人的精简公开版（`notes/2026-12-18-匿名镜像公开README.md`：镜像链接 + 论文 + 一句话概述 + 现行结果表 + 必读限制 + 目录 + 复现入口 + License，3060 字节，身份词/`github.com` 0 命中），推送 `anon` `98a03b9`。
 - dashboard Force update → 状态 Ready、commit `98a03b9`；无痕上下文复核 README 200（2133 字符，0 命中）；ZIP 14,820,237 字节 sha256 `cd265f50…`，解包 2284 文件（2279 文本 + 5 二进制，34,824,075 字节）；5 词全量仍只命中 1 处良性（`retrieval_openweb/D04.json` 外部文章标题）；ZIP README 与公开源逐字节一致；`main.pdf` sha256 `c1136fff…` 同本地。
+
+## 追加（2026-12-18 19:45）：README 改为双语精简公开版 + main 首页整理（本文件为原 README 长日志）
+
+- `audit/README.md` 现为双语公开版（`notes/2026-12-18-匿名镜像公开README.md`：英文主 + 中文摘要，4778 字节）；本长日志改名为 `audit/HISTORY.md`。
+- 仓库 `anon` 分支 `1a4f65e`（README 双语）+ dashboard Force update → Ready；`main` 分支 `0a35b74`（首页 README 同双语版；长日志 `HISTORY.md`）。
+- 无痕复核：README 4193 字符、0 身份命中、英文字段与结果表在；ZIP 14,820,969 字节 sha `7811a045…`，2284 文件全量扫描仍只 1 处既有良性命中（`retrieval_openweb/D04.json`）；`main.pdf` sha `c1136fff…` 不变。
