@@ -236,7 +236,7 @@ All posts are public X posts; only their text and public URLs are used; no priva
 
 \section*{Data and Code Availability}
 \addcontentsline{toc}{section}{Data and Code Availability}
-All claims files, evidence snapshots, retrieval outputs, prediction files, scoring outputs and analysis scripts are publicly available at \url{https://github.com/aidless/evidence-chain-audit}. The analysis is fully scripted: gold version files, validation scripts and metric files are versioned with SHA-256 manifests.
+All claims files, evidence snapshots, retrieval outputs, prediction files, scoring outputs and analysis scripts are publicly available at \url{https://github.com/aidless/evidence-chain-audit}; an anonymized mirror is available at \url{https://anonymous.4open.science/r/evidence-chain-audit-9AE4/}. The analysis is fully scripted: gold version files, validation scripts and metric files are versioned with SHA-256 manifests.
 
 \section*{Reproducibility Statement}
 Every reported field is produced from saved JSON/JSONL files by script: gold versions are frozen with SHA-256 manifests (e.g., batch3 v2.2 \texttt{bda57953...}, batch3 v2.3 \texttt{40a02a9d...}, batch4 v3 \texttt{295f589e...}), and the three-arm predictions, bootstrap outputs and supplement tables are saved per batch. Appendix~C lists the commands that regenerate the tables from these files; the supplementary archive contains the full audit directory including claims, evidence snapshots, retrieval outputs and scoring outputs. All LLM runs use a single fixed model and one run per arm (temperature fixed by the gateway); the paper therefore reports point estimates and tweet-clustered bootstrap intervals rather than multi-seed variance estimates.
