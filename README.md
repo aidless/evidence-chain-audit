@@ -189,3 +189,9 @@ tweet 6（aleph-tx）补抓仓库证据后 `claims_batch3_v2.jsonl`（sha `e83e6
 - `audit/paper/main.tex` 改为 TMLR：`\usepackage{tmlr}`（默认匿名投稿，页眉 Under review as submission to TMLR；`\author` 填 Zewen Liu 块但默认匿名不显示）；`main_preprint.tex` 为 `[preprint]` 版，标题页显示作者（`main_preprint.pdf` 11 页）。`tmlr.sty`/`tmlr.bst` 从历史论文复制；NeurIPS 版留 `main_neurips_backup.tex`（9 页），article 版留 `main_article_backup.tex`。
 - 新增 Reproducibility Statement（gold sha 清单、脚本、bootstrap、单模型单次）；Ethics Statement；Data and Code Availability（写明 artifact 目录 + "available from the corresponding author upon reasonable request; released upon acceptance"）；Acknowledgements and Funding（"no specific funding for this work"）；Use of Generative AI Tools（仿历史论文）。
 - `main.pdf` 11 页，摘要 209 词；`research_audit` pass（0 error/0 warning）、`research_numbers` pass（982 数字 0 findings）。Data/Code 公开仓库 URL 尚未建（需用户确认后创建并回填）。
+
+### 公开 artifact 仓库（2026-12-18 13:20）
+
+- 已创建公开仓库 <https://github.com/aidless/evidence-chain-audit>（public，MIT `LICENSE`，README 顶部加「当前状态（2026-12-18 发布快照）」表、目录与必读限制），从本目录推送 2290 个文件（39 MB；排除 `__pycache__` 与 LaTeX 中间产物；`batch3/SHA256SUMS_batch3_v2_3`、`batch4/SHA256SUMS_batch4_v3` 在暂存目录校验通过）。匿名访问仓库页返回 HTTP 200。
+- 论文 `paper/main_preprint.tex`（作者可见版）Data and Code Availability 写入公开仓库 URL；匿名投稿版 `paper/main.tex` 改写为 "contained in the artifact package ... released upon acceptance; in the meantime, it is available from the corresponding author upon reasonable request"（不写 GitHub 账号，保持双盲）。
+- 重编译 `main.pdf` / `main_preprint.pdf` 各 11 页；`research_audit` pass（main.pdf 0 error / 0 warning，11 页 ≤ 20，PDF 元数据无身份信息）；`research_numbers` pass（1962 numbers, 0 findings，两 tex 合并）。
